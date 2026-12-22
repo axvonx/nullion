@@ -6,6 +6,7 @@
  "Quasi-Newton methods": "quasi-Newton methods numerical root finding",
  "Brent's method": "Brent's method root finding",
  "Householder's methods": "Householder's methods root-finding iteration",
+ "Chun's method": "Chun's method root finding iteration",
  "Householder's method": "Householder's method root finding",
  "Lehmer–Schur algorithm": "Lehmer–Schur algorithm polynomial roots",
  "Graeffe's method": "Graeffe's method polynomial roots",
@@ -61,5 +62,9 @@
  "Bailey's method": "Bailey's method numerical root finding",
  "MPSolve": "MPSolve polynomial roots multiprecision solver",
  "Lindsey–Fox algorithm": "Lindsey Fox polynomial root finding algorithm",
+ "Cordero–Torregrosa method": "Cordero Torregrosa iterative method nonlinear equations",
+ "Grant–Hitchins method": "Grant Hitchins root-finding method",
+ "Maheshwari's method": "Maheshwari's method root finding iteration",
+ "Newton–Fourier method": "Newton Fourier method root approximation",
  "splitting circle method": "splitting circle method polynomial roots"
 }

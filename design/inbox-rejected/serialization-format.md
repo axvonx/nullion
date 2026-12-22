@@ -1552,3 +1552,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - XML Metadata Interchange (XMI) | XML Metadata Interchange (suggested: race) — XML vocabulary for UML model interchange, domain-specific
 - XPDL (suggested: race) — Workflow process definition language, not serialization format
 - XRDS (suggested: heisenbug) — XML resource discovery document vocabulary, domain-specific
+
+## 2026-12-22
+
+- BinaryPack (suggested: race) — JavaScript library implementing a MessagePack-derived encoding, not a standalone format.
+- CSVW (suggested: leak) — CSVW is a metadata schema describing CSV, not an encoding.
+- Dhall (suggested: leak) — Programmable configuration language that compiles to JSON/YAML, not a serialization format.
+- JSON-RPC (suggested: leak) — Remote procedure call protocol carried over JSON, not a format itself.
+- SOAP (suggested: npe) — Messaging protocol using an XML envelope, not a serialization format.

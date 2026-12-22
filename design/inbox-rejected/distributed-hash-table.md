@@ -25,3 +25,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Tuotu (suggested: heisenbug) — File-sharing client, not a named DHT design or system
 - etree (suggested: heisenbug) — Listed as a Wikipedia DHT page link, but it is a music archive, not a DHT.
 - Cjdns (suggested: race) — Mesh IPv6 network that uses a DHT internally, not named as one
+
+## 2026-12-22
+
+- Scribe (suggested: leak) — Application-level multicast built on Pastry, not a DHT itself.
+- SplitStream (suggested: heisenbug) — Streaming multicast built on Scribe/Pastry, not a DHT.
+- Squirrel (suggested: heisenbug) — Web cache application built on Pastry, not a DHT.

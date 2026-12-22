@@ -215,3 +215,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/string-similarity-measure.md: 1.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:02 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): ALINE, Kondrak N-gram distance, Lempel-Ziv distance, Sift3, Smith-Waterman-Gotoh, Ziv-Merhav cross parsing.
+- Folded into an existing answer as an alias (1): Weighted Levenshtein distance -> Levenshtein distance.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/string-similarity-measure.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -10,6 +10,17 @@
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
    "why": "GNU list anchor for the AT&T Public License"
+  },
+  {
+   "first_why": "A page anchor for the AT&T Public License; the name needs cleaning.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AT&T Public License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "GNU list anchor for the AT&T Public License"
   }
  ],
  "#dsl": [
@@ -126,6 +137,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
    "why": "Published CERN-OHL v2 title; in SPDX; scope covers code or content"
+  },
+  {
+   "first_why": "Hardware license, and 'Version 2' is ambiguous across the CERN-OHL-2.0 variants.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "Published CERN-OHL v2 title; in SPDX; scope covers code or content"
+  }
+ ],
+ "Confluent Community License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "Confluent Community License is a real, published source-available license."
   }
  ],
  "Creative Commons Attribution 2.5 Australia": [
@@ -137,6 +167,16 @@
    "run": "precision check 1/10, second sample 1/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): CERN Open Hardware Licence Version 2 (CERN-OHL-2.0 is a real family of licenses (S, W, P variants), but the bare 'Version 2' name is ambiguous. It is hardware-oriented and no source line backs the answer, so it should not stand in for a specific variant.); Creative Commons Attribution 3.0 United States (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-US exists). The Heisenbug tier would fit better than Race condition.); Creative Commons Attribution 3.0 Austria (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-AT exists), not its own entry.); Creative Commons Attribution Share Alike 2.1 Japan (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-SA (SPDX CC-BY-SA-2.1-JP exists), not its own entry.); Creative Commons Share Alike 1.0 Generic (Creative Commons is a family and out per the 2026-12-09 ruling. This is a version of CC-SA (SPDX CC-SA-1.0 exists), not its own entry.); Creative Commons Attribution 2.5 Australia (Creative Commons is ruled a family (2026-12-09): out until the redirect exists. This is a jurisdiction port of CC-BY, and no source line backs it.); Creative Commons Attribution 3.0 Germany (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-DE exists), not its own entry.); GNU Verbatim (The GNU license list page uses it as an anchor for a verbatim-copying permission notice on GNU documents, not a standalone software license. It is not an SPDX entry in this form.); Creative Commons Attribution 3.0 IGO (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-IGO exists), not its own entry.); Creative Commons Attribution 3.0 Netherlands (Creative Commons is ruled a family, out until the redirect exists. This is a jurisdiction port variant of CC-BY-3.0, and no source line names it.); Creative Commons Attribution 3.0 Australia (Creative Commons is ruled a family, out until the redirect exists (2026-12-09 ruling). This is a jurisdiction port of CC-BY-3.0, and no source line names it.); Creative Commons Attribution-ShareAlike 3.0 IGO (Creative Commons is ruled a family, out until the redirect exists. Although it has an SPDX entry (CC-BY-SA-3.0-IGO), the ruling excludes CC entries for now.)",
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
+   "why": "SPDX CC-BY-2.5-AU, a standalone SPDX entry; not the bare family name"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-2.5-AU, a standalone SPDX entry; not the bare family name"
   }
  ],
@@ -150,6 +190,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
    "why": "SPDX CC-BY-3.0-AU standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-3.0-AU standalone entry"
   }
  ],
  "Creative Commons Attribution 3.0 Austria": [
@@ -161,6 +211,16 @@
    "run": "precision check 1/10, second sample 1/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): CERN Open Hardware Licence Version 2 (CERN-OHL-2.0 is a real family of licenses (S, W, P variants), but the bare 'Version 2' name is ambiguous. It is hardware-oriented and no source line backs the answer, so it should not stand in for a specific variant.); Creative Commons Attribution 3.0 United States (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-US exists). The Heisenbug tier would fit better than Race condition.); Creative Commons Attribution 3.0 Austria (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-AT exists), not its own entry.); Creative Commons Attribution Share Alike 2.1 Japan (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-SA (SPDX CC-BY-SA-2.1-JP exists), not its own entry.); Creative Commons Share Alike 1.0 Generic (Creative Commons is a family and out per the 2026-12-09 ruling. This is a version of CC-SA (SPDX CC-SA-1.0 exists), not its own entry.); Creative Commons Attribution 2.5 Australia (Creative Commons is ruled a family (2026-12-09): out until the redirect exists. This is a jurisdiction port of CC-BY, and no source line backs it.); Creative Commons Attribution 3.0 Germany (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-DE exists), not its own entry.); GNU Verbatim (The GNU license list page uses it as an anchor for a verbatim-copying permission notice on GNU documents, not a standalone software license. It is not an SPDX entry in this form.); Creative Commons Attribution 3.0 IGO (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-IGO exists), not its own entry.); Creative Commons Attribution 3.0 Netherlands (Creative Commons is ruled a family, out until the redirect exists. This is a jurisdiction port variant of CC-BY-3.0, and no source line names it.); Creative Commons Attribution 3.0 Australia (Creative Commons is ruled a family, out until the redirect exists (2026-12-09 ruling). This is a jurisdiction port of CC-BY-3.0, and no source line names it.); Creative Commons Attribution-ShareAlike 3.0 IGO (Creative Commons is ruled a family, out until the redirect exists. Although it has an SPDX entry (CC-BY-SA-3.0-IGO), the ruling excludes CC entries for now.)",
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
+   "why": "SPDX CC-BY-3.0-AT standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-3.0-AT standalone entry"
   }
  ],
@@ -174,6 +234,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
    "why": "SPDX CC-BY-3.0-DE standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-3.0-DE standalone entry"
   }
  ],
  "Creative Commons Attribution 3.0 IGO": [
@@ -185,6 +255,16 @@
    "run": "precision check 1/10, second sample 1/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): CERN Open Hardware Licence Version 2 (CERN-OHL-2.0 is a real family of licenses (S, W, P variants), but the bare 'Version 2' name is ambiguous. It is hardware-oriented and no source line backs the answer, so it should not stand in for a specific variant.); Creative Commons Attribution 3.0 United States (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-US exists). The Heisenbug tier would fit better than Race condition.); Creative Commons Attribution 3.0 Austria (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-AT exists), not its own entry.); Creative Commons Attribution Share Alike 2.1 Japan (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-SA (SPDX CC-BY-SA-2.1-JP exists), not its own entry.); Creative Commons Share Alike 1.0 Generic (Creative Commons is a family and out per the 2026-12-09 ruling. This is a version of CC-SA (SPDX CC-SA-1.0 exists), not its own entry.); Creative Commons Attribution 2.5 Australia (Creative Commons is ruled a family (2026-12-09): out until the redirect exists. This is a jurisdiction port of CC-BY, and no source line backs it.); Creative Commons Attribution 3.0 Germany (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-DE exists), not its own entry.); GNU Verbatim (The GNU license list page uses it as an anchor for a verbatim-copying permission notice on GNU documents, not a standalone software license. It is not an SPDX entry in this form.); Creative Commons Attribution 3.0 IGO (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-IGO exists), not its own entry.); Creative Commons Attribution 3.0 Netherlands (Creative Commons is ruled a family, out until the redirect exists. This is a jurisdiction port variant of CC-BY-3.0, and no source line names it.); Creative Commons Attribution 3.0 Australia (Creative Commons is ruled a family, out until the redirect exists (2026-12-09 ruling). This is a jurisdiction port of CC-BY-3.0, and no source line names it.); Creative Commons Attribution-ShareAlike 3.0 IGO (Creative Commons is ruled a family, out until the redirect exists. Although it has an SPDX entry (CC-BY-SA-3.0-IGO), the ruling excludes CC entries for now.)",
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
+   "why": "SPDX CC-BY-3.0-IGO standalone entry"
+  },
+  {
+   "first_why": "CC IGO version; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-3.0-IGO standalone entry"
   }
  ],
@@ -198,6 +278,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
    "why": "SPDX CC-BY-3.0-NL standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-3.0-NL standalone entry"
   }
  ],
  "Creative Commons Attribution 3.0 United States": [
@@ -209,6 +299,16 @@
    "run": "precision check 1/10, second sample 1/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): CERN Open Hardware Licence Version 2 (CERN-OHL-2.0 is a real family of licenses (S, W, P variants), but the bare 'Version 2' name is ambiguous. It is hardware-oriented and no source line backs the answer, so it should not stand in for a specific variant.); Creative Commons Attribution 3.0 United States (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-US exists). The Heisenbug tier would fit better than Race condition.); Creative Commons Attribution 3.0 Austria (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-AT exists), not its own entry.); Creative Commons Attribution Share Alike 2.1 Japan (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-SA (SPDX CC-BY-SA-2.1-JP exists), not its own entry.); Creative Commons Share Alike 1.0 Generic (Creative Commons is a family and out per the 2026-12-09 ruling. This is a version of CC-SA (SPDX CC-SA-1.0 exists), not its own entry.); Creative Commons Attribution 2.5 Australia (Creative Commons is ruled a family (2026-12-09): out until the redirect exists. This is a jurisdiction port of CC-BY, and no source line backs it.); Creative Commons Attribution 3.0 Germany (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-DE exists), not its own entry.); GNU Verbatim (The GNU license list page uses it as an anchor for a verbatim-copying permission notice on GNU documents, not a standalone software license. It is not an SPDX entry in this form.); Creative Commons Attribution 3.0 IGO (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-IGO exists), not its own entry.); Creative Commons Attribution 3.0 Netherlands (Creative Commons is ruled a family, out until the redirect exists. This is a jurisdiction port variant of CC-BY-3.0, and no source line names it.); Creative Commons Attribution 3.0 Australia (Creative Commons is ruled a family, out until the redirect exists (2026-12-09 ruling). This is a jurisdiction port of CC-BY-3.0, and no source line names it.); Creative Commons Attribution-ShareAlike 3.0 IGO (Creative Commons is ruled a family, out until the redirect exists. Although it has an SPDX entry (CC-BY-SA-3.0-IGO), the ruling excludes CC entries for now.)",
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
+   "why": "SPDX CC-BY-3.0-US standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-3.0-US standalone entry"
   }
  ],
@@ -222,6 +322,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
    "why": "SPDX CC-BY-SA-2.1-JP standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-SA-2.1-JP standalone entry"
   }
  ],
  "Creative Commons Attribution-ShareAlike 3.0 IGO": [
@@ -234,6 +344,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
    "why": "SPDX CC-BY-SA-3.0-IGO standalone entry"
+  },
+  {
+   "first_why": "CC IGO version; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-SA-3.0-IGO standalone entry"
   }
  ],
  "Creative Commons Share Alike 1.0 Generic": [
@@ -245,6 +365,16 @@
    "run": "precision check 1/10, second sample 1/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): CERN Open Hardware Licence Version 2 (CERN-OHL-2.0 is a real family of licenses (S, W, P variants), but the bare 'Version 2' name is ambiguous. It is hardware-oriented and no source line backs the answer, so it should not stand in for a specific variant.); Creative Commons Attribution 3.0 United States (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-US exists). The Heisenbug tier would fit better than Race condition.); Creative Commons Attribution 3.0 Austria (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-AT exists), not its own entry.); Creative Commons Attribution Share Alike 2.1 Japan (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-SA (SPDX CC-BY-SA-2.1-JP exists), not its own entry.); Creative Commons Share Alike 1.0 Generic (Creative Commons is a family and out per the 2026-12-09 ruling. This is a version of CC-SA (SPDX CC-SA-1.0 exists), not its own entry.); Creative Commons Attribution 2.5 Australia (Creative Commons is ruled a family (2026-12-09): out until the redirect exists. This is a jurisdiction port of CC-BY, and no source line backs it.); Creative Commons Attribution 3.0 Germany (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-DE exists), not its own entry.); GNU Verbatim (The GNU license list page uses it as an anchor for a verbatim-copying permission notice on GNU documents, not a standalone software license. It is not an SPDX entry in this form.); Creative Commons Attribution 3.0 IGO (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-IGO exists), not its own entry.); Creative Commons Attribution 3.0 Netherlands (Creative Commons is ruled a family, out until the redirect exists. This is a jurisdiction port variant of CC-BY-3.0, and no source line names it.); Creative Commons Attribution 3.0 Australia (Creative Commons is ruled a family, out until the redirect exists (2026-12-09 ruling). This is a jurisdiction port of CC-BY-3.0, and no source line names it.); Creative Commons Attribution-ShareAlike 3.0 IGO (Creative Commons is ruled a family, out until the redirect exists. Although it has an SPDX entry (CC-BY-SA-3.0-IGO), the ruling excludes CC entries for now.)",
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
+   "why": "SPDX CC-SA-1.0, the old Share Alike license"
+  },
+  {
+   "first_why": "Old CC version; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-SA-1.0, the old Share Alike license"
   }
  ],
@@ -308,6 +438,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:51 UTC",
    "why": "GNU Verbatim Copying License, a published content license"
+  },
+  {
+   "first_why": "GNU Verbatim is a documentation permission notice, not clearly a software license.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "GNU Verbatim Copying License, a published content license"
   }
  ],
  "Greenware": [
@@ -358,6 +498,17 @@
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
    "why": "GNU list anchor for this Microsoft shared source license"
+  },
+  {
+   "first_why": "Microsoft Shared Source; the name is obscure and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Microsoft Shared Source CLI, C#, and JScript License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "GNU list anchor for this Microsoft shared source license"
   }
  ],
  "NetscapeJavaScript": [
@@ -370,6 +521,17 @@
    "run": "precision check 1/10, second sample 1/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): CERN Open Hardware Licence Version 2 (CERN-OHL-2.0 is a real family of licenses (S, W, P variants), but the bare 'Version 2' name is ambiguous. It is hardware-oriented and no source line backs the answer, so it should not stand in for a specific variant.); Creative Commons Attribution 3.0 United States (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-US exists). The Heisenbug tier would fit better than Race condition.); Creative Commons Attribution 3.0 Austria (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-AT exists), not its own entry.); Creative Commons Attribution Share Alike 2.1 Japan (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-SA (SPDX CC-BY-SA-2.1-JP exists), not its own entry.); Creative Commons Share Alike 1.0 Generic (Creative Commons is a family and out per the 2026-12-09 ruling. This is a version of CC-SA (SPDX CC-SA-1.0 exists), not its own entry.); Creative Commons Attribution 2.5 Australia (Creative Commons is ruled a family (2026-12-09): out until the redirect exists. This is a jurisdiction port of CC-BY, and no source line backs it.); Creative Commons Attribution 3.0 Germany (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-DE exists), not its own entry.); GNU Verbatim (The GNU license list page uses it as an anchor for a verbatim-copying permission notice on GNU documents, not a standalone software license. It is not an SPDX entry in this form.); Creative Commons Attribution 3.0 IGO (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-IGO exists), not its own entry.); Creative Commons Attribution 3.0 Netherlands (Creative Commons is ruled a family, out until the redirect exists. This is a jurisdiction port variant of CC-BY-3.0, and no source line names it.); Creative Commons Attribution 3.0 Australia (Creative Commons is ruled a family, out until the redirect exists (2026-12-09 ruling). This is a jurisdiction port of CC-BY-3.0, and no source line names it.); Creative Commons Attribution-ShareAlike 3.0 IGO (Creative Commons is ruled a family, out until the redirect exists. Although it has an SPDX entry (CC-BY-SA-3.0-IGO), the ruling excludes CC entries for now.)",
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
+   "why": "GNU list anchor for Netscape JavaScript License"
+  },
+  {
+   "first_why": "The Netscape JavaScript License is real, but the name is a page anchor.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Netscape JavaScript License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-22 05:56 UTC",
    "why": "GNU list anchor for Netscape JavaScript License"
   }
  ],
@@ -423,6 +585,15 @@
    "why": "Established published Perl licensing terms, listed by GNU"
   }
  ],
+ "PolyForm Shield License 1.0.0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "PolyForm Shield 1.0.0 is a real SPDX-listed source-available license."
+  }
+ ],
  "PythonOld": [
   {
    "first_why": "The old Python license is a version variant; its identity is unclear.",
@@ -446,6 +617,17 @@
    "run": "precision check 1/10, second sample 1/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): CERN Open Hardware Licence Version 2 (CERN-OHL-2.0 is a real family of licenses (S, W, P variants), but the bare 'Version 2' name is ambiguous. It is hardware-oriented and no source line backs the answer, so it should not stand in for a specific variant.); Creative Commons Attribution 3.0 United States (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-US exists). The Heisenbug tier would fit better than Race condition.); Creative Commons Attribution 3.0 Austria (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-AT exists), not its own entry.); Creative Commons Attribution Share Alike 2.1 Japan (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-SA (SPDX CC-BY-SA-2.1-JP exists), not its own entry.); Creative Commons Share Alike 1.0 Generic (Creative Commons is a family and out per the 2026-12-09 ruling. This is a version of CC-SA (SPDX CC-SA-1.0 exists), not its own entry.); Creative Commons Attribution 2.5 Australia (Creative Commons is ruled a family (2026-12-09): out until the redirect exists. This is a jurisdiction port of CC-BY, and no source line backs it.); Creative Commons Attribution 3.0 Germany (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-DE exists), not its own entry.); GNU Verbatim (The GNU license list page uses it as an anchor for a verbatim-copying permission notice on GNU documents, not a standalone software license. It is not an SPDX entry in this form.); Creative Commons Attribution 3.0 IGO (Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-IGO exists), not its own entry.); Creative Commons Attribution 3.0 Netherlands (Creative Commons is ruled a family, out until the redirect exists. This is a jurisdiction port variant of CC-BY-3.0, and no source line names it.); Creative Commons Attribution 3.0 Australia (Creative Commons is ruled a family, out until the redirect exists (2026-12-09 ruling). This is a jurisdiction port of CC-BY-3.0, and no source line names it.); Creative Commons Attribution-ShareAlike 3.0 IGO (Creative Commons is ruled a family, out until the redirect exists. Although it has an SPDX entry (CC-BY-SA-3.0-IGO), the ruling excludes CC entries for now.)",
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
+   "why": "GNU list anchor for this Sun license"
+  },
+  {
+   "first_why": "Real license, but the name is a page anchor.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sun Solaris Source Code (Foundation Release) License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-22 05:56 UTC",
    "why": "GNU list anchor for this Sun license"
   }
  ],

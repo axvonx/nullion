@@ -202,3 +202,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 2.
 - Left for you in the Inbox: 4 (1 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:40 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (27): Adaptive MALA, Adaptive rejection Metropolis sampling, Carlin-Chib method, ChEES-HMC, DREAM, Directed loop algorithm, Event-chain Monte Carlo, Evolutionary Monte Carlo, Glauber dynamics, Griddy Gibbs, Invaded cluster algorithm, Kawasaki dynamics, Kernel adaptive Metropolis-Hastings, Latent slice sampling, Metropolis-Hastings-Green, Microcanonical Hamiltonian Monte Carlo, Neal's Algorithm 8, Particle Gibbs with ancestor sampling, Polar slice sampler, Population MCMC, Randomized HMC, Reflective slice sampling, Shrinking rank slice sampling, Split HMC, Split-merge sampler, Underdamped Langevin Monte Carlo, Walk move.
+- Folded into an existing answer as an alias (2): Langevin Monte Carlo -> Metropolis-adjusted Langevin algorithm, Systematic-scan Gibbs sampler -> Gibbs sampling.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 0.
+- Left for you in the Inbox: 5 (2 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

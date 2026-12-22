@@ -248,6 +248,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Linformer": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Liquid neural network": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -348,6 +356,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Performer": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Pulse-coupled neural network": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -407,6 +423,28 @@
    "when": "2026-12-06"
   }
  ],
+ "RetNet": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "S5": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SNARC": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -443,6 +481,14 @@
    "text": "sparse distributed memory",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sparse autoencoder": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Spatial neural network": [

@@ -1,4 +1,41 @@
 {
+ "Bose-Lin code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Bose-Lin code is a real named unidirectional error-detecting code."
+  }
+ ],
+ "CRC-64/ECMA-182": [
+  {
+   "of": "CRC-64",
+   "outcome": "aliased to CRC-64",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Specific CRC-64 variant; scope counts CRC-64 variants under one family."
+  }
+ ],
+ "CUSIP check digit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "CUSIP has its own check digit scheme, a named check digit."
+  }
+ ],
+ "Cauchy Reed-Solomon code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Cauchy Reed-Solomon is a named variant of Reed-Solomon erasure codes."
+  }
+ ],
  "Chipkill": [
   {
    "first_why": "IBM memory ECC technology (symbol-based correction); product or scheme name, scope unclear.",
@@ -9,6 +46,71 @@
    "verdict": "accept",
    "when": "2026-12-18 01:54 UTC",
    "why": "Named symbol-based memory ECC scheme; experts say 'chipkill ECC' generically."
+  },
+  {
+   "first_why": "IBM memory ECC technology (symbol-based correction); product or scheme name, scope unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Named symbol-based memory ECC scheme; experts say 'chipkill ECC' generically."
+  }
+ ],
+ "Concatenated code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Concatenated codes are a named code family in coding theory."
+  }
+ ],
+ "Duo-binary turbo code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Duo-binary turbo code is a named turbo variant used in WiMAX/DVB-RCS."
+  }
+ ],
+ "EAN-13 check digit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "EAN-13 check digit is a named barcode check scheme."
+  }
+ ],
+ "Extended Golay code": [
+  {
+   "of": "Golay code",
+   "outcome": "aliased to binary Golay code",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Extended binary Golay code is a variant of Golay code."
+  }
+ ],
+ "IBAN check digits": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "IBAN check digits use mod-97 scheme, a named identifier check."
+  }
+ ],
+ "Knuth balanced code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Knuth's balanced code is a named constant-weight code."
   }
  ],
  "Memory ProteXion": [
@@ -32,6 +134,24 @@
    "why": "Modulo-N code is a distributed source compression scheme, not error detection."
   }
  ],
+ "Product code": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Generic disambiguation title, not a specific named code."
+  }
+ ],
+ "Punctured convolutional code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Punctured convolutional codes are a named convolutional code variant."
+  }
+ ],
  "RAIM": [
   {
    "first_why": "RAID-like memory redundancy architecture; a scheme, but not clearly a named code.",
@@ -44,12 +164,41 @@
    "why": "Memory subsystem redundancy architecture, like a RAID product scheme, not a code."
   }
  ],
+ "RaptorQ": [
+  {
+   "of": "Raptor code",
+   "outcome": "aliased to Raptor code",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "RaptorQ is the RFC 6330 successor variant of Raptor codes."
+  }
+ ],
+ "Recursive systematic convolutional code": [
+  {
+   "first_why": "Named convolutional variant used in turbo codes; borderline as separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Named convolutional code variant (RSC), standard term in turbo-code literature."
+  }
+ ],
  "SFV (Simple File Verification)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:25 UTC",
    "why": ""
   }
  ],
@@ -62,6 +211,16 @@
    "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
    "verdict": "accept",
    "when": "2026-12-18 01:54 UTC",
+   "why": "Snake-in-the-box codes (Kautz) are named single-error-detecting codes."
+  },
+  {
+   "first_why": "Snake-in-the-box codes detect single errors, but it is chiefly a graph problem.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
    "why": "Snake-in-the-box codes (Kautz) are named single-error-detecting codes."
   }
  ],
@@ -77,6 +236,18 @@
    "why": "Generic description of summing for a checksum, no distinct named scheme."
   }
  ],
+ "Tail-biting convolutional code": [
+  {
+   "first_why": "Tail-biting is a termination technique; borderline as its own code.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Named variant (TBCC) specified in LTE and WiMAX standards."
+  }
+ ],
  "Triple modular redundancy": [
   {
    "first_why": "Fault-tolerance redundancy akin to a repetition code; hardware technique, borderline.",
@@ -87,6 +258,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:54 UTC",
    "why": "Hardware fault-tolerance technique with voting, not a data error code."
+  }
+ ],
+ "Two-rail code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "Two-rail code is a named self-checking code."
+  }
+ ],
+ "VIN check digit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:25 UTC",
+   "why": "VIN check digit is a named identifier check digit scheme."
   }
  ]
 }

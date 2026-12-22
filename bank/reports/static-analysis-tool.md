@@ -257,3 +257,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/static-analysis-tool.md: 24.
 - Left for you in the Inbox: 20 (20 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:00 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (20): Moose, ReSharper, buf, Boogie, ITS4, Linux Driver Verification, MIRAI, MSVC Code Analysis, Mygcc, OpenJML, RELAY, RacerX, SeaHorn, Static Driver Verifier, Ultimate Automizer, Warlock, Why3, aiT, checkpatch, klint.
+- Folded into an existing answer as an alias (1): SonarQube for IDE -> SonarQube.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/static-analysis-tool.md: 1.
+- Left for you in the Inbox: 16 (15 unsure, 0 proposed aliases, 0 titles to name, 1 clash with a tiered name, 0 the matcher can't key: none).

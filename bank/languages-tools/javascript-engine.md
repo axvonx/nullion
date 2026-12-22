@@ -32,6 +32,9 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Escargot | Samsung Escargot (auto)
 - Porffor (auto)
 - Js2Py | http://piter.io/projects/js2py (auto)
+- DynJS (auto)
+- Ejscript (auto)
+- IronJS (auto)
 
 ## Heisenbug
 - Tamarin | Tamarin Tracing (auto)
@@ -58,7 +61,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Narcissus (auto)
 - Chakra | Chakra JavaScript engine | Chakra JScript engine | Chakra (JScript engine) | jscript9.dll (auto)
 - Jsish (auto)
-- MicroQuickJS (auto)
+- MicroQuickJS | MQuickJS (auto)
 - Besen (auto)
 - 42tiny-js | 42tiny-js branch (auto)
 - Reeva | https://github.com/ReevaJS/reeva (auto)
@@ -68,6 +71,8 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Higgs | https://github.com/higgsjs/Higgs (auto)
 - Flathead | https://github.com/ndreynolds/flathead (auto)
 - Jinter (auto)
+- ScriptEase (auto)
+- YantraJS (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine

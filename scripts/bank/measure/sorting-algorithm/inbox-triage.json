@@ -1,4 +1,58 @@
 {
+ "AKS sorting network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "AKS sorting network is a real named O(log n) depth parallel sorting network."
+  }
+ ],
+ "Columnsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Columnsort is Leighton's real parallel sorting algorithm."
+  }
+ ],
+ "Driftsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Driftsort is Rust's stable sort, a real named hybrid sort."
+  }
+ ],
+ "Grailsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Grailsort is a real in-place stable block merge sort."
+  }
+ ],
+ "IPS4o": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "IPS4o is a real in-place parallel super scalar samplesort."
+  }
+ ],
+ "Ipnsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Ipnsort is Rust's unstable sort, a real pdqsort-derived hybrid."
+  }
+ ],
  "K-way merge": [
   {
    "first_why": "Merges k sorted lists; in sorting category but a merge step, not clearly a sort or merge sort variant.",
@@ -9,6 +63,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:34 UTC",
    "why": "Merge procedure combining already-sorted lists; a component of merge sort, not a sort."
+  }
+ ],
+ "Shearsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Shearsort is a real mesh-parallel sorting algorithm."
   }
  ]
 }

@@ -218,3 +218,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/web-attack.md: 3.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:08 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (22): ALPACA, Business logic attack, Cache key injection, Client-side prototype pollution, Cookie bombing, DROWN, Expression language injection, Fat GET request poisoning, File upload attack, HEIST, JWT algorithm confusion, Lucky Thirteen, Out-of-band SQL injection, Password reset poisoning, Raccoon attack, Reflected File Download, h2c smuggling, SOAP injection, Script gadget attack, Server-side prototype pollution, TIME attack, XQuery injection.
+- Folded into an existing answer as an alias (7): CL.TE request smuggling -> HTTP request smuggling, JSON CSRF -> cross-site request forgery, HTTP downgrade attack -> SSL stripping, HTTP request splitting -> HTTP response splitting, Java deserialization attack -> insecure deserialization, Pickle deserialization -> insecure deserialization, Unkeyed header poisoning -> Web cache poisoning.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/web-attack.md: 4.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

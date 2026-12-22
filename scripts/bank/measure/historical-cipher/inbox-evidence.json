@@ -15,6 +15,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AMSCO cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "AN/CSZ-6": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -89,6 +97,22 @@
    "text": "BID/2510/16",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Beaufort cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Bifid cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "C 3": [
@@ -253,6 +277,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Checkerboard cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Cipher runes": [
   {
    "source": "https://en.wikipedia.org/wiki/Cipher_runes",
@@ -349,6 +381,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Digrafid cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Disrupted transposition cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ED 6/2": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -385,6 +439,12 @@
    "text": "Enigma Uhr",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Enigma A": [
@@ -511,6 +571,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Hagelin B-21": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Hebern Code Machine": [
   {
    "source": "https://people.duke.edu/~ng46/collections/cryptology.htm",
@@ -525,6 +593,14 @@
    "text": "Japanese World War II cipher machine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Japanese Coral": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Japanese M-1 cipher machine": [
@@ -591,12 +667,28 @@
    "when": "2026-12-07"
   }
  ],
+ "KW-26": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "KW-37": [
   {
    "source": "https://en.wikipedia.org/wiki/KW-37",
    "text": "KW-37",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Koch rotor machine": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Kryha": [
@@ -707,6 +799,12 @@
    "text": "CSP-1500",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "M-94": [
@@ -725,6 +823,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Morbit cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "NBSV 45": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -739,6 +845,14 @@
    "text": "Naval Cypher 3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nihilist transposition": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Noreen": [
@@ -811,6 +925,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Phillips cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Picoflex": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -825,6 +947,14 @@
    "text": "Cipher used by the UK in World War II",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rail fence cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Railway Enigma": [
@@ -1009,6 +1139,20 @@
    "text": "STURGEON",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Siemens T37": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Silk codes (one-time pads)": [
@@ -1025,6 +1169,14 @@
    "text": "Similex",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Slidefair cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Spendex 10": [
@@ -1215,6 +1367,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Telegraph Cipher Mixer": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Telekrypto-Gerät 35": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1255,12 +1415,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Tri-square cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Type B Cipher Machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Type_B_Cipher_Machine",
    "text": "Japanese diplomatic code named Purple by the US",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Typex": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "US Army Cipher Disk": [
@@ -1279,6 +1455,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Union Route Cipher": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "WWII 'Fish' ciphers": [
   {
    "source": "https://Www.Wikipedia.org/wiki/Topics_in_cryptography",
@@ -1293,6 +1477,26 @@
    "text": "19-20th century cipher used by the US",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Wheatstone cryptograph": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "X System": [
@@ -1317,6 +1521,14 @@
    "text": "Zählwerk Enigma",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Übchi": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

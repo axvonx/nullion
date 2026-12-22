@@ -1,4 +1,40 @@
 {
+ "Blakley's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Mulders' short product (Mulders' short product computes only the low or high half of a product, a technique/variant rather than a distinct full multiplication algorithm; borderline, and not confidently a named kind in the category.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Blakley's modular multiplication method is real and counts as modular multiplication."
+  }
+ ],
+ "Braun multiplier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Mulders' short product (Mulders' short product computes only the low or high half of a product, a technique/variant rather than a distinct full multiplication algorithm; borderline, and not confidently a named kind in the category.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Braun multiplier is a real hardware array multiplier design."
+  }
+ ],
+ "Cantor–Kaltofen algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Mulders' short product (Mulders' short product computes only the low or high half of a product, a technique/variant rather than a distinct full multiplication algorithm; borderline, and not confidently a named kind in the category.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Real fast multiplication algorithm for polynomials over arbitrary algebras (1991)."
+  }
+ ],
+ "De–Kurur–Saha–Saptharishi algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Mulders' short product (Mulders' short product computes only the low or high half of a product, a technique/variant rather than a distinct full multiplication algorithm; borderline, and not confidently a named kind in the category.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Real 2008 Fürer-style integer multiplication using p-adic arithmetic."
+  }
+ ],
  "Harvey–Hoeven algorithm": [
   {
    "of": "Harvey–van der Hoeven",
@@ -7,6 +43,23 @@
    "verdict": "alias",
    "when": "2026-12-18 01:31 UTC",
    "why": "Same algorithm as Harvey–van der Hoeven, a shortened name."
+  },
+  {
+   "of": "Harvey–van der Hoeven",
+   "outcome": "left: alias of 'Harvey–van der Hoeven', which is no tiered answer",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Mulders' short product (Mulders' short product computes only the low or high half of a product, a technique/variant rather than a distinct full multiplication algorithm; borderline, and not confidently a named kind in the category.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Same algorithm, spelled without 'van der'."
+  }
+ ],
+ "Harvey–van der Hoeven–Lecerf algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Mulders' short product (Mulders' short product computes only the low or high half of a product, a technique/variant rather than a distinct full multiplication algorithm; borderline, and not confidently a named kind in the category.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Real 2014 'Even faster integer multiplication' algorithm, a named variant."
   }
  ],
  "Mixed-level Toom–Cook": [
@@ -20,6 +73,18 @@
    "verdict": "alias",
    "when": "2026-12-18 01:31 UTC",
    "why": "Variant of Toom–Cook listed in complexity tables; same family."
+  }
+ ],
+ "Mulders' short product": [
+  {
+   "first_why": "Short product computes only half the product; may not count as multiplication.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Mulders' short product computes only the low or high half of a product, a technique/variant rather than a distinct full multiplication algorithm; borderline, and not confidently a named kind in the category.)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Mulders' short product (Mulders' short product computes only the low or high half of a product, a technique/variant rather than a distinct full multiplication algorithm; borderline, and not confidently a named kind in the category.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Real named truncated-multiplication algorithm (Mulders 2000), used in MPFR; computes a partial product."
   }
  ],
  "Number-theoretic transform": [

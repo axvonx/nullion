@@ -1,4 +1,12 @@
 {
+ "Amazon Managed Service for Prometheus": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Argus": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
@@ -13,6 +21,14 @@
    "text": "https://axibase.com/",
    "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Azure Time Series Insights": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "BigGraphite": [
@@ -31,12 +47,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Google Cloud Managed Service for Prometheus": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Heroic": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
    "text": "Heroic",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "InfluxDB": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Informix TimeSeries": [
@@ -103,6 +135,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Promscale": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "RedisTimeSeries": [
   {
    "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
@@ -151,6 +191,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TimescaleDB": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Vaultaire": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
@@ -175,26 +223,10 @@
    "when": "2026-12-06"
   }
  ],
- "https://github.com/mattbostock/timbala": [
-  {
-   "source": "https://github.com/xephonhq/awesome-time-series-database",
-   "text": "https://github.com/mattbostock/timbala",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "https://github.com/mixer/uts": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
    "text": "https://github.com/mixer/uts",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://github.com/pinusdb/pinusdb": [
-  {
-   "source": "https://github.com/xephonhq/awesome-time-series-database",
-   "text": "https://github.com/pinusdb/pinusdb",
    "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

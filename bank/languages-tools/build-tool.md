@@ -46,6 +46,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Buildr (auto)
 - Phing (auto)
 - Buildroot | OpenWrt Buildroot (auto)
+- Browserify (auto)
 
 ## Race condition
 - Premake | premake4 | premake5 (auto)
@@ -68,13 +69,15 @@ id: build-tool · domain: languages-tools · status: approved
 - OpenEmbedded (auto)
 - melange (auto)
 - ASDF | Another System Definition Facility (auto)
+- Cake (auto)
+- FAKE (auto)
 
 ## Heisenbug
 - remake (auto)
 - Bam (auto)
 - Justbuild (auto)
 - mk-configure (auto)
-- samurai (auto)
+- samurai | samu (auto)
 - pmake (auto)
 - pdpmake (auto)
 - FoBiS | FoBiS.py (auto)
@@ -108,6 +111,7 @@ id: build-tool · domain: languages-tools · status: approved
 - netsurf-buildsystem (auto)
 - Blade (auto)
 - LTIB | Linux Target Image Builder (auto)
+- xmkmf (auto)
 
 ## Bit Flip
 - redo | goredo

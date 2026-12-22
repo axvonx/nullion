@@ -19,6 +19,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AdNW": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Adyghe": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -131,6 +139,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Asset": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Azerbaijani Cyrillic": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -161,6 +177,14 @@
    "text": "Belgian",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Belgian AZERTY": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Belgian French": [
@@ -201,12 +225,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Bulgarian BDS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Canadian Multilingual Standard": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
    "text": "Canadian multilingual standard keyboard",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Canary": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Catalan": [
@@ -455,6 +495,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Gallium": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Greek": [
   {
    "source": "model memory",
@@ -501,6 +549,14 @@
    "text": "Gujarati",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hands Down": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Hangul 390": [
@@ -643,6 +699,14 @@
    "when": "2026-12-06"
   }
  ],
+ "KOY": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Kannada": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -721,6 +785,14 @@
    "text": "Luxembourgish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MTGAP": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Macedonian": [
@@ -932,6 +1004,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Polish Programmers": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Portuguese keyboard layout": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Latin-script_keyboard_layouts",
@@ -946,6 +1026,14 @@
    "text": "Printing Telegraph",
    "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Probhat": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "QWERTY": [
@@ -1176,6 +1264,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Sturdy": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Svorak": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -1218,6 +1314,14 @@
    "text": "Swiss French",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Swiss QWERTZ": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Syriac": [
@@ -1278,6 +1382,14 @@
    "text": "Tamil Anjal",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tarmak": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Tatar": [
@@ -1484,6 +1596,14 @@
    "text": "Yoruba",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zhuyin": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

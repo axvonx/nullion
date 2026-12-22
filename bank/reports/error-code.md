@@ -251,3 +251,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/error-code.md: 5.
 - Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:25 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (13): Bose-Lin code, CUSIP check digit, Cauchy Reed-Solomon code, Concatenated code, Duo-binary turbo code, EAN-13 check digit, IBAN check digits, Knuth balanced code, Punctured convolutional code, Recursive systematic convolutional code, Tail-biting convolutional code, Two-rail code, VIN check digit.
+- Folded into an existing answer as an alias (3): CRC-64/ECMA-182 -> CRC-64, Extended Golay code -> binary Golay code, RaptorQ -> Raptor code.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/error-code.md: 1.
+- Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

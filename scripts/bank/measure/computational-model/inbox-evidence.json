@@ -73,6 +73,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Arithmetic circuit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Artificial neural network": [
   {
    "source": "model memory",
@@ -836,6 +844,14 @@
    "text": "Graph rewriting framework",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Storage modification machine": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Straight-line program": [

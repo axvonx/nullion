@@ -9,11 +9,11 @@ id: git-hosting-service · domain: languages-tools · status: approved
 ## Null pointer exception
 - Gitea | gitea.io (auto)
 - Gogs | gogs.io (auto)
-- GitLab CE (auto)
+- GitLab CE | GitLab Community Edition (auto)
 - Bitbucket | bitbucket.org | Atlassian Bitbucket (auto)
 - SourceForge | sourceforge.net | sf.net (auto)
 - GitHub Enterprise | GHE | GHES (auto)
-- Azure Repos (auto)
+- Azure Repos | Azure DevOps Repos (auto)
 - Forgejo (auto)
 - Codeberg | codeberg.org (auto)
 - Azure DevOps | ADO (auto)
@@ -22,7 +22,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - AWS CodeCommit | CodeCommit | Amazon CodeCommit (auto)
 - Bitbucket Server | Bitbucket Data Center (auto)
 - Gerrit | Gerrit Code Review (auto)
-- GitLab EE (auto)
+- GitLab EE | GitLab Enterprise Edition (auto)
 - Phabricator | Phab (auto)
 - Gitolite (auto)
 - Google Code | Google Project Hosting | code.google.com (auto)
@@ -40,7 +40,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - SCM-Manager (auto)
 - Gitorious | gitorious.org (auto)
 - SourceHut | sr.ht (auto)
-- Stash (auto)
+- Stash | Atlassian Stash (auto)
 - Fedora Hosted | fedorahosted.org (auto)
 - Perforce TeamHub (auto)
 - Freedesktop.org | fd.o (auto)
@@ -51,6 +51,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - java.net | Project Kenai (auto)
 - Salsa | salsa.debian.org (auto)
 - Codehaus | codehaus.org (auto)
+- Framagit (auto)
 
 ## Race condition
 - Kallithea (auto)
@@ -62,7 +63,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - OneDev (auto)
 - Phorge (auto)
 - repo.or.cz (auto)
-- CloudForge (auto)
+- CloudForge | CollabNet CloudForge (auto)
 - NotABug | notabug.org (auto)
 - RocketGit | rocketgit.com (auto)
 - SourceForge.JP | SourceForge Japan (auto)
@@ -75,6 +76,11 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - repositoryhosting.com (auto)
 - Hugging Face | huggingface.co (auto)
 - Disroot | disroot.org (auto)
+- Alibaba Cloud Codeup | Codeup (auto)
+- Bonobo Git Server | Bonobo (auto)
+- KDE Invent (auto)
+- OpenDev (auto)
+- Sourceware (auto)
 
 ## Heisenbug
 - Apache Allura | Allura (auto)
@@ -91,11 +97,12 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Beanstalk | beanstalkapp.com (auto)
 - JetBrains Space (auto)
 - Alioth | alioth.debian.org (auto)
-- Coding.net (auto)
+- Coding.net | Coding (auto)
 - Codebase | Codebase HQ (auto)
 - Codesion (auto)
 - OW2 (auto)
 - Springloops (auto)
+- Gitano (auto)
 
 ## Bit Flip
 - GForge

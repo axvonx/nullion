@@ -134,6 +134,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Burroughs Self-Scan": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CRT projector": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_display_technology",
@@ -595,6 +603,20 @@
    "when": "2026-12-07"
   }
  ],
+ "MVA": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Magic lantern": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Display_technology",
@@ -657,6 +679,14 @@
    "when": "2026-12-06"
   }
  ],
+ "OCB": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "OLED": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Display_technology",
@@ -670,6 +700,12 @@
    "under": "Wikipedia Category:Display technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Organic light-emitting transistor": [
@@ -692,12 +728,36 @@
    "when": "2026-12-06"
   }
  ],
+ "PDLC": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "PVA": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Parallax barrier": [
   {
    "source": "https://en.wikipedia.org/wiki/Parallax_barrier",
    "text": "3D imaging device",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Passive-matrix LCD": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PenTile": [
@@ -784,12 +844,28 @@
    "when": "2026-12-07"
   }
  ],
+ "SXRD": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Scophony": [
   {
    "source": "https://en.wikipedia.org/wiki/Scophony",
    "text": "Mechanical television system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Shadow-mask CRT": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Sixteen-segment display": [
@@ -995,6 +1071,12 @@
    "text": "Electroluminescent",
    "via": "authority-finds.py (display-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "in-plane switching": [

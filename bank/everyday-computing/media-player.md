@@ -37,7 +37,7 @@ id: media-player · domain: everyday-computing · status: approved
 - Windows Media Center | WMC | Windows Media Centre (auto)
 - Zune software | Zune (auto)
 - Stremio (auto)
-- MythTV (auto)
+- MythTV | Nuppelvideo | NuppleVideo (auto)
 - Nuclear (auto)
 - Gramophone | record player | Talking machine | The Phonograph | Vinyl player (auto)
 - Adobe Media Player (auto)
@@ -198,11 +198,12 @@ id: media-player · domain: everyday-computing · status: approved
 - OverDrive Media Console (auto)
 - Style Jukebox (auto)
 - Xawtv (auto)
+- Sony Connect Player | Sony Connect (auto)
+- Herrie (auto)
 
 ## Bit Flip
 - SoundJam MP | SoundJam
   note: Apple bought SoundJam MP from Casady & Greene's developers in 2000 and turned it into iTunes 1.0, released in January 2001.
 
 ## Inbox
-- Sony Connect Player | Sony Connect (suggested: heisenbug)
 - Squeezelite (suggested: heisenbug)

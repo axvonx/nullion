@@ -145,3 +145,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:38 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): BCIF, Brunsli, CALIC, DEFLATE64, LZ-End, LZMS, LZSA, Lepton, MQ-coder, PForDelta, packJPG, QM-coder, Simple-8b, Simple-9, Stream VByte, Yaz0, lpaq.
+- Folded into an existing answer as an alias (4): SLZ gzip -> DEFLATE, PPM* -> PPM, PPMC -> PPM, PPMZ -> PPM.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 2.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

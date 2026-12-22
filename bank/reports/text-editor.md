@@ -137,3 +137,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/text-editor.md: 6.
 - Left for you in the Inbox: 10 (8 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:04 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Edwood, Lem, Notepad2.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/text-editor.md: 0.
+- Left for you in the Inbox: 10 (8 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

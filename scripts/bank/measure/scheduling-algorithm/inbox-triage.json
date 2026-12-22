@@ -11,6 +11,15 @@
    "why": "Optimization problem, not a named scheduling algorithm or policy"
   }
  ],
+ "Affinity scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Affinity scheduling is a named multiprocessor scheduling policy."
+  }
+ ],
  "Best-fit bin packing": [
   {
    "first_why": "Bin-packing heuristic; scope names bin-packing as in Borg, but this is a generic algorithm",
@@ -20,6 +29,16 @@
    "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Named placement heuristic; Borg scores machines best-fit for cluster scheduling"
+  },
+  {
+   "first_why": "Bin-packing heuristic; scope names bin-packing as in Borg, but this is a generic algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
    "why": "Named placement heuristic; Borg scores machines best-fit for cluster scheduling"
   }
  ],
@@ -33,6 +52,46 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Scope explicitly lists bin-packing as in Borg under cluster scheduling"
+  },
+  {
+   "first_why": "Scope lists bin-packing as in Borg; generic name, not a distinct named algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Scope explicitly lists bin-packing as in Borg under cluster scheduling"
+  }
+ ],
+ "CapacityScheduler": [
+  {
+   "outcome": "left: the precision guard flagged it (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Hadoop YARN CapacityScheduler is a named job scheduler implementation with a capacity algorithm."
+  }
+ ],
+ "Credit2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Credit2 is Xen's named CPU scheduler."
+  }
+ ],
+ "ForkJoinPool": [
+  {
+   "first_why": "Java work-stealing pool implementation; a runtime scheduler but more of a class name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Named work-stealing scheduler implementation in the JDK runtime, like Tokio or Cilk."
   }
  ],
  "Fractional job scheduling": [
@@ -47,6 +106,15 @@
    "why": "Operations-research problem class, not a named computing scheduler"
   }
  ],
+ "Guaranteed scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Guaranteed scheduling is a textbook fair-share policy (Tanenbaum)."
+  }
+ ],
  "Loop scheduling": [
   {
    "outcome": "rejected",
@@ -54,6 +122,16 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Loop scheduling is compiler/parallel loop transformation or iteration distribution, not a named scheduler"
+  }
+ ],
+ "Maximum urgency first": [
+  {
+   "of": "Least laxity first",
+   "outcome": "aliased to Least slack time scheduling",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Maximum urgency first is a real-time policy related to least laxity; uncertain match."
   }
  ],
  "Modified Due Date": [
@@ -92,6 +170,24 @@
    "why": "Lock protocol against priority inversion, not a scheduling policy"
   }
  ],
+ "Quincy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Quincy is Microsoft's min-cost flow cluster scheduler from SOSP 2009."
+  }
+ ],
+ "SCHED_BATCH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "SCHED_BATCH is a documented Linux scheduling policy."
+  }
+ ],
  "Scheduler activations": [
   {
    "first_why": "Kernel-user threading mechanism affecting scheduling; mechanism rather than a named policy",
@@ -102,6 +198,24 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Kernel-to-user threading mechanism, not a scheduling policy"
+  }
+ ],
+ "Sparrow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Sparrow is a named decentralized randomized cluster scheduler (Ousterhout et al.)."
+  }
+ ],
+ "Surplus Fair Scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Surplus Fair Scheduling is a published proportional-share multiprocessor algorithm."
   }
  ],
  "Top-nodes algorithm": [
@@ -126,6 +240,33 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Named work-distribution scheduling technique for parallel search runtimes"
+  }
+ ],
+ "Windows NT thread scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Windows' scheduler is explicitly listed under kernel CPU schedulers."
+  }
+ ],
+ "Work sharing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Work sharing is the named counterpart to work stealing in multiprocessor scheduling."
+  }
+ ],
+ "scx_rustland": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "scx_rustland is a real sched_ext scheduler, like scx_rusty."
   }
  ],
  "z/OS Workload Manager": [

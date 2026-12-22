@@ -1,4 +1,43 @@
 {
+ "Adaptive median filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Adaptive median filter is a named denoising filter in textbooks."
+  }
+ ],
+ "Alpha-trimmed mean filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Alpha-trimmed mean filter is a classic named image denoising filter."
+  }
+ ],
+ "Area averaging": [
+  {
+   "first_why": "Area averaging is a resampling method but a generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named resampling method (Java AreaAveragingScaleFilter, OpenCV INTER_AREA)"
+  }
+ ],
+ "Area opening": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Area opening is a named morphological operator."
+  }
+ ],
  "CIELAB transform": [
   {
    "outcome": "rejected",
@@ -6,6 +45,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:30 UTC",
    "why": "Colour space conversion, not a named filter; category lists colour-space transforms though, ambiguous."
+  }
+ ],
+ "Cartoon": [
+  {
+   "first_why": "Cartoon effect exists in toolkits, but name is generic with no single algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.)",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named GIMP artistic filter"
   }
  ],
  "Census transform": [
@@ -18,6 +69,30 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Named non-parametric local image transform applied per pixel."
+  }
+ ],
+ "Charcoal": [
+  {
+   "first_why": "Charcoal is an ImageMagick/GIMP effect; generic name, product-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named ImageMagick and Photoshop sketch effect"
+  }
+ ],
+ "Convex hull filter": [
+  {
+   "first_why": "Convex hull filter is not clearly an established named filter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Not an established named filter"
   }
  ],
  "Entropy filter": [
@@ -39,6 +114,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Farid horizontal derivative kernel is a named edge/derivative filter."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).)",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Farid horizontal derivative kernel, a named edge/derivative filter in scikit-image."
   }
  ],
  "Farid vertical": [
@@ -49,6 +131,35 @@
    "verdict": "alias",
    "when": "2026-12-18 01:30 UTC",
    "why": "Vertical orientation of the same Farid kernel pair."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Farid vertical derivative kernel, a named edge/derivative filter in scikit-image."
+  }
+ ],
+ "Gaussian high-pass filter": [
+  {
+   "of": "Gaussian high-pass filter",
+   "outcome": "left: alias of 'Gaussian high-pass filter', which is no tiered answer",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Alias form, same filter."
+  }
+ ],
+ "Gaussian mixture denoising": [
+  {
+   "first_why": "Gaussian mixture denoising is a family of methods, not a single named filter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Family of denoising methods, not one named filter"
   }
  ],
  "Harris corner detector": [
@@ -69,6 +180,18 @@
    "why": "Hessian-based ridge/vesselness filter in scikit-image; named filter."
   }
  ],
+ "Holistically-nested edge detection": [
+  {
+   "first_why": "HED is a named edge detector but a neural network, not a classical filter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named edge detector from a published paper (HED)"
+  }
+ ],
  "Huang's algorithm": [
   {
    "outcome": "left: the precision guard flagged it (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.)",
@@ -76,6 +199,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Huang's algorithm is a real fast median filtering algorithm."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Huang's algorithm is a distributed termination detection algorithm, a namesake, not an image filter."
   }
  ],
  "Hysteresis thresholding": [
@@ -85,6 +215,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Hysteresis thresholding is a named image-processing operation from Canny."
+  },
+  {
+   "first_why": "Thresholding technique used with Canny; is it a filter? Borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.)",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named thresholding step from Canny, listed in skimage.filters"
+  }
+ ],
+ "Ideal low-pass filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Ideal low-pass filter is a textbook frequency-domain filter."
   }
  ],
  "Interleaved gradient noise": [
@@ -97,6 +246,49 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Jimenez's named dither noise pattern; dithering is an in-scope sub-kind."
+  },
+  {
+   "first_why": "Named noise/dither function by Jimenez; real but is it an image filter? Owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Jimenez's named dither noise pattern; dithering is an in-scope sub-kind."
+  }
+ ],
+ "Kaiser filter": [
+  {
+   "first_why": "Kaiser window/filter is used for resampling kernels; not a distinctly named image filter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named resampling filter, e.g. ImageMagick -filter Kaiser"
+  }
+ ],
+ "Lanczos-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Lanczos-2 is a named variant of Lanczos resampling."
+  }
+ ],
+ "Lens blur": [
+  {
+   "first_why": "Lens blur is a Photoshop effect simulating bokeh; generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named Photoshop blur filter that simulates bokeh"
   }
  ],
  "Line integral convolution": [
@@ -130,6 +322,15 @@
    "why": "Mean shift filtering: named edge-preserving smoothing (Comaniciu-Meer)."
   }
  ],
+ "Notch filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Notch filter is a named frequency-domain filter used in image processing."
+  }
+ ],
  "Percentile filter": [
   {
    "first_why": "Percentile filter is a real rank filter, but name is generic.",
@@ -154,6 +355,18 @@
    "why": "Knutsson quadrature filters are named image-analysis filters for local phase."
   }
  ],
+ "Radial blur": [
+  {
+   "first_why": "Radial blur is a common effect, but generic with no algorithm named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.)",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named blur filter in Photoshop and GIMP"
+  }
+ ],
  "Rank filter": [
   {
    "of": "Median filter",
@@ -172,6 +385,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:30 UTC",
    "why": "Same concept as ridge filter."
+  },
+  {
+   "first_why": "Generic term for ridge detection; not a specific named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Generic term for a class of detectors"
   }
  ],
  "Ridge filter": [
@@ -184,6 +407,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Ridge kernel/ridge filters (Frangi, Sato) are named image-processing filters."
+  },
+  {
+   "first_why": "Ridge kernel in Wikipedia kernel table; generic word, ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Ridge kernel/ridge filters (Frangi, Sato) are named image-processing filters."
   }
  ],
  "Ridge operator": [
@@ -194,6 +427,25 @@
    "verdict": "alias",
    "when": "2026-12-18 01:30 UTC",
    "why": "Plural variant of ridge filter name."
+  },
+  {
+   "first_why": "Ridge operators (Frangi, Sato, Meijering) are a family; generic name, not one filter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Family name covering Frangi, Sato and Meijering, not one filter"
+  }
+ ],
+ "Rolling guidance filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Rolling guidance filter is a named edge-preserving filter from literature (Zhang et al.)."
   }
  ],
  "Shapiro": [
@@ -205,12 +457,28 @@
    "why": "Bare surname; not a filter name by itself."
   }
  ],
+ "Shen-Castan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Shen-Castan is a named edge detector from the literature."
+  }
+ ],
  "Sobel (horizontal)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
    "why": ""
   }
  ],
@@ -220,6 +488,13 @@
    "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
    "why": ""
   }
  ],
@@ -233,6 +508,36 @@
    "verdict": "reject",
    "when": "2026-12-18 01:30 UTC",
    "why": "Feature-analysis tensor descriptor, not a pixel-transforming filter."
+  }
+ ],
+ "Tilt-shift": [
+  {
+   "first_why": "Tilt-shift is a photographic effect; named effect but not a defined algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Named blur filter in GIMP and Photoshop"
+  }
+ ],
+ "Total variation denoising": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Total variation denoising (Rudin-Osher-Fatemi) is a named edge-preserving denoiser."
+  }
+ ],
+ "Weighted median filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Weighted median filter is a named variant of the median filter."
   }
  ],
  "Wiener deconvolution": [
@@ -263,6 +568,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:30 UTC",
    "why": "Zero-crossing is a criterion, not a named filter."
+  }
+ ],
+ "feConvolveMatrix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "feConvolveMatrix is an SVG filter primitive, explicitly in scope."
+  }
+ ],
+ "feMorphology": [
+  {
+   "outcome": "left: the precision guard flagged it (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "feMorphology is an SVG filter primitive, explicitly in scope."
   }
  ]
 }

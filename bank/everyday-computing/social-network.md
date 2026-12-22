@@ -619,3 +619,6 @@ id: social-network · domain: everyday-computing · status: approved
 ## Bit Flip
 - theglobe.com
   note: At its November 1998 IPO, theglobe.com's shares were priced at $9 and closed the first day near $63.50, a record first-day gain of about 606% at the time; the stock was delisted from Nasdaq in 2001, making it a textbook symbol of the dot-com bubble.
+
+## Inbox
+- Echo (suggested: race)

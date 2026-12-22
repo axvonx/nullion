@@ -21,6 +21,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "Russian Famiclone console sold under its own name from 1992."
+  },
+  {
+   "first_why": "Russian Famicom clone line from 1992; clone family, not clearly a single console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "Russian Famiclone console sold under its own name from 1992."
   }
  ],
  "Mattel Children's Discovery System": [
@@ -69,6 +79,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "Polish Famiclone home console of the 1990s under its own name."
+  },
+  {
+   "first_why": "Polish Famiclone of the 1990s; clone naming and date unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "Polish Famiclone home console of the 1990s under its own name."
   }
  ],
  "PocketStation": [
@@ -81,6 +101,26 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "1998 handheld that runs its own games; listed among handheld consoles."
+  },
+  {
+   "first_why": "1998 PlayStation peripheral with its own games; add-on versus console is unclear.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "1998 handheld that runs its own games; listed among handheld consoles."
+  }
+ ],
+ "Sega Mega Jet": [
+  {
+   "of": "Sega Genesis",
+   "outcome": "aliased to Sega Genesis",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "Mega Jet is a 1993 Mega Drive hardware variant for in-flight use, not its own console."
   }
  ],
  "TeraDrive": [

@@ -43,3 +43,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - FlameScope (suggested: race) — FlameScope visualizes sampled profiles; out per scope.
 - HiSilicon PCIe Tune and Trace device (suggested: heisenbug) — Traces PCIe bus TLP traffic, not execution; like packet capture.
 - perf_event_open | You call the perf_event_open system call (suggested: heisenbug) — A syscall underlying perf, not a tracing tool itself; alias text is a sentence.
+
+## 2026-12-22
+
+- stm_console (suggested: heisenbug) — STM driver that routes console log output; logging, not an execution tracer
+- Hotspot (suggested: race) — Hotspot is a sampled-profile viewer, explicitly Out in scope.

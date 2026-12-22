@@ -90,18 +90,18 @@
    "when": "2026-12-06"
   }
  ],
+ "Boyer-Myrvold planarity test": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Boykov-Kolmogorov": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
    "text": "Boykov-Kolmogorov",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Bridge-finding": [
-  {
-   "source": "https://xlinux.nist.gov/dads/ui.html",
-   "text": "bridge",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -227,6 +227,14 @@
    "text": "Deutsch-Schorr-Waite algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Eades-Lin-Smyth algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Edmonds' blossom algorithm": [
@@ -435,6 +443,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Johnson's algorithm for elementary circuits": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "K shortest path routing": [
   {
    "source": "https://www.wikipedia.com/wiki/Category:Graph_algorithms",
@@ -514,6 +530,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Lengauer-Tarjan dominator algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Lifelong Planning A*": [
   {
    "source": "https://en.wikipedia.org/wiki/Lifelong_Planning_A%2A",
@@ -576,6 +600,14 @@
    "text": "Distributed algorithm in graph theory",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Micali-Vazirani algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Moore's algorithm": [
@@ -682,6 +714,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Successive shortest path algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Transit node routing": [
   {
    "source": "https://www.wikipedia.com/wiki/Category:Graph_algorithms",
@@ -695,14 +735,6 @@
    "under": "Wikipedia Category:Graph algorithms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Transitive closure": [
-  {
-   "source": "https://reference.wolfram.com/language/Combinatorica/guide/GraphAlgorithms.html",
-   "text": "TransitiveClosure",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Transitive reduction": [

@@ -23,6 +23,15 @@
    "why": "In-Field Scan is enumerated via MSR, no CPUID or cpuinfo flag"
   }
  ],
+ "PGE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Page Global Enable, real CPUID and cpuinfo flag."
+  }
+ ],
  "PTI": [
   {
    "outcome": "left: the precision guard flagged it (Page Table Isolation is a kernel mitigation for Meltdown, not a CPUID feature bit. The cpuinfo doc line is a section heading. Linux does print a synthetic 'pti' flag, but it reports a kernel software state, not a hardware capability.)",
@@ -30,6 +39,13 @@
    "verdict": "accept",
    "when": "2026-12-18 02:05 UTC",
    "why": "pti is a real Linux cpuinfo flag, Page Table Isolation."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Linux cpuinfo flag pti, Page Table Isolation."
   }
  ],
  "PTS": [
@@ -39,6 +55,400 @@
    "verdict": "accept",
    "when": "2026-12-18 02:05 UTC",
    "why": "X86_FEATURE_PTS, pts cpuinfo flag, Intel package thermal status."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Linux cpuinfo flag pts, Intel package thermal status."
+  }
+ ],
+ "RTM_ALWAYS_ABORT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real CPUID/cpuinfo flag rtm_always_abort."
+  }
+ ],
+ "SEV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AMD Secure Encrypted Virtualization, a cpuinfo flag."
+  }
+ ],
+ "SEV-ES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "SEV-ES, real cpuinfo flag sev_es."
+  }
+ ],
+ "SEV-SNP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "SEV-SNP, real cpuinfo flag sev_snp."
+  }
+ ],
+ "SPEC_CTRL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real CPUID/cpuinfo flag spec_ctrl for IBRS/IBPB."
+  }
+ ],
+ "SSB_NO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AMD SSB_NO immunity bit, cpuinfo amd_ssb_no."
+  }
+ ],
+ "TPR_SHADOW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real VMX flag tpr_shadow in cpuinfo."
+  }
+ ],
+ "TSC_ADJUST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real cpuinfo flag tsc_adjust."
+  }
+ ],
+ "TSC_KNOWN_FREQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real Linux flag tsc_known_freq."
+  }
+ ],
+ "TSXLDTRK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real CPUID flag for TSX suspend load address tracking."
+  }
+ ],
+ "TSX_FORCE_ABORT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real CPUID/cpuinfo flag tsx_force_abort."
+  }
+ ],
+ "UMIP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "UMIP is a real CPUID bit and cpuinfo flag (User-Mode Instruction Prevention)."
+  }
+ ],
+ "VAES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "vaes is a real CPUID bit and cpuinfo flag (vector AES)."
+  }
+ ],
+ "VGIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "vgif is a real AMD SVM cpuinfo flag (virtual global interrupt flag)."
+  }
+ ],
+ "VIRT_SSBD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "virt_ssbd is a real cpuinfo flag for virtualized speculative store bypass disable."
+  }
+ ],
+ "VNMI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "vnmi is a real cpuinfo flag (virtual NMI) for Intel and AMD."
+  }
+ ],
+ "VPCLMULQDQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "vpclmulqdq is a real CPUID bit and cpuinfo flag."
+  }
+ ],
+ "VPID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "vpid is a real Intel VMX cpuinfo flag (virtual processor IDs)."
+  }
+ ],
+ "amd_ssbd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real Linux flag amd_ssbd, speculative-execution control."
+  }
+ ],
+ "amx_bf16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real AMX BF16 CPUID flag."
+  }
+ ],
+ "amx_int8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real AMX INT8 CPUID flag."
+  }
+ ],
+ "arat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Always Running APIC Timer, a real cpuinfo flag."
+  }
+ ],
+ "arch_capabilities": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real cpuinfo flag for IA32_ARCH_CAPABILITIES support."
+  }
+ ],
+ "avic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AMD AVIC virtual interrupt controller flag in cpuinfo."
+  }
+ ],
+ "avx512_fp16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real AVX512-FP16 flag in cpuinfo."
+  }
+ ],
+ "avx512_vbmi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real AVX512 VBMI flag in cpuinfo."
+  }
+ ],
+ "avx512_vpopcntdq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real AVX512 VPOPCNTDQ flag in cpuinfo."
+  }
+ ],
+ "avx512bw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AVX-512 subset flag."
+  }
+ ],
+ "avx512cd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AVX-512 subset flag."
+  }
+ ],
+ "avx512dq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AVX-512 subset flag."
+  }
+ ],
+ "avx512ifma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AVX-512 subset flag."
+  }
+ ],
+ "decodeassists": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AMD SVM decode assists flag in cpuinfo."
+  }
+ ],
+ "ept_ad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Intel EPT accessed/dirty bits flag in cpuinfo."
+  }
+ ],
+ "flexpriority": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Intel VMX FlexPriority flag in cpuinfo."
+  }
+ ],
+ "flush_l1d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real flush_l1d CPUID flag."
+  }
+ ],
+ "fsgsbase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real cpuinfo flag for FS/GS base instructions."
+  }
+ ],
+ "ibrs_enhanced": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real Linux flag ibrs_enhanced."
+  }
+ ],
+ "ibt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Indirect Branch Tracking flag in cpuinfo."
+  }
+ ],
+ "md_clear": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real MD_CLEAR CPUID flag."
+  }
+ ],
+ "mds_no": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Hardware-immunity bit like RDCL_NO; in scope."
+  }
+ ],
+ "nonstop_tsc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real cpuinfo flag nonstop_tsc, invariant TSC."
+  }
+ ],
+ "ospke": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real cpuinfo flag, OS enabled protection keys."
+  }
+ ],
+ "pause_filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "AMD SVM pause filter flag in cpuinfo."
   }
  ],
  "shadow stack": [
@@ -51,6 +461,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:05 UTC",
    "why": "CET shadow stack has its own CPUID bit (CET_SS), cpuinfo user_shstk"
+  }
+ ],
+ "taa_no": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Hardware-immunity bit like RDCL_NO; in scope."
+  }
+ ],
+ "vmcb_clean": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "vmcb_clean is a real AMD SVM cpuinfo flag."
   }
  ]
 }

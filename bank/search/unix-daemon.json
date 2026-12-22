@@ -81,6 +81,7 @@
  "fingerd": "fingerd finger protocol daemon Unix",
  "routed": "routed routing daemon RIP Unix",
  "mongod": "mongod MongoDB database server",
+ "dhclient": "dhclient DHCP client daemon",
  "PipeWire": "PipeWire multimedia server daemon",
  "lighttpd": "lighttpd web server daemon",
  "keyboxd": "keyboxd GnuPG keybox daemon",
@@ -143,6 +144,7 @@
  "swupdate": "SWUpdate embedded Linux software update",
  "syncthing": "Syncthing continuous file synchronization",
  "miniflux": "Miniflux feed reader server",
+ "hald": "hald HAL hardware abstraction layer Linux daemon",
  "sympa": "Sympa mailing list manager",
  "notification-daemon": "notification-daemon GNOME desktop notifications",
  "sshguard": "SSHGuard brute force protection daemon",
@@ -236,7 +238,7 @@
  "esound": "EsounD Enlightened Sound Daemon",
  "fcron": "fcron fast cron scheduler",
  "spamd": "spamd SpamAssassin daemon",
- "dhclient": "dhclient DHCP client daemon",
+ "fetchmail": "fetchmail mail retrieval program POP IMAP",
  "auditdistd": "auditdistd FreeBSD audit distribution daemon",
  "bootparamd": "bootparamd boot parameter daemon Sun NFS",
  "bsnmpd": "bsnmpd FreeBSD SNMP daemon",
@@ -1187,5 +1189,6 @@
  "qpsmtpd": "qpsmtpd Perl SMTP daemon",
  "stratisd": "stratisd Stratis storage daemon Linux",
  "UnrealIRCd": "UnrealIRCd IRC server daemon",
+ "pagedaemon": "pagedaemon BSD kernel page daemon virtual memory",
  "endlessh": "endlessh SSH tarpit daemon"
 }

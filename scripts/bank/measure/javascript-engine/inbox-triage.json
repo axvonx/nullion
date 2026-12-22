@@ -1,4 +1,31 @@
 {
+ "DynJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "DynJS was a real JavaScript runtime on the JVM (JBoss project)."
+  }
+ ],
+ "Ejscript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Ejscript is Embedthis's embedded JavaScript-like engine, a real implementation."
+  }
+ ],
+ "IronJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "IronJS was a real JavaScript implementation on .NET DLR."
+  }
+ ],
  "Jinter": [
   {
    "first_why": "Jinter may be a JS interpreter (Jint-like), but I can't confirm it.",
@@ -21,6 +48,17 @@
    "run": "precision check 1/1",
    "verdict": "alias",
    "when": "2026-12-18 02:13 UTC",
+   "why": "Same project as Perry (PerryTS website)."
+  },
+  {
+   "first_why": "PerryTS site; likely same project as Perry, engine status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "perry",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Same project as Perry (PerryTS website)."
   }
  ],
@@ -59,6 +97,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Cannot confirm a JS engine named Sable; Wikipedia hit is the animal."
+  },
+  {
+   "first_why": "Sable may be a JS engine, but unverified; Wikipedia hit likely a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Cannot confirm a JS engine named Sable; Wikipedia hit is the animal."
   }
  ],
  "ScriptC": [
@@ -71,6 +119,34 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Unknown project; may be a compiler rather than an engine."
+  },
+  {
+   "first_why": "ScriptC unknown; may be a compiler rather than an engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Unknown project; may be a compiler rather than an engine."
+  }
+ ],
+ "ScriptEase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "ScriptEase is a real historical JavaScript interpreter by Nombas."
+  }
+ ],
+ "YantraJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "YantraJS is a real JavaScript engine for .NET."
   }
  ],
  "mtjs": [
@@ -83,6 +159,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Unknown GitHub project; cannot confirm it is a JS engine."
+  },
+  {
+   "first_why": "mtjs is a GitHub project; unclear if it is a JS engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Unknown GitHub project; cannot confirm it is a JS engine."
   }
  ],
  "perry": [
@@ -94,6 +180,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
+   "why": "Ahead-of-time TypeScript-to-native compiler; unclear if it counts as an engine."
+  },
+  {
+   "first_why": "Perry (PerryTS) appears to be a TypeScript compiler; engine status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Ahead-of-time TypeScript-to-native compiler; unclear if it counts as an engine."
   }
  ]

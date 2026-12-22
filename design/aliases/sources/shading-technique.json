@@ -646,12 +646,26 @@
    "redirect": true,
    "to": "Ray tracing (graphics)"
   },
+  "Bump Map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bump mapping"
+  },
   "Bump map": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Bump mapping"
+  },
+  "CSM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CSM"
   },
   "Carmack's Reversal": {
    "disambiguation": false,
@@ -687,6 +701,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Hatching"
+  },
+  "Cube map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cube mapping"
   },
   "Cube mapped reflection": {
    "disambiguation": false,
@@ -800,6 +821,15 @@
    "redirect": true,
    "to": "Hapke parameters"
   },
+  "IZB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Indo-Zambia Bank Limited"
+  },
   "Lambertian diffusion": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -827,6 +857,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Lambertian reflectance"
+  },
+  "PCF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PCF"
+  },
+  "PCSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PreCure Splash Star"
   },
   "Parallax occlusion maps": {
    "disambiguation": false,
@@ -918,6 +962,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Ray tracing (graphics)"
+  },
+  "Real time path tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Path tracing"
   },
   "Real-time path tracing": {
    "disambiguation": false,
@@ -1030,6 +1081,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Thin-film interference"
+  },
+  "VSM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "VSM"
   },
   "Volumetric light": {
    "disambiguation": false,

@@ -15,6 +15,11 @@
  "strict timestamp ordering": "strict timestamp ordering concurrency control",
  "TLRW": "TLRW read write locks software transactional memory",
  "Index locking": "index locking database concurrency control",
+ "Altruistic locking": "altruistic locking database transactions",
+ "HyPer MVCC": "HyPer MVCC main-memory database concurrency control",
+ "No-wait": "no-wait locking concurrency control",
+ "Precision locking": "precision locking concurrency control database",
+ "Serialization graph testing": "serialization graph testing concurrency control",
  "TicToc": "TicToc timestamp-based concurrency control database",
  "locks with ordered sharing": "locks with ordered sharing concurrency control",
  "ERMIA": "ERMIA snapshot isolation database concurrency control",
@@ -61,5 +66,10 @@
  "Thomas write rule": "Thomas write rule timestamp ordering concurrency",
  "Kung–Robinson optimistic concurrency control": "Kung Robinson optimistic concurrency control OCC transactions",
  "commitment ordering": "commitment ordering concurrency control serializability",
+ "Cautious waiting": "cautious waiting deadlock prevention concurrency control",
+ "LSA": "LSA Lazy Snapshot Algorithm transactional memory",
+ "MaaT": "MaaT concurrency control distributed transactions",
+ "Orthogonal key-value locking": "orthogonal key-value locking OKVL index concurrency",
+ "Wait-depth limited": "wait-depth limited concurrency control deadlock",
  "Lehman-Yao B-link protocol": "Lehman Yao B-link tree concurrency protocol"
 }

@@ -109,6 +109,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Google's Application Layer Transport Security protocol"
+  },
+  {
+   "first_why": "Google's ALTS is a transport security system; borderline protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Google's Application Layer Transport Security protocol"
   }
  ],
  "ANT": [
@@ -188,6 +198,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "BSC (Binary Synchronous Communications)": [
@@ -196,6 +213,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -206,6 +230,13 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Bell 202 is a documented historic modem signalling standard."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Modem standard (modulation), not a network protocol."
   }
  ],
  "BroadR-Reach": [
@@ -266,6 +297,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "COPS (Common Open Policy Service)": [
@@ -274,6 +312,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -326,6 +371,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "RFC 6962 protocol for public certificate logs"
+  },
+  {
+   "first_why": "RFC 6962 logging framework; system more than a protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "RFC 6962 protocol for public certificate logs"
   }
  ],
  "Circuit Switched Data": [
@@ -347,6 +402,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Listed in Wikipedia Network protocols category; Cisco vendor protocol extensions."
+  },
+  {
+   "first_why": "Wi-Fi vendor extensions program; listed in protocol categories but is a certification program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Vendor certification program for Wi-Fi extensions, not a single protocol."
   }
  ],
  "Communication Linking Protocol": [
@@ -387,6 +452,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "DKIM is a named email authentication protocol specified in RFC 6376."
+  },
+  {
+   "first_why": "Email authentication method specified in RFC 6376; borderline as a protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Email signing protocol specified in RFC 6376."
   }
  ],
  "DLNA": [
@@ -410,6 +485,16 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
+   "why": "Display Support Protocol, IANA port 33; also X.500 Directory System Protocol."
+  },
+  {
+   "first_why": "IANA service name with multiple possible meanings (Directory System Protocol?).",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
    "why": "Display Support Protocol, IANA port 33; also X.500 Directory System Protocol."
   }
  ],
@@ -444,6 +529,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Named wireless link standard family, IEEE 802.11p based"
+  },
+  {
+   "first_why": "DSRC is a wireless communication standard family, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Named wireless link standard family, IEEE 802.11p based"
   }
  ],
  "E-carrier": [
@@ -455,6 +550,16 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
+   "why": "ITU digital carrier framing and multiplexing standard (E1); a telecom protocol."
+  },
+  {
+   "first_why": "Digital carrier system standard, a physical-layer signalling hierarchy.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
    "why": "ITU digital carrier framing and multiplexing standard (E1); a telecom protocol."
   }
  ],
@@ -513,6 +618,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -634,6 +746,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "3GPP packet data standard; Wikipedia link protocols category"
+  },
+  {
+   "first_why": "Mobile data service; GTP is the protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "3GPP packet data standard; Wikipedia link protocols category"
   }
  ],
  "GSM": [
@@ -646,6 +768,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "ETSI cellular protocol suite; players commonly name it"
+  },
+  {
+   "first_why": "Cellular standard; broader than a protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "ETSI cellular protocol suite; players commonly name it"
   }
  ],
  "H.235": [
@@ -655,6 +787,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "ITU-T H.323 security protocol framework; named standard."
+  },
+  {
+   "first_why": "ITU-T security recommendation for H.323 systems; a standard rather than a named protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "ITU-T H.323 security protocol, known by its recommendation name."
   }
  ],
  "H.239": [
@@ -664,6 +806,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "ITU-T H.239 role management and content sharing protocol."
+  },
+  {
+   "first_why": "ITU-T recommendation for dual video streams in H.300 series; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "ITU-T dual-stream videoconferencing protocol, widely named H.239."
   }
  ],
  "H.241": [
@@ -673,6 +825,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "ITU-T H.241 extended video procedures and control signals."
+  },
+  {
+   "first_why": "ITU-T recommendation on flow control in H.320/H.323 video; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "ITU-T video signalling procedures for H.300-series systems."
   }
  ],
  "H.320": [
@@ -712,6 +874,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "ITU-T H.450 supplementary services series for H.323."
+  },
+  {
+   "first_why": "H.450 supplementary services series for H.323; a standard family, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "ITU-T H.323 supplementary services signalling protocol."
   }
  ],
  "H.460": [
@@ -721,6 +893,28 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "ITU-T H.460 H.323 extensions series."
+  },
+  {
+   "first_why": "H.460 extensions series for H.323; a standard family, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "ITU-T H.323 extension protocols, e.g. H.460.18 NAT traversal."
+  }
+ ],
+ "HELLO": [
+  {
+   "first_why": "HELLO was a historic routing protocol (RFC 891), but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Historic DCN HELLO routing protocol, RFC 891."
   }
  ],
  "HSTS": [
@@ -766,6 +960,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "INETPHONE": [
@@ -799,6 +1000,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "IPv4 Residual Deployment (4rd)": [
@@ -807,6 +1015,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -830,6 +1045,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "IPv6 Stateless Address Autoconfiguration": [
@@ -848,6 +1070,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "Internet Protocol Suite": [
@@ -860,6 +1089,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "alias",
    "when": "2026-12-18 03:04 UTC",
+   "why": "Another name for the TCP/IP suite."
+  },
+  {
+   "first_why": "A protocol suite rather than a single protocol; alias of TCP/IP possible.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "TCP/IP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:42 UTC",
    "why": "Another name for the TCP/IP suite."
   }
  ],
@@ -891,6 +1131,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "alias",
    "when": "2026-12-18 03:04 UTC",
+   "why": "Later release of LTE"
+  },
+  {
+   "first_why": "3GPP cellular standard; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LTE",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:42 UTC",
    "why": "Later release of LTE"
   }
  ],
@@ -979,6 +1230,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "MPM": [
@@ -990,6 +1248,16 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
+   "why": "Historic Message Processing Module protocol, IANA port 45."
+  },
+  {
+   "first_why": "IANA service name; Multi-Protocol Manager? unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
    "why": "Historic Message Processing Module protocol, IANA port 45."
   }
  ],
@@ -1003,6 +1271,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "alias",
    "when": "2026-12-18 03:04 UTC",
+   "why": "Send-side port assignment of the same MPM protocol."
+  },
+  {
+   "first_why": "IANA service name; obscure, unclear protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MPM",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:42 UTC",
    "why": "Send-side port assignment of the same MPM protocol."
   }
  ],
@@ -1024,6 +1303,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -1067,6 +1353,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "STANAG 4406/ACP 123 military messaging standard"
+  },
+  {
+   "first_why": "Military X.400-based messaging system; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "STANAG 4406/ACP 123 military messaging standard"
   }
  ],
  "MulteFire": [
@@ -1079,6 +1375,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Wireless networking standard, LTE in unlicensed bands"
+  },
+  {
+   "first_why": "LTE-based radio technology; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Wireless networking standard, LTE in unlicensed bands"
   }
  ],
  "Multicast DNS (mDNS)": [
@@ -1087,6 +1393,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -1105,6 +1418,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -1136,6 +1456,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "NSP is DECnet's Network Services Protocol, a real transport protocol."
+  },
+  {
+   "first_why": "Ambiguous acronym; SS7 Network Service Part is a layer, not clearly a protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "NSP is DECnet's Network Services Protocol, a real transport protocol."
   }
  ],
  "NSW-FE": [
@@ -1157,6 +1487,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "New IP is a named proposed network protocol."
+  },
+  {
+   "first_why": "Proposed Huawei network architecture/protocol; never a standardised protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Proposed Huawei architecture, never specified as a protocol standard."
   }
  ],
  "Non-access stratum": [
@@ -1166,6 +1506,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "NAS is a 3GPP signalling protocol layer in the Wikipedia Network protocols category."
+  },
+  {
+   "first_why": "3GPP protocol layer (NAS) between UE and core network; a layer name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "3GPP NAS signalling protocol between UE and core (TS 24.301)."
   }
  ],
  "OAuth 1.0": [
@@ -1187,6 +1537,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -1214,6 +1571,17 @@
    "verdict": "alias",
    "when": "2026-12-18 03:04 UTC",
    "why": "Version of ONC RPC"
+  },
+  {
+   "first_why": "ONC RPC is a protocol; version variant, may alias ONC RPC.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ONC RPC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Version of ONC RPC"
   }
  ],
  "OPC": [
@@ -1234,6 +1602,16 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
+   "why": "Optical Transport Network, ITU-T G.709 transport protocol; OTN is its usual name."
+  },
+  {
+   "first_why": "Optical Transport Network is an ITU-T standard, but bare OTN is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
    "why": "Optical Transport Network, ITU-T G.709 transport protocol; OTN is its usual name."
   }
  ],
@@ -1258,6 +1636,16 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
+   "why": "IETF one-time password challenge-response authentication protocol, successor to S/KEY"
+  },
+  {
+   "first_why": "OTP is an authentication system spec; borderline protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
    "why": "IETF one-time password challenge-response authentication protocol, successor to S/KEY"
   }
  ],
@@ -1340,6 +1728,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Historic email security protocol defined by RFCs 1421-1424"
+  },
+  {
+   "first_why": "PEM is a message-format/security spec; borderline protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Historic email security protocol defined by RFCs 1421-1424"
   }
  ],
  "Q.710": [
@@ -1352,6 +1750,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "alias",
    "when": "2026-12-18 03:04 UTC",
+   "why": "Recommendation number naming the Simplified MTP."
+  },
+  {
+   "first_why": "Standard number for Simplified MTP; number-only name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Simplified Message Transfer Part (Q.710)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:42 UTC",
    "why": "Recommendation number naming the Simplified MTP."
   }
  ],
@@ -1382,6 +1791,13 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
    "why": ""
   }
  ],
@@ -1446,6 +1862,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "RFC 2769 protocol for replicating routing policy databases"
+  },
+  {
+   "first_why": "RPSL replication; RFC 2769 describes a protocol, name uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "RFC 2769 protocol for replicating routing policy databases"
   }
  ],
  "SDVoE": [
@@ -1467,6 +1893,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "SLAAC": [
@@ -1478,6 +1911,16 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
+   "why": "IPv6 Stateless Address Autoconfiguration, an RFC-specified protocol"
+  },
+  {
+   "first_why": "SLAAC is a mechanism, borderline protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
    "why": "IPv6 Stateless Address Autoconfiguration, an RFC-specified protocol"
   }
  ],
@@ -1527,6 +1970,14 @@
    "verdict": "alias",
    "when": "2026-12-18 03:04 UTC",
    "why": "RFC 1819 is ST2+, the Internet Stream Protocol; STREAM bare name ambiguous."
+  },
+  {
+   "of": "ST2",
+   "outcome": "left: alias of 'ST2', which is no tiered answer",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "RFC 1819 is ST2+, Internet Stream Protocol version 2; STREAM is not a distinct name."
   }
  ],
  "SWORD": [
@@ -1612,6 +2063,15 @@
    "why": "TDLS is a Wi-Fi tunnelled direct link setup protocol (IEEE 802.11z)."
   }
  ],
+ "TP4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "ISO/OSI Transport Protocol Class 4, a real documented transport protocol."
+  }
+ ],
  "TUBA": [
   {
    "first_why": "TUBA is an IPv6 proposal; RFC 1347 describes it, protocol status unclear.",
@@ -1676,6 +2136,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Historic proprietary NCR wireless LAN technology with its own MAC, 802.11 precursor"
+  },
+  {
+   "first_why": "WaveLAN is a vendor wireless LAN product family; protocol status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Historic proprietary NCR wireless LAN technology with its own MAC, 802.11 precursor"
   }
  ],
  "Weave": [
@@ -1714,6 +2184,16 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (86 more, 22 more flagged); flagged (stayed in the Inbox): OTN (No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.); Privacy-Enhanced Mail (PEM) (RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.); Certificate Transparency (A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.); ALTS (Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.); One-Time Password System (OTP) (RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.); Cisco Compatible EXtensions (Listed in the Wikipedia network protocols and routing protocols categories, but CCX is a vendor certification program for Wi-Fi client features, not a protocol itself.); DSP (Only an IANA port-name entry and a Wireshark file name; the disambiguation page is mostly Digital Signal Processor. Not a clearly named protocol; too generic and ambiguous.); E-carrier (E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.); MPM (IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.); NSP (Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.); Routing Policy System Replication (RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.); SLAAC (Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.); Bell 202 (Bell 202 is a modem modulation standard (FSK physical-layer signalling), not a communication protocol between networked endpoints.); DKIM (An email authentication method (signing scheme), not a communication protocol between endpoints; the evidence calls it a method.); Dedicated short-range communications (A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.); H.235 (An ITU-T recommendation for security in H.323 systems; it is a standards document number, not a protocol name, and is listed only as a Recommendation.); GSM (A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.); H.241 (ITU-T recommendation number for extended video procedures and control signals; a standards document number, not a protocol name.); H.450 (A series of ITU-T supplementary service recommendations for H.323; it is a standards series number, not a protocol name.); H.460 (A series of ITU-T recommendations for H.323 extensions; it is a standards series number, not a protocol name.); GPRS (A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.); H.239 (ITU-T recommendation number for role management and additional media channels in H.300 systems; a standards document number, not a protocol name.); MulteFire (An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.); New IP (A proposed alternative internet architecture/protocol suite, never standardised; a proposal rather than an established named protocol. Borderline but excluded.); Military Message Handling System (MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.); Non-access stratum (A functional layer in 3GPP protocol stacks, not a named protocol itself; though listed under Category:Network protocols, it is a layer/concept.); WaveLAN (WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.); WebRTC (The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.)",
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
+   "why": "IETF RTCWEB protocol suite (RFC 8825 family), not only a W3C API"
+  },
+  {
+   "first_why": "WebRTC is primarily an API but also a protocol suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
    "why": "IETF RTCWEB protocol suite (RFC 8825 family), not only a W3C API"
   }
  ],

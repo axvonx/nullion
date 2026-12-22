@@ -11,6 +11,44 @@
    "why": "COPS geo-replicated key-value store consistency level; replicated-database levels are out of scope"
   }
  ],
+ "DRF-SC": [
+  {
+   "of": "DRF-0",
+   "outcome": "aliased to DRF-0",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "DRF-SC is the data-race-free guarantee of sequential consistency; same family as DRF-0."
+  }
+ ],
+ "DRFrlx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "DRFrlx is a named data-race-free model with relaxed atomics (Sinclair et al.)."
+  }
+ ],
+ "Data-race-free": [
+  {
+   "of": "DRF-0",
+   "outcome": "aliased to DRF-0",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Data-race-free is the general DRF model family; DRF-0 is the original."
+  }
+ ],
+ "Delayed consistency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Delayed consistency is a named model in the literature (Dubois et al.)."
+  }
+ ],
  "Delta consistency": [
   {
    "first_why": "Time-bounded replica consistency; not clearly a memory ordering model.",
@@ -21,6 +59,40 @@
    "verdict": "accept",
    "when": "2026-12-18 03:01 UTC",
    "why": "Named temporal consistency model from Beehive software DSM (Singla et al. 1997)"
+  },
+  {
+   "first_why": "Time-bounded replica consistency; not clearly a memory ordering model.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Named temporal consistency model from Beehive software DSM (Singla et al. 1997)"
+  }
+ ],
+ "Flat model": [
+  {
+   "first_why": "Flat model is the Flur et al. ARM operational model; real but ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Flat: named operational ARMv8 concurrency model (Pulte et al. 2018)."
+  }
+ ],
+ "Flowing model": [
+  {
+   "first_why": "Flowing model is the ARM operational model by Pulte et al.; name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not a known memory consistency model; looks invented from memory with no source.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Flowing: named operational ARM concurrency model (Flur et al. 2016)."
   }
  ],
  "Fork consistency": [
@@ -30,6 +102,64 @@
    "verdict": "reject",
    "when": "2026-12-18 03:01 UTC",
    "why": "Untrusted-server service consistency, not shared-memory ordering; out as service consistency level."
+  }
+ ],
+ "Properly labeled models": [
+  {
+   "first_why": "Properly labeled is a Gharachorloo class of models, real but a category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Gharachorloo's PL/PLpc programmer-centric memory models, analogous to DRF."
+  }
+ ],
+ "Quiescent consistency": [
+  {
+   "first_why": "Quiescent consistency is a concurrent object correctness condition, not clearly memory model.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Concurrent-object correctness condition, not a memory ordering model."
+  }
+ ],
+ "RISC-V Ztso": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Ztso is the RISC-V total store ordering extension, a named hardware model."
+  }
+ ],
+ "Regular register": [
+  {
+   "first_why": "Regular register is Lamport's register semantics, not clearly a memory model.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Lamport register semantics level, not a memory consistency model."
+  }
+ ],
+ "Rust memory model": [
+  {
+   "first_why": "Rust largely adopts C++11 model; no separate formal model, arguably alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "C++11 memory model",
+   "outcome": "aliased to C++11 memory model",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Rust officially adopts the C++20 atomics memory model."
   }
  ],
  "Safe semantics": [
@@ -42,6 +172,18 @@
    "verdict": "reject",
    "when": "2026-12-18 03:01 UTC",
    "why": "Lamport single-register semantics, not ordering across locations; like coherence"
+  }
+ ],
+ "Speculative sequential consistency": [
+  {
+   "first_why": "Speculative SC is a research technique, not clearly a named model.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Hardware implementation technique for enforcing SC, not a model."
   }
  ],
  "Strong consistency": [
@@ -60,6 +202,27 @@
    "verdict": "reject",
    "when": "2026-12-18 03:01 UTC",
    "why": "Replica consistency for multiplayer games, not a shared-memory ordering model."
+  }
+ ],
+ "x86-CC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "x86-CC is not an established model name; x86-TSO is the real one."
+  }
+ ],
+ "z/Architecture storage model": [
+  {
+   "first_why": "z/Architecture has a storage ordering model, but name is descriptive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "ISA-defined storage ordering model of IBM z/Architecture."
   }
  ]
 }

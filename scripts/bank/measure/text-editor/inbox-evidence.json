@@ -62,6 +62,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Edwood": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Enter TeX": [
   {
    "source": "https://en.wikipedia.org/wiki/Enter_TeX",
@@ -101,6 +109,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Lem": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Leo": [
   {
    "source": "batch-00.txt line 458",
@@ -130,6 +146,14 @@
    "text": "HTML editor owned by Adobe Systems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Notepad2": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PimNote": [

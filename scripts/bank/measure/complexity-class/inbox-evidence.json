@@ -109,6 +109,14 @@
    "when": "2026-12-06"
   }
  ],
+ "BQP^A": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "C=AC0": [
   {
    "source": "https://complexityzoo.net/Complexity_Zoo",
@@ -698,6 +706,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NP^A": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "NQP": [
   {
    "source": "model memory",
@@ -821,11 +837,27 @@
    "when": "2026-12-07"
   }
  ],
+ "PSPACE^PSPACE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "PZK": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "P^A": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "P^NP": [

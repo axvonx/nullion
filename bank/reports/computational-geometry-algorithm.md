@@ -211,3 +211,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/computational-geometry-algorithm.md: 16.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:16 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): Warnock algorithm, Kinetic Shape Partition, Chaikin's algorithm, Chazelle–Edelsbrunner algorithm, Clarkson–Shor algorithm, Lang simplification, Lee–Preparata chain method, Maillot clipping, O'Rourke's minimum bounding box, Opheim simplification, Quadric error metrics, Ritter's bounding sphere, Sarnak–Tarjan persistent point location, Seidel's triangulation algorithm.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/computational-geometry-algorithm.md: 2.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

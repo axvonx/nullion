@@ -216,3 +216,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/elf-section.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:24 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (44): .ARM.exidx, .ARM.extab, .altinstr_replacement, .altinstructions, .data.rel.ro, .debug_line_str, .debug_loc, .debug_loclists, .debug_macro, .debug_pubnames, .debug_rnglists, .debug_str_offsets, .debug_types, .exit.text, .gdb_index, .gnu.attributes, .gnu.conflict, .gnu.liblist, .gnu.warning, .group, .head.text, .igot.plt, .iplt, .jcr, .llvm_addrsig, .note.package, .orc_unwind, .plt.sec, .rel.text, .rela.data, .rela.eh_frame, .riscv.attributes, .smp_locks, .stabstr, .stack, .static_call_sites, .tdata1, .text.startup, .text.unlikely, __bug_table, __kcrctab, __ksymtab_gpl, __mcount_loc, __versions.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/elf-section.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -16,7 +16,7 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Anita Borg | Anita Borg Naffz (auto)
 - Jeannette Wing (auto)
 - Katie Bouman | Bouman (auto)
-- Limor Fried (auto)
+- Limor Fried | Ladyada (auto)
 
 ## Memory leak
 - Lisa Su (auto)
@@ -39,6 +39,7 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Roberta Williams (auto)
 - Susan Kare (auto)
 - Nicole-Reine Lepaute | Nicole-Reine Etable de la Brière Lepaute (auto)
+- Mitchell Baker (auto)
 
 ## Race condition
 - Sophie Wilson (auto)
@@ -141,6 +142,11 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Diane Greene (auto)
 - Maddy Thorson (auto)
 - Megan Smith (auto)
+- Jennifer Widom (auto)
+- Margo Seltzer (auto)
+- Parisa Tabriz (auto)
+- Sheila Greibach (auto)
+- Tal Rabin (auto)
 
 ## Heisenbug
 - Jane Cleland-Huang (auto)
@@ -260,7 +266,7 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Sofia Ananiadou (auto)
 - Carol E. Reiley (auto)
 - Chris Kubecka (auto)
-- Justine Tunney (auto)
+- Justine Tunney | jart (auto)
 - Kavita Bala (auto)
 - Marian Croak (auto)
 - Natalie Enright Jerger | Natalie Jerger (auto)
@@ -284,6 +290,8 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Elizabeth F. Churchill | Elizabeth Churchill | Elizabeth Frances Churchill (auto)
 - Ewin Tang (auto)
 - Meghan Chayka (auto)
+- Adele Mildred Koss (auto)
+- Mary Coombs (auto)
 
 ## Bit Flip
 - Kathleen Booth | Kathleen Britten

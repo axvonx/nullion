@@ -1,4 +1,12 @@
 {
+ "Adaptive MALA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Adaptive Metropolis-within-Gibbs": [
   {
    "source": "https://mambajl.readthedocs.io/en/release-0.12/samplers.html",
@@ -13,6 +21,14 @@
    "text": "Adaptive Mixture Metropolis",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Adaptive rejection Metropolis sampling": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Barker proposal MCMC": [
@@ -55,12 +71,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Carlin-Chib method": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CategoricalGibbsMetropolis": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
    "text": "CategoricalGibbsMetropolis",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ChEES-HMC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Contour stochastic gradient Langevin dynamics": [
@@ -79,6 +111,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DREAM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Differential Evolution Metropolis (DEMetropolis)": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
@@ -87,12 +127,60 @@
    "when": "2026-12-07"
   }
  ],
+ "Directed loop algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Event-chain Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Evolutionary Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Generalized Hamiltonian Monte Carlo": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "blackjax.mcmc.ghmc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gibbs sampling": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Glauber dynamics": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Griddy Gibbs": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Hamiltonian Monte Carlo": [
@@ -155,12 +243,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Invaded cluster algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "KBD algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/KBD_algorithm",
    "text": "Cluster update algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kawasaki dynamics": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Kernel adaptive Metropolis-Hastings": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Laplace Dynamic HMC": [
@@ -179,12 +291,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Latent slice sampling": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Leimkuhler–Matthews method": [
   {
    "source": "https://en.wikipedia.org/wiki/Leimkuhler%E2%80%93Matthews_method",
    "text": "Leimkuhler–Matthews method",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Loop algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "MCLMC": [
@@ -227,6 +355,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Metropolis-Hastings-Green": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Metropolis-adjusted Langevin algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Microcanonical Hamiltonian Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "NUTS (BlackJAX)": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
@@ -241,6 +393,14 @@
    "text": "pymc.sampling.jax.sample_numpyro_nuts",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Neal's Algorithm 8": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "No-U-Turn Sampler": [
@@ -263,6 +423,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Particle Gibbs with ancestor sampling": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Pivot algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Pivot_algorithm",
@@ -271,12 +439,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Polar slice sampler": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Polya-Gamma Gibbs sampler": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
    "text": "pymc.PolyaGamma",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Population MCMC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Preconditioned Hamiltonian Monte Carlo": [
@@ -313,6 +497,22 @@
    "text": "Monte Carlo sampling scheme",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Randomized HMC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Reflective slice sampling": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Replica cluster move": [
@@ -369,12 +569,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Shrinking rank slice sampling": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Slice Simplex": [
   {
    "source": "https://mambajl.readthedocs.io/en/release-0.12/samplers.html",
    "text": "Slice Simplex",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Split HMC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Split-merge sampler": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Stochastic Gradient MCMC": [
@@ -399,6 +623,22 @@
    "text": "Transition path sampling",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Underdamped Langevin Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Walk move": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "differential evolution MCMC": [

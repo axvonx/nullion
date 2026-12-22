@@ -303,3 +303,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/computing-benchmark.md: 1.
 - Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:16 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (35): ATTO Disk Benchmark, AndEBench, Basemark GPU, BurnInTest, ClickBench, Flent, GSM8K, HELM, IO500, Intel Memory Latency Checker, IntelBurnTest, Join Order Benchmark, LDBC Social Network Benchmark, LULESH, LinkBench, LiveCodeBench, MLMark, MQT Bench, MT-Bench, MobileMark, MotionMark, OCCT, SPECjvm2008, SPECworkstation, SPLASH-2, SYSmark, Star Schema Benchmark, SupermarQ, TPC-DI, TRex, ULPMark, WinoGrande, Wisconsin Benchmark, cpuburn, db_bench.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/computing-benchmark.md: 0.
+- Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

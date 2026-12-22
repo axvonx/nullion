@@ -1,4 +1,36 @@
 {
+ "Adaptive median filter": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Alpha-trimmed mean filter": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Area averaging": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Area opening": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "BM3D": [
   {
    "source": "https://en.wikipedia.org/wiki/Block-matching_and_3D_filtering",
@@ -15,12 +47,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Cartoon": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Census transform": [
   {
    "source": "https://en.wikipedia.org/wiki/Census_transform",
    "text": "Census transform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Charcoal": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Deriche edge detector": [
@@ -87,6 +135,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Gaussian high-pass filter": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "General mn-type image filter": [
   {
    "source": "https://en.wikipedia.org/wiki/General_mn-type_image_filter",
@@ -111,18 +167,18 @@
    "when": "2026-12-06"
   }
  ],
+ "Holistically-nested edge detection": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Homomorphic filtering": [
   {
    "source": "https://en.wikipedia.org/wiki/Homomorphic_filtering",
    "text": "Homomorphic filtering",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Huang's algorithm": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Huang%27s_algorithm",
-   "text": "Huang's algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -135,12 +191,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Ideal low-pass filter": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Interleaved gradient noise": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kaiser filter": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lanczos-2": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Laplacian": [
@@ -162,6 +242,14 @@
    "under": "kornia/kornia/kornia/filters (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lens blur": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Line integral convolution": [
@@ -220,6 +308,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Notch filter": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Optimum \"L\" filter": [
   {
    "source": "https://en.wikipedia.org/wiki/Optimum_%22L%22_filter",
@@ -276,26 +372,18 @@
    "when": "2026-12-07"
   }
  ],
- "Ridge detector": [
+ "Radial blur": [
   {
-   "source": "https://en.wikipedia.org/wiki/Edge_detection",
-   "text": "ridge detector",
-   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Ridge filter": [
   {
    "source": "https://en.wikipedia.org/wiki/Kernel_(image_processing)",
    "text": "Ridge",
-   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Ridge operator": [
-  {
-   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
-   "text": "Ridge operators",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -314,6 +402,14 @@
    "text": "Robinson",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rolling guidance filter": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SUSAN": [
@@ -346,6 +442,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Shen-Castan": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Sobel (horizontal)": [
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
@@ -368,6 +472,30 @@
    "text": "Image processing filter that can be rotated to any orientation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tilt-shift": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Total variation denoising": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Weighted median filter": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Wiener deconvolution": [
@@ -406,6 +534,22 @@
    "text": "erode",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "feConvolveMatrix": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "feMorphology": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "geometric mean filter": [

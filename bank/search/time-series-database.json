@@ -20,6 +20,9 @@
  "GridDB": "GridDB time series database Toshiba",
  "DolphinDB": "DolphinDB time series database",
  "Thanos": "Thanos Prometheus long-term storage",
+ "Amazon Managed Service for Prometheus": "AWS Amazon Managed Service for Prometheus",
+ "Azure Time Series Insights": "Microsoft Azure Time Series Insights",
+ "Google Cloud Managed Service for Prometheus": "Google Cloud Managed Service for Prometheus",
  "Riak TS": "Riak TS time series database Basho",
  "Warp 10": "Warp 10 time series database Geo-Time",
  "Heroic": "Heroic Netflix time series metrics",
@@ -78,5 +81,6 @@
  "TempoIQ": "TempoIQ time series database",
  "Lindorm": "Alibaba Lindorm time series database",
  "μts": "μts time series database",
+ "Promscale": "Promscale Prometheus TimescaleDB",
  "FAME": "FAME time series database"
 }

@@ -192,3 +192,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cache-replacement-policy.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:12 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 5/6; flagged (stayed in the Inbox): Aging (Generic technique (used in LFU with aging, NFU aging), not a named replacement policy; no source.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): EVA, LNC-R-W3, Leeway, Round-robin, WSClock.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cache-replacement-policy.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

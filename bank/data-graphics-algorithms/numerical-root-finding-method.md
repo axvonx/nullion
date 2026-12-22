@@ -18,6 +18,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 ## Race condition
 - Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin | Van Wijngaarden–Dekker–Brent method (auto)
 - Householder's methods (auto)
+- Chun's method (auto)
 
 ## Heisenbug
 - Householder's method (auto)
@@ -28,13 +29,13 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - ITP method | Interpolate, Truncate and Project method (auto)
 - Wilf's global bisection algorithm (auto)
 - Schröder's method | Schroeder's method (auto)
-- rtsafe (auto)
+- rtsafe | Hybrid Newton–bisection method (auto)
 - Kung–Traub method (auto)
 - Jarratt's method (auto)
 - Alefeld–Potra–Shi method (auto)
 - Super-Halley method (auto)
 - Chebyshev–Halley methods (auto)
-- Wegstein's method (auto)
+- Wegstein's method | Wegstein iteration (auto)
 - King's method (auto)
 - Potra–Pták method (auto)
 - Lehmer's method (auto)
@@ -46,7 +47,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - false position method | Regula falsi | falsepos | false position | method of false position | method of false assumption | single false position method | method of single false position | method of single false assumption | Rule of false position (auto)
 - Ridders' method | Ridders' algorithm (auto)
 - Muller's method | Muller method | Muller's iteration | Mueller's method (auto)
-- Steffensen's method | Steffenson | Steffensen method | Steffensen's iteration (auto)
+- Steffensen's method | Steffenson | Steffensen method | Steffensen's iteration | Steffensen's method for systems | Traub's method | Traub–Steffensen method (auto)
 - Illinois algorithm | Illinois method | modified regula falsi (auto)
 - Halley's method | Halley method | Halley's iteration (auto)
 - Aberth method | Ehrlich–Aberth method | Aberth–Ehrlich method (auto)
@@ -75,6 +76,10 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Bailey's method (auto)
 - MPSolve (auto)
 - Lindsey–Fox algorithm (auto)
+- Cordero–Torregrosa method (auto)
+- Grant–Hitchins method (auto)
+- Maheshwari's method (auto)
+- Newton–Fourier method (auto)
 
 ## Bit Flip
 - splitting circle method
@@ -87,3 +92,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Noor iteration (suggested: heisenbug)
 - Agarwal S-iteration (suggested: heisenbug)
 - Brent's method (brenth) | brenth (suggested: race)
+- Broyden's bad method (suggested: race)
+- Homotopy continuation (suggested: leak)
+- Lin's method (suggested: heisenbug)
+- Schubert's method (suggested: heisenbug)

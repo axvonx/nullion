@@ -360,3 +360,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/join-algorithm.md: 1.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:36 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Flow-Join, SplitJoin, Stack-Tree join, Cyclo-Join, Early hash join, Handshake join, Hash teams, Overlap interval partition join, Rank join.
+- Folded into an existing answer as an alias (1): Simple nested-loop join -> nested-loop join.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/join-algorithm.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

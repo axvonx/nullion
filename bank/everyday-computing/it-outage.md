@@ -19,7 +19,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - AT&T long-distance crash | AT&T crash | 1990 AT&T crash | AT&T 1990 outage | 1990 AT&T long-distance crash | AT&T outage 1990 (auto)
 - Google Cloud outage (2019) | Google Cloud outage | GCP outage | Google Cloud | GCP | Google Cloud outage 2019 (auto)
 - 2012 Azure leap day outage | Azure leap day outage | Azure (2012) | Azure Leap Day outage 2012 | Azure outage | Azure | Microsoft Azure outage (auto)
-- GitLab database deletion | 2017 GitLab database deletion (auto)
+- GitLab database deletion | 2017 GitLab database deletion | GitLab database deletion 2017 (auto)
 - 2021 Slack outage | Slack outage (auto)
 - 2022 Rogers outage | Rogers outage | 2022 Rogers Communications outage | July 2022 Rogers Communications Outage (auto)
 - Gmail outage 2020 (auto)
@@ -52,14 +52,36 @@ id: it-outage · domain: everyday-computing · status: approved
 - Cloudflare outage 2025 (auto)
 - Google Cloud outage 2025 | Google Cloud Service Control outage (auto)
 - Shopify Cyber Monday outage 2021 | Shopify 2021 (auto)
+- Microsoft 365 outage 2023 (auto)
+
+## Memory leak
+- AT&T long-distance crash 1990 | AT&T crash 1990 (auto)
+- Australian Census 2016 (auto)
+- CenturyLink Level 3 outage 2020 (auto)
+- FAA NOTAM outage 2023 (auto)
+- Facebook outage 2010 (auto)
+- Facebook outage 2019 | Facebook outage March 2019 (auto)
+- Google outage 2020 (auto)
+- NATS flight plan failure 2023 (auto)
+- Verizon BGP leak 2019 (auto)
+- Verizon outage 2024 | Verizon Wireless outage 2024 (auto)
+- Visa outage 2018 (auto)
+- WhatsApp outage 2022 (auto)
+- YouTube outage 2018 (auto)
 
 ## Race condition
 - 2008 submarine cable disruption | 2008 Asian submarine cable disruption (auto)
-- Sidekick data loss (2009) | 2009 Sidekick data loss | T-Mobile Sidekick data loss | Sidekick outage (auto)
+- Sidekick data loss (2009) | 2009 Sidekick data loss | T-Mobile Sidekick data loss | Sidekick outage | Danger Sidekick data loss 2009 (auto)
 - Kyivstar cyberattack (2023) | 2023 Kyivstar cyberattack | Kyivstar outage (auto)
 - 2024 Internet outage in Africa | Internet outage in Africa (auto)
 - Viasat hack (2022) | Viasat hack | KA-SAT attack (auto)
 - February 2010 Australian cyberattacks | Operation Titstorm | Titstorm (auto)
+- Cloudflare outage 2013 | Cloudflare DDoS 2013 (auto)
+- Code Spaces 2014 | Code Spaces DDoS 2014 (auto)
+- Disney+ launch (auto)
+- Google BGP leak 2018 | Google route leak 2018 (auto)
+- Rackspace Exchange outage 2022 (auto)
+- Salesforce outage 2019 (auto)
 
 ## Heisenbug
 - 2021 Roblox outage | Roblox outage (auto)
@@ -94,6 +116,10 @@ id: it-outage · domain: everyday-computing · status: approved
 - Kadokawa and Niconico cyberattack (2024) | 2024 cyberattack on Kadokawa and Niconico (auto)
 - AS 7007 incident (auto)
 - Collins Aerospace cyberattack (2025) | Collins Aerospace cyberattack (auto)
+- Amazon Prime Day 2018 (auto)
+- DBS outage 2023 (auto)
+- Reddit Pi Day outage 2023 (auto)
+- Symantec Norton update bricks Chinese Windows XP 2007 (auto)
 
 ## Bit Flip
 - ARPANET routing collapse | ARPANET collapse | ARPANET collapse 1980 | 1980 ARPANET collapse
@@ -109,3 +135,5 @@ id: it-outage · domain: everyday-computing · status: approved
 - Atlanta ransomware attack (2018) | Atlanta government ransomware attack (suggested: heisenbug)
 - Colonial Pipeline ransomware attack (2021) | Colonial Pipeline ransomware attack (suggested: race)
 - Jaguar Land Rover cyberattack (2025) | Jaguar Land Rover cyberattack (suggested: race)
+- Target Cyber Monday 2015 (suggested: heisenbug)
+- Xbox Live and PSN Christmas DDoS 2014 (suggested: race)

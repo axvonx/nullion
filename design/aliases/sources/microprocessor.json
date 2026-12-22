@@ -1400,6 +1400,18 @@
     "Fujitsu RISC-VLIW"
    ]
   },
+  "Fairchild 9440": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Fairchild 9440 MICROFLAME</b>, also known as the <b>F9440</b> and <b>μFLAME</b>, was a 16-bit microprocessor introduced by Fairchild Semiconductor in 1977. The 9440 implemented the Data General Nova 2's instruction set in a single-chip 40-pin DIP. The name \"MICROFLAME\" was part of a wider branding exercise called \"FIRE\", which was a development software system.",
+   "missing": false,
+   "qid": "Q16519569",
+   "redirects": {
+    "Fairchild Semiconductor F9450": []
+   },
+   "title": "Fairchild 9440",
+   "wikidata": []
+  },
   "Fairchild F8": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2147,6 +2159,23 @@
     "80486 model",
     "80486 CPU"
    ]
+  },
+  "IBM A2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>IBM A2</b> is an open source massively multicore capable and multithreaded 64-bit Power ISA processor core designed by IBM using the Power ISA v.2.06 specification. Versions of processors based on the A2 core range from a 2.3 GHz version with 16 cores consuming 65 W to a less powerful, four core version, consuming 20 W at 1.4 GHz.",
+   "missing": false,
+   "qid": "Q7236212",
+   "redirects": {
+    "Edge of Network": [],
+    "Power Edge of Network": [],
+    "PowerEN": [],
+    "PowerPC A2": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "IBM A2",
+   "wikidata": []
   },
   "IBM ROMP": {
    "disambiguation": false,
@@ -8508,6 +8537,20 @@
     "RSC"
    ]
   },
+  "RapidCAD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RapidCAD</b> is a specially packaged Intel 486DX and a dummy floating-point unit (FPU) designed as pin-compatible replacements for an Intel 80386 processor and 80387 FPU. Because the i486DX has a working on-chip FPU, a dummy FPU package (the \"RapidCAD-2\") is supplied to go in the Intel 387 FPU socket. The dummy FPU is used to provide the FERR (<b>F</b>loating-point <b>ERR</b>or) signal, necessary for compatibility purposes.",
+   "missing": false,
+   "qid": "Q1184649",
+   "redirects": {
+    "Intel RapidCAD": [],
+    "Intel RapidCad": [],
+    "Intel rapidcad": []
+   },
+   "title": "RapidCAD",
+   "wikidata": []
+  },
   "Raptor Lake": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9210,6 +9253,16 @@
    "qid": "Q3435070",
    "redirects": {},
    "title": "TurboSPARC",
+   "wikidata": []
+  },
+  "U80701": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>U80701</b> is a 32-bit microprocessor developed from 1986-1990 in the German Democratic Republic. It was manufactured by VEB Mikroelektronik \"Karl Marx\" Erfurt (MME) in NMOS technology and is encased in a ceramic quad flat package (CQFP-68 package).",
+   "missing": false,
+   "qid": "Q950234",
+   "redirects": {},
+   "title": "U80701",
    "wikidata": []
   },
   "U880": {
@@ -11152,6 +11205,20 @@
    "redirect": true,
    "to": "Intel i860"
   },
+  "80860XP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "80860XR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "80960": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11343,6 +11410,13 @@
    "redirect": true,
    "to": "Athlon 64"
   },
+  "AMD Jaguar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jaguar (microarchitecture)"
+  },
   "AMD K6-II": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11363,6 +11437,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "AMD Opteron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Opteron"
   },
   "AMD Phenom FX": {
    "disambiguation": false,
@@ -11416,6 +11499,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Zen 2"
+  },
+  "AMD Vishera": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bulldozer (microarchitecture)"
   },
   "AMD Zen 2": {
    "disambiguation": false,
@@ -11514,6 +11604,13 @@
    "redirect": true,
    "to": "AT&T Hobbit"
   },
+  "Acorn ARM3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Advance Load Address Table": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11569,6 +11666,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Alpha 21164"
+  },
+  "Altra": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Altra"
   },
   "Am586": {
    "disambiguation": false,
@@ -11853,6 +11957,13 @@
    "redirect": false,
    "to": null
   },
+  "CE 2110": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CFL": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11871,6 +11982,13 @@
    "to": "CML"
   },
   "CMOS-PDP8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CW4003": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -11899,6 +12017,13 @@
    ],
    "redirect": true,
    "to": "Cascade Lake"
+  },
+  "Castle Peak": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Castle Peak"
   },
   "Cedar Trail": {
    "disambiguation": false,
@@ -12383,6 +12508,13 @@
    "redirect": false,
    "to": "Ezra"
   },
+  "F9440": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FX-51": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -12417,6 +12549,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Athlon 64"
+  },
+  "Fairchild 9440 MICROFLAME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fairchild Semiconductor F9450": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fairchild 9440"
   },
   "Flexible Recreational Educational Device": {
    "disambiguation": false,
@@ -12706,6 +12852,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Haswell (microarchitecture)"
+  },
+  "Hawk Point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hawk Point, Missouri"
   },
   "Hewlett-Packard Saturn": {
    "disambiguation": false,
@@ -13020,6 +13173,13 @@
    "to": null
   },
   "IBM POWER11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IBM POWER2": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -13403,12 +13563,26 @@
    "redirect": true,
    "to": "Stealey"
   },
+  "Intel Airmont": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intel Alder Lake": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Alder Lake"
+  },
+  "Intel Apollo Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Intel Arrow Lake": {
    "disambiguation": false,
@@ -13423,6 +13597,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Intel Atom"
+  },
+  "Intel Beckton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Bonnell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bonnell (microarchitecture)"
   },
   "Intel C8008": {
    "disambiguation": false,
@@ -13449,6 +13637,13 @@
    "redirect": true,
    "to": "Conroe (microprocessor)"
   },
+  "Intel Cooper Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intel Core gen 2": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -13472,6 +13667,13 @@
    "redirect": true,
    "to": "Tolapai"
   },
+  "Intel Golden Cove": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intel MCS-4": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -13494,6 +13696,13 @@
    "to": null
   },
   "Intel Moorefield": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Nocona": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -13567,12 +13776,26 @@
    "redirect": true,
    "to": "Pentium Pro"
   },
+  "Intel Poulson": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intel Prescott": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Pentium 4"
+  },
+  "Intel Presler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Intel Raptor Lake": {
    "disambiguation": false,
@@ -13631,6 +13854,20 @@
    "to": null
   },
   "Intel Tulsa": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Tunnel Creek": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Wildcat Lake": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -13936,6 +14173,101 @@
    "rcats": [],
    "redirect": false,
    "to": "Keifer"
+  },
+  "Kirin 820": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 9000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 9000S": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 9010": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 9020": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 9030": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 920": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 960": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "HiSilicon"
+  },
+  "Kirin 980": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 985": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 990": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "HiSilicon"
+  },
+  "Krackan Point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kunpeng 950": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "LA64": {
    "disambiguation": false,
@@ -14366,6 +14698,55 @@
    "to": "MOS Technology 6502"
   },
   "MPC602": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPC7410": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPC7440": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPC7445": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPC7447": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPC7451": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPC7455": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPC7457": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -14915,6 +15296,13 @@
    "redirect": true,
    "to": "Opteron"
   },
+  "Opteron A1100": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opteron"
+  },
   "Opturon": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -15027,9 +15415,121 @@
    "redirect": true,
    "to": "PowerPC 970"
   },
+  "PPC405": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC440": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC450": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC740": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC7410": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC7440": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC7445": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC7447": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC745": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC7451": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC7455": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC7457": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PPC750": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC750CL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC750FX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC750GX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC755": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -15040,6 +15540,20 @@
    "rcats": [],
    "redirect": true,
    "to": "PowerPC 970"
+  },
+  "PPC970FX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PPC970GX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "PR3000A": {
    "disambiguation": false,
@@ -15220,12 +15734,26 @@
    "redirect": true,
    "to": "Philips 68070"
   },
+  "Piledriver": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Piledriver"
+  },
   "Pinetrail": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Intel Atom"
+  },
+  "Pinnacle Ridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pinnacle Ridge"
   },
   "Pinnacle Ridge µarch": {
    "disambiguation": false,
@@ -15991,12 +16519,30 @@
    "redirect": true,
    "to": "AMD APU"
   },
+  "Storm Peak": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Marshall Mountains"
+  },
   "Strix Halo": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Zen 5"
+  },
+  "Summit Ridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Tabarin Peninsula"
   },
   "Summit Ridge µarch": {
    "disambiguation": false,
@@ -16068,12 +16614,40 @@
    "redirect": false,
    "to": null
   },
+  "System/390 G4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "System/390 G5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "System/390 G6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "TGL": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "TGL"
+  },
+  "TI TMS9980": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "TI vs. Everyone": {
    "disambiguation": false,
@@ -16258,6 +16832,13 @@
    "redirect": true,
    "to": "UltraSPARC II"
   },
+  "UltraSPARC T series": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "UltraSPARC T3": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -16398,12 +16979,29 @@
    "redirect": false,
    "to": null
   },
+  "Vermeer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from surnames",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Johannes Vermeer"
+  },
   "Via antaur": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "VIA C3"
+  },
+  "Vikram 1601": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Vortex86DX": {
    "disambiguation": false,
@@ -16460,6 +17058,13 @@
    "rcats": [],
    "redirect": true,
    "to": "WDC 65C816"
+  },
+  "W65C02": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "W65C02S": {
    "disambiguation": false,
@@ -16805,6 +17410,27 @@
    "redirect": true,
    "to": "SPARC T series"
   },
+  "uPD70033": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "uPD70208": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "uPD70236": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ΜPD70615": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -16840,6 +17466,13 @@
    ],
    "redirect": true,
    "to": "NEC V60"
+  },
+  "μFLAME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "КР1858ВМ1": {
    "disambiguation": false,

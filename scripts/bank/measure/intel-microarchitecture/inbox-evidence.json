@@ -264,6 +264,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Gallatin": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Gemini Lake": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
@@ -353,12 +361,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Knights Hill": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Lakefield": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
    "text": "Lakefield",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lakemont": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Lincroft": [
@@ -389,6 +413,14 @@
    "text": "Lynnfield",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mendocino": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Meteor Lake": [
@@ -513,6 +545,14 @@
    "text": "Smithfield",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tillamook": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Tukwila": [

@@ -4,8 +4,6 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 ## 2026-11-30
 
-- Linux on IBM Z (suggested: race) — Linux port/variant, counted under Linux.
-- MontaVista Mobilinux (suggested: heisenbug) — Embedded Linux distribution, a distro not a separate OS.
 - V (suggested: heisenbug) — Bare 'V' is a fragment of System V titles, not a typeable answer.
 - Exokernel (suggested: heisenbug) — Exokernel is a kernel architecture, not a specific OS.
 - Rump kernel (suggested: heisenbug) — Rump kernel is a kernel design/technique, not an OS.
@@ -13,22 +11,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-11-30
 
 - Pink (suggested: heisenbug) — Not an OS; Pink was an Apple project codename/Taligent, ambiguous namesake.
-- Xbox Series X/S system software (suggested: leak) — Release-specific system software description, not a typeable OS name; Xbox OS family is distinct.
 
 ## 2026-12-07
 
-- Serpent OS | SerpaeOS (suggested: heisenbug) — A Linux distribution, which is out of scope.
-- 2.11BSD (suggested: race) — A BSD release, not the family.
-- 2.9BSD (suggested: race) — A BSD release, not the family.
-- 3BSD (suggested: race) — A BSD release, not the family.
-- 4.1c BSD (suggested: race) — A BSD release, not the family.
-- 4.2BSD (suggested: npe) — A BSD release, not the family.
-- 4.3BSD Reno (suggested: leak) — A BSD release, not the family.
-- 4.3BSD Tahoe (suggested: leak) — A BSD release, not the family.
-- 4.3BSD-Alpha (suggested: race) — A BSD pre-release build, not the family.
-- 4BSD (suggested: leak) — A BSD release, not the family.
-- 1BSD | BSD-1 (suggested: race) — A BSD release, not the family.
-- 2BSD | BSD-2 (suggested: race) — A BSD release, not the family.
 - Embedded Linux (suggested: off-by-one) — A usage category of Linux, not a distinct OS.
 - Linux 0.96c (suggested: race) — A Linux version string, not an OS name.
 - Linux 2.6.33.2 (suggested: race) — A Linux version string, not an OS name.
@@ -40,10 +25,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 ## 2026-12-07
 
-- E2 Linux (suggested: race) — A Linux distribution, which is out of scope.
-- Enterprise Storage OS (suggested: race) — A Linux distribution, which is out of scope.
 - Glide OS (suggested: race) — A web desktop, not a complete OS.
-- MAX (suggested: heisenbug) — A Spanish Linux distribution, which is out of scope.
 - OSEK (suggested: heisenbug) — A specification standard, not an OS itself.
 - Virtual Object System (suggested: heisenbug) — Virtual Object System is a distributed object/virtual world platform, not an OS.
 
@@ -60,8 +42,24 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PDP-11 3+2 (suggested: heisenbug) — Unix release/port build label, not a standalone OS name
 - UNIX Program Generic Issue 3 (suggested: heisenbug) — Specific Unix release label, a variant of Unix
 - AIDA/Web (suggested: heisenbug) — AIDA/Web is a web application framework, not an OS
-- Convergent Linux Platform (suggested: race) — Embedded Linux distribution; distributions are out of scope
 - IBM LAN Server (suggested: race) — Network server product running on OS/2, not a complete OS
 - Smartmovie (suggested: heisenbug) — Video player application for Pocket PC
 - YouOS (suggested: heisenbug) — YouOS was a web-based pseudo-OS, runs in browser, not a real OS
-- Serbian GNU/Linux (suggested: heisenbug) — Linux distribution; distributions are out of scope
+
+## 2026-12-22
+
+- ESX (suggested: leak) — VMware ESX is a hypervisor, excluded by scope.
+- IronOS (suggested: race) — Application firmware for soldering irons, not an operating system
+- JOSS (suggested: race) — Known chiefly as a programming language; language environments are out of scope
+- JOSS II (suggested: heisenbug) — Version of the JOSS language environment, which is out of scope
+- MUMPS (suggested: race) — Programming language and database; language environments are out of scope
+- MacWorks (suggested: race) — Emulation software that runs Mac OS on the Lisa, not an OS
+- SABER (suggested: race) — Original name of the SABRE airline reservation application, not an OS
+- SABRE (suggested: race) — Airline reservation application system; its OS was later ACP/TPF
+- SAGE (suggested: race) — Air defense system of hardware and software, not a named OS
+- SM-EVM (suggested: heisenbug) — SM EVM is a Soviet computer line, not an OS name
+- Xen Hypervisor (suggested: race) — Hypervisor, excluded by scope.
+
+## 2026-12-22
+
+- PARS (suggested: heisenbug) — PARS is IBM's airline reservation application; its OS was ACP/TPF.

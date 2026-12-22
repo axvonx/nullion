@@ -32,6 +32,16 @@ id: elf-section · domain: os-systems · status: approved
 ## Memory leak
 - .debug (auto)
 - .preinit_array (auto)
+- .ARM.exidx (auto)
+- .ARM.extab (auto)
+- .data.rel.ro (auto)
+- .debug_loc (auto)
+- .debug_macro (auto)
+- .group (auto)
+- .plt.sec (auto)
+- .rel.text (auto)
+- .rela.data (auto)
+- .text.startup (auto)
 
 ## Race condition
 - .SUNW_ancillary | Ancillary Section (auto)
@@ -42,6 +52,27 @@ id: elf-section · domain: os-systems · status: approved
 - .SUNW_ldynsym (auto)
 - .SUNW_move (auto)
 - SUNW_ancillary_strtab (auto)
+- .altinstr_replacement (auto)
+- .altinstructions (auto)
+- .debug_line_str (auto)
+- .debug_loclists (auto)
+- .debug_pubnames (auto)
+- .debug_rnglists (auto)
+- .debug_str_offsets (auto)
+- .debug_types (auto)
+- .exit.text (auto)
+- .gdb_index (auto)
+- .gnu.attributes (auto)
+- .gnu.warning (auto)
+- .head.text (auto)
+- .igot.plt (auto)
+- .iplt (auto)
+- .llvm_addrsig (auto)
+- .orc_unwind (auto)
+- .rela.eh_frame (auto)
+- .riscv.attributes (auto)
+- .stabstr (auto)
+- .text.unlikely (auto)
 
 ## Heisenbug
 - .gnu.hash (auto)
@@ -121,7 +152,23 @@ id: elf-section · domain: os-systems · status: approved
 - SUNW_phname (auto)
 - SUNW_reloc (auto)
 - SUNW_version (auto)
+- .gnu.conflict (auto)
+- .gnu.liblist (auto)
+- .jcr (auto)
+- .note.package (auto)
+- .smp_locks (auto)
+- .stack (auto)
+- .static_call_sites (auto)
+- .tdata1 (auto)
+- __bug_table (auto)
+- __kcrctab (auto)
+- __ksymtab_gpl (auto)
+- __mcount_loc (auto)
+- __versions (auto)
 
 ## Bit Flip
 - .tm_clone_table
   note: GCC's crtstuff startup code adds deregister_tm_clones and register_tm_clones, which manage the .tm_clone_table for GCC's rarely used -fgnu-tm transactional-memory support, so these functions appear in the disassembly of almost every GCC-built Linux executable.
+
+## Inbox
+- .gnu.version_d (suggested: leak)

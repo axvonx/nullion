@@ -3,7 +3,7 @@ id: template-engine · domain: languages-tools · status: approved
 > Any named library that renders text or HTML by filling a template with data, in any programming language.
 
 ## Off-by-one
-- Mustache | mustache.js | Mustache templates | GRMustache.swift | JMustache | Mustache.go | Mustache.java | Mustache.php (auto)
+- Mustache | mustache.js | Mustache templates | GRMustache.swift | JMustache | Mustache.go | Mustache.java | Mustache.php | Kainjow Mustache (auto)
 
 ## Works on my machine
 
@@ -42,6 +42,8 @@ id: template-engine · domain: languages-tools · status: approved
 - Maud (auto)
 - Volt | Phalcon Volt (auto)
 - PHP Text Template (auto)
+- Antlers (auto)
+- Underscore.js templates | Underscore templates (auto)
 
 ## Race condition
 - MiniJinja (auto)
@@ -77,11 +79,17 @@ id: template-engine · domain: languages-tools · status: approved
 - Consolidate.js (auto)
 - Facelets (auto)
 - JsRender | JsRender/JsViews (auto)
+- Edge (auto)
+- HTML::Mason | Mason (auto)
+- Leaf (auto)
+- Mojo::Template (auto)
+- templ (auto)
+- Text::Xslate | Xslate (auto)
 
 ## Heisenbug
-- Open Power Template (auto)
+- Open Power Template | OPT (auto)
 - Template Attribute Language | TAL | Tag Attribute Language (auto)
-- doT (auto)
+- doT | dot.js (auto)
 - hmpl (auto)
 - Slim (auto)
 - Tenjin (auto)
@@ -128,7 +136,26 @@ id: template-engine · domain: languages-tools · status: approved
 - Markaby (auto)
 - Spyce (auto)
 - Barber (auto)
+- Beetl (auto)
+- Chunk Templates (auto)
+- ClearSilver (auto)
+- Djula (auto)
+- Ginger (auto)
+- Hamlet (auto)
+- Hastache (auto)
+- Jade4j (auto)
+- PHPTAL | PHP Template Attribute Language (auto)
+- Petal (auto)
+- Plim (auto)
+- Ramhorn (auto)
+- Rythm (auto)
+- Sailfish (auto)
+- Shpaml (auto)
 
 ## Bit Flip
 - WebMacro
   note: An early Java servlet template engine whose design inspired Apache Velocity, which Jakarta built as an Apache-licensed alternative to it.
+
+## Inbox
+- ECR (suggested: race)
+- Heist (suggested: heisenbug)

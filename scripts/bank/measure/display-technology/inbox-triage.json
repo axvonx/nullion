@@ -77,6 +77,15 @@
    "why": "Real class of LCDs (cholesteric, ZBD, ferroelectric); broader than Ch-LCD alone"
   }
  ],
+ "Burroughs Self-Scan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Burroughs Self-Scan is a real gas-discharge panel display technology."
+  }
+ ],
  "Calligraphic projection": [
   {
    "outcome": "accepted",
@@ -149,6 +158,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:22 UTC",
    "why": ""
   }
  ],
@@ -300,6 +316,15 @@
    "why": "LTPS TFT backplane panel technology, commonly named in display specs"
   }
  ],
+ "MVA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "MVA (multi-domain vertical alignment) is a real LCD panel technology, a VA variant."
+  }
+ ],
  "Mechanical television": [
   {
    "outcome": "accepted",
@@ -339,6 +364,43 @@
    "why": "Mechanical scanning disk used in mechanical television; a real historical display/scanning technology."
   }
  ],
+ "OCB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "OCB (optically compensated bend) is a real LCD mode."
+  }
+ ],
+ "PDLC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "PDLC (polymer dispersed liquid crystal) is a real switchable-glass/display technology."
+  }
+ ],
+ "PLED": [
+  {
+   "of": "OLED",
+   "outcome": "aliased to OLED",
+   "run": "precision check 9/9",
+   "verdict": "alias",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "PLED (polymer LED) is a polymer-based OLED variant."
+  }
+ ],
+ "PVA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "PVA (patterned vertical alignment) is a Samsung LCD panel technology."
+  }
+ ],
  "Parallax barrier": [
   {
    "first_why": "3D autostereoscopic display technique; arguably a display technology, scope silent on 3D",
@@ -349,6 +411,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Autostereoscopic display technology, e.g. Nintendo 3DS screen"
+  }
+ ],
+ "Passive-matrix LCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Passive-matrix LCD is a real, named LCD drive technology."
   }
  ],
  "PenTile": [
@@ -408,6 +479,15 @@
    "why": "Named stereoscopic projection technology, projection sub-kind"
   }
  ],
+ "SXRD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "SXRD is Sony's LCoS projection display technology."
+  }
+ ],
  "Scophony": [
   {
    "outcome": "accepted",
@@ -415,6 +495,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Scophony was a real mechanical-scanning television display system"
+  }
+ ],
+ "Shadow-mask CRT": [
+  {
+   "first_why": "Shadow-mask is a CRT type; could be alias of CRT or separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Distinct colour CRT technology, like TN or IPS under LCD."
   }
  ],
  "SmartSlab": [
@@ -462,6 +554,16 @@
    "why": "Super Fine TFT is a real Sharp/NEC LCD technology in display category"
   }
  ],
+ "TFEL": [
+  {
+   "of": "ELD",
+   "outcome": "aliased to electroluminescent display",
+   "run": "precision check 9/9",
+   "verdict": "alias",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "TFEL (thin-film electroluminescent) display is a form of electroluminescent display."
+  }
+ ],
  "Tactile electronic display": [
   {
    "outcome": "left: the precision guard flagged it (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
@@ -469,6 +571,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Tactile electronic displays are a real display technology category."
+  },
+  {
+   "first_why": "Real category of displays (Braille/haptic), but generic phrase; owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Refreshable braille/tactile displays form characters; listed on Wikipedia's Display device page."
   }
  ],
  "Telechrome": [

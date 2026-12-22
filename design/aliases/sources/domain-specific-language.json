@@ -8942,6 +8942,13 @@
    "redirect": true,
    "to": "Comet"
   },
+  "AArdio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lua"
+  },
   "AAuto": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8976,6 +8983,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Advanced Boolean Expression Language"
+  },
+  "ABL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ABL"
   },
   "ACE": {
    "disambiguation": true,
@@ -10194,6 +10208,13 @@
    "redirect": true,
    "to": "High-Level Shader Language"
   },
+  "Director Lingo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Dirty snowball hypothesis": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -10328,6 +10349,13 @@
    "rcats": [],
    "redirect": true,
    "to": "CMS EXEC"
+  },
+  "EXEC II": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UNIVAC EXEC II"
   },
   "EXPRESS-G": {
    "disambiguation": false,
@@ -10654,6 +10682,13 @@
    "redirect": true,
    "to": "Game Description Language"
   },
+  "Glade": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Glade"
+  },
   "Gmake": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -10781,6 +10816,13 @@
    ],
    "redirect": true,
    "to": "HP-GL"
+  },
+  "HQL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HQL"
   },
   "HSPICE": {
    "disambiguation": false,
@@ -11776,6 +11818,15 @@
    "redirect": true,
    "to": "MIRC scripting language"
   },
+  "MSC Nastran": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Nastran"
+  },
   "MacStarLogo": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -12025,6 +12076,13 @@
    "rcats": [],
    "redirect": true,
    "to": "MUSIC-N"
+  },
+  "NASA Structural Analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "NDL": {
    "disambiguation": true,
@@ -12284,6 +12342,13 @@
    "rcats": [],
    "redirect": false,
    "to": "PML"
+  },
+  "POSTQUEL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QUEL query languages"
   },
   "POSTQUEL query language": {
    "disambiguation": false,
@@ -12562,6 +12627,22 @@
    "redirect": false,
    "to": null
   },
+  "Programming Protocol-independent Packet Processors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Progress 4GL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "OpenEdge Advanced Business Language"
+  },
   "Proper names of Babylonia and Assyria": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -12837,6 +12918,16 @@
    "rcats": [],
    "redirect": true,
    "to": "SAS (software)"
+  },
+  "SCAD": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Scad"
   },
   "SConscript": {
    "disambiguation": false,
@@ -13228,6 +13319,15 @@
    "redirect": true,
    "to": "Ladder logic"
   },
+  "Stata J": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ISO 4 abbreviations"
+   ],
+   "redirect": true,
+   "to": "Stata"
+  },
   "Stata J.": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -13455,6 +13555,13 @@
    "redirect": true,
    "to": "Forté 4GL"
   },
+  "TPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TPL"
+  },
   "Tagged Text Markup Language": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -13520,6 +13627,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Terse RDF Triple Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Turtle (syntax)"
   },
   "Testudinal": {
    "disambiguation": false,
@@ -13645,6 +13759,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Turtle"
+  },
+  "TradeStation EasyLanguage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Transaction Control Language": {
    "disambiguation": false,
@@ -14215,6 +14336,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Zebra"
+  },
+  "Zebra Printer Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "\\hline": {
    "disambiguation": false,

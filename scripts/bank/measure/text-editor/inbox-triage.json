@@ -9,6 +9,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:56 UTC",
    "why": "ACE (editor), a collaborative plain-text editor, has a Wikipedia article."
+  },
+  {
+   "first_why": "ACE (editor) is a real Wikipedia editor, but the Ace library is out of scope; identity unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "ACE (editor), a collaborative plain-text editor, has a Wikipedia article."
   }
  ],
  "Atari Assembler Editor": [
@@ -39,6 +49,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:56 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:04 UTC",
+   "why": ""
   }
  ],
  "EDT (Univac)": [
@@ -48,6 +65,25 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:56 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:04 UTC",
+   "why": ""
+  }
+ ],
+ "Edwood": [
+  {
+   "first_why": "Edwood is a Go port of Plan 9 acme, I think; not verified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Real Go port of Plan 9 acme with its own name; rewrites count."
   }
  ],
  "Enter TeX": [
@@ -57,6 +93,13 @@
    "verdict": "accept",
    "when": "2026-12-18 02:56 UTC",
    "why": "Enter TeX is a GNOME LaTeX source editor, a text editor."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Enter TeX is a LaTeX editor for GNOME; dedicated text-source editor, real program."
   }
  ],
  "Gummi": [
@@ -66,6 +109,13 @@
    "verdict": "accept",
    "when": "2026-12-18 02:56 UTC",
    "why": "Gummi is a LaTeX source editor with live preview."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Gummi is a real LaTeX source editor for Linux, plain-text focused."
   }
  ],
  "Hypertext Editing System": [
@@ -90,6 +140,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:56 UTC",
    "why": "Plain-text and Markdown writing app, categorized under text editors."
+  },
+  {
+   "first_why": "JotterPad is a writing app for authors; plain text vs word processor unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Plain-text and Markdown writing app, categorized under text editors."
   }
  ],
  "Kile": [
@@ -99,6 +159,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:56 UTC",
    "why": "Kile is a KDE TeX/LaTeX source editor."
+  }
+ ],
+ "Lem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Lem is a real Common Lisp editor/IDE, Emacs-like; main job text editing."
   }
  ],
  "Macromedia HomeSite": [
@@ -122,6 +191,15 @@
    "why": "Office script IDE and debugger derived from Visual InterDev."
   }
  ],
+ "Notepad2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Notepad2 is a real Windows text editor, a Notepad replacement based on Scintilla."
+  }
+ ],
  "PimNote": [
   {
    "first_why": "PimNote is a note app likely; unclear if plain text editor.",
@@ -131,6 +209,16 @@
    "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
    "verdict": "unsure",
    "when": "2026-12-18 02:56 UTC",
+   "why": "Only a SourceForge listing; cannot tell if editor or note app."
+  },
+  {
+   "first_why": "PimNote is a note app likely; unclear if plain text editor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:04 UTC",
    "why": "Only a SourceForge listing; cannot tell if editor or note app."
   }
  ],
@@ -165,6 +253,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:56 UTC",
    "why": "Unknown name; that list also holds non-editors like S5-DOS/MT."
+  },
+  {
+   "first_why": "SPMOL-II is listed as an editor but obscure; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Unknown name; that list also holds non-editors like S5-DOS/MT."
   }
  ],
  "Skywriter": [
@@ -197,6 +295,16 @@
    "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
    "verdict": "accept",
    "when": "2026-12-18 02:56 UTC",
+   "why": "TeX source editor; categorized as a macOS text editor."
+  },
+  {
+   "first_why": "TeXShop is LaTeX development environment; editor vs IDE borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
    "why": "TeX source editor; categorized as a macOS text editor."
   }
  ],
@@ -272,6 +380,16 @@
    "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
    "verdict": "accept",
    "when": "2026-12-18 02:56 UTC",
+   "why": "Listed in Terminal Trove's curated text-editors category."
+  },
+  {
+   "first_why": "emeraldian is listed on Terminal Trove, but I cannot verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Gummi (Gummi is a LaTeX editor with live PDF preview, a document-preparation tool rather than a general plain text editor.); Enter TeX (LaTeX editor (GNOME) is a specialized LaTeX editor, not a plain text editor in scope; LaTeX-specific editors are closer to document/IDE tools. Obscure tier would fit if kept, but excluded.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
    "why": "Listed in Terminal Trove's curated text-editors category."
   }
  ],

@@ -1,4 +1,68 @@
 {
+ "10biForthOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "10biForthOS",
+   "under": "started 2025",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "1BSD": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "1tgr Rust OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "1tgr Rust OS",
+   "under": "started 2015.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "2.11BSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "2.11BSD",
+   "under": "a later name of BSD",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "2.9BSD": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "2BSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "2BSD",
+   "under": "a later name of BSD",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
  "32V": [
   {
    "source": "https://github.com/dspinellis/unix-history-repo",
@@ -15,12 +79,293 @@
    "when": "2026-12-06"
   }
  ],
+ "3BSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "3BSD",
+   "under": "started 1979.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "4.1c BSD": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "4.2BSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "4.2BSD",
+   "under": "a later name of 3BSD",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "4.3BSD Quasijarus": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "4.3BSD Quasijarus",
+   "under": "a later name of 3BSD",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "4.3BSD Reno": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "4.3BSD Tahoe": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "4.3BSD-Alpha": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "4BSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "4BSD",
+   "under": "a later name of 3BSD",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "4K Disk Monitor System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PDP-8_4K_Disk_Monitor_System",
+   "text": "Early computer operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "539kernel": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "539kernel",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "86-DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "QDOS/86-DOS [SCP]",
+   "under": "vendor SCP; started 1980.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "9atom": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "9atom",
+   "under": "started 2011",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "9ferno": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "9ferno",
+   "under": "started 2018.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "9legacy": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "9legacy",
+   "under": "a later name of Plan 9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ABCenix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ABCenix [Luxor]",
+   "under": "vendor Luxor; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ACP/TPF": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ACP/TPF",
+   "under": "a later name of SABRE",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AL/1": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AL/1",
+   "under": "started 1974.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ALMOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ALMOS",
+   "under": "started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ALMOS-MKH": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ALMOS-MKH",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMBOSS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AMBOSS [Siemens]",
+   "under": "vendor Siemens; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMOS/L": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AMOS/L [Alpha Microsystems]",
+   "under": "vendor Alpha Microsystems; started 1982.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ANALIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ANALIX",
+   "under": "started 1986",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AOS (RT PC)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RT PC AOS [IBM]",
+   "under": "vendor IBM; started 1986",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AOS Lite": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AOS Lite",
+   "under": "a later name of AOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AOS Reno": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AOS Reno",
+   "under": "a later name of AOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AOS/RT32": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AOS/RT32 [Data General]",
+   "under": "vendor Data General; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARIX Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ARIX Unix [Arix Corp]",
+   "under": "vendor Arix Corp; started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARMOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ARMOS [Itoshea]",
+   "under": "vendor Itoshea; started 2015",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ARMOS [MaxMade]",
+   "under": "vendor MaxMade; started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ASV": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ASV",
+   "under": "a later name of Atari Unix",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ATOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ATOS",
+   "under": "started 2022",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "AUSAM": [
@@ -31,12 +376,496 @@
    "when": "2026-12-06"
   }
  ],
+ "AVM/EF": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AVM/EF [Fujitsu]",
+   "under": "vendor Fujitsu; started 1982.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AVM/EX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AVM/EX",
+   "under": "a later name of AVM/EF",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AdaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AdaOS",
+   "under": "started 2000",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Aero": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Aero",
+   "under": "started 2021.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Agnix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Agnix",
+   "under": "started 2004.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Aksel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Aksel",
+   "under": "started 2010",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Aleph": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Aleph (kernel)",
+   "under": "started 1975",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Aleph kernel": [
   {
    "source": "https://en.wikipedia.org/wiki/Aleph_kernel",
    "text": "Discontinued operating system kernel",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "AlliedWare": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AlliedWare [Allies Telesis]",
+   "under": "vendor Allies Telesis; started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Altos System V": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Altos System V [Altos]",
+   "under": "vendor Altos; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Amethyst": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Amethyst",
+   "under": "started 2010.5.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AmigaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Workbench [Commodore]",
+   "under": "vendor Commodore; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AmigaOS 3.1": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AmigaOS 3.1",
+   "under": "a later name of Workbench",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AmigaOS 3.2": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AmigaOS 3.2 [Hyperion]",
+   "under": "vendor Hyperion; a later name of Workbench",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AmigaOS 3.5": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AmigaOS 3.5 [Haage & Partner]",
+   "under": "vendor Haage & Partner; started 1999.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AmigaOS 3.9": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AmigaOS 3.9",
+   "under": "a later name of AmigaOS 3.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AmigaOS 4.1": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AmigaOS 4.1",
+   "under": "a later name of AmigaOS 4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AmigaOS XL": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AmigaOS XL [Haage & Partner]",
+   "under": "vendor Haage & Partner; started 2001",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Amithlon": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Amithlon [Haage & Partner]",
+   "under": "vendor Haage & Partner; started 2000",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Angel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Angel",
+   "under": "started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Anillo OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "anillo-os",
+   "under": "started 2020.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apollo Domain/OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Apollo OS",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AquariusOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AquariusOS",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Aqueous": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Aqueous",
+   "under": "started 2015.12.20",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AquilaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AquilaOS",
+   "under": "started 2016",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Arax OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Arax OS",
+   "under": "started 2006",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Arcrascent OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Arcrascent OS",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ArcticCore": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Arctic Core",
+   "under": "started 2004",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ares": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ares (Helios microkernel)",
+   "under": "started 2022.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ArvernsOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ArvernsOS",
+   "under": "started 2017.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AscendereOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AscendereOS",
+   "under": "started 2010",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AspireOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AspireOS",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Asterinas": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Asterinas",
+   "under": "started 2022.5.17",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Astral": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Astral",
+   "under": "started 2023.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Atari Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Atari Unix [Atari]",
+   "under": "vendor Atari; started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AurOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AurOS [Auragen]",
+   "under": "vendor Auragen; started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Aura": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Aura",
+   "under": "started 2018.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AuraOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "AuraOS",
+   "under": "started 2017.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Avana": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Avana",
+   "under": "started 2018.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Axid OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Axid OS",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BCC Minix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BCC Minix",
+   "under": "started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BCU880": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BCU880 [Robotron]",
+   "under": "vendor Robotron; started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BKY": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BKY",
+   "under": "started 1970",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BOS",
+   "under": "a later name of SPIX",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BOS [Fujitsu]",
+   "under": "vendor Fujitsu; started 1969.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BOS II": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BOS II",
+   "under": "a later name of BOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BOS/VS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BOS/VS",
+   "under": "a later name of BOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BOS1810": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BOS1810 [Robotron]",
+   "under": "vendor Robotron; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BPM (Batch Processing Monitor)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BPM (Batch Processing Monitor) [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1970",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BRL Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BRL Unix",
+   "under": "started 1977",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BROS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BROS [Robotron]",
+   "under": "vendor Robotron; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BRiX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BRiX",
+   "under": "started 1995",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BS-M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BS-M [Siemens]",
+   "under": "vendor Siemens; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BS3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BS3 (for TR-440) [AEG-Telefunken]",
+   "under": "vendor AEG-Telefunken; started 1967",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BS600": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BS600 [Robotron]",
+   "under": "vendor Robotron; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "BSD": [
@@ -59,12 +888,507 @@
    "when": "2026-12-07"
   }
  ],
+ "BSD Net/1": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BSD Net/1 [Acorn]",
+   "under": "vendor Acorn; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BSD Net/2": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BSD Net/2",
+   "under": "started 1990.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BTM (Batch Time-Sharing Monitor)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BTM (Batch Time-Sharing Monitor) [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1970",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Baget RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Baget RTOS (OS2000)",
+   "under": "started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BagrOS-4000": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BagrOS-4000",
+   "under": "started 2019",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Banan-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Banan-OS",
+   "under": "started 2022.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Basic Executive System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Basic Executive System",
+   "under": "started 1960",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "BeOS (BeIA)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "BeOS BeIA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Beelzebub": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Beelzebub",
+   "under": "started 2015.4.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Biscuit": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Biscuit",
+   "under": "started 2008.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BleskOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BleskOS",
+   "under": "started 2020.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Blue Jay": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Blue Jay",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BoneOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BoneOS",
+   "under": "started 2016.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BonnyDOS/286": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BonnyDOS/286",
+   "under": "started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BoxOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BoxOS",
+   "under": "started 2017.1.17",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Bunnix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Bunnix",
+   "under": "started 2024.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "C Executive": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "C Executive [JMI Software]",
+   "under": "vendor JMI Software; started 1996",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "C64 OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "C64 OS",
+   "under": "started 2022.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CAL": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CAL",
+   "under": "started 1968",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CAOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CAOS [Amiga]",
+   "under": "vendor Amiga; started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CAP OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Cambridge CAP OS",
+   "under": "started 1976",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CAPS-11": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CAPS-11 [DEC]",
+   "under": "vendor DEC; started 1972.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CAPS-8": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CAPS-8 [DEC]",
+   "under": "vendor DEC; started 1972.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CCOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CCOS [Corvus Systems]",
+   "under": "vendor Corvus Systems; started 1982.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CDC SCOPE": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Tape Scope 2",
+   "under": "a later name of SCOPE",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "COQOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "COQOS [OpenSynergy]",
+   "under": "vendor OpenSynergy; started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "COS-310/350": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "COS-310/350 [DEC]",
+   "under": "vendor DEC; started 1972",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "COS-PSA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "COS-PSA [Robotron]",
+   "under": "vendor Robotron; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "COS/30": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "COS/30",
+   "under": "a later name of COS/MT",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "COS/DS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "COS/DS",
+   "under": "a later name of COS/MT",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "COS/MT": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "COS/MT [Toshiba]",
+   "under": "vendor Toshiba; started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CP/A": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CP/A [Robotron]",
+   "under": "vendor Robotron; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CP/CSS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CP/CSS [IBM]",
+   "under": "vendor IBM; started 1968",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CP/K": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CP/K [Robotron]",
+   "under": "vendor Robotron; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CP/KC": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CP/KC [Robotron]",
+   "under": "vendor Robotron; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CP/L": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CP/L [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CP/M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CP/M 80 [Digital Research]",
+   "under": "vendor Digital Research; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CP/Z": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CP/Z [Robotron]",
+   "under": "vendor Robotron; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CPC-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CPC-OS [Amstrad]",
+   "under": "vendor Amstrad; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CPIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CPIX[ IBM]",
+   "under": "vendor  IBM; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CPM-FDE": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CPM-FDE [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CPS (IBM Series/1)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CPS (IBM Series/1) [IBM]",
+   "under": "vendor IBM; started 1976",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CSOC": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CSOC [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CX/RT": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CX/RT [Harris]",
+   "under": "vendor Harris; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CX/SX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CX/SX [Harris]",
+   "under": "vendor Harris; started 1989.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CXOs": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CXOs [Cray]",
+   "under": "vendor Cray; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CactusOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CactusOS",
+   "under": "started 2018.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cal TSS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Cal TSS",
+   "under": "started 1968",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Caracal": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Caracal",
+   "under": "started 2007.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CatK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CatK",
+   "under": "started 2023",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cedille": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Cedille",
+   "under": "started 2015",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ChaiOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ChaiOS",
+   "under": "started 2014.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Chios": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Chios",
+   "under": "started 1971",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ChoacuryOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ChoacuryOS",
+   "under": "started 2024",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Chorus/MIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Chorus/MIX",
+   "under": "a later name of Chorus",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ChorusOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Chorus [Chorus Systemes]",
+   "under": "vendor Chorus Systemes; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Cisco IOS XR": [
@@ -75,11 +1399,368 @@
    "when": "2026-12-07"
   }
  ],
+ "ClassiOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ClassiOS",
+   "under": "started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Classic Mac OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Macintosh System Software",
+   "under": "a later name of System",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "System [Apple]",
+   "under": "vendor Apple; started 1984.1.24",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Clicker32": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Clicker32",
+   "under": "started 2000.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CloudiumOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CloudiumOS",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CodeZero": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CodeZero",
+   "under": "started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CombOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CombOS [Trueb AG/Winter AG]",
+   "under": "vendor Trueb AG/Winter AG; started 2011",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Commodore DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CMB DOS [Commodore]",
+   "under": "vendor Commodore; started 1977",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Compaq DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Compaq DOS [Compaq]",
+   "under": "vendor Compaq; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Concentrix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Concentrix [Alliant]",
+   "under": "vendor Alliant; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Concurrent CP/M-80": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Concurrent CPM-80 [Digital Research]",
+   "under": "vendor Digital Research; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Conectiva": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Conectiva Linux",
+   "under": "started 1997.09",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Conifer": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "conifer",
+   "under": "started 2024.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Consensys Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Consensys Unix",
+   "under": "started 1992",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Convergent Linux Platform": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "ConvexOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ConvexOS [Convex]",
+   "under": "vendor Convex; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Core-OS-RISC-V": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Core-OS-RISC-V",
+   "under": "started 2020.01",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Cosmos (Olivetti)": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Crocos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Crocos",
+   "under": "started 2009.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cthulhu OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Cthulhu OS",
+   "under": "started 2015.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CuBit": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CuBit",
+   "under": "started 2020.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CuriOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CuriOS",
+   "under": "started 2020.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cute!": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Cute!",
+   "under": "started 2010.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "CyanOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "CyanOS",
+   "under": "started 2020.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cyjon": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Cyjon",
+   "under": "started 2019.09",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DAC": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DAC [Robotron]",
+   "under": "vendor Robotron; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DBOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DBOS",
+   "under": "started 2022",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DCC-IX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DCC-IX",
+   "under": "started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DCP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DCP [Robotron]",
+   "under": "vendor Robotron; started 1986",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DECtape Library System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DECtape Library System [DEC]",
+   "under": "vendor DEC; started 1962",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DEX Extensible operating system": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DEX Extensible operating system (dex-os)",
+   "under": "started 2004.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DG DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DG DOS [Data General]",
+   "under": "vendor Data General; a later name of DG SOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DG SOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DG SOS [Data General]",
+   "under": "vendor Data General; started 1969",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DGOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "dgos",
+   "under": "started 2016.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DIPOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DIPOS [Nixdorf]",
+   "under": "vendor Nixdorf; started 1976",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DISTRIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DISTRIX [Convergent Technologies]",
+   "under": "vendor Convergent Technologies; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DL-DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DL-DOS",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DMERT": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DMERT",
+   "under": "started 1978",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DMS (IBM Series/3)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DMS (IBM Series/3) [IBM]",
+   "under": "vendor IBM; started 1969",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DNX RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "dnx RTOS",
+   "under": "started 2012.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DOS MiniFlex": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DOS MiniFlex",
+   "under": "a later name of MiniDOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "DOS XL": [
@@ -88,6 +1769,42 @@
    "text": "Disk operating system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "DOS-C": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DOS-C",
+   "under": "a later name of XDOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DOS-PSA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DOS-PSA [Robotron]",
+   "under": "vendor Robotron; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DOS/ES": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DOS/ES [Robotron]",
+   "under": "vendor Robotron; started 1973",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DOS/RV": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DOS/RV (OCPBM) [Soviet Union]",
+   "under": "vendor Soviet Union; started 1974",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "DPCX": [
@@ -104,6 +1821,246 @@
    "text": "Caldera OpenDOS 7.01",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Enhanced DR-DOS",
+   "under": "a later name of DR-DOS/OpenDOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DSD",
+   "under": "started 2008.12.29",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DYNIX/ptx": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Dynix/ptx",
+   "under": "started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Daintree": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Daintree",
+   "under": "started 2021.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Dancy": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Dancy",
+   "under": "started 2018.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DangerOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Danger OS [Danger Ltd.]",
+   "under": "vendor Danger Ltd.; started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Darbat": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Darbat",
+   "under": "started 2006.3.31",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DawnOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DawnOS",
+   "under": "started 2017.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Dell UNIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Dell Unix [Dell]",
+   "under": "vendor Dell; started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Dennix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Dennix",
+   "under": "started 2016",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Desktop-VMS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Desktop-VMS",
+   "under": "started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Digix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Digix [Digirede]",
+   "under": "vendor Digirede; started 1986",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DilOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DilOS",
+   "under": "started 2012.7.22",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DiscOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DiscOS",
+   "under": "started 1985.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DiscoBSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DiscoBSD",
+   "under": "started 2020.08",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Disk Monitor System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DMS (IBM 1130) [IBM]",
+   "under": "vendor IBM; started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Distaff": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Distaff",
+   "under": "started 2020.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DiyOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DiyOS",
+   "under": "started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "DreamOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "DreamOS",
+   "under": "started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Drone OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Drone OS",
+   "under": "started 2017.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Dux": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Dux",
+   "under": "started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Dynacube": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Dynacube",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "E1 Distributed OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "E1 Distributed OS",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "E2 Linux": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "EB tresos AutoCore OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "tresos [3SOFT/Elektrobit]",
+   "under": "vendor 3SOFT/Elektrobit; started 1999",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "EDIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "EDIX",
+   "under": "started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "EDOS-MSO": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "EDOS-MSO [Hitachi]",
+   "under": "vendor Hitachi; started 1972.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "EDX (Event Driven Executive)": [
@@ -112,6 +2069,69 @@
    "text": "IBM Series/1 EDX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EIEX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "EIEX [Robotron]",
+   "under": "vendor Robotron; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ENIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ENIX [Everex]",
+   "under": "vendor Everex; started 1989.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "EP/IX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "EP/IX [Control Data]",
+   "under": "vendor Control Data; started 1990",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "EP/LX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "EP/LX",
+   "under": "a later name of TC/IX",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ERCOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ERCOS [ETAS]",
+   "under": "vendor ETAS; started 1997",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ETOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ETOS",
+   "under": "started 1972",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "EUROS RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "EUROS RTOS [EUROS]",
+   "under": "vendor EUROS; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "EXEC (UNIVAC)": [
@@ -127,6 +2147,77 @@
    "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ekush OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ekush OS",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Emerald": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Emerald",
+   "under": "started 2020.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Enterprise OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Enterprise OS [McDATA]",
+   "under": "vendor McDATA; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Enterprise Storage OS": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "Esix Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Esix Unix [Everex]",
+   "under": "vendor Everex; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Eurix/Generics Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Eurix/Generics Unix [Generics]",
+   "under": "vendor Generics; started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Excelsior": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Excelsior [Soviet Union]",
+   "under": "vendor Soviet Union; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ExectOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ExectOS",
+   "under": "started 2017",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Exokernel": [
@@ -151,6 +2242,257 @@
    "when": "2026-12-06"
   }
  ],
+ "FACOM MCP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FACOM MCP [Fujitsu]",
+   "under": "vendor Fujitsu; started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FACOM MONITOR": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FACOM MONITOR [Fujitsu]",
+   "under": "vendor Fujitsu; started 1966",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FOR:PRO": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FOR:PRO [Fortune Systems]",
+   "under": "vendor Fortune Systems; started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FRANK OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FRANK OS",
+   "under": "started 2026.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FROST": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FROST",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FTX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FTX [Stratus Technologies]",
+   "under": "vendor Stratus Technologies; started 1990",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fedora Linux": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fedora Core",
+   "under": "started 2003.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fiasco": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fiasco",
+   "under": "started 1998.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fiasco.OC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fiasco.OC/L4Re": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fiasco.OC/L4Re",
+   "under": "started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FlachsOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FlachsOS",
+   "under": "started 2004",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FlingOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FlingOS",
+   "under": "started 2014.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FlorenceOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FlorenceOS",
+   "under": "started 2020.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fomos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fomos",
+   "under": "started 2023.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fontac Monitor": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fontac Monitor [Fujitsu]",
+   "under": "vendor Fujitsu; started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ForthOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ForthOS",
+   "under": "started 2004",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fotix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fotix",
+   "under": "started 2013.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Foton": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Foton",
+   "under": "started 2023",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FrameOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FrameOS",
+   "under": "started 2023.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Free95": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Free95",
+   "under": "started 2025.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FreeDarwin": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FreeDarwin",
+   "under": "started 2006.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "FreeOSEK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "FreeOSEK",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Freeunix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Freeunix",
+   "under": "started 2023.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fudge": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fudge",
+   "under": "started 2023",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Funk": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Funk",
+   "under": "started 2005.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fusion OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fusion OS",
+   "under": "started 2023.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "GAMMA-11": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "GAMMA-11 [DEC]",
+   "under": "vendor DEC; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "GDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "GDOS [Miles Gordon Technology]",
+   "under": "vendor Miles Gordon Technology; started 1986",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "GEOS-SE": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -166,12 +2508,316 @@
    "when": "2026-12-06"
   }
  ],
+ "GOS/VS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "GOS/VS [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "GRiD-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "GRiD-OS",
+   "under": "started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "GeekOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "GeekOS",
+   "under": "started 2001",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Genera": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Open Genera",
+   "under": "a later name of Genera",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Portable Genera",
+   "under": "a later name of Genera",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Genesis": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Genesis",
+   "under": "started 2020.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Genix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Genix [National Semiconductor]",
+   "under": "vendor National Semiconductor; started 1982.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "GiX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "GiX",
+   "under": "started 2001",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ginger OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ginger OS",
+   "under": "started 2023.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Gloire": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Gloire",
+   "under": "started 2022.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Gnuppix GNU/Hurd-L4": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Gnuppix GNU/Hurd-L4",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Gopher OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Gopher OS",
+   "under": "started 2017.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Gramado": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Gramado",
+   "under": "started 2020.03",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Gubernatrix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Gubernatrix",
+   "under": "started 2019.10",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HCR Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "HCR Unix [Human Computing Resources]",
+   "under": "vendor Human Computing Resources; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HEP-UPX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "HEP-UPX [Denelcor]",
+   "under": "vendor Denelcor; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HEP/OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "HEP/OS [Denelcor]",
+   "under": "vendor Denelcor; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HP OSF/1": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "HP OSF/1 [HP]",
+   "under": "vendor HP; started 1991",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HP-1000/RTE": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "HP-1000/RTE [HP]",
+   "under": "vendor HP; started 1966",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HP-RT": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "HP-RT [HP]",
+   "under": "vendor HP; started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HPBSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "HPBSD [HP]",
+   "under": "vendor HP; started 1988.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "HT-11": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "HT-11",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hitachi OSF/1-MJ": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Hitachi OSF/1-MJ [Hitachi]",
+   "under": "vendor Hitachi; started 1991.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Hiweed": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Hiweed",
+   "under": "started 2004.03",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Hoho": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Hoho",
+   "under": "started 2016.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Honor Band OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Honor Band OS [Huawei]",
+   "under": "vendor Huawei; started 2016",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Hoshi": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Hoshi",
+   "under": "started 2015",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Hubris": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Hubris [Oxide]",
+   "under": "vendor Oxide; started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Hurricane": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Hurricane",
+   "under": "started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Hydrogen OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Hydrogen",
+   "under": "started 2017.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HypnoticOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "HypnoticOS",
+   "under": "started 2019",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IAS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IAS [DEC]",
+   "under": "vendor DEC; started 1975",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM 1410/7010 Operating System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IBM 1410/7010 OS [IBM]",
+   "under": "vendor IBM; started 1961",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM 1800 MPX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPX (IBM 1800) [IBM]",
+   "under": "vendor IBM; started 1964",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM 1800 TSX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TSX (IBM 1800) [IBM]",
+   "under": "vendor IBM; started 1964",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "IBM 7040/7044 Operating System": [
@@ -225,12 +2871,120 @@
    "when": "2026-12-06"
   }
  ],
+ "IBOX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IBOX",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "ICL Direct Machine Environment": [
   {
    "source": "https://en.wikipedia.org/wiki/ICL_Direct_Machine_Environment",
    "text": "Computing mainframe environment",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ICL TME": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TPE-TP",
+   "under": "a later name of TME",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ICOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ICOS",
+   "under": "started 1979",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IDA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IDA",
+   "under": "started 1969",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IM/370": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IM/370 [IBM]",
+   "under": "vendor IBM; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "INOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "INOS [Introl]",
+   "under": "vendor Introl; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IOP OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IOP OS [Broad On] (Nintendo Wii)",
+   "under": "vendor Broad On; started 2005",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IOS U": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IOS U [Nintendo] (Wii U)",
+   "under": "vendor Nintendo; started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IS/1": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IS/1 [Interactive]",
+   "under": "vendor Interactive; started 1976.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IS/3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IS/3",
+   "under": "a later name of IS/1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IS/M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IS/M [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ITOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ITOS [CTM Computer]",
+   "under": "vendor CTM Computer; started 1972",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "ITRON": [
@@ -241,12 +2995,84 @@
    "when": "2026-12-07"
   }
  ],
+ "IX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IX",
+   "under": "started 2016",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "IX/370": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "IX/370",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IanOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IanOS",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Idylla OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Idylla OS",
+   "under": "started 2006",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Iguana/Wombat OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Iguana/Wombat OS",
+   "under": "started 2004",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Iiumos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Iiumos",
+   "under": "started 2018.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Illumian": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Illumian",
+   "under": "started 2012.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Infinity OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Infinity-OS",
+   "under": "started 2013.10",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Interactive 386/ix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Interactive 386/ix",
+   "under": "a later name of IS/1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Interdata 7/32 Unix": [
@@ -257,12 +3083,183 @@
    "when": "2026-12-07"
   }
  ],
+ "Interim OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Interim OS",
+   "under": "started 2013.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IodeOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IodeOS",
+   "under": "started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IronWare": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "IronWare [Foundry Networks]",
+   "under": "vendor Foundry Networks; started 1997",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ironclad": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ironclad",
+   "under": "started 2021.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "J/MultiJob": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "J/MultiJob [ICL]",
+   "under": "vendor ICL; started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "JAMB": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "JAMB [Robotron]",
+   "under": "vendor Robotron; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "JS-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "JS-OS",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "JSD/OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "JSD/OS",
+   "under": "started 2019",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "JSLK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "JSLK",
+   "under": "started 2017",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "JTRON": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "JTRON",
+   "under": "started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "JaeOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "JaeOS",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Jimix OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Jimix OS",
+   "under": "started 2007.7.19",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "JonOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "JonOS",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Junos OS": [
   {
    "source": "https://en.wikipedia.org/wiki/Junos_OS",
    "text": "Real-time operating system (RTOS) software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "K8918-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "K8918-OS [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "KI-TELNEX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "KI-TELNEX",
+   "under": "started 1972.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "KLIKA-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "KLIKA-OS",
+   "under": "started 2019",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "KaihongOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "KaihongOS",
+   "under": "started 2025",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "KataOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "KataOS [Google]",
+   "under": "vendor Google; started 2022.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Kerla": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "kerla",
+   "under": "started 2021.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Kerrighed": [
@@ -273,12 +3270,264 @@
    "when": "2026-12-07"
   }
  ],
+ "Kitten": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Kitten [Sandia]",
+   "under": "vendor Sandia; started 2007.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Klinux": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Klinux",
+   "under": "started 2004",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Kora OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Kora OS",
+   "under": "started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Kosar OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Kosar OS",
+   "under": "started 2014.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "KripayaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "KripayaOS",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Kronos": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "Kronos",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kwast": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Kwast",
+   "under": "started 2019.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "L3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "L3",
+   "under": "a later name of L2/Eumel",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "L4": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "L4 X",
+   "under": "a later name of L2/Eumel",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "L4-embedded": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NICTA::L4-embedded",
+   "under": "started 2004.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "L4/Alpha": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "L4/Alpha",
+   "under": "started 1996.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "L4/MIPS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "L4/MIPS",
+   "under": "started 1996.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "L4Ka::Hazelnut": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "L4Ka::Hazelnut (X.1)",
+   "under": "a later name of L2/Eumel",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "L4Ka::Pistachio": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "L4Ka::Pistachio (X.2)",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LAP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LAP",
+   "under": "started 1962",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LAP3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LAP3",
+   "under": "a later name of LAP",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LAP4": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LAP4",
+   "under": "a later name of LAP",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LAP6": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LAP6",
+   "under": "a later name of LAP",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LAP6-DIAL": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LAP6-DIAL",
+   "under": "started 1973.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LCOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LCOS [Lancom Systems]",
+   "under": "vendor Lancom Systems; started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LEO I OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LEO I OS [J. Lyons and Co.]",
+   "under": "vendor J. Lyons and Co.; started 1951",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LF OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LF OS",
+   "under": "started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LSX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LSX",
+   "under": "started 1977",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lambda OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Lambda OS",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lateral": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Lateral",
+   "under": "started 2021.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LeOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LeOS",
+   "under": "started 2020.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LemonOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LemonOS",
+   "under": "started 2019.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lenovo RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Lenovo RTOS",
+   "under": "started 2015",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lilos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Lilos",
+   "under": "started 2019.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Linux": [
@@ -289,11 +3538,252 @@
    "when": "2026-12-07"
   }
  ],
+ "Linux on IBM Z": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "LionsOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LionsOS",
+   "under": "started 2023.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LiteBox": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LiteBox [Microsoft]",
+   "under": "vendor Microsoft; started 2024.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Little Kernel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Little Kernel",
+   "under": "started 2008.08",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LorenOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LorenOS",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LoseThos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "J Operating System/LoseThos",
+   "under": "started 2005",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LowEST Kernel OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "LowEST Kernel OS",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lua RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Lua RTOS",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lycoris Desktop": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Lycoris Desktop",
+   "under": "started 2002.09",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lyre": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Lyre",
+   "under": "started 2020.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "M3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "M3 [TU Dresden]",
+   "under": "vendor TU Dresden; started 2015.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MAI Basic Four": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MAI Basic Four",
+   "under": "started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MARK series": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MARK series [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1968",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MARTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MARTOS [AEG]",
+   "under": "vendor AEG; started 1974",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MARTOS-K": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MARTOS-K [AEG]",
+   "under": "vendor AEG; started 1974",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MAX": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "MAXION/OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MAXION/OS [Concurrent]",
+   "under": "vendor Concurrent; started 1992",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MDOS/MIDAS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MDOS/MIDAS [Microsoft]",
+   "under": "vendor Microsoft; started 1979",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MEOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MEOS [Robotron]",
+   "under": "vendor Robotron; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "MERLIN": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MFA-CPA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MFA-CPA [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MICROSAR OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MICROSAR OS [Vector Informatik]",
+   "under": "vendor Vector Informatik; started 2009.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MINIX4RT": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MINIX4RT",
+   "under": "started 2004",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MINTIA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MINTIA",
+   "under": "started 2022",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MJCS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MJCS [Toshiba]",
+   "under": "vendor Toshiba; started 1968",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MOOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MOOS [Robotron]",
+   "under": "vendor Robotron; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MOROS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MOROS",
+   "under": "started 2019.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MOS VP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MOS VP",
+   "under": "started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "MOSIX": [
@@ -304,12 +3794,309 @@
    "when": "2026-12-07"
   }
  ],
+ "MP-RAS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MP-RAS Unix [NCR]",
+   "under": "vendor NCR; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MP/AOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MP/AOS [Data General]",
+   "under": "vendor Data General; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MP/M-80": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MP/M-80 [Digital Research]",
+   "under": "vendor Digital Research; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MP/OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MP/OS [Data General]",
+   "under": "vendor Data General; started 1984.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPE II": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPE II",
+   "under": "a later name of MPE-A",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPE III": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPE III",
+   "under": "a later name of MPE-A",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPE IV": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPE IV",
+   "under": "a later name of MPE-A",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPE V": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPE V",
+   "under": "a later name of MPE-A",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPE-A": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPE-A [HP]",
+   "under": "vendor HP; started 1972.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPE-B": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPE-B",
+   "under": "a later name of MPE-A",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPE-C": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPE-C",
+   "under": "a later name of MPE-A",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPX-32": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MPX-32 [Systems Engineering Labs]",
+   "under": "vendor Systems Engineering Labs; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MR": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MR",
+   "under": "started 1976.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MSB-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MSB-OS",
+   "under": "started 2010",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MSS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MSS",
+   "under": "started 1969.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MST Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MST Unix [Micro Station Technology]",
+   "under": "vendor Micro Station Technology; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MULTI-8": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MULTI-8 [DEC]",
+   "under": "vendor DEC; started 1972",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MUTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MUTOS [Robotron]",
+   "under": "vendor Robotron; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MVS/370": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MVS/370",
+   "under": "a later name of IBSYS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MZOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MZOS [Micropolis]",
+   "under": "vendor Micropolis; started 1976",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MacMINIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MacMinix",
+   "under": "started 1991",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mach-US": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mach-US",
+   "under": "started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mach386": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mach386 [mt Xinu]",
+   "under": "vendor mt Xinu; started 1992.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Magic-1 Minix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Magic-1 Minix",
+   "under": "started 2006.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mako": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mako",
+   "under": "started 2019.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ManRiX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ManRiX",
+   "under": "started 2005.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Managarm": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "Managarm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mandriva Linux": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mandrake Linux [MandrakeSoft]",
+   "under": "vendor MandrakeSoft; started 1998.7.23",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Manjaro": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Manjaro",
+   "under": "started 2011.06",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Manticore": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Manticore",
+   "under": "started 2016.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MartUX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MartUX",
+   "under": "started 2006.8.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MaslOS 2": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MaslOS 2",
+   "under": "started 2023",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mattise": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mattise",
+   "under": "started 2007.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MazzanetOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MazzanetOS",
+   "under": "started 2002.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Mbed OS": [
@@ -320,6 +4107,105 @@
    "when": "2026-12-07"
   }
  ],
+ "McOS Re": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "McOS Re",
+   "under": "started 2004",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Medos-2": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Medos-2",
+   "under": "started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MeetiX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MeetiX OS",
+   "under": "started 2017.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Melon": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Melon",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Menix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Menix",
+   "under": "started 2025.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MentOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MentOS",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mer": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "mer",
+   "under": "started 2011.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Merlon": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Merlon",
+   "under": "started 2024.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Meshix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Meshix",
+   "under": "started 1990",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Metta": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Metta",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MichalOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MichalOS",
+   "under": "started 2021.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Micrium OS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -328,12 +4214,129 @@
    "when": "2026-12-06"
   }
  ],
+ "Micro/RSTS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Micro/RSTS [DEC]",
+   "under": "vendor DEC; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Micro/RSX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Micro/RSX [DEC]",
+   "under": "vendor DEC; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MicroBe OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MicroBe OS",
+   "under": "started 1997",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "MicroEmpix": [
   {
    "source": "https://en.wikipedia.org/wiki/MicroEmpix",
    "text": "Operating system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MicroMPX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MicroMPX [Encore]",
+   "under": "vendor Encore; started 1989.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MicroMore": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MicroMore [Access]",
+   "under": "vendor Access; started 1999",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MicroPythonOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MicroPythonOS",
+   "under": "started 2025.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MicroVMS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MicroVMS [DEC]",
+   "under": "vendor DEC; started 1984.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Micronix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Micronix [Morrow]",
+   "under": "vendor Morrow; started 1979",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mikado": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mikado",
+   "under": "started 2019.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mimiker": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mimiker",
+   "under": "started 2015",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mimosa": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mimosa",
+   "under": "started 2019.05",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MiniDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MiniDOS",
+   "under": "started 1976",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Minirighi": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Minirighi",
+   "under": "started 2003.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Minix": [
@@ -354,6 +4357,60 @@
    "text": "Minix 2.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Minix-vmd": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Minix-vmd",
+   "under": "started 1990",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Model 10PT OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Model 10PT OS [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1966",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Model 10T OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Model 10T OS [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1966",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Model 30T OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Model 30T OS [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1966",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mojo OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mojo OS",
+   "under": "started 2008.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MollenOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MollenOS",
+   "under": "started 2014.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Mongoose OS": [
@@ -387,6 +4444,114 @@
    "when": "2026-12-06"
   }
  ],
+ "MoreBSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "more/BSD [mt Xinu]",
+   "under": "vendor mt Xinu; started 1983.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mosys": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mosys",
+   "under": "started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mu": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mu",
+   "under": "started 2019",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MuditaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MuditaOS",
+   "under": "started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mulplix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mulplix",
+   "under": "started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MultiTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MiNT/MultiTOS",
+   "under": "started 1990.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Multiplix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Multiplix",
+   "under": "started 2022.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Munal-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Munal-OS",
+   "under": "started 2023.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mungi": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mungi",
+   "under": "started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MyXomycota": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MyXomycota",
+   "under": "started 2009.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mycelium": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Mycelium",
+   "under": "started 2019.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MysticOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MysticOS",
+   "under": "started 2017.9.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "ND-COSMOS": [
   {
    "source": "https://en.wikipedia.org/wiki/ND-COSMOS",
@@ -395,12 +4560,129 @@
    "when": "2026-12-07"
   }
  ],
+ "NDIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NDIX [Norsk Data]",
+   "under": "vendor Norsk Data; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NDOS [Hitachi]",
+   "under": "vendor Hitachi; started 1972",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NSS-DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NSS-DOS",
+   "under": "a later name of XDOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NanOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NanOS [strike11]",
+   "under": "vendor strike11; started 2022.05",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NanoByte OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "nanobyte_os",
+   "under": "started 2019.1.28",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "NestOS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "NestOS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NetDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NetDOS",
+   "under": "started 2020.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NexNix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NexNix",
+   "under": "started 2022",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Night Kernel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Night Kernel",
+   "under": "started 2015.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Nightingale": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Nightingale",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NitrOS-9": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NitrOS-9",
+   "under": "started 1992",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NixBSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NixBSD",
+   "under": "started 2024",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Node Replicated Kernel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Node Replicated Kernel",
+   "under": "started 2015.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NonStop-UX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NonStop-UX [HP]",
+   "under": "vendor HP; started 1987.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Novell \"SuperNOS": [
@@ -418,12 +4700,219 @@
    "when": "2026-12-06"
   }
  ],
+ "Novix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Novix",
+   "under": "started 2024.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OIS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OIS",
+   "under": "a later name of WPS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OKL4": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OKL4",
+   "under": "started 2006",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OMOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OMOS [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OPUS5": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OPUS5 [Opus Systems]",
+   "under": "vendor Opus Systems; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ORK+": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ORK+",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ORVYL": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ORVYL",
+   "under": "started 1967",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS periment": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS|periment",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS-9": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS-9/68K [Microware]",
+   "under": "vendor Microware; started 1992",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/12": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/12",
+   "under": "a later name of PS/8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "OS/4 for 9000 series": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "OS/4 for 9000 series",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "OS/78": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/78 [DEC]",
+   "under": "vendor DEC; started 1978",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/K": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/K",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/M [Robotron]",
+   "under": "vendor Robotron; started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/MFT": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/MFT",
+   "under": "a later name of IBSYS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/MP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/MP [Solbourne]",
+   "under": "vendor Solbourne; started 1991",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/MVT": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/MVT [IBM]",
+   "under": "vendor IBM; started 1967",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/PCP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/PCP [IBM]",
+   "under": "vendor IBM; started 1967",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/RW": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/RW [Soviet Union]",
+   "under": "vendor Soviet Union; started 1974",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS/Z": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/Z",
+   "under": "started 2019",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS2005": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS2005 [Nokia]",
+   "under": "vendor Nokia; started 2005.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OS67": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS67",
+   "under": "started 2014.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSC245": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSC245 [Ferranti]",
+   "under": "vendor Ferranti; started 1960",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSD/BC": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSD/BC [Fujitsu]",
+   "under": "vendor Fujitsu; started 1976",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "OSE": [
@@ -434,12 +4923,359 @@
    "when": "2026-12-06"
   }
  ],
+ "OSEKturbo": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSEKturbo [Metrowerks]",
+   "under": "vendor Metrowerks; started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSF/1 AD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSF/1 AD [Locus Computing]",
+   "under": "vendor Locus Computing; started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSF/MK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSF/MK",
+   "under": "started 1993.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSII": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSII [Hitachi]",
+   "under": "vendor Hitachi; started 1968",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSII/VM": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSII/VM",
+   "under": "a later name of OSII",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSIV/ESPIII": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSIV/ESPIII [Fujitsu]",
+   "under": "vendor Fujitsu; started 1984.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSIV/F2": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSIV/F2 [Fujitsu]",
+   "under": "vendor Fujitsu; started 1977.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSIV/F4": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSIV/F4 [Fujitsu]",
+   "under": "vendor Fujitsu; started 1975.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSIV/F4 MSP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSIV/F4 MSP",
+   "under": "a later name of OSIV/F4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSIV/MSP-EX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSIV/MSP-EX",
+   "under": "a later name of OSIV/F4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSIV/X8": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSIV/X8 [Fujitsu]",
+   "under": "vendor Fujitsu; started 1975.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSIV/X8 FSP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSIV/X8 FSP",
+   "under": "a later name of OSIV/X8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OSSO": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OSSO",
+   "under": "started 1999.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OctaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OctaOS",
+   "under": "started 2009.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Octox": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Octox",
+   "under": "started 2023.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Omarchy": [
   {
    "source": "https://github.com/axvonx/nullion/issues/13#issuecomment-7879421549",
    "text": "Omarchy",
    "via": "HN title burst check (owner yes, 2026-12-20)",
    "when": "2026-12-20"
+  }
+ ],
+ "OmniOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OmniOS",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "On Time RTOS-32": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "On Time RTOS-32 [On Time Informatik]",
+   "under": "vendor On Time Informatik; started 1996",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Onem OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Onem OS",
+   "under": "started 2011.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Oniro": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Oniro",
+   "under": "started 2021.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Onix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Onix [Onyx Corp]",
+   "under": "vendor Onyx Corp; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Onyx": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Onyx",
+   "under": "started 2016",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Open UNIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Open UNIX",
+   "under": "a later name of UNIX System III",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OpenBeOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OpenBeOS",
+   "under": "started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OpenCatamount": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OpenCatamount [Sandia]",
+   "under": "vendor Sandia; started 2005",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OpenComRTOS/Virtuoso Next": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OpenComRTOS/Virtuoso Next [Altreonic]",
+   "under": "vendor Altreonic; started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OpenOSEK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "openOSEK",
+   "under": "started 2005.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OpenRTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OpenRTOS [Wittenstein]",
+   "under": "vendor Wittenstein; started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "OpenSXCE": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OpenSXCE",
+   "under": "a later name of MartUX",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Oric DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Oric DOS [Tangerine]",
+   "under": "vendor Tangerine; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Orion": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Orion (Andromeda kernel)",
+   "under": "started 2011.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Orion (L4 kernel)",
+   "under": "started 2007.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Orion (nyrarosu)",
+   "under": "started 2021.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Osker": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Osker",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ostin": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ostin",
+   "under": "started 2013.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "P4": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "P4",
+   "under": "started 1999.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PBS (Plattenbetriebssystem)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PBS (Plattenbetriebssystem) [Siemens]",
+   "under": "vendor Siemens; started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PC-BLIS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PC-BLIS",
+   "under": "started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PCUNIX/PCNX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PCUNIX/PCNX [Wendin]",
+   "under": "vendor Wendin; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PCVMS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PCVMS [Wendin]",
+   "under": "vendor Wendin; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "PDP-7 Unix": [
@@ -450,12 +5286,166 @@
    "when": "2026-12-06"
   }
  ],
- "PDP-8 4K Disk Monitor System": [
+ "PICOS18": [
   {
-   "source": "https://en.wikipedia.org/wiki/PDP-8_4K_Disk_Monitor_System",
-   "text": "Early computer operating system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PICOS18 [Pragmatic]",
+   "under": "vendor Pragmatic; started 2002.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PNX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PNX [Perq Systems]",
+   "under": "vendor Perq Systems; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "POK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "POK",
+   "under": "started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "POS (Primary OS)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "POS (Primary OS) [Hitachi]",
+   "under": "vendor Hitachi; started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PS/8": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PS/8 [DEC]",
+   "under": "vendor DEC; started 1971",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PacBSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PacBSD",
+   "under": "started 2012.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Paragon DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Paragon DOS [Paragon]",
+   "under": "vendor Paragon; started 1994.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Paragon OSF/1": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Paragon OSF/1 [Paragon]",
+   "under": "vendor Paragon; started 1992",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PatchworkOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PatchworkOS",
+   "under": "started 2023",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PathOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PathOS",
+   "under": "started 2020.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PatienceOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PatienceOS",
+   "under": "started 2022",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PebbleOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Pebble Operating System",
+   "under": "started 2011",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Pedigree": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Pedigree",
+   "under": "started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Perception": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Perception",
+   "under": "started 2022",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PetrOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PetrOS [Trumpet Software]",
+   "under": "vendor Trumpet Software; started 2001",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PhOS/PhosphurOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PhOS/PhosphurOS",
+   "under": "started 2002.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Pidi OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Pidi OS",
+   "under": "started 2021.03",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PilOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PilOS",
+   "under": "started 2015.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Pink": [
@@ -474,6 +5464,258 @@
    "when": "2026-12-07"
   }
  ],
+ "Plan 42": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Plan 42",
+   "under": "started 2011",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PlantOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PlantOS",
+   "under": "started 2024.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Playbit": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Playbit",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Plexus System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Plexus System [Plexus]",
+   "under": "vendor Plexus; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PlusOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PlusOS",
+   "under": "started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Pluto": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Pluto",
+   "under": "started 2019.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Pocket OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Pocket OS",
+   "under": "started 2011",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Pop!_OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Pop!_OS [System76]",
+   "under": "vendor System76; started 2017.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Poplar": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Poplar",
+   "under": "started 2017.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PotatOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PotatOS",
+   "under": "started 2024.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PoulpyOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PoulpyOS",
+   "under": "started 2021.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Preventa": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Preventa",
+   "under": "started 2006",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ProOSEK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ProOSEK [3SOFT/Elektrobit]",
+   "under": "vendor 3SOFT/Elektrobit; started 2003.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ProOSEK/TIME": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ProOSEK/time [3SOFT Elektrobit]",
+   "under": "vendor 3SOFT Elektrobit; started 2003.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Project_DragonFly_VOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Project_DragonFly_VOS",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PuddingOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PuddingOS",
+   "under": "started 2008.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Punix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Punix",
+   "under": "started 2008.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PyroOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PyroOS",
+   "under": "started 2012.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QNIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "QNIX [Spider Systems]",
+   "under": "vendor Spider Systems; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QNX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "QNX Neutrino RTOS",
+   "under": "a later name of QNX Neutrino",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QUNIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "QUNIX [QNX Software]",
+   "under": "vendor QNX Software; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QWORD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "qword",
+   "under": "started 2018.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Quantix-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Quantix-OS",
+   "under": "started 2024.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Quasar": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Quasar",
+   "under": "started 2013.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Quilt OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Quilt OS",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RACS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RACS",
+   "under": "started 1966",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RBM (Real-Time Batch Monitor)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RBM (Real-Time Batch Monitor) [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1970",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RC 4000 Monitor System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RC 4000 MS [Regnecentralen]",
+   "under": "vendor Regnecentralen; started 1969",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "RCA TSOS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -482,12 +5724,309 @@
    "when": "2026-12-06"
   }
  ],
+ "REAL": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "REAL",
+   "under": "started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "REAL/IX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "REAL/IX [AEG]",
+   "under": "vendor AEG; started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RISC OS 2": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RISC OS 2",
+   "under": "a later name of Arthur",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RISC OS 3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RISC OS 3",
+   "under": "a later name of Arthur",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RISC OS 4": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RISC OS 4",
+   "under": "a later name of Arthur",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RISC OS 5 / RISC OS Open": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RISC OS 5 [Castle Technology]/ RISC OS Open",
+   "under": "vendor Castle Technology; started 2002.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RISC OS 6": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RISC OS 6",
+   "under": "a later name of Arthur",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RMOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RMOS [Siemens]",
+   "under": "vendor Siemens; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RPS (IBM Series/1)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RPS (IBM Series/1) [IBM]",
+   "under": "vendor IBM; started 1976",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RSX-11D": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RSX-11D",
+   "under": "a later name of RSX-15",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RSX-11M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RSX-11M [DEC]",
+   "under": "vendor DEC; started 1971.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RSX-11M-PLUS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RSX-11M+ [DEC]",
+   "under": "vendor DEC; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RSX-15": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RSX-15 [DEC]",
+   "under": "vendor DEC; started 1970.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RSX-20F": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RSX-20F [DEC]",
+   "under": "vendor DEC; started 1975.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RSX180": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RSX180",
+   "under": "started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RT-MINIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RT-MINIX",
+   "under": "started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RT/EMT": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RT/EMT [Human Computing Resources]",
+   "under": "vendor Human Computing Resources; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RTA-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RTA-OS [ETAS]",
+   "under": "vendor ETAS; started 2000.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RTA-OSEK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RTA-OSEK [ETAS]",
+   "under": "vendor ETAS; started 2002.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "RTLinux": [
   {
    "source": "https://en.wikipedia.org/wiki/RTLinux",
    "text": "Real-time operating system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "RTOS-UH": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RTOS-UH",
+   "under": "started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RTS/8": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RTS/8",
+   "under": "a later name of SRT8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RTUX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RTUX [Emerge Systems]",
+   "under": "vendor Emerge Systems; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RX/V": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RX/V",
+   "under": "started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RYMOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RYMOS",
+   "under": "started 2003.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RadioOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RadioOS",
+   "under": "started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Rainbow": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Rainbow",
+   "under": "started 1994",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Real-Time UNIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Real Time UNIX [Concurrent]",
+   "under": "vendor Concurrent; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Realme Wearable OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Realme Wearable OS",
+   "under": "started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Reaver OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Reaver OS",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RedLeaf": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Redleaf",
+   "under": "started 2019.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Reenix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Reenix",
+   "under": "started 2014.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Regulus": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Regulus [Alcyon]",
+   "under": "vendor Alcyon; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Resea": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Resea",
+   "under": "started 2019.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Research Unix": [
@@ -564,6 +6103,69 @@
    "when": "2026-12-06"
   }
  ],
+ "RetrOS-32": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RetrOS-32",
+   "under": "started 2022.5.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Retro Rocket": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Retro Rocket",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RetroBSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RetroBSD",
+   "under": "started 2008.12.31",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RezOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RezOS",
+   "under": "started 2022.5.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RhinOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RhinOS",
+   "under": "started 2009.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Rhombus": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Rhombus",
+   "under": "started 2009.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ridge Operating System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ridge Operating System",
+   "under": "started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Rump kernel": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -579,6 +6181,150 @@
    "when": "2026-12-06"
   }
  ],
+ "Rumprun": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Rumprun",
+   "under": "started 2013.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RustOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RustOS",
+   "under": "started 2013.5.26",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Rustboot": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Rustboot",
+   "under": "started 2013.5.26",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RustyHermut": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RustyHermut",
+   "under": "started 2015.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Rux": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Rux",
+   "under": "started 2016.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RxDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RxDOS",
+   "under": "started 1990",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SAX OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SAX OS",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SCOMP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SCOMP [BAE Systems]",
+   "under": "vendor BAE Systems; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SCP-IBE": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SCP-IBE [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SCP/M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SCP/M [Robotron]",
+   "under": "vendor Robotron; started 1984.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SECOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SECOS",
+   "under": "started 2000",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SEPIA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SEPIA [Kolter Electronic]",
+   "under": "vendor Kolter Electronic; started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SEPP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SEPP (VM/SE) [IBM]",
+   "under": "vendor IBM; started 1978",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SIDIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SIDIX",
+   "under": "started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SINTRAN I": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SINTRAN I [Norsk Data]",
+   "under": "vendor Norsk Data; started 1968",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SIOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SIOS [Robotron]",
+   "under": "vendor Robotron; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "SODA OS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -587,12 +6333,321 @@
    "when": "2026-12-06"
   }
  ],
+ "SORIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SORIX [Siemens]",
+   "under": "vendor Siemens; started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SPP-UX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SPP-UX [Convex]",
+   "under": "vendor Convex; started 1994",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SPSYS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SPSYS",
+   "under": "started 1974.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "SRI-NOSC Unix": [
   {
    "source": "https://www.tuhs.org/UnixTree",
    "text": "SRI-NOSC Unix",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "SRT8": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SRT8 [DEC]",
+   "under": "vendor DEC; started 1974.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ST-DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ST-DOS",
+   "under": "started 2023",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "STSS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "STSS",
+   "under": "started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SUNIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SUNIX [SGS-Ates]",
+   "under": "vendor SGS-Ates; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SUNMOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Cougar",
+   "under": "a later name of SUNMOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "PUMA",
+   "under": "a later name of SUNMOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SYS-PSA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SYS-PSA [Robotron]",
+   "under": "vendor Robotron; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SYSMIC": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SYSMIC [R2E]",
+   "under": "vendor R2E; started 1973",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TWINServer",
+   "under": "a later name of SYSMIC",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SafaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SafaOS",
+   "under": "started 2024.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SafeRTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SafeRTOS [Wittenstein]",
+   "under": "vendor Wittenstein; started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SanOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Sanos",
+   "under": "started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sartoris": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Sartoris",
+   "under": "started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SavaJe": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SavaJe",
+   "under": "started 1999",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sciopta RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SCIOPTA RTOS",
+   "under": "started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ScorchOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ScorchOS",
+   "under": "started 2008.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SeaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SeaOS",
+   "under": "started 2012",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SegfaultOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SegfaultOS",
+   "under": "started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SepaeOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SepaeOS",
+   "under": "started 2022",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Serbian GNU/Linux": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "Serena": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Serena",
+   "under": "started 2022.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Serpent OS": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "Share/43": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Share/43 [Remington]",
+   "under": "vendor Remington; started 1951",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Share/7": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Share/7 [Remington]",
+   "under": "vendor Remington; started 1951",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Shookos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Shookos",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Silcos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Silcos",
+   "under": "started 2017",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Simple OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Simple OS",
+   "under": "started 2013.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Simultaneous Operating System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Simultaneous Operating System (SIOS) [Control Data]",
+   "under": "vendor Control Data; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SingOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SingOS",
+   "under": "started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SivelkiriaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SivelkiriaOS",
+   "under": "started 2019",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Snowdrop OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Snowdrop OS",
+   "under": "started 2016",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Solar OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Solar OS",
+   "under": "started 2004",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Solaris": [
@@ -610,12 +6665,296 @@
    "when": "2026-12-06"
   }
  ],
+ "Sombrero": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Sombrero",
+   "under": "started 1996",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SpecOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SpecOS",
+   "under": "started 2024.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sphinx": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Sphinx [Data General]",
+   "under": "vendor Data General; started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SqueakNOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SqueakNOS",
+   "under": "started 2001",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SqueakOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SqueakOS",
+   "under": "started 1999",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "StarBSD": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "StarBSD",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "StardustOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "StardustOS",
+   "under": "started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Starina": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Starina",
+   "under": "started 2024.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "StarlungOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "StarlungOS",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SteinsOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SteinsOS",
+   "under": "started 2021.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Stellix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Stellix [Stardent]",
+   "under": "vendor Stardent; started 1982",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "StreamOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "StreamOS",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sugar-UX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Sugar-UX",
+   "under": "started 2025.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SuperDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SuperDOS",
+   "under": "started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SvarDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SvarDOS (EDR-DOS-based)",
+   "under": "started 2024.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SvarDOS (FreeDOS-based)",
+   "under": "a later name of Svarog386",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SynestiaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SynestiaOS",
+   "under": "started 2020.04",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Synthesis": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Synthesis",
+   "under": "started 1992.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "System/32": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "System/32 [IBM]",
+   "under": "vendor IBM; started 1975",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "System/88 OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "System/88 OS [IBM]",
+   "under": "vendor IBM; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TC/IX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TC/IX [Control Data]",
+   "under": "vendor Control Data; started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TCL RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TCL RTOS",
+   "under": "started 2017",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TDOS (Tape Disk OS) [Hitachi]",
+   "under": "vendor Hitachi; started 1965",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TDOS",
+   "under": "started 1969",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "THIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Thix",
+   "under": "started 1995",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "THU uCore OS Plus": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "THU uCore OS Plus",
+   "under": "started 2012.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TI System V": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TI System V [Texas Instruments]",
+   "under": "vendor Texas Instruments; started 1986",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "TI-RTOS Kernel": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "TI-RTOS Kernel",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TMach": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TMach [Trusted Information Systems]",
+   "under": "vendor Trusted Information Systems; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TNIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TNIX [Tektronix]",
+   "under": "vendor Tektronix; started 1980",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TOPPERS/OSEK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TOPPERS-OSEK",
+   "under": "started 2004.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TOS/360": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "SSX/VSE",
+   "under": "a later name of TOS/360",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TOS/M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TOS/M [Robotron]",
+   "under": "vendor Robotron; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "TSS": [
@@ -626,12 +6965,426 @@
    "when": "2026-12-07"
   }
  ],
+ "TUD:OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TUD:OS",
+   "under": "started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TXDS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TX990/TXDS [Texas Instruments]",
+   "under": "vendor Texas Instruments; started 1975",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TYMCOM-X": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TYMCOM-X [Tymshare]",
+   "under": "vendor Tymshare; started 1975",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TacOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TacOS",
+   "under": "started 2024.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tachyon": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "tachyon",
+   "under": "started 2011",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TachyonOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TachyonOS",
+   "under": "started 2015",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tape Director": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Tape Director (WHIRLWIND I)",
+   "under": "started 1955",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Thor OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Thor OS",
+   "under": "started 2013.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Thoroughbred/OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Thoroughbred/OS [Omega]",
+   "under": "vendor Omega; started 1983",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tifflin": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Tifflin",
+   "under": "started 2014.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tilck": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Tilck",
+   "under": "started 2016.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TinkerOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TinkerOS",
+   "under": "a later name of ",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TomOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TomOS",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Topix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Topix [Sequioa]",
+   "under": "vendor Sequioa; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Torsion": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Torsion",
+   "under": "started 2000",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Trampoline": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Trampoline",
+   "under": "started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TravorOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TravorOS",
+   "under": "started 2017",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TriangleOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TriangleOS",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tribblix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Tribblix",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Trinix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Trinix",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Trion": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Trion",
+   "under": "started 2003.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Trioz OSEK RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Trioz OSEK RTOS [Trioztech]",
+   "under": "vendor Trioztech; started 2008",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Trusted IRIX/B": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Trusted IRIX/B [SGI]",
+   "under": "vendor SGI; started 1995.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Trusty": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TrustyOS [Google]",
+   "under": "vendor Google; started 2013.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tupai": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Tupai",
+   "under": "started 2018.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Twizzler": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Twizzler",
+   "under": "started 2021.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tyndur": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Tyndur",
+   "under": "started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TypOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "TypOS",
+   "under": "started 2021.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tysos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Tysos",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UHC Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UHC Unix [UHC]",
+   "under": "vendor UHC; started 1987",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UMAX 4.3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UMAX 4.3 [Encore]",
+   "under": "vendor Encore; started 1986.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UMAX V": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UMAX V [Encore]",
+   "under": "vendor Encore; started 1986.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UNICOS/MAX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Unicos MAX [Cray]",
+   "under": "vendor Cray; started 1993.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UNICOS/mk": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Unicos/mk [Cray]",
+   "under": "vendor Cray; started 1996.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UNICOS/mp": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Unicos/mp [Cray]",
+   "under": "vendor Cray; started 2002.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UNIX RTR": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UNIX RTR",
+   "under": "a later name of DMERT",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "UNIX System V": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "System V Release 4.2MP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UNIX/TS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UNIX/TS",
+   "under": "started 1975",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UTEK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UTEK [Tektronix]",
+   "under": "vendor Tektronix; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UTM (Universal Time-Sharing Monitor)": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UTM (Universal Time-Sharing Monitor) [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1970",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UTS/M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UTS/M [Fujitsu]",
+   "under": "vendor Fujitsu; started 1985.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UTS/VM": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UTS/VM [Mitsubishi]",
+   "under": "vendor Mitsubishi; started 1974",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UZIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UZIX",
+   "under": "started 1997",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Uinxed-Kernel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Uinxed-Kernel",
+   "under": "started 2024",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ultibo Core": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ultibo Core",
+   "under": "started 2016",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ultra": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ultra",
+   "under": "started 2023.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UltraLegacy": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UltraLegacy",
+   "under": "started 2020.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Ultrix-11": [
@@ -642,12 +7395,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Ultrix-32M": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Ultrix 32M [DEC]",
+   "under": "vendor DEC; started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Uni Orion OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Uni Orion OS",
+   "under": "a later name of ",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "UniPlus+ System V": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "UniPlus System V [UniSoft]",
+   "under": "vendor UniSoft; started 1981",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "UniProton": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "Uniproton",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Unison RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Unison RTOS [RoweBots]",
+   "under": "vendor RoweBots; started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Unisys UNIX": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Unisys Unix [Unisys]",
+   "under": "vendor Unisys; started 1991",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Unite RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Unite RTOS",
+   "under": "started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Unix": [
@@ -670,12 +7477,57 @@
    "when": "2026-12-06"
   }
  ],
+ "Unleashed": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Unleashed",
+   "under": "started 2018.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Unraid": [
   {
    "source": "https://en.wikipedia.org/wiki/Unraid",
    "text": "Linux-based operating system for network-attached storage",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Urbit": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Urbit",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "V/386": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "V/386",
+   "under": "started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "V2_OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "V2_OS",
+   "under": "started 1999",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "V7/x86": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "V7/x86",
+   "under": "started 1999",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "V7M": [
@@ -686,12 +7538,129 @@
    "when": "2026-12-07"
   }
  ],
+ "VEKOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VEKOS",
+   "under": "started 2024.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VM-CP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "BSEPP (VM/BSE) [IBM]",
+   "under": "vendor IBM; started 1978",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VM/ESA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VM/ESA",
+   "under": "a later name of CP/CSS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VM/IS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VM/IS",
+   "under": "started 1989.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "VM/IX": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "VM/IX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VM/SP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VM/SP",
+   "under": "a later name of CP/CSS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VM/XA MA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VM/XA MA",
+   "under": "a later name of CP/CSS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VM/XA SF": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VM/XA SF",
+   "under": "a later name of CP/CSS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VM/XA SP": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VM/XA SP",
+   "under": "a later name of CP/CSS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VME/B": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VME/B [ICL]",
+   "under": "vendor ICL; started 1974",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VME2900/OpenVME": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VME2900/OpenVME",
+   "under": "a later name of VME/B",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VMEexec": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VMEexec [Motorola]",
+   "under": "vendor Motorola; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VMS/As": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VMS/As",
+   "under": "a later name of VMS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VMS/ES": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VMS/ES",
+   "under": "a later name of VMS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "VOS": [
@@ -702,12 +7671,84 @@
    "when": "2026-12-06"
   }
  ],
+ "VOS2": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VOS2 [Hitachi]",
+   "under": "vendor Hitachi; started 1975.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "VP/MS": [
   {
    "source": "https://en.wikipedia.org/wiki/VP/MS",
    "text": "VP/MS",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "VRX/E": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VRX/E",
+   "under": "a later name of VRX",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VSE/ESA": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VSE/ESA",
+   "under": "a later name of TOS/360",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VSPworks": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VSPworks [Wind River Systems]",
+   "under": "vendor Wind River Systems; started 2002.3",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Valix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Valix",
+   "under": "started 2009",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Valkyrie": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Valkyrie",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Vanadinite": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Vanadinite",
+   "under": "started 2020.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Vanadium OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Vanadium OS",
+   "under": "started 2016.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Version 6 Unix": [
@@ -724,6 +7765,96 @@
    "when": "2026-12-06"
   }
  ],
+ "Viewpoint/GlobalView": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Viewpoint/GlobalView [Xerox]",
+   "under": "vendor Xerox; started 1985",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Vinix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Vinix",
+   "under": "started 2021",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VirtualLogix C5": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VirtualLogix C5 [Jaluna]",
+   "under": "vendor Jaluna; started 2002.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Virtuoso RTOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Virtuoso RTOS [Eonic]",
+   "under": "vendor Eonic; started 1991",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "VxWorks AE653": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "VxWorks AE [Wind River Systems]",
+   "under": "vendor Wind River Systems; started 2000.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "WISDOM": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "WISDOM",
+   "under": "started 2003.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "WMCS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "WMCS [WICAT]",
+   "under": "vendor WICAT; started 1982.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Wanix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "wanix",
+   "under": "started 2025",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Wendin-DOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Wendin-DOS [Wendin]",
+   "under": "vendor Wendin; started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "WiNGS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "WiNGS",
+   "under": "started 2002",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Windows": [
   {
    "source": "https://en.wikipedia.org/wiki/Windows_Server",
@@ -732,12 +7863,704 @@
    "when": "2026-12-07"
   }
  ],
+ "Windows Mobile 5": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Windows Mobile 5",
+   "under": "a later name of Pocket PC",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Windows Mobile 6": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Windows Mobile 6.x",
+   "under": "a later name of Pocket PC",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "WingOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "WingOS",
+   "under": "started 2022.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Winix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Winix",
+   "under": "started 2017.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Wollongong Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Wollongong Unix",
+   "under": "started 1977",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Workbench 2": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Workbench 2",
+   "under": "a later name of Workbench",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Workbench 3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Workbench 3",
+   "under": "a later name of Workbench",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "WrmOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "WrmOS",
+   "under": "started 2010.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XDI": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XDI [Crescendo Communications]",
+   "under": "vendor Crescendo Communications; started 1990",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XDOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XDOS",
+   "under": "started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XENUS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XENUS",
+   "under": "started 2016.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XEOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XEOS",
+   "under": "started 2015",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XJ380 OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XJ380 OS",
+   "under": "started 2022",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XOK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XOK",
+   "under": "started 1995",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XOmB": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XOmB",
+   "under": "started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XTS-200": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XTS-200",
+   "under": "a later name of SCOMP",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "XTS-300": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XTS-300",
+   "under": "a later name of SCOMP",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xbox system software": [
+  {
+   "source": "model memory",
+   "under": "rejected under the old card, which excluded distributions and releases",
+   "via": "os-tree.py --rejudge",
+   "when": "2026-12-21"
+  }
+ ],
+ "XenevaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "XenevaOS",
+   "under": "started 2023.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Yamit": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Yamit",
+   "under": "started 2002.5",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "YaxOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "YaxOS",
+   "under": "started 2018.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ZENY Unix": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ZENY Unix",
+   "under": "started 1992",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ZachOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ZachOS",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ZealOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ZealOS",
+   "under": "a later name of ",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ZeldaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ZeldaOS",
+   "under": "started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ZeppOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Amazfit OS (non-Android) [Huawei]",
+   "under": "vendor Huawei; started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Zeus": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Zeus [Zilog]",
+   "under": "vendor Zilog; started 1979.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Zot OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Zot OS",
+   "under": "started 2003",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ZygOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ZygOS",
+   "under": "started 2017",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ackOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ackOS",
+   "under": "started 2020.08",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "awooOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "awooOS",
+   "under": "started 2018.12.29",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "bcos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "bcos",
+   "under": "started 2005",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "bkernel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "bkernel",
+   "under": "started 2015.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "cavOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "cavOS",
+   "under": "started 2021.10.13",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "clive": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "clive",
+   "under": "started 2015.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "clix OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "clix OS [iriver]",
+   "under": "vendor iriver; started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "colorForth": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "colorForth OS",
+   "under": "started 2001",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "d264b": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "d264b",
+   "under": "started 2013",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "doesmu": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "doesmu",
+   "under": "started 1994",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "drex": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "drex",
+   "under": "started 2002.10",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "duckOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "duckOS",
+   "under": "started 2020.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "eTRON": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "eTRON",
+   "under": "started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "eXpOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "eXpOS",
+   "under": "started 2010",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "eduOS-rs": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "eduOS-rs",
+   "under": "started 2017.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "eggos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "eggos",
+   "under": "started 2020.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "embOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "embOS [Segger]",
+   "under": "vendor Segger; started 1993",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ev3OSEK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ev3OSEK",
+   "under": "started 2016",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "fdpp": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "fdpp",
+   "under": "started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "fsaos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "fsaos",
+   "under": "started 2014",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "hhuOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "hhuOS",
+   "under": "started 2018.03",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "intermezzOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "intermezzOS",
+   "under": "started 2015.10",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "langOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "langOS",
+   "under": "started 2015",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "mKernel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "mKernel",
+   "under": "started 2007.11",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "maestro": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "maestro",
+   "under": "started 2018.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "mattOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "mattOS",
+   "under": "started 2010",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "mkfreeOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "mkfreeOS",
+   "under": "started 2020",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
  "nsys kernel": [
   {
    "source": "https://www.tuhs.org/UnixTree",
    "text": "The 'nsys' Kernel",
    "via": "authority-finds.py (operating-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "nxtOSEK": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "nxtOSEK",
+   "under": "started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ominOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ominOS",
+   "under": "started 2006.7",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "osCAN": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "osCAN [Vector Informatik]",
+   "under": "vendor Vector Informatik; started 2001.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "pSOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "pSOSystem",
+   "under": "a later name of pSOS",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "penOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "penOS",
+   "under": "started 1991",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "plain-OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "plain-OS",
+   "under": "started 2021.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "pranaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "pranaOS",
+   "under": "started 2021.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "purgatorio": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "purgatorio",
+   "under": "started 2018",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "r3": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "r3",
+   "under": "started 2021.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "rCore": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "rCore",
+   "under": "started 2017.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "racaOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "racaOS",
+   "under": "started 2024",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "redshirt": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Redshirt",
+   "under": "started 2019.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "rkernel": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "rkernel",
+   "under": "started 2021.4",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "rou2exOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "rou2exOS",
+   "under": "started 2025.4.26",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "rxv64": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "rxv64",
+   "under": "started 2006.6",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "smiddyOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "smiddyOS",
+   "under": "started 2005.8",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "swift-project1": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "swift-project1",
+   "under": "started 2015.1",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ultronOS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ultronOS",
+   "under": "started 2016.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "xMach": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "xMach",
+   "under": "started 1996.12",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "yhos": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "yhos",
+   "under": "started 2025.2.2",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "µC/OS": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "MicroC/OS [Micrium]",
+   "under": "vendor Micrium; started 1991",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "μC/OS-II": [
@@ -754,6 +8577,24 @@
    "text": "μC/OS-III",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "μITRON": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "microITRON",
+   "under": "started 1984",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "μVelOSity": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "micro-velOSity [Green Hills Software]",
+   "under": "vendor Green Hills Software; started 1999.9",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ]
 }

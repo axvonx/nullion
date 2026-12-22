@@ -275,6 +275,26 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Real 802.1DP aerospace TSN project; strip the [edit] artifact"
+  },
+  {
+   "first_why": "Real 802.1DP, but the text includes an [edit] scrape artifact",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.1DP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Real 802.1DP aerospace TSN project; strip the [edit] artifact"
+  }
+ ],
+ "802.1Qav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Real 802.1Q amendment: forwarding and queuing enhancements for time-sensitive streams (AVB)."
   }
  ],
  "EPON": [
@@ -301,6 +321,17 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Name of the 802.1Qbg amendment"
+  },
+  {
+   "first_why": "Common name for 802.1Qbg amendment",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.1Qbg",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Name of the 802.1Qbg amendment"
   }
  ],
  "Ethernet (IEEE 802.3)": [
@@ -310,6 +341,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:58 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:32 UTC",
+   "why": ""
   }
  ],
  "Ethernet in the First Mile (IEEE 802.3ah)": [
@@ -318,6 +356,13 @@
    "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:32 UTC",
    "why": ""
   }
  ],
@@ -358,6 +403,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:58 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:32 UTC",
+   "why": ""
   }
  ],
  "IEEE 802.1AC-2012": [
@@ -368,6 +420,14 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Dated edition of 802.1AC"
+  },
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "2012 edition of 802.1AC."
   }
  ],
  "IEEE 802.1AC-2016": [
@@ -378,6 +438,14 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Dated edition of 802.1AC"
+  },
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "2016 edition of 802.1AC."
   }
  ],
  "IEEE 802.1AC-2016/Cor 1-2018": [
@@ -388,6 +456,14 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Corrigendum revision of 802.1AC; version string"
+  },
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Corrigendum edition of 802.1AC (MAC Service Definition)."
   }
  ],
  "IEEE 802.1B-1992": [
@@ -398,6 +474,14 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Dated edition of 802.1B"
+  },
+  {
+   "of": "802.1B",
+   "outcome": "left: alias of '802.1B', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Year-suffixed edition of historical 802.1B (LAN management)."
   }
  ],
  "IEEE 802.1E-1990": [
@@ -408,6 +492,14 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Dated edition of 802.1E"
+  },
+  {
+   "of": "802.1E",
+   "outcome": "left: alias of '802.1E', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Year-suffixed edition of historical 802.1E (system load protocol)."
   }
  ],
  "IEEE 802.1F-1993": [
@@ -418,6 +510,14 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Dated edition of 802.1F"
+  },
+  {
+   "of": "802.1F",
+   "outcome": "left: alias of '802.1F', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Year-suffixed edition of 802.1F (management information definitions)."
   }
  ],
  "IEEE 802.1G-1996": [
@@ -428,6 +528,14 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Dated edition of 802.1G"
+  },
+  {
+   "of": "802.1G",
+   "outcome": "left: alias of '802.1G', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Year-suffixed edition of 802.1G (remote MAC bridging)."
   }
  ],
  "IEEE 802.21 (Media Independent Handover)": [
@@ -436,6 +544,13 @@
    "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:32 UTC",
    "why": ""
   }
  ],
@@ -454,6 +569,13 @@
    "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:32 UTC",
    "why": ""
   }
  ],
@@ -478,6 +600,17 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Name of the 802.1ak amendment"
+  },
+  {
+   "first_why": "Name of 802.1ak amendment; not an 802 number",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "802.1ak",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "Name of the 802.1ak amendment"
   }
  ],
  "P802.1aa": [
@@ -489,6 +622,16 @@
    "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
    "verdict": "accept",
    "when": "2026-12-18 02:58 UTC",
+   "why": "Real IEEE 802.1 project, an amendment to 802.1X"
+  },
+  {
+   "first_why": "Project designation with P prefix; may be a withdrawn draft",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 05:32 UTC",
    "why": "Real IEEE 802.1 project, an amendment to 802.1X"
   }
  ],
@@ -502,6 +645,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:58 UTC",
    "why": "802.1r, real 802.1 amendment project (GPRP), listed on IEEE 802.1 page"
+  },
+  {
+   "first_why": "Project designation with P prefix; may be a withdrawn draft",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "802.1r, real 802.1 amendment project (GPRP), listed on IEEE 802.1 page"
   }
  ],
  "P802.1y": [
@@ -514,6 +667,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:58 UTC",
    "why": "802.1y, real 802.1D maintenance amendment project listed on IEEE 802.1 page"
+  },
+  {
+   "first_why": "Project designation with P prefix; may be a withdrawn draft",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 05:32 UTC",
+   "why": "802.1y, real 802.1D maintenance amendment project listed on IEEE 802.1 page"
   }
  ],
  "P802.1z": [
@@ -525,6 +688,16 @@
    "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
    "verdict": "accept",
    "when": "2026-12-18 02:58 UTC",
+   "why": "802.1z, real 802.1 project listed on IEEE 802.1 page; withdrawn still counts"
+  },
+  {
+   "first_why": "Project designation with P prefix; may be a withdrawn draft",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 05:32 UTC",
    "why": "802.1z, real 802.1 project listed on IEEE 802.1 page; withdrawn still counts"
   }
  ],
@@ -561,6 +734,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:58 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:32 UTC",
+   "why": ""
   }
  ],
  "Wake-up Radio (WUR)": [
@@ -583,6 +763,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:58 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:32 UTC",
+   "why": ""
   }
  ],
  "Wi-Fi 5 (802.11ac)": [
@@ -591,6 +778,13 @@
    "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:32 UTC",
    "why": ""
   }
  ]

@@ -9,6 +9,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown name; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Unknown name; possibly an AI agent terminal app; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Unknown name; no source confirms it is a terminal emulator"
   }
  ],
  "AlphaCom": [
@@ -29,6 +39,15 @@
    "why": "CBterm is a terminal emulator for Commodore BBS hosts per Wikipedia."
   }
  ],
+ "Cathode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Cathode is a real macOS retro terminal emulator app"
+  }
+ ],
  "Conterm": [
   {
    "first_why": "Unknown; cannot confirm it is a terminal emulator.",
@@ -39,6 +58,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown name; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Unknown; cannot confirm it is a terminal emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Unknown name; no source confirms it is a terminal emulator"
+  }
+ ],
+ "DomTerm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "DomTerm is a real web-based terminal emulator"
   }
  ],
  "Kaku": [
@@ -51,6 +89,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Kaku: WezTerm-based terminal emulator aimed at AI coding workflows"
+  }
+ ],
+ "Kuake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Kuake is a real KDE/Qt drop-down terminal emulator"
   }
  ],
  "Moro": [
@@ -75,6 +122,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Odytty unknown; cannot confirm it is an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],
  "OnePilot": [
@@ -87,6 +144,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Server-management app; unclear whether it is a terminal emulator"
+  },
+  {
+   "first_why": "OnePilot is an iOS app for managing servers/agents; not clearly an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Server-management app; unclear whether it is a terminal emulator"
+  }
+ ],
+ "SwiftTerm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "SwiftTerm is a real Swift terminal emulator library and app"
   }
  ],
  "https://apps.kde.org/kwi/": [
@@ -96,6 +172,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Kwi is a KDE terminal emulator app; name is Kwi."
+  },
+  {
+   "first_why": "URL, not a typeable name; program behind it unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Bare URL, not a typeable name; program identity unclear"
   }
  ],
  "https://github.com/endaaman/tym/": [
@@ -105,6 +191,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "tym is a VTE-based Lua-configurable terminal emulator; name is tym."
+  },
+  {
+   "first_why": "URL; tym is a real VTE terminal, but this line is a link",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Bare URL; tym belongs as its own name, not as a link"
   }
  ],
  "https://gitlab.com/dphillips/paramano": [
@@ -126,6 +222,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "GT5 is a GTK terminal emulator listed on Arch wiki."
+  },
+  {
+   "first_why": "URL, not a typeable name; project identity unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "URL for gt5, a disk-usage tool, not a terminal emulator"
   }
  ],
  "https://maxmcd.github.io/webtty/": [
@@ -150,6 +256,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Vanitty is a terminal-related project, but its nature is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],
  "https://wess.io/sinclair/": [
@@ -162,6 +278,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Sinclair is a terminal-like project by wess; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],
  "https://www.muppetlabs.com/~breadbox/software/chd.html": [
@@ -171,6 +297,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "chd is a Linux terminal emulator by Brian Raiter (breadbox)."
+  },
+  {
+   "first_why": "URL to a small tool page; not a clear named emulator",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "URL for breadbox's chd utility, not a terminal emulator"
   }
  ],
  "https://www.nongnu.org/gap/terminal/": [
@@ -180,6 +316,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "GAP terminal is a GNUstep terminal emulator listed on Arch wiki."
+  },
+  {
+   "first_why": "URL; likely GNUstep Terminal, but the line is a link",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Bare URL; GNUstep Terminal should be listed by its name"
   }
  ],
  "iSH": [
@@ -201,6 +347,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "xavionsfcronq is a terminal emulator listed on Arch wiki."
+  },
+  {
+   "first_why": "Obscure name with URL alias; cannot confirm it is a terminal emulator",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Site-path fragment from a URL, not a named terminal emulator"
   }
  ]
 }

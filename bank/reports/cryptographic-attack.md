@@ -279,3 +279,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cryptographic-attack.md: 2.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:19 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.))
+
+- Accepted into their suggested tiers as (auto), no source names them (24): Bernstein's cache-timing attack, Flush+Flush, Frey-Rück attack, HEIST, Joux's multicollision attack, Kelsey-Schneier second-preimage attack, MOV attack, PTW attack, Pollard's p-1 algorithm, Raccoon attack, SLOTH, Zombie POODLE, chopchop attack, correlation power analysis, crib dragging, expandable message attack, forbidden attack, generalized birthday attack, Herding attack, Identical-prefix collision attack, Lattice attack, Nonce reuse attack, Template attack, Zero-correlation linear cryptanalysis.
+- Folded into an existing answer as an alias (3): Oechslin's rainbow table tradeoff -> rainbow table, Vaudenay's padding oracle attack -> padding oracle attack, Twist attack -> invalid curve attack.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-attack.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

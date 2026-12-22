@@ -13,13 +13,13 @@ id: memory-consistency-model · domain: os-systems · status: approved
 ## Null pointer exception
 - Java memory model | JMM | JSR-133 | Java memory model JSR-133 (auto)
 - x86-TSO | Total store order | total store ordering | x86 total store ordering (auto)
-- C++11 memory model | C11 memory model | C++ memory model | C/C++11 memory model (auto)
+- C++11 memory model | C11 memory model | C++ memory model | C/C++11 memory model | Rust memory model (auto)
 - ARMv8 | ARM memory model | ARMv8 memory model | AArch64 memory model | AArch64 | ARM64 (auto)
 - Go memory model | Golang memory model | Go language memory model (auto)
 - processor consistency (auto)
 - causal memory | Causal consistency (auto)
 - linearizability | linearisability | linearizable | Linearisable (auto)
-- SPARC TSO (auto)
+- SPARC TSO | SPARC Total Store Order (auto)
 - JavaScript memory model | ECMAScript memory model | JS memory model (auto)
 - weak ordering | Weak Memory Ordering (WMO) | WMO | Weak consistency (auto)
 - release-acquire model | Acquire release (auto)
@@ -32,12 +32,13 @@ id: memory-consistency-model · domain: os-systems · status: approved
 ## Race condition
 - z/Architecture memory model | s390x memory model (auto)
 - UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
+- RISC-V Ztso | RISC-V TSO (auto)
 
 ## Heisenbug
 - AMDGPU memory model (auto)
 - scope consistency (auto)
 - lazy release consistency | LRC (auto)
-- RCpc (auto)
+- RCpc | release consistent processor consistent (auto)
 - DRF-1 (auto)
 - SPARC PSO | PSO | Partial Store Order (auto)
 - lazy caching (auto)
@@ -45,7 +46,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - home-based lazy release consistency | HLRC (auto)
 - automatic update release consistency | AURC (auto)
 - hybrid consistency (auto)
-- RCsc (auto)
+- RCsc | release consistent sequentially consistent (auto)
 - mixed consistency (auto)
 - HRF-direct (auto)
 - HRF-indirect (auto)
@@ -60,7 +61,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - IBM POWER memory model | POWER memory model | PowerPC memory model | POWER (auto)
 - PRAM consistency | Pipelined RAM consistency | Pipelined RAM | PRAM | FIFO consistency (auto)
 - OpenCL memory model (auto)
-- DRF-0 (auto)
+- DRF-0 | DRF-SC | Data-race-free (auto)
 - C# memory model (auto)
 - ARMv7 memory model (auto)
 - LLVM memory model (auto)
@@ -78,6 +79,9 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - OCaml memory model (auto)
 - WebAssembly memory model | Wasm memory model (auto)
 - slow memory (auto)
+- DRFrlx (auto)
+- Delayed consistency (auto)
+- z/Architecture storage model | IBM z/Architecture memory model (auto)
 
 ## Bit Flip
 - entry consistency
@@ -85,3 +89,6 @@ id: memory-consistency-model · domain: os-systems · status: approved
 
 ## Inbox
 - Delta consistency (suggested: race)
+- Flat model (suggested: race)
+- Flowing model (suggested: heisenbug)
+- Properly labeled models (suggested: heisenbug)

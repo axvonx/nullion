@@ -7,6 +7,14 @@
    "when": "2026-12-06"
   }
  ],
+ "BaseBean": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Busy waiting": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
@@ -46,6 +54,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Entity-Attribute-Value": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Gold Plating": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Indirect Testing": [
   {
    "source": "model memory",
@@ -59,6 +89,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Keyless Entry": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Lazy Test": [
@@ -77,12 +115,28 @@
    "when": "2026-12-06"
   }
  ],
+ "N+1 Query Problem": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Object Cesspool": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
    "text": "Object cesspool",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Polymorphic Associations": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Premature Optimization": [
@@ -107,6 +161,30 @@
    "text": "Reinventing the square wheel",
    "via": "authority-finds.py (code-smell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Resource Optimism": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Soft Code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Solution Sprawl": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "comments as deodorant": [

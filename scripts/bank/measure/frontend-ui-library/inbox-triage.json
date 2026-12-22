@@ -1,4 +1,13 @@
 {
+ "Aurelia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Raphaël (Raphaël is a vector graphics/drawing library, not a UI-building library (components, rendering, state, styling). Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Aurelia is a real JavaScript front-end framework."
+  }
+ ],
  "Blockly": [
   {
    "first_why": "Blockly is a visual block-programming editor library, not exactly a UI component library.",
@@ -9,6 +18,34 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Google's JavaScript library for building block-editor interfaces in the browser."
+  },
+  {
+   "first_why": "Blockly is a visual block-programming editor library, not exactly a UI component library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Raphaël (Raphaël is a vector graphics/drawing library, not a UI-building library (components, rendering, state, styling). Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Google's JavaScript library for building block-editor interfaces in the browser."
+  }
+ ],
+ "Blueprint.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Raphaël (Raphaël is a vector graphics/drawing library, not a UI-building library (components, rendering, state, styling). Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Blueprint.js is a React-based UI toolkit by Palantir."
+  }
+ ],
+ "Cappuccino": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Raphaël (Raphaël is a vector graphics/drawing library, not a UI-building library (components, rendering, state, styling). Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Cappuccino is an Objective-J web application framework for browser UIs."
   }
  ],
  "Eclipse Scout": [
@@ -30,6 +67,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Expanz: listed rich web application framework with browser client; disk-compression lookup is a namesake."
+  }
+ ],
+ "Fluent UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Raphaël (Raphaël is a vector graphics/drawing library, not a UI-building library (components, rendering, state, styling). Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Fluent UI is Microsoft's React component library and design system."
   }
  ],
  "JackBe enterprise Ajax framework": [
@@ -69,6 +115,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Raphaël is a JavaScript vector graphics library for browser UIs; named library."
+  },
+  {
+   "first_why": "Raphaël is a JS vector graphics library, not a UI component library; borderline for scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Raphaël is a vector graphics/drawing library, not a UI-building library (components, rendering, state, styling). Out of scope.)",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Raphaël (Raphaël is a vector graphics/drawing library, not a UI-building library (components, rendering, state, styling). Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Historical browser-side JavaScript rendering library for SVG/VML interface graphics; fits rendering scope."
   }
  ],
  "Wakanda": [

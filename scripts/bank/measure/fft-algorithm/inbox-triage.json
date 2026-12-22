@@ -1,4 +1,47 @@
 {
+ "Burrus-Eschenbacher in-place in-order PFA": [
+  {
+   "first_why": "Real Burrus-Eschenbacher PFA paper exists, but name is a long descriptive title.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "prime-factor FFT",
+   "outcome": "aliased to Good-Thomas algorithm",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Real 1981 in-place, in-order variant of the prime-factor (Good-Thomas) algorithm"
+  }
+ ],
+ "Conjugate-pair FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Conjugate-pair split-radix FFT is a real named variant in the literature."
+  }
+ ],
+ "Extended split-radix FFT": [
+  {
+   "first_why": "Possibly a real split-radix extension, but name is not clearly established.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Real named split-radix variant (Bouguezel, Ahmad, Swamy, 2004)"
+  }
+ ],
+ "Generalized Goertzel algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Generalized Goertzel algorithm is a real named variant (Goertzel family)."
+  }
+ ],
  "Group FFT": [
   {
    "first_why": "Group FFT is a real-ish term for FFTs over finite groups; not clearly a named FFT algorithm.",
@@ -11,6 +54,69 @@
    "why": "Generic class of transforms over finite groups, not a named DFT algorithm"
   }
  ],
+ "Nonuniform FFT": [
+  {
+   "first_why": "NUFFT computes non-equispaced transforms; arguably not a DFT FFT variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "NUFFT is an established, named approximate FFT algorithm family"
+  }
+ ],
+ "Rabiner-Schafer-Rader chirp z-transform": [
+  {
+   "of": "Chirp z-transform",
+   "outcome": "aliased to Bluestein's algorithm",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Same chirp z-transform, credited to its authors."
+  }
+ ],
+ "Rader-Winograd": [
+  {
+   "first_why": "Rader-Winograd prime-length algorithm exists, but may be a combination of two answers.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Winograd Fourier transform algorithm",
+   "outcome": "aliased to Winograd FFT",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Rader's reduction inside Winograd's small-n prime modules"
+  }
+ ],
+ "Radix-2^3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Radix-2^3 is a real named radix-2^k FFT variant."
+  }
+ ],
+ "Row-column FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Row-column FFT is a named multidimensional FFT method."
+  }
+ ],
+ "Sande-Tukey": [
+  {
+   "of": "Cooley-Tukey decimation-in-frequency",
+   "outcome": "left: alias of 'Cooley-Tukey decimation-in-frequency', which is no tiered answer",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Sande-Tukey is the name for the decimation-in-frequency FFT."
+  }
+ ],
  "Sparse Fourier transform": [
   {
    "first_why": "Sparse FFT is sub-linear, not O(n log n) DFT; scope ambiguous, owner should decide.",
@@ -21,6 +127,38 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Named approximate fast DFT algorithm family; scope includes approximate transforms"
+  }
+ ],
+ "Tangent FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Tangent FFT is a real named split-radix variant (Bernstein)."
+  }
+ ],
+ "Winograd large-n algorithm": [
+  {
+   "first_why": "Winograd's large-n FFT is real, but this name is not standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Winograd Fourier transform algorithm",
+   "outcome": "aliased to Winograd FFT",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Descriptive name for the WFTA nesting small-n modules"
+  }
+ ],
+ "Winograd small-n modules": [
+  {
+   "of": "Winograd Fourier transform algorithm",
+   "outcome": "aliased to Winograd FFT",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nonuniform FFT (NUFFT computes non-equispaced Fourier sums, not the DFT itself; out of scope of the DFT-computing FFT definition.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Small-n modules are part of the Winograd algorithm; scope lists them under Winograd."
   }
  ]
 }

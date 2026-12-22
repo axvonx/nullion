@@ -1,4 +1,28 @@
 {
+ "bond_slave": [
+  {
+   "first_why": "Listed in ip link help TYPE, but it is a slave role, not a device type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Slave-role options for bond ports; cannot create a device of this type."
+  }
+ ],
+ "bridge_slave": [
+  {
+   "first_why": "Listed in ip link help TYPE, but it is a port role, not a device type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Bridge port-role options, not a device type you can create."
+  }
+ ],
  "ip6gre / ip6gretap": [
   {
    "first_why": "Man page heading joining two real types, ip6gre and ip6gretap; needs splitting.",
@@ -21,6 +45,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:59 UTC",
    "why": "Heading joining two types; macvlan exists, add macvtap separately."
+  }
+ ],
+ "mctpserial": [
+  {
+   "first_why": "Real kernel MCTP serial driver (line discipline), but not an ip link add type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Driver (mctp-serial line discipline) and instance prefix; the link type is mctp."
   }
  ]
 }

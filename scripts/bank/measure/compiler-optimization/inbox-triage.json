@@ -1,4 +1,13 @@
 {
+ "Branch chaining": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Branch chaining is named in the scope's control-flow sub-kinds."
+  }
+ ],
  "Constant folding and propagation": [
   {
    "first_why": "Combines two optimizations (constant folding, constant propagation); not a single answer, may need splitting.",
@@ -21,6 +30,42 @@
    "why": "Defunctionalization is a named compile-time program transformation, used in compilers to eliminate higher-order functions."
   }
  ],
+ "Delay slot filling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Classic named compiler scheduling optimization for branch delay slots."
+  }
+ ],
+ "Dominator-based value numbering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Named value numbering technique (Briggs/Cooper/Simpson), distinct from global value numbering."
+  }
+ ],
+ "Global code motion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Click's Global Code Motion is a named textbook/paper transformation."
+  }
+ ],
+ "Identical code folding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Identical code folding is a named linker/compiler size optimization (ICF)."
+  }
+ ],
  "Inline caching": [
   {
    "outcome": "accepted",
@@ -28,6 +73,60 @@
    "verdict": "accept",
    "when": "2026-12-18 02:09 UTC",
    "why": "Inline caching is a named runtime optimization listed in Wikipedia's Compiler optimizations category."
+  }
+ ],
+ "Interprocedural constant propagation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Listed in scope's interprocedural sub-kinds."
+  }
+ ],
+ "Lock elision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Lock elision is a named compiler/JIT optimization, e.g. HotSpot, escape-analysis based."
+  }
+ ],
+ "Store-to-load forwarding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Listed in scope's memory and scheduling sub-kinds."
+  }
+ ],
+ "Superblock formation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Superblock formation is a named ILP compiler transformation (Hwu et al.)."
+  }
+ ],
+ "Tail merging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Tail merging (cross-jumping) is a real named code-size optimization; Wikipedia hit is a namesake."
+  }
+ ],
+ "Value range propagation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Value range propagation is a named compiler optimization in GCC and papers."
   }
  ]
 }

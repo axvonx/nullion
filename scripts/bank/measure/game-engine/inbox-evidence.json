@@ -74,6 +74,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Avalanche Engine": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Away3D": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_game_engines",
@@ -473,6 +481,14 @@
    "text": "Flowlab.io",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Foundation Engine": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "FreeSpace Open": [
@@ -966,6 +982,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Naughty Dog Engine": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Nazara Engine": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
@@ -1321,6 +1345,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Telltale Tool": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Torque": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_game_engines",
@@ -1365,6 +1397,14 @@
    "text": "Turso3d",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TyranoScript": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "UPBGE": [
@@ -1494,6 +1534,14 @@
    "under": "refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Xash3D": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "XnGine": [

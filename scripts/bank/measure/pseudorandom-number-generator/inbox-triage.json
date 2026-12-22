@@ -1,4 +1,50 @@
 {
+ "ANSI X9.31": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:49 UTC",
+   "why": "ANSI X9.31 defines an AES/3DES-based PRNG, a standard named design."
+  }
+ ],
+ "Additive lagged Fibonacci generator": [
+  {
+   "of": "Lagged Fibonacci generator",
+   "outcome": "aliased to lagged Fibonacci generator",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:49 UTC",
+   "why": "Additive lagged Fibonacci is a variant of lagged Fibonacci generators."
+  }
+ ],
+ "LFSR113": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:49 UTC",
+   "why": "LFSR113 is L'Ecuyer's combined Tausworthe generator, named in a paper and library."
+  }
+ ],
+ "MRG31k3p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:49 UTC",
+   "why": "MRG31k3p is L'Ecuyer and Touzin's named generator, used in RngStreams/SSJ."
+  }
+ ],
+ "MTGP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:49 UTC",
+   "why": "MTGP is the Mersenne Twister for Graphic Processors, named in a paper."
+  }
+ ],
  "Maximally periodic reciprocals": [
   {
    "first_why": "Listed on Wikipedia PRNG list (Shanks/Knuth-style reciprocals method) but obscure; owner should decide.",
@@ -23,6 +69,24 @@
    "why": "A class of LFSR output sequences, not a named generator design"
   }
  ],
+ "Mother of All": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:49 UTC",
+   "why": "Mother-of-All is Marsaglia's multiply-with-carry generator from Diehard."
+  }
+ ],
+ "PCG64 DXSM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:49 UTC",
+   "why": "PCG64 DXSM is a named NumPy/PCG variant with its own output function."
+  }
+ ],
  "Park–Miller generator": [
   {
    "of": "Park-Miller minimal standard (MINSTD)",
@@ -31,6 +95,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "Same generator as Park-Miller minimal standard; spelling variant."
+  },
+  {
+   "of": "Park-Miller minimal standard (MINSTD)",
+   "outcome": "left: alias of 'Park-Miller minimal standard (MINSTD)', which is no tiered answer",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:49 UTC",
+   "why": "Park-Miller generator is the MINSTD generator."
   }
  ],
  "Pseudorandom binary sequence": [

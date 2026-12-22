@@ -1,0 +1,1386 @@
+# Missed-guess triage: 2026-12-22-gpu-siblings.md (2026-12-21)
+
+## graphics-card · Name a graphics card
+
+- 3D Rage 128 (×1): **to the Inbox** as 3D Rage 128 (race): ATI's 3D Rage 128 was a real 1999 graphics chip and product.
+- 3D Rage II+ (×1): **to the Inbox** as 3D Rage II+ (heisenbug): The 3D Rage II+ was a real ATI graphics product in the Mach64 family.
+- 3D Rage Pro (×1): **to the Inbox** as 3D Rage Pro (race): The 3D Rage Pro was a real ATI graphics product from the late 1990s.
+- AMD Radeon Pro (×1): **to the Inbox** as AMD Radeon Pro (npe): Radeon Pro is a real AMD professional graphics product line.
+- ATI 8514/Ultra (×1): **to the Inbox** as ATI 8514/Ultra (heisenbug): The ATI 8514/Ultra was a real ATI graphics adapter compatible with IBM's 8514.
+- ATI Mach 64 CT (×1): **to the Inbox** as ATI Mach 64 CT (heisenbug): The Mach 64 CT was a real ATI graphics chip in the Mach64 line.
+- ATI Mach 64 CX (×1): **to the Inbox** as ATI Mach 64 CX (heisenbug): The Mach 64 CX was a real ATI graphics chip in the Mach64 line.
+- ATI Mach 64 GX (×1): **to the Inbox** as ATI Mach 64 GX (heisenbug): The Mach 64 GX was a real ATI graphics chip in the Mach64 line.
+- ATI Mach 64 VT (×1): **to the Inbox** as ATI Mach 64 VT (heisenbug): The Mach 64 VT was a real ATI graphics chip in the Mach64 line.
+- ATI Mach 64 VT2 (×1): **to the Inbox** as ATI Mach 64 VT2 (heisenbug): The Mach 64 VT2 was a real ATI graphics chip in the Mach64 line.
+- ATI Mach 64 VT4 (×1): **to the Inbox** as ATI Mach 64 VT4 (heisenbug): The Mach 64 VT4 was a real ATI graphics chip in the Mach64 line.
+- ATI Radeon (R100) (×1): **to the Inbox** as ATI Radeon (R100) (race): R100 was the chip behind the original ATI Radeon product line, so this names a real graphics product.
+- ATI Radeon 7200 (×1): **to the Inbox** as ATI Radeon 7200 (race): The Radeon 7200 was a real ATI graphics card model from 2000.
+- ATI Radeon 8500 (×1): **to the Inbox** as ATI Radeon 8500 (leak): The Radeon 8500 was a real ATI graphics card model from 2001.
+- ATI Rage 128 MAXX (×1): **to the Inbox** as ATI Rage 128 MAXX (heisenbug): The Rage 128 MAXX was a real dual-chip ATI graphics product.
+- ATI Rage 128 Pro (×1): **to the Inbox** as ATI Rage 128 Pro (race): The Rage 128 Pro was a real ATI graphics chip and product.
+- ATI Rage Pro (×1): **to the Inbox** as ATI Rage Pro (leak): The ATI Rage Pro was a real 3D graphics chip from the late 1990s.
+- Adreno 100 (×1): **to the Inbox** as Adreno 100 (heisenbug): Adreno 100 is a real early Qualcomm mobile GPU model.
+- Adreno 110 (×1): **to the Inbox** as Adreno 110 (heisenbug): Adreno 110 is a real early Qualcomm mobile GPU model.
+- Adreno 120 (×1): **to the Inbox** as Adreno 120 (heisenbug): Adreno 120 is a real early Qualcomm mobile GPU model.
+- Adreno 130 (×1): **to the Inbox** as Adreno 130 (heisenbug): Adreno 130 is a real early Qualcomm mobile GPU model.
+- Adreno 200 (×1): **to the Inbox** as Adreno 200 (race): Adreno 200 is a real Qualcomm mobile GPU used in Snapdragon chips.
+- Adreno 203 (×1): **to the Inbox** as Adreno 203 (heisenbug): Adreno 203 is a real Qualcomm mobile GPU model.
+- Adreno 205 (×1): **to the Inbox** as Adreno 205 (heisenbug): Adreno 205 is a real Qualcomm mobile GPU model.
+- Adreno 220 (×1): **to the Inbox** as Adreno 220 (race): Adreno 220 is a real Qualcomm mobile GPU used in Snapdragon S4 chips.
+- Adreno 225 (×1): **to the Inbox** as Adreno 225 (heisenbug): A real Qualcomm mobile GPU model from the Snapdragon S4 era.
+- Adreno 302 (×1): **to the Inbox** as Adreno 302 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 3xx series.
+- Adreno 304 (×1): **to the Inbox** as Adreno 304 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 3xx series.
+- Adreno 305 (×1): **to the Inbox** as Adreno 305 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 3xx series.
+- Adreno 306 (×1): **to the Inbox** as Adreno 306 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 3xx series.
+- Adreno 308 (×1): **to the Inbox** as Adreno 308 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 3xx series.
+- Adreno 320 (×1): **to the Inbox** as Adreno 320 (race): A real Qualcomm mobile GPU model found in early-2010s Snapdragon devices such as the Nexus 4 and Nexus 7.
+- Adreno 330 (×1): **to the Inbox** as Adreno 330 (race): A real Qualcomm mobile GPU model found in Snapdragon 800 devices.
+- Adreno 405 (×1): **to the Inbox** as Adreno 405 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 4xx series.
+- Adreno 418 (×1): **to the Inbox** as Adreno 418 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 4xx series.
+- Adreno 420 (×1): **to the Inbox** as Adreno 420 (race): A real Qualcomm mobile GPU model found in Snapdragon 805 and 810 devices.
+- Adreno 430 (×1): **to the Inbox** as Adreno 430 (race): A real Qualcomm mobile GPU model found in Snapdragon 810 devices.
+- Adreno 504 (×1): **to the Inbox** as Adreno 504 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 5xx series.
+- Adreno 505 (×1): **to the Inbox** as Adreno 505 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 5xx series.
+- Adreno 506 (×1): **to the Inbox** as Adreno 506 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 5xx series.
+- Adreno 508 (×1): **to the Inbox** as Adreno 508 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 5xx series.
+- Adreno 509 (×1): **to the Inbox** as Adreno 509 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 5xx series.
+- Adreno 510 (×1): **to the Inbox** as Adreno 510 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 5xx series.
+- Adreno 512 (×1): **to the Inbox** as Adreno 512 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 5xx series.
+- Adreno 530 (×1): **to the Inbox** as Adreno 530 (leak): A real Qualcomm mobile GPU model in Snapdragon 820 devices, fairly well known.
+- Adreno 540 (×1): **to the Inbox** as Adreno 540 (leak): A real Qualcomm mobile GPU model in Snapdragon 835 devices, fairly well known.
+- Adreno 605 (×1): **to the Inbox** as Adreno 605 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 6xx series.
+- Adreno 608 (×1): **to the Inbox** as Adreno 608 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 6xx series.
+- Adreno 610 (×1): **to the Inbox** as Adreno 610 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 6xx series.
+- Adreno 611 (×1): **to the Inbox** as Adreno 611 (heisenbug): A real Qualcomm mobile GPU model in the Adreno 6xx series.
+- Adreno 612 (×1): **to the Inbox** as Adreno 612 (heisenbug): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 613 (×1): **to the Inbox** as Adreno 613 (heisenbug): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 615 (×1): **to the Inbox** as Adreno 615 (race): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 616 (×1): **to the Inbox** as Adreno 616 (heisenbug): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 618 (×1): **to the Inbox** as Adreno 618 (race): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 619 (×1): **to the Inbox** as Adreno 619 (race): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 619L (×1): **to the Inbox** as Adreno 619L (race): Qualcomm mobile GPU variant in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 620 (×1): **to the Inbox** as Adreno 620 (leak): Qualcomm mobile GPU model used in Snapdragon 7-series chips, a named graphics hardware product.
+- Adreno 622 (×1): **to the Inbox** as Adreno 622 (heisenbug): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 623 (×1): **to the Inbox** as Adreno 623 (heisenbug): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 629 (×1): **to the Inbox** as Adreno 629 (race): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 630 (×1): **to the Inbox** as Adreno 630 (npe): Well-known Qualcomm mobile GPU in Snapdragon 845-class phones, a named graphics hardware product.
+- Adreno 640 (×1): **to the Inbox** as Adreno 640 (npe): Well-known Qualcomm mobile GPU in Snapdragon 855-class phones, a named graphics hardware product.
+- Adreno 642 (×1): **to the Inbox** as Adreno 642 (race): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 642L (×1): **to the Inbox** as Adreno 642L (heisenbug): Qualcomm mobile GPU variant in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 643L (×1): **to the Inbox** as Adreno 643L (heisenbug): Qualcomm mobile GPU variant in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 644 (×1): **to the Inbox** as Adreno 644 (race): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 650 (×1): **to the Inbox** as Adreno 650 (leak): Qualcomm flagship mobile GPU in Snapdragon 865-class phones, a named graphics hardware product.
+- Adreno 660 (×1): **to the Inbox** as Adreno 660 (leak): Qualcomm flagship mobile GPU in Snapdragon 888-class phones, a named graphics hardware product.
+- Adreno 663 (×1): **to the Inbox** as Adreno 663 (heisenbug): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 675 (×1): **to the Inbox** as Adreno 675 (race): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 680 (×1): **to the Inbox** as Adreno 680 (leak): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 685 (×1): **to the Inbox** as Adreno 685 (race): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 690 (×1): **to the Inbox** as Adreno 690 (leak): Qualcomm mobile GPU model in the Adreno 6xx line, a named graphics hardware product.
+- Adreno 702 (×1): **to the Inbox** (judge unsure) as Adreno 702 (heisenbug): Qualcomm Adreno naming suggests a real model, but I cannot confirm this specific number, so it goes to review.
+- Adreno 710 (×1): **to the Inbox** as Adreno 710 (leak): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 720 (×1): **to the Inbox** as Adreno 720 (leak): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 722 (×1): **to the Inbox** as Adreno 722 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 725 (×1): **to the Inbox** as Adreno 725 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 726 (×1): **to the Inbox** as Adreno 726 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 730 (×1): **to the Inbox** as Adreno 730 (npe): Qualcomm mobile GPU model used in Snapdragon 8 Gen 1 era chips.
+- Adreno 732 (×1): **to the Inbox** as Adreno 732 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 735 (×1): **to the Inbox** as Adreno 735 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 741 (×1): **to the Inbox** as Adreno 741 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 750 (×1): **to the Inbox** as Adreno 750 (npe): Qualcomm flagship mobile GPU used in Snapdragon 8 Gen 3.
+- Adreno 810 (×1): **to the Inbox** as Adreno 810 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 812 (×1): **to the Inbox** as Adreno 812 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 825 (×1): **to the Inbox** as Adreno 825 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 829 (×1): **to the Inbox** as Adreno 829 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 830 (×1): **to the Inbox** as Adreno 830 (leak): Qualcomm flagship mobile GPU used in Snapdragon 8 Elite.
+- Adreno 840 (×1): **to the Inbox** as Adreno 840 (leak): Qualcomm flagship mobile GPU model in its Adreno line.
+- Adreno 845 (×1): **to the Inbox** as Adreno 845 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno 850 (×1): **to the Inbox** as Adreno 850 (race): Qualcomm mobile GPU model in its Adreno line.
+- Adreno A11 (×1): **to the Inbox** (judge unsure) as Adreno A11 (heisenbug): Could not verify this as a named Adreno GPU model.
+- Adreno A12 (×1): **to the Inbox** (judge unsure) as Adreno A12 (heisenbug): Could not verify this as a named Adreno GPU model.
+- Adreno A21 (×1): **to the Inbox** (judge unsure) as Adreno A21 (heisenbug): Could not verify this as a named Adreno GPU model.
+- Adreno A22 (×1): **to the Inbox** (judge unsure) as Adreno A22 (heisenbug): Could not verify this as a named Adreno GPU model.
+- Adreno A32 (×1): **to the Inbox** (judge unsure) as Adreno A32 (heisenbug): Could not verify this as a named Adreno GPU model.
+- Adreno A33 (×1): **to the Inbox** (judge unsure) as Adreno A33 (heisenbug): Could not verify this as a named Adreno GPU model.
+- Adreno X1-45 (×1): **to the Inbox** as Adreno X1-45 (race): Qualcomm laptop GPU in the Snapdragon X series.
+- Adreno X1-85 (×1): **to the Inbox** as Adreno X1-85 (race): Qualcomm's integrated GPU in the Snapdragon X Elite line.
+- Adreno X2-45 (×1): **to the Inbox** as Adreno X2-45 (heisenbug): Qualcomm's integrated GPU in the Snapdragon X2 line.
+- Adreno X2-85 (×1): **to the Inbox** as Adreno X2-85 (heisenbug): Qualcomm's integrated GPU in the Snapdragon X2 line.
+- Adreno X2-90 (×1): **to the Inbox** as Adreno X2-90 (race): Qualcomm's integrated GPU in the Snapdragon X2 Elite line.
+- All-In-Wonder Radeon 8500 128 MB (×1): **to the Inbox** as All-in-Wonder Radeon 8500 (heisenbug): ATI's All-in-Wonder product built on the Radeon 8500, with a 128 MB memory configuration.
+- All-In-Wonder Radeon 8500 DV (×1): **to the Inbox** as All-in-Wonder Radeon 8500 DV (heisenbug): A variant in ATI's All-in-Wonder line built on the Radeon 8500.
+- All-in-Wonder 2006 PCI Express (×1): **to the Inbox** as All-in-Wonder 2006 PCI Express (heisenbug): ATI's All-in-Wonder product line, PCI Express edition.
+- All-in-Wonder 9000 Pro (×1): **to the Inbox** as All-in-Wonder 9000 Pro (leak): ATI's All-in-Wonder board based on the Radeon 9000 Pro.
+- All-in-Wonder 9200 (×1): **to the Inbox** as All-in-Wonder 9200 (heisenbug): ATI's All-in-Wonder board based on the Radeon 9200.
+- All-in-Wonder 9600 (×1): **to the Inbox** as All-in-Wonder 9600 (heisenbug): ATI's All-in-Wonder board based on the Radeon 9600.
+- All-in-Wonder 9700 (×1): **to the Inbox** as All-in-Wonder 9700 (leak): ATI's All-in-Wonder board based on the Radeon 9700.
+- All-in-Wonder 9800 (×1): **to the Inbox** as All-in-Wonder 9800 (leak): ATI's All-in-Wonder board based on the Radeon 9800.
+- All-in-Wonder HD (×1): **to the Inbox** as All-in-Wonder HD (heisenbug): ATI's All-in-Wonder product line in the Radeon HD era.
+- All-in-Wonder HD 3650 (×1): **to the Inbox** as All-in-Wonder HD 3650 (heisenbug): ATI's All-in-Wonder board based on the Radeon HD 3650.
+- All-in-Wonder Pro (×1): **to the Inbox** as All-in-Wonder Pro (heisenbug): ATI's All-in-Wonder product line, Pro edition.
+- All-in-Wonder Radeon 7500 (×1): **to the Inbox** as All-in-Wonder Radeon 7500 (heisenbug): ATI's All-in-Wonder board based on the Radeon 7500.
+- All-in-Wonder Radeon 8500 (×1): already added to the Inbox earlier in this run: ATI's All-in-Wonder board based on the Radeon 8500.
+- All-in-Wonder VE (×1): **to the Inbox** as All-in-Wonder VE (heisenbug): ATI's All-in-Wonder product line, VE edition.
+- All-in-Wonder X1800 XL (×1): **to the Inbox** as All-in-Wonder X1800 XL (heisenbug): ATI's All-in-Wonder board based on the Radeon X1800 XL.
+- All-in-Wonder X1900 (×1): **to the Inbox** as All-in-Wonder X1900 (heisenbug): ATI's All-in-Wonder board based on the Radeon X1900.
+- All-in-Wonder X600 Pro (×1): **to the Inbox** as All-in-Wonder X600 Pro (heisenbug): ATI's All-in-Wonder board based on the Radeon X600 Pro.
+- All-in-Wonder X800 (×1): **to the Inbox** as All-in-Wonder X800 (race): ATI's All-in-Wonder board based on the Radeon X800.
+- Amiga A2410 (×1): **to the Inbox** as Amiga A2410 (race): Commodore's high-resolution graphics card for the Amiga 2000.
+- Arc B-Series (×1): **to the Inbox** as Intel Arc B-Series (leak): Intel's discrete GPU product line, Battlemage generation.
+- Aura Scuzzygraph (×1): not an answer: No such graphics hardware exists; it reads as a joke name.
+- Aurora64V+ (×1): **to the Inbox** (judge unsure) as Aurora64V+ (heisenbug): I don't recognise this as a named graphics product, so it needs reviewer checking.
+- Chips & Technologies 82C480 (×1): **to the Inbox** as Chips & Technologies 82C480 (heisenbug): A Chips & Technologies VGA graphics controller chip from the early laptop/desktop era.
+- Chips and Technologies F82C481 (×1): **to the Inbox** (judge unsure) as Chips and Technologies F82C481 (heisenbug): I can't confirm this exact variant of the 82C48x graphics chip family, so it needs reviewer checking.
+- Chrome 1080 (×1): **to the Inbox** (judge unsure) as Chrome 1080 (heisenbug): I don't recognise this as an S3 Chrome model, so it needs reviewer checking.
+- Chrome 1190 (×1): **to the Inbox** (judge unsure) as Chrome 1190 (heisenbug): I don't recognise this as an S3 Chrome model, so it needs reviewer checking.
+- Chrome 430 (×1): **to the Inbox** as Chrome 430 (race): A model in S3 Graphics' Chrome graphics line.
+- Chrome 430 GT (×1): **to the Inbox** as Chrome 430 GT (heisenbug): A GT-tier model in S3 Graphics' Chrome 400 series.
+- Chrome 430 ULP (×1): **to the Inbox** as Chrome 430 ULP (heisenbug): An ultra-low-power model in S3 Graphics' Chrome 400 series.
+- Chrome 435 ULP (×1): **to the Inbox** as Chrome 435 ULP (heisenbug): An ultra-low-power model in S3 Graphics' Chrome 400 series.
+- Chrome 440 (×1): **to the Inbox** as Chrome 440 (race): A model in S3 Graphics' Chrome 400 series.
+- Chrome 440 GTX (×1): **to the Inbox** as Chrome 440 GTX (race): A GTX-tier model in S3 Graphics' Chrome 400 series.
+- Chrome 440 ULP (×1): **to the Inbox** as Chrome 440 ULP (heisenbug): An ultra-low-power model in S3 Graphics' Chrome 400 series.
+- Chrome 460 (×1): **to the Inbox** as Chrome 460 (heisenbug): A model in S3 Graphics' Chrome 400 series.
+- Chrome 520 (×1): **to the Inbox** as Chrome 520 (heisenbug): A model in S3 Graphics' Chrome 500 series.
+- Chrome 530 GT (×1): **to the Inbox** as Chrome 530 GT (heisenbug): A GT-tier model in S3 Graphics' Chrome 500 series.
+- Chrome 540 GTX (×1): **to the Inbox** as Chrome 540 GTX (heisenbug): A GTX-tier model in S3 Graphics' Chrome 500 series.
+- Chrome 640 (×1): **to the Inbox** as Chrome 640 (heisenbug): A model in S3 Graphics' Chrome 600 series.
+- Chrome 645 (×1): **to the Inbox** as Chrome 645 (heisenbug): A model in S3 Graphics' Chrome 600 series.
+- Chrome 860 (×1): **to the Inbox** as Chrome 860 (heisenbug): A model in S3 Graphics' Chrome 800 series.
+- Chrome 960 (×1): **to the Inbox** as Chrome 960 (heisenbug): A model in S3 Graphics' Chrome 900 series.
+- Chrome S25 (×1): **to the Inbox** as Chrome S25 (heisenbug): An entry-level model in S3 Graphics' Chrome S line.
+- Chrome S27 (×1): **to the Inbox** as Chrome S27 (heisenbug): An entry-level model in S3 Graphics' Chrome S line.
+- Chrome9 HC (×1): **to the Inbox** as Chrome9 HC (heisenbug): A model in the Chrome9 graphics family from S3/Chrome.
+- Chrome9 HC3 (×1): **to the Inbox** as Chrome9 HC3 (heisenbug): A variant in the Chrome9 graphics family from S3/Chrome.
+- Chrome9 HCM (×1): **to the Inbox** as Chrome9 HCM (heisenbug): A variant in the Chrome9 graphics family from S3/Chrome.
+- Chrome9 HD (×1): **to the Inbox** as Chrome 9 HD (race): S3 Graphics' Chrome 9 HD is a named integrated graphics product in S3's Chrome line.
+- Dell NEC MVA-1024 (×1): **to the Inbox** (judge unsure) as Dell NEC MVA-1024 (heisenbug): I don't recognise this name as a graphics card, so it needs reviewer checking.
+- DeltaChrome S4 Pro (×1): **to the Inbox** as DeltaChrome S4 Pro (race): S3 Graphics DeltaChrome S4 Pro is a named discrete graphics card from S3's DeltaChrome line.
+- DeltaChrome S8 (×1): **to the Inbox** as DeltaChrome S8 (race): S3 Graphics DeltaChrome S8 is a named discrete graphics card from S3's DeltaChrome line.
+- DeltaChrome S8 Nitro (×1): **to the Inbox** as DeltaChrome S8 Nitro (race): S3 Graphics DeltaChrome S8 Nitro is a named graphics card variant in the DeltaChrome S8 family.
+- DeltaChrome S8 ULP (×1): **to the Inbox** as DeltaChrome S8 ULP (race): S3 Graphics DeltaChrome S8 ULP is a named low-power graphics product in the DeltaChrome S8 family.
+- EGS SPECTRUM 110/24 (×1): **to the Inbox** (judge unsure) as EGS SPECTRUM 110/24 (heisenbug): This may be a real Electronic Graphic Systems board, but I'm not certain enough to confirm it.
+- FireGL 8700 (×1): **to the Inbox** as FireGL 8700 (race): ATI FireGL 8700 is a named professional graphics card model.
+- FireGL 8800 (×1): **to the Inbox** as FireGL 8800 (race): ATI FireGL 8800 is a named professional graphics card model.
+- FireGL T2-128 (×1): **to the Inbox** as FireGL T2-128 (race): ATI FireGL T2-128 is a named mobile professional graphics product from the FireGL T2 line.
+- FireGL T2-64 (×1): **to the Inbox** as FireGL T2-64 (race): ATI FireGL T2-64 is a named mobile professional graphics product from the FireGL T2 line.
+- FireGL V3100 (×1): **to the Inbox** as FireGL V3100 (heisenbug): ATI FireGL V3100 is a named entry-level professional graphics card in the FireGL V series.
+- FireGL V3200 (×1): **to the Inbox** as FireGL V3200 (heisenbug): ATI FireGL V3200 is a named entry-level professional graphics card in the FireGL V series.
+- FireGL V3300 (×1): **to the Inbox** as FireGL V3300 (heisenbug): ATI FireGL V3300 is a named entry-level professional graphics card in the FireGL V series.
+- FireGL V3350 (×1): **to the Inbox** as FireGL V3350 (heisenbug): ATI FireGL V3350 is a named entry-level professional graphics card in the FireGL V series.
+- FireGL V3400 (×1): **to the Inbox** as FireGL V3400 (heisenbug): ATI FireGL V3400 is a named entry-level professional graphics card in the FireGL V series.
+- FireGL V3600 (×1): **to the Inbox** as FireGL V3600 (heisenbug): ATI FireGL V3600 is a named entry-level professional graphics card in the FireGL V series.
+- FireGL V5100 (×1): **to the Inbox** as FireGL V5100 (heisenbug): ATI FireGL V5100 is a named mid-range professional graphics card in the FireGL V series.
+- FireGL V5200 (×1): **to the Inbox** as FireGL V5200 (heisenbug): ATI FireGL V5200 is a named mid-range professional graphics card in the FireGL V series.
+- FireGL V5600 (×1): **to the Inbox** as FireGL V5600 (heisenbug): ATI FireGL V5600 is a named mid-range professional graphics card in the FireGL V series.
+- FireGL V7100 (×1): **to the Inbox** as FireGL V7100 (heisenbug): ATI FireGL V7100 is a named high-end professional graphics card in the FireGL V series.
+- FireGL V7200 (×1): **to the Inbox** as FireGL V7200 (heisenbug): ATI FireGL V7200 is a named high-end professional graphics card in the FireGL V series.
+- FireGL V7350 (×1): **to the Inbox** as FireGL V7350 (heisenbug): ATI FireGL V7350 is a named high-end professional graphics card in the FireGL V series.
+- FireGL V7400 (×1): **to the Inbox** as FireGL V7400 (heisenbug): ATI FireGL V7400 is a named high-end professional graphics card in the FireGL V series.
+- FireGL V7600 (×1): **to the Inbox** as FireGL V7600 (heisenbug): ATI FireGL V7600 is a named high-end professional graphics card in the FireGL V series.
+- FireGL V7700 (×1): **to the Inbox** as FireGL V7700 (race): Real ATI/AMD FireGL professional workstation graphics card.
+- FireGL V8600 (×1): **to the Inbox** as FireGL V8600 (race): Real ATI/AMD FireGL professional workstation graphics card.
+- FireGL V8650 (×1): **to the Inbox** as FireGL V8650 (race): Real ATI/AMD FireGL professional workstation graphics card.
+- FireGL X1-128 (×1): **to the Inbox** as FireGL X1-128 (heisenbug): Real ATI FireGL X1 workstation graphics card.
+- FireGL X1-256 (×1): **to the Inbox** as FireGL X1-256 (heisenbug): Real ATI FireGL X1 workstation graphics card.
+- FireGL X2-256 (×1): **to the Inbox** as FireGL X2-256 (heisenbug): Real ATI FireGL X2 workstation graphics card.
+- FireGL X2-256T (×1): **to the Inbox** as FireGL X2-256T (heisenbug): Real ATI FireGL X2 workstation graphics card variant.
+- FireGL X3-256 (×1): **to the Inbox** as FireGL X3-256 (heisenbug): Real ATI FireGL X3 workstation graphics card.
+- FireGL Z1-128 (×1): **to the Inbox** as FireGL Z1-128 (heisenbug): Real ATI FireGL Z1 workstation graphics card.
+- FireMV 2200 PCI (×1): **to the Inbox** as FireMV 2200 PCI (heisenbug): Real ATI FireMV multi-display graphics card, PCI variant.
+- FireMV 2250 (×1): **to the Inbox** as FireMV 2250 (heisenbug): Real ATI FireMV multi-display graphics card.
+- FireMV 2260 (×1): **to the Inbox** as FireMV 2260 (heisenbug): Real ATI FireMV multi-display graphics card.
+- FireMV 2270 (×1): **to the Inbox** as FireMV 2270 (heisenbug): Real ATI FireMV multi-display graphics card.
+- FireMV 2400 PCI (×1): **to the Inbox** as FireMV 2400 PCI (heisenbug): Real ATI FireMV multi-display graphics card, PCI variant.
+- FireMV 2450 (×1): **to the Inbox** as FireMV 2450 (heisenbug): Real ATI FireMV multi-display graphics card.
+- FireMV 2460 (×1): **to the Inbox** as FireMV 2460 (heisenbug): Real ATI FireMV multi-display graphics card.
+- FirePro 2250 (×1): **to the Inbox** as FirePro 2250 (heisenbug): Real AMD FirePro professional graphics card.
+- FirePro 2270 (×1): **to the Inbox** as FirePro 2270 (heisenbug): Real AMD FirePro professional graphics card.
+- FirePro 3D V3700 (×1): **to the Inbox** as FirePro 3D V3700 (heisenbug): Real AMD FirePro 3D workstation graphics card.
+- FirePro 3D V3750 (×1): **to the Inbox** as FirePro 3D V3750 (heisenbug): Real AMD FirePro 3D workstation graphics card.
+- FirePro 3D V3800 (×1): **to the Inbox** as FirePro 3D V3800 (heisenbug): Real AMD FirePro 3D workstation graphics card.
+- FirePro 3D V4800 (×1): **to the Inbox** as FirePro 3D V4800 (heisenbug): Real AMD FirePro 3D workstation graphics card.
+- FirePro 3D V5700 (×1): **to the Inbox** as FirePro 3D V5700 (heisenbug): Real AMD FirePro 3D workstation graphics card.
+- FirePro 3D V5800 (×1): **to the Inbox** as FirePro 3D V5800 (heisenbug): Real AMD FirePro 3D workstation graphics card.
+- FirePro 3D V7750 (×1): **to the Inbox** as FirePro 3D V7750 (heisenbug): Real AMD FirePro 3D workstation graphics card.
+- FirePro 3D V7800 (×1): **to the Inbox** as FirePro 3D V7800 (heisenbug): A named AMD FirePro 3D workstation graphics card in the V-series line.
+- FirePro 3D V8700 (×1): **to the Inbox** as FirePro 3D V8700 (heisenbug): A named AMD FirePro 3D workstation graphics product from the V-series line.
+- FirePro 3D V8750 (×1): **to the Inbox** as FirePro 3D V8750 (heisenbug): A named AMD FirePro 3D workstation graphics product from the V-series line.
+- FirePro 3D V8800 (×1): **to the Inbox** as FirePro 3D V8800 (heisenbug): A named AMD FirePro 3D workstation graphics card in the V-series line.
+- FirePro 3D V9800 (×1): **to the Inbox** as FirePro 3D V9800 (heisenbug): A named AMD FirePro 3D high-end workstation graphics card in the V-series line.
+- FirePro R5000 (×1): **to the Inbox** as FirePro R5000 (heisenbug): A named AMD FirePro professional graphics product in the R-series.
+- FirePro RG220 (×1): **to the Inbox** as FirePro RG220 (heisenbug): A named AMD FirePro rugged embedded graphics product.
+- FirePro S4000x (×1): **to the Inbox** as FirePro S4000x (heisenbug): A named AMD FirePro S-series server compute GPU variant.
+- FirePro V3900 (×1): **to the Inbox** as FirePro V3900 (heisenbug): A named AMD FirePro V-series workstation graphics card.
+- FirePro V4900 (×1): **to the Inbox** as FirePro V4900 (heisenbug): A named AMD FirePro V-series workstation graphics card.
+- FirePro W2100 (×1): **to the Inbox** as FirePro W2100 (heisenbug): A named AMD FirePro W-series entry workstation graphics card.
+- FirePro W4300 (×1): **to the Inbox** as FirePro W4300 (heisenbug): A named AMD FirePro W-series workstation graphics card.
+- FirePro W5000 (×1): **to the Inbox** as FirePro W5000 (heisenbug): A named AMD FirePro W-series workstation graphics card.
+- FirePro W600 (×1): **to the Inbox** as FirePro W600 (race): A named AMD FirePro W-series workstation graphics card.
+- FireStream 9170 (×1): **to the Inbox** as FireStream 9170 (race): A named AMD FireStream GPU-compute accelerator card.
+- GammaChrome S14 (×1): **to the Inbox** as GammaChrome S14 (heisenbug): A named S3 Graphics GammaChrome graphics chip product.
+- GammaChrome S18 (×1): **to the Inbox** as GammaChrome S18 (heisenbug): A named S3 Graphics GammaChrome graphics chip product.
+- GammaChrome S18 CE (×1): **to the Inbox** as GammaChrome S18 CE (heisenbug): A named S3 Graphics GammaChrome graphics product variant.
+- GammaChrome S18 PRO (×1): **to the Inbox** as GammaChrome S18 Pro (heisenbug): A named S3 Graphics GammaChrome graphics product variant.
+- GammaChrome S19 (×1): **to the Inbox** as GammaChrome S19 (heisenbug): A named S3 Graphics GammaChrome graphics product.
+- GeForce 205 (×1): **to the Inbox** as GeForce 205 (heisenbug): A named NVIDIA GeForce entry-level graphics card.
+- GeForce 210 (×1): **to the Inbox** as GeForce 210 (race): A named NVIDIA GeForce entry-level graphics card.
+- GeForce 305M (×1): **to the Inbox** as GeForce 305M (heisenbug): A named NVIDIA GeForce mobile graphics chip.
+- GeForce 310 (×1): **to the Inbox** as GeForce 310 (race): A named NVIDIA GeForce entry-level graphics card.
+- GeForce 310M (×1): **to the Inbox** as GeForce 310M (heisenbug): A named NVIDIA GeForce mobile graphics chip.
+- GeForce 315 (×1): **to the Inbox** as GeForce 315 (race): Real low-end OEM GeForce product line from the 300 series (2010).
+- GeForce 315M (×1): **to the Inbox** as GeForce 315M (heisenbug): Real mobile GeForce 315 variant for laptops.
+- GeForce 320M (×1): **to the Inbox** as GeForce 320M (race): Real integrated mobile GPU used in some Apple MacBooks.
+- GeForce 405 (×1): **to the Inbox** as GeForce 405 (heisenbug): Real entry-level GeForce 400-series product.
+- GeForce 410M (×1): **to the Inbox** as GeForce 410M (heisenbug): Real mobile GeForce 400-series product.
+- GeForce 505 (×1): **to the Inbox** as GeForce 505 (heisenbug): Real entry-level GeForce 500-series product.
+- GeForce 510 (×1): **to the Inbox** as GeForce 510 (heisenbug): Real entry-level GeForce 500-series product.
+- GeForce 600M series (×1): **to the Inbox** as GeForce 600M series (race): Named mobile GeForce product line (600M series).
+- GeForce 605 (×1): **to the Inbox** as GeForce 605 (heisenbug): Real entry-level GeForce product.
+- GeForce 6100 (×1): **to the Inbox** as GeForce 6100 (heisenbug): Real integrated GeForce 6-series chipset graphics (nForce 410/430 family).
+- GeForce 610M (×1): **to the Inbox** as GeForce 610M (heisenbug): Real mobile GeForce 600-series product.
+- GeForce 615 (×1): **to the Inbox** as GeForce 615 (heisenbug): Real entry-level GeForce 600-series product.
+- GeForce 6150 (×1): **to the Inbox** as GeForce 6150 (heisenbug): Real integrated GeForce 6-series graphics chipset product.
+- GeForce 6150LE (×1): **to the Inbox** as GeForce 6150LE (heisenbug): Real low-end variant of the GeForce 6150 integrated graphics.
+- GeForce 6150SE (×1): **to the Inbox** as GeForce 6150SE (heisenbug): Real variant of the GeForce 6150 integrated graphics.
+- GeForce 6200 (×1): **to the Inbox** as GeForce 6200 (leak): Real budget GeForce 6-series product line.
+- GeForce 6200 AGP (×1): **to the Inbox** as GeForce 6200 AGP (heisenbug): Real AGP-interface product variant of the GeForce 6200.
+- GeForce 6200 LE (×1): **to the Inbox** as GeForce 6200 LE (heisenbug): Real low-end variant of the GeForce 6200.
+- GeForce 6200 LE 512 (×1): **to the Inbox** (judge unsure) as GeForce 6200 LE 512 (heisenbug): Looks like a memory-size SKU of the 6200 LE; not sure it is a recognised product name.
+- GeForce 6200 PCI (×1): **to the Inbox** as GeForce 6200 PCI (heisenbug): Real PCI-interface variant of the GeForce 6200.
+- GeForce 6200 SE TurboCache (×1): **to the Inbox** as GeForce 6200 SE TurboCache (heisenbug): Real TurboCache variant of the GeForce 6200 SE.
+- GeForce 6200 TurboCache (×1): **to the Inbox** as GeForce 6200 TurboCache (race): Real TurboCache variant of the GeForce 6200.
+- GeForce 6200 X2 (×1): **to the Inbox** (judge unsure) as GeForce 6200 X2 (heisenbug): No recognised GeForce 6200 X2 product; unsure whether it exists.
+- GeForce 6200A (×1): **to the Inbox** as GeForce 6200A (heisenbug): Real integrated GeForce 6200A graphics chipset variant.
+- GeForce 6500 (×1): **to the Inbox** as GeForce 6500 (race): Real budget PCIe GeForce 6-series product.
+- GeForce 6600 GT Dual (×1): **to the Inbox** (judge unsure) as GeForce 6600 GT Dual (heisenbug): Possibly a partner-brand dual-slot variant, which is excluded, and I can't confirm it as an Nvidia product.
+- GeForce 6600 LE (×1): **to the Inbox** as GeForce 6600 LE (race): A real low-end NV43 SKU in the GeForce 6600 family.
+- GeForce 6600 VE (×1): **to the Inbox** as GeForce 6600 VE (race): A real budget NV43 SKU in the GeForce 6600 family.
+- GeForce 6610 XL (×1): **to the Inbox** as GeForce 6610 XL (heisenbug): A real OEM NV43-based GeForce 6 SKU.
+- GeForce 6700 XL (×1): **to the Inbox** as GeForce 6700 XL (race): A real OEM GeForce 6700-series SKU.
+- GeForce 6800 GS (×1): **to the Inbox** as GeForce 6800 GS (race): A real cut-down NV40 SKU in the GeForce 6800 family.
+- GeForce 6800 GT AGP (×1): **to the Inbox** as GeForce 6800 GT AGP (race): A real AGP variant of the GeForce 6800 GT.
+- GeForce 6800 GT Dual (×1): **to the Inbox** (judge unsure) as GeForce 6800 GT Dual (heisenbug): Likely a partner-brand board name, which is excluded, and I can't confirm an Nvidia SKU.
+- GeForce 6800 GTO (×1): **to the Inbox** as GeForce 6800 GTO (race): A real GeForce 6800 SKU sold mainly through OEM channels.
+- GeForce 6800 LE (×1): **to the Inbox** as GeForce 6800 LE (race): A real cut-down GeForce 6800 SKU.
+- GeForce 6800 LE AGP (×1): **to the Inbox** as GeForce 6800 LE AGP (race): A real AGP variant of the GeForce 6800 LE.
+- GeForce 6800 Ultra AGP (×1): **to the Inbox** as GeForce 6800 Ultra AGP (race): A real AGP variant of the GeForce 6800 Ultra.
+- GeForce 6800 Ultra Extreme Edition (×1): **to the Inbox** (judge unsure) as GeForce 6800 Ultra Extreme Edition (heisenbug): Possibly a partner-brand edition, which is excluded, and I can't confirm it as an Nvidia SKU.
+- GeForce 6800 XE (×1): **to the Inbox** as GeForce 6800 XE (heisenbug): A real GeForce 6800 variant, mainly for OEM and regional markets.
+- GeForce 6800 XT (×1): not an answer: No GeForce 6800 XT exists; the XT name belongs to AMD's Radeon RX 6800 XT.
+- GeForce 7000M (×1): **to the Inbox** as GeForce 7000M (race): A real mobile GeForce 7-series GPU.
+- GeForce 7025 + nForce 630a (×1): **to the Inbox** as GeForce 7025 (heisenbug): A real integrated GeForce 7025 GPU; the nForce 630a is the chipset it ships with.
+- GeForce 7050 + nForce 610i (×1): **to the Inbox** as GeForce 7050 (heisenbug): A real integrated GeForce 7050 GPU; the nForce 610i is the chipset it ships with.
+- GeForce 7100 GS (×1): **to the Inbox** as GeForce 7100 GS (race): A real budget GeForce 7 SKU.
+- GeForce 710M (×1): **to the Inbox** as GeForce 710M (race): A real mobile Kepler-based GeForce 700-series GPU.
+- GeForce 7150M (×1): **to the Inbox** as GeForce 7150M (heisenbug): A real integrated mobile GeForce 7 GPU.
+- GeForce 7200 (×1): **to the Inbox** (judge unsure) as GeForce 7200 (heisenbug): The GS variant is real, but I can't confirm a plain GeForce 7200 product.
+- GeForce 7200 GS (×1): **to the Inbox** as GeForce 7200 GS (race): A real budget GeForce 7 SKU.
+- GeForce 7300 (×1): **to the Inbox** (judge unsure) as GeForce 7300 (heisenbug): The GT, GS and LE variants are real, but I can't confirm a plain GeForce 7300 product.
+- GeForce 7300 GS (×1): **to the Inbox** as GeForce 7300 GS (race): A real budget GeForce 7 SKU.
+- GeForce 7300 GT (×1): **to the Inbox** as GeForce 7300 GT (leak): Real NVIDIA GeForce 7 series budget card, documented in GPU databases.
+- GeForce 7300 GT AGP (×1): **to the Inbox** as GeForce 7300 GT AGP (race): AGP variant of the GeForce 7300 GT, a named NVIDIA product with its own listing.
+- GeForce 7300 LE (×1): **to the Inbox** as GeForce 7300 LE (race): Real NVIDIA GeForce 7 series low-end product listed in GPU references.
+- GeForce 7300 SE (×1): **to the Inbox** as GeForce 7300 SE (race): Real NVIDIA GeForce 7 series entry-level product listed in GPU references.
+- GeForce 7350 LE (×1): **to the Inbox** as GeForce 7350 LE (heisenbug): Real NVIDIA GeForce 7 series low-end product in GPU databases.
+- GeForce 7500 LE (×1): **to the Inbox** as GeForce 7500 LE (heisenbug): Real NVIDIA GeForce 7 series low-end product in GPU databases.
+- GeForce 7600 GS AGP (×1): **to the Inbox** as GeForce 7600 GS AGP (race): AGP variant of the GeForce 7600 GS, a named NVIDIA product.
+- GeForce 7600 GT (×1): **to the Inbox** as GeForce 7600 GT (leak): Well-documented NVIDIA GeForce 7 series mid-range card.
+- GeForce 7600 GT AGP (×1): **to the Inbox** as GeForce 7600 GT AGP (race): AGP variant of the GeForce 7600 GT, a named NVIDIA product.
+- GeForce 7600 LE (×1): **to the Inbox** as GeForce 7600 LE (race): Real NVIDIA GeForce 7 series low-end product in GPU references.
+- GeForce 7650 GS (×1): **to the Inbox** as GeForce 7650 GS (race): Real NVIDIA GeForce 7 series product listed in GPU databases.
+- GeForce 7800 GS AGP (×1): **to the Inbox** as GeForce 7800 GS AGP (race): AGP variant of the GeForce 7800 GS, a named NVIDIA product.
+- GeForce 7800 GS+ AGP (×1): **to the Inbox** (judge unsure) as GeForce 7800 GS+ AGP (heisenbug): I cannot confirm this GS+ AGP naming from memory, so it needs a reviewer.
+- GeForce 7800 GT (×1): **to the Inbox** as GeForce 7800 GT (leak): Well-known NVIDIA GeForce 7 series high-end card.
+- GeForce 7800 GTX 512 (×1): **to the Inbox** as GeForce 7800 GTX 512 (leak): Real NVIDIA GeForce 7800 GTX variant with 512 MB of memory.
+- GeForce 7900 GS (×1): **to the Inbox** as GeForce 7900 GS (leak): Well-documented NVIDIA GeForce 7 series card.
+- GeForce 7900 GS AGP (×1): **to the Inbox** (judge unsure) as GeForce 7900 GS AGP (race): I am not sure an AGP variant of the 7900 GS existed, so it needs a reviewer.
+- GeForce 7900 GT (×1): **to the Inbox** as GeForce 7900 GT (leak): Well-documented NVIDIA GeForce 7 series high-end card.
+- GeForce 7900 GTO (×1): **to the Inbox** as GeForce 7900 GTO (race): Real NVIDIA GeForce 7900 variant listed in GPU references.
+- GeForce 7900 series (×1): **to the Inbox** as GeForce 7900 series (leak): Names the GeForce 7900 product line, which is accepted.
+- GeForce 7950 GT (×1): **to the Inbox** as GeForce 7950 GT (race): Real NVIDIA GeForce 7 series high-end card.
+- GeForce 7950 GT AGP (×1): **to the Inbox** (judge unsure) as GeForce 7950 GT AGP (heisenbug): I am not sure an AGP version of the 7950 GT existed, so it needs a reviewer.
+- GeForce 8100 + nForce 720a (×1): **to the Inbox** as GeForce 8100 + nForce 720a (heisenbug): Real integrated GeForce 8100 graphics paired with the nForce 720a chipset.
+- GeForce 8100 mGPU (×1): **to the Inbox** as GeForce 8100 mGPU (heisenbug): Real NVIDIA GeForce 8100 integrated graphics product name (mGPU).
+- GeForce 810M (×1): **to the Inbox** as GeForce 810M (heisenbug): Real NVIDIA mobile GeForce 800M series GPU.
+- GeForce 8200 mGPU (×1): **to the Inbox** as GeForce 8200 mGPU (race): Integrated GPU in NVIDIA's nForce 730a/MCP7x chipsets.
+- GeForce 8200M G (×1): **to the Inbox** as GeForce 8200M G (heisenbug): NVIDIA mobile GPU of the GeForce 8 era.
+- GeForce 820M (×1): **to the Inbox** as GeForce 820M (leak): NVIDIA mobile GeForce product from the 800M series.
+- GeForce 825M (×1): **to the Inbox** as GeForce 825M (race): NVIDIA mobile GeForce product from the 800M series.
+- GeForce 8300 (×1): **to the Inbox** as GeForce 8300 (leak): Entry-level GeForce 8 series product line.
+- GeForce 8300 GS (×1): **to the Inbox** as GeForce 8300 GS (leak): Budget GeForce 8 series card model.
+- GeForce 8300 mGPU (×1): **to the Inbox** as GeForce 8300 mGPU (race): Integrated GPU in NVIDIA's nForce chipsets.
+- GeForce 830M (×1): **to the Inbox** as GeForce 830M (race): NVIDIA mobile GeForce product from the 800M series.
+- GeForce 8400 (×1): **to the Inbox** as GeForce 8400 (npe): Entry-level GeForce 8 series product line.
+- GeForce 8400 GS (×1): **to the Inbox** as GeForce 8400 GS (npe): Well-known budget GeForce 8 series card model.
+- GeForce 8400 GS PCI (×1): the model's name 'GeForce 8400 GS' is **in the Inbox only: still rejected in play**: PCI-bus variant of the GeForce 8400 GS, same product line.
+- GeForce 8400 GS PCI Rev.2 (×1): the model's name 'GeForce 8400 GS' is **in the Inbox only: still rejected in play**: Revision of the PCI variant of the GeForce 8400 GS.
+- GeForce 8400 GS Rev. 2 (×1): the model's name 'GeForce 8400 GS' is **in the Inbox only: still rejected in play**: Board revision of the GeForce 8400 GS.
+- GeForce 8400 GS Rev. 3 (×1): the model's name 'GeForce 8400 GS' is **in the Inbox only: still rejected in play**: Board revision of the GeForce 8400 GS.
+- GeForce 8400 SE (×1): **to the Inbox** as GeForce 8400 SE (race): Budget GeForce 8 series card model.
+- GeForce 8400M G (×1): **to the Inbox** as GeForce 8400M G (heisenbug): NVIDIA mobile GeForce 8 series GPU.
+- GeForce 8400M GS (×1): **to the Inbox** as GeForce 8400M GS (race): NVIDIA mobile GeForce 8 series GPU.
+- GeForce 8400M GT (×1): **to the Inbox** as GeForce 8400M GT (race): NVIDIA mobile GeForce 8 series GPU.
+- GeForce 840M (×1): **to the Inbox** as GeForce 840M (race): NVIDIA mobile GeForce product from the 800M series.
+- GeForce 845M (×1): **to the Inbox** as GeForce 845M (race): NVIDIA mobile GeForce product from the 800M series.
+- GeForce 8500 (×1): **to the Inbox** as GeForce 8500 (leak): Entry-level GeForce 8 series product line.
+- GeForce 8500 GT (×1): **to the Inbox** as GeForce 8500 GT (leak): Well-known budget GeForce 8 series card model.
+- GeForce 8600 GS (×1): **to the Inbox** as GeForce 8600 GS (leak): Mid-range GeForce 8 series card model.
+- GeForce 8600 GT Mac Edition (×1): the model's name 'GeForce 8600 GT' is already in the bank: Apple-branded variant of the GeForce 8600 GT, same GPU product line.
+- GeForce 8600 GTS (×1): **to the Inbox** as GeForce 8600 GTS (leak): Mid-range GeForce 8 series card model.
+- GeForce 8600M GS (×1): **to the Inbox** as GeForce 8600M GS (race): Real NVIDIA G84-based notebook GPU from the GeForce 8 series.
+- GeForce 8600M GT (×1): **to the Inbox** as GeForce 8600M GT (race): Real NVIDIA notebook GPU from the GeForce 8 series.
+- GeForce 8700M GT (×1): **to the Inbox** as GeForce 8700M GT (race): Real NVIDIA notebook GPU from the GeForce 8 series.
+- GeForce 8800 GS (×1): **to the Inbox** as GeForce 8800 GS (leak): Real NVIDIA desktop GPU from the GeForce 8800 family.
+- GeForce 8800 GTS 320 (×1): **to the Inbox** as GeForce 8800 GTS 320 (heisenbug): Real 320 MB variant of the GeForce 8800 GTS product line.
+- GeForce 8800 GTS 512 (×1): **to the Inbox** as GeForce 8800 GTS 512 (leak): Real 512 MB variant of the GeForce 8800 GTS product line.
+- GeForce 8800 GTS 640 (×1): **to the Inbox** as GeForce 8800 GTS 640 (race): Real 640 MB variant of the GeForce 8800 GTS product line.
+- GeForce 8800M GTS (×1): **to the Inbox** as GeForce 8800M GTS (race): Real NVIDIA notebook GPU from the GeForce 8 series.
+- GeForce 9100 (×1): **to the Inbox** as GeForce 9100 (heisenbug): Real integrated GeForce 9-series chipset GPU.
+- GeForce 9100M G (×1): **to the Inbox** as GeForce 9100M G (heisenbug): Real integrated notebook GeForce 9-series GPU.
+- GeForce 910M (×1): **to the Inbox** as GeForce 910M (heisenbug): Real Fermi-era notebook GeForce GPU.
+- GeForce 9200 (×1): **to the Inbox** as GeForce 9200 (heisenbug): Real integrated GeForce 9-series chipset GPU.
+- GeForce 9200M (×1): **to the Inbox** as GeForce 9200M (heisenbug): Real integrated notebook GeForce 9-series GPU.
+- GeForce 9200M GS (×1): **to the Inbox** as GeForce 9200M GS (heisenbug): Real notebook GeForce 9-series GPU.
+- GeForce 920M (×1): **to the Inbox** as GeForce 920M (heisenbug): Real Kepler-era notebook GeForce GPU.
+- GeForce 920MX (×1): **to the Inbox** as GeForce 920MX (heisenbug): Real Maxwell-era notebook GeForce GPU.
+- GeForce 9300 GE (×1): **to the Inbox** as GeForce 9300 GE (heisenbug): Real integrated GeForce 9-series chipset GPU.
+- GeForce 9300 GS (×1): **to the Inbox** as GeForce 9300 GS (race): Real low-end discrete GeForce 9-series GPU.
+- GeForce 9300 SE (×1): **to the Inbox** as GeForce 9300 SE (heisenbug): Real low-end GeForce 9-series GPU.
+- GeForce 9300 mGPU (×1): **to the Inbox** as GeForce 9300 mGPU (heisenbug): Real motherboard-integrated GeForce 9-series GPU.
+- GeForce 9300M G (×1): **to the Inbox** as GeForce 9300M G (heisenbug): Real integrated notebook GeForce 9-series GPU.
+- GeForce 9300M GS (×1): **to the Inbox** as GeForce 9300M GS (heisenbug): Real notebook GeForce 9-series GPU.
+- GeForce 930M (×1): **to the Inbox** as GeForce 930M (heisenbug): Real Kepler-era notebook GeForce GPU.
+- GeForce 930MX (×1): **to the Inbox** as GeForce 930MX (heisenbug): Real Maxwell-era notebook GeForce GPU.
+- GeForce 9400 (×1): **to the Inbox** as GeForce 9400 (race): Real GeForce 9-series product line, including integrated and GT variants.
+- GeForce 9400 GT (×1): **to the Inbox** as GeForce 9400 GT (leak): A real NVIDIA GeForce 9 series desktop graphics card product.
+- GeForce 9400 mGPU (×1): **to the Inbox** as GeForce 9400 mGPU (race): A real NVIDIA motherboard-integrated GeForce 9400 graphics product (mGPU for nForce chipsets).
+- GeForce 9400M G (×1): **to the Inbox** as GeForce 9400M G (race): A real NVIDIA mobile GeForce 9400M G product line variant.
+- GeForce 940M (×1): **to the Inbox** as GeForce 940M (leak): A real NVIDIA mobile GeForce 900-series product.
+- GeForce 940MX (×1): **to the Inbox** as GeForce 940MX (leak): A real NVIDIA mobile GeForce 900-series product.
+- GeForce 945M (×1): **to the Inbox** as GeForce 945M (race): A real NVIDIA mobile GeForce 900-series product.
+- GeForce 9500 GS (×1): **to the Inbox** as GeForce 9500 GS (leak): A real NVIDIA GeForce 9 series desktop graphics card product.
+- GeForce 9500 GT (×1): **to the Inbox** as GeForce 9500 GT (leak): A real NVIDIA GeForce 9 series desktop graphics card product.
+- GeForce 9500M G (×1): **to the Inbox** as GeForce 9500M G (race): A real NVIDIA mobile GeForce 9500M G product variant.
+- GeForce 9500M GS (×1): **to the Inbox** as GeForce 9500M GS (race): A real NVIDIA mobile GeForce 9500M GS product variant.
+- GeForce 9600 GS (×1): **to the Inbox** as GeForce 9600 GS (leak): A real NVIDIA GeForce 9 series desktop graphics card product.
+- GeForce 9600 GSO (×1): **to the Inbox** as GeForce 9600 GSO (leak): A real NVIDIA GeForce 9 series desktop graphics card product.
+- GeForce 9600 GT Green Edition (×1): not an answer: A partner/edition variant of a card rather than a named graphics hardware product line, so it falls under the excluded partner-brand or individual-card category.
+- GeForce 9600 GTX (×1): **to the Inbox** as GeForce 9600 GTX (leak): A real NVIDIA GeForce 9 series desktop graphics card product.
+- GeForce 9600M GS (×1): **to the Inbox** as GeForce 9600M GS (race): A real NVIDIA mobile GeForce 9600M GS product variant.
+- GeForce 9600M GT (×1): **to the Inbox** as GeForce 9600M GT (race): A real NVIDIA mobile GeForce 9600M GT product variant.
+- GeForce 9650M GS (×1): **to the Inbox** as GeForce 9650M GS (heisenbug): A real NVIDIA mobile GeForce 9650M GS product variant.
+- GeForce 9650M GT (×1): **to the Inbox** as GeForce 9650M GT (heisenbug): A real NVIDIA mobile GeForce 9650M GT product variant.
+- GeForce 9700M GT (×1): **to the Inbox** as GeForce 9700M GT (race): A real NVIDIA mobile GeForce 9700M GT product variant.
+- GeForce 9700M GTS (×1): **to the Inbox** as GeForce 9700M GTS (race): A real NVIDIA mobile GeForce 9700M GTS product variant.
+- GeForce 9800 GT Green Edition (×1): not an answer: A partner/edition variant of a card rather than a named graphics hardware product line, so it falls under the excluded partner-brand or individual-card category.
+- GeForce 9800 GTX+ (×1): **to the Inbox** as GeForce 9800 GTX+ (leak): A real NVIDIA GeForce 9 series desktop graphics card product.
+- GeForce 9800M GS (×1): **to the Inbox** as GeForce 9800M GS (race): A real NVIDIA mobile GeForce 9800M GS product variant.
+- GeForce 9800M GT (×1): **to the Inbox** as GeForce 9800M GT (race): A real NVIDIA mobile GeForce 9800M GT product variant.
+- GeForce 9800M GTS (×1): **to the Inbox** as GeForce 9800M GTS (race): A real NVIDIA mobile GeForce 9800M GTS product variant.
+- GeForce FX 5100 (×1): **to the Inbox** as GeForce FX 5100 (race): Real budget GeForce FX desktop card (NV34-based) from 2003.
+- GeForce FX 5200 LE (×1): **to the Inbox** as GeForce FX 5200 LE (race): Real low-end GeForce FX 5200 variant from 2003.
+- GeForce FX 5200 Ultra (×1): **to the Inbox** as GeForce FX 5200 Ultra (leak): Real higher-clocked GeForce FX 5200 variant from 2003.
+- GeForce FX 5500 (×1): **to the Inbox** as GeForce FX 5500 (race): Real budget GeForce FX desktop card from 2003.
+- GeForce FX 5600 (×1): **to the Inbox** as GeForce FX 5600 (leak): Real mid-range GeForce FX desktop card from 2003.
+- GeForce FX 5600 Ultra (×1): **to the Inbox** as GeForce FX 5600 Ultra (leak): Real higher-clocked GeForce FX 5600 variant from 2003.
+- GeForce FX 5600 XT (×1): **to the Inbox** as GeForce FX 5600 XT (race): Real GeForce FX 5600 XT variant from 2003.
+- GeForce FX 5700 (×1): **to the Inbox** as GeForce FX 5700 (leak): Real mid-range GeForce FX desktop card from 2003.
+- GeForce FX 5700 EP (×1): **to the Inbox** (judge unsure) as GeForce FX 5700 EP (heisenbug): I do not recognise an 'EP' variant of the GeForce FX 5700.
+- GeForce FX 5700 LE (×1): **to the Inbox** as GeForce FX 5700 LE (heisenbug): Real cut-down GeForce FX 5700 variant from 2003.
+- GeForce FX 5700 Ultra (×1): **to the Inbox** as GeForce FX 5700 Ultra (leak): Real higher-clocked GeForce FX 5700 variant from 2003.
+- GeForce FX 5700 VE (×1): **to the Inbox** as GeForce FX 5700 VE (heisenbug): Real budget GeForce FX 5700 variant from 2003.
+- GeForce FX 5800 Ultra (×1): **to the Inbox** as GeForce FX 5800 Ultra (leak): Real flagship GeForce FX card from 2003, known for its loud cooler.
+- GeForce FX 5900 XT (×1): **to the Inbox** as GeForce FX 5900 XT (race): Real GeForce FX 5900 XT variant from 2003.
+- GeForce FX 5900 ZT (×1): **to the Inbox** as GeForce FX 5900 ZT (heisenbug): Real GeForce FX 5900 ZT variant from 2003.
+- GeForce FX Go 5100 (×1): **to the Inbox** as GeForce FX Go 5100 (heisenbug): Real mobile GeForce FX Go line product.
+- GeForce FX Go 5500 (×1): **to the Inbox** as GeForce FX Go 5500 (heisenbug): Real mobile GeForce FX Go line product.
+- GeForce FX Go 5650 (×1): **to the Inbox** as GeForce FX Go 5650 (heisenbug): Real mobile GeForce FX Go line product.
+- GeForce FX Go 5700 (×1): **to the Inbox** as GeForce FX Go 5700 (heisenbug): Real mobile GeForce FX Go line product.
+- GeForce G 102M (×1): **to the Inbox** as GeForce G 102M (heisenbug): Real Nvidia mobile integrated GeForce G series GPU from 2009.
+- GeForce G 103M (×1): **to the Inbox** as GeForce G 103M (heisenbug): Real Nvidia mobile integrated GeForce G series GPU from 2009.
+- GeForce G 105M (×1): **to the Inbox** as GeForce G 105M (heisenbug): Real Nvidia mobile integrated GeForce G series GPU from 2009.
+- GeForce G 110M (×1): **to the Inbox** as GeForce G 110M (heisenbug): Real Nvidia mobile integrated GeForce G series GPU from 2009.
+- GeForce G100 (×1): **to the Inbox** as GeForce G100 (heisenbug): Real entry-level Nvidia GeForce G series integrated GPU.
+- GeForce G210 (×1): **to the Inbox** as GeForce G210 (race): Real entry-level GeForce G series card (GT218-based) from 2009.
+- GeForce G210M (×1): **to the Inbox** as GeForce G210M (heisenbug): Real Tesla-era notebook GPU product in NVIDIA's G200-series mobile lineup.
+- GeForce GT 1010 OEM (×1): **to the Inbox** as GeForce GT 1010 (heisenbug): Real low-end OEM-only GeForce model from NVIDIA's 2019 Pascal-era line.
+- GeForce GT 120M (×1): **to the Inbox** as GeForce GT 120M (heisenbug): Real Tesla-era mobile GeForce GT product.
+- GeForce GT 130M (×1): **to the Inbox** as GeForce GT 130M (race): Real mobile GeForce GT product, shipped in some Apple MacBook Pro models.
+- GeForce GT 140 (×1): **to the Inbox** as GeForce GT 140 (heisenbug): Real Tesla-era desktop GeForce GT product.
+- GeForce GT 220M (×1): **to the Inbox** as GeForce GT 220M (heisenbug): Real mobile GeForce GT product from NVIDIA's GT200-era notebook range.
+- GeForce GT 230 (×1): **to the Inbox** as GeForce GT 230 (race): Real desktop GeForce GT product from the 2009 Tesla-era lineup.
+- GeForce GT 230M (×1): **to the Inbox** as GeForce GT 230M (race): Real mobile GeForce GT product from the GT200-era notebook range.
+- GeForce GT 240M (×1): **to the Inbox** as GeForce GT 240M (race): Real mobile GeForce GT product, used in some 2009-2010 notebooks.
+- GeForce GT 320 (×1): **to the Inbox** as GeForce GT 320 (heisenbug): Real OEM-era GeForce GT product from NVIDIA's Fermi-generation budget lineup.
+- GeForce GT 320M (×1): **to the Inbox** as GeForce GT 320M (heisenbug): Real mobile GeForce GT product from the Fermi-era notebook range.
+- GeForce GT 325M (×1): **to the Inbox** as GeForce GT 325M (heisenbug): Real mobile GeForce GT product from the Fermi-era notebook range.
+- GeForce GT 330 (×1): **to the Inbox** as GeForce GT 330 (heisenbug): Real desktop GeForce GT product from the Fermi-era budget lineup.
+- GeForce GT 330M (×1): **to the Inbox** as GeForce GT 330M (race): Real mobile GeForce GT product, shipped in some Apple MacBook Pro models.
+- GeForce GT 335M (×1): **to the Inbox** as GeForce GT 335M (heisenbug): Real mobile GeForce GT product from the Fermi-era notebook range.
+- GeForce GT 340 (×1): **to the Inbox** as GeForce GT 340 (heisenbug): Real desktop GeForce GT product from the Fermi-era budget lineup.
+- GeForce GT 405 (×1): **to the Inbox** as GeForce GT 405 (heisenbug): Real low-end OEM GeForce GT product from the Fermi-era lineup.
+- GeForce GT 415 (×1): **to the Inbox** as GeForce GT 415 (heisenbug): Real low-end desktop GeForce GT product from the Fermi-era lineup.
+- GeForce GT 415M (×1): **to the Inbox** as GeForce GT 415M (heisenbug): Real mobile GeForce GT product from the Fermi-era notebook range.
+- GeForce GT 420 (×1): **to the Inbox** as GeForce GT 420 (heisenbug): Real OEM GeForce GT product from the Fermi-era lineup.
+- GeForce GT 420M (×1): **to the Inbox** as GeForce GT 420M (heisenbug): Real mobile GeForce GT product from the Fermi-era notebook range.
+- GeForce GT 425M (×1): **to the Inbox** as GeForce GT 425M (heisenbug): Real mobile GeForce GT product from the Fermi-era notebook range.
+- GeForce GT 430 (×1): **to the Inbox** as GeForce GT 430 (race): Real budget desktop GeForce GT product from the Fermi-era lineup.
+- GeForce GT 435M (×1): **to the Inbox** as GeForce GT 435M (heisenbug): Real mobile GeForce GT product from the Fermi-era notebook range.
+- GeForce GT 440 (×1): **to the Inbox** as GeForce GT 440 (race): Real desktop GeForce GT product from the Fermi-era budget lineup.
+- GeForce GT 445M (×1): **to the Inbox** as GeForce GT 445M (heisenbug): A real Fermi-era mobile GPU from NVIDIA's GeForce GT line.
+- GeForce GT 520 (×1): **to the Inbox** as GeForce GT 520 (leak): A real NVIDIA desktop GeForce GT product from the Fermi era.
+- GeForce GT 520M (×1): **to the Inbox** as GeForce GT 520M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 520MX (×1): **to the Inbox** as GeForce GT 520MX (heisenbug): A real NVIDIA mobile GeForce GT product, a 520M variant.
+- GeForce GT 525M (×1): **to the Inbox** as GeForce GT 525M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 530 (×1): **to the Inbox** as GeForce GT 530 (leak): A real NVIDIA desktop GeForce GT product.
+- GeForce GT 540M (×1): **to the Inbox** as GeForce GT 540M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 545 (×1): **to the Inbox** as GeForce GT 545 (leak): A real NVIDIA desktop GeForce GT product.
+- GeForce GT 550M (×1): **to the Inbox** as GeForce GT 550M (race): A real NVIDIA mobile GeForce GT product, widely used in laptops.
+- GeForce GT 555M (×1): **to the Inbox** as GeForce GT 555M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 610 (×1): **to the Inbox** as GeForce GT 610 (npe): A real, widely sold NVIDIA desktop GeForce GT product.
+- GeForce GT 620 (×1): **to the Inbox** as GeForce GT 620 (leak): A real NVIDIA desktop GeForce GT product.
+- GeForce GT 620M (×1): **to the Inbox** as GeForce GT 620M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 625 (×1): **to the Inbox** as GeForce GT 625 (heisenbug): A real NVIDIA GeForce GT product, an OEM desktop card.
+- GeForce GT 625M (×1): **to the Inbox** as GeForce GT 625M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 630 (×1): **to the Inbox** as GeForce GT 630 (leak): A real NVIDIA desktop GeForce GT product.
+- GeForce GT 630M (×1): **to the Inbox** as GeForce GT 630M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 635 (×1): **to the Inbox** as GeForce GT 635 (heisenbug): A real NVIDIA GeForce GT product, an OEM desktop card.
+- GeForce GT 635M (×1): **to the Inbox** as GeForce GT 635M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 640 (×1): **to the Inbox** as GeForce GT 640 (leak): A real NVIDIA desktop GeForce GT product.
+- GeForce GT 640M (×1): **to the Inbox** as GeForce GT 640M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 640M LE (×1): **to the Inbox** as GeForce GT 640M LE (heisenbug): A real NVIDIA mobile GeForce GT product, a lower-power 640M variant.
+- GeForce GT 645 (×1): **to the Inbox** as GeForce GT 645 (heisenbug): A real NVIDIA GeForce GT product, an OEM desktop card.
+- GeForce GT 645M (×1): **to the Inbox** as GeForce GT 645M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 650M (×1): **to the Inbox** as GeForce GT 650M (race): A real NVIDIA mobile GeForce GT product.
+- GeForce GT 705 OEM (×1): **to the Inbox** as GeForce GT 705 OEM (heisenbug): A real OEM variant in NVIDIA's GeForce GT 700-series product line.
+- GeForce GT 710 OEM (×1): **to the Inbox** as GeForce GT 710 OEM (race): A real OEM variant of the GeForce GT 710 in NVIDIA's GeForce line.
+- GeForce GT 720 (×1): **to the Inbox** as GeForce GT 720 (race): A real NVIDIA GeForce GT 700-series desktop graphics card model.
+- GeForce GT 720 OEM (×1): **to the Inbox** as GeForce GT 720 OEM (heisenbug): A real OEM variant of the GeForce GT 720 in NVIDIA's GeForce line.
+- GeForce GT 720M (×1): **to the Inbox** as GeForce GT 720M (race): A real NVIDIA GeForce mobile GPU in the GT 700 series.
+- GeForce GT 730 OEM (×1): **to the Inbox** as GeForce GT 730 OEM (race): A real OEM variant of the GeForce GT 730 in NVIDIA's GeForce line.
+- GeForce GT 730M (×1): **to the Inbox** as GeForce GT 730M (race): A real NVIDIA GeForce mobile GPU in the GT 700 series.
+- GeForce GT 735M (×1): **to the Inbox** as GeForce GT 735M (heisenbug): A real NVIDIA GeForce mobile GPU in the GT 700 series.
+- GeForce GT 740 (×1): **to the Inbox** as GeForce GT 740 (race): A real NVIDIA GeForce GT 700-series desktop graphics card model.
+- GeForce GT 740 OEM (×1): **to the Inbox** as GeForce GT 740 OEM (heisenbug): A real OEM variant of the GeForce GT 740 in NVIDIA's GeForce line.
+- GeForce GT 740M (×1): **to the Inbox** as GeForce GT 740M (race): A real NVIDIA GeForce mobile GPU in the GT 700 series.
+- GeForce GT 745M (×1): **to the Inbox** as GeForce GT 745M (heisenbug): A real NVIDIA GeForce mobile GPU in the GT 700 series.
+- GeForce GT 750M (×1): **to the Inbox** as GeForce GT 750M (race): A real NVIDIA GeForce mobile GPU in the GT 700 series.
+- GeForce GT 755M (×1): **to the Inbox** as GeForce GT 755M (heisenbug): A real NVIDIA GeForce mobile GPU in the GT 700 series.
+- GeForce GT 830M (×1): **to the Inbox** as GeForce GT 830M (heisenbug): A real NVIDIA GeForce mobile GPU in the GT 800 series.
+- GeForce GT 840M (×1): **to the Inbox** as GeForce GT 840M (race): A real NVIDIA GeForce mobile GPU in the GT 800 series.
+- GeForce GT 945A (×1): **to the Inbox** as GeForce GT 945A (heisenbug): A real NVIDIA GeForce mobile GPU in the GeForce 900-series naming.
+- GeForce GTS 150 (×1): **to the Inbox** as GeForce GTS 150 (heisenbug): A real NVIDIA GeForce 9-series desktop graphics card model.
+- GeForce GTS 150M (×1): **to the Inbox** as GeForce GTS 150M (heisenbug): A real NVIDIA GeForce 9-series mobile GPU.
+- GeForce GTS 160M (×1): **to the Inbox** as GeForce GTS 160M (heisenbug): A real NVIDIA GeForce 9-series mobile GPU.
+- GeForce GTS 240 (×1): **to the Inbox** as GeForce GTS 240 (race): A real NVIDIA GeForce 200-series desktop graphics card model.
+- GeForce GTS 250 (×1): **to the Inbox** as GeForce GTS 250 (leak): A real NVIDIA GeForce 200-series desktop graphics card model.
+- GeForce GTS 250M (×1): **to the Inbox** as GeForce GTS 250M (heisenbug): A real NVIDIA GeForce 200-series mobile GPU.
+- GeForce GTS 260M (×1): **to the Inbox** as GeForce GTS 260M (heisenbug): A real NVIDIA GeForce 200-series mobile GPU.
+- GeForce GTS 350M (×1): **to the Inbox** as GeForce GTS 350M (heisenbug): A real NVIDIA GeForce 300-series mobile GPU.
+- GeForce GTS 360M (×1): **to the Inbox** as GeForce GTS 360M (heisenbug): A real Fermi-era mobile GeForce GPU, though few players would name it.
+- GeForce GTS 450 (×1): **to the Inbox** as GeForce GTS 450 (race): A real 2010 Fermi desktop GeForce product.
+- GeForce GTX 10 series (×1): **to the Inbox** as GeForce GTX 10 series (npe): A named Nvidia product line, not a microarchitecture like Pascal.
+- GeForce GTX 1060 Max-Q (×1): **to the Inbox** as GeForce GTX 1060 Max-Q (race): A real Nvidia laptop variant of the GTX 1060 line.
+- GeForce GTX 1070 Max-Q (×1): **to the Inbox** as GeForce GTX 1070 Max-Q (race): A real Nvidia laptop variant of the GTX 1070 line.
+- GeForce GTX 1080 Max-Q (×1): **to the Inbox** as GeForce GTX 1080 Max-Q (race): A real Nvidia laptop variant of the GTX 1080 line.
+- GeForce GTX 1650 Max-Q (×1): **to the Inbox** as GeForce GTX 1650 Max-Q (race): A real Nvidia laptop variant of the GTX 1650 line.
+- GeForce GTX 1650 Ti (×1): **to the Inbox** as GeForce GTX 1650 Ti (leak): A real 2020 Nvidia GPU in the GTX 1650 family.
+- GeForce GTX 1650 Ti Max-Q (×1): **to the Inbox** as GeForce GTX 1650 Ti Max-Q (race): A real Nvidia laptop variant of the GTX 1650 Ti.
+- GeForce GTX 1660 Ti Max-Q (×1): **to the Inbox** as GeForce GTX 1660 Ti Max-Q (race): A real Nvidia laptop variant of the GTX 1660 Ti.
+- GeForce GTX 260M (×1): **to the Inbox** as GeForce GTX 260M (race): A real Nvidia mobile GPU from the GeForce 200 era.
+- GeForce GTX 280M (×1): **to the Inbox** as GeForce GTX 280M (race): A real Nvidia mobile GPU from the GeForce 200 era.
+- GeForce GTX 285M (×1): **to the Inbox** as GeForce GTX 285M (race): A real Nvidia mobile GPU from the GeForce 200 era.
+- GeForce GTX 460 SE (×1): **to the Inbox** as GeForce GTX 460 SE (race): A real cut-down Fermi desktop variant of the GTX 460.
+- GeForce GTX 460 X2 (×1): **to the Inbox** (judge unsure) as GeForce GTX 460 X2 (race): I cannot confirm this dual-GPU product actually shipped under this name.
+- GeForce GTX 460M (×1): **to the Inbox** as GeForce GTX 460M (race): A real Fermi mobile GPU.
+- GeForce GTX 470M (×1): **to the Inbox** as GeForce GTX 470M (race): A real Fermi mobile GPU.
+- GeForce GTX 480M (×1): **to the Inbox** as GeForce GTX 480M (race): A real Fermi mobile GPU.
+- GeForce GTX 485M (×1): **to the Inbox** as GeForce GTX 485M (race): A real Fermi mobile GPU.
+- GeForce GTX 555 (×1): **to the Inbox** (judge unsure) as GeForce GTX 555 (heisenbug): I do not recognise a GTX 555 product, so I cannot confirm it exists.
+- GeForce GTX 560 (×1): **to the Inbox** as GeForce GTX 560 (race): A real 2011 Fermi desktop GeForce product.
+- GeForce GTX 560 SE (×1): **to the Inbox** as GeForce GTX 560 SE (race): A real cut-down Fermi desktop variant of the GTX 560.
+- GeForce GTX 560 Ti 448 (×1): **to the Inbox** as GeForce GTX 560 Ti 448 Cores (race): A real 448-core variant of the GTX 560 Ti released by Nvidia.
+- GeForce GTX 560 Ti 448 Cores (×1): already added to the Inbox earlier in this run: A real 448-core variant of the GTX 560 Ti released by Nvidia.
+- GeForce GTX 560 Ti X2 (×1): **to the Inbox** (judge unsure) as GeForce GTX 560 Ti X2 (heisenbug): I cannot confirm a dual-GPU GTX 560 Ti X2 product exists under this name.
+- GeForce GTX 560M (×1): **to the Inbox** as GeForce GTX 560M (heisenbug): Real Nvidia Fermi-era mobile GPU product name.
+- GeForce GTX 570M (×1): **to the Inbox** as GeForce GTX 570M (heisenbug): Real Nvidia Fermi-era mobile GPU product name.
+- GeForce GTX 580M (×1): **to the Inbox** as GeForce GTX 580M (race): Real Nvidia Fermi-era high-end mobile GPU product name.
+- GeForce GTX 645 (×1): **to the Inbox** as GeForce GTX 645 (heisenbug): Real Nvidia Kepler OEM-only GPU product name.
+- GeForce GTX 650 (×1): **to the Inbox** as GeForce GTX 650 (race): Real Nvidia Kepler desktop GPU product name.
+- GeForce GTX 650 Ti BOOST (×1): **to the Inbox** as GeForce GTX 650 Ti BOOST (race): Real Nvidia Kepler desktop GPU product name, as Nvidia styles it.
+- GeForce GTX 660 (×1): **to the Inbox** as GeForce GTX 660 (leak): Real Nvidia Kepler desktop GPU product name.
+- GeForce GTX 660M (×1): **to the Inbox** as GeForce GTX 660M (heisenbug): Real Nvidia Kepler mobile GPU product name.
+- GeForce GTX 670M (×1): **to the Inbox** as GeForce GTX 670M (race): Real Nvidia Kepler mobile GPU product name.
+- GeForce GTX 670MX (×1): **to the Inbox** as GeForce GTX 670MX (heisenbug): Real Nvidia Kepler mobile GPU product name, used in Apple machines.
+- GeForce GTX 675M (×1): **to the Inbox** as GeForce GTX 675M (heisenbug): Real Nvidia Kepler mobile GPU product name.
+- GeForce GTX 675MX (×1): **to the Inbox** as GeForce GTX 675MX (heisenbug): Real Nvidia Kepler mobile GPU product name, used in Apple machines.
+- GeForce GTX 680M (×1): **to the Inbox** as GeForce GTX 680M (race): Real Nvidia Kepler high-end mobile GPU product name.
+- GeForce GTX 680MX (×1): **to the Inbox** as GeForce GTX 680MX (heisenbug): Real Nvidia Kepler mobile GPU product name, used in Apple iMacs.
+- GeForce GTX 745 (×1): **to the Inbox** as GeForce GTX 745 (heisenbug): Real Nvidia Maxwell entry-level GPU product name.
+- GeForce GTX 745 OEM (×1): **to the Inbox** as GeForce GTX 745 OEM (heisenbug): Real Nvidia Maxwell OEM GPU product name.
+- GeForce GTX 760 (×1): **to the Inbox** as GeForce GTX 760 (leak): Real Nvidia Kepler desktop GPU product name.
+- GeForce GTX 760 Ti OEM (×1): **to the Inbox** as GeForce GTX 760 Ti OEM (heisenbug): Real Nvidia Kepler OEM GPU product name.
+- GeForce GTX 760 X2 (×1): **to the Inbox** (judge unsure) as GeForce GTX 760 X2 (heisenbug): I do not recognise this as a known Nvidia SKU, so a reviewer should check where it was found.
+- GeForce GTX 760M (×1): **to the Inbox** as GeForce GTX 760M (heisenbug): Real Nvidia Kepler mobile GPU product name.
+- GeForce GTX 765M (×1): **to the Inbox** as GeForce GTX 765M (heisenbug): Real Nvidia Kepler mobile GPU product name.
+- GeForce GTX 770M (×1): **to the Inbox** as GeForce GTX 770M (race): Real Nvidia Kepler mobile GPU product name.
+- GeForce GTX 780M (×1): **to the Inbox** as GeForce GTX 780M (race): Real Nvidia Kepler high-end mobile GPU product name.
+- GeForce GTX 850M (×1): **to the Inbox** as GeForce GTX 850M (heisenbug): Real Nvidia Maxwell mobile GPU product name.
+- GeForce GTX 860M (×1): **to the Inbox** as GeForce GTX 860M (heisenbug): Real Nvidia Maxwell mobile GPU product name.
+- GeForce GTX 870M (×1): **to the Inbox** as GeForce GTX 870M (race): Real Nvidia Kepler-era mobile GPU, sold in laptops from 2013.
+- GeForce GTX 880M (×1): **to the Inbox** as GeForce GTX 880M (race): Real Nvidia Kepler-era mobile GPU, sold in laptops from 2014.
+- GeForce GTX 950 (×1): **to the Inbox** as GeForce GTX 950 (npe): Real Nvidia desktop Maxwell graphics card, released 2015.
+- GeForce GTX 950 (OEM) (×1): not an answer: An OEM-only variant of the GeForce GTX 950 already covered by that entry, not a separate product line.
+- GeForce GTX 950M (×1): **to the Inbox** as GeForce GTX 950M (race): Real Nvidia Maxwell mobile GPU used in laptops.
+- GeForce GTX 960 (OEM) (×1): not an answer: An OEM-only variant of the GeForce GTX 960 already covered by that entry, not a separate product line.
+- GeForce GTX 960M (×1): **to the Inbox** as GeForce GTX 960M (race): Real Nvidia Maxwell mobile GPU used in laptops.
+- GeForce GTX 965M (×1): **to the Inbox** as GeForce GTX 965M (race): Real Nvidia Maxwell mobile GPU used in laptops.
+- GeForce GTX 970M (×1): **to the Inbox** as GeForce GTX 970M (race): Real Nvidia Maxwell mobile GPU used in laptops.
+- GeForce GTX 980M (×1): **to the Inbox** as GeForce GTX 980M (race): Real Nvidia Maxwell mobile GPU used in laptops.
+- GeForce Go 6100 (×1): **to the Inbox** as GeForce Go 6100 (heisenbug): Real Nvidia integrated mobile GPU from the GeForce 6 era, paired with nForce chipsets.
+- GeForce Go 6150 (×1): **to the Inbox** as GeForce Go 6150 (heisenbug): Real Nvidia integrated mobile GPU from the GeForce 6 era, paired with nForce chipsets.
+- GeForce Go 6200 (×1): **to the Inbox** as GeForce Go 6200 (race): Real Nvidia mobile GeForce 6 series GPU.
+- GeForce Go 6400 (×1): **to the Inbox** as GeForce Go 6400 (race): Real Nvidia mobile GeForce 6 series GPU.
+- GeForce Go 6600 (×1): **to the Inbox** as GeForce Go 6600 (race): Real Nvidia mobile GeForce 6 series GPU.
+- GeForce Go 6800 Ultra (×1): **to the Inbox** as GeForce Go 6800 Ultra (race): Real Nvidia mobile GeForce 6 series GPU, the high-end mobile part of the line.
+- GeForce Go 7200 (×1): **to the Inbox** as GeForce Go 7200 (race): Real Nvidia mobile GeForce 7 series GPU.
+- GeForce Go 7300 (×1): **to the Inbox** as GeForce Go 7300 (race): Real Nvidia mobile GeForce 7 series GPU.
+- GeForce Go 7400 (×1): **to the Inbox** as GeForce Go 7400 (race): Real Nvidia mobile GeForce 7 series GPU.
+- GeForce Go 7600 (×1): **to the Inbox** as GeForce Go 7600 (race): Real Nvidia mobile GeForce 7 series GPU.
+- GeForce Go 7600 GT (×1): **to the Inbox** as GeForce Go 7600 GT (race): Real Nvidia mobile GeForce 7 series GPU.
+- GeForce Go 7700 (×1): **to the Inbox** as GeForce Go 7700 (race): Real Nvidia mobile GeForce 7 series GPU.
+- GeForce Go 7800 (×1): **to the Inbox** as GeForce Go 7800 (race): Real Nvidia mobile GeForce 7 series GPU.
+- GeForce Go 7900 GS (×1): **to the Inbox** as GeForce Go 7900 GS (race): Real Nvidia mobile GeForce 7 series GPU.
+- GeForce Go 7950 GTX (×1): **to the Inbox** as GeForce Go 7950 GTX (race): Real Nvidia mobile GeForce 7 series GPU, the top mobile part of that line.
+- GeForce MX130 (×1): **to the Inbox** as GeForce MX130 (heisenbug): Real entry-level laptop GPU in Nvidia's GeForce MX line.
+- GeForce MX230 (×1): **to the Inbox** as GeForce MX230 (heisenbug): Real entry-level laptop GPU in Nvidia's GeForce MX line.
+- GeForce MX330 (×1): **to the Inbox** as GeForce MX330 (heisenbug): Real entry-level laptop GPU in Nvidia's GeForce MX line.
+- GeForce MX550 (×1): **to the Inbox** as GeForce MX550 (race): Real Nvidia GeForce MX-series laptop GPU.
+- GeForce MX570 (×1): **to the Inbox** as GeForce MX570 (race): Real Nvidia GeForce MX-series laptop GPU.
+- GeForce PCX 5750 (×1): **to the Inbox** as GeForce PCX 5750 (heisenbug): Real early PCI Express GeForce FX-era graphics card from Nvidia.
+- GeForce RTX 2060 Max-Q (×1): **to the Inbox** as GeForce RTX 2060 Max-Q (race): Real Nvidia laptop GPU variant of the RTX 2060.
+- GeForce RTX 2070 Max-Q (×1): **to the Inbox** as GeForce RTX 2070 Max-Q (race): Real Nvidia laptop GPU variant of the RTX 2070.
+- GeForce RTX 2070 Super Max-Q (×1): **to the Inbox** as GeForce RTX 2070 Super Max-Q (heisenbug): Real Nvidia laptop GPU variant of the RTX 2070 Super.
+- GeForce RTX 2080 Max-Q (×1): **to the Inbox** as GeForce RTX 2080 Max-Q (race): Real Nvidia laptop GPU variant of the RTX 2080.
+- GeForce RTX 2080 Super Max-Q (×1): **to the Inbox** as GeForce RTX 2080 Super Max-Q (heisenbug): Real Nvidia laptop GPU variant of the RTX 2080 Super.
+- GeForce RTX 3050 Ti (×1): **to the Inbox** as GeForce RTX 3050 Ti (leak): Real Nvidia GeForce RTX 3050 Ti laptop GPU.
+- GeForce RTX 3070 Ti Mobile (×1): **to the Inbox** as GeForce RTX 3070 Ti Mobile (race): Real Nvidia laptop GPU in the RTX 3070 Ti family.
+- GeForce RTX 3080 12GB (×1): **to the Inbox** as GeForce RTX 3080 12GB (leak): Real Nvidia desktop GPU variant released in 2022.
+- GeForce RTX 3080 16GB (×1): **to the Inbox** (judge unsure) as GeForce RTX 3080 16GB (race): Unsure whether a 16GB RTX 3080 variant is a distinct named product or only a memory configuration.
+- GeForce RTX 3080 Mobile (×1): **to the Inbox** as GeForce RTX 3080 Mobile (leak): Real Nvidia laptop GPU in the RTX 3080 family.
+- GeForce RTX 3080 Ti Mobile (×1): **to the Inbox** as GeForce RTX 3080 Ti Mobile (race): Real Nvidia laptop GPU in the RTX 3080 Ti family.
+- GeForce RTX 4050 (×1): **to the Inbox** as GeForce RTX 4050 (leak): Real Nvidia GeForce RTX 4050 GPU, mainly sold in laptops.
+- GeForce RTX 4050 Mobile (×1): **to the Inbox** as GeForce RTX 4050 Mobile (race): Real Nvidia laptop GPU name for the RTX 4050.
+- GeForce RTX 4060 Laptop (×1): **to the Inbox** as GeForce RTX 4060 Laptop (leak): Real Nvidia laptop GPU in the RTX 4060 family.
+- GeForce RTX 4060 Mobile (×1): **to the Inbox** as GeForce RTX 4060 Mobile (race): Real Nvidia laptop GPU name for the RTX 4060.
+- GeForce RTX 4070 Laptop (×1): **to the Inbox** as GeForce RTX 4070 Laptop (leak): Real Nvidia laptop GPU in the RTX 4070 family.
+- GeForce RTX 4070 Mobile (×1): **to the Inbox** as GeForce RTX 4070 Mobile (race): Real Nvidia laptop GPU name for the RTX 4070.
+- GeForce RTX 4070 Ti Super (×1): **to the Inbox** as GeForce RTX 4070 Ti Super (leak): Real Nvidia desktop GPU released in 2024.
+- GeForce RTX 4080 Laptop (×1): **to the Inbox** as GeForce RTX 4080 Laptop (race): Real Nvidia laptop GPU in the RTX 4080 family.
+- GeForce RTX 4080 Mobile (×1): **to the Inbox** as GeForce RTX 4080 Mobile (npe): NVIDIA's mobile RTX 4080 GPU, a named laptop graphics product.
+- GeForce RTX 4090 Laptop (×1): **to the Inbox** as GeForce RTX 4090 Laptop (npe): NVIDIA's laptop RTX 4090 GPU, a named product.
+- GeForce RTX 4090 Mobile (×1): **to the Inbox** as GeForce RTX 4090 Mobile (npe): Alternate name for NVIDIA's mobile RTX 4090 GPU.
+- GeForce RTX 5050 Laptop (×1): **to the Inbox** as GeForce RTX 5050 Laptop (leak): NVIDIA's laptop RTX 5050 GPU, a named product.
+- GeForce RTX 5060 Laptop (×1): **to the Inbox** as GeForce RTX 5060 Laptop (leak): NVIDIA's laptop RTX 5060 GPU, a named product.
+- GeForce RTX 5070 Laptop (×1): **to the Inbox** as GeForce RTX 5070 Laptop (leak): NVIDIA's laptop RTX 5070 GPU, a named product.
+- GeForce RTX 5070 Ti Laptop (×1): **to the Inbox** as GeForce RTX 5070 Ti Laptop (race): NVIDIA's laptop RTX 5070 Ti GPU, a named product.
+- GeForce RTX 5080 Laptop (×1): **to the Inbox** as GeForce RTX 5080 Laptop (leak): NVIDIA's laptop RTX 5080 GPU, a named product.
+- GeForce RTX 5090 Laptop (×1): **to the Inbox** as GeForce RTX 5090 Laptop (leak): NVIDIA's laptop RTX 5090 GPU, a named product.
+- GeForce2 Go 100 (×1): **to the Inbox** as GeForce2 Go 100 (race): NVIDIA's mobile GeForce2 Go 100 GPU, a named product.
+- GeForce2 Go 200 (×1): **to the Inbox** as GeForce2 Go 200 (race): NVIDIA's mobile GeForce2 Go 200 GPU, a named product.
+- GeForce4 Go 410 (×1): **to the Inbox** as GeForce4 Go 410 (race): NVIDIA's mobile GeForce4 Go 410 GPU, a named product.
+- GeForce4 Go 420 (×1): **to the Inbox** as GeForce4 Go 420 (race): NVIDIA's mobile GeForce4 Go 420 GPU, a named product.
+- GeForce4 Go 4200 (×1): **to the Inbox** as GeForce4 Go 4200 (race): NVIDIA's mobile GeForce4 Go 4200 GPU, a named product.
+- GeForce4 Go 460 (×1): **to the Inbox** as GeForce4 Go 460 (race): NVIDIA's mobile GeForce4 Go 460 GPU, a named product.
+- GeForce4 Go 488 (×1): **to the Inbox** (judge unsure) as GeForce4 Go 488 (heisenbug): Not recognised as a GeForce4 Go model; needs review.
+- GeForce4 MX 440 8x (×1): **to the Inbox** as GeForce4 MX 440 8x (race): NVIDIA's GeForce4 MX 440-8X graphics card model, a named product.
+- GeForce4 MX 440 SE (×1): **to the Inbox** as GeForce4 MX 440 SE (race): NVIDIA's GeForce4 MX 440 SE graphics card model, a named product.
+- GeForce4 Ti 4200 8x (×1): **to the Inbox** as GeForce4 Ti 4200 8x (race): NVIDIA's GeForce4 Ti 4200 8X graphics product, a named model.
+- GeForce4 Ti 4400 (×1): **to the Inbox** as GeForce4 Ti 4400 (leak): NVIDIA's GeForce4 Ti 4400 graphics product, a named model.
+- GeForce4 Ti 4800 (×1): **to the Inbox** as GeForce4 Ti 4800 (race): NVIDIA's GeForce4 Ti 4800 graphics product, a named model.
+- GeForce4 Ti 4800 SE (×1): **to the Inbox** as GeForce4 Ti 4800 SE (race): NVIDIA's GeForce4 Ti 4800 SE graphics product, a named model.
+- Graphics Wonder (×1): **to the Inbox** as ATI Graphics Wonder (heisenbug): ATI's Graphics Wonder product line of 1990s graphics cards.
+- IBM 1501 PGC (×1): **to the Inbox** (judge unsure) as IBM 1501 PGC (heisenbug): Not recognised as a named IBM graphics product; needs review.
+- IMG AXE-1-16 (×1): **to the Inbox** as IMG AXE-1-16 (heisenbug): Imagination Technologies' IMG AXE-1-16 GPU core, a named graphics hardware product.
+- IMG AXE-2-16 (×1): **to the Inbox** as IMG AXE-2-16 (race): PowerVR GPU core configuration from Imagination Technologies, listed in open-source PowerVR driver core tables.
+- IMG AXM-8-256 (×1): **to the Inbox** as IMG AXM-8-256 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG AXT-16-512 (×1): **to the Inbox** as IMG AXT-16-512 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG AXT-32-1024 (×1): **to the Inbox** as IMG AXT-32-1024 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG AXT-48-1536 (×1): **to the Inbox** as IMG AXT-48-1536 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG AXT-64-2048 (×1): **to the Inbox** as IMG AXT-64-2048 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXE-1-16 (×1): **to the Inbox** as IMG BXE-1-16 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXE-2-32 (×1): **to the Inbox** as IMG BXE-2-32 (race): PowerVR GPU core configuration from Imagination Technologies listed in open-source PowerVR driver core tables.
+- IMG BXM-4-64 (×1): **to the Inbox** as IMG BXM-4-64 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXM-8-256 (×1): **to the Inbox** as IMG BXM-8-256 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXS-1-16 (×1): **to the Inbox** as IMG BXS-1-16 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXS-16-512 (×1): **to the Inbox** as IMG BXS-16-512 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXS-2-32 (×1): **to the Inbox** as IMG BXS-2-32 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXS-32-1024 (×1): **to the Inbox** as IMG BXS-32-1024 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXS-4-32 (×1): **to the Inbox** as IMG BXS-4-32 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXS-4-64 (×1): **to the Inbox** as IMG BXS-4-64 (race): PowerVR GPU core configuration from Imagination Technologies listed in open-source PowerVR driver core tables.
+- IMG BXS-8-256 (×1): **to the Inbox** as IMG BXS-8-256 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXT-16-512 (×1): **to the Inbox** as IMG BXT-16-512 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG BXT-32-1024 (×1): **to the Inbox** as IMG BXT-32-1024 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG CXM-2-64 (×1): **to the Inbox** as IMG CXM-2-64 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG CXM-4-128 (×1): **to the Inbox** as IMG CXM-4-128 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG CXM-4-64 (×1): **to the Inbox** as IMG CXM-4-64 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG DXD-72-2304 (×1): **to the Inbox** as IMG DXD-72-2304 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG DXS-48-1536 (×1): **to the Inbox** as IMG DXS-48-1536 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG DXS-8-256 (×1): **to the Inbox** as IMG DXS-8-256 (heisenbug): PowerVR GPU core configuration from Imagination Technologies following the same core-ID scheme.
+- IMG DXT-48-1536 (×1): **to the Inbox** as IMG DXT-48-1536 (heisenbug): Imagination PowerVR GPU core configuration (DXT family, 48 cores, 1536 ALUs), a named hardware product.
+- IMG DXT-64-2048 (×1): **to the Inbox** as IMG DXT-64-2048 (heisenbug): Imagination PowerVR GPU core configuration in the DXT family.
+- IMG DXT-72-2304 (×1): **to the Inbox** as IMG DXT-72-2304 (heisenbug): Imagination PowerVR GPU core configuration in the DXT family.
+- IMG DXT-8-256 (×1): **to the Inbox** as IMG DXT-8-256 (heisenbug): Imagination PowerVR GPU core configuration in the DXT family.
+- IMG DXTP-48-1536 (×1): **to the Inbox** as IMG DXTP-48-1536 (heisenbug): Imagination PowerVR GPU core configuration in the DXTP family.
+- IMG DXTP-64-2048 (×1): **to the Inbox** as IMG DXTP-64-2048 (heisenbug): Imagination PowerVR GPU core configuration in the DXTP family.
+- IMG DXTP-72-2304 (×1): **to the Inbox** as IMG DXTP-72-2304 (heisenbug): Imagination PowerVR GPU core configuration in the DXTP family.
+- IMG EXT-16-512 (×1): **to the Inbox** as IMG EXT-16-512 (heisenbug): Imagination PowerVR GPU core configuration in the EXT family.
+- IMG EXT-24-768 (×1): **to the Inbox** as IMG EXT-24-768 (heisenbug): Imagination PowerVR GPU core configuration in the EXT family.
+- IMG EXT-32-1024 (×1): **to the Inbox** as IMG EXT-32-1024 (heisenbug): Imagination PowerVR GPU core configuration in the EXT family.
+- IMG EXT-48-1536 (×1): **to the Inbox** as IMG EXT-48-1536 (heisenbug): Imagination PowerVR GPU core configuration in the EXT family.
+- IMG EXT-64-2048 (×1): **to the Inbox** as IMG EXT-64-2048 (heisenbug): Imagination PowerVR GPU core configuration in the EXT family.
+- IMG EXT-8-256 (×1): **to the Inbox** as IMG EXT-8-256 (heisenbug): Imagination PowerVR GPU core configuration in the EXT family.
+- INMOS G300 (×1): **to the Inbox** as INMOS G300 (heisenbug): INMOS graphics processor chip, a named graphics hardware product.
+- INMOS G332 (×1): **to the Inbox** as INMOS G332 (heisenbug): INMOS graphics processor chip, a named graphics hardware product.
+- Immortalis-G715 (×1): **to the Inbox** as Immortalis-G715 (race): Arm Immortalis mobile GPU product, a named graphics hardware product.
+- Immortalis-G720 (×1): **to the Inbox** as Immortalis-G720 (race): Arm Immortalis mobile GPU product, a named graphics hardware product.
+- Immortalis-G925 (×1): **to the Inbox** as Immortalis-G925 (race): Arm Immortalis mobile GPU product, a named graphics hardware product.
+- Intel 82720 (×1): **to the Inbox** as Intel 82720 (heisenbug): Intel graphics display controller (GDC) chip, a named graphics hardware product.
+- Intel 82750DA (×1): **to the Inbox** as Intel 82750DA (heisenbug): Intel i750 display processor chip, a named graphics hardware product.
+- Intel 82750DB (×1): **to the Inbox** as Intel 82750DB (heisenbug): Intel i750 display processor chip, a named graphics hardware product.
+- Intel 82750PA (×1): **to the Inbox** as Intel 82750PA (heisenbug): Intel i750 pixel processor chip, a named graphics hardware product.
+- Intel 82750PB (×1): **to the Inbox** as Intel 82750PB (heisenbug): Intel i750 pixel processor chip, a named graphics hardware product.
+- Intel 82750PD (×1): **to the Inbox** as Intel 82750PD (heisenbug): Intel i750 pixel processor chip, a named graphics hardware product.
+- Intel 82786 (×1): **to the Inbox** as Intel 82786 (heisenbug): Intel graphics coprocessor chip, a named graphics hardware product.
+- Intel Arc B-Series (×1): already added to the Inbox earlier in this run: A named Intel discrete GPU product line (Arc B580/B570, 2024).
+- Intel Extreme Graphics 2 (×1): **to the Inbox** as Intel Extreme Graphics 2 (race): A named Intel integrated graphics product used with the 845G/855 chipsets.
+- Intel GMA 3000 (×1): **to the Inbox** as Intel GMA 3000 (race): A named Intel integrated graphics product on the 946/965-era chipsets.
+- Intel GMA 3100 (×1): **to the Inbox** as Intel GMA 3100 (heisenbug): A named Intel integrated graphics product in the GMA 3000 family.
+- Intel GMA 3150 (×1): **to the Inbox** as Intel GMA 3150 (heisenbug): A named Intel integrated graphics product used in Atom netbook chipsets.
+- Intel GMA 3600 (×1): **to the Inbox** as Intel GMA 3600 (heisenbug): A named Intel integrated graphics product in the Cedarview Atom platform.
+- Intel GMA 3650 (×1): **to the Inbox** as Intel GMA 3650 (heisenbug): A named Intel integrated graphics product in the Cedar Trail Atom platform.
+- Intel GMA 4500 (×1): **to the Inbox** as Intel GMA 4500 (race): A named Intel integrated graphics product on the G45 chipset.
+- Intel GMA 4500MHD (×1): **to the Inbox** as Intel GMA 4500MHD (heisenbug): A named Intel integrated graphics variant on the G41/G45 chipsets.
+- Intel GMA 500 (×1): **to the Inbox** as Intel GMA 500 (race): A named Intel integrated graphics product (Poulsbo) for Atom Z5xx platforms.
+- Intel GMA 600 (×1): **to the Inbox** as Intel GMA 600 (heisenbug): A named Intel integrated graphics product for Atom Z6xx platforms.
+- Intel GMA 900 (×1): **to the Inbox** as Intel GMA 900 (race): A named Intel integrated graphics product on the 915-era chipsets.
+- Intel GMA X3500 (×1): **to the Inbox** as Intel GMA X3500 (race): A named Intel integrated graphics product on the G33/G35 chipsets.
+- Intel GMA X4500 (×1): **to the Inbox** as Intel GMA X4500 (race): A named Intel integrated graphics product on the G45 chipset.
+- Intel GMA X4500HD (×1): **to the Inbox** as Intel GMA X4500HD (heisenbug): A named Intel integrated graphics variant on the G45/GM45 chipsets.
+- Intel HD Graphics 2000 (×1): **to the Inbox** as Intel HD Graphics 2000 (leak): A named Intel integrated GPU from the Sandy Bridge generation.
+- Intel HD Graphics 2500 (×1): **to the Inbox** as Intel HD Graphics 2500 (leak): A named Intel integrated GPU from the Ivy Bridge generation.
+- Intel HD Graphics 3000 (×1): **to the Inbox** as Intel HD Graphics 3000 (npe): A named Intel integrated GPU from the Sandy Bridge generation.
+- Intel HD Graphics 4000 (×1): **to the Inbox** as Intel HD Graphics 4000 (npe): A named Intel integrated GPU from the Ivy Bridge generation.
+- Intel HD Graphics 4200 (×1): **to the Inbox** as Intel HD Graphics 4200 (race): A named Intel integrated GPU from the Haswell generation.
+- Intel HD Graphics 4400 (×1): **to the Inbox** as Intel HD Graphics 4400 (race): A named Intel integrated GPU from the Haswell generation.
+- Intel HD Graphics 4600 (×1): **to the Inbox** as Intel HD Graphics 4600 (leak): A named Intel integrated GPU from the Haswell generation.
+- Intel HD Graphics 500 (×1): **to the Inbox** as Intel HD Graphics 500 (leak): A named Intel integrated GPU from the Gen9 generation (Apollo Lake and Kaby Lake).
+- Intel HD Graphics 5000 (×1): **to the Inbox** as Intel HD Graphics 5000 (leak): A named Intel integrated GPU from the Broadwell generation.
+- Intel HD Graphics 505 (×1): **to the Inbox** as Intel HD Graphics 505 (heisenbug): A named Intel integrated GPU from the Gen9 generation (Apollo Lake and Gemini Lake).
+- Intel HD Graphics 510 (×1): **to the Inbox** as Intel HD Graphics 510 (heisenbug): Real Skylake-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 515 (×1): **to the Inbox** as Intel HD Graphics 515 (heisenbug): Real Skylake-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 520 (×1): **to the Inbox** as Intel HD Graphics 520 (race): Real Skylake-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 530 (×1): **to the Inbox** as Intel HD Graphics 530 (race): Real Skylake-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 5300 (×1): **to the Inbox** as Intel HD Graphics 5300 (heisenbug): Real Broadwell-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 5500 (×1): **to the Inbox** as Intel HD Graphics 5500 (heisenbug): Real Broadwell-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 5600 (×1): **to the Inbox** as Intel HD Graphics 5600 (heisenbug): Real Broadwell-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 6000 (×1): **to the Inbox** as Intel HD Graphics 6000 (heisenbug): Real Broadwell GT3 integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 610 (×1): **to the Inbox** as Intel HD Graphics 610 (heisenbug): Real Kaby Lake-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 615 (×1): **to the Inbox** as Intel HD Graphics 615 (heisenbug): Real Kaby Lake-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 620 (×1): **to the Inbox** as Intel HD Graphics 620 (race): Real Kaby Lake-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics 630 (×1): **to the Inbox** as Intel HD Graphics 630 (race): Real Kaby Lake/Coffee Lake-era integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics P3000 (×1): **to the Inbox** as Intel HD Graphics P3000 (heisenbug): Real workstation/Xeon-branded integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics P4000 (×1): **to the Inbox** as Intel HD Graphics P4000 (heisenbug): Real workstation/Xeon-branded integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics P4600 (×1): **to the Inbox** as Intel HD Graphics P4600 (heisenbug): Real workstation/Xeon-branded integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics P4700 (×1): **to the Inbox** as Intel HD Graphics P4700 (heisenbug): Real workstation/Xeon-branded integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics P530 (×1): **to the Inbox** as Intel HD Graphics P530 (heisenbug): Real workstation/Xeon-branded integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics P5700 (×1): **to the Inbox** as Intel HD Graphics P5700 (heisenbug): Real workstation/Xeon-branded integrated GPU model in Intel's HD Graphics product line.
+- Intel HD Graphics P630 (×1): **to the Inbox** as Intel HD Graphics P630 (heisenbug): Real workstation/Xeon-branded integrated GPU model in Intel's HD Graphics product line.
+- Intel Iris Graphics 5100 (×1): **to the Inbox** as Intel Iris Graphics 5100 (heisenbug): Real Haswell GT3 integrated GPU model in Intel's Iris Graphics product line.
+- Intel Iris Graphics 540 (×1): **to the Inbox** as Intel Iris Graphics 540 (heisenbug): Real Skylake GT3e integrated GPU model in Intel's Iris Graphics product line.
+- Intel Iris Graphics 550 (×1): **to the Inbox** as Intel Iris Graphics 550 (heisenbug): Real Skylake GT3e integrated GPU model in Intel's Iris Graphics product line.
+- Intel Iris Graphics 6100 (×1): **to the Inbox** as Intel Iris Graphics 6100 (heisenbug): Real Broadwell GT3e integrated GPU model in Intel's Iris Graphics product line.
+- Intel Iris Plus Graphics 640 (×1): **to the Inbox** as Intel Iris Plus Graphics 640 (heisenbug): Real Ice Lake-era integrated GPU model in Intel's Iris Plus Graphics product line.
+- Intel Iris Plus Graphics 645 (×1): **to the Inbox** as Intel Iris Plus Graphics 645 (heisenbug): Real Ice Lake-era integrated GPU model in Intel's Iris Plus Graphics product line.
+- Intel Iris Plus Graphics 650 (×1): **to the Inbox** as Intel Iris Plus Graphics 650 (race): Intel integrated GPU SKU from the Kaby Lake and Ice Lake era, part of the Iris Plus line.
+- Intel Iris Plus Graphics 655 (×1): **to the Inbox** as Intel Iris Plus Graphics 655 (race): Intel integrated Iris Plus GPU used in Coffee Lake-era laptops.
+- Intel Iris Pro Graphics 5200 (×1): **to the Inbox** as Intel Iris Pro Graphics 5200 (leak): Haswell-era Intel integrated GPU with eDRAM, documented in Intel's product listings.
+- Intel Iris Pro Graphics 580 (×1): **to the Inbox** as Intel Iris Pro Graphics 580 (race): Skylake-era Intel integrated Iris Pro GPU with eDRAM.
+- Intel Iris Pro Graphics 6200 (×1): **to the Inbox** as Intel Iris Pro Graphics 6200 (race): Broadwell-era Intel integrated Iris Pro GPU with eDRAM.
+- Intel Iris Pro Graphics P555 (×1): **to the Inbox** as Intel Iris Pro Graphics P555 (heisenbug): Intel Xeon-oriented Iris Pro variant with eDRAM, listed in Intel's ark database.
+- Intel Iris Pro Graphics P580 (×1): **to the Inbox** as Intel Iris Pro Graphics P580 (heisenbug): Intel Xeon-oriented Skylake-era Iris Pro variant with eDRAM.
+- Intel Iris Pro Graphics P6300 (×1): **to the Inbox** as Intel Iris Pro Graphics P6300 (heisenbug): Broadwell-era Intel Iris Pro variant with eDRAM, listed in Intel's ark database.
+- Intel Iris Xe Graphics (×1): **to the Inbox** as Intel Iris Xe Graphics (leak): Intel Xe-LP integrated GPU in Tiger Lake laptops.
+- Intel Iris Xe Max (×1): **to the Inbox** as Intel Iris Xe Max (leak): Intel discrete DG1-based Iris Xe Max GPU for laptops.
+- Intel UHD Graphics 600 (×1): **to the Inbox** as Intel UHD Graphics 600 (heisenbug): Intel integrated GPU from the Gemini Lake and Apollo Lake era.
+- Intel UHD Graphics 605 (×1): **to the Inbox** as Intel UHD Graphics 605 (heisenbug): Intel integrated UHD GPU from the Coffee Lake-era Celeron and Pentium line.
+- Intel UHD Graphics 610 (×1): **to the Inbox** as Intel UHD Graphics 610 (race): Intel integrated UHD GPU in Coffee Lake and Whiskey Lake chips.
+- Intel UHD Graphics 620 (×1): **to the Inbox** as Intel UHD Graphics 620 (leak): Intel integrated Kaby Lake and Whiskey Lake UHD GPU, widely used in laptops.
+- Intel UHD Graphics 630 (×1): **to the Inbox** as Intel UHD Graphics 630 (npe): Intel integrated Coffee Lake UHD GPU, very common in desktops and laptops.
+- Intel UHD Graphics 710 (×1): **to the Inbox** as Intel UHD Graphics 710 (race): Intel Alder Lake-N era integrated UHD GPU.
+- Intel UHD Graphics 730 (×1): **to the Inbox** as Intel UHD Graphics 730 (race): Intel Rocket Lake integrated UHD GPU.
+- Intel UHD Graphics 750 (×1): **to the Inbox** as Intel UHD Graphics 750 (race): Intel Rocket Lake integrated UHD GPU.
+- Intel UHD Graphics 770 (×1): **to the Inbox** as Intel UHD Graphics 770 (leak): Intel Alder Lake desktop integrated UHD GPU.
+- Intel i754 (×1): not an answer: No such Intel graphics product; i754 is not a GPU name (the real i740 is an older Intel card).
+- MOS Technology 8563 (×1): **to the Inbox** as MOS Technology 8563 (heisenbug): MOS VDC video display chip that drove the Commodore 128's 80-column graphics.
+- Mali-200 (×1): **to the Inbox** as Mali-200 (heisenbug): Early ARM Mali GPU IP core product.
+- Mali-300 (×1): **to the Inbox** as Mali-300 (heisenbug): Early ARM Mali GPU IP core product.
+- Mali-450 (×1): **to the Inbox** as Mali-450 (race): ARM Mali-450 MP GPU used in many mid-range Android phones.
+- Mali-470 (×1): **to the Inbox** as Mali-470 (heisenbug): ARM Mali-470 MP GPU IP core, a Mali-400 family product.
+- Mali-G1 Ultra (×1): **to the Inbox** as Mali-G1 Ultra (leak): Arm Mali GPU product from the Mali-G1 family, used in mobile SoCs.
+- Mali-G31 (×1): **to the Inbox** as Mali-G31 (race): Arm low-end Bifrost-era Mali GPU product.
+- Mali-G310 (×1): **to the Inbox** as Mali-G310 (race): Arm Valhall-generation entry-level Mali GPU product.
+- Mali-G51 (×1): **to the Inbox** as Mali-G51 (race): Arm Bifrost-generation Mali GPU product.
+- Mali-G510 (×1): **to the Inbox** as Mali-G510 (race): Arm Valhall-generation Mali GPU product.
+- Mali-G52 (×1): **to the Inbox** as Mali-G52 (leak): Arm Bifrost-generation mid-range Mali GPU product.
+- Mali-G57 (×1): **to the Inbox** as Mali-G57 (leak): Arm Valhall-generation Mali GPU product.
+- Mali-G610 (×1): **to the Inbox** as Mali-G610 (leak): Arm Valhall-generation Mali GPU product.
+- Mali-G615 (×1): **to the Inbox** as Mali-G615 (leak): Arm Valhall-generation Mali GPU product.
+- Mali-G620 (×1): **to the Inbox** as Mali-G620 (race): Arm Valhall-generation Mali GPU product.
+- Mali-G68 (×1): **to the Inbox** as Mali-G68 (race): Arm Bifrost-generation Mali GPU product.
+- Mali-G71 (×1): **to the Inbox** as Mali-G71 (leak): Arm Bifrost-generation Mali GPU product, first of the G7x line.
+- Mali-G710 (×1): **to the Inbox** as Mali-G710 (leak): Arm Valhall-generation Mali GPU product.
+- Mali-G715 (×1): **to the Inbox** as Mali-G715 (leak): Arm Valhall-generation Mali GPU product.
+- Mali-G72 (×1): **to the Inbox** as Mali-G72 (race): Arm Bifrost-generation Mali GPU product.
+- Mali-G720 (×1): **to the Inbox** as Mali-G720 (race): Arm Mali GPU product in the G72x/G7x-successor line.
+- Mali-G76 (×1): **to the Inbox** as Mali-G76 (leak): Arm Bifrost-generation Mali GPU product.
+- Mali-G77 (×1): **to the Inbox** as Mali-G77 (leak): Arm Valhall-generation Mali GPU product.
+- Mali-T604 (×1): **to the Inbox** as Mali-T604 (race): Arm Midgard-generation Mali GPU product, first of the T600 series.
+- Mali-T622 (×1): **to the Inbox** as Mali-T622 (race): Arm Midgard-generation Mali GPU product.
+- Mali-T624 (×1): **to the Inbox** as Mali-T624 (race): Arm Midgard-generation Mali GPU product.
+- Mali-T628 (×1): **to the Inbox** as Mali-T628 (race): Arm Midgard-generation Mali GPU product.
+- Mali-T658 (×1): **to the Inbox** as Mali-T658 (race): Arm Midgard-generation Mali GPU product.
+- Mali-T678 (×1): **to the Inbox** as Mali-T678 (race): Arm Midgard-generation Mali GPU product.
+- Mali-T720 (×1): **to the Inbox** as Mali-T720 (race): Arm Midgard-generation low-end Mali GPU product.
+- Mali-T820 (×1): **to the Inbox** as Mali-T820 (leak): ARM Mali-T820 is a named Midgard-generation mobile GPU product.
+- Mali-T830 (×1): **to the Inbox** as Mali-T830 (leak): ARM Mali-T830 is a named Midgard-generation mobile GPU product.
+- Mali-T860 (×1): **to the Inbox** as Mali-T860 (leak): ARM Mali-T860 is a named Midgard-generation mobile GPU product.
+- Mali-T880 (×1): **to the Inbox** as Mali-T880 (leak): ARM Mali-T880 is a named Midgard-generation GPU product.
+- Matrox ALT-256 (×1): **to the Inbox** (judge unsure) as Matrox ALT-256 (heisenbug): I do not recognise this Matrox ALT model as a graphics product.
+- Matrox ALT-512 (×1): **to the Inbox** (judge unsure) as Matrox ALT-512 (heisenbug): I do not recognise this Matrox ALT model as a graphics product.
+- Matrox C420 LP (×1): **to the Inbox** (judge unsure) as Matrox C420 LP (heisenbug): Matrox C-series cards are likely video compression products rather than graphics cards, and I cannot confirm this one.
+- Matrox C680 (×1): **to the Inbox** (judge unsure) as Matrox C680 (heisenbug): Matrox C-series cards are likely video compression products rather than graphics cards, and I cannot confirm this one.
+- Matrox C900 (×1): **to the Inbox** (judge unsure) as Matrox C900 (heisenbug): Matrox C-series cards are likely video compression products rather than graphics cards, and I cannot confirm this one.
+- Matrox G100 (×1): **to the Inbox** as Matrox G100 (leak): Matrox G100 is a named 1998 graphics card product.
+- Matrox G200 MMS (×1): **to the Inbox** as Matrox G200 MMS (race): Matrox G200 MMS is a named multi-monitor graphics product in the G200 line.
+- Matrox G200A (×1): **to the Inbox** as Matrox G200A (race): Matrox G200A is a named budget variant of the G200 graphics line.
+- Matrox G200e (×1): **to the Inbox** as Matrox G200e (race): Matrox G200e is a named server graphics chip family.
+- Matrox G200eH (×1): **to the Inbox** as Matrox G200eH (race): Matrox G200eH is a named server graphics chip in the G200e family.
+- Matrox G200eH3 (×1): **to the Inbox** (judge unsure) as Matrox G200eH3 (heisenbug): I am not certain this G200eH3 variant is a distinct named product.
+- Matrox G200eH5 (×1): **to the Inbox** (judge unsure) as Matrox G200eH5 (heisenbug): I am not certain this G200eH5 variant is a distinct named product.
+- Matrox G200eR (×1): **to the Inbox** as Matrox G200eR (race): Matrox G200eR is a named server graphics chip in the G200e family.
+- Matrox G200eR2 (×1): **to the Inbox** as Matrox G200eR2 (race): Matrox G200eR2 is a named server graphics chip in the G200e family.
+- Matrox G200eV (×1): **to the Inbox** (judge unsure) as Matrox G200eV (heisenbug): I am not certain this G200eV variant is a distinct named product.
+- Matrox G200eW (×1): **to the Inbox** as Matrox G200eW (race): Matrox G200eW is a named server graphics chip in the G200e family.
+- Matrox G200eW3 (×1): **to the Inbox** (judge unsure) as Matrox G200eW3 (heisenbug): I am not certain this G200eW3 variant is a distinct named product.
+- Matrox G200se (×1): **to the Inbox** (judge unsure) as Matrox G200se (heisenbug): I am not certain this G200se variant is a distinct named product.
+- Matrox G250 (×1): **to the Inbox** as Matrox G250 (race): Matrox G250 is a named 2001 graphics card product.
+- Matrox G450 (×1): **to the Inbox** as Matrox G450 (race): Matrox G450 is a named 2000 graphics card product.
+- Matrox G550 (×1): **to the Inbox** as Matrox G550 (race): Matrox G550 is a named 2003 graphics card product.
+- Matrox Impression (×1): **to the Inbox** as Matrox Impression (race): Early Matrox 2D graphics card line from the mid-1990s.
+- Matrox Impression Plus (×1): **to the Inbox** as Matrox Impression Plus (race): Early Matrox 2D graphics card in the Impression line.
+- Matrox Marvel G400-TV (×1): **to the Inbox** as Matrox Marvel G400-TV (heisenbug): Matrox G400-based graphics board with TV tuner, a named Matrox product.
+- Matrox Marvel G450 eTV (×1): **to the Inbox** as Matrox Marvel G450 eTV (heisenbug): Matrox G450-based graphics board with TV tuner, a named Matrox product.
+- Matrox Millennium G200A (×1): **to the Inbox** as Matrox Millennium G200A (race): AGP variant of the Matrox Millennium G200 graphics card.
+- Matrox Millennium G250 (×1): **to the Inbox** as Matrox Millennium G250 (race): Matrox Millennium graphics card based on the G200 chip family.
+- Matrox Millennium G400 MAX (×1): **to the Inbox** as Matrox Millennium G400 MAX (race): High-end Matrox Millennium G400 graphics card variant.
+- Matrox Millennium G450 (×1): **to the Inbox** as Matrox Millennium G450 (race): Matrox Millennium graphics card based on the G450 chip.
+- Matrox Millennium G800 (×1): **to the Inbox** as Matrox Millennium G800 (race): Matrox Millennium graphics card in the G800 product line.
+- Matrox Mystique 220 (×1): **to the Inbox** as Matrox Mystique 220 (race): Matrox Mystique graphics card from the late 1990s.
+- Matrox PG-1280 (×1): **to the Inbox** (judge unsure) as Matrox PG-1280 (heisenbug): Unfamiliar model number; cannot confirm it is a named Matrox graphics product.
+- Matrox PG-640 (×1): **to the Inbox** (judge unsure) as Matrox PG-640 (heisenbug): Unfamiliar model number; cannot confirm it is a named Matrox graphics product.
+- Matrox QG-640 (×1): **to the Inbox** (judge unsure) as Matrox QG-640 (heisenbug): Unfamiliar model number; cannot confirm it is a named Matrox graphics product.
+- Matrox VG-640 (×1): **to the Inbox** (judge unsure) as Matrox VG-640 (heisenbug): Unfamiliar model number; cannot confirm it is a named Matrox graphics product.
+- Matrox m3D (×1): **to the Inbox** as Matrox m3D (race): Matrox 3D accelerator add-on card for Millennium-era systems.
+- Millennium G200 (×1): the model's name 'Matrox Millennium G200' is already in the bank: Matrox Millennium graphics card based on the G200 chip.
+- Mobility Radeon 7000 (×1): **to the Inbox** as Mobility Radeon 7000 (leak): ATI mobile graphics chip product in the Radeon line.
+- Mobility Radeon 7500 (×1): **to the Inbox** as Mobility Radeon 7500 (race): ATI mobile graphics chip product in the Radeon line.
+- Mobility Radeon 9000 (×1): **to the Inbox** as Mobility Radeon 9000 (leak): ATI mobile graphics chip product in the Radeon 9000 line.
+- Mobility Radeon 9200 (×1): **to the Inbox** as Mobility Radeon 9200 (race): ATI mobile graphics chip product in the Radeon 9200 line.
+- Mobility Radeon 9500 (×1): **to the Inbox** as Mobility Radeon 9500 (race): ATI mobile graphics chip product in the Radeon 9500 line.
+- Mobility Radeon 9550 (×1): **to the Inbox** as Mobility Radeon 9550 (race): ATI mobile graphics chip product in the Radeon 9550 line.
+- Mobility Radeon 9600 (×1): **to the Inbox** as Mobility Radeon 9600 (leak): ATI mobile graphics chip product in the Radeon 9600 line.
+- Mobility Radeon 9600 Pro (×1): **to the Inbox** as Mobility Radeon 9600 Pro (race): Higher-clocked ATI mobile Radeon 9600 variant.
+- Mobility Radeon 9800 (×1): **to the Inbox** as Mobility Radeon 9800 (race): ATI mobile graphics chip product in the Radeon 9800 line.
+- Mobility Radeon HD 2300 (×1): **to the Inbox** as Mobility Radeon HD 2300 (heisenbug): A real AMD mobile GPU from the HD 2000 series, based on the RV620 chip.
+- Mobility Radeon HD 2400 (×1): **to the Inbox** as Mobility Radeon HD 2400 (race): A real AMD mobile GPU from the HD 2000 series.
+- Mobility Radeon HD 2400 XT (×1): **to the Inbox** as Mobility Radeon HD 2400 XT (race): A real AMD mobile GPU, the XT variant of the HD 2400.
+- Mobility Radeon HD 2600 (×1): **to the Inbox** as Mobility Radeon HD 2600 (leak): A real AMD mobile GPU from the HD 2000 series, based on the RV630 chip.
+- Mobility Radeon HD 2600 XT (×1): **to the Inbox** as Mobility Radeon HD 2600 XT (leak): A real AMD mobile GPU, the XT variant of the HD 2600.
+- Mobility Radeon HD 2700 (×1): **to the Inbox** as Mobility Radeon HD 2700 (heisenbug): A real AMD mobile GPU from the HD 2000 series, though it is obscure.
+- Mobility Radeon HD 3000 series (×1): **to the Inbox** as Mobility Radeon HD 3000 series (race): A named AMD mobile product line covering the HD 3000 generation.
+- Mobility Radeon HD 3100 (×1): **to the Inbox** (judge unsure) as Mobility Radeon HD 3100 (heisenbug): I cannot confirm this mobile model name, so it goes to review.
+- Mobility Radeon HD 3200 (×1): **to the Inbox** as Mobility Radeon HD 3200 (race): A real AMD integrated mobile GPU from the HD 3000 generation.
+- Mobility Radeon HD 3400 (×1): **to the Inbox** as Mobility Radeon HD 3400 (race): A real AMD mobile GPU from the HD 3400 series.
+- Mobility Radeon HD 3410 (×1): **to the Inbox** as Mobility Radeon HD 3410 (heisenbug): A real AMD mobile GPU from the HD 3400 series.
+- Mobility Radeon HD 3430 (×1): **to the Inbox** as Mobility Radeon HD 3430 (heisenbug): A real AMD mobile GPU from the HD 3400 series.
+- Mobility Radeon HD 3450 (×1): **to the Inbox** as Mobility Radeon HD 3450 (race): A real AMD mobile GPU from the HD 3400 series.
+- Mobility Radeon HD 3470 (×1): **to the Inbox** as Mobility Radeon HD 3470 (heisenbug): A real AMD mobile GPU from the HD 3400 series.
+- Mobility Radeon HD 3600 (×1): **to the Inbox** as Mobility Radeon HD 3600 (race): A real AMD mobile GPU from the HD 3600 series.
+- Mobility Radeon HD 3650 (×1): **to the Inbox** as Mobility Radeon HD 3650 (race): A real AMD mobile GPU from the HD 3600 series.
+- Mobility Radeon HD 3670 (×1): **to the Inbox** as Mobility Radeon HD 3670 (heisenbug): A real AMD mobile GPU from the HD 3600 series.
+- Mobility Radeon HD 3850 (×1): **to the Inbox** as Mobility Radeon HD 3850 (leak): A real AMD mobile GPU from the HD 3800 series.
+- Mobility Radeon HD 3850 X2 (×1): **to the Inbox** (judge unsure) as Mobility Radeon HD 3850 X2 (heisenbug): I am not certain a mobile X2 variant of the HD 3850 existed, so it goes to review.
+- Mobility Radeon HD 3870 (×1): **to the Inbox** as Mobility Radeon HD 3870 (leak): A real AMD mobile GPU from the HD 3800 series.
+- Mobility Radeon HD 3870 X2 (×1): **to the Inbox** as Mobility Radeon HD 3870 X2 (race): A real dual-GPU AMD mobile graphics product from the HD 3800 series.
+- Mobility Radeon HD 4200 (×1): **to the Inbox** as Mobility Radeon HD 4200 (race): A real AMD integrated mobile GPU from the HD 4000 generation.
+- Mobility Radeon HD 4225 (×1): **to the Inbox** as Mobility Radeon HD 4225 (heisenbug): A real AMD mobile GPU from the HD 4000 series.
+- Mobility Radeon HD 4250 (×1): **to the Inbox** as Mobility Radeon HD 4250 (race): A real AMD integrated mobile GPU from the HD 4000 generation.
+- Mobility Radeon HD 4270 (×1): **to the Inbox** as Mobility Radeon HD 4270 (heisenbug): A real AMD mobile GPU from the HD 4000 series.
+- Mobility Radeon HD 4330 (×1): **to the Inbox** as Mobility Radeon HD 4330 (heisenbug): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4530 (×1): **to the Inbox** as Mobility Radeon HD 4530 (heisenbug): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4550 (×1): **to the Inbox** as Mobility Radeon HD 4550 (race): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4570 (×1): **to the Inbox** as Mobility Radeon HD 4570 (race): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4650 (×1): **to the Inbox** as Mobility Radeon HD 4650 (race): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4670 (×1): **to the Inbox** as Mobility Radeon HD 4670 (race): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4830 (×1): **to the Inbox** as Mobility Radeon HD 4830 (race): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4860 (×1): **to the Inbox** as Mobility Radeon HD 4860 (race): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4870 (×1): **to the Inbox** as Mobility Radeon HD 4870 (leak): A real AMD mobile GPU from the HD 4000 mobile line.
+- Mobility Radeon HD 4870 X2 (×1): **to the Inbox** as Mobility Radeon HD 4870 X2 (heisenbug): A real dual-GPU AMD mobile product from the HD 4000 mobile line.
+- Mobility Radeon HD 5000 series (×1): **to the Inbox** as Mobility Radeon HD 5000 series (leak): A named AMD mobile product line covering the HD 5000 mobile GPUs.
+- Mobility Radeon HD 5145 (×1): **to the Inbox** as Mobility Radeon HD 5145 (heisenbug): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 5165 (×1): **to the Inbox** as Mobility Radeon HD 5165 (heisenbug): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 530v (×1): **to the Inbox** as Mobility Radeon HD 530v (heisenbug): A real low-end AMD mobile GPU in the HD 5000 mobile family, with the 'v' suffix for a variant.
+- Mobility Radeon HD 5430 (×1): **to the Inbox** as Mobility Radeon HD 5430 (heisenbug): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 5450 (×1): **to the Inbox** as Mobility Radeon HD 5450 (race): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 545v (×1): **to the Inbox** as Mobility Radeon HD 545v (heisenbug): A real AMD mobile GPU in the HD 5000 mobile family, with the 'v' suffix for a variant.
+- Mobility Radeon HD 5470 (×1): **to the Inbox** as Mobility Radeon HD 5470 (race): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 550v (×1): **to the Inbox** as Mobility Radeon HD 550v (heisenbug): A real AMD mobile GPU in the HD 5000 mobile family, with the 'v' suffix for a variant.
+- Mobility Radeon HD 560v (×1): **to the Inbox** as Mobility Radeon HD 560v (heisenbug): A real AMD mobile GPU in the HD 5000 mobile family, with the 'v' suffix for a variant.
+- Mobility Radeon HD 5650 (×1): **to the Inbox** as Mobility Radeon HD 5650 (race): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 565v (×1): **to the Inbox** as Mobility Radeon HD 565v (heisenbug): A real AMD mobile GPU in the HD 5000 mobile family, with the 'v' suffix for a variant.
+- Mobility Radeon HD 5730 (×1): **to the Inbox** as Mobility Radeon HD 5730 (heisenbug): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 5750 (×1): **to the Inbox** as Mobility Radeon HD 5750 (race): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 5770 (×1): **to the Inbox** as Mobility Radeon HD 5770 (leak): A real AMD mobile GPU from the HD 5000 mobile line.
+- Mobility Radeon HD 5830 (×1): **to the Inbox** as Mobility Radeon HD 5830 (heisenbug): A real AMD/ATI mobile GPU product from the Radeon HD 5000 series.
+- Mobility Radeon HD 5850 (×1): **to the Inbox** as Mobility Radeon HD 5850 (race): A real AMD/ATI mobile GPU product from the Radeon HD 5000 series.
+- Mobility Radeon X1300 (×1): **to the Inbox** as Mobility Radeon X1300 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X1000 series.
+- Mobility Radeon X1350 (×1): **to the Inbox** as Mobility Radeon X1350 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X1000 series.
+- Mobility Radeon X1400 (×1): **to the Inbox** as Mobility Radeon X1400 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X1000 series.
+- Mobility Radeon X1450 (×1): **to the Inbox** as Mobility Radeon X1450 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X1000 series.
+- Mobility Radeon X1700 (×1): **to the Inbox** as Mobility Radeon X1700 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X1000 series.
+- Mobility Radeon X1800 (×1): **to the Inbox** as Mobility Radeon X1800 (race): A real ATI mobile GPU from the Mobility Radeon X1000 series.
+- Mobility Radeon X1800 XT (×1): **to the Inbox** as Mobility Radeon X1800 XT (race): A real ATI high-end mobile GPU from the Mobility Radeon X1000 series.
+- Mobility Radeon X1900 (×1): **to the Inbox** as Mobility Radeon X1900 (race): A real ATI mobile GPU from the Mobility Radeon X1000 series.
+- Mobility Radeon X2300 (×1): **to the Inbox** as Mobility Radeon X2300 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X2000 series.
+- Mobility Radeon X2500 (×1): **to the Inbox** as Mobility Radeon X2500 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X2000 series.
+- Mobility Radeon X300 (×1): **to the Inbox** as Mobility Radeon X300 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X300 line.
+- Mobility Radeon X600 (×1): **to the Inbox** as Mobility Radeon X600 (heisenbug): A real ATI mobile GPU from the Mobility Radeon X600 line.
+- Mobility Radeon X700 (×1): **to the Inbox** as Mobility Radeon X700 (race): A real ATI mobile GPU from the Mobility Radeon X700 line.
+- Mobility Radeon X800 (×1): **to the Inbox** as Mobility Radeon X800 (race): A real ATI mobile GPU from the Mobility Radeon X800 line.
+- Mobility Radeon X800 XT (×1): **to the Inbox** as Mobility Radeon X800 XT (race): A real ATI high-end mobile GPU from the Mobility Radeon X800 line.
+- Motorola 6847Y (×1): **to the Inbox** as Motorola MC6847Y (heisenbug): A real Motorola video display generator chip, a graphics hardware product used in the TRS-80 Color Computer era.
+- Motorola MC6847 (×1): **to the Inbox** as Motorola MC6847 (race): A real Motorola video display generator chip used in the TRS-80 Color Computer and Dragon 32.
+- Motorola MC6847T1 (×1): **to the Inbox** as Motorola MC6847T1 (heisenbug): A real Motorola video display generator chip, a variant of the MC6847 family.
+- NVIDIA GeForce 2 (×1): **to the Inbox** as NVIDIA GeForce 2 (npe): A real NVIDIA GeForce 2 graphics card product line.
+- NVIDIA GeForce 256 (×1): **to the Inbox** as NVIDIA GeForce 256 (npe): A real NVIDIA graphics card, the GeForce 256, widely cited as the first GPU.
+- NVIDIA GeForce 3 (×1): **to the Inbox** as NVIDIA GeForce 3 (npe): A real NVIDIA GeForce 3 graphics card product line.
+- NVIDIA TNT2 Ultra (×1): **to the Inbox** as NVIDIA TNT2 Ultra (leak): A real NVIDIA graphics card in the RIVA TNT2 family.
+- NVS 2100M (×1): **to the Inbox** as NVIDIA NVS 2100M (heisenbug): A real NVIDIA NVS mobile workstation graphics product.
+- NVS 4200M (×1): **to the Inbox** as NVIDIA NVS 4200M (race): A real NVIDIA mobile workstation GPU product.
+- NVS 5400M (×1): **to the Inbox** as NVIDIA NVS 5400M (race): A real NVIDIA mobile workstation GPU product.
+- Nvidia GeForce RTX 3090 (×1): **to the Inbox** as NVIDIA GeForce RTX 3090 (npe): A real NVIDIA consumer GPU model, comparable to the accepted RTX 4090.
+- Nvidia Quadro FX 4500 (×1): **to the Inbox** as NVIDIA Quadro FX 4500 (race): A real NVIDIA professional workstation GPU product.
+- Nvidia Quadro FX 4700 X2 (×1): **to the Inbox** as NVIDIA Quadro FX 4700 X2 (race): A real NVIDIA dual-GPU professional workstation product.
+- Nvidia Quadro FX 5600 (×1): **to the Inbox** as NVIDIA Quadro FX 5600 (race): A real NVIDIA professional workstation GPU product.
+- Nvidia Quadro FX 5800 (×1): **to the Inbox** as NVIDIA Quadro FX 5800 (race): A real NVIDIA professional workstation GPU product.
+- Nvidia Titan X (×1): **to the Inbox** as NVIDIA TITAN X (npe): A real NVIDIA high-end GPU product line.
+- PowerVR CLX2 (×1): **to the Inbox** as PowerVR CLX2 (race): A real PowerVR graphics chip product, used in arcade and PC hardware.
+- PowerVR G6050 (×1): **to the Inbox** (judge unsure) as PowerVR G6050 (heisenbug): Follows the PowerVR Series6 G6xxx naming, but I cannot confirm this specific core.
+- PowerVR G6060 (×1): **to the Inbox** (judge unsure) as PowerVR G6060 (heisenbug): Follows the PowerVR Series6 G6xxx naming, but I cannot confirm this specific core.
+- PowerVR G6100 (×1): **to the Inbox** (judge unsure) as PowerVR G6100 (heisenbug): Follows the PowerVR Series6 G6xxx naming, but I cannot confirm this specific core.
+- PowerVR G6110 (×1): **to the Inbox** (judge unsure) as PowerVR G6110 (heisenbug): Follows the PowerVR Series6 G6xxx naming, but I cannot confirm this specific core.
+- PowerVR G6200 (×1): **to the Inbox** as PowerVR G6200 (race): A real PowerVR Series6 Rogue GPU core used in mobile SoCs.
+- PowerVR G6230 (×1): **to the Inbox** (judge unsure) as PowerVR G6230 (heisenbug): Follows the PowerVR Series6 G6xxx naming, but I cannot confirm this specific core.
+- PowerVR G6400 (×1): **to the Inbox** as PowerVR G6400 (race): A real PowerVR Series6 Rogue GPU core used in mobile SoCs.
+- PowerVR G6430 (×1): **to the Inbox** as PowerVR G6430 (race): A real PowerVR Series6 GPU core used in mobile SoCs, including Apple's A7 generation.
+- PowerVR G6630 (×1): **to the Inbox** (judge unsure) as PowerVR G6630 (heisenbug): Follows the PowerVR Series6 G6xxx naming, but I cannot confirm this specific core.
+- PowerVR GE7400 (×1): **to the Inbox** (judge unsure) as PowerVR GE7400 (heisenbug): Follows the PowerVR Series7 GE7xxx naming, but I cannot confirm this specific core.
+- PowerVR GE7800 (×1): **to the Inbox** as PowerVR GE7800 (heisenbug): A real PowerVR Series7 GPU core used in mobile and embedded SoCs.
+- PowerVR GE8100 (×1): **to the Inbox** (judge unsure) as PowerVR GE8100 (heisenbug): Follows the PowerVR Series8 GE8xxx naming, but I cannot confirm this specific core.
+- PowerVR GE8200 (×1): **to the Inbox** (judge unsure) as PowerVR GE8200 (heisenbug): Follows the PowerVR Series8 GE8xxx naming, but I cannot confirm this specific core.
+- PowerVR GE8300 (×1): **to the Inbox** (judge unsure) as PowerVR GE8300 (heisenbug): Follows the PowerVR Series8 GE8xxx naming, but I cannot confirm this specific core.
+- PowerVR GE8310 (×1): **to the Inbox** (judge unsure) as PowerVR GE8310 (heisenbug): Follows the PowerVR Series8 GE8xxx naming, but I cannot confirm this specific core.
+- PowerVR GE8320 (×1): **to the Inbox** as PowerVR GE8320 (race): A real PowerVR Series8 GPU core used in mobile and Intel Atom-class SoCs.
+- PowerVR GE8325 (×1): **to the Inbox** as PowerVR GE8325 (race): A named PowerVR Series8XE GPU core, a graphics hardware product in the PowerVR line.
+- PowerVR GE8340 (×1): **to the Inbox** as PowerVR GE8340 (race): A named PowerVR Series8XE GPU core in the PowerVR line.
+- PowerVR GE8430 (×1): **to the Inbox** as PowerVR GE8430 (race): A named PowerVR Series8XE Plus GPU core in the PowerVR line.
+- PowerVR GE9000 (×1): **to the Inbox** as PowerVR GE9000 (heisenbug): A named PowerVR Series9XE GPU core, the base of that family.
+- PowerVR GE9100 (×1): **to the Inbox** as PowerVR GE9100 (heisenbug): A named PowerVR Series9XE GPU core in the PowerVR line.
+- PowerVR GE9115 (×1): **to the Inbox** (judge unsure) as PowerVR GE9115 (heisenbug): Follows the PowerVR Series9XE naming, but I cannot confirm this specific core exists.
+- PowerVR GE9210 (×1): **to the Inbox** as PowerVR GE9210 (heisenbug): A named PowerVR Series9XE GPU core in the PowerVR line.
+- PowerVR GE9215 (×1): **to the Inbox** as PowerVR GE9215 (heisenbug): A named PowerVR Series9XE GPU core in the PowerVR line.
+- PowerVR GE9420 (×1): **to the Inbox** (judge unsure) as PowerVR GE9420 (heisenbug): Follows the PowerVR Series9XE naming, but I cannot confirm this specific core exists.
+- PowerVR GE9608 (×1): **to the Inbox** (judge unsure) as PowerVR GE9608 (heisenbug): I do not recognise this PowerVR core number, so I cannot confirm it exists.
+- PowerVR GE9610 (×1): **to the Inbox** as PowerVR GE9610 (heisenbug): A named PowerVR Series9XE GPU core in the PowerVR line.
+- PowerVR GE9710 (×1): **to the Inbox** (judge unsure) as PowerVR GE9710 (heisenbug): I do not recognise this PowerVR core number, so I cannot confirm it exists.
+- PowerVR GE9920 (×1): **to the Inbox** (judge unsure) as PowerVR GE9920 (heisenbug): I do not recognise this PowerVR core number, so I cannot confirm it exists.
+- PowerVR GM9125 (×1): **to the Inbox** as PowerVR GM9125 (heisenbug): A named PowerVR Series9XM GPU core in the PowerVR line.
+- PowerVR GM9220 (×1): **to the Inbox** as PowerVR GM9220 (heisenbug): A named PowerVR Series9XM GPU core in the PowerVR line.
+- PowerVR GM9226 (×1): **to the Inbox** (judge unsure) as PowerVR GM9226 (heisenbug): Follows the PowerVR Series9XM naming, but I cannot confirm this specific core exists.
+- PowerVR GM9240 (×1): **to the Inbox** (judge unsure) as PowerVR GM9240 (heisenbug): Follows the PowerVR Series9XM naming, but I cannot confirm this specific core exists.
+- PowerVR GM9446 (×1): **to the Inbox** (judge unsure) as PowerVR GM9446 (heisenbug): Follows the PowerVR Series9XM naming, but I cannot confirm this specific core exists.
+- PowerVR GM9740 (×1): **to the Inbox** (judge unsure) as PowerVR GM9740 (heisenbug): I do not recognise this PowerVR core number, so I cannot confirm it exists.
+- PowerVR GT7200 (×1): **to the Inbox** as PowerVR GT7200 (leak): A named PowerVR Series7XT GPU core, a graphics hardware product in the PowerVR line.
+- PowerVR GT7200 Plus (×1): **to the Inbox** as PowerVR GT7200 Plus (race): The Plus variant of the named PowerVR Series7XT GT7200 GPU core.
+- PowerVR GT7400 (×1): **to the Inbox** as PowerVR GT7400 (leak): A named PowerVR Series7XT GPU core in the PowerVR line.
+- PowerVR GT7400 Plus (×1): **to the Inbox** as PowerVR GT7400 Plus (race): The Plus variant of the named PowerVR Series7XT GT7400 GPU core.
+- PowerVR GT7600 (×1): **to the Inbox** as PowerVR GT7600 (leak): A named PowerVR Series7XT GPU core in the PowerVR line.
+- PowerVR GT7600 Plus (×1): **to the Inbox** as PowerVR GT7600 Plus (race): The Plus variant of the named PowerVR Series7XT GT7600 GPU core.
+- PowerVR GT7800 (×1): **to the Inbox** as PowerVR GT7800 (heisenbug): A real Series7XT Plus GPU configuration from Imagination Technologies.
+- PowerVR GT7900 (×1): **to the Inbox** as PowerVR GT7900 (heisenbug): A real Series7XT Plus GPU configuration from Imagination Technologies.
+- PowerVR GT8525 (×1): **to the Inbox** as PowerVR GT8525 (heisenbug): A real Series8XT GPU from Imagination Technologies.
+- PowerVR GT8540 (×1): **to the Inbox** as PowerVR GT8540 (heisenbug): A real Series8XT GPU from Imagination Technologies.
+- PowerVR GT9524 (×1): **to the Inbox** as PowerVR GT9524 (heisenbug): A real Series9XT GPU from Imagination Technologies.
+- PowerVR GTA7850 (×1): **to the Inbox** (judge unsure) as PowerVR GTA7850 (heisenbug): Likely an automotive Series7XT variant, but I cannot confirm it.
+- PowerVR GX5300 (×1): **to the Inbox** (judge unsure) as PowerVR GX5300 (heisenbug): I do not recognise this as a specific PowerVR product name.
+- PowerVR GX6240 (×1): **to the Inbox** (judge unsure) as PowerVR GX6240 (heisenbug): Plausibly a Rogue Series6 core, but I cannot confirm it.
+- PowerVR GX6250 (×1): **to the Inbox** as PowerVR GX6250 (race): A real Rogue Series6 GPU core from Imagination Technologies.
+- PowerVR GX6450 (×1): **to the Inbox** as PowerVR GX6450 (race): A real Rogue Series6 GPU core from Imagination Technologies.
+- PowerVR GX6650 (×1): **to the Inbox** as PowerVR GX6650 (race): A real Rogue Series6 GPU core from Imagination Technologies.
+- PowerVR GXA6850 (×1): **to the Inbox** as PowerVR GXA6850 (race): A real Rogue Series6XT automotive GPU from Imagination Technologies.
+- PowerVR KYRO (×1): **to the Inbox** as PowerVR Kyro (npe): A real 1998 PowerVR 3D accelerator card family from VideoLogic/NEC.
+- PowerVR KYRO II (×1): **to the Inbox** as PowerVR Kyro II (leak): A real 2000-era PowerVR Kyro graphics product line.
+- PowerVR KYRO II SE (×1): **to the Inbox** as PowerVR Kyro II SE (leak): A real budget variant of the PowerVR Kyro II.
+- PowerVR KYRO III (×1): **to the Inbox** (judge unsure) as PowerVR KYRO III (race): I recall a Kyro III codename but cannot confirm it shipped as a product.
+- PowerVR MBX (×1): **to the Inbox** as PowerVR MBX (race): A real mobile PowerVR graphics IP core family.
+- PowerVR MBX Lite (×1): **to the Inbox** as PowerVR MBX Lite (heisenbug): A real lower-cost variant of the PowerVR MBX mobile core.
+- PowerVR Midas3 (×1): **to the Inbox** (judge unsure) as PowerVR Midas3 (heisenbug): I cannot place this name in PowerVR's product history.
+- PowerVR Neon 250 (×1): **to the Inbox** (judge unsure) as PowerVR Neon 250 (heisenbug): I cannot place this name in PowerVR's product history.
+- PowerVR PCX2 (×1): **to the Inbox** as PowerVR PCX2 (race): A real PowerVR PCI graphics chip from the late 1990s.
+- PowerVR PMX1 (×1): **to the Inbox** as PowerVR PMX1 (race): A real PowerVR graphics chip from the late 1990s.
+- PowerVR SGX520 (×1): **to the Inbox** as PowerVR SGX520 (race): A real SGX Series5 mobile GPU core from Imagination Technologies.
+- PowerVR SGX530 (×1): **to the Inbox** as PowerVR SGX530 (race): A real SGX Series5 mobile GPU core from Imagination Technologies.
+- PowerVR SGX531 (×1): **to the Inbox** as PowerVR SGX531 (race): A real SGX Series5 mobile GPU core from Imagination Technologies.
+- PowerVR SGX535 (×1): **to the Inbox** as PowerVR SGX535 (heisenbug): A named Imagination PowerVR SGX GPU core licensed into mobile SoCs, not a microarchitecture label.
+- PowerVR SGX540 (×1): **to the Inbox** as PowerVR SGX540 (heisenbug): A named Imagination PowerVR SGX GPU core used in mobile SoCs.
+- PowerVR SGX543 (×1): **to the Inbox** as PowerVR SGX543 (race): A named Imagination PowerVR SGX GPU core, used in iPad 2-era SoCs.
+- PowerVR SGX544 (×1): **to the Inbox** as PowerVR SGX544 (heisenbug): A named Imagination PowerVR SGX GPU core used in mobile SoCs.
+- PowerVR SGX545 (×1): **to the Inbox** as PowerVR SGX545 (heisenbug): A named Imagination PowerVR SGX GPU core used in mobile SoCs.
+- PowerVR2 (×1): **to the Inbox** as PowerVR2 (race): Imagination's PowerVR2 graphics product line, used in the Sega Dreamcast.
+- ProSavage (×1): **to the Inbox** as ProSavage (race): S3's ProSavage graphics chipset family, a named product line.
+- Quadro 2000 (×1): **to the Inbox** as Quadro 2000 (race): A named NVIDIA Quadro workstation graphics card from the Fermi era.
+- Quadro 4000 (×1): **to the Inbox** as Quadro 4000 (race): A named NVIDIA Quadro workstation graphics card from the Fermi era.
+- Quadro 5000 (×1): **to the Inbox** as Quadro 5000 (race): A named NVIDIA Quadro workstation graphics card from the Fermi era.
+- Quadro 600 (×1): **to the Inbox** as Quadro 600 (race): A named NVIDIA entry-level Quadro workstation graphics card.
+- Quadro 7000 (×1): **to the Inbox** as Quadro 7000 (race): A named NVIDIA Quadro high-end workstation graphics card from the Fermi era.
+- Quadro FX 1700 (×1): **to the Inbox** as Quadro FX 1700 (race): A named NVIDIA Quadro FX workstation graphics card.
+- Quadro FX 3400 (×1): **to the Inbox** as Quadro FX 3400 (race): A named NVIDIA Quadro FX workstation graphics card.
+- Quadro FX 3800 (×1): **to the Inbox** as Quadro FX 3800 (race): A named NVIDIA Quadro FX workstation graphics card.
+- Quadro FX 4400 (×1): **to the Inbox** as Quadro FX 4400 (race): A named NVIDIA Quadro FX workstation graphics card.
+- Quadro K2200 (×1): **to the Inbox** as Quadro K2200 (race): A named NVIDIA Quadro workstation graphics card.
+- Quadro K2200M (×1): **to the Inbox** as Quadro K2200M (heisenbug): A named NVIDIA Quadro mobile workstation graphics card.
+- Quadro K5000M (×1): **to the Inbox** as Quadro K5000M (heisenbug): A named NVIDIA Quadro mobile workstation graphics card.
+- Quadro K5200 (×1): **to the Inbox** as Quadro K5200 (race): A named NVIDIA Quadro workstation graphics card.
+- Quadro M1000M (×1): **to the Inbox** as Quadro M1000M (heisenbug): A named NVIDIA Quadro mobile workstation graphics card.
+- Quadro M1200 Mobile (×1): **to the Inbox** as Quadro M1200 Mobile (heisenbug): A named NVIDIA Quadro mobile workstation graphics card.
+- Quadro M2000M (×1): **to the Inbox** as Quadro M2000M (heisenbug): A named NVIDIA Quadro mobile workstation graphics card.
+- Quadro M2200 Mobile (×1): **to the Inbox** as Quadro M2200 Mobile (heisenbug): A named NVIDIA Quadro mobile workstation graphics card.
+- Quadro M3000M (×1): **to the Inbox** as Quadro M3000M (heisenbug): A named NVIDIA Quadro mobile workstation graphics card.
+- Quadro M4000M (×1): **to the Inbox** as Quadro M4000M (heisenbug): A Maxwell-generation mobile Quadro SKU in NVIDIA's professional GPU line.
+- Quadro M5000 (×1): **to the Inbox** as Quadro M5000 (race): A desktop Maxwell-generation Quadro professional graphics card.
+- Quadro M5000M (×1): **to the Inbox** as Quadro M5000M (heisenbug): A Maxwell-generation mobile Quadro SKU from NVIDIA.
+- Quadro M500M (×1): **to the Inbox** as Quadro M500M (heisenbug): An entry-level Maxwell-generation mobile Quadro SKU from NVIDIA.
+- Quadro M520 Mobile (×1): **to the Inbox** as Quadro M520 Mobile (heisenbug): A Maxwell-generation mobile Quadro SKU from NVIDIA.
+- Quadro M5500 Mobile (×1): **to the Inbox** as Quadro M5500 Mobile (heisenbug): A Maxwell-generation mobile Quadro SKU from NVIDIA.
+- Quadro M600M (×1): **to the Inbox** as Quadro M600M (heisenbug): A Maxwell-generation mobile Quadro SKU from NVIDIA.
+- Quadro M620 Mobile (×1): **to the Inbox** as Quadro M620 Mobile (heisenbug): A Maxwell-generation mobile Quadro SKU from NVIDIA.
+- Quadro NVS 100 (×1): **to the Inbox** (judge unsure) as Quadro NVS 100 (heisenbug): I am not certain this NVS model name exists, so it goes to a reviewer.
+- Quadro NVS 120M (×1): **to the Inbox** as Quadro NVS 120M (heisenbug): A mobile model in NVIDIA's older NVS line of business graphics cards.
+- Quadro NVS 160M (×1): **to the Inbox** as Quadro NVS 160M (heisenbug): A mobile model in NVIDIA's older NVS line of business graphics cards.
+- Quadro NVS 200 (×1): **to the Inbox** as Quadro NVS 200 (heisenbug): An entry-level model in NVIDIA's NVS line of multi-display business graphics cards.
+- Quadro NVS 280 (×1): **to the Inbox** as Quadro NVS 280 (heisenbug): A model in NVIDIA's NVS line of business graphics cards.
+- Quadro NVS 290 (×1): **to the Inbox** as Quadro NVS 290 (heisenbug): A model in NVIDIA's NVS line of multi-display business graphics cards.
+- Quadro NVS 295 (×1): **to the Inbox** as Quadro NVS 295 (heisenbug): A model in NVIDIA's NVS line of multi-display business graphics cards.
+- Quadro NVS 300 (×1): **to the Inbox** as Quadro NVS 300 (heisenbug): A model in NVIDIA's NVS line of business graphics cards.
+- Quadro NVS 320M (×1): **to the Inbox** as Quadro NVS 320M (heisenbug): A mobile model in NVIDIA's NVS line of business graphics cards.
+- Quadro NVS 50 (×1): **to the Inbox** as Quadro NVS 50 (heisenbug): An early model in NVIDIA's NVS line of business graphics cards.
+- Quadro NVS 510 (×1): **to the Inbox** as Quadro NVS 510 (heisenbug): A model in NVIDIA's NVS line of multi-display business graphics cards.
+- Quadro NVS 810 (×1): **to the Inbox** as Quadro NVS 810 (heisenbug): A model in NVIDIA's NVS line of multi-display business graphics cards.
+- Quadro P1000 Mobile (×1): **to the Inbox** as Quadro P1000 Mobile (heisenbug): A Pascal-generation mobile Quadro SKU from NVIDIA.
+- Quadro P2000 Mobile (×1): **to the Inbox** as Quadro P2000 Mobile (heisenbug): A Pascal-generation mobile Quadro SKU from NVIDIA.
+- Quadro P2200 (×1): **to the Inbox** as Quadro P2200 (race): A Pascal-generation professional Quadro graphics card from NVIDIA.
+- Quadro P3000 Mobile (×1): **to the Inbox** as Quadro P3000 Mobile (heisenbug): A Pascal-generation mobile Quadro SKU from NVIDIA.
+- Quadro P3200 Mobile (×1): **to the Inbox** as Quadro P3200 Mobile (heisenbug): A Pascal-generation mobile Quadro SKU from NVIDIA.
+- Quadro P4000 Mobile (×1): **to the Inbox** as Quadro P4000 Mobile (race): NVIDIA Pascal-generation mobile workstation GPU.
+- Quadro P4200 Mobile (×1): **to the Inbox** as Quadro P4200 Mobile (heisenbug): NVIDIA Pascal-generation mobile workstation GPU.
+- Quadro P500 Mobile (×1): **to the Inbox** as Quadro P500 Mobile (heisenbug): NVIDIA Pascal-generation entry mobile workstation GPU.
+- Quadro P5000 Mobile (×1): **to the Inbox** as Quadro P5000 Mobile (race): NVIDIA Pascal-generation mobile workstation GPU.
+- Quadro P5200 Mobile (×1): **to the Inbox** as Quadro P5200 Mobile (heisenbug): NVIDIA Pascal-generation mobile workstation GPU.
+- Quadro P600 (×1): **to the Inbox** as Quadro P600 (leak): NVIDIA Pascal-generation low-profile workstation graphics card.
+- Quadro P600 Mobile (×1): **to the Inbox** as Quadro P600 Mobile (heisenbug): NVIDIA Pascal-generation mobile workstation GPU.
+- Quadro P620 (×1): **to the Inbox** as Quadro P620 (race): NVIDIA Pascal-generation entry workstation graphics card.
+- Quadro RTX 3000 Mobile (×1): **to the Inbox** as Quadro RTX 3000 Mobile (leak): NVIDIA Turing-generation mobile workstation GPU.
+- Quadro RTX 4000 Mobile (×1): **to the Inbox** as Quadro RTX 4000 Mobile (race): NVIDIA Turing-generation mobile workstation GPU.
+- Quadro RTX 5000 Mobile (×1): **to the Inbox** as Quadro RTX 5000 Mobile (race): NVIDIA Turing-generation mobile workstation GPU.
+- Quadro RTX 6000 Mobile (×1): **to the Inbox** (judge unsure) as Quadro RTX 6000 Mobile (heisenbug): The RTX 6000 is a desktop Quadro; I cannot confirm a mobile variant exists.
+- Quadro T1000 Mobile (×1): **to the Inbox** as Quadro T1000 Mobile (race): NVIDIA Turing-generation mobile workstation GPU.
+- Quadro T1200 Mobile (×1): **to the Inbox** as Quadro T1200 Mobile (heisenbug): NVIDIA Turing-generation mobile workstation GPU.
+- Quadro T2000 Mobile (×1): **to the Inbox** as Quadro T2000 Mobile (race): NVIDIA Turing-generation mobile workstation GPU.
+- Quadro T500 Mobile (×1): **to the Inbox** as Quadro T500 Mobile (heisenbug): NVIDIA Turing-generation mobile workstation GPU.
+- Quadro T550 Mobile (×1): **to the Inbox** as Quadro T550 Mobile (heisenbug): NVIDIA Turing-generation mobile workstation GPU.
+- Quadro T600 Mobile (×1): **to the Inbox** as Quadro T600 Mobile (heisenbug): NVIDIA Turing-generation mobile workstation GPU.
+- RTX 1000 Mobile Ada Generation (×1): **to the Inbox** as RTX 1000 Ada Generation Laptop GPU (heisenbug): NVIDIA Ada Lovelace-generation mobile workstation GPU.
+- RTX 2000 Ada Generation (×1): **to the Inbox** as RTX 2000 Ada Generation (race): NVIDIA Ada Lovelace-generation workstation graphics card.
+- RTX 2000 Mobile Ada Generation (×1): **to the Inbox** as RTX 2000 Ada Generation Laptop GPU (heisenbug): NVIDIA Ada Lovelace-generation mobile workstation GPU.
+- RTX 3000 Mobile Ada Generation (×1): **to the Inbox** as RTX 3000 Ada Generation Laptop GPU (race): NVIDIA Ada Lovelace-generation mobile workstation GPU.
+- RTX 3500 Mobile Ada Generation (×1): **to the Inbox** as RTX 3500 Ada Generation Laptop GPU (heisenbug): NVIDIA Ada Lovelace-generation mobile workstation GPU.
+- RTX 4000 Mobile Ada Generation (×1): **to the Inbox** as RTX 4000 Ada Generation Laptop GPU (race): NVIDIA Ada Lovelace-generation mobile workstation GPU.
+- RTX 4500 Ada Generation (×1): **to the Inbox** as RTX 4500 Ada Generation (race): NVIDIA Ada Lovelace-generation workstation graphics card.
+- RTX 500 Mobile Ada Generation (×1): **to the Inbox** as RTX 500 Mobile Ada Generation (heisenbug): NVIDIA's RTX 500 Ada Generation laptop GPU, one of the Ada-era mobile workstation parts.
+- RTX 5000 Mobile Ada Generation (×1): **to the Inbox** as RTX 5000 Mobile Ada Generation (heisenbug): NVIDIA's RTX 5000 Ada Generation laptop GPU, a mobile workstation part.
+- RTX A1000 Mobile (×1): **to the Inbox** as RTX A1000 Mobile (heisenbug): NVIDIA RTX A1000 laptop GPU from the Ampere RTX A-series mobile workstation line.
+- RTX A2000 Mobile (×1): **to the Inbox** as RTX A2000 Mobile (heisenbug): NVIDIA RTX A2000 laptop GPU from the Ampere RTX A-series mobile workstation line.
+- RTX A3000 Mobile (×1): **to the Inbox** as RTX A3000 Mobile (heisenbug): NVIDIA RTX A3000 laptop GPU from the Ampere RTX A-series mobile workstation line.
+- RTX A4000 Mobile (×1): **to the Inbox** as RTX A4000 Mobile (heisenbug): NVIDIA RTX A4000 laptop GPU from the Ampere RTX A-series mobile workstation line.
+- RTX A4500 Mobile (×1): **to the Inbox** as RTX A4500 Mobile (heisenbug): NVIDIA RTX A4500 laptop GPU from the Ampere RTX A-series mobile workstation line.
+- RTX A500 Mobile (×1): **to the Inbox** as RTX A500 Mobile (heisenbug): NVIDIA RTX A500 laptop GPU from the Ampere RTX A-series mobile workstation line.
+- RTX A5000 Mobile (×1): **to the Inbox** as RTX A5000 Mobile (heisenbug): NVIDIA RTX A5000 laptop GPU from the Ampere RTX A-series mobile workstation line.
+- RTX A5500 Mobile (×1): **to the Inbox** as RTX A5500 Mobile (heisenbug): NVIDIA RTX A5500 laptop GPU from the Ampere RTX A-series mobile workstation line.
+- RTX PRO 1000 Blackwell Mobile (×1): **to the Inbox** as RTX PRO 1000 Blackwell Mobile (heisenbug): NVIDIA RTX PRO Blackwell laptop GPU in the mobile workstation lineup.
+- RTX PRO 2000 Blackwell (×1): **to the Inbox** as RTX PRO 2000 Blackwell (race): NVIDIA RTX PRO 2000 Blackwell desktop workstation GPU.
+- RTX PRO 2000 Blackwell Mobile (×1): **to the Inbox** as RTX PRO 2000 Blackwell Mobile (heisenbug): NVIDIA RTX PRO Blackwell laptop GPU in the mobile workstation lineup.
+- RTX PRO 3000 Blackwell Mobile (×1): **to the Inbox** as RTX PRO 3000 Blackwell Mobile (heisenbug): NVIDIA RTX PRO Blackwell laptop GPU in the mobile workstation lineup.
+- RTX PRO 4000 Blackwell (×1): **to the Inbox** as RTX PRO 4000 Blackwell (race): NVIDIA RTX PRO 4000 Blackwell desktop workstation GPU.
+- RTX PRO 4000 Blackwell Mobile (×1): **to the Inbox** as RTX PRO 4000 Blackwell Mobile (heisenbug): NVIDIA RTX PRO Blackwell laptop GPU in the mobile workstation lineup.
+- RTX PRO 4000 Blackwell SFF Edition (×1): **to the Inbox** as RTX PRO 4000 Blackwell SFF Edition (race): NVIDIA's small form factor variant of the RTX PRO 4000 Blackwell workstation GPU.
+- RTX PRO 4500 Blackwell (×1): **to the Inbox** as RTX PRO 4500 Blackwell (race): NVIDIA RTX PRO 4500 Blackwell desktop workstation GPU.
+- RTX PRO 500 Blackwell Mobile (×1): **to the Inbox** as RTX PRO 500 Blackwell Mobile (heisenbug): NVIDIA RTX PRO Blackwell laptop GPU in the mobile workstation lineup.
+- RTX PRO 5000 Blackwell Mobile (×1): **to the Inbox** as RTX PRO 5000 Blackwell Mobile (heisenbug): NVIDIA RTX PRO Blackwell laptop GPU in the mobile workstation lineup.
+- RTX PRO 6000 Blackwell Max-Q Workstation Edition (×1): **to the Inbox** as RTX PRO 6000 Blackwell Max-Q Workstation Edition (heisenbug): NVIDIA's Max-Q variant of the RTX PRO 6000 Blackwell workstation GPU.
+- Radeon 3000 Graphics (×1): **to the Inbox** as Radeon 3000 Graphics (race): AMD integrated graphics name from the Radeon HD 3000-era chipset and laptop lineup.
+- Radeon 3100 Graphics (×1): **to the Inbox** as Radeon 3100 Graphics (heisenbug): AMD integrated graphics name from the Radeon HD 3000-era chipset and laptop lineup.
+- Radeon 320 (×1): **to the Inbox** (judge unsure) as Radeon 320 (heisenbug): Not sure whether this is a real AMD graphics product name or an OEM label.
+- Radeon 330 (×1): **to the Inbox** (judge unsure) as Radeon 330 (heisenbug): Not sure whether this is a real AMD graphics product name or an OEM label.
+- Radeon 340 (×1): **to the Inbox** (judge unsure) as Radeon 340 (race): Possibly an OEM or mobile Radeon rebrand, but I can't confirm it as a named product.
+- Radeon 520 (×1): **to the Inbox** as Radeon 520 (npe): Named low-end Radeon 500-series graphics product, sold as discrete and mobile parts.
+- Radeon 530 (×1): **to the Inbox** as Radeon 530 (npe): Named low-end Radeon 500-series graphics product from OEM and retail lines.
+- Radeon 535 (×1): **to the Inbox** as Radeon 535 (race): Named mobile Radeon 500-series graphics product from OEM laptop listings.
+- Radeon 540 (×1): **to the Inbox** as Radeon 540 (npe): Named Radeon 500-series graphics product, notably in mobile and OEM lines.
+- Radeon 540X (×1): **to the Inbox** (judge unsure) as Radeon 540X (race): Possibly a mobile Radeon 540 variant, but I can't confirm it as a named product.
+- Radeon 550X (×1): **to the Inbox** (judge unsure) as Radeon 550X (race): Plausible mobile Radeon 500-series name, but I can't confirm it as a named product.
+- Radeon 610 (×1): **to the Inbox** as Radeon 610 (leak): Named entry-level Radeon 600-series graphics product from OEM and mobile lines.
+- Radeon 620 (×1): **to the Inbox** as Radeon 620 (leak): Named entry-level Radeon 600-series graphics product from OEM and mobile lines.
+- Radeon 625 (×1): **to the Inbox** as Radeon 625 (race): Named Radeon 600-series mobile graphics product.
+- Radeon 630 (×1): **to the Inbox** as Radeon 630 (leak): Named Radeon 600-series graphics product from OEM and mobile lines.
+- Radeon 7100 (×1): **to the Inbox** (judge unsure) as Radeon 7100 (race): Radeon 7000-era naming is real, but I can't confirm a 7100 product.
+- Radeon 7200 (×1): **to the Inbox** as Radeon 7200 (leak): Named late-1990s/2000 Radeon 7000-series graphics product.
+- Radeon 740M (×1): **to the Inbox** as Radeon 740M (leak): Named integrated RDNA 3.5 graphics in AMD Ryzen 7040-series mobile APUs.
+- Radeon 8500XT (×1): **to the Inbox** (judge unsure) as Radeon 8500XT (race): Radeon 8500 is real, but I can't confirm an XT variant as a named product.
+- Radeon 9100 (×1): **to the Inbox** as Radeon 9100 (leak): Named Radeon 9000-series graphics product, including integrated variants.
+- Radeon 9100 Pro (×1): **to the Inbox** (judge unsure) as Radeon 9100 Pro (race): Possibly a Radeon 9100 Pro rebrand, but I can't confirm it as a named product.
+- Radeon 9250 (×1): **to the Inbox** as Radeon 9250 (leak): Named budget Radeon 9000-series graphics product.
+- Radeon 9250 SE (×1): **to the Inbox** as Radeon 9250 SE (race): Named budget Radeon 9000-series SE variant product.
+- Radeon 9550 (×1): **to the Inbox** as Radeon 9550 (leak): Named budget Radeon 9000-series graphics product.
+- Radeon 9550 SE (×1): **to the Inbox** as Radeon 9550 SE (race): Named budget Radeon 9000-series SE variant product.
+- Radeon 9600 SE (×1): **to the Inbox** as Radeon 9600 SE (leak): Named budget Radeon 9600-series SE product.
+- Radeon 9600 TX (×1): **to the Inbox** as Radeon 9600 TX (race): Named AGP Radeon 9600-series product.
+- Radeon 9650 (×1): **to the Inbox** as Radeon 9650 (leak): Named Radeon 9600-series refresh product.
+- Radeon 9700 TX (×1): **to the Inbox** as Radeon 9700 TX (race): Named AGP Radeon 9700-series product.
+- Radeon 9800 SE (×1): **to the Inbox** as Radeon 9800 SE (race): A real 128-bit Radeon 9800 variant from 2003.
+- Radeon 9800 XL (×1): **to the Inbox** as Radeon 9800 XL (race): A real Asia-market Radeon 9800 XL variant.
+- Radeon 9800 XXL (×1): **to the Inbox** (judge unsure) as Radeon 9800 XXL (heisenbug): I cannot confirm this as a real Radeon 9800 product.
+- Radeon DDR (×1): **to the Inbox** as Radeon DDR (leak): The original 2000 ATI Radeon DDR (R100) graphics line.
+- Radeon E2400 (×1): **to the Inbox** (judge unsure) as Radeon E2400 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E4690 (×1): **to the Inbox** (judge unsure) as Radeon E4690 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E6460 (×1): **to the Inbox** (judge unsure) as Radeon E6460 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E6465 (×1): **to the Inbox** (judge unsure) as Radeon E6465 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E6760 (×1): **to the Inbox** (judge unsure) as Radeon E6760 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E8860 (×1): **to the Inbox** (judge unsure) as Radeon E8860 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E8870 (×1): **to the Inbox** (judge unsure) as Radeon E8870 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E8950 (×1): **to the Inbox** (judge unsure) as Radeon E8950 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9171 (×1): **to the Inbox** (judge unsure) as Radeon E9171 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9172 (×1): **to the Inbox** (judge unsure) as Radeon E9172 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9173 (×1): **to the Inbox** (judge unsure) as Radeon E9173 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9174 (×1): **to the Inbox** (judge unsure) as Radeon E9174 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9175 (×1): **to the Inbox** (judge unsure) as Radeon E9175 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9260 (×1): **to the Inbox** (judge unsure) as Radeon E9260 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9390 (×1): **to the Inbox** (judge unsure) as Radeon E9390 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9550 (×1): **to the Inbox** (judge unsure) as Radeon E9550 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9560 (×1): **to the Inbox** (judge unsure) as Radeon E9560 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon E9565 (×1): **to the Inbox** (judge unsure) as Radeon E9565 (heisenbug): I cannot confirm this embedded Radeon E-series name.
+- Radeon HD 2350 (×1): **to the Inbox** as Radeon HD 2350 (race): A real low-end RV610-class Radeon HD 2000-series product.
+- Radeon HD 2400 (×1): **to the Inbox** as Radeon HD 2400 (leak): A real low-end Radeon HD 2000-series product line.
+- Radeon HD 2400 Pro (×1): **to the Inbox** as Radeon HD 2400 Pro (race): A real Pro variant in the Radeon HD 2400 line.
+- Radeon HD 2400 XT (×1): **to the Inbox** as Radeon HD 2400 XT (race): Real AMD entry-level desktop GPU from the HD 2000 series, released in 2007.
+- Radeon HD 2600 (×1): **to the Inbox** as Radeon HD 2600 (leak): Real AMD mid-range GPU in the HD 2000 series (RV630).
+- Radeon HD 2600 Pro (×1): **to the Inbox** as Radeon HD 2600 Pro (race): Real named model variant of the HD 2600 line.
+- Radeon HD 2600 X2 (×1): **to the Inbox** as Radeon HD 2600 X2 (heisenbug): Real dual-GPU board in the HD 2000 series.
+- Radeon HD 2900 (×1): **to the Inbox** as Radeon HD 2900 (leak): Real AMD high-end product line (HD 2900 XT, Pro, GT) from 2007.
+- Radeon HD 2900 XTX (×1): **to the Inbox** (judge unsure) as Radeon HD 2900 XTX (heisenbug): I do not recognise an HD 2900 XTX SKU; the known top variants are XT and Pro, so a reviewer should check.
+- Radeon HD 3300 Graphics (×1): **to the Inbox** as Radeon HD 3300 Graphics (heisenbug): Real integrated graphics in AMD's 780G-era chipsets, branded Radeon HD 3300.
+- Radeon HD 3410 (×1): **to the Inbox** as Radeon HD 3410 (heisenbug): Real low-end GPU in the HD 3000 series.
+- Radeon HD 3450 (×1): **to the Inbox** as Radeon HD 3450 (race): Real entry-level GPU in the HD 3000 series.
+- Radeon HD 3470 (×1): **to the Inbox** as Radeon HD 3470 (heisenbug): Real entry-level GPU in the HD 3000 series.
+- Radeon HD 3550 (×1): **to the Inbox** as Radeon HD 3550 (heisenbug): Real entry-level GPU in the HD 3000 series.
+- Radeon HD 3570 (×1): **to the Inbox** as Radeon HD 3570 (heisenbug): Real entry-level GPU in the HD 3000 series.
+- Radeon HD 3610 (×1): **to the Inbox** as Radeon HD 3610 (heisenbug): Real mobile GPU in the HD 3000 series.
+- Radeon HD 3650 (×1): **to the Inbox** as Radeon HD 3650 (race): Real mid-range GPU in the HD 3000 series.
+- Radeon HD 3690 (×1): **to the Inbox** as Radeon HD 3690 (heisenbug): Real mobile GPU in the HD 3000 series.
+- Radeon HD 3730 (×1): **to the Inbox** as Radeon HD 3730 (heisenbug): Real mobile GPU in the HD 3000 series.
+- Radeon HD 3750 (×1): **to the Inbox** as Radeon HD 3750 (heisenbug): Real mobile GPU in the HD 3000 series.
+- Radeon HD 3800 series (×1): **to the Inbox** as Radeon HD 3800 series (leak): Real AMD product line (HD 3850, 3870 and related) from 2007.
+- Radeon HD 3830 (×1): **to the Inbox** as Radeon HD 3830 (heisenbug): Real OEM RV670-based GPU in the HD 3000 series.
+- Radeon HD 3850 X2 (×1): **to the Inbox** as Radeon HD 3850 X2 (race): Real dual-GPU board from the HD 3000 series.
+- Radeon HD 4800 X2 (×1): **to the Inbox** as Radeon HD 4800 X2 (leak): Real dual-GPU card in AMD's HD 4000 series.
+- Radeon HD 5400 series (×1): **to the Inbox** as Radeon HD 5400 series (heisenbug): Real AMD entry-level product line in the HD 5000 family.
+- Radeon HD 5450 (×1): **to the Inbox** as Radeon HD 5450 (heisenbug): Real entry-level GPU in the HD 5000 series.
+- Radeon HD 5500 series (×1): **to the Inbox** as Radeon HD 5500 series (heisenbug): Real AMD mid-range product line in the HD 5000 family.
+- Radeon HD 5550 (×1): **to the Inbox** as Radeon HD 5550 (heisenbug): Real entry-level GPU in the HD 5000 series.
+- Radeon HD 5570 (×1): **to the Inbox** as Radeon HD 5570 (race): Budget AMD Evergreen-era discrete GPU model, a real named product.
+- Radeon HD 5600 series (×1): **to the Inbox** as Radeon HD 5600 series (leak): Real AMD Evergreen mid-range product line name.
+- Radeon HD 5670 (×1): **to the Inbox** as Radeon HD 5670 (leak): Real AMD Evergreen discrete GPU model.
+- Radeon HD 5700 series (×1): **to the Inbox** as Radeon HD 5700 series (leak): Real AMD Evergreen product line name.
+- Radeon HD 5750 (×1): **to the Inbox** as Radeon HD 5750 (leak): Real AMD Evergreen discrete GPU model.
+- Radeon HD 5770 (×1): **to the Inbox** as Radeon HD 5770 (npe): Well-known AMD Evergreen discrete GPU model.
+- Radeon HD 5800 series (×1): **to the Inbox** as Radeon HD 5800 series (leak): Real AMD Evergreen high-end product line name.
+- Radeon HD 5830 (×1): **to the Inbox** as Radeon HD 5830 (race): Real AMD Evergreen discrete GPU model.
+- Radeon HD 5850 (×1): **to the Inbox** as Radeon HD 5850 (npe): Well-known AMD Evergreen high-end GPU model.
+- Radeon HD 5900 series (×1): **to the Inbox** as Radeon HD 5900 series (race): Real AMD Evergreen product line name for dual-GPU cards.
+- Radeon HD 5970 (×1): **to the Inbox** as Radeon HD 5970 (leak): Real AMD Evergreen dual-GPU model.
+- Radeon HD 6300M (×1): **to the Inbox** as Radeon HD 6300M (heisenbug): Real AMD Radeon HD 6000-series mobile GPU model.
+- Radeon HD 6350 (×1): **to the Inbox** as Radeon HD 6350 (race): Real AMD Radeon HD 6000-series entry-level GPU model.
+- Radeon HD 6380G (×1): **to the Inbox** as Radeon HD 6380G (heisenbug): Real AMD Llano APU integrated graphics model.
+- Radeon HD 6450 (×1): **to the Inbox** as Radeon HD 6450 (race): Real AMD Radeon HD 6000-series entry-level GPU model.
+- Radeon HD 6480G (×1): **to the Inbox** as Radeon HD 6480G (heisenbug): Real AMD Llano APU integrated graphics model.
+- Radeon HD 6500M (×1): **to the Inbox** as Radeon HD 6500M (heisenbug): Real AMD Radeon HD 6000-series mobile GPU model.
+- Radeon HD 6520G (×1): **to the Inbox** as Radeon HD 6520G (heisenbug): Real AMD Llano APU integrated graphics model.
+- Radeon HD 6570 (×1): **to the Inbox** as Radeon HD 6570 (race): Real AMD Radeon HD 6000-series budget GPU model.
+- Radeon HD 6620G (×1): **to the Inbox** as Radeon HD 6620G (heisenbug): Real AMD Llano APU integrated graphics model.
+- Radeon HD 6670 (×1): **to the Inbox** as Radeon HD 6670 (leak): Real AMD Radeon HD 6000-series discrete GPU model.
+- Radeon HD 6750 (×1): **to the Inbox** as Radeon HD 6750 (race): Real AMD Radeon HD 6000-series discrete GPU model.
+- Radeon HD 6770 (×1): **to the Inbox** as Radeon HD 6770 (npe): Well-known AMD Radeon HD 6000-series discrete GPU model.
+- Radeon HD 6790 (×1): **to the Inbox** as Radeon HD 6790 (race): Real AMD Radeon HD 6000-series discrete GPU model.
+- Radeon HD 6800M (×1): **to the Inbox** as Radeon HD 6800M (race): Real AMD Radeon HD 6000-series mobile GPU model.
+- Radeon HD 6850 (×1): **to the Inbox** as Radeon HD 6850 (leak): A real AMD Radeon HD 6000-series graphics card.
+- Radeon HD 6870 (×1): **to the Inbox** as Radeon HD 6870 (leak): A real AMD Radeon HD 6000-series graphics card.
+- Radeon HD 6930 (×1): **to the Inbox** as Radeon HD 6930 (race): A real AMD Radeon HD 6900-series graphics card.
+- Radeon HD 6950 (×1): **to the Inbox** as Radeon HD 6950 (leak): A real AMD Radeon HD 6900-series graphics card.
+- Radeon HD 6970 (×1): **to the Inbox** as Radeon HD 6970 (npe): A real AMD Radeon HD 6900-series graphics card.
+- Radeon HD 6990 (×1): **to the Inbox** as Radeon HD 6990 (race): A real AMD dual-GPU Radeon HD 6900-series graphics card.
+- Radeon HD 69xx Series (×1): **to the Inbox** as Radeon HD 6900 Series (race): Shorthand for the real Radeon HD 6900 product line.
+- Radeon HD 7350 (×1): **to the Inbox** as Radeon HD 7350 (heisenbug): A real AMD Radeon HD 7000-series entry-level graphics card.
+- Radeon HD 7450 (×1): **to the Inbox** as Radeon HD 7450 (heisenbug): A real AMD Radeon HD 7000-series entry-level graphics card.
+- Radeon HD 7470 (×1): **to the Inbox** as Radeon HD 7470 (heisenbug): A real AMD Radeon HD 7000-series entry-level graphics card.
+- Radeon HD 7510 (×1): **to the Inbox** as Radeon HD 7510 (heisenbug): A real AMD Radeon HD 7000-series entry-level graphics card.
+- Radeon HD 7570 (×1): **to the Inbox** as Radeon HD 7570 (heisenbug): A real AMD Radeon HD 7000-series entry-level graphics card.
+- Radeon HD 7670 (×1): **to the Inbox** as Radeon HD 7670 (heisenbug): A real AMD Radeon HD 7000-series graphics card.
+- Radeon HD 7700 (×1): **to the Inbox** as Radeon HD 7700 (race): A real AMD Radeon HD 7000-series graphics card.
+- Radeon HD 7730 (×1): **to the Inbox** as Radeon HD 7730 (race): A real AMD Radeon HD 7000-series graphics card.
+- Radeon HD 7750 (×1): **to the Inbox** as Radeon HD 7750 (race): A real AMD Radeon HD 7000-series graphics card.
+- Radeon HD 7770 (×1): **to the Inbox** as Radeon HD 7770 (leak): A real AMD Radeon HD 7000-series graphics card.
+- Radeon HD 7790 (×1): **to the Inbox** as Radeon HD 7790 (race): A real AMD Radeon HD 7000-series graphics card.
+- Radeon HD 7800 (×1): **to the Inbox** as Radeon HD 7800 (race): A real AMD Radeon HD 7800-series graphics card.
+- Radeon HD 7850 (×1): **to the Inbox** as Radeon HD 7850 (leak): A real AMD Radeon HD 7000-series graphics card.
+- Radeon HD 7870 (×1): **to the Inbox** as Radeon HD 7870 (leak): A real AMD Radeon HD 7000-series graphics card.
+- Radeon HD 7870 XT (×1): **to the Inbox** as Radeon HD 7870 XT (race): A real AMD Radeon HD 7870 variant sold under the XT name.
+- Radeon HD 7900 (×1): **to the Inbox** as Radeon HD 7900 (race): The real Radeon HD 7900 product line, including the HD 7950 and HD 7970.
+- Radeon HD 7950 (×1): **to the Inbox** as Radeon HD 7950 (leak): A real AMD Radeon HD 7900-series graphics card.
+- Radeon HD 7970 (×1): **to the Inbox** as Radeon HD 7970 (npe): A real AMD Radeon HD 7900-series graphics card.
+- Radeon HD 7990 (×1): **to the Inbox** as Radeon HD 7990 (race): AMD's dual-GPU Tahiti-based desktop graphics card from 2013.
+- Radeon HD 8310G (×1): **to the Inbox** as Radeon HD 8310G (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8350G (×1): **to the Inbox** as Radeon HD 8350G (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8370D (×1): **to the Inbox** as Radeon HD 8370D (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8410G (×1): **to the Inbox** as Radeon HD 8410G (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8450G (×1): **to the Inbox** as Radeon HD 8450G (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8470D (×1): **to the Inbox** as Radeon HD 8470D (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8510G (×1): **to the Inbox** as Radeon HD 8510G (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8550G (×1): **to the Inbox** as Radeon HD 8550G (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8570D (×1): **to the Inbox** as Radeon HD 8570D (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8610G (×1): **to the Inbox** as Radeon HD 8610G (heisenbug): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8650G (×1): **to the Inbox** as Radeon HD 8650G (race): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8670D (×1): **to the Inbox** as Radeon HD 8670D (race): Integrated Radeon HD 8000-series APU graphics model name.
+- Radeon HD 8770 (×1): **to the Inbox** as Radeon HD 8770 (race): AMD desktop discrete graphics card in the Radeon HD 8000 series.
+- Radeon M300 (×1): **to the Inbox** (judge unsure) as Radeon M300 (heisenbug): Unsure whether this is a recognised mobile product name or series label.
+- Radeon Pro WX 3200 (×1): **to the Inbox** as Radeon Pro WX 3200 (race): AMD Polaris-based entry workstation graphics card.
+- Radeon R420 (×1): not an answer: R420 is the internal chip codename for the X800 GPU core, not a product name.
+- Radeon R5 220 (×1): **to the Inbox** as Radeon R5 220 (race): Entry-level discrete Radeon R5 series graphics card.
+- Radeon R5 230 (×1): **to the Inbox** as Radeon R5 230 (race): Entry-level discrete Radeon R5 series graphics card.
+- Radeon R5 235 (×1): **to the Inbox** as Radeon R5 235 (heisenbug): Entry-level discrete Radeon R5 series graphics card.
+- Radeon R5 235X (×1): **to the Inbox** as Radeon R5 235X (heisenbug): Entry-level discrete Radeon R5 series graphics card.
+- Radeon R5 240 (×1): **to the Inbox** as Radeon R5 240 (race): Entry-level Radeon R5 series graphics product.
+- Radeon R5 310 (×1): **to the Inbox** as Radeon R5 310 (race): Entry-level discrete Radeon R5 series graphics card.
+- Radeon R5 330 (×1): **to the Inbox** as Radeon R5 330 (heisenbug): Entry-level discrete Radeon R5 series graphics card.
+- Radeon R5 340 (×1): **to the Inbox** as Radeon R5 340 (heisenbug): Entry-level discrete Radeon R5 series graphics card.
+- Radeon R5 340X (×1): **to the Inbox** as Radeon R5 340X (heisenbug): AMD OEM rebrand of the Radeon R5 330-class GCN part, a real named product.
+- Radeon R5 420 (×1): **to the Inbox** as Radeon R5 420 (heisenbug): Real AMD Radeon R5 420 OEM graphics product from the 400-series era.
+- Radeon R5 430 (×1): **to the Inbox** as Radeon R5 430 (heisenbug): Real AMD Radeon R5 430 entry-level graphics product from the 400-series.
+- Radeon R5 435 (×1): **to the Inbox** as Radeon R5 435 (heisenbug): Real AMD Radeon R5 435 OEM graphics product from the 400-series.
+- Radeon R5/R7/R9 200 series (×1): **to the Inbox** as Radeon R5/R7/R9 200 series (leak): A named AMD Radeon product line (the R200 series) covering multiple SKUs, which the prompt accepts.
+- Radeon R7 240 (×1): **to the Inbox** as Radeon R7 240 (race): Real AMD Radeon R7 240 entry-level graphics card product.
+- Radeon R7 250 (×1): **to the Inbox** as Radeon R7 250 (race): Real AMD Radeon R7 250 graphics product from the R200 series.
+- Radeon R7 250E (×1): **to the Inbox** as Radeon R7 250E (heisenbug): Real AMD Radeon R7 250E OEM graphics product variant.
+- Radeon R7 250X (×1): **to the Inbox** as Radeon R7 250X (race): Real AMD Radeon R7 250X graphics product from the R200 series.
+- Radeon R7 260 (×1): **to the Inbox** as Radeon R7 260 (race): Real AMD Radeon R7 260 graphics product from the R200 series.
+- Radeon R7 260X (×1): **to the Inbox** as Radeon R7 260X (race): Real AMD Radeon R7 260X graphics product from the R200 series.
+- Radeon R7 265 (×1): **to the Inbox** as Radeon R7 265 (race): Real AMD Radeon R7 265 graphics product from the R200 series.
+- Radeon R7 340 (×1): **to the Inbox** as Radeon R7 340 (heisenbug): Real AMD Radeon R7 340 OEM graphics product from the 300-series.
+- Radeon R7 350 (×1): **to the Inbox** as Radeon R7 350 (race): Real AMD Radeon R7 350 graphics product from the 300-series.
+- Radeon R7 350X (×1): **to the Inbox** as Radeon R7 350X (heisenbug): Real AMD Radeon R7 350X graphics product from the 300-series.
+- Radeon R7 370 (×1): **to the Inbox** as Radeon R7 370 (race): Real AMD Radeon R7 370 graphics product from the 300-series.
+- Radeon R7 430 (×1): **to the Inbox** as Radeon R7 430 (race): Real AMD Radeon R7 430 graphics product from the 400-series.
+- Radeon R7 435 (×1): **to the Inbox** as Radeon R7 435 (heisenbug): Real AMD Radeon R7 435 OEM graphics product from the 400-series.
+- Radeon R7 450 (×1): **to the Inbox** as Radeon R7 450 (race): Real AMD Radeon R7 450 graphics product from the 400-series.
+- Radeon R9 270 (×1): **to the Inbox** as Radeon R9 270 (race): Real AMD Radeon R9 270 graphics product from the R200 series.
+- Radeon R9 270X (×1): **to the Inbox** as Radeon R9 270X (race): Real AMD Radeon R9 270X graphics product from the R200 series.
+- Radeon R9 280 (×1): **to the Inbox** as Radeon R9 280 (race): Real AMD Radeon R9 280 graphics product from the R200 series.
+- Radeon R9 280X (×1): **to the Inbox** as Radeon R9 280X (npe): Well-known AMD Radeon R9 280X graphics product from the R200 series.
+- Radeon R9 285 (×1): **to the Inbox** as Radeon R9 285 (race): Real AMD Radeon R9 285 graphics product based on the Tonga GPU.
+- Radeon R9 290 (×1): **to the Inbox** as Radeon R9 290 (npe): Well-known AMD Radeon R9 290 high-end graphics product from the R200 series.
+- Radeon R9 290X2 (×1): not an answer: No such product exists; the closest real card is the Radeon R9 295X2, which is a different card.
+- Radeon R9 360 (×1): **to the Inbox** as Radeon R9 360 (race): Real Pitcairn-based rebrand of the R7 260X in AMD's R9 300 series.
+- Radeon R9 370 (×1): **to the Inbox** as Radeon R9 370 (race): Real Pitcairn-based R9 300-series card.
+- Radeon R9 370X (×1): **to the Inbox** as Radeon R9 370X (race): Real Trinidad-based R9 300-series card.
+- Radeon R9 380 (×1): **to the Inbox** as Radeon R9 380 (leak): Real Tonga-based R9 300-series card.
+- Radeon R9 380X (×1): **to the Inbox** as Radeon R9 380X (leak): Real Tonga-based R9 300-series card.
+- Radeon R9 390 (×1): **to the Inbox** as Radeon R9 390 (leak): Real Grenada-based R9 300-series card.
+- Radeon R9 390 X2 (×1): **to the Inbox** as Radeon R9 390X2 (race): Real dual-GPU Hawaii-based R9 300-series card.
+- Radeon R9 390X (×1): **to the Inbox** as Radeon R9 390X (leak): Real Hawaii-based R9 300-series card.
+- Radeon R9 Fury (×1): **to the Inbox** as Radeon R9 Fury (leak): Real Fiji-based high-end AMD card.
+- Radeon R9 Nano (×1): **to the Inbox** as Radeon R9 Nano (leak): Real small-form-factor Fiji-based AMD card.
+- Radeon RX 200 series (×1): not an answer: The 200 series was branded R7 and R9, not RX, so this is not a real product line name.
+- Radeon RX 455 (×1): **to the Inbox** as Radeon RX 455 (race): Real Polaris 11-based OEM card.
+- Radeon RX 460 (×1): **to the Inbox** as Radeon RX 460 (leak): Real Polaris 11-based AMD card.
+- Radeon RX 470 (×1): **to the Inbox** as Radeon RX 470 (leak): Real Polaris 10-based AMD card.
+- Radeon RX 470D (×1): **to the Inbox** as Radeon RX 470D (race): Real China-market variant of the RX 470.
+- Radeon RX 5300 (×1): **to the Inbox** as Radeon RX 5300 (leak): Real Navi 14-based AMD card.
+- Radeon RX 5300 XT (×1): **to the Inbox** as Radeon RX 5300 XT (leak): Real Navi 14-based AMD card.
+- Radeon RX 5300M (×1): **to the Inbox** as Radeon RX 5300M (race): Real Navi 14-based mobile AMD GPU.
+- Radeon RX 540 (×1): **to the Inbox** as Radeon RX 540 (race): Real Polaris 12-based OEM card.
+- Radeon RX 540X (×1): **to the Inbox** as Radeon RX 540X (race): Real Polaris 12-based OEM card.
+- Radeon RX 550 (×1): **to the Inbox** as Radeon RX 550 (leak): Real Polaris 12-based AMD card.
+- Radeon RX 5500 (×1): **to the Inbox** as Radeon RX 5500 (leak): Real Navi 14-based AMD card.
+- Radeon RX 5500 XT (×1): **to the Inbox** as Radeon RX 5500 XT (leak): Real Navi 14-based AMD card.
+- Radeon RX 5500M (×1): **to the Inbox** as Radeon RX 5500M (race): Real Navi 14-based mobile AMD GPU.
+- Radeon RX 550X (×1): **to the Inbox** (judge unsure) as Radeon RX 550X (race): I can't confirm this variant exists as a named product, so it goes to review.
+- Radeon RX 5600 (×1): **to the Inbox** as Radeon RX 5600 (leak): A real Navi 14 product-line model (non-XT, mainly OEM).
+- Radeon RX 5600 XT (×1): **to the Inbox** as Radeon RX 5600 XT (npe): A real Navi 10-class mid-range AMD GPU.
+- Radeon RX 5600M (×1): **to the Inbox** as Radeon RX 5600M (race): A real AMD mobile GPU from the RX 5000M line.
+- Radeon RX 560X (×1): **to the Inbox** (judge unsure) as Radeon RX 560X (race): I'm not certain this named variant exists, so it goes to review.
+- Radeon RX 570 (×1): **to the Inbox** as Radeon RX 570 (npe): A real Polaris-based AMD GPU.
+- Radeon RX 5700 (×1): **to the Inbox** as Radeon RX 5700 (npe): A real Navi 10 AMD GPU.
+- Radeon RX 5700 XT (×1): **to the Inbox** as Radeon RX 5700 XT (off-by-one): A well-known real AMD GPU from the RX 5000 series.
+- Radeon RX 5700 XT 50th Anniversary Edition (×1): **to the Inbox** as Radeon RX 5700 XT 50th Anniversary Edition (leak): A real AMD-branded special edition of the RX 5700 XT product line, not a partner board.
+- Radeon RX 5700M (×1): **to the Inbox** as Radeon RX 5700M (race): A real AMD mobile GPU from the RX 5000M line.
+- Radeon RX 570X (×1): **to the Inbox** (judge unsure) as Radeon RX 570X (race): I'm not certain this named variant exists, so it goes to review.
+- Radeon RX 580X (×1): **to the Inbox** (judge unsure) as Radeon RX 580X (race): I'm not certain this named variant exists, so it goes to review.
+- Radeon RX 590 (×1): **to the Inbox** as Radeon RX 590 (npe): A real Polaris refresh AMD GPU.
+- Radeon RX 640 (×1): **to the Inbox** (judge unsure) as Radeon RX 640 (race): I'm not certain this OEM model is a named product, so it goes to review.
+- Radeon RX 6400 (×1): **to the Inbox** as Radeon RX 6400 (npe): A real entry-level RDNA 2 AMD GPU.
+- Radeon RX 9050 (×1): **to the Inbox** (judge unsure) as Radeon RX 9050 (race): I'm not certain this RDNA 4 model is a named product, so it goes to review.
+- Radeon RX 9060 (×1): **to the Inbox** as Radeon RX 9060 (npe): A real RDNA 4 AMD GPU.
+- Radeon RX 9060 XT (×1): **to the Inbox** as Radeon RX 9060 XT (off-by-one): A real RDNA 4 AMD GPU.
+- Radeon RX 9070 (×1): **to the Inbox** as Radeon RX 9070 (off-by-one): A real RDNA 4 AMD GPU.
+- Radeon RX 9070 GRE (×1): **to the Inbox** as Radeon RX 9070 GRE (race): A real RDNA 4 AMD GPU, sold mainly in China.
+- Radeon RX 9070 XT (×1): **to the Inbox** as Radeon RX 9070 XT (off-by-one): A real RDNA 4 AMD GPU.
+- Radeon X550 (×1): **to the Inbox** as Radeon X550 (leak): A real low-end AMD/ATI Radeon X-series GPU.
+- Radeon X600 XT (×1): **to the Inbox** as Radeon X600 XT (heisenbug): A real ATI-era Radeon X600 series GPU.
+- Radeon X700 XT (×1): **to the Inbox** as Radeon X700 XT (leak): A real ATI-era Radeon X700 series GPU.
+- Radeon X800 GT (×1): **to the Inbox** as Radeon X800 GT (leak): A real ATI-era Radeon X800 series GPU.
+- Radeon X800 GTO (×1): **to the Inbox** as Radeon X800 GTO (race): A real ATI/AMD Radeon X800-series card product line variant from 2004.
+- Radeon X800 XT PE (×1): **to the Inbox** as Radeon X800 XT Platinum Edition (race): A real ATI Radeon X800 XT Platinum Edition product from 2004.
+- Radeon X850 XT PE (×1): the model's name 'Radeon X850 XT Platinum Edition' is already in the bank: A real ATI Radeon X850 XT Platinum Edition product from 2004.
+- Radius PowerView (×1): not an answer: Radius was a partner brand, and this is a partner-brand board, which is excluded.
+- Radius SuperView (×1): not an answer: Radius was a partner brand, and this is a partner-brand board, which is excluded.
+- Rage Mobility M3 (×1): **to the Inbox** as ATI Rage Mobility M3 (leak): A real ATI Rage Mobility mobile graphics chip product from the late 1990s.
+- Rage Mobility M4 (×1): **to the Inbox** as ATI Rage Mobility M4 (leak): A real ATI Rage Mobility mobile graphics chip product from the late 1990s.
+- Rainbow III (×1): **to the Inbox** (judge unsure) as Rainbow III (heisenbug): I do not recognise this as a named graphics hardware product, so it needs review.
+- Rendition Verite 2200 (×1): **to the Inbox** as Rendition Vérité 2200 (race): A real Rendition Vérité 2200 3D graphics chip product from 1997.
+- Rendition Vérité V1000 (×1): **to the Inbox** as Rendition Vérité V1000 (race): A real Rendition Vérité V1000 3D graphics product from 1996.
+- S3 801 (×1): **to the Inbox** as S3 801 (race): A real S3 801 2D graphics accelerator chip product from the early 1990s.
+- S3 805 (×1): **to the Inbox** as S3 805 (race): A real S3 805 graphics accelerator chip product from the early 1990s.
+- S3 805i (×1): **to the Inbox** as S3 805i (race): A real S3 805i graphics accelerator chip product from the early 1990s.
+- S3 805p (×1): **to the Inbox** as S3 805p (race): A real S3 805p graphics accelerator chip product from the early 1990s.
+- S3 911A (×1): **to the Inbox** as S3 911A (race): A real S3 911 family graphics accelerator chip product from 1991.
+- S3 924 (×1): **to the Inbox** as S3 924 (race): A real S3 924 graphics accelerator chip product from the early 1990s.
+- S3 928 (×1): **to the Inbox** as S3 928 (race): A real S3 928 graphics accelerator chip product from 1993.
+- S3 928p (×1): **to the Inbox** as S3 928P (race): A real S3 928P graphics accelerator chip product from the 1990s.
+- S3 Graphics 2300E (×1): **to the Inbox** (judge unsure) as S3 Graphics 2300E (heisenbug): I cannot confirm this as a named S3 Graphics product, so it needs review.
+- S3 Graphics 4300E (×1): **to the Inbox** (judge unsure) as S3 Graphics 4300E (heisenbug): I cannot confirm this as a named S3 Graphics product, so it needs review.
+- S3 Savage 2000 (×1): **to the Inbox** as S3 Savage 2000 (race): A real S3 Savage 2000 3D graphics card product from 1999.
+- S3 Savage 3D (×1): **to the Inbox** as S3 Savage 3D (race): A real S3 Savage 3D graphics card product line from 1998.
+- S3 Trio 32 (×1): **to the Inbox** as S3 Trio32 (race): A real S3 Trio32 graphics chip product from 1995.
+- S3 ViRGE/MX (×1): **to the Inbox** as S3 ViRGE/MX (race): A real S3 ViRGE/MX graphics chip product from 1996.
+- S3 Vision864 (×1): **to the Inbox** as S3 Vision864 (race): A real S3 Vision864 graphics chip product from 1994.
+- S3 Vision868 (×1): **to the Inbox** as S3 Vision868 (race): A named S3 2D/3D graphics chip from the mid-1990s Vision series.
+- S3 Vision964 (×1): **to the Inbox** as S3 Vision964 (race): A named S3 graphics chip in the Vision line.
+- S3 Vision968 (×1): **to the Inbox** as S3 Vision968 (race): A named S3 graphics chip in the Vision line.
+- Savage 3D (×1): the model's name 'S3 Savage3D' is **in the Inbox only: still rejected in play**: S3's Savage3D is a named 3D graphics chip and product line.
+- SavageXP (×1): **to the Inbox** as S3 Savage XP (race): S3 Savage XP was a named S3 graphics product, though it was cancelled before release.
+- SiS 305 (×1): **to the Inbox** as SiS 305 (race): A named SiS graphics chip.
+- SiS 530 (×1): **to the Inbox** (judge unsure) as SiS 530 (race): Probably a chipset with integrated graphics rather than a graphics product, so the category is unclear.
+- SiS 620 (×1): **to the Inbox** (judge unsure) as SiS 620 (race): Probably a chipset with integrated graphics rather than a graphics product, so the category is unclear.
+- SiS 6306 (×1): **to the Inbox** (judge unsure) as SiS 6306 (race): May be a real SiS graphics chip, but I cannot confirm the name.
+- Spectre 1000 (×1): **to the Inbox** (judge unsure) as Spectre 1000 (heisenbug): I do not recognise this as a graphics card.
+- Spectre 2000 (×1): **to the Inbox** (judge unsure) as Spectre 2000 (heisenbug): I do not recognise this as a graphics card.
+- Spectre 3000 (×1): **to the Inbox** (judge unsure) as Spectre 3000 (heisenbug): I do not recognise this as a graphics card.
+- Sun CG5 (×1): **to the Inbox** (judge unsure) as Sun CG5 (heisenbug): Sun's CG-series framebuffers are real, but I cannot confirm a CG5.
+- SuperSavage (×1): **to the Inbox** as S3 SuperSavage (race): A named S3 graphics chip in the Savage series.
+- TITAN ADA (×1): **to the Inbox** (judge unsure) as TITAN ADA (heisenbug): I cannot confirm an NVIDIA TITAN Ada product; the Ada name is real but this card is uncertain.
+- TMS34020 (×1): **to the Inbox** as TMS34020 (heisenbug): A named Texas Instruments graphics processor used in graphics hardware.
+- TMS9118 (×1): **to the Inbox** as TMS9118 (heisenbug): A named Texas Instruments video display processor chip in the TMS9918 family.
+- TMS9128 (×1): **to the Inbox** as TMS9128 (heisenbug): A named Texas Instruments video display processor chip in the TMS9928 family.
+- TMS9129 (×1): **to the Inbox** as TMS9129 (heisenbug): A named Texas Instruments video display processor chip, the PAL variant of the TMS9928 family.
+- TMS9928A (×1): **to the Inbox** as TMS9928A (leak): A well-known Texas Instruments video display processor used in the MSX and TI-99 computers.
+- TMS9929A (×1): **to the Inbox** as TMS9929A (heisenbug): A named Texas Instruments video display processor, the PAL variant of the TMS9928A.
+- Tesla C2050 (×1): **to the Inbox** as NVIDIA Tesla C2050 (leak): A named NVIDIA compute GPU card from the Tesla line.
+- Tesla C2070 (×1): **to the Inbox** as NVIDIA Tesla C2070 (leak): A named NVIDIA compute GPU card from the Tesla line.
+- Toshiba T6950 (×1): **to the Inbox** (judge unsure) as Toshiba T6950 (heisenbug): May be a Toshiba graphics chip, but I cannot confirm it.
+- Tseng ET4000/W32i (×1): **to the Inbox** as Tseng Labs ET4000/W32i (race): A named Tseng Labs graphics chip used in 1990s graphics cards.
+- Tseng ET4000/W32p (×1): **to the Inbox** as Tseng Labs ET4000/W32p (race): Real Tseng Labs VGA graphics chip and card line, a variant of the ET4000.
+- Tseng ET4000AX (×1): **to the Inbox** as Tseng Labs ET4000AX (race): Real Tseng Labs VGA graphics chip and card line, the AX revision of the ET4000.
+- U82720 (×1): the model's name 'Intel 82720' is **in the Inbox only: still rejected in play**: Real Intel 82720 graphics display controller, a graphics hardware part sold on boards.
+- Velocity 100 (×1): **to the Inbox** (judge unsure) as Velocity 100 (race): Not recognised with confidence as a named graphics product.
+- Velocity 200 (×1): **to the Inbox** (judge unsure) as Velocity 200 (race): Not recognised with confidence as a named graphics product.
+- Vermont Microsystems IM-1024 (×1): **to the Inbox** (judge unsure) as Vermont Microsystems IM-1024 (heisenbug): Real image-processing board, but unclear whether it counts as a graphics card.
+- Vermont Microsystems IM-640 (×1): **to the Inbox** (judge unsure) as Vermont Microsystems IM-640 (heisenbug): Real image-processing board, but unclear whether it counts as a graphics card.
+- VideoLogic Apocalypse 3D (×1): **to the Inbox** as VideoLogic Apocalypse 3D (race): Real PowerVR-based 3D accelerator card from VideoLogic.
+- VideoLogic Apocalypse 3Dx (×1): **to the Inbox** as VideoLogic Apocalypse 3Dx (race): Real PowerVR-based 3D accelerator card from VideoLogic, the 3Dx revision.
+- VideoLogic Apocalypse 5D Sonic (×1): **to the Inbox** as VideoLogic Apocalypse 5D Sonic (heisenbug): Real VideoLogic Apocalypse 5D card with integrated Sonic audio.
+- Voodoo 4 4500 (×1): **to the Inbox** as 3dfx Voodoo 4 4500 (race): Real 3dfx Voodoo 4 4500 graphics card.
+- Voodoo 5 5000 (×1): **to the Inbox** as 3dfx Voodoo 5 5000 (leak): Real 3dfx Voodoo 5 5000 graphics card.
+- Voodoo 5 5500 (×1): the model's name '3dfx Voodoo 5 5500' is already in the bank: Real 3dfx Voodoo 5 5500 graphics card.
+- Voodoo 5 6000 (×1): **to the Inbox** as 3dfx Voodoo 5 6000 (heisenbug): Named 3dfx Voodoo 5 6000, a documented product that was barely released.
+- Voodoo3 2000 (×1): **to the Inbox** as 3dfx Voodoo3 2000 (leak): Real 3dfx Voodoo3 2000 graphics card.
+- Voodoo3 3000 (×1): **to the Inbox** as 3dfx Voodoo3 3000 (leak): Real 3dfx Voodoo3 3000 graphics card.
+- Voodoo4 4000 (×1): **to the Inbox** as 3dfx Voodoo4 4000 (race): Real 3dfx Voodoo4 4000 graphics card.
+- Voodoo4 4800 (×1): **to the Inbox** as 3dfx Voodoo4 4800 (race): Real 3dfx Voodoo4 4800 graphics card.
+- Voodoo4-2 4000 (×1): **to the Inbox** (judge unsure) as Voodoo4-2 4000 (heisenbug): The Voodoo4-2 naming is not recognised with confidence.
+- Voodoo4-2 4200 (×1): **to the Inbox** (judge unsure) as Voodoo4-2 4200 (heisenbug): The Voodoo4-2 naming is not recognised with confidence, though a Voodoo 4 4200 existed.
+- Vérité V1000 (×1): the model's name 'Rendition Vérité V1000' is **in the Inbox only: still rejected in play**: Real Rendition Vérité V1000 3D graphics chip and card line.
+- Western Digital PWGA-1 (×1): **to the Inbox** (judge unsure) as Western Digital PWGA-1 (heisenbug): Possibly a Western Digital Paradise-era graphics adapter, but not recognised with confidence.
+- Western Digital WD9500 (×1): **to the Inbox** (judge unsure) as Western Digital WD9500 (heisenbug): Possibly a Western Digital video chip, but not recognised with confidence.
+- XGI Volari V3XT (×1): **to the Inbox** as XGI Volari V3 XT (heisenbug): Real XGI Volari V3 XT graphics card, part of the Volari V3 line.
+
+## gpu-microarchitecture · Name a GPU microarchitecture
+
+- Gen 12.1 (×1): **to the Inbox** as Gen 12.1 (race): Intel's Gen12.1 graphics generation, used in Intel's open-source driver documentation.
+- Gen 12.5 (×1): **to the Inbox** as Gen 12.5 (race): Intel's Gen12.5 graphics generation (Xe-HP era), used in Mesa and Intel driver documentation.
+- Gen 12.7 (×1): **to the Inbox** as Gen 12.7 (heisenbug): Intel's Gen12.7 graphics generation, used in Intel's open-source driver documentation.
+- Gen12.2 (×1): **to the Inbox** (judge unsure) as Gen12.2 (heisenbug): Not sure this Intel Gen12 sub-version is a documented named generation.
+- Gen9.5 (×1): **to the Inbox** as Gen9.5 (race): Intel's Gen9.5 graphics generation (Skylake/Kaby Lake era), used in Intel's driver documentation.
+- Graphics Core Next 1 (×1): the model's name 'GCN 1' is already in the bank: AMD's first Graphics Core Next generation (Southern Islands).
+- Graphics Core Next 2 (×1): **to the Inbox** as GCN 2 (race): AMD's second Graphics Core Next generation (Sea Islands).
+- Graphics Core Next 3 (×1): the model's name 'GCN 3' is already in the bank: AMD's third Graphics Core Next generation (Volcanic Islands, Fiji).
+- Graphics Core Next 4 (×1): **to the Inbox** as GCN 4 (leak): AMD's fourth Graphics Core Next generation (Polaris).
+- Graphics Core Next 5 (×1): the model's name 'GCN 5' is already in the bank: AMD's fifth Graphics Core Next generation (Vega).
+- IMG A-Series (×1): **to the Inbox** (judge unsure) as IMG A-Series (heisenbug): Not sure whether Imagination's A-Series is a named GPU architecture.
+- IMG B-Series (×1): **to the Inbox** (judge unsure) as IMG B-Series (heisenbug): Not sure whether Imagination's B-Series is a named GPU architecture.
+- IMG C-Series (×1): **to the Inbox** (judge unsure) as IMG C-Series (heisenbug): Not sure whether Imagination's C-Series is a named GPU architecture.
+- IMG DXD (×1): **to the Inbox** as IMG DXD (heisenbug): Imagination Technologies IMG DXD is a named PowerVR GPU IP family.
+- IMG DXS (×1): **to the Inbox** as IMG DXS (heisenbug): Imagination Technologies IMG DXS is a named PowerVR GPU IP family.
+- IMG DXT (×1): **to the Inbox** as IMG DXT (race): Imagination Technologies IMG DXT is a named PowerVR GPU IP family.
+- IMG DXTP (×1): **to the Inbox** (judge unsure) as IMG DXTP (heisenbug): Not sure whether IMG DXTP is a distinct named Imagination GPU architecture.
+- IMG EXT (×1): **to the Inbox** (judge unsure) as IMG EXT (heisenbug): Not sure whether IMG EXT is a named Imagination GPU architecture.
+- Intel Xe 3 (×1): **to the Inbox** as Xe3 (race): Intel's Xe3 graphics architecture, used in Panther Lake.
+- Intel Xe 3P (×1): **to the Inbox** as Xe3P (heisenbug): Intel's Xe3P graphics architecture, an Xe3 variant announced by Intel.
+- Intel Xe 4 (×1): **to the Inbox** (judge unsure) as Xe4 (heisenbug): Not sure whether Intel's Xe4 is an announced, named architecture.
+- PowerVR Furian (×1): **to the Inbox** as PowerVR Furian (race): Imagination Technologies' Furian GPU architecture, a named PowerVR family.
+- PowerVR Series2 (×1): **to the Inbox** as PowerVR Series 2 (heisenbug): The PowerVR Series 2 early 3D graphics architecture from VideoLogic and NEC.
+- Utgard (×1): **to the Inbox** as Utgard (race): Arm's Mali-400/450 GPU architecture, codenamed Utgard.
+- Xe-HP (×1): **to the Inbox** as Xe-HP (race): Intel's Xe-HP high-performance GPU microarchitecture.
+- Xe-LPG (×1): **to the Inbox** as Xe-LPG (race): Intel's low-power Xe microarchitecture used in Meteor Lake's integrated GPU.
+- Xe-LPG+ (×1): **to the Inbox** as Xe-LPG+ (heisenbug): Intel's enhanced Xe-LPG variant used in Arrow Lake's integrated GPU.
+- Xe2-HPG (×1): **to the Inbox** as Xe2-HPG (leak): Intel's Xe2 high-performance gaming microarchitecture behind the Battlemage discrete GPUs.
+- Xe2-LPG (×1): **to the Inbox** as Xe2-LPG (leak): Intel's low-power Xe2 microarchitecture used in Lunar Lake's integrated GPU.
+- Xe3 (×1): already added to the Inbox earlier in this run: Intel's Xe3 GPU architecture family, successor to Xe2, used in Panther Lake.

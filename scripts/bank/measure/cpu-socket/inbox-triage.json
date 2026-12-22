@@ -1,4 +1,14 @@
 {
+ "LGA 2011-1": [
+  {
+   "of": "LGA 2011",
+   "outcome": "aliased to LGA 2011",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "LGA 2011-1 is the Ivy Bridge-EN variant of LGA 2011 (Socket R); same family, variant naming."
+  }
+ ],
  "Mobile Module Connector": [
   {
    "first_why": "Intel MMC is a module connector; unclear whether it counts as a CPU socket.",

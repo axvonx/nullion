@@ -7,7 +7,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Super Nintendo Entertainment System | SNES | Super NES | Super Famicom | Super Nintendo | SFC | Super Famicom/Super NES | Nintendo SNES | Super Comboy | Super Family Computer | Nintendo Super Family Computer | Nintendo Super Famicom | スーパーファミコン | Super Nintendo Entertainment System/Super Famicom | 슈퍼 컴보이 | Sūpā Famikon | Syupeo Keomboi (auto)
 - PlayStation | PS1 | PSX | Sony PlayStation | Sony PlayStation 1 | PS one | PlayStation One | Original PlayStation | Sony PS1 | Pureisutēshon 1 (auto)
 - Game Boy | GB | DMG (auto)
-- Sega Genesis | Genesis | Mega Drive | Sega Mega Drive | Super Gam*Boy | Super Aladdin Boy | Sega Megadrive/Sega Genesis | Sega Genesis/Sega Megadrive | Sega Mega Drive/Genesis | Mega Drive/Genesis | Sega Genesis or Mega Drive | Sega Genesis and Sega Mega Drive | Sega Genesis or Sega Mega Drive | Sega Genesis and Mega Drive | Sega Genesis/Megadrive | Sega Mega Drive and Genesis | メガドライブ | 수퍼알라딘보이 | Sega MD | Genesis console | Sega Mark V (auto)
+- Sega Genesis | Genesis | Mega Drive | Sega Mega Drive | Super Gam*Boy | Super Aladdin Boy | Sega Megadrive/Sega Genesis | Sega Genesis/Sega Megadrive | Sega Mega Drive/Genesis | Mega Drive/Genesis | Sega Genesis or Mega Drive | Sega Genesis and Sega Mega Drive | Sega Genesis or Sega Mega Drive | Sega Genesis and Mega Drive | Sega Genesis/Megadrive | Sega Mega Drive and Genesis | メガドライブ | 수퍼알라딘보이 | Sega MD | Genesis console | Sega Mark V | Sega Mega Jet (auto)
 
 ## Works on my machine
 - Philips CD-i | CD-i

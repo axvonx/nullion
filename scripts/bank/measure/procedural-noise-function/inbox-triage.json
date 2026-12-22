@@ -7,6 +7,33 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "1/f noise is another name for pink noise; spectral noise."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Pink noise is a signal spectrum, not a procedural noise function algorithm."
+  }
+ ],
+ "Anisotropic Gabor noise": [
+  {
+   "of": "Gabor noise",
+   "outcome": "aliased to Gabor noise",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Anisotropic Gabor noise (Lagae 2010) is a published variant of Gabor noise."
+  }
+ ],
+ "Gabor noise by example": [
+  {
+   "of": "Gabor noise",
+   "outcome": "aliased to Gabor noise",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Gabor noise by example (Galerne et al. 2012) is a variant of Gabor noise."
   }
  ],
  "Gradient noise (Gonzalez)": [
@@ -16,6 +43,42 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  }
+ ],
+ "Gustavson classic noise": [
+  {
+   "of": "Perlin noise",
+   "outcome": "aliased to Perlin noise",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Gustavson's classic noise is an implementation of classic Perlin noise."
+  }
+ ],
+ "Heterogeneous terrain": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Heterogeneous terrain is a Musgrave terrain model, not a noise function itself."
+  }
+ ],
+ "Improved Perlin noise": [
+  {
+   "of": "Perlin noise",
+   "outcome": "aliased to Perlin noise",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Improved Perlin noise (2002) is a listed variant of Perlin noise."
   }
  ],
  "Inigo Quilez derivative noise": [
@@ -31,6 +94,30 @@
    "why": "Quilez's noise with analytic derivatives is a variant of his gradient noise"
   }
  ],
+ "Jordan turbulence": [
+  {
+   "first_why": "Jordan turbulence is a real Musgrave-style fractal variant, but scope status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "De Carpentier's named derivative-based fractal noise variant; fractal variants are in scope."
+  }
+ ],
+ "Local random-phase noise": [
+  {
+   "first_why": "Local random-phase noise is a real 2020s paper; fit to scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Gilet et al. 2014 spectral procedural noise; spectral noise is in scope."
+  }
+ ],
  "Matérn random field": [
   {
    "first_why": "Matérn fields are real random fields, but not clearly a named procedural noise function.",
@@ -44,6 +131,16 @@
    "why": "Gaussian random field with a Matérn covariance, a variant within scope"
   }
  ],
+ "OpenSimplex2F": [
+  {
+   "of": "OpenSimplex2",
+   "outcome": "aliased to OpenSimplex2",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "OpenSimplex2F is the Fast variant of OpenSimplex2."
+  }
+ ],
  "PCG hash noise": [
   {
    "first_why": "Scope lists PCG-based hash as primitive when used as named noise; ambiguous, no source.",
@@ -54,6 +151,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Scope explicitly includes PCG-based hash noise, like Jenkins hash noise"
+  },
+  {
+   "first_why": "Scope lists PCG-based hash as primitive when used as named noise; ambiguous, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Scope explicitly includes PCG-based hash noise, like Jenkins hash noise"
   }
  ],
  "Simplex noise (Gustavson)": [
@@ -62,6 +169,13 @@
    "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:47 UTC",
    "why": ""
   }
  ],
@@ -76,6 +190,52 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "Quilez's smoothed-minimum variant of Voronoi/cellular noise"
+  }
+ ],
+ "Squirrel noise": [
+  {
+   "first_why": "Squirrel noise is a real Eiserloh hash-based noise, but it may be a primitive rather than a noise function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Eiserloh's named hash-based noise function (SquirrelNoise); hash noise is in scope."
+  }
+ ],
+ "SuperSimplex noise": [
+  {
+   "of": "OpenSimplex2",
+   "outcome": "aliased to OpenSimplex2",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "SuperSimplex is the OpenSimplex2S precursor, a variant of OpenSimplex."
+  }
+ ],
+ "Swiss turbulence": [
+  {
+   "first_why": "Swiss turbulence is a real Quilez-style fractal noise variant, but scope fit is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "De Carpentier's named erosion-like fractal noise variant; in scope."
+  }
+ ],
+ "Texton noise": [
+  {
+   "first_why": "Texton noise is a real sparse-convolution noise paper (Galerne 2017), but scope fit is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Galerne et al. 2017 sparse-convolution noise; that sub-kind is in scope."
   }
  ],
  "Wavelet turbulence": [

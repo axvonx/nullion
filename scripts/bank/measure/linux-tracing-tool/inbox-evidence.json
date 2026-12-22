@@ -6,12 +6,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Arm ETE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "BCC (BPF Compiler Collection)": [
   {
    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
    "text": "The bcc frontend for eBPF",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Babeltrace": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Branch Trace Store": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "CoreSight": [
@@ -89,12 +113,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Inspektor Gadget": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Kernel markers": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LLVM XRay": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "LTTng Analyses": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Last Branch Record": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LatencyTOP": [
@@ -112,11 +168,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Perfetto": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Perfetto trace processor": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pernosco": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "RV wip monitor": [
@@ -224,6 +296,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Undo LiveRecorder": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "fatrace": [
   {
    "source": "model memory",
@@ -278,6 +358,14 @@
    "when": "2026-12-07"
   }
  ],
+ "hist triggers": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "hwlat": [
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
@@ -286,12 +374,36 @@
    "when": "2026-12-07"
   }
  ],
+ "jprobes": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "kprobes": [
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
    "text": "Kprobe-based Event Tracing",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "kubectl-trace": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "latrace": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "mtrace": [
@@ -314,6 +426,22 @@
    "text": "perf ftrace",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "perf script": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "perf trace": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ptrace": [
@@ -345,20 +473,20 @@
    "when": "2026-12-06"
   }
  ],
- "stm_console": [
-  {
-   "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "stm_console",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "stm_ftrace": [
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
    "text": "stm_ftrace",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "synthetic events": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "timerlat": [
@@ -402,6 +530,20 @@
    "text": "Using the Linux Kernel Tracepoints",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "uprobes": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "usbmon": [

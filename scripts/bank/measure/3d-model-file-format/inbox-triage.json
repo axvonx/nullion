@@ -18,6 +18,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "ACIS SAT/SAB solid geometry files; Wikipedia lists it under CAD file formats."
+  },
+  {
+   "first_why": "ACIS kernel's format is SAT; name ambiguous between kernel and format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "ACIS SAT/SAB solid geometry files; Wikipedia lists it under CAD file formats."
   }
  ],
  "ANIM": [
@@ -30,6 +40,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Maya .anim stores 3D animation curve data."
+  },
+  {
+   "first_why": "Unclear which ANIM format; no evidence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Maya .anim stores 3D animation curve data."
   }
  ],
  "ANIMSET_INGAME": [
@@ -41,6 +61,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (29 more, 9 more flagged); flagged (stayed in the Inbox): VUE (VUE is a 3D scene creation software (E-on); its file is .vue but the name here is the program, and no evidence of a format list.); ACIS (ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format.); ANIMSET_INGAME (Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format.); PTX (Listed under 3D graphics, but PTX is Leica/Cyclone point cloud scan data and is an ambiguous name; it stores scanned points rather than a model or scene format. Borderline, rejected on unsure grounds.); MRML (MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake.); ANIM (No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified.); SCDOC (No source line, and I can't confirm a 3D model format with this name. Unsure it exists.); PHY (Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format.); BREP (Boundary representation is a modelling technique, not a file format; no source line names it as a format.); SKL (No source line; generic skeleton extension used by various tools, not a clear named 3D format.); PTS (Listed on Wikipedia under 3D graphics, but PTS is a point cloud text format (Leica/generic points), not clearly a model format; disambiguation only. Rejected as uncertain.); GEO (No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible.); MSH (No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure.); ASM (No source line; ASM is Autodesk Inventor/ACIS assembly extension, not a recognized 3D model format name; unsure it qualifies. Tier also wrong.); ARPROJPKG (Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer.); LVL (Generic extension used for level files in many games; Wikipedia hit is a disambiguation page, not a distinct named 3D model format.)",
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
+   "why": "Game animation set file storing animation data"
+  },
+  {
+   "first_why": "Game animation set file; obscure, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "Game animation set file storing animation data"
   }
  ],
@@ -66,6 +96,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Reality Composer project package storing 3D AR scenes"
+  },
+  {
+   "first_why": "Apple AR project package; unclear if geometry format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Reality Composer project package storing 3D AR scenes"
+  }
+ ],
+ "ASF/AMC": [
+  {
+   "first_why": "ASF/AMC are two paired mocap formats (Acclaim); combined name is odd, not a single answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Acclaim skeleton/motion mocap format, commonly named as the pair ASF/AMC"
   }
  ],
  "ASM": [
@@ -78,6 +130,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Solid Edge/Creo 3D CAD assembly file format."
+  },
+  {
+   "first_why": "ASM is a CAD assembly extension; generic and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Solid Edge/Creo 3D CAD assembly file format."
+  }
+ ],
+ "BGEO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Houdini BGEO is a geometry file format storing 3D geometry."
   }
  ],
  "BREP": [
@@ -89,6 +160,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (29 more, 9 more flagged); flagged (stayed in the Inbox): VUE (VUE is a 3D scene creation software (E-on); its file is .vue but the name here is the program, and no evidence of a format list.); ACIS (ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format.); ANIMSET_INGAME (Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format.); PTX (Listed under 3D graphics, but PTX is Leica/Cyclone point cloud scan data and is an ambiguous name; it stores scanned points rather than a model or scene format. Borderline, rejected on unsure grounds.); MRML (MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake.); ANIM (No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified.); SCDOC (No source line, and I can't confirm a 3D model format with this name. Unsure it exists.); PHY (Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format.); BREP (Boundary representation is a modelling technique, not a file format; no source line names it as a format.); SKL (No source line; generic skeleton extension used by various tools, not a clear named 3D format.); PTS (Listed on Wikipedia under 3D graphics, but PTS is a point cloud text format (Leica/generic points), not clearly a model format; disambiguation only. Rejected as uncertain.); GEO (No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible.); MSH (No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure.); ASM (No source line; ASM is Autodesk Inventor/ACIS assembly extension, not a recognized 3D model format name; unsure it qualifies. Tier also wrong.); ARPROJPKG (Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer.); LVL (Generic extension used for level files in many games; Wikipedia hit is a disambiguation page, not a distinct named 3D model format.)",
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
+   "why": "Open CASCADE .brep file stores boundary-representation solid geometry."
+  },
+  {
+   "first_why": "OpenCascade BREP file exists, but name also means a representation method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "Open CASCADE .brep file stores boundary-representation solid geometry."
   }
  ],
@@ -102,6 +183,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:25 UTC",
    "why": "Cannot confirm what BasicSkel is in Panda3D"
+  },
+  {
+   "first_why": "Panda3D skeleton format; obscure, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Cannot confirm what BasicSkel is in Panda3D"
   }
  ],
  "CGNS": [
@@ -111,6 +202,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:25 UTC",
    "why": "CFD data standard, not a 3D model format"
+  }
+ ],
+ "DMX": [
+  {
+   "first_why": "Valve DMX stores models and animation (Source 2/SFM), but name collides with other meanings.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Valve Datamodel Exchange stores models and animation; article is a namesake"
   }
  ],
  "DSF": [
@@ -144,6 +247,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Houdini .geo geometry file format."
+  },
+  {
+   "first_why": "GEO extension used by several tools; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Houdini .geo geometry file format."
   }
  ],
  "HIPNC (Houdini)": [
@@ -153,6 +266,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:25 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
+  }
+ ],
+ "HTR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "HTR (Hierarchical Translation-Rotation) is a motion capture skeletal animation format from Motion Analysis."
   }
  ],
  "IQBLOCKS": [
@@ -189,6 +318,15 @@
    "why": "Intergraph CAD format (DGN lineage) storing 3D design geometry"
   }
  ],
+ "Inventor": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/9",
+   "verdict": "reject",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Autodesk Inventor is software; its files are IPT/IAM, not named Inventor."
+  }
+ ],
  "Inventor Presentation (IPN)": [
   {
    "first_why": "Inventor presentation files hold exploded-view animation; borderline scope.",
@@ -211,6 +349,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:25 UTC",
    "why": "Cannot identify a 3D format named LAWRENCE"
+  },
+  {
+   "first_why": "Obscure 3D format listing; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Cannot identify a 3D format named LAWRENCE"
   }
  ],
  "LVL": [
@@ -223,6 +371,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Game level file storing 3D scene geometry, listed under 3D graphics"
+  },
+  {
+   "first_why": "Ambiguous level file extension; unclear which format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Game level file storing 3D scene geometry, listed under 3D graphics"
   }
  ],
  "LightWave": [
@@ -233,6 +391,15 @@
    "verdict": "alias",
    "when": "2026-12-18 01:25 UTC",
    "why": "LightWave's object format is LWO."
+  }
+ ],
+ "M2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "M2 is the World of Warcraft model format."
   }
  ],
  "MAP": [
@@ -282,6 +449,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:25 UTC",
    "why": "Unknown origin; cannot confirm it stores geometry or scenes"
+  },
+  {
+   "first_why": "Maya MEL world file; scene data, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Unknown origin; cannot confirm it stores geometry or scenes"
   }
  ],
  "MIFRAMES": [
@@ -318,6 +495,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:25 UTC",
    "why": "Mine-imator particle settings; unclear if geometry or animation data"
+  },
+  {
+   "first_why": "Particle data file; obscure, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Mine-imator particle settings; unclear if geometry or animation data"
   }
  ],
  "MRML": [
@@ -330,6 +517,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Medical Reality Markup Language, 3D Slicer's XML scene format."
+  },
+  {
+   "first_why": "3D Slicer scene XML; real but niche and borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Medical Reality Markup Language, 3D Slicer's XML scene format."
   }
  ],
  "MSH": [
@@ -341,6 +538,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (29 more, 9 more flagged); flagged (stayed in the Inbox): VUE (VUE is a 3D scene creation software (E-on); its file is .vue but the name here is the program, and no evidence of a format list.); ACIS (ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format.); ANIMSET_INGAME (Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format.); PTX (Listed under 3D graphics, but PTX is Leica/Cyclone point cloud scan data and is an ambiguous name; it stores scanned points rather than a model or scene format. Borderline, rejected on unsure grounds.); MRML (MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake.); ANIM (No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified.); SCDOC (No source line, and I can't confirm a 3D model format with this name. Unsure it exists.); PHY (Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format.); BREP (Boundary representation is a modelling technique, not a file format; no source line names it as a format.); SKL (No source line; generic skeleton extension used by various tools, not a clear named 3D format.); PTS (Listed on Wikipedia under 3D graphics, but PTS is a point cloud text format (Leica/generic points), not clearly a model format; disambiguation only. Rejected as uncertain.); GEO (No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible.); MSH (No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure.); ASM (No source line; ASM is Autodesk Inventor/ACIS assembly extension, not a recognized 3D model format name; unsure it qualifies. Tier also wrong.); ARPROJPKG (Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer.); LVL (Generic extension used for level files in many games; Wikipedia hit is a disambiguation page, not a distinct named 3D model format.)",
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
+   "why": "Gmsh .msh mesh file format."
+  },
+  {
+   "first_why": "MSH used by several mesh formats; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "Gmsh .msh mesh file format."
   }
  ],
@@ -399,6 +606,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:25 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
   }
  ],
  "OpenSCAD": [
@@ -411,6 +625,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:25 UTC",
    "why": "Modelling software and its scripting language, not a geometry format."
+  }
+ ],
+ "PCD": [
+  {
+   "first_why": "PCD is the Point Cloud Library format; point clouds are 3D data but not clearly models.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Point Cloud Library format storing 3D point geometry"
   }
  ],
  "PDB": [
@@ -435,6 +661,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:25 UTC",
    "why": "Cannot identify which 3D format PEZ denotes"
+  },
+  {
+   "first_why": "Ambiguous; Pez extension unclear (Pez 3D scene?)",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Cannot identify which 3D format PEZ denotes"
   }
  ],
  "PHY": [
@@ -446,6 +682,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (29 more, 9 more flagged); flagged (stayed in the Inbox): VUE (VUE is a 3D scene creation software (E-on); its file is .vue but the name here is the program, and no evidence of a format list.); ACIS (ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format.); ANIMSET_INGAME (Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format.); PTX (Listed under 3D graphics, but PTX is Leica/Cyclone point cloud scan data and is an ambiguous name; it stores scanned points rather than a model or scene format. Borderline, rejected on unsure grounds.); MRML (MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake.); ANIM (No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified.); SCDOC (No source line, and I can't confirm a 3D model format with this name. Unsure it exists.); PHY (Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format.); BREP (Boundary representation is a modelling technique, not a file format; no source line names it as a format.); SKL (No source line; generic skeleton extension used by various tools, not a clear named 3D format.); PTS (Listed on Wikipedia under 3D graphics, but PTS is a point cloud text format (Leica/generic points), not clearly a model format; disambiguation only. Rejected as uncertain.); GEO (No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible.); MSH (No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure.); ASM (No source line; ASM is Autodesk Inventor/ACIS assembly extension, not a recognized 3D model format name; unsure it qualifies. Tier also wrong.); ARPROJPKG (Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer.); LVL (Generic extension used for level files in many games; Wikipedia hit is a disambiguation page, not a distinct named 3D model format.)",
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
+   "why": "Source engine collision model geometry file."
+  },
+  {
+   "first_why": "Source engine physics model file; real but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "Source engine collision model geometry file."
   }
  ],
@@ -508,6 +754,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:25 UTC",
    "why": "Processed variant of the BigWorld .primitives geometry file"
+  },
+  {
+   "first_why": "BigWorld processed geometry; obscure but plausible",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PRIMITIVES",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "alias",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Processed variant of the BigWorld .primitives geometry file"
   }
  ],
  "PRT": [
@@ -532,6 +789,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Point cloud geometry format listed under 3D graphics"
+  },
+  {
+   "first_why": "Point cloud format; borderline geometry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Point cloud geometry format listed under 3D graphics"
   }
  ],
  "PTX": [
@@ -543,6 +810,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (29 more, 9 more flagged); flagged (stayed in the Inbox): VUE (VUE is a 3D scene creation software (E-on); its file is .vue but the name here is the program, and no evidence of a format list.); ACIS (ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format.); ANIMSET_INGAME (Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format.); PTX (Listed under 3D graphics, but PTX is Leica/Cyclone point cloud scan data and is an ambiguous name; it stores scanned points rather than a model or scene format. Borderline, rejected on unsure grounds.); MRML (MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake.); ANIM (No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified.); SCDOC (No source line, and I can't confirm a 3D model format with this name. Unsure it exists.); PHY (Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format.); BREP (Boundary representation is a modelling technique, not a file format; no source line names it as a format.); SKL (No source line; generic skeleton extension used by various tools, not a clear named 3D format.); PTS (Listed on Wikipedia under 3D graphics, but PTS is a point cloud text format (Leica/generic points), not clearly a model format; disambiguation only. Rejected as uncertain.); GEO (No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible.); MSH (No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure.); ASM (No source line; ASM is Autodesk Inventor/ACIS assembly extension, not a recognized 3D model format name; unsure it qualifies. Tier also wrong.); ARPROJPKG (Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer.); LVL (Generic extension used for level files in many games; Wikipedia hit is a disambiguation page, not a distinct named 3D model format.)",
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
+   "why": "Leica point cloud geometry format"
+  },
+  {
+   "first_why": "Leica point cloud format; borderline geometry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "Leica point cloud geometry format"
   }
  ],
@@ -568,6 +845,17 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (29 more, 9 more flagged); flagged (stayed in the Inbox): VUE (VUE is a 3D scene creation software (E-on); its file is .vue but the name here is the program, and no evidence of a format list.); ACIS (ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format.); ANIMSET_INGAME (Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format.); PTX (Listed under 3D graphics, but PTX is Leica/Cyclone point cloud scan data and is an ambiguous name; it stores scanned points rather than a model or scene format. Borderline, rejected on unsure grounds.); MRML (MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake.); ANIM (No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified.); SCDOC (No source line, and I can't confirm a 3D model format with this name. Unsure it exists.); PHY (Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format.); BREP (Boundary representation is a modelling technique, not a file format; no source line names it as a format.); SKL (No source line; generic skeleton extension used by various tools, not a clear named 3D format.); PTS (Listed on Wikipedia under 3D graphics, but PTS is a point cloud text format (Leica/generic points), not clearly a model format; disambiguation only. Rejected as uncertain.); GEO (No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible.); MSH (No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure.); ASM (No source line; ASM is Autodesk Inventor/ACIS assembly extension, not a recognized 3D model format name; unsure it qualifies. Tier also wrong.); ARPROJPKG (Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer.); LVL (Generic extension used for level files in many games; Wikipedia hit is a disambiguation page, not a distinct named 3D model format.)",
    "verdict": "alias",
    "when": "2026-12-18 01:25 UTC",
+   "why": "XML variant of the Roblox place format"
+  },
+  {
+   "first_why": "Roblox place XML file; stores scenes/models, plausible but niche",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RBXL",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "alias",
+   "when": "2026-12-22 05:09 UTC",
    "why": "XML variant of the Roblox place format"
   }
  ],
@@ -614,6 +902,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:25 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
   }
  ],
  "SBFRES": [
@@ -650,6 +945,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "SpaceClaim native 3D CAD document format."
+  },
+  {
+   "first_why": "SpaceClaim document; vendor CAD format, little evidence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "SpaceClaim native 3D CAD document format."
   }
  ],
  "SDF": [
@@ -674,6 +979,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Skeleton/rig file format used by game engines (e.g., League of Legends)"
+  },
+  {
+   "first_why": "Skeleton file in some engines; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Skeleton/rig file format used by game engines (e.g., League of Legends)"
+  }
+ ],
+ "SMF": [
+  {
+   "first_why": "SMF is Simple Model Format (Garland) for meshes, but the abbreviation is ambiguous with Standard MIDI File.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Garland's Simple Model Format for triangle meshes, used by QSlim"
   }
  ],
  "SVF2": [
@@ -698,6 +1025,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Tilt Brush sketch file stores 3D brush-stroke geometry."
+  }
+ ],
+ "TRC": [
+  {
+   "first_why": "TRC is a Motion Analysis marker-data mocap format; borderline as animation data.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Motion Analysis marker trajectory mocap format; in scope as motion data"
   }
  ],
  "UASSET": [
@@ -755,6 +1094,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:25 UTC",
    "why": "Cannot identify which 3D format USX denotes"
+  },
+  {
+   "first_why": "Unity-related 3D extension ambiguity; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Cannot identify which 3D format USX denotes"
   }
  ],
  "VMF": [
@@ -778,6 +1127,15 @@
    "why": "MikuMikuDance pose file stores skeletal bone poses."
   }
  ],
+ "VTK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "VTK legacy file format stores 3D mesh and scientific geometry data."
+  }
+ ],
  "VTX": [
   {
    "first_why": "Source engine vertex strip file; part of model set.",
@@ -799,6 +1157,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (29 more, 9 more flagged); flagged (stayed in the Inbox): VUE (VUE is a 3D scene creation software (E-on); its file is .vue but the name here is the program, and no evidence of a format list.); ACIS (ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format.); ANIMSET_INGAME (Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format.); PTX (Listed under 3D graphics, but PTX is Leica/Cyclone point cloud scan data and is an ambiguous name; it stores scanned points rather than a model or scene format. Borderline, rejected on unsure grounds.); MRML (MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake.); ANIM (No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified.); SCDOC (No source line, and I can't confirm a 3D model format with this name. Unsure it exists.); PHY (Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format.); BREP (Boundary representation is a modelling technique, not a file format; no source line names it as a format.); SKL (No source line; generic skeleton extension used by various tools, not a clear named 3D format.); PTS (Listed on Wikipedia under 3D graphics, but PTS is a point cloud text format (Leica/generic points), not clearly a model format; disambiguation only. Rejected as uncertain.); GEO (No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible.); MSH (No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure.); ASM (No source line; ASM is Autodesk Inventor/ACIS assembly extension, not a recognized 3D model format name; unsure it qualifies. Tier also wrong.); ARPROJPKG (Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer.); LVL (Generic extension used for level files in many games; Wikipedia hit is a disambiguation page, not a distinct named 3D model format.)",
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
+   "why": "Vue's .vue scene file stores 3D scenes."
+  },
+  {
+   "first_why": "Vue scene file possible; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "Vue's .vue scene file stores 3D scenes."
   }
  ],
@@ -824,6 +1192,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "PlatinumGames model format (Bayonetta, NieR)"
+  }
+ ],
+ "X3DB": [
+  {
+   "of": "X3D",
+   "outcome": "aliased to X3D",
+   "run": "precision check 9/9",
+   "verdict": "alias",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "X3DB is the binary encoding of X3D."
   }
  ],
  "XMT": [

@@ -6,6 +6,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Aito is a predictive database (Aito.ai) — real product."
+  },
+  {
+   "first_why": "Aito.ai predictive database may exist, but the evidence is only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Aito.ai sells a hosted predictive database under the Aito name."
   }
  ],
  "Algebraix": [
@@ -18,6 +28,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:28 UTC",
    "why": "Company name; product (A2DB) unconfirmed as the answer name"
+  },
+  {
+   "first_why": "Algebraix Data: algebraic data platform; DBMS status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Company name; product (A2DB) unconfirmed as the answer name"
   }
  ],
  "Apache Hive": [
@@ -29,6 +49,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (40 more, 7 more flagged); flagged (stayed in the Inbox): Fjall (dbdb.io lists it, but Fjall is a Rust LSM-tree embedded storage engine/key-value library; the scope excludes storage engines presented as components. Borderline.); Aito (No source line; only a disambiguation page. Aito.ai is a predictive database but I can't confirm it as a named DBMS from evidence, so unsure.); Hawkular Metrics (No source line; Hawkular Metrics is a time-series metrics storage service (part of Hawkular monitoring), not clearly a DBMS; unsure.); Apache Hive (Hive is a data warehouse layer/query engine over Hadoop; not a standalone DBMS storing data itself. Though Wikipedia lists it as a data warehouse system, it is commonly treated as a SQL-on-Hadoop engine. Borderline; excluded as a query layer, no source line.); TAO (The evidence is the Wikipedia page TAO (software), which is Facebook's TAO graph data store but is a data-access/caching layer over MySQL, i.e. a component, not a standalone DBMS; also the found line is a disambiguation namesake.); VictoriaLogs (VictoriaLogs is a log management/storage solution; closer to a log search system than a DBMS, and the scope excludes search engines. No source line. Reject.); RRDtool (RRDtool is a round-robin database tool/library for time-series data and graphing; it is a data logging and graphing tool rather than a named DBMS. Reject per scope on tools.); Heroic (Heroic is Spotify's time-series monitoring system built on Bigtable/Elasticsearch, not clearly a DBMS; the only evidence is a disambiguation page. Reject.); BagelDB (No evidence; I am not sure a DBMS named BagelDB exists. Unsure, so reject.); Sesame (Sesame (OpenRDF Sesame) is an RDF triple store framework; listed on dbdb.io but the evidence is ambiguous with a namesake. Treated as a framework rather than a DBMS. If kept, heisenbug.); Tera (Bare 'Tera' is a generic/ambiguous name (disambiguation page); too generic and likely a variant of another entry (Terark/TeraData). Not reliably a distinct DBMS.); GNU recutils (A toolset for working with plain-text record files (rec format); the evidence calls it a toolset, which falls under tools/format rather than a named DBMS. Though it describes itself as a human-editable text database, it is borderline; rejected as a toolset.)",
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
+   "why": "SQL data warehouse system over Hadoop; widely listed as DBMS"
+  },
+  {
+   "first_why": "Hive is a data warehouse over Hadoop; DBMS status borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "SQL data warehouse system over Hadoop; widely listed as DBMS"
   }
  ],
@@ -60,6 +90,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "BagelDB is a real document database service."
+  },
+  {
+   "first_why": "No source and I can't confirm it as a real DBMS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "BagelDB was a named vector database product from Bagel."
   }
  ],
  "Bitcask": [
@@ -210,6 +250,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Fjall is a Rust embedded key-value database."
+  },
+  {
+   "first_why": "Rust embedded key-value store listed on dbdb.io; may count as a storage engine (out).",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Embeddable Rust key-value database listed on dbdb.io, like Berkeley DB."
   }
  ],
  "GNU recutils": [
@@ -221,6 +271,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (40 more, 7 more flagged); flagged (stayed in the Inbox): Fjall (dbdb.io lists it, but Fjall is a Rust LSM-tree embedded storage engine/key-value library; the scope excludes storage engines presented as components. Borderline.); Aito (No source line; only a disambiguation page. Aito.ai is a predictive database but I can't confirm it as a named DBMS from evidence, so unsure.); Hawkular Metrics (No source line; Hawkular Metrics is a time-series metrics storage service (part of Hawkular monitoring), not clearly a DBMS; unsure.); Apache Hive (Hive is a data warehouse layer/query engine over Hadoop; not a standalone DBMS storing data itself. Though Wikipedia lists it as a data warehouse system, it is commonly treated as a SQL-on-Hadoop engine. Borderline; excluded as a query layer, no source line.); TAO (The evidence is the Wikipedia page TAO (software), which is Facebook's TAO graph data store but is a data-access/caching layer over MySQL, i.e. a component, not a standalone DBMS; also the found line is a disambiguation namesake.); VictoriaLogs (VictoriaLogs is a log management/storage solution; closer to a log search system than a DBMS, and the scope excludes search engines. No source line. Reject.); RRDtool (RRDtool is a round-robin database tool/library for time-series data and graphing; it is a data logging and graphing tool rather than a named DBMS. Reject per scope on tools.); Heroic (Heroic is Spotify's time-series monitoring system built on Bigtable/Elasticsearch, not clearly a DBMS; the only evidence is a disambiguation page. Reject.); BagelDB (No evidence; I am not sure a DBMS named BagelDB exists. Unsure, so reject.); Sesame (Sesame (OpenRDF Sesame) is an RDF triple store framework; listed on dbdb.io but the evidence is ambiguous with a namesake. Treated as a framework rather than a DBMS. If kept, heisenbug.); Tera (Bare 'Tera' is a generic/ambiguous name (disambiguation page); too generic and likely a variant of another entry (Terark/TeraData). Not reliably a distinct DBMS.); GNU recutils (A toolset for working with plain-text record files (rec format); the evidence calls it a toolset, which falls under tools/format rather than a named DBMS. Though it describes itself as a human-editable text database, it is borderline; rejected as a toolset.)",
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
+   "why": "GNU plain-text database system with query, insert and join tools"
+  },
+  {
+   "first_why": "Toolset for plain-text databases; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "GNU plain-text database system with query, insert and join tools"
   }
  ],
@@ -252,6 +312,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Named time-series database built on Cassandra, listed on dbdb"
+  },
+  {
+   "first_why": "Hawkular Metrics is a metrics storage service on Cassandra.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Named time-series database built on Cassandra, listed on dbdb"
   }
  ],
  "HaystackDB": [
@@ -275,6 +345,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (40 more, 7 more flagged); flagged (stayed in the Inbox): Fjall (dbdb.io lists it, but Fjall is a Rust LSM-tree embedded storage engine/key-value library; the scope excludes storage engines presented as components. Borderline.); Aito (No source line; only a disambiguation page. Aito.ai is a predictive database but I can't confirm it as a named DBMS from evidence, so unsure.); Hawkular Metrics (No source line; Hawkular Metrics is a time-series metrics storage service (part of Hawkular monitoring), not clearly a DBMS; unsure.); Apache Hive (Hive is a data warehouse layer/query engine over Hadoop; not a standalone DBMS storing data itself. Though Wikipedia lists it as a data warehouse system, it is commonly treated as a SQL-on-Hadoop engine. Borderline; excluded as a query layer, no source line.); TAO (The evidence is the Wikipedia page TAO (software), which is Facebook's TAO graph data store but is a data-access/caching layer over MySQL, i.e. a component, not a standalone DBMS; also the found line is a disambiguation namesake.); VictoriaLogs (VictoriaLogs is a log management/storage solution; closer to a log search system than a DBMS, and the scope excludes search engines. No source line. Reject.); RRDtool (RRDtool is a round-robin database tool/library for time-series data and graphing; it is a data logging and graphing tool rather than a named DBMS. Reject per scope on tools.); Heroic (Heroic is Spotify's time-series monitoring system built on Bigtable/Elasticsearch, not clearly a DBMS; the only evidence is a disambiguation page. Reject.); BagelDB (No evidence; I am not sure a DBMS named BagelDB exists. Unsure, so reject.); Sesame (Sesame (OpenRDF Sesame) is an RDF triple store framework; listed on dbdb.io but the evidence is ambiguous with a namesake. Treated as a framework rather than a DBMS. If kept, heisenbug.); Tera (Bare 'Tera' is a generic/ambiguous name (disambiguation page); too generic and likely a variant of another entry (Terark/TeraData). Not reliably a distinct DBMS.); GNU recutils (A toolset for working with plain-text record files (rec format); the evidence calls it a toolset, which falls under tools/format rather than a named DBMS. Though it describes itself as a human-editable text database, it is borderline; rejected as a toolset.)",
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
+   "why": "Spotify's named time-series database"
+  },
+  {
+   "first_why": "Heroic is a time-series metrics store from Spotify; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Spotify's named time-series database"
   }
  ],
@@ -368,6 +448,15 @@
    "why": "Genomic islands data collection, not a DBMS"
   }
  ],
+ "Kexi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "KDE desktop database application builder, comparable to Microsoft Access."
+  }
+ ],
  "Kinto": [
   {
    "outcome": "accepted",
@@ -399,6 +488,17 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (40 more, 7 more flagged); flagged (stayed in the Inbox): Fjall (dbdb.io lists it, but Fjall is a Rust LSM-tree embedded storage engine/key-value library; the scope excludes storage engines presented as components. Borderline.); Aito (No source line; only a disambiguation page. Aito.ai is a predictive database but I can't confirm it as a named DBMS from evidence, so unsure.); Hawkular Metrics (No source line; Hawkular Metrics is a time-series metrics storage service (part of Hawkular monitoring), not clearly a DBMS; unsure.); Apache Hive (Hive is a data warehouse layer/query engine over Hadoop; not a standalone DBMS storing data itself. Though Wikipedia lists it as a data warehouse system, it is commonly treated as a SQL-on-Hadoop engine. Borderline; excluded as a query layer, no source line.); TAO (The evidence is the Wikipedia page TAO (software), which is Facebook's TAO graph data store but is a data-access/caching layer over MySQL, i.e. a component, not a standalone DBMS; also the found line is a disambiguation namesake.); VictoriaLogs (VictoriaLogs is a log management/storage solution; closer to a log search system than a DBMS, and the scope excludes search engines. No source line. Reject.); RRDtool (RRDtool is a round-robin database tool/library for time-series data and graphing; it is a data logging and graphing tool rather than a named DBMS. Reject per scope on tools.); Heroic (Heroic is Spotify's time-series monitoring system built on Bigtable/Elasticsearch, not clearly a DBMS; the only evidence is a disambiguation page. Reject.); BagelDB (No evidence; I am not sure a DBMS named BagelDB exists. Unsure, so reject.); Sesame (Sesame (OpenRDF Sesame) is an RDF triple store framework; listed on dbdb.io but the evidence is ambiguous with a namesake. Treated as a framework rather than a DBMS. If kept, heisenbug.); Tera (Bare 'Tera' is a generic/ambiguous name (disambiguation page); too generic and likely a variant of another entry (Terark/TeraData). Not reliably a distinct DBMS.); GNU recutils (A toolset for working with plain-text record files (rec format); the evidence calls it a toolset, which falls under tools/format rather than a named DBMS. Though it describes itself as a human-editable text database, it is borderline; rejected as a toolset.)",
    "verdict": "alias",
    "when": "2026-12-18 01:28 UTC",
+   "why": "Version 10 of the Linter RDBMS"
+  },
+  {
+   "first_why": "Version of Linter RDBMS; unclear whether the base Linter is in the bank",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Linter",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Version 10 of the Linter RDBMS"
   }
  ],
@@ -575,6 +675,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Round-robin time-series database; categorized as free DBMS"
+  },
+  {
+   "first_why": "RRDtool is a round-robin database tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Round-robin time-series database; categorized as free DBMS"
   }
  ],
  "RediSQL": [
@@ -638,6 +748,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "RDF triple store, predecessor of RDF4J"
+  },
+  {
+   "first_why": "RDF triple store, now RDF4J; name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "RDF triple store, predecessor of RDF4J"
   }
  ],
  "ShardingSphere": [
@@ -698,6 +818,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Facebook's named distributed graph data store"
+  },
+  {
+   "first_why": "Facebook's TAO graph store; a component or system, ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Facebook's named distributed graph data store"
   }
  ],
  "Tera": [
@@ -709,6 +839,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (40 more, 7 more flagged); flagged (stayed in the Inbox): Fjall (dbdb.io lists it, but Fjall is a Rust LSM-tree embedded storage engine/key-value library; the scope excludes storage engines presented as components. Borderline.); Aito (No source line; only a disambiguation page. Aito.ai is a predictive database but I can't confirm it as a named DBMS from evidence, so unsure.); Hawkular Metrics (No source line; Hawkular Metrics is a time-series metrics storage service (part of Hawkular monitoring), not clearly a DBMS; unsure.); Apache Hive (Hive is a data warehouse layer/query engine over Hadoop; not a standalone DBMS storing data itself. Though Wikipedia lists it as a data warehouse system, it is commonly treated as a SQL-on-Hadoop engine. Borderline; excluded as a query layer, no source line.); TAO (The evidence is the Wikipedia page TAO (software), which is Facebook's TAO graph data store but is a data-access/caching layer over MySQL, i.e. a component, not a standalone DBMS; also the found line is a disambiguation namesake.); VictoriaLogs (VictoriaLogs is a log management/storage solution; closer to a log search system than a DBMS, and the scope excludes search engines. No source line. Reject.); RRDtool (RRDtool is a round-robin database tool/library for time-series data and graphing; it is a data logging and graphing tool rather than a named DBMS. Reject per scope on tools.); Heroic (Heroic is Spotify's time-series monitoring system built on Bigtable/Elasticsearch, not clearly a DBMS; the only evidence is a disambiguation page. Reject.); BagelDB (No evidence; I am not sure a DBMS named BagelDB exists. Unsure, so reject.); Sesame (Sesame (OpenRDF Sesame) is an RDF triple store framework; listed on dbdb.io but the evidence is ambiguous with a namesake. Treated as a framework rather than a DBMS. If kept, heisenbug.); Tera (Bare 'Tera' is a generic/ambiguous name (disambiguation page); too generic and likely a variant of another entry (Terark/TeraData). Not reliably a distinct DBMS.); GNU recutils (A toolset for working with plain-text record files (rec format); the evidence calls it a toolset, which falls under tools/format rather than a named DBMS. Though it describes itself as a human-editable text database, it is borderline; rejected as a toolset.)",
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
+   "why": "Baidu's Bigtable-like distributed table store"
+  },
+  {
+   "first_why": "Ambiguous name; cannot identify the database",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Baidu's Bigtable-like distributed table store"
   }
  ],
@@ -824,6 +964,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "VictoriaLogs is a log database from VictoriaMetrics."
+  },
+  {
+   "first_why": "Log database from VictoriaMetrics; unclear if it counts as a DBMS or a log tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "VictoriaMetrics log database with its own query language, LogsQL."
   }
  ],
  "ZeptoDB": [

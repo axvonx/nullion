@@ -40,6 +40,7 @@
  "State space model": "state space model deep learning sequence modeling",
  "StyleGAN": "StyleGAN generative adversarial network",
  "XLNet": "XLNet language model",
+ "T5": "T5 Text-to-Text Transfer Transformer neural network",
  "efficiently updatable neural network": "Efficiently updatable neural network NNUE",
  "GraphSAGE": "GraphSAGE graph neural network inductive learning",
  "spiking neural network": "Spiking neural network",
@@ -65,6 +66,10 @@
  "Neural field": "neural field implicit neural representation",
  "Neural operators": "neural operator learning partial differential equations",
  "Word2Vec": "Word2Vec word embedding model",
+ "Linformer": "Linformer linear self-attention transformer",
+ "Performer": "Performer transformer linear attention",
+ "RetNet": "RetNet Retentive Network language model",
+ "Sparse autoencoder": "sparse autoencoder neural network",
  "differentiable neural computer": "Differentiable neural computer DeepMind",
  "highway network": "Highway network neural network gating",
  "neural Turing machine": "Neural Turing machine",
@@ -155,5 +160,6 @@
  "Unorganised machine": "Turing unorganised machine neural network 1948",
  "CoDi": "CoDi composable diffusion generative model",
  "Neural modeling fields": "Neural modeling fields neural network architecture",
+ "S5": "S5 Simplified State Space Layers neural network",
  "compositional pattern-producing network": "Compositional pattern-producing network CPPN"
 }

@@ -1,4 +1,12 @@
 {
+ "19100 bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "2012 leap second": [
   {
    "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
@@ -15,12 +23,60 @@
    "when": "2026-12-06"
   }
  ],
+ "9/9/99 problem": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Airbus A350 149-hour bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Azure leap day outage": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "HFS 2040 problem": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "HFS+ 2040 date rollover": [
   {
    "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
    "text": "HFS+",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Honda clock 2022 bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "ISO week-year bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Japanese calendar era bug": [
@@ -37,6 +93,14 @@
    "text": "PlayStation 3 § Leap year bug",
    "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Qantas Amadeus leap second outage": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Year 0 problem": [
@@ -77,6 +141,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Year 2000 leap year problem": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Year 2010 problem": [
   {
    "source": "model memory",
@@ -93,6 +165,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Year 2038 problem": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Year 2100 problem": [
   {
    "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
@@ -105,6 +185,14 @@
    "text": "Year 2100 problem",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Year 2262 problem": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Years 32,768 and 65,536 problems": [
@@ -121,6 +209,14 @@
    "text": "Zune 30",
    "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "jiffies wraparound": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

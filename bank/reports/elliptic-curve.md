@@ -178,3 +178,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/elliptic-curve.md: 6.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:24 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (17): BLS48-581, BN462, Bandersnatch, CP6-782, Curve3617, Curve9767, Ed-on-BLS12-377, MNT4-298, MNT6-298, Tweedledee, Tweedledum, id-GostR3410-2001-CryptoPro-A-ParamSet, id-tc26-gost-3410-2012-256-paramSetA, prime192v2, prime239v1, secp112r1, secq256k1.
+- Folded into an existing answer as an alias (1): Wei25519 -> Curve25519.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/elliptic-curve.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

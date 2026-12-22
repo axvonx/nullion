@@ -24,7 +24,7 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - 3DM | Rhino 3D | OpenNURBS | Rhino 3DM | Rhino 2~8 3D Models (auto)
 - DWG | AutoCAD DWG (auto)
 - IFC | Industry Foundation Classes (auto)
-- X3D | Extensible 3D | Extensible 3D Graphics (auto)
+- X3D | Extensible 3D | Extensible 3D Graphics | X3DB (auto)
 - VRML | Virtual Reality Modeling Language | WRL | VRML97 | Virtual Reality Markup Language | Virtual Reality Modelling Language (auto)
   note: The 1990s web-VR text format everyone reaches for when trying to sound retro.
 - Blockbench BBMODEL | BBMODEL (auto)
@@ -108,6 +108,12 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - AREXPORT (auto)
 - SC4Model (auto)
 - PLOT3D | PLOT3D file format (auto)
+- ASF/AMC (auto)
+- BGEO (auto)
+- HTR (auto)
+- M2 (auto)
+- PCD (auto)
+- VTK (auto)
 
 ## Heisenbug
 - Assbin (auto)
@@ -184,6 +190,9 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - 3DML | 3D Markup Language (auto)
 - XMT | Extensible MPEG-4 Textual Format (auto)
 - XVRML | eXtensible Virtual Reality Modeling Language (auto)
+- DMX (auto)
+- SMF (auto)
+- TRC (auto)
 
 ## Bit Flip
 - NDO | Nendo

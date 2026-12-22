@@ -28,6 +28,17 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - King-Saia | King and Saia (auto)
 - ByzCoin | Kogias et al (auto)
 - GHOST | Sompolinsky and Zohar | Greedy Heaviest Observed Subtree (auto)
+- Canetti-Rabin (auto)
+- Casper CBC (auto)
+- Exponential Information Gathering (auto)
+- GHOSTDAG (auto)
+- Lachesis (auto)
+- PHANTOM (auto)
+- QBFT (auto)
+- Rabin's randomized consensus (auto)
+- SPECTRE (auto)
+- TowerBFT (auto)
+- WPaxos | Wide-area Paxos (auto)
 
 ## Heisenbug
 - M2Paxos (auto)
@@ -103,7 +114,26 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Quantum Byzantine agreement (auto)
 - GBCAST (auto)
 - SecureRing | Kihlstrom et al (auto)
+- Blockmania (auto)
+- Clock-RSM (auto)
+- FloodSet (auto)
+- Garay-Moses (auto)
+- Hurfin-Raynal (auto)
+- Mostefaoui-Raynal (auto)
+- NOPaxos | Network-Ordered Paxos (auto)
+- Rabia (auto)
+- Ring Paxos (auto)
+- Snow White (auto)
+- Speculative Paxos (auto)
+- Stoppable Paxos (auto)
+- Tempo (auto)
+- Thunderella (auto)
+- Turpin-Coan (auto)
 
 ## Bit Flip
 - Synod | Synod protocol | Lamport Synod
   note: The Synod protocol is the single-decree core of Lamport's 'The Part-Time Parliament', which presented consensus as the rediscovered law-making of a fictional ancient Greek island's parliament; the paper was submitted around 1990 and only published in 1998.
+
+## Inbox
+- Atlas (suggested: leak)
+- EIG (suggested: race)

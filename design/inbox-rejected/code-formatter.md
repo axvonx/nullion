@@ -87,3 +87,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PSScriptAnalyzer (suggested: race) — PSScriptAnalyzer is a PowerShell linter, though it has a formatting mode; primarily a checker.
 - jupyterlab-code-formatter (suggested: race) — A JupyterLab extension wrapping formatters, not a formatter itself.
 - format-all-the-code | lassik / emacs-format-all-the-code (suggested: leak) — An Emacs package that runs other formatters; a wrapper, not a formatter itself.
+
+## 2026-12-22
+
+- dcm:format (suggested: heisenbug) — Subcommand of DCM (Dart Code Metrics), not a standalone formatter
+- Lindent (suggested: heisenbug) — Lindent is a shell script wrapping indent with kernel options, not a separate formatter.

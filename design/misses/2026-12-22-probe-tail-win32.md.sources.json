@@ -1,0 +1,66 @@
+{
+ "win32-api-function": {
+  "AcceptEx": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+    "when": "2026-12-22",
+    "under": "claude-opus-5-5"
+   },
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-22",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "ExAllocatePoolWithTag": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+    "when": "2026-12-22",
+    "under": "claude-opus-5-5"
+   }
+  ],
+  "AlphaBlend": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-22",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "ExInitializeResourceLite": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-22",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "IoBuildDeviceIoControlRequest": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-22",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "ProbeForRead": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-22",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "KeQueryPerformanceCounter": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-22",
+    "under": "claude-sonnet-5-5"
+   }
+  ]
+ }
+}

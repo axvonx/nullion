@@ -19,7 +19,7 @@ lead: windows, windows nt
 
 ## Null pointer exception
 - Windows Mobile | WinMo | Windows Smartphone | Microsoft Windows Mobile | Win Mobile | MS Windows Mobile (auto)
-- Windows 3.1 | Win3.1 | Windows for Workgroups 3.11 | Windows for Workgroups 3.1 (auto)
+- Windows 3.1 | Win3.1 | Windows for Workgroups 3.11 | Windows for Workgroups 3.1 | Janus (auto)
 - Windows Me | Windows Millennium Edition | WinME | Me (auto)
 - Windows NT 4.0 | NT4 | WinNT4 | Windows NT 4.0 Server | Windows NT 4.0 Server, Enterprise Edition | Windows NT 4.0 Server Enterprise | Windows NT 4.0 Terminal Server Edition | Windows NT 4.0 Workstation (auto)
 - Windows 2000 | Win2K | W2K | Win2000 | Windows NT 5.0 (auto)
@@ -89,7 +89,7 @@ lead: windows, windows nt
 - Windows CE 3.0 | WinCE 3.0 (auto)
 - Windows CE 4.0 | WinCE 4.0 (auto)
 - Windows Compute Cluster Server 2003 | WCCS 2003 (auto)
-- Windows Embedded 8 (auto)
+- Windows Embedded 8 | WES8 | Windows Embedded Standard 8 (auto)
 - Windows Embedded 8.1 (auto)
 - Windows Embedded Standard 2009 | WES2009 (auto)
 - Windows Embedded Standard 7 | WES7 (auto)
@@ -103,6 +103,8 @@ lead: windows, windows nt
 - Windows Storage Server | Storage Server (auto)
 - Windows Mobile for Automotive (auto)
 - Windows Thin PC (auto)
+- Windows Embedded NavReady | NavReady (auto)
+- Windows Server, version 1709 | Windows Server 1709 (auto)
 
 ## Heisenbug
 - Windows Mobile 6.0 | WM6 | WM6.0 (auto)
@@ -139,6 +141,8 @@ lead: windows, windows nt
 - Andromeda (auto)
 - Vail (auto)
 - Windows Polaris (auto)
+- Daytona (auto)
+- Odyssey (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive

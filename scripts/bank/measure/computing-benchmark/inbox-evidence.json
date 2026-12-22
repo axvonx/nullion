@@ -7,12 +7,28 @@
    "when": "2026-12-06"
   }
  ],
+ "ATTO Disk Benchmark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Akamai CloudTest": [
   {
    "source": "https://grafana.com/load-testing/load-testing-tools",
    "text": "Akamai CloudTest",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "AndEBench": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Application Center Test": [
@@ -47,6 +63,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Basemark GPU": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Bencher": [
   {
    "source": "https://github.com/denji/awesome-http-benchmark",
@@ -61,6 +85,14 @@
    "text": "BlazeMeter",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "BurnInTest": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "COSBench": [
@@ -85,6 +117,14 @@
    "text": "CacheBench",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "ClickBench": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "CoreMark-PRO": [
@@ -143,6 +183,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Flent": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Flood.io": [
   {
    "source": "https://en.wikipedia.org/wiki/Flood.io",
@@ -181,6 +229,14 @@
    "when": "2026-12-07"
   }
  ],
+ "GSM8K": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Goad": [
   {
    "source": "https://github.com/denji/awesome-http-benchmark",
@@ -203,6 +259,14 @@
    "text": "Gosbench",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "HELM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "HPC Challenge RandomAccess": [
@@ -237,12 +301,44 @@
    "when": "2026-12-06"
   }
  ],
+ "IO500": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel Memory Latency Checker": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "IntelBurnTest": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Ioblazer": [
   {
    "source": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
    "text": "Ioblazer",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Join Order Benchmark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LAMMPS Benchmarks": [
@@ -253,12 +349,28 @@
    "when": "2026-12-06"
   }
  ],
+ "LDBC Social Network Benchmark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "LLMPerf": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
    "text": "LLMPerf",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LULESH": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Large Text Compression Benchmark": [
@@ -277,12 +389,28 @@
    "when": "2026-12-07"
   }
  ],
+ "LinkBench": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "LiveBench": [
   {
    "source": "https://en.wikipedia.org/wiki/LiveBench",
    "text": "LiveBench",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LiveCodeBench": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LoadNinja": [
@@ -317,6 +445,30 @@
    "when": "2026-12-06"
   }
  ],
+ "MLMark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "MQT Bench": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "MT-Bench": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "MTEB": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
@@ -341,12 +493,28 @@
    "when": "2026-12-06"
   }
  ],
+ "MobileMark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Molotov": [
   {
    "source": "https://github.com/denji/awesome-http-benchmark",
    "text": "molotov",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "MotionMark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "NBomber": [
@@ -387,6 +555,14 @@
    "text": "Chess test suite",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "OCCT": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "OpenMessaging Benchmark Framework": [
@@ -501,12 +677,52 @@
    "when": "2026-12-06"
   }
  ],
+ "SPEChpc 2021": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "SPECjvm2008": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "SPECworkstation": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "SPLASH-2": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SWE-bench": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
    "text": "SWE-bench",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "SYSmark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SemEval": [
@@ -533,6 +749,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Star Schema Benchmark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "SupermarQ": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "TATP Benchmark": [
   {
    "source": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
@@ -541,12 +773,28 @@
    "when": "2026-12-06"
   }
  ],
+ "TPC-DI": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "TPTP (Test & Performance Tools Platform)": [
   {
    "source": "https://en.wikipedia.org/wiki/Test_%26_Performance_Tools_Platform",
    "text": "Test & Performance Tools Platform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TRex": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Tak": [
@@ -581,6 +829,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ULPMark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "V-Ray Benchmark": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
@@ -603,6 +859,22 @@
    "text": "Software testing tool",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "WinoGrande": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Wisconsin Benchmark": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "YSlow": [
@@ -683,6 +955,14 @@
    "when": "2026-12-06"
   }
  ],
+ "cpuburn": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "curl-loader": [
   {
    "source": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
@@ -697,6 +977,14 @@
    "text": "db-benchmark",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "db_bench": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "drill": [

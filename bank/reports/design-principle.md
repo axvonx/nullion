@@ -251,3 +251,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/design-principle.md: 0.
 - Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:21 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Tolerant Reader, Let it crash, Program to an interface, Rule of clarity, Rule of economy, Rule of modularity, Rule of parsimony, Rule of repair, Rule of silence, Rule of simplicity, Zero-overhead principle.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/design-principle.md: 3.
+- Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

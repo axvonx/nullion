@@ -17,7 +17,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - physically based rendering | pbr | PBR shading
 - Lambertian shading | Lambertian reflectance | Lambert shading | Lambert | Lambertian | lambertienne | Lambertian surface | Lambertian reflection | Lambertian diffusion (auto)
 - forward shading | forward rendering (auto)
-- bump mapping (auto)
+- bump mapping | Bump Map (auto)
 - lightmapping | lightmap | baked lighting | Precomputed lighting (auto)
 - volumetric lighting | volumetric light scattering | God rays | Volumetric light (auto)
 - color bleeding | colour bleeding (auto)
@@ -28,6 +28,9 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - deferred shading | deferred rendering
 - shadow mapping
 - parallax mapping
+- Cascaded shadow maps | CSM (auto)
+- Percentage-closer filtering | PCF (auto)
+- Ray marching (auto)
 
 ## Race condition
 - subsurface scattering | sss
@@ -44,10 +47,13 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - global illumination (auto)
 - Ward anisotropic model | Ward anisotropic (auto)
 - Hanrahan–Krueger (auto)
-- Schlick's approximation (auto)
+- Schlick's approximation | Schlick Fresnel approximation (auto)
 - Spectral rendering (auto)
 - Sphere mapping | spherical environment mapping | Sphere map | Spherical mapping (auto)
 - Bidirectional texture function | BTF (auto)
+- Inferred lighting (auto)
+- Variance shadow maps | VSM (auto)
+- Percentage-closer soft shadows | PCSS (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -71,7 +77,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Spherical Gaussian lighting | SG lighting (auto)
 - ambient cube | ambient dice (auto)
 - rim lighting | rim shading | rim light (auto)
-- displacement mapping (auto)
+- displacement mapping | Displacement Maps | Displacement map (auto)
 - environment mapping | reflection mapping | cubemap reflection | cubemap shading | Cube mapped reflection | Environment map (auto)
 - GGX | Trowbridge-Reitz | Trowbridge-Reitz GGX | GGX shading (auto)
 - Disney BRDF | Disney principled BRDF | principled BSDF (auto)
@@ -120,7 +126,12 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - horizon-based ambient occlusion | HBAO (auto)
 - Hanrahan–Krueger model | Hanrahan–Krueger model of subsurface scattering (auto)
 - Shader lamps (auto)
+- Irradiance caching (auto)
 
 ## Bit Flip
 - Lommel-Seeliger
   note: A lunar-surface reflectance law from 1887 that games still borrow.
+
+## Inbox
+- Fast Phong shading (suggested: heisenbug)
+- Per-vertex lighting (suggested: npe)

@@ -259,3 +259,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/it-outage.md: 4.
 - Left for you in the Inbox: 9 (9 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:35 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): AT&T long-distance crash 1990, Amazon Prime Day 2018, Australian Census 2016, CenturyLink Level 3 outage 2020, Cloudflare outage 2013, Code Spaces 2014, DBS outage 2023, Danger Sidekick data loss 2009, Disney+ launch, FAA NOTAM outage 2023, Facebook outage 2010, Facebook outage 2019, Google BGP leak 2018, Google outage 2020, Microsoft 365 outage 2023, NATS flight plan failure 2023, Rackspace Exchange outage 2022, Reddit Pi Day outage 2023, Salesforce outage 2019, Symantec Norton update bricks Chinese Windows XP 2007, Verizon BGP leak 2019, Verizon outage 2024, Visa outage 2018, WhatsApp outage 2022, YouTube outage 2018.
+- Folded into an existing answer as an alias (1): GitLab database deletion 2017 -> GitLab database deletion.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/it-outage.md: 1.
+- Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

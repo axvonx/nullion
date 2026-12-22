@@ -236,3 +236,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/microprocessor.md: 16.
 - Left for you in the Inbox: 66 (50 unsure, 0 proposed aliases, 16 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:41 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Alpha EV68CB, Cyrix 486DLC, MOS Technology 6501, MOS Technology 6503.
+- Folded into an existing answer as an alias (2): ARM Cortex-A9 MPCore -> ARM Cortex-A9, Cyrix MII -> Cyrix 6x86MX.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/microprocessor.md: 1.
+- Left for you in the Inbox: 60 (44 unsure, 0 proposed aliases, 16 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

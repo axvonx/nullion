@@ -26,6 +26,7 @@
  "Proxmox VE": "Proxmox Virtual Environment hypervisor",
  "User Mode Linux": "User Mode Linux virtualization",
  "Red Hat Virtualization": "Red Hat Virtualization RHV hypervisor",
+ "HyperKit": "HyperKit hypervisor macOS",
  "Firecracker": "Firecracker microVM hypervisor AWS",
  "XCP-ng": "XCP-ng Xen hypervisor",
  "Cloud Hypervisor": "Cloud Hypervisor open source VMM",
@@ -47,6 +48,8 @@
  "Sun xVM": "Sun xVM Server hypervisor",
  "EmbeddedXEN": "EmbeddedXEN embedded Xen hypervisor",
  "UTM": "UTM virtual machine app macOS QEMU",
+ "BitVisor": "BitVisor thin hypervisor security",
+ "Disco": "Disco virtual machine monitor Stanford",
  "CP-67": "CP-67 IBM virtual machine hypervisor",
  "lguest": "lguest Linux hypervisor",
  "NOVA microhypervisor": "NOVA microhypervisor",
@@ -94,5 +97,9 @@
  "vkernel": "vkernel DragonFly BSD virtual kernel",
  "SIMMON": "SIMMON virtual machine monitor",
  "SVISTA": "SVISTA virtual machine monitor",
+ "Bromium Microvisor": "Bromium Microvisor hypervisor security",
+ "Palacios": "Palacios virtual machine monitor",
+ "SeKVM": "SeKVM secure KVM hypervisor ARM",
+ "SimpleVisor": "SimpleVisor minimal hypervisor Intel",
  "Denali": "Denali virtual machine monitor isolation research"
 }

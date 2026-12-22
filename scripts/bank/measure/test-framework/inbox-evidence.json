@@ -559,6 +559,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Detox": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ECATT": [
   {
    "source": "https://en.wikipedia.org/wiki/ECATT",
@@ -890,6 +898,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Godog": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "GrandTestAuto": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1140,6 +1156,14 @@
    "text": "LIFT",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "LLVM lit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LabVIEW Unit Test Framework": [
@@ -1466,6 +1490,22 @@
    "when": "2026-12-06"
   }
  ],
+ "PropEr": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Proptest": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Puppetry": [
   {
    "source": "https://github.com/DanielBodnar/awesome-testing-tools",
@@ -1749,6 +1789,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Solaris Test Framework": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Spec Explorer": [
   {
    "source": "https://en.wikipedia.org/wiki/Spec_Explorer",
@@ -1833,6 +1881,14 @@
    "text": "Symbian OS Unit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TAEF": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "TBrun": [
@@ -2278,6 +2334,14 @@
    "when": "2026-12-07"
   }
  ],
+ "WebdriverIO": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "WinRunner": [
   {
    "source": "https://en.wikipedia.org/wiki/WinRunner",
@@ -2364,6 +2428,14 @@
    "text": "beanSpec",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "blktests": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "cfcUnit": [
@@ -2510,6 +2582,22 @@
    "when": "2026-12-06"
   }
  ],
+ "jtreg": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "kvm-unit-tests": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "lest": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -2592,6 +2680,14 @@
    "text": "pgTAP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pg_regress": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "plunit": [
@@ -2816,6 +2912,14 @@
    "text": "xUnit++",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "xfstests": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

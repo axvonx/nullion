@@ -184,3 +184,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 2.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:17 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Add-Remove Partial Order, Add-only monotonic DAG, C-Set, Causal length set, Disable-wins flag, Enable-wins flag, OR-Map, Optimized OR-Set, RGASplit, Replicated Fixed-Size Array, Resettable counter, Riak flag, U-Set, WOOTH, WOOTO.
+- Folded into an existing answer as an alias (1): Add-wins set -> OR-Set.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

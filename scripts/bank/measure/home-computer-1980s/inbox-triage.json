@@ -88,6 +88,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:35 UTC",
    "why": "Amstrad CPC 6128, well-known home computer."
+  },
+  {
+   "first_why": "Variant of Amstrad CPC, but 6128 is a distinct model; scope says per-variant out.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Distinct 1985 CPC model with its own name, like Amiga 500, not a revision"
   }
  ],
  "Amstrad CPC 664": [
@@ -97,6 +107,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:35 UTC",
    "why": "Amstrad CPC 664, a distinct 1985 home model."
+  },
+  {
+   "first_why": "Distinct CPC model; scope excludes per-variant names, ambiguous whether alias of Amstrad CPC.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Distinct 1985 CPC model, separately sold, not a minor revision"
   }
  ],
  "Atari 1200XL": [
@@ -115,6 +135,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:35 UTC",
    "why": "Atari 260ST, an ST model like the 520ST."
+  },
+  {
+   "first_why": "Real Atari ST model, but may count under Atari ST family; scope lists 520ST.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Distinct Atari ST model sold in Europe, a sibling of the listed 520ST"
   }
  ],
  "Atari 65XE": [
@@ -134,6 +164,14 @@
    "verdict": "alias",
    "when": "2026-12-22 03:35 UTC",
    "why": "European market name for the 65XE."
+  },
+  {
+   "of": "Atari 800",
+   "outcome": "aliased to Atari 800",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "European name for 65XE; Atari 8-bit variant, not separate answer."
   }
  ],
  "Atari Mega ST": [
@@ -328,6 +366,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:35 UTC",
    "why": "Later model in the Dismac D-8000 line."
+  },
+  {
+   "first_why": "Related Dismac model named only in passing.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dismac D-8000",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Later model in the Dismac D-8000 line."
   }
  ],
  "Dismac D-8002": [
@@ -340,6 +389,17 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (10 more, 0 more flagged); flagged (stayed in the Inbox): Atari 260ST (Variant of the Atari ST family (Atari 520ST is a listed example, but 260ST is a limited-launch revision of the ST line); treated as per-variant revision.); NEC PC-8801mkII (Per-variant revision of the NEC PC-8801 line (PC-8801 is the listed family); counts as a variant.); GEM 1000 / Charlemagne 999 (Combined slash-string of two names; GEM 1000 is the Dutch/German-market name of a Tandy-style/other machine and not a single clean answer. Listed as a pair, so not a single named machine; also obscure/unsure.); Amstrad CPC 6128 (Per-variant model of the Amstrad CPC family, which is the kept family entry; scope excludes per-variant revision names.); Amstrad CPC 664 (Per-variant model of the Amstrad CPC family (CPC 464/664/6128); scope excludes per-variant revisions and the family is already covered by Amstrad CPC.); Sharp MZ-100 (The source line describes it as a notebook/laptop with an Intel 8088, which is wrong for the MZ-100 (an 8-bit Z80 home micro from 1982); the evidence is unreliable and the answer is not verified from the source.)",
    "verdict": "alias",
    "when": "2026-12-22 03:35 UTC",
+   "why": "Later model in the Dismac D-8000 line."
+  },
+  {
+   "first_why": "Related Dismac model named only in passing.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dismac D-8000",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Later model in the Dismac D-8000 line."
   }
  ],
@@ -359,6 +419,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:57 UTC",
    "why": "E'Lite is a real 1982 microcomputer in Wikipedia."
+  }
+ ],
+ "Franklin Ace 1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Franklin Ace 1000 was a real Apple II-compatible home computer, 1982."
   }
  ],
  "GEM 1000": [
@@ -387,6 +456,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (10 more, 0 more flagged); flagged (stayed in the Inbox): Atari 260ST (Variant of the Atari ST family (Atari 520ST is a listed example, but 260ST is a limited-launch revision of the ST line); treated as per-variant revision.); NEC PC-8801mkII (Per-variant revision of the NEC PC-8801 line (PC-8801 is the listed family); counts as a variant.); GEM 1000 / Charlemagne 999 (Combined slash-string of two names; GEM 1000 is the Dutch/German-market name of a Tandy-style/other machine and not a single clean answer. Listed as a pair, so not a single named machine; also obscure/unsure.); Amstrad CPC 6128 (Per-variant model of the Amstrad CPC family, which is the kept family entry; scope excludes per-variant revision names.); Amstrad CPC 664 (Per-variant model of the Amstrad CPC family (CPC 464/664/6128); scope excludes per-variant revisions and the family is already covered by Amstrad CPC.); Sharp MZ-100 (The source line describes it as a notebook/laptop with an Intel 8088, which is wrong for the MZ-100 (an 8-bit Z80 home micro from 1982); the evidence is unreliable and the answer is not verified from the source.)",
    "verdict": "accept",
    "when": "2026-12-22 03:35 UTC",
+   "why": "Real 1980s home computer on Wikipedia's home computer list; the pair are rebadges."
+  },
+  {
+   "first_why": "Slash-joined obscure listing; unclear single machine name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Real 1980s home computer on Wikipedia's home computer list; the pair are rebadges."
   }
  ],
@@ -581,6 +660,15 @@
    "why": "1981 Nokia micro, in Wikipedia's Home computers category"
   }
  ],
+ "Mikrosha": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Mikrosha was a real Soviet 8-bit home computer, mid-1980s."
+  }
+ ],
  "NASCOM 3": [
   {
    "first_why": "NASCOM 3 is real 1980s kit computer; hobbyist, scope borderline.",
@@ -630,6 +718,14 @@
    "verdict": "accept",
    "when": "2026-12-22 03:35 UTC",
    "why": "NEC PC-8801mkII, named model of the PC-8801 line."
+  },
+  {
+   "of": "NEC PC-8801",
+   "outcome": "aliased to NEC PC-8801",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Revision of PC-8801; per-variant names are out of scope."
   }
  ],
  "NEC PC-8801mkIIFR": [
@@ -677,6 +773,15 @@
    "why": "Italian rebadge of the BBC Master Compact."
   }
  ],
+ "Oric Telestrat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Oric Telestrat was a real 1986 Oric home computer."
+  }
+ ],
  "PCW": [
   {
    "first_why": "Amstrad PCW is real, but the bare 'PCW' is ambiguous.",
@@ -696,6 +801,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (10 more, 0 more flagged); flagged (stayed in the Inbox): Atari 260ST (Variant of the Atari ST family (Atari 520ST is a listed example, but 260ST is a limited-launch revision of the ST line); treated as per-variant revision.); NEC PC-8801mkII (Per-variant revision of the NEC PC-8801 line (PC-8801 is the listed family); counts as a variant.); GEM 1000 / Charlemagne 999 (Combined slash-string of two names; GEM 1000 is the Dutch/German-market name of a Tandy-style/other machine and not a single clean answer. Listed as a pair, so not a single named machine; also obscure/unsure.); Amstrad CPC 6128 (Per-variant model of the Amstrad CPC family, which is the kept family entry; scope excludes per-variant revision names.); Amstrad CPC 664 (Per-variant model of the Amstrad CPC family (CPC 464/664/6128); scope excludes per-variant revisions and the family is already covered by Amstrad CPC.); Sharp MZ-100 (The source line describes it as a notebook/laptop with an Intel 8088, which is wrong for the MZ-100 (an 8-bit Z80 home micro from 1982); the evidence is unreliable and the answer is not verified from the source.)",
    "verdict": "accept",
    "when": "2026-12-22 03:35 UTC",
+   "why": "Amstrad PCW, 1985 home and office machine, on the home computers list"
+  },
+  {
+   "first_why": "Amstrad PCW is real, but the bare 'PCW' is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Amstrad PCW, 1985 home and office machine, on the home computers list"
   }
  ],
@@ -798,6 +913,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:35 UTC",
    "why": "Revision of the CP 400 Color."
+  },
+  {
+   "first_why": "Revision of CP 400 Color; unclear if counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Prológica CP 400 Color",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Revision of the CP 400 Color."
   }
  ],
  "SAPI-1": [
@@ -841,6 +967,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:35 UTC",
    "why": "Real Sharp MZ 8-bit home computer from the 1980s."
+  },
+  {
+   "first_why": "MZ-100 is a real 1986 Sharp 8-bit home micro, but listing text is garbled.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/6",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Source calls it an 8088 laptop; home marketing and release year unclear"
   }
  ],
  "Sharp MZ-1200": [

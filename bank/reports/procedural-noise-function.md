@@ -146,6 +146,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/procedural-noise-function.md: 0.
 - Left for you in the Inbox: 4 (2 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:47 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 4/5; flagged (stayed in the Inbox): Jordan turbulence (Not a known noise function by that name; 'Jordan' only appears as a Musgrave-style multifractal ('Jordan' variant in some terrain work), unsure it exists as a named noise. Unsure, so false.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Local random-phase noise, Squirrel noise, Swiss turbulence, Texton noise.
+- Folded into an existing answer as an alias (6): Anisotropic Gabor noise -> Gabor noise, Gabor noise by example -> Gabor noise, Gustavson classic noise -> Perlin noise, Improved Perlin noise -> Perlin noise, OpenSimplex2F -> OpenSimplex2, SuperSimplex noise -> OpenSimplex2.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/procedural-noise-function.md: 2.
+- Left for you in the Inbox: 4 (2 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 12/20 also have an acceptable tier. Not members: none.

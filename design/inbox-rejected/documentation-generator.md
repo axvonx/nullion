@@ -20,3 +20,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - DocOps Collection (suggested: heisenbug) — A collection of docs-ops resources, not a single generator.
 - The API Handyman (suggested: heisenbug) — Arnaud Lauret's API design blog, not a documentation generator.
 - swagger-oss | swagger-oss 2 (suggested: heisenbug) — Umbrella label for Swagger's open-source tools, not one named generator.
+
+## 2026-12-22
+
+- coreapi 1 (suggested: leak) — Fragment from an awesome list; Core API schema/client, not a doc generator by this name.

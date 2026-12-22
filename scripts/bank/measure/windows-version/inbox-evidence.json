@@ -37,6 +37,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Daytona": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Detroit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
@@ -87,6 +95,14 @@
    "text": "Nashville",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Odyssey": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Pocket PC": [
@@ -433,6 +449,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Windows 3.1": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Windows 3.11": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
@@ -733,6 +757,14 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Windows Embedded NavReady": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Windows Embedded Standard 2009": [
@@ -1235,6 +1267,14 @@
    "text": "Windows Server IoT 2025",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Windows Server, version 1709": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Windows Small Business Server 2000": [

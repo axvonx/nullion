@@ -69,6 +69,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:50 UTC",
    "why": "Listed among Windows versions; cannot confirm which release"
+  },
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Listed among Windows versions; cannot confirm which release"
   }
  ],
  "Cascadia": [
@@ -93,6 +103,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:50 UTC",
    "why": "Cannot confirm the product this codename belongs to"
+  },
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Cannot confirm the product this codename belongs to"
   }
  ],
  "Champagne": [
@@ -105,6 +125,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
    "why": "Windows Mobile release codename listed on the Windows Mobile page"
+  },
+  {
+   "first_why": "Windows Mobile codename, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Windows Mobile release codename listed on the Windows Mobile page"
+  }
+ ],
+ "Daytona": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real internal codename for Windows NT 3.5; codenames count, like Chicago."
   }
  ],
  "Denali": [
@@ -128,6 +167,16 @@
    "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:50 UTC",
+   "why": "Cannot confirm the product this codename belongs to"
+  },
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:09 UTC",
    "why": "Cannot confirm the product this codename belongs to"
   }
  ],
@@ -198,6 +247,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:50 UTC",
    "why": "Cannot tie Firefly to a specific Windows Mobile release"
+  },
+  {
+   "first_why": "Windows Mobile codename, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Cannot tie Firefly to a specific Windows Mobile release"
   }
  ],
  "Frosting": [
@@ -234,6 +293,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:50 UTC",
    "why": "Microsoft codename; cannot confirm it was a Windows version"
+  },
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Microsoft codename; cannot confirm it was a Windows version"
   }
  ],
  "Hermes": [
@@ -246,6 +315,19 @@
    "verdict": "reject",
    "when": "2026-12-18 01:50 UTC",
    "why": "Hermes was Systems Management Server, not Windows"
+  }
+ ],
+ "Janus": [
+  {
+   "first_why": "Not sure Janus is a Windows codename; may be another Microsoft project.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Windows 3.1",
+   "outcome": "aliased to Windows 3.1",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Janus was Microsoft's internal codename for Windows 3.1."
   }
  ],
  "KittyHawk": [
@@ -270,6 +352,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:50 UTC",
    "why": "Microsoft codename; cannot identify which product it named"
+  },
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Microsoft codename; cannot identify which product it named"
+  }
+ ],
+ "Odyssey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Odyssey was a real, cancelled Windows 2000 successor project."
   }
  ],
  "Palm-size PC": [
@@ -293,6 +394,16 @@
    "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
+   "why": "Pocket PC 2000/2002 are discontinued Windows releases, precursors of Windows Mobile"
+  },
+  {
+   "first_why": "Device platform on Windows CE; Pocket PC 2000/2002 are real releases",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
    "why": "Pocket PC 2000/2002 are discontinued Windows releases, precursors of Windows Mobile"
   }
  ],
@@ -368,6 +479,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:50 UTC",
    "why": "CE/Mobile codename; cannot tie it to a release"
+  },
+  {
+   "first_why": "Windows CE/Mobile codename, unverified",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "CE/Mobile codename; cannot tie it to a release"
   }
  ],
  "Viper": [
@@ -392,6 +513,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
    "why": "Embedded Windows line, like Windows Embedded Standard"
+  },
+  {
+   "first_why": "Real Windows 10 variant; edition-like",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Embedded Windows line, like Windows Embedded Standard"
   }
  ],
  "Windows 10 IoT Core": [
@@ -405,6 +536,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:50 UTC",
    "why": "Core is one variant of Windows 10 IoT"
+  },
+  {
+   "first_why": "Real Windows 10 variant; may count as an edition",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Windows 10 IoT",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Core is one variant of Windows 10 IoT"
   }
  ],
  "Windows 9x": [
@@ -414,6 +556,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
    "why": "Windows 9x is the common name for Windows 95/98/Me family; real named line."
+  }
+ ],
+ "Windows Embedded NavReady": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Real Windows CE-based embedded OS for navigation devices, in the CE/embedded line."
   }
  ],
  "Windows Holographic": [
@@ -463,6 +614,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
    "why": "Standalone minimal Windows, listed among Windows versions"
+  },
+  {
+   "first_why": "Real Windows component/OS, but not a numbered version",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Standalone minimal Windows, listed among Windows versions"
   }
  ],
  "Windows Polaris": [
@@ -472,6 +633,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
    "why": "Windows Polaris was a real Windows 10 variant project/codename (lightweight Windows 10 build), named publicly."
+  }
+ ],
+ "Windows Server, version 1709": [
+  {
+   "first_why": "Real Semi-Annual Channel Server release, but the name is a version-string style.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:09 UTC",
+   "why": "Released Semi-Annual Channel Server version; 1709 is its official name, not a build number."
   }
  ],
  "Windows Small Business Server 2003": [

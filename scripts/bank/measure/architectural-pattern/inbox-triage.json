@@ -11,6 +11,24 @@
    "why": "microservices.io service-discovery pattern."
   }
  ],
+ "Acceptor-Connector": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "POSA concurrency design pattern, component-level, not whole-system architecture"
+  }
+ ],
+ "Active Object": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Concurrency design pattern at object level, not system architecture"
+  }
+ ],
  "Ambassador": [
   {
    "first_why": "Azure sidecar-like pattern; borderline architectural.",
@@ -95,6 +113,18 @@
    "why": "Catalogued messaging pattern in the Azure catalogue and EIP literature."
   }
  ],
+ "Client-queue-client": [
+  {
+   "first_why": "Real named architecture in Wikipedia, but obscure; scope fit uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named network/system architecture with Wikipedia article; distribution pattern"
+  }
+ ],
  "Collaboration-oriented architecture": [
   {
    "first_why": "COA is a Jericho Forum enterprise concept; borderline architecture style, not a common pattern.",
@@ -140,6 +170,15 @@
    "why": "CBSLA is an obscure named architecture of one product, not a common pattern."
   }
  ],
+ "Component-based architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named architectural style in literature, structures system into components"
+  }
+ ],
  "Compute Resource Consolidation": [
   {
    "first_why": "Azure compute pattern; borderline architectural.",
@@ -159,6 +198,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Lakehouse is a named data architecture pattern in literature."
+  }
+ ],
+ "Dataflow architecture": [
+  {
+   "outcome": "left: the precision guard flagged it (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named data-flow architecture style; data flow sub-kind"
   }
  ],
  "Distributed Data Management Architecture": [
@@ -308,6 +356,15 @@
    "why": "Azure cloud design pattern catalogue entry."
   }
  ],
+ "Hub-and-spoke architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Known hub-and-spoke integration/messaging architecture pattern"
+  }
+ ],
  "Hybrid transactional/analytical processing": [
   {
    "first_why": "HTAP is a database/application architecture by Gartner; borderline architectural pattern.",
@@ -330,6 +387,36 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Named web architecture style, not a single product."
+  }
+ ],
+ "MapReduce": [
+  {
+   "first_why": "Programming model/framework; arguably a pattern but product-linked",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.)",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Distributed data-processing architecture pattern widely catalogued, beyond Google's implementation"
+  }
+ ],
+ "Medallion architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named data architecture pattern (bronze/silver/gold), in vendor reference architectures"
+  }
+ ],
+ "Mediator topology": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Mediator topology is one of the named event-driven architecture topologies"
   }
  ],
  "Messaging": [
@@ -440,6 +527,36 @@
    "why": "Traffic-control technique, not a system structure."
   }
  ],
+ "Reactive architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Reactive architecture is a named style from Reactive Manifesto literature"
+  }
+ ],
+ "Repository architecture": [
+  {
+   "first_why": "Repository style is in architecture literature (Shaw/Garlan, data-centered), name variant uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Shaw/Garlan repository (data-centered) style; real catalogued architectural style"
+  }
+ ],
+ "Request-Reply": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Messaging interaction idiom, not whole-system architecture"
+  }
+ ],
  "Resource-oriented computing": [
   {
    "outcome": "accepted",
@@ -447,6 +564,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Resource-oriented computing is described as an architectural pattern; ROC/REST-related style."
+  }
+ ],
+ "Screaming Architecture": [
+  {
+   "first_why": "Named by Robert Martin; more a principle than a pattern",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Robert Martin's principle about intent-revealing structure, not a pattern"
   }
  ],
  "Self registration": [
@@ -557,6 +686,18 @@
    "why": "Catalogued data-partitioning architecture pattern; Wikipedia lists it under software design patterns."
   }
  ],
+ "Shared-everything architecture": [
+  {
+   "first_why": "Real term contrasting shared-nothing in database architectures, but obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named database/system architecture, counterpart of shared-nothing"
+  }
+ ],
  "Sidecar proxy": [
   {
    "outcome": "accepted",
@@ -576,6 +717,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Azure catalogued cloud pattern."
+  }
+ ],
+ "Supervising Controller": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Fowler UI presentation pattern at class level, not whole-system"
   }
  ],
  "Transaction log tailing": [
@@ -642,6 +792,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:06 UTC",
    "why": "Security model and principle, not a software system structure."
+  }
+ ],
+ "Zeta architecture": [
+  {
+   "first_why": "Named big-data architecture by Kenneth Jacobs, but obscure and rarely cited",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named big-data architecture alongside lambda and kappa; obscure but real"
   }
  ]
 }

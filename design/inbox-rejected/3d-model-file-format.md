@@ -71,3 +71,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CGNS (suggested: race) — CFD data standard, not a 3D model format
 - MTV | MTV Ray Tracer graphic file (suggested: heisenbug) — Ray tracer output image format, not 3D geometry
 - XYZ | XYZ file format (suggested: race) — Chemical atom coordinate format, not a 3D model format
+
+## 2026-12-22
+
+- Inventor (suggested: npe) — Autodesk Inventor is software; its files are IPT/IAM, not named Inventor.

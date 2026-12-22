@@ -28,6 +28,8 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Schönhage–Strassen algorithm | Schönhage-Strassen algorithm | Schönhage-Strassen multiplication | Schoenhage-Strassen algorithm (auto)
 - Napier's bones | Napier's rods | Napier bones | Napier rods | Rabdologia | Napiers stick | Rhabdology (auto)
 - Preparata–Sarwate algorithm (auto)
+- Blakley's algorithm | Blakley's method (auto)
+- Braun multiplier | Braun array multiplier (auto)
 
 ## Heisenbug
 - Comba multiplication | Comba method | product scanning (auto)
@@ -56,9 +58,9 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Booth-encoded Wallace tree (auto)
 - Modified Booth encoding | Radix-4 Booth encoding | Modified Booth | MBE (auto)
 - Vedic multiplication | Urdhva Tiryagbhyam (auto)
-- Sequential shift-add multiplier (auto)
+- Sequential shift-add multiplier | Shift-and-add multiplier (auto)
 - Karatsuba over GF(2^m) (auto)
-- Montgomery reduction (auto)
+- Montgomery reduction | REDC (auto)
 - Chinese finger multiplication (auto)
 - Array multiplier (auto)
 - Nussbaumer multiplication | Nussbaumer (auto)
@@ -82,6 +84,9 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - CORDIC-based multiplication | CORDIC multiplication (auto)
 - Prosthaphaeresis | Prostaphaeresis (auto)
 - Irish logarithm (auto)
+- Cantor–Kaltofen algorithm (auto)
+- De–Kurur–Saha–Saptharishi algorithm | DKSS algorithm (auto)
+- Harvey–van der Hoeven–Lecerf algorithm (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers
@@ -89,3 +94,4 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 
 ## Inbox
 - Harvey–Hoeven algorithm (suggested: heisenbug)
+- Mulders' short product (suggested: heisenbug)

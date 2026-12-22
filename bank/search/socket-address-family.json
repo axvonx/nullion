@@ -10,6 +10,7 @@
  "AF_ALG": "AF_ALG Linux kernel crypto API socket address family",
  "AF_BRIDGE": "AF_BRIDGE Linux socket address family",
  "AF_XDP": "AF_XDP eXpress Data Path socket address family",
+ "AF_DATAKIT": "AF_DATAKIT Datakit network socket address family",
  "AF_RXRPC": "AF_RXRPC RxRPC socket address family",
  "AF_PHONET": "AF_PHONET Phonet socket address family",
  "AF_MCTP": "AF_MCTP Management Component Transport Protocol socket address family",
@@ -63,5 +64,8 @@
  "AF_QIPCRTR": "AF_QIPCRTR Qualcomm IPC router socket address family",
  "AF_MPLS": "AF_MPLS Multiprotocol Label Switching socket family",
  "AF_SECURITY": "AF_SECURITY Linux socket address family",
+ "AF_COIP": "AF_COIP connection oriented IP socket address family",
+ "AF_SIP": "AF_SIP Simple Internet Protocol socket family",
+ "AF_TRUSTED": "AF_TRUSTED trusted socket address family",
  "AF_CHAOS": "AF_CHAOS Chaosnet socket address family"
 }

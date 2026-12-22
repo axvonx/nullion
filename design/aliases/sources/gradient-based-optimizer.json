@@ -359,6 +359,13 @@
    "redirect": false,
    "to": null
   },
+  "Adaptive Nesterov Momentum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Adaptive Nesterov Momentum Algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -429,6 +436,13 @@
    "redirect": false,
    "to": null
   },
+  "Eigenvalue-corrected K-FAC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Fletcher-Reeves": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -463,6 +477,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Stochastic gradient descent"
+  },
+  "HF optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Incremental gradient descent": {
    "disambiguation": false,
@@ -500,6 +521,13 @@
    "to": "LMA"
   },
   "LMVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Layer-wise Adaptive Rate Clipping": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -627,6 +655,20 @@
    "redirect": true,
    "to": "Limited-memory BFGS"
   },
+  "PSGD Kron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Partially adaptive momentum estimation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Polak–Ribièr": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -642,6 +684,13 @@
    "to": null
   },
   "Quasi-Hyperbolic Adam": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quick propagation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -668,6 +717,29 @@
    "rcats": [],
    "redirect": true,
    "to": "Stochastic gradient descent"
+  },
+  "Stochastic Average Gradient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Stochastic Average Gradient Accelerated": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Stochastic Variance Reduced Gradient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Stochastic variance reduction"
   },
   "Stochastic sign descent": {
    "disambiguation": false,

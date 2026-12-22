@@ -439,3 +439,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - image/vnd.fastbidsheet (suggested: heisenbug) — Raw media type string, not a typeable format name
 - jxrA (suggested: leak) — jxrA is a JPEG XR media type fragment, not a format name.
 - jxrS (suggested: leak) — jxrS is a JPEG XR media type fragment, not a format name.
+
+## 2026-12-22
+
+- DRG | Digital raster graphic (suggested: heisenbug) — USGS scanned-map data product stored as GeoTIFF, not a distinct file format.

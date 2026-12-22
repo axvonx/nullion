@@ -93,6 +93,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - jQuery Terminal | jQuery Terminal Emulator (auto)
 - Deepin Terminal (GTK) | https://github.com/martyr-deepin/deepin-terminal-gtk (auto)
 - iSH (auto)
+- Cathode (auto)
 
 ## Heisenbug
 - mlterm (auto)
@@ -144,6 +145,9 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Kaku (auto)
 - AlphaCom (auto)
 - CBterm (auto)
+- DomTerm (auto)
+- Kuake (auto)
+- SwiftTerm (auto)
 
 ## Bit Flip
 - x3270
@@ -152,13 +156,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 ## Inbox
 - AgentBox (suggested: heisenbug)
 - Conterm (suggested: heisenbug)
-- https://apps.kde.org/kwi/ (suggested: heisenbug)
-- https://github.com/endaaman/tym/ (suggested: heisenbug)
-- https://gt5.sourceforge.net (suggested: heisenbug)
 - Odytty | https://odytty.unfinished-works.com/ (suggested: heisenbug)
 - OnePilot | https://onepilotapp.com (suggested: heisenbug)
-- xavionsfcronq | https://sites.google.com/site/xavionsfcronq/ (suggested: heisenbug)
 - https://vanitty.dev (suggested: heisenbug)
 - https://wess.io/sinclair/ (suggested: heisenbug)
-- https://www.muppetlabs.com/~breadbox/software/chd.html (suggested: heisenbug)
-- https://www.nongnu.org/gap/terminal/ (suggested: heisenbug)

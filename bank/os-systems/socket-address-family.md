@@ -18,10 +18,11 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_NETBIOS | NetBIOS | Network Basic Input/Output System (auto)
 - AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
 - AF_ALG | PF_ALG (auto)
-- AF_BRIDGE (auto)
+- AF_BRIDGE | PF_BRIDGE (auto)
 
 ## Race condition
 - AF_XDP | xdp | PF_XDP (auto)
+- AF_DATAKIT | PF_DATAKIT (auto)
 
 ## Heisenbug
 - AF_RXRPC | rxrpc | PF_RXRPC (auto)
@@ -42,7 +43,7 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_ATMPVC | PF_ATMPVC | ATM PVC (auto)
 - AF_ATMSVC | PF_ATMSVC | ATM SVC (auto)
 - AF_NATM | PF_NATM | Native ATM (auto)
-- AF_ECMA (auto)
+- AF_ECMA | PF_ECMA (auto)
 - AF_PUP | PF_PUP (auto)
 - AF_NS | PF_NS | XNS | Xerox Network Systems Architecture | Xerox XNS | Xerox Network Services (auto)
 - AF_HYLINK | PF_HYLINK (auto)
@@ -66,7 +67,7 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_SMC | smc | PF_SMC | Shared Memory Communications (auto)
 - AF_HYPERV | Hyper-V sockets (auto)
 - AF_CCITT | CCITT | PF_CCITT (auto)
-- AF_IB (auto)
+- AF_IB | PF_IB (auto)
 - AF_OSI | PF_OSI | OSI (auto)
 - AF_NFC | nfc | PF_NFC | Near Field Communication (auto)
 - AF_IEEE802154 | ieee802154 | PF_IEEE802154 | 802.15.4 (auto)
@@ -76,7 +77,10 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
 - AF_QIPCRTR | qrtr | PF_QIPCRTR (auto)
 - AF_MPLS | MPLS (auto)
-- AF_SECURITY (auto)
+- AF_SECURITY | PF_SECURITY (auto)
+- AF_COIP | PF_COIP (auto)
+- AF_SIP | PF_SIP (auto)
+- AF_TRUSTED (auto)
 
 ## Bit Flip
 - AF_CHAOS | PF_CHAOS | CHAOSnet

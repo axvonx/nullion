@@ -178,3 +178,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/column-encoding-scheme.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:14 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): BtrBlocks, DICT_FSST, Elias gamma coding, Bit-vector encoding, Constant encoding, Null suppression, Partitioned Elias-Fano.
+- Folded into an existing answer as an alias (5): Arrow dictionary array -> dictionary encoding, RLE_DICTIONARY -> dictionary encoding, TurboPFor -> patched frame of reference, Global dictionary -> dictionary encoding, Order-preserving dictionary -> dictionary encoding.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/column-encoding-scheme.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

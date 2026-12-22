@@ -9,7 +9,7 @@ id: package-manager · domain: languages-tools · status: approved
 ## Null pointer exception
 - Composer | PHP Composer (auto)
 - dnf | dnf5 | Dandified Yum (auto)
-- dpkg (auto)
+- dpkg | Debian Packager (auto)
 - Cargo (auto)
 - yum | Yellowdog Updater Modified | Yellow dog Updater (auto)
 - pacman (auto)
@@ -33,7 +33,7 @@ id: package-manager · domain: languages-tools · status: approved
 - apk | Alpine Package Keeper | apk-tools (auto)
 - rpm | RPM Package Manager | Red Hat Package Manager (auto)
 - vcpkg (auto)
-- mamba (auto)
+- mamba | micromamba (auto)
 - Conan (auto)
 - Hex (auto)
 - aptitude (auto)
@@ -41,6 +41,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Cydia (auto)
 - Bun (auto)
 - uv (auto)
+- Go modules (auto)
 
 ## Memory leak
 - Spack (auto)
@@ -68,6 +69,9 @@ id: package-manager · domain: languages-tools · status: approved
 - Racket Packages (auto)
 - Chromebrew (auto)
 - CPM | CMake Package Manager | CPM.cmake (auto)
+- Conary (auto)
+- EasyBuild (auto)
+- opkg | Itsy Package Management System (auto)
 
 ## Race condition
 - XBPS | X Binary Package System (auto)
@@ -112,6 +116,17 @@ id: package-manager · domain: languages-tools · status: approved
 - Automatix (auto)
 - PlatformIO | PlatformaIO (auto)
 - Rpmdrake (auto)
+- Stable | pony-stable (auto)
+- AppMan (auto)
+- Buckaroo (auto)
+- CPPAN (auto)
+- Enstaller (auto)
+- Paludis (auto)
+- Rudix (auto)
+- Zero Install | 0install (auto)
+- dports (auto)
+- pixi (auto)
+- portmaster (auto)
 
 ## Heisenbug
 - eepm | Easy Package Manager (auto)
@@ -180,12 +195,16 @@ id: package-manager · domain: languages-tools · status: approved
 - XPM (auto)
 - Ultimatix | Ultamatix (auto)
 - Web Platform Installer | WebPI (auto)
+- Tigerbrew (auto)
+- pkgcore (auto)
+- portupgrade (auto)
+- prt-get (auto)
+- sbopkg (auto)
+- tdnf | Tiny DNF (auto)
 
 ## Bit Flip
 - Cabal
   note: Haskell's Cabal gave its name to "cabal hell", the widely retold term for its notoriously unresolvable dependency-version conflicts.
 
 ## Inbox
-- #inqlude (suggested: heisenbug)
-- Stable | pony-stable (suggested: race)
 - progsbase (suggested: heisenbug)

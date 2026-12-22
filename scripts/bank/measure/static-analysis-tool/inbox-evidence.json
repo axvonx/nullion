@@ -179,6 +179,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Boogie": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Bootlint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1000,6 +1008,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ITS4": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Imagix 4D": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
@@ -1196,6 +1212,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Linux Driver Verification": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Lizard": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1212,12 +1236,28 @@
    "when": "2026-12-06"
   }
  ],
+ "MIRAI": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "MOPSA": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "MOPSA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MSVC Code Analysis": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Mago": [
@@ -1250,6 +1290,14 @@
    "text": "Moose",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mygcc": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "MythX": [
@@ -1344,6 +1392,14 @@
    "text": "OWASP Orizon Project",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OpenJML": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "OpenStaticAnalyzer": [
@@ -1760,6 +1816,22 @@
    "when": "2026-12-06"
   }
  ],
+ "RELAY": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "RacerX": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Radon": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1944,6 +2016,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SeaHorn": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SecureAssist": [
   {
    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
@@ -2054,9 +2134,7 @@
    "text": "SonarQube Cloud",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SonarQube for IDE": [
+  },
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "SonarQube for IDE",
@@ -2176,6 +2254,14 @@
    "text": "Standard Ruby",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Static Driver Verifier": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "StaticLint": [
@@ -2371,6 +2457,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Ultimate Automizer": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Understand": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
@@ -2511,6 +2605,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Warlock": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "WartRemover": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2533,6 +2635,14 @@
    "text": "WhiteHat Application Security Platform",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Why3": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Wily": [
@@ -2603,6 +2713,14 @@
    "text": "actionlint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "aiT": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "aligncheck": [
@@ -2729,6 +2847,14 @@
    "text": "cfn_nag ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "checkpatch": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "codespell": [
@@ -3081,6 +3207,14 @@
    "text": "jscpd",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "klint": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ktlint": [

@@ -3000,6 +3000,13 @@
   }
  },
  "names": {
+  "996 ICU License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "996ICU": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3022,6 +3029,13 @@
    ],
    "redirect": true,
    "to": "Aladdin Free Public License"
+  },
+  "AMPAS BSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "ASP loophole": {
    "disambiguation": false,
@@ -3210,6 +3224,30 @@
    "redirect": false,
    "to": null
   },
+  "CNRI-Handle": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "COIL": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Coil"
+  },
+  "CPOL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code Project Open License"
+  },
   "CeCILL Free Software License Agreement": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3290,6 +3328,13 @@
    "redirect": false,
    "to": null
   },
+  "Entessa Public License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FAL": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -3300,6 +3345,13 @@
   "FIPL": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Frameworx Open License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -3609,6 +3661,20 @@
    "redirect": true,
    "to": "GNU General Public License"
   },
+  "HL 2.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HL3": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unreleased Half-Life games"
+  },
   "HPND-export-US": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3667,6 +3733,13 @@
    "redirect": true,
    "to": "Intel Open Source License"
   },
+  "Interbase Public License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "International Components for Unicode": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3687,6 +3760,15 @@
    "rcats": [],
    "redirect": false,
    "to": "JRL"
+  },
+  "LBNL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Lawrence Berkeley National Laboratory"
   },
   "LLGPL": {
    "disambiguation": false,
@@ -3763,6 +3845,13 @@
    "redirect": false,
    "to": null
   },
+  "Licence of zlib/libpng": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zlib License"
+  },
   "License of GNU Ada": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3783,6 +3872,20 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "License of ZLib": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zlib License"
+  },
+  "License of zlib/libpng": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zlib License"
   },
   "List of X11 licensed software": {
    "disambiguation": false,
@@ -3898,6 +4001,13 @@
    "redirect": true,
    "to": "GNU General Public License"
   },
+  "Motosoto Open Source License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Mozilla MPL": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3954,12 +4064,47 @@
    "redirect": false,
    "to": null
   },
+  "OCLC Research Public License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OGDL Taiwan": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "OGL": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "OGL"
+  },
+  "OGL 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OGL 2.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OGL 3.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "OGLv1.0": {
    "disambiguation": false,
@@ -3989,9 +4134,23 @@
    "redirect": false,
    "to": "OHL"
   },
+  "OPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "OPL"
+  },
   "OPUBL": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OSET Public License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -4024,6 +4183,13 @@
    "redirect": false,
    "to": null
   },
+  "Open Government Licence Canada": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Open Government Licence for public sector information": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4034,6 +4200,13 @@
   "Open Logistics Foundation License": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Open Market License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -4145,6 +4318,13 @@
    "redirect": false,
    "to": null
   },
+  "SNIA Public License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SSCLI": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4157,6 +4337,13 @@
   "SSCLI License": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SimPL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -4356,6 +4543,13 @@
    "redirect": false,
    "to": null
   },
+  "eCos License": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "eGenix Public License": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4369,6 +4563,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Boost C++ Libraries"
+  },
+  "libutil": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "network grep": {
    "disambiguation": false,

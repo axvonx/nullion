@@ -12,6 +12,384 @@
    "why": "KA630 enclosure model code for the MicroVAX II, not a separate machine"
   }
  ],
+ "AXPvme 100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME single-board computer."
+  }
+ ],
+ "AXPvme 160": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME single-board computer."
+  }
+ ],
+ "AXPvme 166": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME single-board computer."
+  }
+ ],
+ "AXPvme 230": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME single-board computer."
+  }
+ ],
+ "AXPvme 64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME single-board computer."
+  }
+ ],
+ "AXPvme 64LC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME single-board computer."
+  }
+ ],
+ "Alpha VME 4/224": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME computer."
+  }
+ ],
+ "Alpha VME 4/288": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME computer."
+  }
+ ],
+ "Alpha VME 5/352": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME computer."
+  }
+ ],
+ "Alpha VME 5/480": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Alpha VME computer."
+  }
+ ],
+ "AlphaPC 164": [
+  {
+   "first_why": "Digital AlphaPC 164 was a motherboard/system; machine versus board is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/9",
+   "verdict": "reject",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Digital Semiconductor ATX motherboard for OEMs, not a complete DEC computer model."
+  }
+ ],
+ "AlphaServer 1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital-era AlphaServer model."
+  }
+ ],
+ "AlphaServer 1200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital-era AlphaServer model."
+  }
+ ],
+ "AlphaServer 200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital-era AlphaServer model."
+  }
+ ],
+ "AlphaServer 2000A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital-era AlphaServer model."
+  }
+ ],
+ "AlphaServer 2100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital-era AlphaServer, sold as Digital 2100."
+  }
+ ],
+ "AlphaServer 400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital-era AlphaServer model."
+  }
+ ],
+ "AlphaServer 800": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital-era AlphaServer model."
+  }
+ ],
+ "AlphaServer 8000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital AlphaServer series."
+  }
+ ],
+ "AlphaServer 8200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital AlphaServer model."
+  }
+ ],
+ "AlphaServer 8400 5/350": [
+  {
+   "of": "AlphaServer 8400",
+   "outcome": "aliased to AlphaServer 8400",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "CPU-speed configuration of AlphaServer 8400."
+  }
+ ],
+ "AlphaServer ES40 6/833": [
+  {
+   "first_why": "Compaq-era ES40 configuration; scope excludes Compaq machines.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "ES40 is a Compaq-era 1999 machine; this is also just a configuration"
+  }
+ ],
+ "AlphaServer ES47": [
+  {
+   "first_why": "Compaq/HP-era AlphaServer; scope excludes post-DEC machines.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "HP-era AlphaServer released after DEC was absorbed"
+  }
+ ],
+ "AlphaServer ES80": [
+  {
+   "first_why": "Compaq/HP-era AlphaServer; scope excludes post-DEC machines.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "HP-era AlphaServer released after DEC was absorbed"
+  }
+ ],
+ "AlphaServer GS1280": [
+  {
+   "first_why": "HP-era AlphaServer; scope excludes post-DEC machines.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "HP-era AlphaServer released after DEC was absorbed"
+  }
+ ],
+ "AlphaStation 1200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital AlphaStation model."
+  }
+ ],
+ "AlphaStation 200 4/100": [
+  {
+   "of": "AlphaStation 200",
+   "outcome": "left: alias of 'AlphaStation 200', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Clock-speed variant of AlphaStation 200."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real Digital AlphaStation model; scope counts specific models."
+  }
+ ],
+ "AlphaStation 200 4/233": [
+  {
+   "of": "AlphaStation 200",
+   "outcome": "left: alias of 'AlphaStation 200', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Clock-speed variant of AlphaStation 200."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real Digital AlphaStation model; scope counts specific models."
+  }
+ ],
+ "AlphaStation 250 4/266": [
+  {
+   "of": "AlphaStation 250",
+   "outcome": "aliased to AlphaStation 250",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Variant of AlphaStation 250."
+  }
+ ],
+ "AlphaStation 255/233": [
+  {
+   "of": "AlphaStation 255",
+   "outcome": "left: alias of 'AlphaStation 255', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Variant of AlphaStation 255."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real Digital AlphaStation model; scope counts specific models."
+  }
+ ],
+ "AlphaStation 400 4/166": [
+  {
+   "of": "AlphaStation 400",
+   "outcome": "aliased to AlphaStation 400",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Variant of AlphaStation 400."
+  }
+ ],
+ "AlphaStation 500/266": [
+  {
+   "of": "AlphaStation 500",
+   "outcome": "left: alias of 'AlphaStation 500', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Variant of AlphaStation 500."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real Digital AlphaStation model; scope counts specific models."
+  }
+ ],
+ "AlphaStation 600 5/266": [
+  {
+   "of": "AlphaStation 600",
+   "outcome": "aliased to AlphaStation 600",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Variant of AlphaStation 600."
+  }
+ ],
+ "AlphaStation 600A 5/500": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real distinct Digital AlphaStation 600A model."
+  }
+ ],
+ "AlphaStation XP1000": [
+  {
+   "first_why": "Compaq-era 1999 workstation; scope excludes Compaq machines.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Compaq-era 1999 workstation released after the DEC acquisition"
+  }
+ ],
+ "DEC 10000 AXP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC AXP server line."
+  }
+ ],
  "DEC 2100": [
   {
    "outcome": "accepted",
@@ -19,6 +397,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "DEC 2100 is an AlphaServer 2100 system sold by DEC"
+  }
+ ],
+ "DEC 3000 AXP Model 800S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC 3000 AXP model, Digital-branded Alpha."
   }
  ],
  "DEC 7000 AXP; DEC 10000 AXP": [
@@ -33,6 +420,123 @@
    "why": "DEC-branded Alpha servers; Wikipedia article in DEC computers"
   }
  ],
+ "DEC Multia VX40": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Multia model."
+  }
+ ],
+ "DECSYSTEM-2020": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECSYSTEM-20 family PDP-10 machine."
+  }
+ ],
+ "DECSYSTEM-2060": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real DECSYSTEM-20 model, a DEC 36-bit mainframe."
+  }
+ ],
+ "DECmate II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC DECmate family model."
+  }
+ ],
+ "DECmate III": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real DEC DECmate III word processor/desktop computer."
+  }
+ ],
+ "DECpc 320sx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PC model, also called DECstation 320sx."
+  }
+ ],
+ "DECpc 325c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PC model."
+  }
+ ],
+ "DECpc 333c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PC model."
+  }
+ ],
+ "DECpc 420sx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PC model."
+  }
+ ],
+ "DECpc 425c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PC model."
+  }
+ ],
+ "DECpc 433T": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PC model."
+  }
+ ],
+ "DECpc 433W": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PC model."
+  }
+ ],
+ "DECpc 450dx2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PC model."
+  }
+ ],
  "DECpro": [
   {
    "of": "Professional 350",
@@ -41,6 +545,257 @@
    "verdict": "alias",
    "when": "2026-12-18 01:53 UTC",
    "why": "DECpro/Pro refers to the DEC Professional series of PCs"
+  }
+ ],
+ "DECstation 210": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation PC model."
+  }
+ ],
+ "DECstation 212": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation PC model."
+  }
+ ],
+ "DECstation 212LP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation PC model."
+  }
+ ],
+ "DECstation 220": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation PC model."
+  }
+ ],
+ "DECstation 316": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation PC model."
+  }
+ ],
+ "DECstation 316+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation PC model."
+  }
+ ],
+ "DECstation 320": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation PC model."
+  }
+ ],
+ "DECstation 320+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation PC model."
+  }
+ ],
+ "DECstation 5000 Model 120": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation 5000 model."
+  }
+ ],
+ "DECstation 5000 Model 200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation 5000 model."
+  }
+ ],
+ "DECstation 5000 Model 240": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation 5000 model."
+  }
+ ],
+ "DECstation 5000 Model 260": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation 5000 model."
+  }
+ ],
+ "DECstation 5000/120": [
+  {
+   "of": "DECstation 5000 Model 120",
+   "outcome": "left: alias of 'DECstation 5000 Model 120', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Same machine, slash notation."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real DECstation model, named in the scope's family."
+  }
+ ],
+ "DECstation 5000/125": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation 5000 model."
+  }
+ ],
+ "DECstation 5000/20": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECstation 5000 model."
+  }
+ ],
+ "DECsystem 3100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC multiuser MIPS system."
+  }
+ ],
+ "DECsystem 5000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC MIPS system family."
+  }
+ ],
+ "DECsystem 5000 Model 200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC-branded rebadged model."
+  }
+ ],
+ "DECsystem 5000 Model 240": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC-branded rebadged model."
+  }
+ ],
+ "DECsystem 5000 Model 260": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC-branded rebadged model."
+  }
+ ],
+ "DECsystem 5500": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECsystem model."
+  }
+ ],
+ "DECsystem 5810": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECsystem 5800 series model."
+  }
+ ],
+ "DECsystem 5820": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECsystem 5800 series model."
+  }
+ ],
+ "DECsystem 5830": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECsystem 5800 series model."
+  }
+ ],
+ "DECsystem 5840": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECsystem 5800 series model."
+  }
+ ],
+ "DECsystem 5900": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECsystem model, 1991."
+  }
+ ],
+ "DECsystem 5900/260": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DECsystem 5900 variant."
   }
  ],
  "DQ132": [
@@ -79,6 +834,15 @@
    "why": "DQ696 is a Q-bus controller board, not a computer"
   }
  ],
+ "Digital Server 3300": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Digital-branded Alpha server, rebadged AlphaServer 800."
+  }
+ ],
  "Digital Server 3300/3305": [
   {
    "outcome": "accepted",
@@ -86,6 +850,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "Digital Server 3300 series were DEC-branded Alpha-based servers"
+  }
+ ],
+ "Digital Server 3305": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real Digital-branded rebadged AlphaServer 800 model."
+  }
+ ],
+ "Digital Server 5300": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real Digital Server model, rebadged AlphaServer 1200."
   }
  ],
  "Digital Server 5300/5305": [
@@ -97,6 +879,24 @@
    "why": "Digital Server 5300 series were DEC-branded Alpha-based servers"
   }
  ],
+ "Digital Server 5305": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real Digital Server model, rebadged AlphaServer 1200."
+  }
+ ],
+ "Digital Server 7300": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real Digital Server model, rebadged AlphaServer 4100."
+  }
+ ],
  "Digital Server 7300/7305/7310": [
   {
    "outcome": "accepted",
@@ -104,6 +904,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "Digital Server 7300 series were DEC-branded Alpha-based servers"
+  }
+ ],
+ "Digital Server 7305": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real Digital Server model, rebadged AlphaServer 4100."
+  }
+ ],
+ "Digital Server 7310": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real Digital Server model, rebadged AlphaServer 4100."
   }
  ],
  "GAMMA-11": [
@@ -115,6 +933,26 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
+   "why": "DEC's PDP-11-based nuclear medicine imaging system, sold under the DEC name"
+  },
+  {
+   "first_why": "GAMMA-11 was a PDP-11-based add-on system, DEC branding unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "DEC's PDP-11-based nuclear medicine imaging system, sold under the DEC name"
+  },
+  {
+   "first_why": "GAMMA-11 was a PDP-11-based add-on system, DEC branding unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
    "why": "DEC's PDP-11-based nuclear medicine imaging system, sold under the DEC name"
   }
  ],
@@ -136,6 +974,225 @@
    "why": "LINC was a DEC-built/sold lab computer (LINC-8 derived), real DEC machine"
   }
  ],
+ "LSI-11/03": [
+  {
+   "of": "PDP-11/03",
+   "outcome": "aliased to PDP-11/03",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Another name for PDP-11/03."
+  }
+ ],
+ "LSI-11/2": [
+  {
+   "of": "LSI-11",
+   "outcome": "aliased to LSI-11",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "LSI-11/2 is the LSI-11 CPU variant."
+  }
+ ],
+ "LSI-11/23": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real Q-Bus LSI-11/23 system, named in scope as LSI-11 family."
+  }
+ ],
+ "MicroPDP-11/23": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC MicroPDP-11/23 machine."
+  }
+ ],
+ "MicroPDP-11/83": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC MicroPDP-11/83 machine."
+  }
+ ],
+ "Multia VX40": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Multia model."
+  }
+ ],
+ "PDP-11/04": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1975."
+  }
+ ],
+ "PDP-11/05": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1972."
+  }
+ ],
+ "PDP-11/10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1972."
+  }
+ ],
+ "PDP-11/15": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1970."
+  }
+ ],
+ "PDP-11/23+": [
+  {
+   "of": "MicroPDP-11/23",
+   "outcome": "left: alias of 'MicroPDP-11/23', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "PDP-11/23+ and MicroPDP-11/23 are the same improved machine."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real PDP-11 variant, a distinct model."
+  }
+ ],
+ "PDP-11/24": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1979."
+  }
+ ],
+ "PDP-11/34A": [
+  {
+   "of": "PDP-11/34",
+   "outcome": "aliased to PDP-11/34",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "34A is a variant of the PDP-11/34."
+  }
+ ],
+ "PDP-11/35": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1973."
+  }
+ ],
+ "PDP-11/50": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1973."
+  }
+ ],
+ "PDP-11/55": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1976."
+  }
+ ],
+ "PDP-11/74": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, extended 11/70."
+  }
+ ],
+ "PDP-11/84": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real PDP-11 model, 1985."
+  }
+ ],
+ "PDP-11/93": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real single-board PDP-11 model, 1990."
+  }
+ ],
+ "PDP-14/30": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PDP-14 model, PDP-8-based; scope lists PDP-14."
+  }
+ ],
+ "PDP-15/76": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real final PDP-15 model."
+  }
+ ],
+ "PDP-16/M": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC PDP-16/M; scope lists PDP-16 as an example."
+  }
+ ],
+ "PDP-7A": [
+  {
+   "of": "PDP-7",
+   "outcome": "aliased to PDP-7",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "PDP-7A is a variant of the PDP-7."
+  }
+ ],
  "Portable 1st generation Plus": [
   {
    "first_why": "Portable 1st generation Plus: unclear DEC product, possible AlphaServer page noise",
@@ -146,6 +1203,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "Page noise from the AlphaServer table, not a DEC machine name"
+  }
+ ],
+ "Professional 325": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Professional model."
+  }
+ ],
+ "Professional 380": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Professional model."
   }
  ],
  "QD21": [
@@ -193,6 +1268,45 @@
    "why": "R215F is a disk drive, not a computer"
   }
  ],
+ "Rainbow 100+": [
+  {
+   "of": "Rainbow 100",
+   "outcome": "aliased to Rainbow 100",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Rainbow 100+ is a model of the Rainbow 100."
+  }
+ ],
+ "Rainbow 100A": [
+  {
+   "of": "Rainbow 100",
+   "outcome": "aliased to Rainbow 100",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Rainbow 100A is a model of the Rainbow 100."
+  }
+ ],
+ "Rainbow 100B": [
+  {
+   "of": "Rainbow 100",
+   "outcome": "aliased to Rainbow 100",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Rainbow 100B is a model of the Rainbow 100."
+  }
+ ],
+ "Rainbow 190": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC Rainbow 190 model."
+  }
+ ],
  "SZ12": [
   {
    "outcome": "rejected",
@@ -209,6 +1323,53 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "SZ16 is a serial line board, not a computer"
+  }
+ ],
+ "VAX 10000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAX family, named system."
+  }
+ ],
+ "VAX 10000 Model 600": [
+  {
+   "of": "VAX 10000",
+   "outcome": "left: alias of 'VAX 10000', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Only model of the VAX 10000."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Real VAX 10000 model; a specific DEC VAX system."
+  }
+ ],
+ "VAX 4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAX 4 system, upgraded MicroVAX."
+  }
+ ],
+ "VAX 4000 Model 50": [
+  {
+   "first_why": "Specific model of VAX 4000; unclear whether models count separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "DEC-built VAX 4000 model; specific models count"
   }
  ],
  "VAX 6000 Model 2x0": [
@@ -261,6 +1422,24 @@
    "why": "Model 6x0 is a variant series of the VAX 6000 family"
   }
  ],
+ "VAX 7000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAX 7000 system family."
+  }
+ ],
+ "VAX 7000 Model 600": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAX 7000 model."
+  }
+ ],
  "VAX 7000 Model 700": [
   {
    "of": "VAX 7000",
@@ -269,6 +1448,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:53 UTC",
    "why": "Model 700 is a variant of the VAX 7000 family"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAX 7000 model."
   }
  ],
  "VAX 7000 and VAX 10000": [
@@ -281,6 +1467,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "Real DEC VAX server families; Wikipedia article sits in DEC minicomputers"
+  }
+ ],
+ "VAX 8100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAX 8100 machine."
   }
  ],
  "VAX 8500 and VAX 8550": [
@@ -308,6 +1503,60 @@
    "why": "Slash list of VAX 8800-family models"
   }
  ],
+ "VAX 9000 Model 110": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real VAX 9000 model."
+  }
+ ],
+ "VAXft 110 Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC fault-tolerant VAXft server."
+  }
+ ],
+ "VAXft 310 Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC fault-tolerant VAXft server."
+  }
+ ],
+ "VAXft 410 Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC fault-tolerant VAXft server."
+  }
+ ],
+ "VAXft 610 Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC fault-tolerant VAXft server."
+  }
+ ],
+ "VAXserver 3000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver model."
+  }
+ ],
  "VAXserver 3100 KA41-B": [
   {
    "of": "VAXserver 3100",
@@ -328,6 +1577,15 @@
    "why": "KA41-E is a CPU variant of the VAXserver 3100"
   }
  ],
+ "VAXserver 9000 Model 310": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver 9000 model."
+  }
+ ],
  "VAXserver 9000 Model 310/310VP": [
   {
    "of": "VAXserver 9000",
@@ -336,6 +1594,22 @@
    "verdict": "alias",
    "when": "2026-12-18 01:53 UTC",
    "why": "Model 310 is a variant of the VAXserver 9000 family"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver 9000 model."
+  }
+ ],
+ "VAXserver 9000 Model 320": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver 9000 model."
   }
  ],
  "VAXserver 9000 Model 320/320VP": [
@@ -346,6 +1620,22 @@
    "verdict": "alias",
    "when": "2026-12-18 01:53 UTC",
    "why": "Model 320 is a variant of the VAXserver 9000 family"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver 9000 model."
+  }
+ ],
+ "VAXserver 9000 Model 330": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver 9000 model."
   }
  ],
  "VAXserver 9000 Model 330/330VP": [
@@ -356,6 +1646,22 @@
    "verdict": "alias",
    "when": "2026-12-18 01:53 UTC",
    "why": "Model 330 is a variant of the VAXserver 9000 family"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver 9000 model."
+  }
+ ],
+ "VAXserver 9000 Model 340": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver 9000 model."
   }
  ],
  "VAXserver 9000 Model 340/340VP": [
@@ -366,6 +1672,34 @@
    "verdict": "alias",
    "when": "2026-12-18 01:53 UTC",
    "why": "Model 340 is a variant of the VAXserver 9000 family"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXserver 9000 model."
+  }
+ ],
+ "VAXstation 100": [
+  {
+   "first_why": "VAXstation-branded but described as a graphics terminal, not a full computer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Graphics terminal, not a computer; scope excludes terminals"
+  }
+ ],
+ "VAXstation 3100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXstation workstation."
   }
  ],
  "VAXstation 3200/3500": [
@@ -380,6 +1714,42 @@
    "why": "Real DEC VAXstation models, combined listing"
   }
  ],
+ "VAXstation 500": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXstation workstation."
+  }
+ ],
+ "VAXstation 520": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXstation workstation."
+  }
+ ],
+ "VAXstation 8000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real DEC VAXstation workstation."
+  }
+ ],
+ "VAXstation II/RC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "Real VAXstation II variant, sold as a distinct model."
+  }
+ ],
  "VS60S": [
   {
    "first_why": "VS60S is a DEC VAXstation-related code; unclear whether a named machine",
@@ -391,6 +1761,18 @@
    "verdict": "alias",
    "when": "2026-12-18 01:53 UTC",
    "why": "NetBSD code for KA60-based VAXstation 3520/3540, a VAXstation variant"
+  }
+ ],
+ "rtVAX 3800": [
+  {
+   "first_why": "Real-time variant of MicroVAX 3800; separate answer or alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 04:42 UTC",
+   "why": "DEC real-time MicroVAX product sold under its own name"
   }
  ]
 }

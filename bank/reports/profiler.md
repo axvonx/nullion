@@ -224,3 +224,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/profiler.md: 2.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:48 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (34): Arm Streamline, BoundsChecker, CUBE, Devel::NYTProf, Dr. Memory, Eclipse MAT, Fil, FlameScope, Jumpshot, KUtrace, NVIDIA Nsight Systems, Optick, PerfView, Perfetto, Poor man's profiler, Remotery, SnakeViz, ThreadScope, Very Sleepy, XHProf, Xperf, dotnet-trace, eprof, fprof, lockstat, memory_profiler, nvprof, perfmon2, pmu-tools, ruby-prof, stackprof, toplev, tracemalloc, uftrace.
+- Folded into an existing answer as an alias (1): echo-pprof -> pprof.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/profiler.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1188,3 +1188,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PowerPC 750VXe (suggested: heisenbug) — Planned follow-up chip that was never released or sold.
 - RCA CDP1804 (suggested: heisenbug) — On-chip ROM, RAM and timer make it a microcontroller.
 - Western Digital MCP-1600 (suggested: race) — Multi-chip CPU set; the scope requires a single-chip processor
+
+## 2026-12-22
+
+- DEC F-11 (suggested: race) — F-11 was a multi-chip PDP-11 chipset, not a single-chip CPU.

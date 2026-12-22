@@ -2413,6 +2413,13 @@
    "redirect": true,
    "to": "AMD Am29000"
   },
+  "56800": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "6501": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2987,6 +2994,13 @@
    "redirect": true,
    "to": "X86"
   },
+  "COSMAC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "COSMAC"
+  },
   "CPSR register": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3033,6 +3047,13 @@
    "redirect": true,
    "to": "Zilog Z80"
   },
+  "DG Eclipse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "DH register": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3074,6 +3095,20 @@
    "rcats": [],
    "redirect": true,
    "to": "X86"
+  },
+  "Data General Eclipse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Data General Eclipse"
+  },
+  "Data General Eclipse MV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data General Eclipse"
   },
   "Dataspaces and Hiperspaces": {
    "disambiguation": false,
@@ -3375,6 +3410,13 @@
    ],
    "redirect": true,
    "to": "Transputer"
+  },
+  "INS8060": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "National Semiconductor SC/MP"
   },
   "IP register": {
    "disambiguation": false,
@@ -3754,6 +3796,27 @@
    "redirect": true,
    "to": "MIPS architecture"
   },
+  "Mitsubishi 7700": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mitsubishi 7900": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mitsubishi M16C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Motion Video Instructions": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3809,6 +3872,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Motorola 88000"
+  },
+  "Multiflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Multiflow"
   },
   "NCR/32 VLSI Processor family": {
    "disambiguation": false,
@@ -3880,6 +3950,13 @@
    "redirect": true,
    "to": "PIC microcontrollers"
   },
+  "PRISM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PRISM"
+  },
   "Panasonic MN10300": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3909,6 +3986,13 @@
    "rcats": [],
    "redirect": true,
    "to": "PIC microcontrollers"
+  },
+  "Philips TriMedia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Power Performance Computing": {
    "disambiguation": false,
@@ -4011,6 +4095,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Renesas R8C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "R8C"
   },
   "Renesas RH850": {
    "disambiguation": false,
@@ -4232,6 +4325,13 @@
    "redirect": true,
    "to": "Motorola 88000"
   },
+  "TI 9900": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Texas Instruments MSP430": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4403,12 +4503,26 @@
    "redirect": true,
    "to": "Zilog Z80"
   },
+  "Z800": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Z800"
+  },
   "Z80a": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Zilog Z80"
+  },
+  "Zilog Z80000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Zilog Z80000"
   },
   "Zilog Z80A": {
    "disambiguation": false,

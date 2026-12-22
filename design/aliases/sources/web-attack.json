@@ -920,6 +920,13 @@
   }
  },
  "names": {
+  "Blind SQLi": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Blind server-side request forgery": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1104,6 +1111,23 @@
    "redirect": true,
    "to": "DNS rebinding"
   },
+  "EAR": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ear (disambiguation)"
+  },
+  "EL injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Error-based SQLi": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1238,6 +1262,13 @@
    "redirect": false,
    "to": null
   },
+  "JavaScript hijacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Lightweight Directory Access Protocol injection": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1286,6 +1317,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Clickjacking"
+  },
+  "OOB SQLi": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Parametrized query": {
    "disambiguation": false,
@@ -1361,6 +1399,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Path traversal attack"
+  },
+  "RFD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RFD"
   },
   "RIF": {
    "disambiguation": true,

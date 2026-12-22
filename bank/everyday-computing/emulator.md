@@ -3,7 +3,7 @@ id: emulator · domain: everyday-computing · status: approved
 > A hardware or game-console emulator that a major distribution packages or that has a Wikipedia article (MAME, Dolphin, bsnes, UAE, DOSBox); one-off hobby repositories, frontends and ROM managers are out.
 
 ## Off-by-one
-- DOSBox | DOSBox Emulator (auto)
+- DOSBox | DOSBox Emulator | DOSBox Staging (auto)
 - Virtual PC | Connectix Virtual PC (auto)
 
 ## Null pointer exception
@@ -24,7 +24,7 @@ id: emulator · domain: everyday-computing · status: approved
 - EPSXe | ePSXe PlayStation | Enhanced PSX emulator (auto)
 - PCSX (auto)
 - Mupen64 (auto)
-- Snes9x (auto)
+- Snes9x | Snes96 | Snes97 | Snes9k (auto)
 - Ryujinx | Ryujinx Switch emulator | Ryujinx Nintendo Switch (auto)
 - Yuzu | Yuzu (emulator) | Yuzu Switch emulator | Yuzu Nintendo Switch (auto)
 - Bochs (auto)
@@ -50,6 +50,9 @@ id: emulator · domain: everyday-computing · status: approved
 - Palm OS Emulator | POSE (auto)
 - Delta (auto)
 - SimNow (auto)
+- Amiberry (auto)
+- Demul (auto)
+- GnGeo (auto)
 
 ## Race condition
 - Mednafen | Nintencer | My Emulator Doesn't Need A Frickin' Excellent Name (auto)
@@ -96,7 +99,7 @@ id: emulator · domain: everyday-computing · status: approved
 - Atari800Win PLus (auto)
 - Microsoft Device Emulator (auto)
 - Microsoft Virtual PC for Mac (auto)
-- QPC II (auto)
+- QPC II | QPC2 (auto)
 - Retro Virtual Machine (auto)
 - Virtual Aquarius (auto)
 - Bleemcast! (auto)
@@ -104,6 +107,11 @@ id: emulator · domain: everyday-computing · status: approved
 - plus4emu (auto)
 - Charon (auto)
 - Charon-SSP/SS20 | Charon-SSP/SS20 Freeware (auto)
+- Daphne (auto)
+- Genesis Plus GX | GPGX (auto)
+- NO$GBA | NoCashGBA (auto)
+- Nintendulator (auto)
+- Supermodel (auto)
 
 ## Heisenbug
 - SoftPC | Insignia SoftPC | Softwindows (auto)
@@ -201,6 +209,16 @@ id: emulator · domain: everyday-computing · status: approved
 - ZX Spin | ZX Spin by Paul Dunn (auto)
 - MacWorks XL (auto)
 - Spectre GCR (auto)
+- ColEm (auto)
+- Flex-ES (auto)
+- Kawaks (auto)
+- Lime3DS (auto)
+- Model 2 Emulator (auto)
+- NullDC (auto)
+- ProSystem (auto)
+- Raine (auto)
+- jzIntv (auto)
+- puNES (auto)
 
 ## Bit Flip
 - PearPC
@@ -209,3 +227,6 @@ id: emulator · domain: everyday-computing · status: approved
 ## Inbox
 - Ceibo emulator (suggested: heisenbug)
 - Simics (suggested: race)
+- Hypseus Singe (suggested: heisenbug)
+- Nebula (suggested: heisenbug)
+- Ootake (suggested: heisenbug)

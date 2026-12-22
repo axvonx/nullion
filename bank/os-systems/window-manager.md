@@ -48,13 +48,13 @@ id: window-manager · domain: os-systems · status: approved
 - Mutter | Mutter (software) | mutter wm | gnome mutter (auto)
 - IceWM (auto)
 - Project Looking Glass | Looking Glass | LG3D (auto)
-- herbstluftwm (auto)
+- herbstluftwm | herbstluft (auto)
 - stumpwm (auto)
 - labwc (auto)
 - spectrwm | scrotwm (auto)
 - Wingo (auto)
 - 2bwm (auto)
-- Budgie WM (auto)
+- Budgie WM | Budgie Window Manager (auto)
 - Cagebreak (auto)
 - GWM (auto)
 - MangoWM (auto)
@@ -74,9 +74,10 @@ id: window-manager · domain: os-systems · status: approved
 - WMX (auto)
 - GNOME Kiosk (auto)
 - steamcompmgr | steamcompmgr [ citation needed ] (auto)
+- Treeland (auto)
 
 ## Heisenbug
-- CTWM (auto)
+- CTWM | Claude's Tab Window Manager (auto)
 - olwm | OpenLook Window Manager | OLWM/OLVWM (auto)
 - FLWM | Fast Light Window Manager (auto)
 - Swm | Solbourne window manager (auto)
@@ -156,6 +157,8 @@ id: window-manager · domain: os-systems · status: approved
 - wio | https://gitlab.com/Rubo/wio (auto)
 - Canoe | https://github.com/roblillack/canoe (auto)
 - PlayWM | PlayWM [ citation needed ] (auto)
+- Way Cooler (auto)
+- olvwm | OpenLook Virtual Window Manager (auto)
 
 ## Bit Flip
 - Scwm | Scheme Configurable Window Manager

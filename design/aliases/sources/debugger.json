@@ -691,6 +691,13 @@
    "redirect": true,
    "to": "Arm DDT"
   },
+  "BMP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BMP"
+  },
   "DEC Debugging Tape": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -809,6 +816,13 @@
    "redirect": true,
    "to": "Dynamic Debugging Technique"
   },
+  "Intel GDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "JVMDI": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -837,6 +851,13 @@
    "redirect": false,
    "to": null
   },
+  "Kernel Modular Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Linaro DDT": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -853,6 +874,36 @@
    "redirect": true,
    "to": "CodeView"
   },
+  "MS Script Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft Console Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NT Symbolic Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NuMega SoftICE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "SoftICE"
+  },
   "Octal Debugging Technique": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -862,12 +913,26 @@
    "redirect": true,
    "to": "On-line Debugging Tool"
   },
+  "PGI Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PWORD": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Dynamic Debugging Technique"
+  },
+  "ROCm GDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Radare": {
    "disambiguation": false,
@@ -884,6 +949,13 @@
    "to": "Arm DDT"
   },
   "Symbolic Absolute Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Symbolic Advanced Debugging Environment": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

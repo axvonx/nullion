@@ -1,10 +1,50 @@
 {
+ ".NET decimal": [
+  {
+   "first_why": "System.Decimal is a real 128-bit decimal float format, but it's a .NET data type; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "System.Decimal has its own 128-bit decimal float layout; in-scope library decimal format"
+  }
+ ],
+ "DPD encoding": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "DPD is a decimal digit encoding for IEEE decimal significands, not a format itself."
+  }
+ ],
+ "E8M0": [
+  {
+   "first_why": "E8M0 is an 8-bit exponent-only scale format in OCP MX; real but not a full float.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "OCP MX E8M0 is a named exponent-only 8-bit float scale format"
+  }
+ ],
  "Extended precision (long double)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
    "why": ""
   }
  ],
@@ -15,6 +55,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
+   "why": ""
   }
  ],
  "FP32 single precision (HIP_R_32F)": [
@@ -23,6 +70,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
    "why": ""
   }
  ],
@@ -33,6 +87,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
+   "why": ""
   }
  ],
  "FP6 E2M3 (HIP_R_6F_E2M3)": [
@@ -41,6 +102,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
    "why": ""
   }
  ],
@@ -51,6 +119,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
+   "why": ""
   }
  ],
  "FP64 double precision (HIP_R_64F)": [
@@ -59,6 +134,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
    "why": ""
   }
  ],
@@ -69,6 +151,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
+   "why": ""
   }
  ],
  "FP8 E4M3 FNUZ (HIP_R_8F_E4M3_FNUZ)": [
@@ -77,6 +166,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
    "why": ""
   }
  ],
@@ -87,6 +183,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
+   "why": ""
   }
  ],
  "FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ)": [
@@ -96,6 +199,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
+   "why": ""
+  }
+ ],
+ "Flexpoint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Flexpoint is a named Intel Nervana shared-exponent numeric format from a paper."
   }
  ],
  "IEEE 754 binary32 (single precision)": [
@@ -104,6 +223,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
    "why": ""
   }
  ],
@@ -114,6 +240,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
+   "why": ""
   }
  ],
  "IEEE 754 single-precision (binary32)": [
@@ -122,6 +255,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
    "why": ""
   }
  ],
@@ -132,6 +272,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:54 UTC",
    "why": "IEEE 854 is a radix-independent standard document, not a named format; out of scope."
+  }
+ ],
+ "Java BigDecimal": [
+  {
+   "outcome": "left: the precision guard flagged it (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Scope sub-kinds explicitly list Java BigDecimal as a decimal library format."
   }
  ],
  "Largenum": [
@@ -155,6 +304,24 @@
    "why": "Minifloat is a named class of reduced-precision floating-point formats, listed on Wikipedia."
   }
  ],
+ "Python decimal": [
+  {
+   "outcome": "left: the precision guard flagged it (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Scope sub-kinds explicitly list Python decimal as a decimal library format."
+  }
+ ],
+ "RGB9E5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "RGB9E5 is a real shared-exponent graphics format, like Radiance RGBE and R11G11B10F."
+  }
+ ],
  "bfloat16 (HIP_R_16BF)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -162,6 +329,50 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:26 UTC",
+   "why": ""
+  }
+ ],
+ "binary80": [
+  {
+   "of": "binary80 (x87 extended)",
+   "outcome": "left: alias of 'binary80 (x87 extended)', which is no tiered answer",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "binary80 is the IEEE 754 name for x87 80-bit extended, listed in scope."
+  }
+ ],
+ "decNumber": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "decNumber is a C library implementing decimal arithmetic, not a format."
+  }
+ ],
+ "decimal256": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "decimal256 is an IEEE 754 interchange decimal format with 256 bits."
+  }
+ ],
+ "takum": [
+  {
+   "outcome": "left: the precision guard flagged it (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Takum is a real named tapered-precision number format, like posits, with logarithmic exponent."
   }
  ]
 }

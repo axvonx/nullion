@@ -404,3 +404,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/ide.md: 6.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:31 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Positron, SEGGER Embedded Studio, StackBlitz, Think Pascal.
+- Folded into an existing answer as an alias (1): Eclipse JDT -> Eclipse.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/ide.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

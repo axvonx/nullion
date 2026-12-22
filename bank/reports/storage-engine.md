@@ -202,3 +202,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/storage-engine.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:01 UTC (Sonnet; its 14 unsure to Opus, which answered 14; precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RRDtool (RRDtool is a data logging and graphing tool with a round-robin file format, not a storage engine library.); Hydra (Hydra columnar is a Postgres columnar extension/database product; ambiguous name, too generic and not clearly a named engine like Citus columnar; unsure.); Nitro (Couchbase's Nitro storage engine exists but the bare name is ambiguous (disambiguation page); not reliably identifiable as an engine.); InfluxDB IOx (IOx is InfluxDB's whole database server/engine rewrite built on Arrow/DataFusion, not a standalone storage engine; the engine under InfluxDB is TSM. Product, not a library.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): BlobDB, Couchstore, FlashStore, Infobright, Magma, OrioleDB, Prometheus TSDB, MongoRocks, SDBM, Speedb, Whisper, blackhole_am.
+- Folded into an existing answer as an alias (3): eleveldb -> LevelDB, PerconaFT -> TokuFT, ft-index -> TokuFT.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/storage-engine.md: 12.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

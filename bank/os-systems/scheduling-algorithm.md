@@ -40,8 +40,11 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 ## Memory leak
 - Cilk | Cilk scheduler | Cilk programming language (auto)
 - Tokio scheduler (auto)
-- Leaky bucket (auto)
+- Leaky bucket | Leaky bucket counter (auto)
 - Processor sharing (auto)
+- Affinity scheduling (auto)
+- SCHED_BATCH (auto)
+- Work sharing (auto)
 
 ## Race condition
 - scx_rusty (auto)
@@ -57,6 +60,12 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Generic Cell Rate Algorithm | GCRA | Virtual scheduling algorithm (auto)
 - Low-latency queuing | LLQ (auto)
 - z/OS Workload Manager | Workload Manager | WLM (auto)
+- Credit2 | Xen Credit2 scheduler (auto)
+- ForkJoinPool (auto)
+- Quincy | Quincy scheduler (auto)
+- Sparrow | Sparrow scheduler (auto)
+- Surplus Fair Scheduling | SFS (auto)
+- Windows NT thread scheduler | Windows thread scheduler (auto)
 
 ## Heisenbug
 - Proportional-fair scheduling | PF scheduler (auto)
@@ -88,7 +97,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - scx_qmap | qmap (auto)
 - scx_simple (auto)
 - scx_userland (auto)
-- Least slack time scheduling | Least laxity first | LLF | Least slack time (auto)
+- Least slack time scheduling | Least laxity first | LLF | Least slack time | Maximum urgency first (auto)
 - Generalized foreground-background (auto)
 - Stochastic Fair Blue | SFB (auto)
 - Heavy-Hitter Filter | HHF (auto)
@@ -125,7 +134,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Energy aware scheduling | EAS (auto)
 - Enhanced Transmission Selection | ETS | sch_ets (auto)
 - Hierarchical token bucket | HTB | sch_htb (auto)
-- Coffman–Graham algorithm (auto)
+- Coffman–Graham algorithm | CG algorithm (auto)
 - Delay scheduling (auto)
 - Rotating Staircase Deadline | RSDL (auto)
 - mqprio | sch_mqprio (auto)
@@ -148,7 +157,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - O(n) scheduler | Linux 2.4 scheduler (auto)
 - SCHED_IDLE (auto)
 - Lottery scheduling | lottery | ticket scheduling (auto)
-- FINO (auto)
+- FINO | First In, Never Out (auto)
 - Kyber | kyber-iosched | Kyber scheduler (auto)
 - BEAM scheduler | Erlang scheduler (auto)
 - Tetris | Tetris scheduler (auto)
@@ -159,6 +168,8 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Time-driven priority (auto)
 - Top-nodes algorithm | Rayrole's algorithm (auto)
 - Transposition-driven scheduling (auto)
+- Guaranteed scheduling (auto)
+- scx_rustland (auto)
 
 ## Bit Flip
 - Anticipatory scheduler | AS scheduler | Anticipatory I/O scheduler
@@ -167,3 +178,4 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 ## Inbox
 - Best-fit bin packing (suggested: race)
 - Bin-packing scheduling (suggested: race)
+- CapacityScheduler (suggested: leak)

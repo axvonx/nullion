@@ -126,6 +126,8 @@
  "Cons cell": "Cons cell Lisp data structure",
  "Process control block": "process control block operating system",
  "Run queue": "run queue operating system scheduler",
+ "Compressed sparse row": "Compressed sparse row CSR sparse matrix format",
+ "Timing wheel": "timing wheel data structure timers",
  "Fenwick tree": "Fenwick tree binary indexed tree data structure",
  "rope": "rope string data structure",
  "treap": "treap randomized binary search tree",
@@ -232,6 +234,8 @@
  "Oblivious data structure": "oblivious data structure access pattern privacy",
  "Compressed data structure": "compressed data structure succinct computer science",
  "File Control Block": "File Control Block FCB NTFS file system",
+ "Bitmap index": "bitmap index database",
+ "t-digest": "t-digest quantile estimation data structure",
  "skew heap": "skew heap data structure",
  "soft heap": "soft heap data structure",
  "min-max heap": "min-max heap data structure",
@@ -498,5 +502,8 @@
  "Shadow table": "shadow table data structure",
  "Shared snapshot objects": "shared snapshot objects concurrent algorithms",
  "Triangulated irregular network": "triangulated irregular network TIN terrain data structure",
+ "Flajolet-Martin sketch": "Flajolet-Martin sketch cardinality estimation",
+ "q-digest": "q-digest quantile summary data structure",
+ "Tiered vector": "tiered vector data structure",
  "fusion tree": "fusion tree Fredman Willard data structure"
 }

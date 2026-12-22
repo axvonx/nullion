@@ -1,4 +1,61 @@
 {
+ "ApiGen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "ApiGen is a real PHP API documentation generator."
+  }
+ ],
+ "Breathe": [
+  {
+   "first_why": "Breathe bridges Doxygen XML into Sphinx; a doc tool but not itself a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Real Sphinx extension rendering Doxygen output as API reference; toolchain generators count."
+  }
+ ],
+ "Codox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Codox is a Clojure API documentation generator."
+  }
+ ],
+ "Compodoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Compodoc is a documentation generator for Angular applications."
+  }
+ ],
+ "Ddoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Ddoc is the D language's built-in documentation generator."
+  }
+ ],
+ "Doc++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Doc++ is a real documentation system for C++ and Java."
+  }
+ ],
  "DocOps Collection": [
   {
    "outcome": "rejected",
@@ -6,6 +63,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:12 UTC",
    "why": "A collection of docs-ops resources, not a single generator."
+  }
+ ],
+ "Documenter.jl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Documenter.jl is the Julia documentation generator."
   }
  ],
  "Flexible REST API Visualizer": [
@@ -18,6 +84,46 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:12 UTC",
    "why": "Unknown tool name; it could be a list description rather than a named generator."
+  },
+  {
+   "first_why": "Obscure REST API visualizer; descriptive name, unclear if a named generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Unknown tool name; it could be a list description rather than a named generator."
+  }
+ ],
+ "Groc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Groc is a literate-programming style documentation generator for several languages."
+  }
+ ],
+ "HappyDoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "HappyDoc is a Python documentation generator, historical."
+  }
+ ],
+ "Hawkmoth": [
+  {
+   "first_why": "Hawkmoth is a Sphinx extension for C autodoc, not a standalone generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Real Sphinx extension generating C API docs from source comments via Clang."
   }
  ],
  "JDiff": [
@@ -30,6 +136,34 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Java tool that generates Javadoc-style HTML API change documentation; Wikipedia lists it as a documentation generator."
+  },
+  {
+   "first_why": "JDiff produces Javadoc-style diff reports of API changes; not strictly a documentation generator.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Java tool that generates Javadoc-style HTML API change documentation; Wikipedia lists it as a documentation generator."
+  }
+ ],
+ "JSDuck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "JSDuck is Sencha's JavaScript API documentation generator."
+  }
+ ],
+ "Kdoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "KDoc is Kotlin's doc tool; scope also names Kdoc, the KDE C++ generator."
   }
  ],
  "NSwag": [
@@ -51,6 +185,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:12 UTC",
    "why": "Unverified listed tool; the Wikipedia hit is the Latin phrase."
+  },
+  {
+   "first_why": "Notabene is an API documentation tool, but unclear it generates from source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Unverified listed tool; the Wikipedia hit is the Latin phrase."
+  }
+ ],
+ "OCamldoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "OCamldoc is the OCaml documentation generator."
   }
  ],
  "OST": [
@@ -63,6 +216,43 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:12 UTC",
    "why": "Ambiguous acronym; no source shows which tool it names."
+  },
+  {
+   "first_why": "OST is an ambiguous name; possibly a docs tool, unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Ambiguous acronym; no source shows which tool it names."
+  }
+ ],
+ "PasDoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "PasDoc is a documentation generator for Object Pascal."
+  }
+ ],
+ "QDoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "QDoc is Qt's documentation generator."
+  }
+ ],
+ "Scribble": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Scribble is Racket's documentation tool, generating reference docs."
   }
  ],
  "SourceKitten": [
@@ -86,6 +276,42 @@
    "why": "Arnaud Lauret's API design blog, not a documentation generator."
   }
  ],
+ "VSdocman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "VSdocman generates documentation for .NET from XML comments."
+  }
+ ],
+ "Valadoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Valadoc is the documentation generator for Vala."
+  }
+ ],
+ "appledoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "appledoc generates Apple-style documentation from Objective-C source comments."
+  }
+ ],
+ "cldoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "cldoc is a Clang-based C/C++ documentation generator."
+  }
+ ],
  "coreapi 1": [
   {
    "of": "Core API",
@@ -94,6 +320,13 @@
    "verdict": "alias",
    "when": "2026-12-18 02:12 UTC",
    "why": "Versioned list entry for Core API, a schema/documentation tool."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Fragment from an awesome list; Core API schema/client, not a doc generator by this name."
   }
  ],
  "dartdoc_modern": [
@@ -112,6 +345,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "drf-yasg generates Swagger/OpenAPI documentation for Django REST Framework APIs."
+  }
+ ],
+ "gi-docgen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "gi-docgen generates API reference documentation from GObject introspection data."
+  }
+ ],
+ "roxygen2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "roxygen2 generates R package documentation from source comments."
   }
  ],
  "swagger-oss": [

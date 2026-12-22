@@ -1,0 +1,33 @@
+{
+ "Edon-R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Edon-R is a real SHA-3 competition candidate hash with published design."
+  }
+ ],
+ "Lesamnta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Lesamnta is a published hash design, SHA-3 competition submission."
+  }
+ ],
+ "Tiger2": [
+  {
+   "first_why": "Tiger2 is a published Tiger variant with different padding; separate or alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Tiger",
+   "outcome": "aliased to Tiger",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Tiger2 is Tiger with changed padding, a variant of one answer."
+  }
+ ]
+}

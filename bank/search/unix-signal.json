@@ -55,5 +55,7 @@
  "SIGINFO": "SIGINFO Unix signal BSD status request",
  "SIGLWP": "SIGLWP Unix signal Solaris lightweight process",
  "SIGXRES": "SIGXRES Unix signal IRIX resource control exceeded",
+ "SIGCKPT": "SIGCKPT Unix signal checkpoint",
+ "SIGCKPTEXIT": "SIGCKPTEXIT Unix signal checkpoint exit",
  "SIGDANGER": "SIGDANGER Unix signal AIX paging space"
 }

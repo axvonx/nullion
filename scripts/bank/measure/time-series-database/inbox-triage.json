@@ -1,4 +1,13 @@
 {
+ "Amazon Managed Service for Prometheus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Managed cloud service storing Prometheus metrics; fits managed cloud services sub-kind"
+  }
+ ],
  "Argus": [
   {
    "outcome": "accepted",
@@ -6,6 +15,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Argus is eBay/Salesforce time-series monitoring and alerting system, listed in awesome TSDB list"
+  }
+ ],
+ "Azure Time Series Insights": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Azure Time Series Insights was a real managed time-series storage and analytics service"
+  }
+ ],
+ "Chronosphere": [
+  {
+   "first_why": "Observability platform with its own backend; not clearly a named store",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Observability platform, not a named store; its storage is M3DB"
   }
  ],
  "Circonus": [
@@ -27,6 +57,47 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "Monitoring service, not primarily a database; monitoring systems are out of scope"
+  }
+ ],
+ "Google Cloud Managed Service for Prometheus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Google's managed service built on Monarch for Prometheus metrics storage"
+  }
+ ],
+ "Hydrolix": [
+  {
+   "first_why": "Streaming data lake for logs/time-series; borderline whether primarily a TSDB",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Streaming log data lake built on ClickHouse, not primarily a measurement store"
+  }
+ ],
+ "InfluxDB 3": [
+  {
+   "of": "InfluxDB",
+   "outcome": "aliased to InfluxDB",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Version of InfluxDB, not counted separately"
+  }
+ ],
+ "InfluxDB Cloud": [
+  {
+   "of": "InfluxDB",
+   "outcome": "aliased to InfluxDB",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Managed hosting of InfluxDB, same product"
   }
  ],
  "Informix TimeSeries": [
@@ -86,6 +157,15 @@
    "why": "Streaming SQL on PostgreSQL, not a time-series store"
   }
  ],
+ "Promscale": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Promscale was Timescale's PostgreSQL-based Prometheus long-term store"
+  }
+ ],
  "SignalFx": [
   {
    "outcome": "rejected",
@@ -107,6 +187,16 @@
    "why": "Prometheus long-term metrics store, like Cortex in the examples; not the Marvel villain"
   }
  ],
+ "Timescale Cloud": [
+  {
+   "of": "TimescaleDB",
+   "outcome": "aliased to TimescaleDB",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Managed hosting of TimescaleDB"
+  }
+ ],
  "Wavefront": [
   {
    "outcome": "rejected",
@@ -123,6 +213,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Timbala is a distributed time-series database; name is timbala, not URL"
+  },
+  {
+   "first_why": "URL, not a name; project Timbala is a real Prometheus-compatible TSDB, needs name form",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "URL, not a typed name; add Timbala as its own line"
   }
  ],
  "https://github.com/mixer/uts": [
@@ -136,6 +236,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:35 UTC",
    "why": "Repo URL of Mixer's μts project"
+  },
+  {
+   "first_why": "Mixer's uts is an obscure project; name and nature unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "μts",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Repo URL of Mixer's μts project"
   }
  ],
  "https://github.com/pinusdb/pinusdb": [
@@ -145,6 +256,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "PinusDB is a real time-series database; name is pinusdb, not URL"
+  },
+  {
+   "first_why": "URL; PinusDB is a real time-series database, name form needed",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "URL, not a typed name; add PinusDB as its own line"
   }
  ],
  "https://github.com/richardartoul/tsdb-layer": [
@@ -156,6 +277,16 @@
    "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
+   "why": "Richard Artoul's experimental TSDB built on FoundationDB, named project"
+  },
+  {
+   "first_why": "tsdb-layer is a small FoundationDB-based project; name is not distinct",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
    "why": "Richard Artoul's experimental TSDB built on FoundationDB, named project"
   }
  ],

@@ -1054,6 +1054,13 @@
    "redirect": false,
    "to": null
   },
+  "FastTrack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FastTrack"
+  },
   "Glassfish Application Server": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1146,6 +1153,13 @@
    "redirect": true,
    "to": "WildFly"
   },
+  "JBoss Undertow": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "JBossWS": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1173,6 +1187,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Netscape Application Server"
+  },
+  "Liberty": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Liberty"
   },
   "Light HTTP Server": {
    "disambiguation": false,
@@ -1320,6 +1341,13 @@
    "redirect": false,
    "to": "Spinner"
   },
+  "Spiral RoadRunner": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Sun Java Application Server": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1362,6 +1390,13 @@
    "redirect": true,
    "to": "Thttpd"
   },
+  "TomEE": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache TomEE"
+  },
   "Tomcat Coyote": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1396,6 +1431,16 @@
    "rcats": [],
    "redirect": false,
    "to": "Virtuoso"
+  },
+  "WAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Was"
   },
   "WAS Liberty": {
    "disambiguation": false,

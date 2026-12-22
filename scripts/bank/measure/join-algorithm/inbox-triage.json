@@ -11,6 +11,87 @@
    "why": "Named distributed join strategy in Citus, Greenplum and CockroachDB docs"
   }
  ],
+ "Concise hash table join": [
+  {
+   "first_why": "Concise hash tables exist (Barber et al.), but 'join' name is not established.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.)",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "CHT join (Barber et al. 2014), benchmarked as CHTJ by Schuh et al."
+  }
+ ],
+ "Cyclo-Join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Cyclo-join: Frey et al., cyclic data-flow distributed join."
+  }
+ ],
+ "Early hash join": [
+  {
+   "first_why": "Early hash join: real technique name uncertain, possibly generic description.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Early Hash Join, Lawrence, VLDB 2005: a named algorithm."
+  }
+ ],
+ "Flow-Join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Flow-Join: Rödiger et al., skew-handling distributed join (ICDE 2016)."
+  }
+ ],
+ "Forward scan join": [
+  {
+   "first_why": "Forward scan join: used in interval join papers (Bouros and Mamoulis); naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.)",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Forward scan (FS) interval join algorithm by Bouros and Mamoulis."
+  }
+ ],
+ "Handshake join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Handshake join: Teubner and Mueller stream join (SIGMOD 2011)."
+  }
+ ],
+ "Hash teams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Hash teams: Graefe et al. multi-input hash operator technique (VLDB 1998)."
+  }
+ ],
+ "Overlap interval partition join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Overlap interval partition join: Dignös et al. interval join (OIP)."
+  }
+ ],
  "Parallel hash join": [
   {
    "first_why": "Parallel hash join is a real method but may count as generic hash family; owner decides.",
@@ -21,6 +102,83 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Named variant with a shared hash table, documented in PostgreSQL 11+ and papers"
+  },
+  {
+   "first_why": "Parallel hash join is a real method but may count as generic hash family; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Named variant with a shared hash table, documented in PostgreSQL 11+ and papers"
+  }
+ ],
+ "Partitioned hash join": [
+  {
+   "first_why": "Partitioned hash join: variant of hash family, possibly same as Grace hash join.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Generic class covering Grace and radix joins; scope excludes it."
+  }
+ ],
+ "Rank join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Rank join: Ilyas et al. top-k join algorithm."
+  }
+ ],
+ "Simple nested-loop join": [
+  {
+   "of": "nested-loop join",
+   "outcome": "aliased to nested-loop join",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Simple nested-loop is the basic nested-loop join."
+  }
+ ],
+ "SplitJoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "SplitJoin: Najafi et al., scalable stream join (USENIX ATC 2016)."
+  }
+ ],
+ "Stack-Tree join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Stack-Tree join: Al-Khalifa et al. structural join for XML."
+  }
+ ],
+ "Staircase join": [
+  {
+   "outcome": "left: the precision guard flagged it (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.)",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Staircase join: Grust et al. XPath join for XML."
+  }
+ ],
+ "TwigStack": [
+  {
+   "outcome": "left: the precision guard flagged it (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "run": "precision check 6/10, second sample 3/3; flagged (stayed in the Inbox): Staircase join (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.); Forward scan join ('Forward scan' is the plane-sweep technique for interval/spatial joins (Brinkhoff, Piatov et al.), not a standard named join. Not sure it exists as a name; likely a descriptive fragment.); Concise hash table join (Concise hash tables (Barber et al., IBM BLU) are a data structure, a building block. It is not a named join algorithm.); TwigStack (TwigStack (Bruno et al.) is a holistic twig join for XML pattern matching, not a relational join. Out of scope for relational joins.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "TwigStack: Bruno et al. holistic twig join for XML."
   }
  ],
  "Worst-case optimal join": [

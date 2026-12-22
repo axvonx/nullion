@@ -500,12 +500,26 @@
    "redirect": true,
    "to": "Boyer–Moore–Horspool algorithm"
   },
+  "KMP search": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knuth–Morris–Pratt algorithm"
+  },
   "Karp-Rabin string matching": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Rabin–Karp algorithm"
+  },
+  "Knuth–Morris–Pratt string searching algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Kärkkäinen-Sanders": {
    "disambiguation": false,
@@ -542,12 +556,26 @@
    "redirect": false,
    "to": null
   },
+  "Myers bit-parallel algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "NSN": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "NSN"
+  },
+  "Nuth-Morris-Pratt string matching algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knuth–Morris–Pratt algorithm"
   },
   "Rabin–Karp string matching": {
    "disambiguation": false,
@@ -587,12 +615,33 @@
    "redirect": false,
    "to": "TRF"
   },
+  "Turbo Boyer-Moore": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Turbo Boyer-Moore algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore string-search algorithm"
+  },
   "Turbo Boyer–Moore algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Boyer–Moore string-search algorithm"
+  },
+  "run-length FM-index": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

@@ -575,6 +575,13 @@
    "redirect": false,
    "to": null
   },
+  "Actual Performance Frequency Clock Count": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Instruction per cycle": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -588,6 +595,27 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Maximum Performance Frequency Clock Count": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "System Management Interrupt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "System Management Mode"
+  },
+  "Time Stamp Counter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Time Stamp Counter"
   },
   "branch mispredicts": {
    "disambiguation": false,

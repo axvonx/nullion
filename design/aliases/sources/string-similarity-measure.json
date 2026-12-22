@@ -540,6 +540,13 @@
    "redirect": true,
    "to": "Jaccard index"
   },
+  "Jaccard dissimilarity": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Jaccard similarity coefficent": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -613,6 +620,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Longest common substring"
+  },
+  "Lowrance-Wagner edit distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "MFKC": {
    "disambiguation": false,
@@ -700,6 +714,13 @@
    "redirect": true,
    "to": "Needleman–Wunsch algorithm"
   },
+  "Simon White similarity": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Smith algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -761,12 +782,26 @@
    "redirect": true,
    "to": "Jaccard index"
   },
+  "Ukkonen q-gram distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Vector cosine": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Cosine similarity"
+  },
+  "WD kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "WDK": {
    "disambiguation": false,
@@ -793,6 +828,20 @@
    "redirect": true,
    "to": "Jaccard index"
   },
+  "mismatch string kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pg_trgm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ratio of verification": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -803,6 +852,27 @@
   "soft cosine similarity": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "spectrum string kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "weighted Jaccard": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "weighted degree string kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

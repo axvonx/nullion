@@ -1,4 +1,49 @@
 {
+ "Borsh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "borsh is a real crates.io serialization crate."
+  }
+ ],
+ "Glommio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "glommio is a real crates.io thread-per-core async runtime."
+  }
+ ],
+ "Monoio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "monoio is a real crates.io io_uring async runtime."
+  }
+ ],
+ "Poem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "poem is a real crates.io web framework."
+  }
+ ],
+ "Tide": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "tide is a real crates.io web framework."
+  }
+ ],
  "a0": [
   {
    "first_why": "Likely a placeholder crate; existence unverified, no real evidence.",
@@ -309,6 +354,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bi": [
@@ -320,6 +375,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -333,6 +398,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bk": [
@@ -344,6 +419,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
+   "why": "Likely an index shard directory; bk-tree evidence is a different crate"
+  },
+  {
+   "first_why": "Evidence is bk-tree package, not a 'bk' crate itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
    "why": "Likely an index shard directory; bk-tree evidence is a different crate"
   }
  ],
@@ -357,6 +442,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bm": [
@@ -368,6 +463,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -381,6 +486,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bo": [
@@ -392,6 +507,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -405,6 +530,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
    "why": "Likely an index shard directory; Wikipedia article is the oil company"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Likely an index shard directory; Wikipedia article is the oil company"
   }
  ],
  "bq": [
@@ -416,6 +551,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
+   "why": "Likely an index shard directory; Wikipedia article is the SI unit"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
    "why": "Likely an index shard directory; Wikipedia article is the SI unit"
   }
  ],
@@ -429,6 +574,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bs": [
@@ -440,6 +595,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -453,6 +618,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bu": [
@@ -464,6 +639,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -477,6 +662,70 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:50 UTC",
    "why": "Generic word from db-dump docs; crate existence unconfirmed"
+  },
+  {
+   "first_why": "Generic word; db-dump repo mention doesn't confirm a crate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Generic word from db-dump docs; crate existence unconfirmed"
+  }
+ ],
+ "failure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "failure is a real crates.io error-handling crate, now deprecated."
+  }
+ ],
+ "fxhash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "fxhash is a real crates.io hashing crate."
+  }
+ ],
+ "im": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "im is a real crates.io immutable data structures crate."
+  }
+ ],
+ "pico-args": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "pico-args is a real crates.io argument parsing crate."
+  }
+ ],
+ "rmp-serde": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "rmp-serde is a real crates.io MessagePack serde crate."
+  }
+ ],
+ "ureq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "ureq is a real crates.io HTTP client crate."
   }
  ]
 }

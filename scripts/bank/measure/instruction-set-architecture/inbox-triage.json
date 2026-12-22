@@ -58,6 +58,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:58 UTC",
    "why": "First Soviet BESM machine with its own instruction set"
+  },
+  {
+   "first_why": "Soviet machine; may alias BESM or be separate ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "First Soviet BESM machine with its own instruction set"
   }
  ],
  "BESM-2": [
@@ -70,6 +80,17 @@
    "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
    "verdict": "alias",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Production successor sharing the BESM-1 design"
+  },
+  {
+   "first_why": "Soviet machine; may alias BESM or be separate ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "BESM-1",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "alias",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Production successor sharing the BESM-1 design"
   }
  ],
@@ -159,6 +180,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:58 UTC",
    "why": "Generation of the TeakLite DSP ISA"
+  },
+  {
+   "first_why": "CEVA core generation; may be alias of TeakLite.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CEVA-TeakLite",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "alias",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Generation of the TeakLite DSP ISA"
   }
  ],
  "CEVA-X": [
@@ -219,6 +251,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unique machine with its own instruction set"
+  },
+  {
+   "first_why": "Single early computer; ISA scope doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Unique machine with its own instruction set"
   }
  ],
  "Cell Broadband Engine Architecture": [
@@ -257,6 +299,18 @@
    "why": "Tensilica DSP core/extension built on Xtensa"
   }
  ],
+ "Cydra-5": [
+  {
+   "first_why": "Cydra-5 is a VLIW minisupercomputer; its ISA is not separately named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/8",
+   "verdict": "reject",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Single minisupercomputer machine; its ISA has no separate name."
+  }
+ ],
  "DSP16A": [
   {
    "first_why": "Lucent DSP16 family ISA or one core; unclear.",
@@ -277,6 +331,31 @@
    "verdict": "accept",
    "when": "2026-12-18 01:58 UTC",
    "why": "Data General Eclipse is a real minicomputer ISA, Nova successor."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Data General Eclipse is a real minicomputer ISA, successor to Nova."
+  }
+ ],
+ "Elbrus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Elbrus is a named Soviet/Russian ISA family, listed in the comparison source."
+  }
+ ],
+ "Fairchild F8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Fairchild F8 is a real 8-bit microprocessor with its own ISA."
   }
  ],
  "GE-645": [
@@ -327,6 +406,16 @@
    "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Obscure name; cannot verify that it is an ISA"
+  },
+  {
+   "first_why": "Obscure; can't verify it as a distinct ISA.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Obscure name; cannot verify that it is an ISA"
   }
  ],
@@ -379,6 +468,30 @@
    "verdict": "alias",
    "when": "2026-12-18 01:58 UTC",
    "why": "Multics DPS-8 variant of the same 36-bit ISA"
+  }
+ ],
+ "IBM 801": [
+  {
+   "first_why": "IBM 801 was an experimental RISC processor; ISA or single chip is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Named research RISC architecture, implemented and influential; like DLX/MMIX research ISAs."
+  }
+ ],
+ "IBM System/38": [
+  {
+   "first_why": "System/38 had the MI architecture; ISA naming is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/8",
+   "verdict": "reject",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Computer system; programmer-visible MI is a virtual ISA, IMPI hidden."
   }
  ],
  "Independence architecture processors": [
@@ -454,6 +567,18 @@
    "why": "Motorola chip family part number"
   }
  ],
+ "Multiflow TRACE": [
+  {
+   "first_why": "Multiflow TRACE is a VLIW machine line; the ISA name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Named VLIW architecture shared across several TRACE machine models."
+  }
+ ],
  "NS32008": [
   {
    "first_why": "NS32000 family chip; may alias NS32000.",
@@ -479,6 +604,16 @@
    "why": "Z80-compatible chip implementation, not its own ISA"
   }
  ],
+ "Nios": [
+  {
+   "of": "Nios II",
+   "outcome": "aliased to Nios II",
+   "run": "precision check 8/8",
+   "verdict": "alias",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Nios is the original soft core; the comparison source lists Nios II."
+  }
+ ],
  "Oak DSP Core": [
   {
    "first_why": "DSP Group core; ISA versus core unclear.",
@@ -488,6 +623,16 @@
    "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
    "verdict": "accept",
    "when": "2026-12-18 01:58 UTC",
+   "why": "DSP Group Oak core defines its own DSP ISA"
+  },
+  {
+   "first_why": "DSP Group core; ISA versus core unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "DSP Group Oak core defines its own DSP ISA"
   }
  ],
@@ -528,6 +673,15 @@
    "verdict": "alias",
    "when": "2026-12-18 01:58 UTC",
    "why": "IBM's AS/400 variant of the PowerPC ISA"
+  }
+ ],
+ "SC/MP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "SC/MP is a real National Semiconductor microprocessor with its own ISA."
   }
  ],
  "SC140e": [
@@ -576,6 +730,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:58 UTC",
    "why": "StarCore core implementation, not a separate ISA"
+  }
+ ],
+ "STM8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "STM8 is a real 8-bit microcontroller ISA from STMicroelectronics."
   }
  ],
  "SX-3": [
@@ -633,6 +796,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:58 UTC",
    "why": "Own programmable ISA (also run by TMS34020), named like 6502 or Z80"
+  },
+  {
+   "first_why": "TI graphics processor with its own ISA, but named for one chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Own programmable ISA (also run by TMS34020), named like 6502 or Z80"
   }
  ],
  "VISC architecture": [
@@ -642,6 +815,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:58 UTC",
    "why": "Soft Machines' VISC virtual ISA, listed in the ISA comparison."
+  }
+ ],
+ "Y86": [
+  {
+   "first_why": "Y86 is a teaching ISA from CS:APP, but it is not hardware.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Named teaching ISA from CS:APP, like LC-3 and DLX."
   }
  ],
  "dsPIC30F": [
@@ -655,6 +840,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:58 UTC",
    "why": "Chip family implementing the dsPIC ISA"
+  },
+  {
+   "first_why": "Chip family; may be alias of dsPIC.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "dsPIC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "alias",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Chip family implementing the dsPIC ISA"
   }
  ],
  "dsPIC33": [
@@ -667,6 +863,17 @@
    "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
    "verdict": "alias",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Chip family implementing the dsPIC ISA"
+  },
+  {
+   "first_why": "Chip family; may be alias of dsPIC.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "dsPIC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "alias",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Chip family implementing the dsPIC ISA"
   }
  ]

@@ -7,6 +7,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ACAT": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Accessaphone": [
   {
    "source": "https://en.wikipedia.org/wiki/Accessaphone",
@@ -21,6 +29,22 @@
    "text": "Speech device",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Alva Braille Terminal": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Android Magnification": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Argus II retinal prosthesis": [
@@ -113,6 +137,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Blue2": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Braillex": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Brailliant": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "COBRA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Camera Switches": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Caster": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ChromeVox": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -135,6 +207,14 @@
    "text": "ClaroRead from Claro Software",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Click-N-Type": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ClickHear": [
@@ -183,6 +263,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Color Inversion": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ColorADD": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -222,6 +310,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Dragonfly": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Duxbury Braille Translator": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Easy Chirp": [
   {
    "source": "https://en.wikipedia.org/wiki/Easy_Chirp",
@@ -236,6 +340,14 @@
    "text": "Enable Reader Professional Speech System",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Enable Viacam": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Enhanced PC Talking Program": [
@@ -254,12 +366,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Eye Tracking": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "EyeHarp": [
   {
    "source": "https://en.wikipedia.org/wiki/EyeHarp",
    "text": "Electronic musical instrument",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "EyeTech TM5": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Focus Blue": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "HAL": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Handy Tech": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Head Pointer": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Hearing aid": [
@@ -275,6 +435,14 @@
    "under": "Wikipedia Category:Assistive technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hook+": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "IBM Home Page Reader": [
@@ -293,6 +461,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Immersive Reader": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Induction loop": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -308,6 +484,14 @@
    "when": "2026-12-06"
   }
  ],
+ "IntelliKeys": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "JORDY": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -316,12 +500,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Jouse": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "KMag": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ke:nx": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "LOMAK": [
   {
    "source": "https://en.wikipedia.org/wiki/LOMAK",
    "text": "Assistive technology device",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Large Text": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Leitor de Telas": [
@@ -338,6 +554,22 @@
    "text": "Linux Screen Reader",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Live Speech": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Live Transcribe": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LookOut": [
@@ -364,12 +596,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Mobile Speak": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Monarch": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Narrator": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "Microsoft Narrator",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Nuance Talks": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PC-Talker": [
@@ -411,12 +667,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Personal Voice": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Pocket Hal": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "Pocket Hal",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Predictable": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Project Gameface": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Proloquo2Go": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Quadstick": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ReWalk": [
@@ -522,6 +818,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Smart Invert": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "SmartNav": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sound Actions": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sound Amplifier": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sound Recognition": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Speak Screen": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Speakable Items": [
   {
    "source": "https://en.wikipedia.org/wiki/Speakable_items",
@@ -544,6 +888,14 @@
    "text": "Spoken",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Switch Access": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "TDD": [
@@ -598,6 +950,14 @@
    "text": "Talks & Zooms [ 16 ]",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Talon Voice": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Tazti": [
@@ -668,6 +1028,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Tobii PCEye": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "TouchChat": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Tracker Pro": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Ultra Hal TTS Reader from Zabaware": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -682,6 +1066,14 @@
    "text": "UserWay",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VarioPro": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Video relay service": [
@@ -730,6 +1122,14 @@
    "when": "2026-12-07"
   }
  ],
+ "VoiceOver": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Computer_accessibility",
+   "text": "Mac OS X Accessibility;",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "VoiceView": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -744,6 +1144,14 @@
    "text": "Braille script application",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "WiViK": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "WinVision": [
@@ -790,6 +1198,14 @@
    "text": "Video game controller designed by Microsoft for people with disabilities",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ZDSR": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "accessiBe": [
@@ -850,14 +1266,6 @@
    "text": "espeakup",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "macOS Accessibility": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_accessibility",
-   "text": "Mac OS X Accessibility;",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "on-screen keyboard": [

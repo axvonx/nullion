@@ -898,6 +898,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Chiller": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "City": [
   {
    "source": "batch-19.txt line 422",
@@ -1201,6 +1209,14 @@
    "text": "Druk Wide Bold Italic 15.0d4e1",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Edwardian Script": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Estrangelo Edessa": [
@@ -1766,14 +1782,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
    "text": "ITF Devanagari",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Inai Mathi": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
-   "text": "InaiMathi",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -4147,6 +4155,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Textura": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "The Hand Serif": [
   {
    "source": "https://support.apple.com/122869",
@@ -4209,6 +4225,20 @@
    "text": "Titus Cyberbit Basic",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Topaz": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Trattatello": [

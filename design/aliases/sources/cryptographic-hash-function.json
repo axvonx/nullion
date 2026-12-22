@@ -1085,6 +1085,13 @@
    "redirect": true,
    "to": "SANDstorm hash"
   },
+  "SHA-512/t": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-2"
+  },
   "SHA512/t": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1100,6 +1107,13 @@
    "to": "SHA-1"
   },
   "SM3 hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Secure Hash Algorithm 0": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

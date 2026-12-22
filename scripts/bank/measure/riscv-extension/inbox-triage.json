@@ -1,0 +1,314 @@
+{
+ "J": [
+  {
+   "first_why": "J (dynamic languages) is a placeholder in the manual, never ratified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "J named in ISA manual's extension list (dynamically translated languages)"
+  }
+ ],
+ "L": [
+  {
+   "first_why": "L (decimal floating point) is a draft placeholder, not ratified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "L had a decimal floating-point chapter in the ISA manual"
+  }
+ ],
+ "N": [
+  {
+   "first_why": "N (user-level interrupts) is a draft letter, since removed from the spec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "N user-level interrupts extension had a draft chapter in the manual"
+  }
+ ],
+ "Sdext": [
+  {
+   "first_why": "Sdext is from the debug spec, not the privileged ISA manual.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Sdext is defined in the ratified RISC-V Debug Specification"
+  }
+ ],
+ "Sha": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Sha is the hypervisor augmented extension, ratified in the privileged spec."
+  }
+ ],
+ "Shcounterenw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Shcounterenw is a real ratified hypervisor extension."
+  }
+ ],
+ "Smaia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Smaia is the ratified advanced interrupt architecture extension."
+  }
+ ],
+ "Smcntrpmf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Smcntrpmf is a ratified counter privilege-mode filtering extension."
+  }
+ ],
+ "Smcsrind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Smcsrind is a ratified indirect CSR access extension."
+  }
+ ],
+ "Smctr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Smctr is the ratified control transfer records extension."
+  }
+ ],
+ "Smdbltrp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Smdbltrp is the ratified double trap extension."
+  }
+ ],
+ "Smnpm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Smnpm is a ratified pointer masking extension."
+  }
+ ],
+ "Smrnmi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Smrnmi is the ratified resumable NMI extension."
+  }
+ ],
+ "Ssccptr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Ssccptr is a ratified supervisor extension."
+  }
+ ],
+ "Sscsrind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Sscsrind is a ratified indirect CSR access extension."
+  }
+ ],
+ "Ssctr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Ssctr is the ratified supervisor control transfer records extension."
+  }
+ ],
+ "Ssdbltrp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Ssdbltrp is the ratified supervisor double trap extension."
+  }
+ ],
+ "Ssnpm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Ssnpm is a ratified supervisor pointer masking extension."
+  }
+ ],
+ "Sspm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Sspm is a defined pointer masking extension."
+  }
+ ],
+ "Sstateen": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "No Sstateen exists; the real names are Smstateen and Ssstateen."
+  }
+ ],
+ "Sstvala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Sstvala is a ratified supervisor extension."
+  }
+ ],
+ "Sstvecd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Sstvecd is a ratified supervisor extension."
+  }
+ ],
+ "Ssu64xl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Ssu64xl is a ratified supervisor extension."
+  }
+ ],
+ "Sv32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Sv32 is a named paging extension in the privileged spec."
+  }
+ ],
+ "Sv39": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Sv39 is a named paging extension in the privileged spec."
+  }
+ ],
+ "Svade": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Svade is a ratified extension."
+  }
+ ],
+ "Svadu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Svadu is a ratified extension."
+  }
+ ],
+ "Svukte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Svukte is a ratified extension."
+  }
+ ],
+ "Svvptc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Svvptc is a ratified extension."
+  }
+ ],
+ "T": [
+  {
+   "first_why": "T (transactional memory) is a draft placeholder, not ratified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "T transactional memory named in the ISA manual's extension list"
+  }
+ ],
+ "Zalrsc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Zalrsc is a ratified LR/SC-only atomics extension."
+  }
+ ],
+ "Zcmop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Zcmop is a ratified extension and is listed in the scope examples."
+  }
+ ],
+ "Zve64d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:51 UTC",
+   "why": "Zve64d is a ratified vector extension."
+  }
+ ]
+}

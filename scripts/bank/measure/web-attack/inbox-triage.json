@@ -1,4 +1,86 @@
 {
+ "ALPACA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "ALPACA: cross-protocol TLS attack on web servers, named in paper (2021)."
+  }
+ ],
+ "Account takeover": [
+  {
+   "first_why": "Outcome of many attacks, not a specific technique; PayloadsAllTheThings lists it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Outcome of many attacks, not itself a web attack technique."
+  }
+ ],
+ "Business logic attack": [
+  {
+   "first_why": "Broad category (OWASP business logic abuse); not a specific named attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "PortSwigger and OWASP name business logic attacks as a web attack class."
+  }
+ ],
+ "CL.TE request smuggling": [
+  {
+   "of": "HTTP request smuggling",
+   "outcome": "aliased to HTTP request smuggling",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Variant of HTTP request smuggling; not counted separately."
+  }
+ ],
+ "Cache key injection": [
+  {
+   "first_why": "Cache key injection is real (PortSwigger research) but possibly a variant of cache poisoning.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Named variant of cache poisoning from PortSwigger research; named variants are in scope."
+  }
+ ],
+ "Client-side prototype pollution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Named variant of prototype pollution, PortSwigger documents it."
+  }
+ ],
+ "Cookie bombing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Cookie bombing is a known cookie-based DoS/attack technique on web apps."
+  }
+ ],
+ "DROWN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "DROWN: cross-protocol SSLv2 attack decrypting TLS web traffic."
+  }
+ ],
  "Downgrade attack": [
   {
    "first_why": "Downgrade attack covers TLS/HTTPS (web) but is generic across protocols; owner should decide.",
@@ -11,6 +93,36 @@
    "why": "Generic protocol attack (TLS, SSH, Bluetooth); not web-specific, like man-in-the-middle"
   }
  ],
+ "Expression language injection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Expression language injection is a CWE/OWASP-named injection class (CWE-917)."
+  }
+ ],
+ "Fat GET request poisoning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Fat GET request poisoning is a PortSwigger-named cache poisoning variant."
+  }
+ ],
+ "File upload attack": [
+  {
+   "first_why": "Unrestricted file upload is OWASP/CWE-434, but 'file upload attack' is generic phrasing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Unrestricted file upload is OWASP and CWE-434; this is how players name it."
+  }
+ ],
  "Form grabbing": [
   {
    "outcome": "rejected",
@@ -18,6 +130,94 @@
    "verdict": "reject",
    "when": "2026-12-18 02:03 UTC",
    "why": "Form grabbing is a malware technique for stealing form data, not a web attack class."
+  }
+ ],
+ "HEIST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "HEIST: HTTP Encrypted Information can be Stolen through TCP-windows, BREACH-style attack."
+  }
+ ],
+ "HTTP downgrade attack": [
+  {
+   "first_why": "Downgrade/SSL stripping exists; 'HTTP downgrade attack' not a clearly established name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SSL stripping",
+   "outcome": "aliased to SSL stripping",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Common name for downgrading HTTPS to HTTP, which is SSL stripping."
+  }
+ ],
+ "HTTP request splitting": [
+  {
+   "of": "HTTP response splitting",
+   "outcome": "aliased to HTTP response splitting",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Request splitting is a variant of HTTP splitting/smuggling; ambiguous."
+  }
+ ],
+ "JSON CSRF": [
+  {
+   "of": "CSRF",
+   "outcome": "aliased to cross-site request forgery",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "CSRF variant using JSON bodies; not separate answer."
+  }
+ ],
+ "JWT algorithm confusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "JWT algorithm confusion is a named PortSwigger attack on web authentication."
+  }
+ ],
+ "Java deserialization attack": [
+  {
+   "of": "insecure deserialization",
+   "outcome": "aliased to insecure deserialization",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Language-specific variant of insecure deserialization."
+  }
+ ],
+ "Lucky Thirteen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Lucky Thirteen: TLS CBC padding timing attack on TLS web traffic."
+  }
+ ],
+ "Out-of-band SQL injection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Out-of-band SQL injection is a named variant of SQL injection."
+  }
+ ],
+ "Password reset poisoning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Password reset poisoning is a PortSwigger-named host header attack."
   }
  ],
  "Pharming": [
@@ -32,6 +232,116 @@
    "why": "DNS or hosts-file redirection to fake sites; phishing-adjacent, not an attack on web apps"
   }
  ],
+ "Pickle deserialization": [
+  {
+   "of": "insecure deserialization",
+   "outcome": "aliased to insecure deserialization",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Python-specific variant of insecure deserialization."
+  }
+ ],
+ "Raccoon attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Raccoon attack: timing attack on TLS DH key exchange, named in paper."
+  }
+ ],
+ "Race condition attack": [
+  {
+   "first_why": "Race conditions are PortSwigger-covered but generic, not web-specific by name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Generic attack, not web-specific under this name."
+  }
+ ],
+ "Reflected File Download": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Reflected File Download is a named web attack (Oren Hafif, 2014)."
+  }
+ ],
+ "SOAP injection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "SOAP injection is an OWASP-named injection against web services."
+  }
+ ],
+ "Script gadget attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Script gadgets: named XSS/CSP bypass technique from research paper (Lekies 2017)."
+  }
+ ],
+ "Server-side prototype pollution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Server-side prototype pollution is a PortSwigger-documented named variant."
+  }
+ ],
+ "Session replay attack": [
+  {
+   "first_why": "Replay attack is generic; session replay on web is plausible but ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Generic replay attack; the name is unclear and not an established web term."
+  }
+ ],
+ "TIME attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "TIME attack: timing-based compression side channel on TLS, like CRIME/BREACH."
+  }
+ ],
+ "Unkeyed header poisoning": [
+  {
+   "first_why": "Unkeyed input poisoning is a cache poisoning concept; exact name not standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "web cache poisoning",
+   "outcome": "aliased to Web cache poisoning",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Describes cache poisoning through unkeyed headers."
+  }
+ ],
+ "Watering hole attack": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Targets users via compromised sites; a campaign tactic, not a web-specific attack class."
+  }
+ ],
  "Website defacement": [
   {
    "outcome": "accepted",
@@ -39,6 +349,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:03 UTC",
    "why": "Website defacement is a named attack on websites, widely recognised."
+  }
+ ],
+ "XQuery injection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "XQuery injection is an OWASP/CWE-named injection class."
+  }
+ ],
+ "h2c smuggling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "h2c smuggling is a named HTTP attack (Bishop Fox, 2020)."
   }
  ]
 }

@@ -37,20 +37,21 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Proxmox VE | Proxmox (auto)
 - User Mode Linux | UML (auto)
 - Red Hat Virtualization | RHV (auto)
+- HyperKit (auto)
 
 ## Race condition
 - Firecracker | AWS Firecracker | Firecracker VMM (auto)
 - XCP-ng (auto)
 - Cloud Hypervisor (auto)
 - AWS Nitro hypervisor | AWS Nitro | Nitro | Nitro Hypervisor (auto)
-- pKVM (auto)
+- pKVM | Protected KVM (auto)
 - Blue Pill (auto)
 - CHARON (auto)
 - Cooperative Linux | coLinux (auto)
 - HP Integrity Virtual Machines (auto)
 - Oracle VM Server for SPARC | LDoms / Oracle VM Server for SPARC (auto)
 - Microsoft Virtual Server 2005 R2 (auto)
-- Parallels Server for Mac (auto)
+- Parallels Server for Mac | Parallels Server (auto)
 - Virtual PC 7 for Mac (auto)
 - Virtual Server 2005 R2 (auto)
 - VirtualLogix VLX | VLX (auto)
@@ -60,9 +61,11 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Sun xVM (auto)
 - EmbeddedXEN (auto)
 - UTM (auto)
+- BitVisor (auto)
+- Disco (auto)
 
 ## Heisenbug
-- CP-67 (auto)
+- CP-67 | CP-67/CMS (auto)
 - lguest (auto)
 - NOVA microhypervisor (auto)
 - Muen (auto)
@@ -108,13 +111,16 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - VxWorks MILS Platform | Wind River VxWorks MILS Platform (auto)
 - vkernel (auto)
 - SIMMON (auto)
-- SVISTA (auto)
+- SVISTA | SVISTA 2004 (auto)
+- Bromium Microvisor (auto)
+- Palacios (auto)
+- SeKVM (auto)
+- SimpleVisor (auto)
 
 ## Bit Flip
 - Denali
   note: Whitaker, Shaw and Gribble's OSDI 2002 paper is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.
 
 ## Inbox
-- SVISTA 2004 (suggested: heisenbug)
 - Merge (suggested: race)
 - Win4Lin (suggested: race)

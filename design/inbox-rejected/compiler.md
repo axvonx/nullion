@@ -53,3 +53,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - LuaJIT (suggested: leak) — LuaJIT is a JIT runtime; JIT tiers out of scope.
 - Ragel (suggested: leak) — State-machine and lexer generator, which the scope rules out with parser generators.
 - Regulus Grammar Compiler (suggested: heisenbug) — Compiles speech grammars, not programming-language source code.
+
+## 2026-12-22
+
+- Ceylon compiler (suggested: race) — Descriptive phrase; the program is ceylonc / ceylon compile
+- Hermes compiler (suggested: race) — Descriptive phrase; Hermes is a JS engine, its compiler is hermesc

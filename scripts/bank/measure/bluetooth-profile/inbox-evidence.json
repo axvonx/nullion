@@ -47,6 +47,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Common ISDN Access Profile": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Coordinated Set Identification Profile": [
   {
    "source": "https://www.bluetooth.com/specifications/assigned-numbers/acronyms-specification-names",
@@ -245,6 +253,14 @@
    "text": "Reconnection Configuration Profile",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Service Discovery Application Profile": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Tire Pressure Monitoring System Profile": [

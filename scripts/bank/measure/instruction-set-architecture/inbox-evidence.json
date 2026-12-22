@@ -378,6 +378,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Elbrus": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "F2MC-16": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -418,6 +426,14 @@
    "text": "FR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fairchild F8": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Ferranti F100-L": [
@@ -723,6 +739,14 @@
    "text": "IBM 709",
    "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "IBM 801": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "IBM ACS": [
@@ -1094,6 +1118,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Multiflow TRACE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "NCR/32": [
   {
    "source": "https://en.wikipedia.org/wiki/NCR/32",
@@ -1136,6 +1168,14 @@
    "text": "NS32008",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nios II": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Oak DSP Core": [
@@ -1392,12 +1432,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SC/MP": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ST200": [
   {
    "source": "https://en.wikipedia.org/wiki/ST200_family",
    "text": "Family of very long instruction word processor cores",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "STM8": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Signetics 2650": [
@@ -1573,6 +1629,14 @@
    "under": "refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt (registry lines)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Y86": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Z8": [

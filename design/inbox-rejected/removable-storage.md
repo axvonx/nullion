@@ -46,3 +46,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MSD Super Disk (suggested: heisenbug) — Commodore 64 floppy disk drive, not a medium format
 - NCR CRAM (suggested: heisenbug) — Magnetic card deck storage, not a disc; scope limited to discs
 - RK05 (suggested: heisenbug) — RK05 is a disk drive, not the medium; drives are out.
+
+## 2026-12-22
+
+- Astron Card (suggested: heisenbug) — Solid-state MSX ROM software card; memory chip media are out of scope.
+- Music Screeners (suggested: heisenbug) — Sony music video screensaver product; MiniDisc description is a mislabel.
+- XDCAM (suggested: race) — Product family of camcorders and recording systems, not a medium itself.

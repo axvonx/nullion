@@ -72,3 +72,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Independence architecture processors (suggested: heisenbug) — Description of a processor family, not a typeable ISA name
 - Motorola MC1431x0 (suggested: heisenbug) — Motorola chip family part number
 - SC3900FP (suggested: heisenbug) — StarCore core implementation, not a separate ISA
+
+## 2026-12-22
+
+- Cydra-5 (suggested: race) — Single minisupercomputer machine; its ISA has no separate name.
+- IBM System/38 (suggested: race) — Computer system; programmer-visible MI is a virtual ISA, IMPI hidden.

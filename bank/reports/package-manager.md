@@ -225,3 +225,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/package-manager.md: 8.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:45 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Stable, AppMan, Buckaroo, CPPAN, Conary, EasyBuild, Enstaller, Go modules, Paludis, Rudix, Tigerbrew, Zero Install, dports, opkg, pixi, pkgcore, portmaster, portupgrade, prt-get, sbopkg, tdnf.
+- Folded into an existing answer as an alias (1): micromamba -> mamba.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/package-manager.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

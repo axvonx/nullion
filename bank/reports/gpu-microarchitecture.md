@@ -213,3 +213,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/gpu-microarchitecture.md: 3.
 - Left for you in the Inbox: 8 (7 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 04:43 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (22): Intel740, Gen9.5, GCN 4, IMG A-Series, IMG B-Series, IMG C-Series, IMG DXD, IMG DXS, IMG DXT, IMG DXTP, IMG EXT, Xe3, Xe3P, Xe4, PowerVR Furian, PowerVR Series 2, Utgard, Xe-HP, Xe-LPG, Xe-LPG+, Xe2-HPG, Xe2-LPG.
+- Folded into an existing answer as an alias (4): ATI Rage Pro -> ATI Rage, Gen 12.1 -> Xe-LP, Gen 12.7 -> Xe-HPG, Gen12.2 -> Xe-LP.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/gpu-microarchitecture.md: 0.
+- Left for you in the Inbox: 8 (7 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:09 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): MIAOW, Nyuzi, Pixel-Planes.
+- Folded into an existing answer as an alias (2): Gen 12.5 -> Xe-HPG, GCN 2 -> Graphics Core Next.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/gpu-microarchitecture.md: 2.
+- Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

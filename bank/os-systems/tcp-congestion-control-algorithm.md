@@ -19,6 +19,9 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - HyStart++ | RFC9406 (auto)
 - C2TCP | C2TCP [ 12 ] [ 13 ] (auto)
 - Slow Start | RFC2001 (auto)
+- DECbit (auto)
+- A-Reno (auto)
+- D2TCP | Deadline-aware Datacenter TCP (auto)
 
 ## Heisenbug
 - TCP-NV | New Vegas (auto)
@@ -45,11 +48,11 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - PCC | Performance-oriented Congestion Control | PCC Vivace (auto)
 - Swift | Swift congestion control (auto)
 - Zeta-TCP (auto)
-- FAST TCP | FAST (auto)
+- FAST TCP | FAST | TCP-Fusion (auto)
 - TCP-Real (auto)
 - Elastic-TCP (auto)
 - Agile-TCP (auto)
-- TCP Vegas | cc_vegas | Vegas | Vegas TCP (auto)
+- TCP Vegas | cc_vegas | Vegas | Vegas TCP | Vegas+ [ 37 ] (auto)
   note: The delay-based classic everyone names right after Reno, CUBIC, and BBR.
 - binomial congestion control | Binomial Mechanisms (auto)
 - GAIMD | Generalized Additive Increase Multiplicative Decrease (auto)
@@ -67,6 +70,16 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - Proportional Rate Reduction (PRR) | RFC6937 (auto)
 - Congestion Window Validation (RFC 7661) | https:// www .rfc- editor .org /info /rfc7661 | CWV (auto)
 - TCP Alternative Backoff (ABE) | https:// www .rfc- editor .org /info /rfc8511 (auto)
+- A2DTCP (auto)
+- BALIA (auto)
+- L2DCT (auto)
+- OLIA (auto)
+- TCP Africa (auto)
+- TCP LoLa (auto)
+- TCP Santa Cruz (auto)
+- TCP-Libra (auto)
+- TCP Peach (auto)
+- wVegas (auto)
 
 ## Bit Flip
 - LEDBAT | Low Extra Delay Background Transport
@@ -75,8 +88,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 ## Inbox
 - Appropriate Byte Counting | RFC 3465 (suggested: heisenbug)
 - RFC 3782 (NewReno) | RFC3782 (suggested: npe)
-- Vegas+ [ 37 ] (suggested: heisenbug)
 - Vegas-A [ 39 ] (suggested: heisenbug)
 - Vegas-V [ 40 ] (suggested: heisenbug)
 - tcp_roccet.c (suggested: heisenbug)
-- DECbit (suggested: race)
+- MPTCP LIA (suggested: race)

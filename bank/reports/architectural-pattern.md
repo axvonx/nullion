@@ -194,3 +194,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/architectural-pattern.md: 6.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:11 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): MapReduce (A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.); Dataflow architecture (The Wikipedia article is about a computer hardware architecture (dataflow machines), a namesake. The software style is pipe and filter or dataflow programming, which would be an alias of that entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Client-queue-client, Component-based architecture, Hub-and-spoke architecture, Medallion architecture, Mediator topology, Reactive architecture, Repository architecture, Shared-everything architecture, Zeta architecture.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/architectural-pattern.md: 5.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

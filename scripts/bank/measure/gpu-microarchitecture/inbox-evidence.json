@@ -13,20 +13,18 @@
    "text": "3D Rage",
    "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+   "text": "Rage Pro",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "ATI Rage 128": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "Rage 128",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ATI Rage Pro": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
-   "text": "Rage Pro",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -73,12 +71,29 @@
    "when": "2026-12-06"
   }
  ],
+ "Fahrenheit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Flipper": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "Flipper",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GCN 4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Graphics_Core_Next",
+   "text": "successor = Graphics Core Next 4",
+   "under": "Graphics Core Next; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "GMA": [
@@ -137,12 +152,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Gen9.5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Graphics_Technology",
+   "text": "Gen9.5 architecture === ==== Kaby Lake ====",
+   "under": "Intel Graphics Technology; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Graphics Core Next": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "GCN 1",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Graphics_Core_Next",
+   "text": "successor = Graphics Core Next 2",
+   "under": "Graphics Core Next; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Hollywood": [
@@ -151,6 +182,78 @@
    "text": "Hollywood",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IMG A-Series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "The A-Series GPUs offer up to 250% better performance density than the previous Series 9.",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IMG B-Series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "The B-Series GPUs offer up to 25% lower die space and 30% lower power",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IMG C-Series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "announced on the 4th of November 2021 the new C-series GPU architecture",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IMG DXD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "announced on the 7th November, 2023 the new DXD GPU architecture",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IMG DXS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "announced on the 11th September, 2024 the new DXS GPU architecture",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IMG DXT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "announced on the 11th of January 2023 the new DXT GPU architecture",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IMG DXTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "announced on the 25 February, 2025 the new DXTP GPU architecture",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IMG EXT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "announced on the 8th May 2025 the new EXT GPU architecture",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Imageon": [
@@ -277,14 +380,6 @@
    "when": "2026-12-07"
   }
  ],
- "Intel i740": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units",
-   "text": "i740",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Intel740": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units",
@@ -306,6 +401,14 @@
    "text": "Intel Larrabee GPU",
    "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MIAOW": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Mali": [
@@ -353,12 +456,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Nyuzi": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "PICA200": [
   {
    "source": "https://en.wikipedia.org/wiki/PICA200",
    "text": "GPU for mobile devices, used by Nintendo on their 3DS consoles",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Pixel-Planes": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Polaris (Arctic Islands)": [
@@ -387,6 +506,24 @@
    "text": "PowerVR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PowerVR Furian": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "Furian is the first new PowerVR architecture since Rogue was introduced five years earlier",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerVR Series 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerVR",
+   "text": "The second generation PowerVR2 (\"PowerVR Series2\", chip codename \"CLX2\")",
+   "under": "PowerVR; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "R400": [
@@ -551,6 +688,15 @@
    "when": "2026-12-06"
   }
  ],
+ "Utgard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mali_(processor)",
+   "text": "Falanx announced their Utgard GPU Architecture, the Mali-200 GPU",
+   "under": "Mali (processor); it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "VideoCore": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
@@ -577,6 +723,117 @@
    "text": "Xe",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Xe-HP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "datacenter/high performance (Xe-HP) and high performance computing (Xe-HPC)",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe-HPG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "the Xe-HPG architecture (Gen 12.7), the same as the Alchemist consumer graphics cards",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "based on the Xe-HP architecture (Gen 12.5)",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe-LP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "The GPUs use the Xe-LP (Gen 12.1) architecture.",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Graphics_Technology",
+   "text": "Xe-LP architecture (Gen12.2)",
+   "under": "Intel Graphics Technology; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe-LPG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Graphics_Technology",
+   "text": "Meteor Lake introduced Xe-LPG integrated graphics in Core Ultra Series 1 processors.",
+   "under": "Intel Graphics Technology; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "The Xe-LPG architecture is a low power variant of Xe-HPG",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe-LPG+": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Graphics_Technology",
+   "text": "Core Ultra 200H processors use Xe-LPG+ graphics, sold as the Intel Arc 130T",
+   "under": "Intel Graphics Technology; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe2-HPG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "and \"Xe2-HPG\" (High Performance Graphics) for discrete GPUs",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe2-LPG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "segmented into \"Xe2-LPG\" (Low Power Graphics) for integrated GPUs",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "Intel Xe 3 is the architecture for the iGPU in Panther Lake products",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe3P": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "Intel Xe 3P, codenamed Celestial , is the upcoming successor to the Intel Xe 2",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Xe4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Xe",
+   "text": "Intel Xe 4, codenamed Druid , is the upcoming successor to the Intel Xe 3 microarchitecture",
+   "under": "Intel Xe; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ]
 }

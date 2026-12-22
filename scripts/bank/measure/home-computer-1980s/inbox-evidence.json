@@ -155,7 +155,7 @@
    "when": "2026-12-21"
   }
  ],
- "Atari 800XE": [
+ "Atari 800": [
   {
    "source": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
    "text": "released the 65XE (called the 800XE in some European markets) and 130XE in 1985",
@@ -641,6 +641,14 @@
    "text": "Ferguson Big Board [ 52 ]",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Franklin Ace 1000": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "GEM 1000": [
@@ -1209,6 +1217,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Mikrosha": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Mindset": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -1310,9 +1326,7 @@
    "under": "PC-8800 series; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "NEC PC-8801mkII": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/PC-8800_series",
    "text": "the PC-8801mkII , came with a JIS level 1 kanji",
@@ -1380,6 +1394,14 @@
    "text": "Oric Atmos",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Oric Telestrat": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Orion-128": [

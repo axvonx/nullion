@@ -14,6 +14,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - winding number test | winding number algorithm (auto)
 - separating axis theorem | separating axis test (auto)
 - Ray casting | Ray cast (auto)
+- Chaikin's algorithm (auto)
 
 ## Memory leak
 - Ramer–Douglas–Peucker algorithm | Douglas–Peucker | Douglas-Peucker algorithm | Ramer-Douglas-Peucker algorithm | Ramer-Douglas-Peucker | RDP | iterative end-point fit algorithm (auto)
@@ -24,12 +25,14 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Iterative closest point | ICP (auto)
 - Loop subdivision | Loop subdivision surface (auto)
 - Progressive meshes (auto)
+- Quadric error metrics (auto)
+- Seidel's triangulation algorithm (auto)
 
 ## Race condition
 - Möller–Trumbore intersection algorithm | Moller-Trumbore intersection algorithm | Möller–Trumbore algorithm | Möller–Trumbore ray-triangle intersection algorithm (auto)
 - Gilbert–Johnson–Keerthi distance algorithm | GJK | Gilbert-Johnson-Keerthi algorithm | Gilbert-Johnson-Keerthi | GJK algorithm | GJK distance algorithm (auto)
 - marching squares (auto)
-- Sweep and prune (auto)
+- Sweep and prune | Sort and sweep (auto)
 - Monotone polygon triangulation | Monotone polygon (auto)
 - Snap Rounding | 2D Snap Rounding (auto)
 - Bitonic tour | Bitonic TSP (auto)
@@ -39,8 +42,18 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Delaunay refinement (auto)
 - Greedy triangulation (auto)
 - Seidel's algorithm | Seidel (auto)
-- Grassfire transform (auto)
+- Grassfire transform | prairie fire transform (auto)
 - Jump flooding algorithm | JFA | Jump-flood algorithm (auto)
+- Warnock algorithm (auto)
+- Chazelle–Edelsbrunner algorithm (auto)
+- Clarkson–Shor algorithm (auto)
+- Lang simplification (auto)
+- Lee–Preparata chain method (auto)
+- Maillot clipping (auto)
+- O'Rourke's minimum bounding box (auto)
+- Opheim simplification (auto)
+- Ritter's bounding sphere (auto)
+- Sarnak–Tarjan persistent point location (auto)
 
 ## Heisenbug
 - Melkman's algorithm | Melkman's simple polygon hull (auto)
@@ -126,14 +139,18 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Kinetic space partition (auto)
 - Kinetic Surface Reconstruction | cgal:ol-kinetic-reconstruction-26b (auto)
 - Discrete skeleton evolution (auto)
+- Kinetic Shape Partition | cgal:ol-kinetic-partition-26b (auto)
 
 ## Bit Flip
 - Chazelle's triangulation
   note: Bernard Chazelle's 1991 algorithm triangulates a simple polygon in linear time, settling a major open problem, yet it is so intricate that it is widely described as never having been practically implemented.
 
 ## Inbox
-- Warnock algorithm (suggested: race)
 - MAE1 (suggested: heisenbug)
 - RANSAC (suggested: race)
-- Kinetic Shape Partition | cgal:ol-kinetic-partition-26b (suggested: heisenbug)
 - Local convex hull (suggested: heisenbug)
+- Clarkson–Shor segment intersection (suggested: heisenbug)
+- Megiddo's algorithm (suggested: race)
+- Mulmuley's segment intersection (suggested: race)
+- Sloan's algorithm (suggested: race)
+- Zhao–Saalfeld (suggested: race)

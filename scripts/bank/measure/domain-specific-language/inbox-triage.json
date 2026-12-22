@@ -19,6 +19,13 @@
    "verdict": "alias",
    "when": "2026-12-18 02:13 UTC",
    "why": "Version of ActionScript; versions count as parent"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "ActionScript is a general-purpose scripting language; version variant anyway."
   }
  ],
  "Agora": [
@@ -48,6 +55,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 02:13 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:23 UTC",
    "why": ""
   }
  ],
@@ -82,6 +96,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Unknown name; no source identifies it or its domain"
+  },
+  {
+   "first_why": "BracketLang is obscure; documentation and domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Unknown name; no source identifies it or its domain"
   }
  ],
  "CA-IDEAL": [
@@ -102,6 +126,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 02:13 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:23 UTC",
    "why": ""
   }
  ],
@@ -148,6 +179,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:23 UTC",
+   "why": ""
   }
  ],
  "Data Access Language": [
@@ -184,6 +222,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Ambiguous: general embeddable EEL or Cockos audio EEL2"
+  },
+  {
+   "first_why": "EEL is ambiguous; could be Extensible Embeddable Language or audio effect language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Ambiguous: general embeddable EEL or Cockos audio EEL2"
   }
  ],
  "Energy Systems Language": [
@@ -201,6 +249,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 02:13 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:23 UTC",
    "why": ""
   }
  ],
@@ -228,6 +283,25 @@
    "why": "IDL-compatible numerical array language; general-purpose like MATLAB"
   }
  ],
+ "Gradle": [
+  {
+   "of": "Gradle's Groovy DSL",
+   "outcome": "left: alias of \"Gradle's Groovy DSL\", which is no tiered answer",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Gradle build notation; scope lists Gradle's Groovy DSL under build."
+  }
+ ],
+ "Gradle Groovy DSL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Named in scope as Gradle's Groovy DSL, a build DSL."
+  }
+ ],
  "Grasshopper": [
   {
    "outcome": "accepted",
@@ -235,6 +309,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Grasshopper is a visual language for parametric design in Rhino"
+  }
+ ],
+ "HiveQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Hive QL named in scope; SQL-like query language for Hive."
+  }
+ ],
+ "Justfile": [
+  {
+   "outcome": "left: the precision guard flagged it (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Just's command-runner file notation, Make-like build/task language with documentation."
+  }
+ ],
+ "KCL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "KCL is a constraint-based configuration language, like Dhall, CUE."
   }
  ],
  "Kodu": [
@@ -280,6 +381,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "M# identity unclear; evidence points elsewhere"
+  },
+  {
+   "first_why": "M# is a Microsoft-related DSL for modeling; uncertain identification",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "M# identity unclear; evidence points elsewhere"
   }
  ],
  "MUMPS": [
@@ -292,6 +403,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:13 UTC",
    "why": "General-purpose language with built-in database; used for arbitrary programs"
+  }
+ ],
+ "Nickel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Nickel is a configuration language like Dhall, Jsonnet, with documentation."
   }
  ],
  "Object Description Language": [
@@ -362,6 +482,16 @@
    "verdict": "alias",
    "when": "2026-12-18 02:13 UTC",
    "why": "Progress 4GL is the former name of OpenEdge ABL"
+  },
+  {
+   "first_why": "Progress 4GL is a business database-oriented language; borderline domain-specific, owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "OpenEdge ABL is a full object-oriented business application language, effectively general-purpose."
   }
  ],
  "RDF": [
@@ -416,6 +546,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Looks like a vendor name; specific language unclear"
+  },
+  {
+   "first_why": "Sterling/Informatics is obscure; domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Looks like a vendor name; specific language unclear"
   }
  ],
  "Substation Configuration Language": [
@@ -437,6 +577,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Systems engineering modeling language, domain-specific UML profile"
+  }
+ ],
+ "Textile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Textile is a lightweight markup language, like Markdown."
   }
  ],
  "UML-RSDS": [
@@ -473,6 +622,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Unknown component-integration language; cannot confirm it is a language"
+  },
+  {
+   "first_why": "Unclear whether this is a computing DSL or a constructed human language; the article is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Unknown component-integration language; cannot confirm it is a language"
+  }
+ ],
+ "VDM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Vienna Development Method specification language, a formal specification notation like Z."
   }
  ],
  "VDML": [
@@ -494,6 +662,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:13 UTC",
    "why": "Bioinformatics software tool, not a language"
+  }
+ ],
+ "qmake": [
+  {
+   "first_why": "qmake is a Qt build tool; its project file notation is borderline as a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "qmake project-file language is documented by Qt; build DSL like CMake language."
   }
  ],
  "webMethods Flow": [

@@ -3,7 +3,7 @@ id: ide · domain: languages-tools · status: approved
 > Any named integrated development environment that bundles editing, building, and debugging for programming, current or historical.
 
 ## Off-by-one
-- Eclipse | Eclipse IDE | Eclipse SDK | Eclipse platform (auto)
+- Eclipse | Eclipse IDE | Eclipse SDK | Eclipse platform | Eclipse JDT (auto)
 - Visual Studio | Microsoft Visual Studio | MS Visual Studio | Microsoft Development Environment | MSDEV (auto)
 - IntelliJ IDEA | IntelliJ | IDEA | JetBrains IntelliJ IDEA | IntelliJ IDEA Community Edition | IntelliJ IDEA Ultimate Edition (auto)
 - PyCharm | PyCharm IDE | JetBrains PyCharm (auto)
@@ -94,6 +94,7 @@ id: ide · domain: languages-tools · status: approved
 - Project Builder | Apple Project Builder (auto)
 - Adobe Dreamweaver | Dreamweaver (auto)
 - CodePen (auto)
+- SEGGER Embedded Studio | Embedded Studio | SES (auto)
 
 ## Race condition
 - Pyzo (auto)
@@ -164,7 +165,7 @@ id: ide · domain: languages-tools · status: approved
 - Visual Studio Express for Windows Phone (auto)
 - Visual Web Developer Express | Visual Web Developer | VWD (auto)
 - JDoodle (auto)
-- Oracle Forms (auto)
+- Oracle Forms | Oracle Forms Developer (auto)
 - ASP.NET Web Matrix (auto)
 - Codea (auto)
 - Dashcode (auto)
@@ -178,10 +179,12 @@ id: ide · domain: languages-tools · status: approved
 - TeXstudio (auto)
 - Turbo C Sharp (auto)
 - XMLSpy (auto)
-- Google Cloud Shell (auto)
+- Google Cloud Shell | Cloud Shell (auto)
 - AppleScript Editor | Script Editor (auto)
 - PythonAnywhere (auto)
 - Xilinx ISE | ISE | Integrated Synthesis Environment | AMD ISE (auto)
+- Positron (auto)
+- StackBlitz (auto)
 
 ## Heisenbug
 - Xwpe (auto)
@@ -221,7 +224,7 @@ id: ide · domain: languages-tools · status: approved
 - Open Roberta | Roberta (auto)
 - Open Watcom (auto)
 - OptimalJ (auto)
-- Oracle Developer Studio (auto)
+- Oracle Developer Studio | Sun Studio (auto)
 - PBASIC Stamp Editor (auto)
 - PHPEclipse (auto)
 - PIDA (auto)
@@ -261,7 +264,7 @@ id: ide · domain: languages-tools · status: approved
 - AgentCubes (auto)
 - AgentSheets | Visual AgenTalk (auto)
 - BlackBox Component Builder | BlackBox (auto)
-- Catrobat (auto)
+- Catrobat | Pocket Code (auto)
 - FastTrack Automation Studio (auto)
 - IBM Rational Business Developer (auto)
 - StarLogo (auto)
@@ -295,13 +298,11 @@ id: ide · domain: languages-tools · status: approved
 - Revolution (auto)
 - RoboMind (auto)
 - Smile (auto)
-- Stagecast Creator (auto)
+- Stagecast Creator | Stagecast (auto)
 - Visual Objects (auto)
 - Zembly (auto)
+- Think Pascal | Symantec Think Pascal (auto)
 
 ## Bit Flip
 - Interlisp-D
   note: Interlisp, the Xerox PARC environment that Interlisp-D carried onto the D-machine workstations, introduced Warren Teitelman's DWIM ('Do What I Mean'), which automatically corrected the programmer's spelling and other errors as they typed.
-
-## Inbox
-- Eclipse JDT (suggested: leak)

@@ -62,13 +62,17 @@ id: web-server · domain: languages-tools · status: approved
 - NetDynamics Application Server | NetDynamics (auto)
 - Netscape Application Server | Kiva Enterprise Server (auto)
 - OpenBSD httpd (auto)
-- Orion Application Server (auto)
+- Orion Application Server | Orion (auto)
 - SAP NetWeaver Application Server | SAP NetWeaver AS | SAP Web Application Server | SAP Web AS (auto)
 - IBM WebSphere Application Server Community Edition | WASCE | WebSphere Application Server Community Edition | Gluecode (auto)
 - Twisted Web (auto)
 - SAP NetWeaver | NetWeaver (auto)
 - Virtuoso Universal Server | Virtuoso (auto)
 - RoadRunner (auto)
+- Apache TomEE | TomEE (auto)
+- Grizzly (auto)
+- Open Liberty (auto)
+- Payara Server (auto)
 
 ## Heisenbug
 - micro_httpd (auto)
@@ -142,6 +146,12 @@ id: web-server · domain: languages-tools · status: approved
 - Webduino (auto)
 - Perlbal (auto)
 - Mobile Web Server | Apache for S60 | Apache HTTP Server for S60 (auto)
+- Hunchentoot (auto)
+- Merecat (auto)
+- Netscape FastTrack Server | FastTrack (auto)
+- OmniHTTPd (auto)
+- TinyWeb (auto)
+- publicfile (auto)
 
 ## Bit Flip
 - khttpd

@@ -31,3 +31,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Orlando Hill (suggested: heisenbug) — Orlando Hill is a person's or place name, not a parser generator.
 - Tunnel Parsing (suggested: heisenbug) — Parsing technique; the tool is Tunnel Grammar Studio
 - Regulus Grammar Compiler (suggested: heisenbug) — Compiles grammars into speech-recognition language models, not parsers
+
+## 2026-12-22
+
+- TXL (suggested: race) — TXL is a source-transformation language that interprets grammars, not a parser generator

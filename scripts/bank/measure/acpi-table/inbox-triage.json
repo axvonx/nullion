@@ -8,6 +8,24 @@
    "why": "AmHealthy is not a table; likely a field or flag name in the spec."
   }
  ],
+ "CRAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "CRAT is the Component Resource Association Table, an ACPI table in the AMD HSA/Linux kernel docs."
+  }
+ ],
+ "NHLT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "NHLT is Non-HD Audio Link Table, an Intel ACPI table with 4-char signature."
+  }
+ ],
  "S3PT": [
   {
    "first_why": "S3PT is the Boot Performance S3 Pointer table, defined in the ACPI spec section 5.2.24 as a table with pointer; check name.",
@@ -29,6 +47,16 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): SWFT (The evidence is only a quoted word 'SWFT' on the ACPI 6.5 page, with no table definition behind it. I know of no ACPI table with this signature, and I'm unsure it exists. It is likely a stray string, so I'm rejecting it.)",
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
+   "why": "SoundWire File Table; signature reserved in ACPI 6.5 description header table"
+  },
+  {
+   "first_why": "SWFT is not a known ACPI table signature; may be a fragment or quoted term.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "SoundWire File Table; signature reserved in ACPI 6.5 description header table"
   }
  ],

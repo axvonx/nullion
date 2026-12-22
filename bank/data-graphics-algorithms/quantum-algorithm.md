@@ -21,6 +21,8 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Solovay–Kitaev algorithm | Solovay–Kitaev (auto)
 - Quantum Convolutional Neural Network | quantum convolutional | QCNN (auto)
 - Adiabatic quantum optimization | AQO (auto)
+- Quantum Adiabatic Algorithm | QA Q. Adiabatic (auto)
+- Approximate quantum Fourier transform | Approximate QFT (auto)
 
 ## Race condition
 - Adiabatic quantum computation | AQC (auto)
@@ -40,6 +42,13 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Algorithmic cooling (auto)
 - Abelian hidden subgroup problem | Abelian HSP (auto)
 - Adiabatic Algorithms (auto)
+- Abelian Hidden Subgroup (auto)
+- Gaussian Boson Sampling | GBS Gaussian Boson Sampling (auto)
+- Forrelation algorithm (auto)
+- Glued trees algorithm (auto)
+- Kerenidis–Prakash recommendation algorithm (auto)
+- Quantum natural gradient (auto)
+- Taylor series Hamiltonian simulation (auto)
 
 ## Heisenbug
 - Ambainis element distinctness algorithm (auto)
@@ -71,7 +80,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - fixed-point amplitude amplification | Fixed-point quantum search (auto)
 - variational quantum thermalizer | VQT (auto)
 - Childs–Kothari–Somma algorithm | CKS algorithm (auto)
-- quantum phase estimation | Quantum phase estimation algorithm | QPE | phase estimation (auto)
+- quantum phase estimation | Quantum phase estimation algorithm | QPE | phase estimation | Quantum eigenvalue estimation (auto)
 - Simon's algorithm | Simon's problem | Simon | Simon's | Simon algorithm (auto)
 - HHL | HHL algorithm | Harrow–Hassidim–Lloyd algorithm | Quantum algorithm for linear systems of equations (auto)
 - quantum approximate optimization algorithm | QAOA | quantum approximate optimization (auto)
@@ -82,7 +91,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Deutsch–Jozsa algorithm | Deutsch-Jozsa algorithm | Deutsch–Jozsa | DJ algorithm (auto)
 - Bernstein–Vazirani algorithm | Bernstein-Vazirani algorithm | Bernstein–Vazirani | BV algorithm (auto)
 - amplitude estimation | QAE | Quantum amplitude estimation (auto)
-- Shor's discrete logarithm algorithm (auto)
+- Shor's discrete logarithm algorithm | Shor's discrete log algorithm (auto)
 - quantum linear systems algorithm | QLSA (auto)
 - Dürr–Høyer algorithm | Dürr–Høyer minimum finding | Durr–Hoyer algorithm | Durr–Hoyer minimum finding (auto)
 - quantum singular value transformation | QSVT (auto)
@@ -104,6 +113,11 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Grochow-Qiao group isomorphism algorithm | group isomorphism (auto)
 - Gradient Estimation and Learning Polynomials (auto)
 - quantum support vector machine | Quantum SVM | QSVM (auto)
+- Grover–Rudolph state preparation (auto)
+- MNRS quantum walk framework | Magniez–Nayak–Roland–Santha quantum walk framework (auto)
+- Quantum simulation by qubitization (auto)
+- Recursive Fourier sampling (auto)
+- Semiclassical quantum Fourier transform | Semiclassical QFT (auto)
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm
@@ -111,7 +125,4 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Qubitization / Quantum Signal Processing (suggested: heisenbug)
-- Abelian Hidden Subgroup (suggested: race)
-- Gaussian Boson Sampling | GBS Gaussian Boson Sampling (suggested: race)
-- Quantum Adiabatic Algorithm | QA Q. Adiabatic (suggested: leak)
-- Feynman's algorithm (suggested: race)
+- Abelian stabilizer problem algorithm (suggested: race)

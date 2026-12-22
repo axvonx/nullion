@@ -3207,6 +3207,13 @@
    "redirect": false,
    "to": "BAS"
   },
+  "BASIC-PLUS-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "BCB": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -3244,6 +3251,13 @@
    "redirect": true,
    "to": "Turbo C"
   },
+  "Borland Turbo C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Borland C++"
+  },
   "Borland pascal": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -3257,6 +3271,15 @@
    "rcats": [],
    "redirect": true,
    "to": "Rust (programming language)"
+  },
+  "BuckleScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "ReScript"
   },
   "C++ Builder XE3": {
    "disambiguation": false,
@@ -3904,6 +3927,13 @@
    "redirect": true,
    "to": "Go (programming language)"
   },
+  "Google Closure Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Google Closure Tools"
+  },
   "Google Dart": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4198,6 +4228,13 @@
    "redirect": true,
    "to": "LLVM"
   },
+  "Lattice": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Lattice"
+  },
   "LccWin32": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4258,6 +4295,13 @@
    "redirect": true,
    "to": "LLVM"
   },
+  "Lua compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MILEPOST": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4285,6 +4329,13 @@
    "rcats": [],
    "redirect": true,
    "to": "CodeWarrior"
+  },
+  "Macintosh Programmer's Workshop C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Mes C compiler": {
    "disambiguation": false,
@@ -4710,6 +4761,13 @@
    "redirect": true,
    "to": "SPITBOL"
   },
+  "Salford": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Salford"
+  },
   "Scala Native": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4758,6 +4816,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Oracle Developer Studio"
+  },
+  "Solidity compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Standard ML of NJ": {
    "disambiguation": false,
@@ -5069,6 +5134,13 @@
   "iverilog": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "jsoo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

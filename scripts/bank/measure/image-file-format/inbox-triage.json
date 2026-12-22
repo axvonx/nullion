@@ -6,6 +6,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
+   "why": ""
   }
  ],
  "3GPP EMS black-and-white picture (small)": [
@@ -14,6 +21,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
    "why": ""
   }
  ],
@@ -24,6 +38,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
+   "why": ""
   }
  ],
  "3GPP EMS large black-and-white picture (vnd.3gpp.pic-bw-large)": [
@@ -32,6 +53,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
    "why": ""
   }
  ],
@@ -42,6 +70,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
+   "why": ""
   }
  ],
  "3GPP EMS variable black-and-white picture (vnd.3gpp.pic-bw-var)": [
@@ -50,6 +85,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
    "why": ""
   }
  ],
@@ -132,6 +174,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "ASTM DICOM-based standard image format for nondestructive evaluation imagery"
+  },
+  {
+   "first_why": "DICONDE is a DICOM-based NDE image format; medical/industrial, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "ASTM DICOM-based standard image format for nondestructive evaluation imagery"
   }
  ],
  "DRG": [
@@ -141,6 +193,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Digital raster graphic is a USGS scanned map raster format."
+  },
+  {
+   "first_why": "USGS scanned map product, usually stored as GeoTIFF; may not be a format itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "USGS scanned-map data product stored as GeoTIFF, not a distinct file format."
   }
  ],
  "Drawoble": [
@@ -152,6 +214,16 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:42 UTC",
+   "why": "Unrecognized IANA registration; cannot confirm it is an image format"
+  },
+  {
+   "first_why": "Drawoble is an IANA vector drawing type; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:33 UTC",
    "why": "Unrecognized IANA registration; cannot confirm it is an image format"
   }
  ],
@@ -237,6 +309,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:42 UTC",
    "why": "Unclear what G3 Pix g3fc container stores"
+  },
+  {
+   "first_why": "G3FC is a G3 Pix fax image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Unclear what G3 Pix g3fc container stores"
+  }
+ ],
+ "GEM Metafile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "GEM VDI metafile is a real vector format."
   }
  ],
  "HEIC sequence": [
@@ -306,6 +397,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
+   "why": ""
   }
  ],
  "ImmerVision IVP": [
@@ -318,6 +416,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "ImmerVision panoramic picture image format"
+  },
+  {
+   "first_why": "ImmerVision IVP is a panoramic image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "ImmerVision panoramic picture image format"
   }
  ],
  "ImmerVision IVU": [
@@ -329,6 +437,16 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:42 UTC",
+   "why": "IVU purpose unclear; may be viewer data, not image"
+  },
+  {
+   "first_why": "ImmerVision IVU is a panoramic image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:33 UTC",
    "why": "IVU purpose unclear; may be viewer data, not image"
   }
  ],
@@ -392,6 +510,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:42 UTC",
    "why": "Same KDE Karbon vector format as Karbon"
+  },
+  {
+   "first_why": "Karbon is a KDE vector program; its format is real but named by the media type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Karbon's native vector drawing format (.karbon), registered media type; program-defined image format."
   }
  ],
  "KDE Kontour": [
@@ -466,6 +594,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:42 UTC",
    "why": "Full name of ODG"
+  },
+  {
+   "of": "OpenDocument Graphics (ODG)",
+   "outcome": "left: alias of 'OpenDocument Graphics (ODG)', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Same format as ODG, spelled out."
   }
  ],
  "OpenDocument Graphics (ODG)": [
@@ -476,6 +612,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:42 UTC",
    "why": "Media type name for ODG"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "ODG is a real vector drawing format with a known abbreviation."
   }
  ],
  "OpenDocument Image": [
@@ -488,6 +631,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "ODF image format (.odi) storing a single picture"
+  },
+  {
+   "first_why": "OpenDocument Image is a document-family format that holds a single image; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "ODF image format (.odi) storing a single picture"
   }
  ],
  "OpenDocument Image (ODI)": [
@@ -497,6 +650,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "ODI is OpenDocument Image format"
+  }
+ ],
+ "PFM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Portable Float Map is a real raster format in the Netpbm family."
   }
  ],
  "RLE": [
@@ -517,6 +679,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
    "why": ""
   }
  ],
@@ -584,6 +753,23 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:33 UTC",
+   "why": ""
+  }
+ ],
+ "WebCGM": [
+  {
+   "of": "CGM",
+   "outcome": "aliased to CGM",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "WebCGM is a web profile of CGM, not a separate format."
   }
  ],
  "XAR": [
@@ -724,6 +910,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Drawoble zipped vector drawing format, IANA-registered"
+  },
+  {
+   "first_why": "Drawoble drawing is a zipped vector drawing format, but the line is a MIME string.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Drawoble zipped vector drawing format, IANA-registered"
   }
  ],
  "vnd.imgformats.ssimf": [
@@ -734,6 +930,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:42 UTC",
    "why": "Same SSIMF type as line 2 without the image/ prefix."
+  },
+  {
+   "first_why": "Obscure IANA media subtype, not a typeable format name; can't confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Registered image media subtype, but the SSIMF format itself is unknown to me."
   }
  ]
 }

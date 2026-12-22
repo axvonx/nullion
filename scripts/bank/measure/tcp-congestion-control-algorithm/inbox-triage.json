@@ -1,4 +1,25 @@
 {
+ "A-Reno": [
+  {
+   "first_why": "A-Reno is a Reno variant in literature; existence and scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "TCP Adaptive Reno (A-Reno/AReno), Shimonishi et al., NEC, PFLDnet 2006"
+  }
+ ],
+ "A2DTCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "A2DTCP is a published deadline-aware datacenter TCP variant"
+  }
+ ],
  "Appropriate Byte Counting": [
   {
    "first_why": "ABC (RFC 3465) alters cwnd growth counting but is a mechanism, not a named algorithm.",
@@ -9,6 +30,25 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "RFC 3465 rule that changes how cwnd grows by counting bytes."
+  },
+  {
+   "first_why": "ABC (RFC 3465) alters cwnd growth counting but is a mechanism, not a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "RFC 3465 rule that changes how cwnd grows by counting bytes."
+  }
+ ],
+ "BALIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Balia is a real MPTCP coupled congestion control algorithm"
   }
  ],
  "Congestion Window Validation (RFC 7661)": [
@@ -23,6 +63,15 @@
    "why": "RFC 7661 defines cwnd adjustment for idle and rate-limited periods."
   }
  ],
+ "D2TCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "D2TCP is named in scope as an ECN-based algorithm"
+  }
+ ],
  "DECbit": [
   {
    "outcome": "left: the precision guard flagged it (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.)",
@@ -30,6 +79,22 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "DECbit is a real congestion control scheme, adjusting window on marked bits."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "DECbit is a real congestion control scheme with window adjustment, used with TCP"
+  }
+ ],
+ "L2DCT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "L2DCT is a published DCTCP-based datacenter congestion control"
   }
  ],
  "Limited Transmit": [
@@ -42,6 +107,25 @@
    "verdict": "reject",
    "when": "2026-12-18 03:03 UTC",
    "why": "Loss-recovery send trigger; explicitly leaves cwnd unchanged."
+  }
+ ],
+ "MPTCP LIA": [
+  {
+   "of": "LIA",
+   "outcome": "left: alias of 'LIA', which is no tiered answer",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "MPTCP LIA is the coupled algorithm of RFC 6356, name with prefix"
+  }
+ ],
+ "OLIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "OLIA is a published MPTCP congestion control, in Linux MPTCP"
   }
  ],
  "Proportional Rate Reduction (PRR)": [
@@ -63,6 +147,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:03 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:02 UTC",
+   "why": ""
   }
  ],
  "Slow Start": [
@@ -77,6 +168,15 @@
    "why": "RFC 5681 names slow start as a congestion control algorithm adjusting cwnd."
   }
  ],
+ "TCP Africa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "TCP Africa is a published hybrid congestion control algorithm"
+  }
+ ],
  "TCP Alternative Backoff (ABE)": [
   {
    "outcome": "accepted",
@@ -84,6 +184,52 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "ABE (RFC 8511) defines a window-reduction rule for ECN responses, in RFC."
+  }
+ ],
+ "TCP LoLa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "TCP LoLa is a published low-latency delay-based algorithm"
+  }
+ ],
+ "TCP Peach": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "TCP Peach is a published satellite congestion control algorithm"
+  }
+ ],
+ "TCP Santa Cruz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "TCP Santa Cruz is a published delay-based congestion control"
+  }
+ ],
+ "TCP-Fusion": [
+  {
+   "of": "FAST TCP",
+   "outcome": "aliased to FAST TCP",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "TCP-Fusion is a Solaris-ish hybrid name, unclear; likely not FAST"
+  }
+ ],
+ "TCP-Libra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "TCP-Libra is a published congestion control algorithm"
   }
  ],
  "TFRC": [
@@ -105,6 +251,14 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "Vegas+ is a published Vegas variant with its own name."
+  },
+  {
+   "of": "TCP Vegas",
+   "outcome": "aliased to TCP Vegas",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Vegas+ is a Vegas variant; citation marker in name; no separate entry"
   }
  ],
  "Vegas-A [ 39 ]": [
@@ -114,6 +268,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "Vegas-A is a named Vegas variant from research literature."
+  },
+  {
+   "first_why": "Vegas-A is a Vegas variant from a paper; own name or alias unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.)",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "TCP Vegas-A, adaptive Vegas variant (Srijith et al.), own named algorithm"
   }
  ],
  "Vegas-V [ 40 ]": [
@@ -123,6 +287,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "Vegas-V is a named Vegas variant from research literature."
+  },
+  {
+   "first_why": "Vegas-V is a Vegas variant from a paper; own name or alias unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Vegas-V, named Vegas variant from a research paper; counts separately"
   }
  ],
  "tcp_roccet.c": [
@@ -132,6 +306,22 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "ROCCET is a Linux tcp congestion control module; filename maps to name."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.)",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "ROCCET is a Linux tcp congestion module; filename maps to ROCCET name"
+  }
+ ],
+ "wVegas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "wVegas is a Linux tcp_wvegas module and MPTCP algorithm"
   }
  ]
 }

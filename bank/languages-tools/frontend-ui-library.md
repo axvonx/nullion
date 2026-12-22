@@ -91,6 +91,8 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - DaisyUI (auto)
 - NextUI | HeroUI (auto)
 - PrimeReact (auto)
+- Blueprint.js | Blueprint (auto)
+- Fluent UI | Office UI Fabric (auto)
 
 ## Race condition
 - Inferno | Inferno.js (auto)
@@ -114,6 +116,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Ionic | Ionic Framework (auto)
 - Wakanda (auto)
 - Eclipse Scout (auto)
+- Aurelia (auto)
 
 ## Heisenbug
 - Angular Gridster (auto)
@@ -123,7 +126,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Shoelace | Web Awesome (auto)
 - Preact | Preact.js (auto)
 - Chosen | Chosen.js (auto)
-- Polymer (auto)
+- Polymer | Google Polymer (auto)
 - ChocolateChip-JS | ChocolateChip (auto)
 - Analog | Analog.js (auto)
 - Apache Royale | FlexJS (auto)
@@ -136,16 +139,17 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - uiw (auto)
 - AJAX.OOP (auto)
 - Google Closure Library (auto)
-- Mojito (auto)
+- Mojito | Yahoo Mojito (auto)
 - iUI (auto)
 - jQTouch | JQT (auto)
 - Onsen UI | Onsen (auto)
-- Spry Framework (auto)
+- Spry Framework | Adobe Spry (auto)
 - Wink Toolkit (auto)
 - Materialize | Materialize CSS (auto)
 - Expanz (auto)
 - Lightbox (auto)
 - Ozone Widget Framework | OWF (auto)
+- Cappuccino (auto)
 
 ## Bit Flip
 - Hyperapp

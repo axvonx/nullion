@@ -263,3 +263,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/removable-storage.md: 5.
 - Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:50 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Holographic Versatile Card, IVDR, Amstrad 3-inch disk, DynaMO, GIGAMO.
+- Folded into an existing answer as an alias (1): 5.25-inch magneto-optical disk -> MO disc.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/removable-storage.md: 3.
+- Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

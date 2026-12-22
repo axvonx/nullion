@@ -23,6 +23,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Apache Felix iPOJO": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Bootique": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -158,6 +166,14 @@
    "when": "2026-12-07"
   }
  ],
+ "NanoContainer": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Nette DI": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -222,6 +238,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TinyIoC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Ts.ED": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -238,12 +262,36 @@
    "when": "2026-12-06"
   }
  ],
+ "dry-system": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "feather": [
   {
    "source": "https://github.com/Col-E/Useful-Things/blob/master/libs/dependency-injection.md",
    "text": "https://github.com/zsoltherpai/feather",
    "via": "authority-finds.py (dependency-injection-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "python-inject": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "sarulabs/di": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

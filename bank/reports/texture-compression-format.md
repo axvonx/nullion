@@ -326,3 +326,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/texture-compression-format.md: 2.
 - Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:04 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): AFRC, Arm Frame Buffer Compression (AFBC), Block Truncation Coding, Color Cell Compression, Dreamcast VQ, PACKMAN, UASTC HDR, Wii CMPR, XUASTC, Xbox 360 CTX1, Xbox 360 DXT3A.
+- Folded into an existing answer as an alias (11): ASTC 3D -> ASTC, ASTC LDR -> ASTC, ATC Explicit Alpha -> ATC, BC6H SF16 -> BC6H, BC6H UF16 -> BC6H, DXT5A -> BC4, ETC2 punchthrough alpha -> ETC2, PVRTC 2bpp -> PVRTC, PVRTC 4bpp -> PVRTC, PVRTC1 -> PVRTC, Scalable Texture Compression -> ASTC.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/texture-compression-format.md: 7.
+- Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

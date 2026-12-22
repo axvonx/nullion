@@ -24,7 +24,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - generic programming | Genericity (auto)
 - event-driven programming | event driven | Event-based programming (auto)
 - metaprogramming (auto)
-- modular programming (auto)
+- modular programming | Modular program (auto)
 - concurrent programming (auto)
 - parallel programming (auto)
 
@@ -51,7 +51,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - reversible programming | reversible computing | Reversible computation (auto)
 - reflective programming (auto)
 - concatenative | concatenative programming (auto)
-- term rewriting (auto)
+- term rewriting | TRS (auto)
 - relational programming (auto)
 - functional reactive programming | FRP (auto)
 - language-oriented programming | LOP (auto)
@@ -73,9 +73,10 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Message passing (auto)
 - Structured concurrency (auto)
 - Natural language programming (auto)
+- Context-oriented programming (auto)
 
 ## Heisenbug
-- concurrent constraint logic programming (auto)
+- concurrent constraint logic programming | CCLP (auto)
 - probabilistic logic programming | PLP (auto)
 - macroprogramming (auto)
 - subject-oriented programming (auto)
@@ -87,7 +88,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - function-level programming | function-level (auto)
 - value-level programming | Value-level (auto)
 - data-driven programming (auto)
-- extensible programming (auto)
+- extensible programming | Extensible language | Extensible languages (auto)
 - total functional programming | TFP | Total FP | Elementary strong functional programming (auto)
 - behavioral programming | behavioural programming (auto)
 - CCS | Calculus of Communicating Systems (auto)
@@ -99,7 +100,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - equational programming (auto)
 - adaptive object-oriented programming (auto)
 - bigraphical programming (auto)
-- chemical programming model (auto)
+- chemical programming model | chemical abstract machine | CHAM (auto)
 - functional logic programming (auto)
 - concurrent logic programming (auto)
 - inductive programming (auto)
@@ -118,7 +119,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - synchronous programming (auto)
 - pi-calculus | π-calculus (auto)
 - Linda coordination model (auto)
-- abductive logic programming (auto)
+- abductive logic programming | ALP (auto)
 - membrane computing (auto)
 - stack-oriented programming | Stack-based | stack-based programming | Stack language | Stack-oriented language | Stacked based programming (auto)
 - Agent-oriented programming | Agent | Agent-oriented (auto)
@@ -129,6 +130,9 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Attribute-oriented (auto)
 - Example-centric programming (auto)
 - Grammar-oriented programming (auto)
+- constraint imperative programming (auto)
+- Join calculus (auto)
+- Self-adjusting computation (auto)
 
 ## Bit Flip
 - choreographic programming
@@ -138,3 +142,4 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Petri net (suggested: race)
 - Quantum computing (suggested: race)
 - Origami programming | FOSD origami (suggested: heisenbug)
+- Linda | Linda tuple spaces (suggested: race)

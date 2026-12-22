@@ -52,3 +52,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Spatial twist continuum (suggested: heisenbug) — Dual of a hexahedral mesh used in meshing theory, not a data structure.
 - Triangle strip (suggested: off-by-one) — Graphics rendering primitive or vertex ordering, not a data-storage structure.
 - Unrooted binary tree (suggested: race) — Graph-theory and phylogenetics object, not a computing data structure.
+
+## 2026-12-22
+
+- Hash filter (suggested: heisenbug) — Spam-filtering technique comparing hash sums, categorized security software, not a data structure.

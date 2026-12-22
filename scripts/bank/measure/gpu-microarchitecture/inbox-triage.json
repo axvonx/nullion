@@ -18,6 +18,196 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "ATI Rage Pro is a named Rage-generation design; legacy vendor design"
+  },
+  {
+   "first_why": "Rage Pro is a chip/product within ATI Rage family; family is the architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ATI Rage",
+   "outcome": "aliased to ATI Rage",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Rage Pro is a chip generation within the ATI Rage family"
+  }
+ ],
+ "Fahrenheit": [
+  {
+   "outcome": "left: the precision guard flagged it (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Fahrenheit was a 3D graphics API project by Microsoft/SGI, not a GPU architecture."
+  }
+ ],
+ "GCN 2": [
+  {
+   "outcome": "left: the precision guard flagged it (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "GCN 2 is a named GCN generation (Sea Islands/CI)."
+  },
+  {
+   "of": "GCN",
+   "outcome": "aliased to Graphics Core Next",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "GCN 2 is the second generation of Graphics Core Next, a variant of GCN."
+  }
+ ],
+ "GCN 4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "GCN 4 is a named GCN generation (Polaris)."
+  }
+ ],
+ "GeForce 256": [
+  {
+   "first_why": "GeForce 256 is a product/chip; scope lists GeForce 256-era names, ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Product/chip (NV10); its architecture is named Celsius."
+  }
+ ],
+ "Gen 12.1": [
+  {
+   "of": "Xe-LP",
+   "outcome": "aliased to Xe-LP",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Gen 12.1 is Xe-LP's generation number."
+  }
+ ],
+ "Gen 12.5": [
+  {
+   "of": "Xe-HP",
+   "outcome": "left: alias of 'Xe-HP', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Gen 12.5 is Xe-HP's generation number."
+  },
+  {
+   "of": "Xe-HPG",
+   "outcome": "aliased to Xe-HPG",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Gen 12.5 is Intel's internal name for Xe-HP-era design; mapping uncertain, but Xe family."
+  }
+ ],
+ "Gen 12.7": [
+  {
+   "of": "Xe-HPG",
+   "outcome": "aliased to Xe-HPG",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Gen 12.7 is Xe-HPG's generation number."
+  }
+ ],
+ "Gen12.2": [
+  {
+   "first_why": "Gen12.2 variant of Xe-LP; unclear if separately counted.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Xe-LP",
+   "outcome": "aliased to Xe-LP",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Gen12.2 is Intel's generation-number variant of the Xe-LP architecture"
+  }
+ ],
+ "Gen9.5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Gen9.5 is a named Intel graphics architecture revision (Kaby Lake)."
+  }
+ ],
+ "IMG A-Series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "IMG A-Series is a PowerVR/Imagination GPU architecture."
+  }
+ ],
+ "IMG B-Series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "IMG B-Series is an Imagination GPU architecture."
+  }
+ ],
+ "IMG C-Series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "IMG C-Series is an Imagination GPU architecture."
+  }
+ ],
+ "IMG DXD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "IMG DXD is an Imagination GPU architecture."
+  }
+ ],
+ "IMG DXS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "IMG DXS is an Imagination GPU architecture."
+  }
+ ],
+ "IMG DXT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "IMG DXT is an Imagination GPU architecture."
+  }
+ ],
+ "IMG DXTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "IMG DXTP is an Imagination GPU architecture."
+  }
+ ],
+ "IMG EXT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "IMG EXT is an Imagination GPU architecture."
   }
  ],
  "Imageon": [
@@ -29,6 +219,26 @@
    "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
+   "why": "ATI handheld GPU family, the predecessor line of Adreno"
+  },
+  {
+   "first_why": "ATI/AMD handheld GPU line later Qualcomm Adreno; product family, not clearly architecture",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "ATI handheld GPU family, the predecessor line of Adreno"
+  },
+  {
+   "first_why": "ATI/AMD handheld GPU line later Qualcomm Adreno; product family, not clearly architecture",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "ATI handheld GPU family, the predecessor line of Adreno"
   }
  ],
@@ -63,6 +273,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Intel i740 is a legacy Intel graphics design, named generation"
+  },
+  {
+   "of": "Intel740",
+   "outcome": "left: alias of 'Intel740', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "i740 is the same design as Intel740."
+  },
+  {
+   "first_why": "Intel740 is a real GPU chip/product; unclear if it counts as a named architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Single chip/product (Intel740, codename Auburn), not a named architecture family."
   }
  ],
  "Intel i752": [
@@ -85,6 +313,22 @@
    "verdict": "alias",
    "when": "2026-12-18 01:55 UTC",
    "why": "Intel740 is the same chip as i740"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Intel740 is a real Intel graphics chip generation/architecture, historical."
+  }
+ ],
+ "MIAOW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "MIAOW is an open-source GPU based on AMD GCN ISA, a research design."
   }
  ],
  "NV2": [
@@ -96,6 +340,26 @@
    "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
+   "why": "NVIDIA's NV1-successor design generation, cancelled but named"
+  },
+  {
+   "first_why": "NV2 was a cancelled NVIDIA chip; real codename but not clearly an architecture",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "NVIDIA's NV1-successor design generation, cancelled but named"
+  },
+  {
+   "first_why": "NV2 was a cancelled NVIDIA chip; real codename but not clearly an architecture",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "NVIDIA's NV1-successor design generation, cancelled but named"
   }
  ],
@@ -163,6 +427,15 @@
    "why": "Navi 4x family is the RDNA 4 generation"
   }
  ],
+ "Nyuzi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Nyuzi is an open-source research GPGPU processor architecture."
+  }
+ ],
  "PICA200": [
   {
    "outcome": "accepted",
@@ -172,6 +445,15 @@
    "why": "PICA200 is the Nintendo 3DS GPU design, a named console GPU"
   }
  ],
+ "Pixel-Planes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Pixel-Planes is a UNC research graphics architecture series."
+  }
+ ],
  "Polaris (Arctic Islands)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -179,6 +461,38 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:55 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 04:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
+  }
+ ],
+ "PowerVR Furian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Furian is a PowerVR architecture."
+  }
+ ],
+ "PowerVR Series 2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "PowerVR Series 2 is a named PowerVR generation."
   }
  ],
  "Reality Coprocessor": [
@@ -190,6 +504,26 @@
    "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
+   "why": "N64's named GPU design, a legacy console GPU like Xenos or RSX"
+  },
+  {
+   "first_why": "N64 GPU/coprocessor named design; arguably a legacy console GPU, not clearly an architecture name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "N64's named GPU design, a legacy console GPU like Xenos or RSX"
+  },
+  {
+   "first_why": "N64 GPU/coprocessor named design; arguably a legacy console GPU, not clearly an architecture name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
    "why": "N64's named GPU design, a legacy console GPU like Xenos or RSX"
   }
  ],
@@ -203,6 +537,35 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "NV5-generation NVIDIA design family, a legacy vendor generation name"
+  },
+  {
+   "first_why": "Riva TNT2 is a product line; NVIDIA architecture is arguably Riva TNT family",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "NV5-generation NVIDIA design family, a legacy vendor generation name"
+  },
+  {
+   "first_why": "Riva TNT2 is a product line; NVIDIA architecture is arguably Riva TNT family",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Fahrenheit (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "NV5-generation NVIDIA design family, a legacy vendor generation name"
+  }
+ ],
+ "Utgard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Utgard is a named Mali GPU architecture."
   }
  ],
  "Vera Rubin": [
@@ -212,6 +575,78 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "Vera Rubin is a person; the architecture is Rubin"
+  }
+ ],
+ "Xe-HP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Xe-HP is a named Intel Xe microarchitecture."
+  }
+ ],
+ "Xe-LPG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Xe-LPG is a named Intel GPU architecture (Meteor Lake)."
+  }
+ ],
+ "Xe-LPG+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Xe-LPG+ is a named Intel GPU architecture variant."
+  }
+ ],
+ "Xe2-HPG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Xe2-HPG is a named Intel GPU architecture (Battlemage)."
+  }
+ ],
+ "Xe2-LPG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Xe2-LPG is a named Intel GPU architecture (Lunar Lake)."
+  }
+ ],
+ "Xe3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Xe3 is Intel's GPU architecture in Panther Lake."
+  }
+ ],
+ "Xe3P": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Xe3P is a named Intel GPU architecture (Celestial)."
+  }
+ ],
+ "Xe4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GCN 2 (Version of GCN (Graphics Core Next 2nd gen, aka GCN 1.1); a variant of the GCN entry, so an alias, not a new entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:43 UTC",
+   "why": "Xe4 is a named upcoming Intel GPU architecture (Druid)."
   }
  ]
 }

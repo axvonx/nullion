@@ -1,4 +1,155 @@
 {
+ "Atlas": [
+  {
+   "outcome": "left: the precision guard flagged it (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Atlas: leaderless SMR protocol (Enes et al., EuroSys 2020), EPaxos relative."
+  }
+ ],
+ "Blockmania": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Blockmania: DAG-based BFT consensus (Danezis, Hrycyszyn)."
+  }
+ ],
+ "Canetti-Rabin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Canetti-Rabin: named randomized Byzantine agreement protocol."
+  }
+ ],
+ "Casper CBC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Casper CBC: correct-by-construction Casper finality protocol family."
+  }
+ ],
+ "Casper the Friendly Ghost": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Cartoon ghost, not a protocol."
+  }
+ ],
+ "Clock-RSM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Clock-RSM: named clock-based replicated state machine protocol."
+  }
+ ],
+ "Conflux": [
+  {
+   "first_why": "Conflux is a project; its Tree-Graph consensus is the protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Public blockchain system; its protocol is Tree-Graph/GHAST, products are out"
+  }
+ ],
+ "EIG": [
+  {
+   "of": "Exponential Information Gathering",
+   "outcome": "left: alias of 'Exponential Information Gathering', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "EIG is the abbreviation."
+  }
+ ],
+ "Exponential Information Gathering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Exponential Information Gathering: classic Byzantine agreement algorithm."
+  }
+ ],
+ "FloodSet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "FloodSet: synchronous crash-fault consensus algorithm from Lynch."
+  }
+ ],
+ "GHOSTDAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "GHOSTDAG: Kaspa's blockDAG ordering consensus protocol."
+  }
+ ],
+ "Garay-Moses": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Garay-Moses: named polynomial Byzantine agreement protocol."
+  }
+ ],
+ "Hurfin-Raynal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Hurfin-Raynal: failure-detector-based consensus algorithm."
+  }
+ ],
+ "Lachesis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Lachesis: aBFT DAG consensus protocol used by Fantom."
+  }
+ ],
+ "Mostefaoui-Raynal": [
+  {
+   "first_why": "Authors' pair name; several Mostefaoui-Raynal algorithms, unclear which.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Named ◇S failure-detector consensus algorithm (1999), cited like Chandra-Toueg"
+  }
+ ],
+ "NOPaxos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "NOPaxos: network-ordered Paxos, named in a paper."
+  }
+ ],
  "OmniLedger": [
   {
    "first_why": "Sharded ledger design; its consensus is ByzCoinX, so it may be a system, not a protocol.",
@@ -9,6 +160,60 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Sharded ledger system; its consensus protocol is ByzCoinX, so OmniLedger is the product"
+  }
+ ],
+ "PHANTOM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "PHANTOM: named blockDAG consensus protocol."
+  }
+ ],
+ "QBFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "QBFT: Quorum/Besu BFT consensus protocol."
+  }
+ ],
+ "Rabia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Rabia: named SMR consensus protocol (SOSP 2021)."
+  }
+ ],
+ "Rabin's randomized consensus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Rabin's randomized Byzantine agreement, named in literature."
+  }
+ ],
+ "Ring Paxos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Ring Paxos: named Paxos variant."
+  }
+ ],
+ "SPECTRE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "SPECTRE: named blockDAG consensus protocol."
   }
  ],
  "SecureRing": [
@@ -23,6 +228,33 @@
    "why": "Named Byzantine-tolerant total-order protocol (Kihlstrom, Moser, Melliar-Smith), cited among BFT consensus protocols"
   }
  ],
+ "Snow White": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Snow White: provably secure proof-of-stake consensus protocol."
+  }
+ ],
+ "Speculative Paxos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Speculative Paxos: named Paxos variant (NSDI 2015)."
+  }
+ ],
+ "Stoppable Paxos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Stoppable Paxos: named Paxos variant for reconfiguration."
+  }
+ ],
  "TTP": [
   {
    "outcome": "rejected",
@@ -30,6 +262,51 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Time-Triggered Protocol is a fieldbus communication protocol, not a consensus algorithm."
+  }
+ ],
+ "Tempo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Tempo: leaderless SMR consensus protocol (Enes et al., EuroSys 2021)."
+  }
+ ],
+ "Thunderella": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Thunderella: named optimistic blockchain consensus protocol."
+  }
+ ],
+ "TowerBFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "TowerBFT: Solana's PBFT-derived consensus protocol."
+  }
+ ],
+ "Turpin-Coan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Turpin-Coan: named multivalued-to-binary Byzantine agreement reduction."
+  }
+ ],
+ "WPaxos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "WPaxos: named wide-area Paxos variant."
   }
  ]
 }

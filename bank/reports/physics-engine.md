@@ -201,6 +201,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/physics-engine.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:47 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Aether.Physics2D, Avian, Nimble Physics, NvCloth, OpenTissue, VPhysics.
+- Folded into an existing answer as an alias (3): Box2D.js -> Box2D, MuJoCo MJX -> MuJoCo, Newton -> Newton Game Dynamics.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/physics-engine.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned)). Status stays `approved`: approval is the owner's call.

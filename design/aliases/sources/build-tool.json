@@ -546,6 +546,14 @@
    "redirect": true,
    "to": "Apache Ant"
   },
+  "C# Make": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "invalid_title": true,
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Chop blade": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -565,6 +573,14 @@
   "Elixir Mix": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "F# Make": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "invalid_title": true,
    "rcats": [],
    "redirect": false,
    "to": null
@@ -642,6 +658,15 @@
    "redirect": true,
    "to": "Perforce Jam"
   },
+  "Jbuilder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "JBuilder"
+  },
   "Just Another Make": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -687,6 +712,13 @@
   "Nrwl Nx": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pantsbuild": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -776,6 +808,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "samu": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Samu"
   },
   "scala-sbt": {
    "disambiguation": false,

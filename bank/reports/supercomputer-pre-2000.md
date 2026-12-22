@@ -233,3 +233,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 9.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:02 UTC (Sonnet; its 9 unsure to Opus, which answered 8; precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): CDC Cyber, CM-1, Hyglac, IBM GF11, IBM RP3, IBM SP1, M-10, M-13, MIT Alewife, Stanford DASH.
+- Folded into an existing answer as an alias (3): CM-200 -> Connection Machine, Cray T3E-1200 -> Cray T3E, Intel Touchstone Sigma -> Intel Paragon.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 1.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

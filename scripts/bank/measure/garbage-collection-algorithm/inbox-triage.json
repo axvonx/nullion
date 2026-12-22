@@ -1,4 +1,16 @@
 {
+ ".NET garbage collector": [
+  {
+   "first_why": ".NET GC is a runtime's collector; generational mark-compact, but generic product name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Runtime's named generational mark-compact collector, documented by Microsoft."
+  }
+ ],
  "Automatic Reference Counting": [
   {
    "first_why": "Clang/Swift ARC is compile-time reference counting; scope-ambiguous versus reference counting, so owner should decide.",
@@ -11,6 +23,218 @@
    "why": "Apple/Clang's named automatic reference-counting scheme, a documented runtime collector design"
   }
  ],
+ "Balanced GC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "IBM OpenJ9 Balanced GC is a region-based collector described in runtime docs."
+  }
+ ],
+ "Biased reference counting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Biased reference counting is a published reference counting scheme."
+  }
+ ],
+ "CPython reference counting with cycle collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named in scope as a hybrid; CPython refcount plus cycle collector."
+  }
+ ],
+ "Collins's reference counting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Collins's reference counting is listed in scope sub-kinds."
+  }
+ ],
+ "Dijkstra on-the-fly collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Dijkstra et al. on-the-fly concurrent collector is a classic GC literature algorithm."
+  }
+ ],
+ "Doligez-Leroy-Gonthier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Doligez-Leroy-Gonthier is a known concurrent on-the-fly GC for ML."
+  }
+ ],
+ "Fenichel-Yochelson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Fenichel-Yochelson is a known copying collector (1969), semispace."
+  }
+ ],
+ "Gencon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Gencon is IBM J9's generational concurrent collector policy, in runtime docs."
+  }
+ ],
+ "Generation scavenging": [
+  {
+   "of": "Ungar's generation scavenging",
+   "outcome": "left: alias of \"Ungar's generation scavenging\", which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Same algorithm as Ungar's generation scavenging in scope."
+  }
+ ],
+ "Go's concurrent tri-color collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Listed explicitly in scope sub-kinds."
+  }
+ ],
+ "Hickey-Cohen collector": [
+  {
+   "first_why": "Hickey-Cohen is a real-time GC paper, but naming as collector is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Hickey-Cohen is a performance analysis of on-the-fly collectors, not a collector."
+  }
+ ],
+ "Jonkers compaction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Jonkers' compaction is a known sliding compaction algorithm in GC literature."
+  }
+ ],
+ "Lazy sweeping": [
+  {
+   "first_why": "Lazy sweeping is a sweep technique more than a full collector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Hughes's lazy sweeping, a mark-sweep variant in Jones and Lins."
+  }
+ ],
+ "McCarthy's mark-sweep": [
+  {
+   "of": "mark-sweep",
+   "outcome": "aliased to mark-sweep",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "McCarthy's original mark-sweep is the base mark-sweep scheme."
+  }
+ ],
+ "Mostly parallel collection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Mostly parallel collection (Boehm et al.) is a named concurrent collector."
+  }
+ ],
+ "Mostly-copying collection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Bartlett's mostly-copying collector is a named GC literature scheme."
+  }
+ ],
+ "Older-first": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Older-first is a named generational GC algorithm (Stefanović)."
+  }
+ ],
+ "ParNew": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "ParNew is HotSpot's parallel young generation collector."
+  }
+ ],
+ "Recycler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Recycler is Bacon and Rajan's concurrent reference counting cycle collector."
+  }
+ ],
+ "Steele's collector": [
+  {
+   "first_why": "Steele's on-the-fly collector exists, but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Steele's 1975 concurrent compactifying collector, a classic in the literature."
+  }
+ ],
+ "Sticky Immix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Sticky Immix is a generational Immix variant in the literature."
+  }
+ ],
+ "Sticky mark bits": [
+  {
+   "first_why": "Sticky mark bits is a technique for generational collection, not clearly an algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Demers et al. sticky mark bits: a non-moving generational collection scheme."
+  }
+ ],
  "Tracing garbage collection": [
   {
    "first_why": "Generic category name for the tracing family; could be an umbrella term rather than a named algorithm.",
@@ -21,6 +245,54 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Named GC family like reference counting; scope accepts such base schemes"
+  }
+ ],
+ "Two-finger compaction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Two-finger compaction is a named compaction algorithm (Edwards) in the literature."
+  }
+ ],
+ "coalesced reference counting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Coalesced reference counting (Levanoni-Petrank) is a literature variant."
+  }
+ ],
+ "generational reference counting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Generational reference counting (Goldberg) is a named literature scheme."
+  }
+ ],
+ "lazy mark-scan cycle collection": [
+  {
+   "first_why": "Martinez et al. lazy mark-scan cycle collection; descriptive name, unsure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Lins's cyclic reference counting with lazy mark-scan, a named scheme."
+  }
+ ],
+ "mark-copy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Mark-Copy is a named collector design (McGachey and Hosking)."
   }
  ]
 }

@@ -1,10 +1,90 @@
 {
+ "ApiGen": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Breathe": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CWEB": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Free_documentation_generators",
    "text": "CWEB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Codox": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Compodoc": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ddoc": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Doc++": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Documenter.jl": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ESDoc": [
@@ -57,6 +137,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Groc": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "HappyDoc": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Hawkmoth": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "JDiff": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Documentation_generators",
@@ -72,12 +176,46 @@
    "when": "2026-12-06"
   }
  ],
+ "JSDuck": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Javadoc": [
   {
    "source": "https://github.com/pengqun/awesome-documentation",
    "text": "Maven Javadoc Plugin",
    "via": "authority-finds.py (documentation-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kdoc": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Magidoc": [
@@ -124,6 +262,20 @@
    "when": "2026-12-07"
   }
  ],
+ "OCamldoc": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "OST": [
   {
    "source": "https://awesome.ecosyste.ms/projects/github.com%2Fdocgeni%2Fawesome-docgen",
@@ -136,6 +288,22 @@
    "text": "OST",
    "via": "authority-finds.py (documentation-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "PasDoc": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "QDoc": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "QuickBook": [
@@ -152,6 +320,14 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Scribble": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SourceKitten": [
@@ -210,6 +386,22 @@
    "when": "2026-12-06"
   }
  ],
+ "VSdocman": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Valadoc": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "apiDoc": [
   {
    "source": "https://awesome.ecosyste.ms/lists/furudo-erika%2Fawesome-api-documentation-tools",
@@ -230,12 +422,20 @@
    "when": "2026-12-06"
   }
  ],
- "coreapi 1": [
+ "appledoc": [
   {
-   "source": "https://awesome.ecosyste.ms/lists/furudo-erika%2Fawesome-api-documentation-tools",
-   "text": "coreapi 1",
-   "via": "authority-finds.py (documentation-generator.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "cldoc": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "dartdoc_modern": [
@@ -276,6 +476,26 @@
    "when": "2026-12-06"
   }
  ],
+ "gi-docgen": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "perldoc": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
@@ -290,6 +510,20 @@
    "text": "protoc-gen-doc",
    "via": "authority-finds.py (documentation-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "roxygen2": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "xyd": [

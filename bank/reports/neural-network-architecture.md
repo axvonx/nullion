@@ -237,6 +237,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/neural-network-architecture.md: 9.
 - Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:42 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): T5, Linformer, Performer, RetNet, S5, Sparse autoencoder.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/neural-network-architecture.md: 0.
+- Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## neural-network-architecture
 _Name a neural network architecture_
 

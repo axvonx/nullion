@@ -188,3 +188,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/javascript-engine.md: 1.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:34 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): DynJS, Ejscript, IronJS, ScriptEase, YantraJS.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/javascript-engine.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

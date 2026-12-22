@@ -251,6 +251,13 @@
    "redirect": false,
    "to": null
   },
+  "ETD": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ETD"
+  },
   "Euler approximation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -405,6 +412,13 @@
    "redirect": false,
    "to": null
   },
+  "PETSc time stepping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "RESPA": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -493,6 +507,13 @@
    "redirect": false,
    "to": null
   },
+  "exponential time differencing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "exponential time differencing RK4": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -535,7 +556,21 @@
    "redirect": true,
    "to": "Heun's method"
   },
+  "numerical differentiation formulas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "strong stability preserving Runge-Kutta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "trapezoidal backward differentiation formula": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

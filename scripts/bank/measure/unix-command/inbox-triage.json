@@ -9,6 +9,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "Historical Research Unix speak(1) command for Votrax speech synthesis"
+  },
+  {
+   "first_why": "Wikipedia lists a Unix utility named speak; obscure, unverified as standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Historical Research Unix speak(1) command for Votrax speech synthesis"
   }
  ],
  "aplay": [
@@ -23,6 +33,15 @@
    "why": "alsa-utils command with man page; standard on Linux systems"
   }
  ],
+ "arp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "arp is a standard network utility with a man page on Unix systems."
+  }
+ ],
  "bg": [
   {
    "first_why": "Job-control builtin; standalone wrapper exists on some systems only.",
@@ -33,6 +52,15 @@
    "verdict": "reject",
    "when": "2026-12-18 03:03 UTC",
    "why": "Job-control builtin; only generic wrapper scripts exist, same class as cd"
+  }
+ ],
+ "chage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "chage is a shadow-utils command with a man page; user tool, comparable toolset."
   }
  ],
  "fc": [
@@ -95,6 +123,51 @@
    "why": "Standard X11/imake build utility shipped on many Unix systems"
   }
  ],
+ "pmap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "pmap is a procps process inspection command with a man page."
+  }
+ ],
+ "rcp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "rcp is a historical BSD r-command; scope names rsh, talk, write as in."
+  }
+ ],
+ "rlogin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "rlogin is a historical BSD r-command client program."
+  }
+ ],
+ "slabtop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "slabtop is a procps system inspection command with a man page."
+  }
+ ],
+ "ss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "ss is an iproute2 socket statistics tool with a man page."
+  }
+ ],
  "type": [
   {
    "first_why": "POSIX utility, usually a builtin; standalone only on some systems.",
@@ -143,6 +216,25 @@
    "why": "Companion of the excluded alias builtin; same class, no real standalone program"
   }
  ],
+ "unxz": [
+  {
+   "of": "xz",
+   "outcome": "aliased to xz",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "unxz is xz invoked for decompression; same program."
+  }
+ ],
+ "useradd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "useradd is a shadow-utils user administration command with a man page."
+  }
+ ],
  "wait": [
   {
    "first_why": "POSIX utility but normally a shell builtin; standalone status unclear.",
@@ -153,6 +245,24 @@
    "verdict": "reject",
    "when": "2026-12-18 03:03 UTC",
    "why": "Shell builtin; standalone copies are generic wrappers only, like cd"
+  }
+ ],
+ "zgrep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "zgrep is a gzip-suite command with its own man page."
+  }
+ ],
+ "zip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "zip is listed in the archiving and compression sub-kind."
   }
  ]
 }

@@ -3,7 +3,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 > Any named database or storage system designed primarily for timestamped measurements.
 
 ## Off-by-one
-- InfluxDB | Influx (auto)
+- InfluxDB | Influx | InfluxDB 3 | InfluxDB Cloud (auto)
 - Prometheus | Prometheus (software) | Prometheus TSDB | prom (auto)
 
 ## Works on my machine
@@ -18,7 +18,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - ClickHouse (auto)
 - Amazon Timestream | AWS Timestream | Timestream (auto)
 - TDengine | TAOS (auto)
-- TimescaleDB | Timescale | Postgres with Timescale (auto)
+- TimescaleDB | Timescale | Postgres with Timescale | Timescale Cloud (auto)
 - Grafana Mimir | Mimir (auto)
 - RRDtool | rrd | Round Robin Database (auto)
 
@@ -31,6 +31,9 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - GridDB (auto)
 - DolphinDB (auto)
 - Thanos (auto)
+- Amazon Managed Service for Prometheus | Amazon Managed Prometheus (auto)
+- Azure Time Series Insights | Azure TSI (auto)
+- Google Cloud Managed Service for Prometheus | Google Managed Prometheus (auto)
 
 ## Race condition
 - Riak TS | Riak TimeSeries (auto)
@@ -51,18 +54,18 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Timely (auto)
 - pg_timeseries (auto)
 - SiriDB (auto)
-- CeresDB (auto)
+- CeresDB | HoraeDB | Apache HoraeDB (auto)
 - openGemini (auto)
 - BTrDB | Berkeley Tree Database (auto)
 - Chronix (auto)
-- TsFile (auto)
+- TsFile | Apache TsFile (auto)
 - Ceres (auto)
 - Timestream for InfluxDB | Amazon Timestream for InfluxDB (auto)
 - Proficy Historian | GE Proficy Historian (auto)
 - PHD Historian | Honeywell PHD | Process History Database (auto)
 - ModelarDB (auto)
 - Arctic | Man Arctic (auto)
-- Canary Historian (auto)
+- Canary Historian | Canary (auto)
 - DalmatinerDB (auto)
 - Cyanite (auto)
 - M3DB | M3 (auto)
@@ -93,13 +96,12 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - TempoIQ | https://www.tempoiq.com/ (auto)
 - Lindorm | Alibaba Lindorm (auto)
 - μts | mu ts (auto)
+- Promscale (auto)
 
 ## Bit Flip
 - FAME | FAME (database)
   note: One of the first commercial time-series databases, from the early 1980s, long the workhorse for economic series at central banks and statistics agencies.
 
 ## Inbox
-- https://github.com/mattbostock/timbala (suggested: heisenbug)
 - https://github.com/mixer/uts (suggested: heisenbug)
-- https://github.com/pinusdb/pinusdb (suggested: heisenbug)
 - https://github.com/richardartoul/tsdb-layer (suggested: heisenbug)

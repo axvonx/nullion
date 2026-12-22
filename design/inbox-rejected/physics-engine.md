@@ -24,3 +24,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Solid State Simulations (suggested: heisenbug) — Generic solid-state physics simulations, not a physics engine.
 - TFG (suggested: heisenbug) — Not a physics engine; ambiguous acronym.
 - WERR (suggested: heisenbug) — Not a physics engine; unrelated namesake.
+
+## 2026-12-22
+
+- Magica Cloth (suggested: heisenbug) — Magica Cloth is a Unity cloth asset, not a general physics engine.
+- Physics Abstraction Layer (suggested: heisenbug) — PAL is an abstraction layer wrapping other engines, so a wrapper.

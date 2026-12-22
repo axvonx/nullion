@@ -155,3 +155,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Meltdown-PK and Meltdown-BND (suggested: leak) — Compound of two Meltdown variants; not a single typeable name
 - Spectre-BTB-SA-IP and Spectre-BTB-SA-OP (suggested: heisenbug) — Compound of two Spectre taxonomy variants; not a single name
 - Timer-Free L3 Cache (suggested: race) — Paper-title fragment describing a technique, not a named attack
+
+## 2026-12-22
+
+- Osvik-Shamir-Tromer attack | Osvik et al (suggested: leak) — Author-list label covering two attacks (Prime+Probe, Evict+Time), not one named attack
+- Streamline (suggested: race) — Covert channel between colluding processes; recovers no victim's secret data

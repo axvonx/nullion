@@ -176,6 +176,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/chatbot.md: 5.
 - Left for you in the Inbox: 9 (9 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:13 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Xiaoi, Elbot, Eno, Erica, Nomi, Rinna, Rose, Ruuh, Wysa.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/chatbot.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## chatbot
 _Name a chatbot or AI assistant_
 

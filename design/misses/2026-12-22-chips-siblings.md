@@ -1,0 +1,774 @@
+# nullion missed guesses (Sibling pass (GitHub #11))
+
+## system-on-chip · Name a system on a chip
+- AIoT i300A · ×1
+- AIoT i300B · ×1
+- AIoT i300PA · ×1
+- AIoT i300PB · ×1
+- AIoT i500P · ×1
+- APL0098 · ×1
+- APL0278 · ×1
+- APL0298 · ×1
+- APL2298 · ×1
+- Allwinner A200 · ×1
+- Allwinner A23 · ×1
+- Allwinner A300 · ×1
+- Allwinner A301 · ×1
+- Allwinner A33 · ×1
+- Allwinner A40i · ×1
+- Allwinner A50 · ×1
+- Allwinner A63 · ×1
+- Allwinner A83T · ×1
+- Allwinner F10 · ×1
+- Allwinner F13 · ×1
+- Allwinner F18 · ×1
+- Allwinner F1E200 · ×1
+- Allwinner F20 · ×1
+- Allwinner H2 · ×1
+- Allwinner H64 · ×1
+- Allwinner H8 · ×1
+- Allwinner R16 · ×1
+- Allwinner R18 · ×1
+- Allwinner R58 · ×1
+- Allwinner T2 · ×1
+- Allwinner T8 · ×1
+- Amlogic A111 · ×1
+- Amlogic A112 · ×1
+- Amlogic A113 · ×1
+- Amlogic A311X · ×1
+- Amlogic AML7366-M6C · ×1
+- Amlogic AML8726-M3 · ×1
+- Amlogic AML8726-M6 · ×1
+- Amlogic C305X · ×1
+- Amlogic C308X · ×1
+- Amlogic M6C · ×1
+- Amlogic M6D · ×1
+- Amlogic M6L · ×1
+- Amlogic M801 · ×1
+- Amlogic M802 · ×1
+- Amlogic M806 · ×1
+- Amlogic M948 · ×1
+- Amlogic MX · ×1
+- Amlogic S802 · ×1
+- Amlogic S805 · ×1
+- Amlogic S805X2 · ×1
+- Amlogic S806 · ×1
+- Amlogic S812 · ×1
+- Amlogic S905L · ×1
+- Amlogic S905X2 · ×1
+- Amlogic S905X3 · ×1
+- Amlogic S905X4 · ×1
+- Amlogic S905X5 · ×1
+- Amlogic S905Y2 · ×1
+- Amlogic S905Z · ×1
+- Amlogic S908X · ×1
+- Amlogic S922D · ×1
+- Amlogic S922XJ · ×1
+- Amlogic S928X · ×1
+- Amlogic T826 · ×1
+- Amlogic T828 · ×1
+- Amlogic T866 · ×1
+- Amlogic T868 · ×1
+- Amlogic T920L · ×1
+- Amlogic T950 · ×1
+- Amlogic T962 · ×1
+- Amlogic T966 · ×1
+- Amlogic T968 · ×1
+- Amlogic V901D · ×1
+- Apple A12X Bionic · ×1
+- Apple A18 Pro · ×1
+- Apple A19 Pro · ×1
+- Apple H2 · ×1
+- Apple M4 Max · ×1
+- Apple M4 Pro · ×1
+- Apple M5 Max · ×1
+- Apple M5 Pro · ×1
+- Apple M5 Ultra · ×1
+- Apple N1 · ×1
+- Apple S10 · ×1
+- Apple S11 · ×1
+- Apple S1P · ×1
+- Apple S3 · ×1
+- Apple S4 · ×1
+- Apple S5 · ×1
+- Apple U1 · ×1
+- Apple U2 · ×1
+- Apple W2 · ×1
+- Apple W3 · ×1
+- Ascend 310 · ×1
+- Ascend 910 · ×1
+- Ascend 910B · ×1
+- Ascend 910C · ×1
+- Ascend 910D · ×1
+- Ascend 920 · ×1
+- Dimensity 1000+ · ×1
+- Dimensity 1000C · ×1
+- Dimensity 1000L · ×1
+- Dimensity 1050 · ×1
+- Dimensity 1080 · ×1
+- Dimensity 1100 · ×1
+- Dimensity 1300 · ×1
+- Dimensity 6020 · ×1
+- Dimensity 6080 · ×1
+- Dimensity 6100+ · ×1
+- Dimensity 6300 · ×1
+- Dimensity 6360 · ×1
+- Dimensity 6400 · ×1
+- Dimensity 6500 · ×1
+- Dimensity 7020 · ×1
+- Dimensity 7025 · ×1
+- Dimensity 7030 · ×1
+- Dimensity 7050 · ×1
+- Dimensity 7060 · ×1
+- Dimensity 7100 · ×1
+- Dimensity 720 · ×1
+- Dimensity 7300 · ×1
+- Dimensity 7300X · ×1
+- Dimensity 7300e · ×1
+- Dimensity 7350 · ×1
+- Dimensity 7360 · ×1
+- Dimensity 7400 · ×1
+- Dimensity 7400X · ×1
+- Dimensity 7450 · ×1
+- Dimensity 7450X · ×1
+- Dimensity 7550 · ×1
+- Dimensity 7550X · ×1
+- Dimensity 8000 · ×1
+- Dimensity 800U · ×1
+- Dimensity 8020 · ×1
+- Dimensity 8050 · ×1
+- Dimensity 810 · ×1
+- Dimensity 8100 · ×1
+- Dimensity 820 · ×1
+- Dimensity 8200 · ×1
+- Dimensity 8250 · ×1
+- Dimensity 8300 · ×1
+- Dimensity 8350 · ×1
+- Dimensity 8400 · ×1
+- Dimensity 8450 · ×1
+- Dimensity 8500 · ×1
+- Dimensity 8550 · ×1
+- Dimensity 9000 · ×1
+- Dimensity 9000+ · ×1
+- Dimensity 920 · ×1
+- Dimensity 9200+ · ×1
+- Dimensity 930 · ×1
+- Dimensity 9300+ · ×1
+- Dimensity 9400+ · ×1
+- Dimensity 9400e · ×1
+- Dimensity 9500M · ×1
+- Dimensity 9600M · ×1
+- ESP32-C2 · ×1
+- ESP32-C5 · ×1
+- ESP32-H2 · ×1
+- ESP32-P4 · ×1
+- ESP32-S2 · ×1
+- Exynos 1330 · ×1
+- Exynos 1380 · ×1
+- Exynos 1480 · ×1
+- Exynos 1680 · ×1
+- Exynos 3 Dual 3250 · ×1
+- Exynos 3 Quad 3470 · ×1
+- Exynos 3 Quad 3475 · ×1
+- Exynos 4 Quad 4412 · ×1
+- Exynos 4 Quad 4415 · ×1
+- Exynos 4212 · ×1
+- Exynos 5 Hexa 5260 · ×1
+- Exynos 5 Octa 5410 · ×1
+- Exynos 5 Octa 5430 · ×1
+- Exynos 5 Octa 5800 · ×1
+- Exynos 7 Dual 7270 · ×1
+- Exynos 7 Octa 5433 · ×1
+- Exynos 7 Octa 7580 · ×1
+- Exynos 7 Octa 7870 · ×1
+- Exynos 7 Quad 7570 · ×1
+- Exynos 7 Quad 7578 · ×1
+- Exynos 7880 · ×1
+- Exynos 7884 · ×1
+- Exynos 7884A · ×1
+- Exynos 7904 · ×1
+- Exynos 9609 · ×1
+- Exynos 9610 · ×1
+- Exynos 9611 · ×1
+- Exynos 980 · ×1
+- Exynos 9825 · ×1
+- Exynos Auto 8890 · ×1
+- Exynos Auto T5123 · ×1
+- Exynos Auto V7 · ×1
+- Exynos W1000 · ×1
+- Exynos W930 · ×1
+- Exynos i S111 · ×1
+- Exynos i T200 · ×1
+- Genio 1200 · ×1
+- Genio 130 · ×1
+- Genio 130A · ×1
+- Genio 350 · ×1
+- Genio 500 · ×1
+- Genio 510 · ×1
+- Genio 700 · ×1
+- Helio A20 · ×1
+- Helio A22 · ×1
+- Helio A25 · ×1
+- Helio G100 · ×1
+- Helio G200 · ×1
+- Helio G25 · ×1
+- Helio G36 · ×1
+- Helio G37 · ×1
+- Helio G50 · ×1
+- Helio G70 · ×1
+- Helio G80 · ×1
+- Helio G81 · ×1
+- Helio G88 · ×1
+- Helio G90 · ×1
+- Helio G90T · ×1
+- Helio G91 · ×1
+- Helio G92 · ×1
+- Helio G95 · ×1
+- Helio G99+ · ×1
+- Helio P15 · ×1
+- Helio P18 · ×1
+- Helio P20 · ×1
+- Helio P23 · ×1
+- Helio P25 · ×1
+- Helio P30 · ×1
+- Helio P70 · ×1
+- Helio P95 · ×1
+- Helio X23 · ×1
+- Helio X25 · ×1
+- Helio X27 · ×1
+- Hi1610 · ×1
+- Hi1612 · ×1
+- K3V2E · ×1
+- Kirin 650 · ×1
+- Kirin 655 · ×1
+- Kirin 658 · ×1
+- Kirin 659 · ×1
+- Kirin 710A · ×1
+- Kirin 710F · ×1
+- Kirin 8000 · ×1
+- Kirin 8020 · ×1
+- Kirin 820 · ×1
+- Kirin 820E · ×1
+- Kirin 9000E · ×1
+- Kirin 9000L · ×1
+- Kirin 9000S1 · ×1
+- Kirin 9000SL · ×1
+- Kirin 9000W · ×1
+- Kirin 9000WE · ×1
+- Kirin 9000WL · ×1
+- Kirin 9000WM · ×1
+- Kirin 9006C · ×1
+- Kirin 9010A · ×1
+- Kirin 9010E · ×1
+- Kirin 9010L · ×1
+- Kirin 9010W · ×1
+- Kirin 9020 · ×1
+- Kirin 9030 · ×1
+- Kirin 9030 Pro · ×1
+- Kirin 9030S · ×1
+- Kirin 9050 Pro · ×1
+- Kirin 910 · ×1
+- Kirin 910T · ×1
+- Kirin 920 · ×1
+- Kirin 925 · ×1
+- Kirin 928 · ×1
+- Kirin 930 · ×1
+- Kirin 935 · ×1
+- Kirin 955 · ×1
+- Kirin 960 · ×1
+- Kirin 970 · ×1
+- Kirin 980 · ×1
+- Kirin 985 · ×1
+- Kirin 990 4G · ×1
+- Kirin 990 5G · ×1
+- Kirin 990E 5G · ×1
+- Kirin A1 · ×1
+- Kirin A2 · ×1
+- Kirin T80 · ×1
+- Kirin T82 · ×1
+- Kirin T90 · ×1
+- Kirin T90A · ×1
+- Kirin T91 · ×1
+- Kirin T92 · ×1
+- Kirin W80 · ×1
+- Kompanio 1300T · ×1
+- Kompanio 1380 · ×1
+- Kompanio 528 · ×1
+- Kompanio 800T · ×1
+- Kompanio 828 · ×1
+- Kompanio 900T · ×1
+- Kompanio Ultra 910 · ×1
+- Kunpeng 920B · ×1
+- Kunpeng 950 · ×1
+- MSM7501 · ×1
+- MSM7501A · ×1
+- MSM7601 · ×1
+- MSM7601A · ×1
+- MSM7630 · ×1
+- MediaTek Genio 500 · ×1
+- MediaTek MT2502 · ×1
+- MediaTek MT2523D · ×1
+- MediaTek MT2523G · ×1
+- MediaTek MT2601 · ×1
+- MediaTek MT2621 · ×1
+- MediaTek MT2625 · ×1
+- MediaTek MT2713 · ×1
+- MediaTek MT2715 · ×1
+- MediaTek MT2718 · ×1
+- MediaTek MT3332 · ×1
+- MediaTek MT3333 · ×1
+- MediaTek MT3336 · ×1
+- MediaTek MT3337 · ×1
+- MediaTek MT3339 · ×1
+- MediaTek MT5327 · ×1
+- MediaTek MT5329 · ×1
+- MediaTek MT5366 · ×1
+- MediaTek MT5389 · ×1
+- MediaTek MT5395 · ×1
+- MediaTek MT5396 · ×1
+- MediaTek MT5398 · ×1
+- MediaTek MT5505 · ×1
+- MediaTek MT5561 · ×1
+- MediaTek MT5580 · ×1
+- MediaTek MT5582 · ×1
+- MediaTek MT5592 · ×1
+- MediaTek MT5595 · ×1
+- MediaTek MT5596 · ×1
+- MediaTek MT5597 · ×1
+- MediaTek MT5895 · ×1
+- MediaTek MT6280 · ×1
+- MediaTek MT6572 · ×1
+- MediaTek MT6630 · ×1
+- MediaTek MT7925 · ×1
+- MediaTek MT7927 · ×1
+- MediaTek MT7988A · ×1
+- MediaTek MT7988D · ×1
+- MediaTek MT7991 · ×1
+- MediaTek MT7992 · ×1
+- MediaTek MT7995 · ×1
+- MediaTek MT7996 · ×1
+- MediaTek MT8362A · ×1
+- MediaTek MT8362B · ×1
+- MediaTek MT8385 · ×1
+- MediaTek MT8626 · ×1
+- MediaTek MT8628 · ×1
+- MediaTek MT8646 · ×1
+- MediaTek MT8648 · ×1
+- MediaTek MT8665 · ×1
+- MediaTek MT8666 · ×1
+- MediaTek MT8673 · ×1
+- MediaTek MT8675 · ×1
+- MediaTek MT8676 · ×1
+- MediaTek MT8678 · ×1
+- MediaTek MT9602 · ×1
+- MediaTek MT9612 · ×1
+- MediaTek MT9613 · ×1
+- MediaTek MT9632 · ×1
+- MediaTek MT9638 · ×1
+- MediaTek MT9652 · ×1
+- MediaTek MT9675 · ×1
+- MediaTek MT9685 · ×1
+- MediaTek MT9686 · ×1
+- MediaTek MT9950 · ×1
+- MediaTek MT9970A · ×1
+- MediaTek Pentonic 1000 · ×1
+- MediaTek Pentonic 2000 · ×1
+- MediaTek Pentonic 700 · ×1
+- MediaTek Pentonic 800 · ×1
+- MediaTek Pentonic 900 · ×1
+- MediaTek RT3883 · ×1
+- MediaTek RT6856 · ×1
+- OMAP-DM270 · ×1
+- OMAP-DM299 · ×1
+- OMAP-DM500 · ×1
+- OMAP-DM510 · ×1
+- OMAP-DM515 · ×1
+- OMAP-DM525 · ×1
+- OMAP-L132 · ×1
+- OMAP-L137 · ×1
+- OMAP-L138 · ×1
+- OMAP1510 · ×1
+- OMAP161x · ×1
+- OMAP162x · ×1
+- OMAP171x · ×1
+- OMAP2420 · ×1
+- OMAP2430 · ×1
+- OMAP2431 · ×1
+- OMAP310 · ×1
+- OMAP331 · ×1
+- OMAP3410 · ×1
+- OMAP3420 · ×1
+- OMAP3440 · ×1
+- OMAP3503 · ×1
+- OMAP3515 · ×1
+- OMAP3525 · ×1
+- OMAP3530 · ×1
+- OMAP3621 · ×1
+- OMAP3622 · ×1
+- OMAP3630 · ×1
+- OMAP3640 · ×1
+- OMAP5430 · ×1
+- OMAP5432 · ×1
+- OMAP5910 · ×1
+- OMAP5912 · ×1
+- OMAP710 · ×1
+- OMAP730 · ×1
+- OMAP733 · ×1
+- OMAP750 · ×1
+- OMAP850 · ×1
+- OMAPV1030 · ×1
+- OMAPV1035 · ×1
+- Qualcomm 205 · ×1
+- Qualcomm 215 · ×1
+- RP2350A · ×1
+- RP2350B · ×1
+- RP2354A · ×1
+- RP2354B · ×1
+- Rockchip RK2806 · ×1
+- Rockchip RK2808A · ×1
+- Rockchip RK2816 · ×1
+- Rockchip RK2906 · ×1
+- Rockchip RK2926 · ×1
+- Rockchip RK2928 · ×1
+- Rockchip RK3026 · ×1
+- Rockchip RK3028 · ×1
+- Rockchip RK3068 · ×1
+- Rockchip RK3128 · ×1
+- Rockchip RK3168 · ×1
+- Rockchip RK3188T · ×1
+- Rockchip RK3288-C · ×1
+- Rockchip RK3588S2 · ×1
+- Rockchip RK3668 · ×1
+- Rockchip RK3688 · ×1
+- STM32 C0 · ×1
+- STM32 F2 · ×1
+- STM32 F4 · ×1
+- STM32 G0 · ×1
+- STM32 G4 · ×1
+- STM32 H7 · ×1
+- STM32 L1 · ×1
+- STM32 L4 · ×1
+- STM32 L4+ · ×1
+- STM32 L5 · ×1
+- STM32 MP1 · ×1
+- STM32 MP2 · ×1
+- STM32 U0 · ×1
+- STM32 U3 · ×1
+- STM32 U5 · ×1
+- STM32W108 · ×1
+- Snapdragon 208 · ×1
+- Snapdragon 212 · ×1
+- Snapdragon 4 Gen 1 · ×1
+- Snapdragon 4 Gen 4 · ×1
+- Snapdragon 4 Gen 5 · ×1
+- Snapdragon 400 · ×1
+- Snapdragon 410E · ×1
+- Snapdragon 412 · ×1
+- Snapdragon 415 · ×1
+- Snapdragon 427 · ×1
+- Snapdragon 435 · ×1
+- Snapdragon 480+ · ×1
+- Snapdragon 4s Gen 2 · ×1
+- Snapdragon 6 Gen 3 · ×1
+- Snapdragon 6 Gen 5 · ×1
+- Snapdragon 600 · ×1
+- Snapdragon 602A · ×1
+- Snapdragon 610 · ×1
+- Snapdragon 616 · ×1
+- Snapdragon 617 · ×1
+- Snapdragon 626 · ×1
+- Snapdragon 675 · ×1
+- Snapdragon 678 · ×1
+- Snapdragon 685 · ×1
+- Snapdragon 6s 4G Gen 1 · ×1
+- Snapdragon 6s 4G Gen 2 · ×1
+- Snapdragon 6s Gen 3 · ×1
+- Snapdragon 6s Gen 4 · ×1
+- Snapdragon 7 Gen 4 · ×1
+- Snapdragon 710 · ×1
+- Snapdragon 712 · ×1
+- Snapdragon 730G · ×1
+- Snapdragon 732G · ×1
+- Snapdragon 765 · ×1
+- Snapdragon 765G · ×1
+- Snapdragon 768G · ×1
+- Snapdragon 778G+ · ×1
+- Snapdragon 780G · ×1
+- Snapdragon 782G · ×1
+- Snapdragon 7s Gen 2 · ×1
+- Snapdragon 7s Gen 3 · ×1
+- Snapdragon 7s Gen 4 · ×1
+- Snapdragon 8 Elite Gen 6 · ×1
+- Snapdragon 8 Gen 5 · ×1
+- Snapdragon 805 · ×1
+- Snapdragon 820A · ×1
+- Snapdragon 870 · ×1
+- Snapdragon 888+ · ×1
+- Snapdragon 8c · ×1
+- Snapdragon 8cx Gen 2 5G · ×1
+- Snapdragon 8s Gen 3 · ×1
+- Snapdragon 8s Gen 4 · ×1
+- Snapdragon AR1 Gen 1 · ×1
+- Snapdragon AR2 Gen 1 · ×1
+- Snapdragon G3x Gen 1 · ×1
+- Snapdragon S4 Play · ×1
+- Tegra 600 · ×1
+- Tegra 650 · ×1
+- Tegra APX 2500 · ×1
+- Tegra APX 2600 · ×1
+- Tegra Atlan · ×1
+- Tegra T210 · ×1
+- Tegra T241 · ×1
+- Tegra X1+ · ×1
+- i.MX 6 Dual · ×1
+- i.MX 6 DualLite · ×1
+- i.MX 6 DualPlus · ×1
+- i.MX 6 Quad · ×1
+- i.MX 6 QuadPlus · ×1
+- i.MX 6 SLL · ×1
+- i.MX 6 Solo · ×1
+- i.MX 6 SoloLite · ×1
+- i.MX 6 SoloX · ×1
+- i.MX 6 ULL · ×1
+- i.MX 6 UltraLite · ×1
+- i.MX 7Dual · ×1
+- i.MX 7Solo · ×1
+- i.MX 8 DualMax · ×1
+- i.MX 8 DualXPlus · ×1
+- i.MX 8 QuadPlus · ×1
+- i.MX 8M Dual · ×1
+- i.MX 8M Mini Lite · ×1
+- i.MX 8M QuadLite · ×1
+- i.MX 8M Solo · ×1
+- i.MX 8ULP-CS · ×1
+- i.MX RT1050 · ×1
+- i.MX RT1160 · ×1
+- i.MX RT1170 · ×1
+- i.MX RT500 · ×1
+- i.MX RT600 · ×1
+- i.MX RT700 · ×1
+- i.MX21 · ×1
+- i.MX21S · ×1
+- i.MX233 · ×1
+- i.MX251 · ×1
+- i.MX253 · ×1
+- i.MX255 · ×1
+- i.MX257 · ×1
+- i.MX258 · ×1
+- i.MX27 · ×1
+- i.MX27L · ×1
+- i.MX280 · ×1
+- i.MX281 · ×1
+- i.MX283 · ×1
+- i.MX285 · ×1
+- i.MX286 · ×1
+- i.MX287 · ×1
+- i.MX31 · ×1
+- i.MX31L · ×1
+- i.MX35 · ×1
+- i.MX351 · ×1
+- i.MX353 · ×1
+- i.MX355 · ×1
+- i.MX356 · ×1
+- i.MX357 · ×1
+- i.MX37 · ×1
+- i.MX507 · ×1
+- i.MX508 · ×1
+- i.MX512 · ×1
+- i.MX513 · ×1
+- i.MX514 · ×1
+- i.MX515 · ×1
+- i.MX516 · ×1
+- i.MX534 · ×1
+- i.MX535 · ×1
+- i.MX536 · ×1
+- i.MX537 · ×1
+- i.MXL · ×1
+
+## dec-computer · Name a Digital Equipment Corporation computer
+- AXPvme 100 · ×1
+- AXPvme 160 · ×1
+- AXPvme 166 · ×1
+- AXPvme 230 · ×1
+- AXPvme 64 · ×1
+- AXPvme 64LC · ×1
+- Alpha VME 4/224 · ×1
+- Alpha VME 4/288 · ×1
+- Alpha VME 5/352 · ×1
+- Alpha VME 5/480 · ×1
+- AlphaServer 1000 · ×1
+- AlphaServer 1200 · ×1
+- AlphaServer 200 · ×1
+- AlphaServer 2000A · ×1
+- AlphaServer 2100 · ×1
+- AlphaServer 400 · ×1
+- AlphaServer 800 · ×1
+- AlphaServer 8000 · ×1
+- AlphaServer 8200 · ×1
+- AlphaServer 8400 5/350 · ×1
+- AlphaServer ES40 6/833 · ×1
+- AlphaServer ES47 · ×1
+- AlphaServer ES80 · ×1
+- AlphaServer GS1280 · ×1
+- AlphaStation 1200 · ×1
+- AlphaStation 200 4/100 · ×1
+- AlphaStation 200 4/233 · ×1
+- AlphaStation 205 4/xxx · ×1
+- AlphaStation 250 4/266 · ×1
+- AlphaStation 255/233 · ×1
+- AlphaStation 400 4/166 · ×1
+- AlphaStation 500/266 · ×1
+- AlphaStation 600 5/266 · ×1
+- AlphaStation 600A 5/500 · ×1
+- AlphaStation ES47 · ×1
+- AlphaStation XP1000 · ×1
+- DEC 10000 AXP · ×1
+- DEC 3000 Model 800S AXP · ×1
+- DEC Multia VX40 · ×1
+- DECSYSTEM-2020 · ×1
+- DECmate II · ×1
+- DECstation 210 · ×1
+- DECstation 212 · ×1
+- DECstation 212LP · ×1
+- DECstation 220 · ×1
+- DECstation 316 · ×1
+- DECstation 316+ · ×1
+- DECstation 316sx · ×1
+- DECstation 320 · ×1
+- DECstation 320+ · ×1
+- DECstation 320sx · ×1
+- DECstation 325c · ×1
+- DECstation 333c · ×1
+- DECstation 420sx · ×1
+- DECstation 425c · ×1
+- DECstation 433T · ×1
+- DECstation 433W · ×1
+- DECstation 450dx2 · ×1
+- DECstation 5000 Model 120 · ×1
+- DECstation 5000 Model 200 · ×1
+- DECstation 5000 Model 240 · ×1
+- DECstation 5000 Model 260 · ×1
+- DECstation 5000/120 · ×1
+- DECstation 5000/125 · ×1
+- DECstation 5000/20 · ×1
+- DECstation 78 · ×1
+- DECsystem 3100 · ×1
+- DECsystem 5000 · ×1
+- DECsystem 5000 Model 200 · ×1
+- DECsystem 5000 Model 240 · ×1
+- DECsystem 5000 Model 260 · ×1
+- DECsystem 5500 · ×1
+- DECsystem 5810 · ×1
+- DECsystem 5820 · ×1
+- DECsystem 5830 · ×1
+- DECsystem 5840 · ×1
+- DECsystem 5900 · ×1
+- DECsystem 5900/260 · ×1
+- Digital Server 3300 · ×1
+- Digital Server 3305 · ×1
+- Digital Server 5300 · ×1
+- Digital Server 5305 · ×1
+- Digital Server 7300 · ×1
+- Digital Server 7305 · ×1
+- Digital Server 7310 · ×1
+- LSI-11/03 · ×1
+- LSI-11/2 · ×1
+- LSI-11/23 · ×1
+- MicroPDP-11/23 · ×1
+- MicroPDP-11/83 · ×1
+- Multia VX40 · ×1
+- PDP-11/04 · ×1
+- PDP-11/05 · ×1
+- PDP-11/10 · ×1
+- PDP-11/15 · ×1
+- PDP-11/23+ · ×1
+- PDP-11/24 · ×1
+- PDP-11/34a · ×1
+- PDP-11/35 · ×1
+- PDP-11/50 · ×1
+- PDP-11/55 · ×1
+- PDP-11/74 · ×1
+- PDP-11/84 · ×1
+- PDP-11/93 · ×1
+- PDP-14/30 · ×1
+- PDP-15/76 · ×1
+- PDP-16/M · ×1
+- PDP-7A · ×1
+- Professional 325 · ×1
+- Professional 380 · ×1
+- Rainbow 100+ · ×1
+- Rainbow 100A · ×1
+- Rainbow 100B · ×1
+- Rainbow 190 · ×1
+- VAX 10000 · ×1
+- VAX 10000 Model 600 · ×1
+- VAX 4 · ×1
+- VAX 4000 Model 50 · ×1
+- VAX 6333 · ×1
+- VAX 7000 · ×1
+- VAX 7000 Model 600 · ×1
+- VAX 725 · ×1
+- VAX 8100 · ×1
+- VAX 8974 · ×1
+- VAX 8978 · ×1
+- VAX 9000 Model 110 · ×1
+- VAXft 110 Server · ×1
+- VAXft 310 Server · ×1
+- VAXft 410 Server · ×1
+- VAXft 610 Server · ×1
+- VAXserver 3000 · ×1
+- VAXserver 9000 Model 310 · ×1
+- VAXserver 9000 Model 320 · ×1
+- VAXserver 9000 Model 330 · ×1
+- VAXserver 9000 Model 340 · ×1
+- VAXstation 100 · ×1
+- VAXstation 3100 · ×1
+- VAXstation 500 · ×1
+- VAXstation 520 · ×1
+- VAXstation 8000 · ×1
+- VAXstation II/RC · ×1
+- rtVAX 3800 · ×1
+
+## arm-core · Name an ARM core
+- ARM10E · ×1
+- ARM1156 · ×1
+- ARM1156T2(F)-S · ×1
+- ARM11MPCore · ×1
+- ARM250 · ×1
+- ARM60 · ×1
+- ARM700 · ×1
+- ARM7DI · ×1
+- ARM7DMI · ×1
+- ARM7TDI · ×1
+- ARM810 · ×1
+- ARM9E · ×1
+- ARM9E-S · ×1
+- ARM9EJ-S · ×1
+- Apple Avalanche · ×1
+- Apple Everest · ×1
+- Apple Mistral · ×1
+- Apple Sawtooth · ×1
+- Apple Tempest · ×1
+- Apple Thunder · ×1
+- Apple Twister · ×1
+- Apple Typhoon · ×1
+- Apple Vortex · ×1
+- Apple Zephyr · ×1
+- Applied Micro Helix · ×1
+- Cavium ThunderX · ×1
+- Cavium ThunderX2 · ×1
+- Cortex-M42 · ×1
+- Kryo 200 · ×1
+- Kryo 300 · ×1
+- Kryo 400 · ×1
+- Kryo 500 · ×1
+- Kryo 600 · ×1
+- Marvell ThunderX3 · ×1
+- Neoverse E2 · ×1
+- Samsung M1 · ×1
+- Samsung M2 · ×1
+- Samsung M3 · ×1
+- Samsung M4 · ×1
+- Samsung M5 · ×1
+- ThunderX2 · ×1
+- ThunderX3 · ×1

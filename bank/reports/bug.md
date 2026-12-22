@@ -83,3 +83,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/bug.md: 1.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:11 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.))
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Year 2100 problem, Aging-related bug, Atomicity violation, Dangling else, Double fetch, Fall-through bug, Integer truncation, Invalid free, Lock convoy, Lost update, Lost wakeup, Memory ordering bug, Order violation, Reference counting bug, Sign extension bug, Signedness bug, Sleeping in atomic context, Spurious wakeup, Stack clash, Starvation, Unreachable code, use-after-return, use-after-scope.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Lock order inversion -> deadlock.
+- Rejected to design/inbox-rejected/bug.md: 0.
+- Left for you in the Inbox: 2 (1 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

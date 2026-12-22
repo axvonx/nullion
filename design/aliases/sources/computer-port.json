@@ -3560,6 +3560,13 @@
    "redirect": true,
    "to": "Berg connector"
   },
+  "C64 user port": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CCJ plug": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3746,6 +3753,13 @@
    ],
    "redirect": true,
    "to": "Diva (disambiguation)"
+  },
+  "DIX connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "DMA-33": {
    "disambiguation": false,
@@ -4066,6 +4080,13 @@
    "redirect": true,
    "to": "Parallel ATA"
   },
+  "Ferrule Connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Firewire pci card": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4097,6 +4118,20 @@
    ],
    "redirect": true,
    "to": "Phone connector (audio)"
+  },
+  "HDI-30": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SCSI connector"
+  },
+  "HDI-30 connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SCSI connector"
   },
   "HDI30": {
    "disambiguation": false,
@@ -4244,6 +4279,15 @@
    ],
    "redirect": true,
    "to": "Belling-Lee connector"
+  },
+  "IEC 60320 C7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to embedded anchors"
+   ],
+   "redirect": true,
+   "to": "IEC 60320"
   },
   "IEC 60603-2": {
    "disambiguation": false,
@@ -5099,6 +5143,13 @@
    "redirect": true,
    "to": "SMA connector"
   },
+  "Reverse Polarity TNC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SFF-8087": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5795,6 +5846,15 @@
    "rcats": [],
    "redirect": true,
    "to": "FC connector"
+  },
+  "figure 8 connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "IEC 60320"
   },
   "floppy connector": {
    "disambiguation": false,

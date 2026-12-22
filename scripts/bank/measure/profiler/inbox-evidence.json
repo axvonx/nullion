@@ -23,6 +23,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Arm Streamline": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Arthas": [
   {
    "source": "https://github.com/adriannovegil/awesome-profiling",
@@ -63,6 +71,14 @@
    "when": "2026-12-06"
   }
  ],
+ "BoundsChecker": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Bytehound": [
   {
    "source": "https://github.com/adriannovegil/awesome-profiling",
@@ -77,6 +93,14 @@
    "text": "CLR Profiler",
    "via": "authority-finds.py (profiler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "CUBE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Chrome DevTools": [
@@ -119,12 +143,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Devel::NYTProf": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Dr. Memory": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ETW": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
    "text": "ETW",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Eclipse MAT": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fil": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "FlameScope": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "GPUView": [
@@ -207,6 +271,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Jumpshot": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "KUtrace": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "LTTng": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
@@ -231,6 +311,14 @@
    "when": "2026-12-07"
   }
  ],
+ "NVIDIA Nsight Systems": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "NVIDIA Visual Profiler": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
@@ -253,6 +341,14 @@
    "text": "Omniperf",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Optick": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Oracle Solaris Studio Performance Analyzer": [
@@ -287,6 +383,22 @@
    "when": "2026-12-06"
   }
  ],
+ "PerfView": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Perfetto": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Performance Analyzer": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
@@ -314,6 +426,14 @@
    "under": "Wikipedia Category:Profilers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Poor man's profiler": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PyCharm Profiler": [
@@ -372,6 +492,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Remotery": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Scalene": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
@@ -384,6 +512,14 @@
    "text": "Scalene",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SnakeViz": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Superluminal": [
@@ -402,6 +538,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ThreadScope": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Unity Profiler": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
@@ -416,6 +560,14 @@
    "text": "VTune Amplifier",
    "via": "authority-finds.py (profiler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Very Sleepy": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Visual Studio Team System Profiler": [
@@ -442,12 +594,28 @@
    "when": "2026-12-06"
   }
  ],
+ "XHProf": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Xdebug": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
    "text": "Xdebug",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Xperf": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "conprof": [
@@ -458,12 +626,20 @@
    "when": "2026-12-07"
   }
  ],
- "echo-pprof": [
+ "dotnet-trace": [
   {
-   "source": "https://github.com/adriannovegil/awesome-profiling",
-   "text": "echo-pprof",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "eprof": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "fgprof": [
@@ -474,6 +650,14 @@
    "when": "2026-12-07"
   }
  ],
+ "fprof": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ftrace": [
   {
    "source": "model memory",
@@ -482,11 +666,59 @@
    "when": "2026-12-06"
   }
  ],
+ "lockstat": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "magic-trace": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
    "text": "Magic Trace",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "memory_profiler": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "nvprof": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "perfmon2": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "pmu-tools": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "pprof": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-profiling",
+   "text": "echo-pprof",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -522,12 +754,52 @@
    "when": "2026-12-06"
   }
  ],
+ "ruby-prof": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "samply": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
    "text": "Samply",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "stackprof": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "toplev": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "tracemalloc": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "uftrace": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "yappi": [

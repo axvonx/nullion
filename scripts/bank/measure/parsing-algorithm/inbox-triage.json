@@ -1,4 +1,22 @@
 {
+ "Aycock–Horspool algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Aycock–Horspool: real Earley variant (practical Earley parsing), named after inventors."
+  }
+ ],
+ "BRNGLR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "BRNGLR: real binary right-nulled GLR algorithm (Scott & Johnstone)."
+  }
+ ],
  "Backtracking parser": [
   {
    "first_why": "Backtracking parser is a strategy family; no single named algorithm.",
@@ -21,6 +39,41 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Named NLP parsing method (Bod/Scha), builds parse trees from stored fragments"
+  },
+  {
+   "first_why": "Data-oriented parsing is a named NLP parsing framework; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Named NLP parsing method (Bod/Scha), builds parse trees from stored fragments"
+  }
+ ],
+ "DeRemer–Pennello algorithm": [
+  {
+   "first_why": "Real LALR lookahead computation; arguably not a parsing algorithm itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LALR(1)",
+   "outcome": "aliased to LALR parser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Efficient LALR(1) lookahead construction; a way to build LALR parsers"
+  }
+ ],
+ "Floyd–Evans production language": [
+  {
+   "first_why": "Floyd–Evans production language is a parser specification language, not clearly an algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "A notation for writing parsers, not a parsing algorithm"
   }
  ],
  "Generalized LR parsing": [
@@ -31,6 +84,15 @@
    "verdict": "alias",
    "when": "2026-12-18 01:32 UTC",
    "why": "Generalized LR parsing is GLR, spelled out."
+  }
+ ],
+ "Graham–Harrison–Ruzzo algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Graham–Harrison–Ruzzo: real general CFG parsing algorithm (GHR, 1980)."
   }
  ],
  "Graph-structured stack": [
@@ -45,6 +107,63 @@
    "why": "Data structure used inside GLR parsers, not a parsing algorithm itself"
   }
  ],
+ "Irons' algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Irons' algorithm: early 1961 general parsing algorithm, named after inventor."
+  }
+ ],
+ "LALR(k)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "LALR(k) is a real generalization of LALR(1), named variant."
+  }
+ ],
+ "LC(k)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "LC(k) is the standard name for left-corner parsing with k lookahead."
+  }
+ ],
+ "LL-regular parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "LL-regular parsing is real, standard named strategy, parallel to LR-regular."
+  }
+ ],
+ "Lang's algorithm": [
+  {
+   "first_why": "Lang's algorithm exists (tabular LR/Lang 1974), but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Bernard Lang's 1974 tabular generalized LR parsing, cited by name"
+  }
+ ],
+ "Leo's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Leo's algorithm: real Earley improvement for right recursion (Joop Leo, 1991)."
+  }
+ ],
  "PEG (parsing expression grammar)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -52,6 +171,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:46 UTC",
+   "why": ""
+  }
+ ],
+ "RNGLR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "RNGLR: real right-nulled GLR algorithm (Scott & Johnstone)."
   }
  ],
  "SGLR": [
@@ -62,6 +197,33 @@
    "verdict": "alias",
    "when": "2026-12-18 01:32 UTC",
    "why": "SGLR is scannerless GLR; the SDF/SGLR label also names a tool."
+  }
+ ],
+ "SLL(k)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "SLL(k) is a real strong LL variant; ANTLR also uses SLL mode."
+  }
+ ],
+ "Sakai's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Sakai's algorithm: real 1961 CYK-like parsing algorithm."
+  }
+ ],
+ "Samelson–Bauer algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Samelson–Bauer: real early stack-based parsing method (1959/60)."
   }
  ],
  "Scannerless Boolean Parser": [
@@ -116,6 +278,64 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "Earley parser library, a tool rather than a distinct algorithm"
+  }
+ ],
+ "head-corner parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Head-corner parsing is a real named parsing strategy."
+  }
+ ],
+ "left-recursive packrat": [
+  {
+   "first_why": "Packrat extended for left recursion; descriptive name, not standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "packrat parsing",
+   "outcome": "aliased to packrat parser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Warth et al.'s left-recursion extension of packrat parsing"
+  }
+ ],
+ "mixed strategy precedence parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Mixed strategy precedence is a real named precedence parsing method (McKeeman)."
+  }
+ ],
+ "probabilistic CYK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Probabilistic CYK is a standard named variant for PCFG parsing."
+  }
+ ],
+ "recursive ascent-descent parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Recursive ascent-descent parsing is a real named hybrid (Horspool)."
+  }
+ ],
+ "weak precedence parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Weak precedence parsing is a real named precedence method (Ichbiah and Morse)."
   }
  ]
 }

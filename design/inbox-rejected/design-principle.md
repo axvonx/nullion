@@ -31,3 +31,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Loose Coupling (suggested: leak) — Concept of coupling, not a named principle
 - Codd's 12 rules (suggested: race) — Relational database definition rules, not a software design principle
 - Principle of deferred decision (suggested: heisenbug) — Probability proof technique, not a software design principle
+
+## 2026-12-22
+
+- Codd's information principle (suggested: race) — Relational database rule (Codd), not a software design principle.
+- Compromise recording (suggested: heisenbug) — Security evaluation criterion for logging, not a design principle in scope.
+- Guaranteed access rule (suggested: race) — Codd's relational database rule, not a software design principle.

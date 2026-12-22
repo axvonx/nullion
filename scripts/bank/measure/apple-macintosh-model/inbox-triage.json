@@ -6,6 +6,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:51 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
   }
  ],
  "MacBook (13-inch)": [
@@ -15,6 +22,26 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:51 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook Air M1": [
+  {
+   "first_why": "MacBook Air (M1, 2020) is a real machine, but the chip suffix may make it a variant of MacBook Air.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MacBook Air",
+   "outcome": "aliased to MacBook Air",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "M1 2020 generation of MacBook Air; chip suffix marks a variant"
   }
  ],
  "MacBook Pro (15-inch, Aluminum)": [
@@ -23,6 +50,13 @@
    "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
    "why": ""
   }
  ],
@@ -33,6 +67,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:51 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
   }
  ],
  "MacBook Pro (17-inch, Aluminum)": [
@@ -42,6 +83,26 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:51 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook Pro with Retina display": [
+  {
+   "first_why": "Apple named it MacBook Pro (Retina, ...) as a generation of MacBook Pro; possible variant of MacBook Pro.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MacBook Pro",
+   "outcome": "aliased to MacBook Pro",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Apple's name for a MacBook Pro generation, not a separate model"
   }
  ],
  "Macintosh Centris/Quadra 610": [
@@ -77,6 +138,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:51 UTC",
    "why": "Macintosh NC was a real Apple model (Mac NC, 1990s Network Computer prototype? shipped as Mac NC 1997 Japan)"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "Macintosh NC was a real Apple Mac model (Mac NC), listed in List of Mac models."
   }
  ],
  "Power Mac G4 Graphite": [
@@ -119,6 +187,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:51 UTC",
    "why": "PowerBook 550c-era; PowerBook 500 series model, real named model"
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:09 UTC",
+   "why": "PowerBook 550c is real, but Apple's list names PowerBook 500 series; 550 is a plausible named model."
   }
  ],
  "Xserve G4 Cluster Node": [
@@ -164,6 +239,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:51 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
+   "why": ""
   }
  ],
  "iMac G3 (Slot Loading)": [
@@ -172,6 +254,13 @@
    "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:09 UTC",
    "why": ""
   }
  ]

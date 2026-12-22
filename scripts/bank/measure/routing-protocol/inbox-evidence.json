@@ -125,6 +125,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HELLO": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Hierarchical State Routing": [
   {
    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
@@ -213,6 +221,14 @@
    "when": "2026-12-07"
   }
  ],
+ "PEGASIS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "PIM-SSM": [
   {
    "source": "model memory",
@@ -227,6 +243,22 @@
    "text": "RDMAR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RIFT": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Rumor Routing": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SCION": [
@@ -244,6 +276,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SPIN": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SR-MPLS": [
   {
    "source": "https://en.wikipedia.org/wiki/Segment_routing",
@@ -252,12 +292,28 @@
    "when": "2026-12-07"
   }
  ],
+ "TEEN": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Terminode Routing": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
    "text": "Terminode Routing",
    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VINES RTP": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

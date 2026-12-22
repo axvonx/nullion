@@ -110,7 +110,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Flax Engine | Flax (auto)
 - Flixel (auto)
 - FreeSpace Open | FreeSpace 2 Source Code Project | FSO (auto)
-- Fyrox (auto)
+- Fyrox | rg3d (auto)
 - GB Studio (auto)
 - Galacean (auto)
 - Gamestudio (auto)
@@ -153,6 +153,9 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Episode Engine (auto)
 - Fancade (auto)
 - Vectarine (auto)
+- Avalanche Engine (auto)
+- Foundation Engine (auto)
+- Telltale Tool (auto)
 
 ## Heisenbug
 - Groovie (auto)
@@ -225,7 +228,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - 3D GameStudio | 3DGS | Acknex (auto)
 - Dark Engine (auto)
 - NScripter (auto)
-- C4 Engine (auto)
+- C4 Engine | Tombstone Engine (auto)
 - UbiArt Framework | UbiArt (auto)
 - Crystal Space (auto)
 - Blender Game Engine | BGE (auto)
@@ -328,7 +331,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - FWK (auto)
 - OSRE (auto)
 - Falling Everything Engine (auto)
-- BennuGD (auto)
+- BennuGD | Bennu Game Development (auto)
 - ParaEngine (auto)
 - XnGine (auto)
 - Zero Engine (auto)
@@ -339,6 +342,8 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Echo (auto)
 - Limitless Engine (auto)
 - cubacadabra (auto)
+- TyranoScript (auto)
+- Xash3D (auto)
 
 ## Bit Flip
 - Filmation | Filmation (game engine)
@@ -348,3 +353,4 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Rebel Fork Framework (suggested: heisenbug)
 - jle (suggested: heisenbug)
 - Trinity (suggested: heisenbug)
+- Naughty Dog Engine (suggested: leak)

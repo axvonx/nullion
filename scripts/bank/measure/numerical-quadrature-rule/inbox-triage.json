@@ -28,6 +28,56 @@
    "verdict": "alias",
    "when": "2026-12-18 01:32 UTC",
    "why": "Chebyshev–Gauss is another name for Gauss–Chebyshev quadrature."
+  },
+  {
+   "of": "Gauss–Chebyshev",
+   "outcome": "left: alias of 'Gauss–Chebyshev', which is no tiered answer",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Chebyshev–Gauss is the same rule as Gauss–Chebyshev."
+  }
+ ],
+ "Corrected trapezoidal rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Corrected trapezoidal rule is a named endpoint-corrected trapezoid quadrature rule."
+  }
+ ],
+ "Cowper triangle rules": [
+  {
+   "first_why": "Cowper's triangle Gauss rules are real, but plural phrasing and naming need owner check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Cowper's 1973 Gaussian quadrature rules for triangles are a published, named cubature table."
+  }
+ ],
+ "Euler–Maclaurin formula": [
+  {
+   "first_why": "Summation formula underlying quadrature corrections; not itself a node-weight rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/6",
+   "verdict": "reject",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Summation and error-expansion formula needing derivatives, not a function-sample quadrature rule."
+  }
+ ],
+ "Gander–Gautschi adaptive Lobatto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Gander–Gautschi adaptive Lobatto quadrature is a published named adaptive scheme (quadl)."
   }
  ],
  "Gauss-Jacobi mechanical quadrature": [
@@ -38,6 +88,42 @@
    "verdict": "alias",
    "when": "2026-12-18 01:32 UTC",
    "why": "MathWorld name for Gauss–Jacobi quadrature."
+  },
+  {
+   "of": "Gauss–Jacobi",
+   "outcome": "left: alias of 'Gauss–Jacobi', which is no tiered answer",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Gauss–Jacobi quadrature, historical name 'mechanical quadrature'; variant of Gauss–Jacobi."
+  }
+ ],
+ "Hardy's rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Hardy's rule is a known Newton–Cotes-type closed rule with 7 points."
+  }
+ ],
+ "Levin method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Levin method is a named quadrature for oscillatory integrals, in the Filon-type family."
+  }
+ ],
+ "Ooura–Mori quadrature": [
+  {
+   "of": "tanh–sinh",
+   "outcome": "left: alias of 'tanh–sinh', which is no tiered answer",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Ooura–Mori is a double exponential quadrature for oscillatory integrals; DE family."
   }
  ],
  "Recursive Monotone Stable Quadrature": [
@@ -64,6 +150,15 @@
    "why": "Left/right Riemann sums are standard weighted-sample integral approximation rules."
   }
  ],
+ "Smolyak–Gauss–Patterson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Smolyak sparse grid built on Gauss–Patterson nested nodes is a recognised named rule."
+  }
+ ],
  "Sparse grids": [
   {
    "outcome": "accepted",
@@ -71,6 +166,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Smolyak sparse grids are named in scope's product and sparse-grid rules."
+  }
+ ],
+ "Stroud's cube rules": [
+  {
+   "of": "Stroud's cube rules",
+   "outcome": "left: alias of \"Stroud's cube rules\", which is no tiered answer",
+   "run": "precision check 6/6",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Same as scope's listed Stroud's cube rules."
   }
  ],
  "T-Integration": [
@@ -82,6 +187,16 @@
    "run": "precision check 4/4",
    "verdict": "unsure",
    "when": "2026-12-18 01:32 UTC",
+   "why": "MathWorld-listed, but I cannot confirm what rule this names."
+  },
+  {
+   "first_why": "MathWorld-listed T-Integration; I can't verify it as a quadrature rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 6/6",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:44 UTC",
    "why": "MathWorld-listed, but I cannot confirm what rule this names."
   }
  ]

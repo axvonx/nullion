@@ -4,8 +4,8 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 
 ## Off-by-one
 - iMac | Apple iMac | iMac 17-inch | iMac 17 | iMac 20-inch | iMac 20 | iMac 21.5-inch | iMac 21.5 | iMac 24-inch | iMac 24 | iMac 27-inch | iMac 27 (auto)
-- MacBook Air | Apple MacBook Air | MBA | MacBook Air 11-inch | MacBook Air 11 | MacBook Air 13-inch | MacBook Air 13 | MacBook Air 15-inch | MacBook Air 15 | Mac air (auto)
-- MacBook Pro | Apple MacBook Pro | MBP | MacBook Pro 13-inch | MacBook Pro 13 | MacBook Pro 14-inch | MacBook Pro 14 | MacBook Pro 15-inch | MacBook Pro 15 | MacBook Pro 16-inch | MacBook Pro 16 | MacBook Pro 17-inch | MacBook Pro 17 | MacBook Pro with Touch Bar | MB Pro (auto)
+- MacBook Air | Apple MacBook Air | MBA | MacBook Air 11-inch | MacBook Air 11 | MacBook Air 13-inch | MacBook Air 13 | MacBook Air 15-inch | MacBook Air 15 | Mac air | MacBook Air M1 (auto)
+- MacBook Pro | Apple MacBook Pro | MBP | MacBook Pro 13-inch | MacBook Pro 13 | MacBook Pro 14-inch | MacBook Pro 14 | MacBook Pro 15-inch | MacBook Pro 15 | MacBook Pro 16-inch | MacBook Pro 16 | MacBook Pro 17-inch | MacBook Pro 17 | MacBook Pro with Touch Bar | MB Pro | MacBook Pro with Retina display | MacBook Pro Retina (auto)
 - Mac Pro | Apple Mac Pro | Cheese grater Mac | Cheese grater Mac Pro (auto)
 
 ## Works on my machine
@@ -159,6 +159,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - PowerBook 520c (auto)
 - iBook G3 Dual USB | iBook Dual USB (auto)
 - 12-inch MacBook (auto)
+- Macintosh NC | Mac NC (auto)
 
 ## Heisenbug
 - Macintosh Color Classic II | Color Classic II | Mac Color Classic II (auto)
@@ -198,8 +199,8 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Power Macintosh 9500 | Power Mac 9500 (auto)
 - Macintosh LC II | LC II | Mac LC II (auto)
 - Power Macintosh 5200 | Power Mac 5200 (auto)
-- Apple Network Server 700/150 (auto)
-- Apple Network Server 700/200 (auto)
+- Apple Network Server 700/150 | Network Server 700/150 (auto)
+- Apple Network Server 700/200 | Network Server 700/200 (auto)
 - Performa 460 (auto)
 - Performa 466 (auto)
 - Performa 467 (auto)
@@ -239,7 +240,6 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
   note: A Lisa 2/10 rebadged in 1985, it ran Mac software under MacWorks emulation and needed a hardware kit to square its rectangular pixels.
 
 ## Inbox
-- Macintosh NC | Mac NC (suggested: race)
 - MacBook (12-inch) | MacBook 12 (suggested: leak)
 - MacBook (13-inch) | MacBook 13 (suggested: race)
 - MacBook Pro (15-inch, Aluminum) | MacBook Pro Aluminum 15 (suggested: npe)

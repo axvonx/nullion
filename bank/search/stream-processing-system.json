@@ -23,6 +23,7 @@
  "eKuiper": "eKuiper edge stream processing engine",
  "Apache NiFi": "Apache NiFi dataflow system",
  "StreamSets Data Collector": "StreamSets Data Collector data pipeline engine",
+ "StreamBase": "StreamBase streaming platform",
  "Boyer–Moore majority vote algorithm": "Boyer Moore majority vote algorithm data streams",
  "Faust": "Faust Python stream processing library",
  "IBM InfoSphere Streams": "IBM InfoSphere Streams stream processing",
@@ -50,6 +51,11 @@
  "Streamline": "Streamline streaming analytics Hortonworks",
  "CocoIndex": "CocoIndex data transformation framework",
  "Coast": "Coast stream processing framework",
+ "Aiven for Apache Flink": "Aiven for Apache Flink managed service",
+ "Confluent Cloud for Apache Flink": "Confluent Cloud for Apache Flink managed service",
+ "Hydroflow": "Hydroflow Rust dataflow library",
+ "Storm Trident": "Apache Storm Trident",
+ "ZIO Streams": "ZIO Streams Scala library",
  "Lossy Count Algorithm": "Lossy Count algorithm frequent items streams",
  "asynchronous barrier snapshotting": "asynchronous barrier snapshotting Flink checkpointing",
  "Apache Gearpump": "Apache Gearpump real-time streaming engine",
@@ -121,5 +127,8 @@
  "Embiot": "Embiot stream processing",
  "hailstorm": "Hailstorm stream processing framework",
  "Straw": "Straw stream processing system",
+ "Noria": "Noria dataflow database research",
+ "SEEP": "SEEP stream processing Imperial College",
+ "TimeStream": "TimeStream Microsoft stream processing",
  "Gigascope": "Gigascope stream database AT&T"
 }

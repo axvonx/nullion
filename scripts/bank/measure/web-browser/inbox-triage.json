@@ -11,6 +11,100 @@
    "why": "Activate (app) is listed in Wikipedia Category:Web browsers."
   }
  ],
+ "Android Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Real stock Android browser (AOSP Browser), a product name"
+  }
+ ],
+ "Avant Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Avant Browser is a real Windows browser"
+  }
+ ],
+ "Bobcat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Bobcat is a real browser by Mikael Hallendal's... actually Bobcat was a Tcl/Tk-based browser; real but obscure"
+  }
+ ],
+ "Brave Mobile": [
+  {
+   "of": "Brave",
+   "outcome": "aliased to Brave",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Mobile version of Brave, not separate product"
+  }
+ ],
+ "Bromite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Bromite was a real Chromium-based Android browser"
+  }
+ ],
+ "Charm": [
+  {
+   "first_why": "Charm is a Mac text-based browser? uncertain; ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "No source; cannot confirm a browser named Charm"
+  }
+ ],
+ "Cyberfox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Cyberfox was a real Firefox-based browser"
+  }
+ ],
+ "Hv3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Hv3 is a real Tkhtml-based browser"
+  }
+ ],
+ "Kiwi Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Kiwi Browser is a real Android Chromium browser"
+  }
+ ],
+ "Kristall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Kristall is a real Gemini browser, but it also does not fetch web; out of scope"
+  }
+ ],
  "LibreLynx Lite": [
   {
    "first_why": "Reconstructed F-Droid package name; unclear whether a real browser product exists.",
@@ -21,6 +115,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:48 UTC",
    "why": "Reconstructed F-Droid name; cannot confirm a browser product by this name."
+  },
+  {
+   "first_why": "Reconstructed F-Droid package name; unclear whether a real browser product exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Reconstructed F-Droid name; cannot confirm a browser product by this name."
+  }
+ ],
+ "Lobo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Lobo is a real Java browser"
   }
  ],
  "MSN TV": [
@@ -30,6 +143,87 @@
    "verdict": "accept",
    "when": "2026-12-18 01:48 UTC",
    "why": "MSN TV is listed as a web browser/appliance on Wikipedia browser lists; real product."
+  },
+  {
+   "first_why": "MSN TV is a device/service; WebTV browser relation unclear, listed on Wikipedia browser lists",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Set-top web browsing product listed on Wikipedia's browser lists"
+  }
+ ],
+ "MacMosaic": [
+  {
+   "of": "Mosaic",
+   "outcome": "aliased to NCSA Mosaic",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Mac port of NCSA Mosaic"
+  }
+ ],
+ "NCSA Mosaic for X": [
+  {
+   "of": "Mosaic",
+   "outcome": "aliased to NCSA Mosaic",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "X version of NCSA Mosaic"
+  }
+ ],
+ "Netrik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Netrik is a real text-mode browser"
+  }
+ ],
+ "Openwave Mobile Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Openwave Mobile Browser is a real WAP/mobile browser"
+  }
+ ],
+ "Opera Touch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Opera Touch was a real Opera mobile browser"
+  }
+ ],
+ "Orca Browser": [
+  {
+   "first_why": "Orca Browser exists (Android) but obscure; verify",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Unsourced model recall; cannot confirm Orca Browser"
+  }
+ ],
+ "Phantom Browser": [
+  {
+   "first_why": "Phantom Browser name ambiguous, possibly made up",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Unsourced; Phantom is known as a crypto wallet, not a browser"
   }
  ],
  "PlayStation Broadband Navigator": [
@@ -39,6 +233,36 @@
    "verdict": "accept",
    "when": "2026-12-18 01:48 UTC",
    "why": "PlayStation Broadband Navigator is a real web browser for PS2."
+  }
+ ],
+ "Retawq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "retawq is a real text-mode browser"
+  }
+ ],
+ "Sidekick": [
+  {
+   "first_why": "Sidekick browser exists (productivity browser) but ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Sidekick is a real Chromium-based productivity web browser"
+  }
+ ],
+ "Slimjet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Slimjet is a real Chromium-based browser"
   }
  ],
  "Tuber": [
@@ -53,6 +277,15 @@
    "why": "Tuber: 2020 Chinese mobile browser app from Qihoo 360, briefly allowed Google access."
   }
  ],
+ "Via Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Via Browser is a real lightweight Android browser"
+  }
+ ],
  "WebTV": [
   {
    "of": "MSN TV",
@@ -61,6 +294,36 @@
    "verdict": "alias",
    "when": "2026-12-18 01:48 UTC",
    "why": "WebTV is the original name of MSN TV; the URL is not a browser name."
+  },
+  {
+   "first_why": "WebTV is a service/set-top browser; same as MSN TV, owner decides",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MSN TV",
+   "outcome": "left: alias of 'MSN TV', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "WebTV was renamed MSN TV in 2001"
+  }
+ ],
+ "WinMosaic": [
+  {
+   "of": "Mosaic",
+   "outcome": "aliased to NCSA Mosaic",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Windows port of NCSA Mosaic"
+  }
+ ],
+ "Xiaomi Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Xiaomi Browser (Mi Browser) is a real mobile browser"
   }
  ]
 }

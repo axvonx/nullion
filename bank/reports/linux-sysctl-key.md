@@ -225,3 +225,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-sysctl-key.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:37 UTC (Sonnet; its 1 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (32): debug.kprobes-optimization, dev.cdrom.autoclose, dev.cdrom.autoeject, dev.hpet.max-user-freq, dev.scsi.logging_level, fs.file-nr, fs.inotify.max_user_instances, fs.mqueue.msg_max, kernel.sched_autogroup_enabled, kernel.sched_rt_runtime_us, net.core.busy_poll, net.core.netdev_budget, net.core.rmem_default, net.core.wmem_default, net.ipv4.icmp_echo_ignore_broadcasts, net.ipv4.ip_nonlocal_bind, net.ipv4.ip_unprivileged_port_start, net.ipv4.tcp_congestion_control, net.ipv4.tcp_ecn, net.ipv4.tcp_max_syn_backlog, net.ipv4.tcp_max_tw_buckets, net.ipv4.tcp_notsent_lowat, net.ipv4.tcp_rmem, net.ipv4.tcp_sack, net.ipv4.tcp_slow_start_after_idle, net.ipv4.tcp_wmem, user.max_cgroup_namespaces, user.max_mnt_namespaces, user.max_net_namespaces, user.max_pid_namespaces, user.max_uts_namespaces, vm.laptop_mode.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-sysctl-key.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

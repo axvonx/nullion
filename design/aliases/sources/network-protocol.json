@@ -14754,6 +14754,13 @@
    "redirect": true,
    "to": "Apple Filing Protocol"
   },
+  "AIP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "AIP"
+  },
   "AMPQ": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -15699,6 +15706,13 @@
    "rcats": [],
    "redirect": true,
    "to": "NISO Circulation Interchange Protocol"
+  },
+  "Cisco Centralized Key Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CCKM"
   },
   "Cisco Resilient Ethernet Protocol": {
    "disambiguation": false,
@@ -16663,6 +16677,15 @@
    "redirect": true,
    "to": "Ethernet"
   },
+  "Encapsulating Security Payload": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "IPsec"
+  },
   "Enhanced igrp": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -16907,6 +16930,13 @@
    "redirect": true,
    "to": "Transmission Control Protocol"
   },
+  "FIX Performance Session Layer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FIX trading protocol": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -17149,6 +17179,13 @@
    "rcats": [],
    "redirect": true,
    "to": "FlexE"
+  },
+  "Flight Message Transfer Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "FoIP": {
    "disambiguation": false,
@@ -17544,6 +17581,13 @@
    "rcats": [],
    "redirect": true,
    "to": "H.248"
+  },
+  "H.324M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "HART Communication Protocol": {
    "disambiguation": false,
@@ -18517,6 +18561,13 @@
    "redirect": false,
    "to": null
   },
+  "IP over P2P": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "IP with encryption": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -18816,6 +18867,13 @@
    "redirect": true,
    "to": "Fiber Distributed Data Interface"
   },
+  "ISO Transport Protocol Class 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ISO Transport Service on top of TCP": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -18934,6 +18992,16 @@
    "rcats": [],
    "redirect": true,
    "to": "Cisco Discovery Protocol"
+  },
+  "Infrared Data Association": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "IrDA"
   },
   "Instant Messaging and Presence Service": {
    "disambiguation": false,
@@ -19364,6 +19432,13 @@
    ],
    "redirect": true,
    "to": "Lisp (programming language)"
+  },
+  "LLDP Media Endpoint Discovery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "LON": {
    "disambiguation": true,
@@ -20134,6 +20209,13 @@
    "redirect": true,
    "to": "Point-to-Point Protocol"
   },
+  "Multipath Transmission Control Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Multiple Access Protocol over SONET/SDH": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -20175,6 +20257,17 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "NAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Nas (disambiguation)"
   },
   "NAS/LAC": {
    "disambiguation": false,
@@ -20634,6 +20727,13 @@
    "redirect": true,
    "to": "Order One Network Protocol"
   },
+  "OPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "OPA"
+  },
   "OPTIONS request": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -20800,6 +20900,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Optimized Link State Routing Protocol"
+  },
+  "Omni-Path Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Omni-Path"
   },
   "OpLocks": {
    "disambiguation": false,
@@ -21120,6 +21227,13 @@
    "redirect": true,
    "to": "Xerox Network Systems"
   },
+  "Packet Level Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Packet Radio Network": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -21147,6 +21261,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Password Authentication Protocol"
+  },
+  "People+Content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Perspectives Project": {
    "disambiguation": false,
@@ -21359,6 +21480,13 @@
    "redirect": true,
    "to": "Simple Mail Transfer Protocol"
   },
+  "Post Office Protocol version 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Ppp-udeb": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -21525,6 +21653,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Wi-Fi Protected Setup"
+  },
+  "RADIUS over TLS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "RAPR": {
    "disambiguation": false,
@@ -21955,6 +22090,13 @@
    "rcats": [],
    "redirect": true,
    "to": "WHOIS"
+  },
+  "Radio Frequency Communication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "RadiusServer": {
    "disambiguation": false,
@@ -22726,6 +22868,13 @@
    "redirect": true,
    "to": "Transport Layer Security"
   },
+  "ST2": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ST2"
+  },
   "STANAG 4482": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -23193,6 +23342,13 @@
    "to": "SOCKS"
   },
   "Software-Defined Video over Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sony 9-Pin Protocol": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -24880,6 +25036,13 @@
    "redirect": true,
    "to": "Common Management Information Protocol"
   },
+  "XG-PON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10G-PON"
+  },
   "XMODEM-CRC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -25200,6 +25363,13 @@
    "to": null
   },
   "pfsync.4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "six to four": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

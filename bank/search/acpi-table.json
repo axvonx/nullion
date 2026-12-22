@@ -19,6 +19,7 @@
  "TCPA": "ACPI TCPA Trusted Computing Platform Alliance table",
  "WDDT": "ACPI WDDT Watchdog Descriptor Table",
  "ACPI RAS Feature Table": "ACPI RAS Feature Table RASF",
+ "CRAT": "ACPI CRAT Component Resource Attribute Table",
  "ERST": "ACPI ERST Error Serialization Table",
  "DBG2": "ACPI DBG2 Debug Port Table 2",
  "MSDM": "ACPI MSDM Microsoft Data Management table",
@@ -80,5 +81,6 @@
  "CC Event Log Table": "ACPI CC Event Log Table CCEL",
  "SVKL": "ACPI SVKL Storage Volume Key Location Table",
  "Storage Volume Key Location Table": "ACPI Storage Volume Key Location Table SVKL",
+ "NHLT": "ACPI NHLT Non-HDA Link Table audio",
  "WPBT": "ACPI WPBT Windows Platform Binary Table"
 }

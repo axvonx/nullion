@@ -97,6 +97,12 @@
  "AREXPORT": "AREXPORT 3D file format",
  "SC4Model": "SimCity 4 SC4Model file format",
  "PLOT3D": "PLOT3D grid data format CFD",
+ "ASF/AMC": "ASF AMC Acclaim motion capture skeleton format",
+ "BGEO": "Houdini BGEO geometry file format",
+ "HTR": "HTR hierarchical translation rotation motion capture format",
+ "M2": "M2 World of Warcraft model format",
+ "PCD": "PCD Point Cloud Data file format",
+ "VTK": "VTK Visualization Toolkit legacy file format",
  "Assbin": "Assimp binary 3D asset format Assbin",
  "Assjson": "Assimp JSON 3D asset format Assjson",
  "Assxml": "Assimp XML 3D asset format Assxml",
@@ -171,5 +177,8 @@
  "3DML": "3DML 3D markup language file format",
  "XMT": "XMT MPEG-4 Extensible 3D scene format",
  "XVRML": "XVRML XML VRML 3D format",
+ "DMX": "DMX Valve Data Model Exchange Source 2 format",
+ "SMF": "SMF Spring engine map format",
+ "TRC": "TRC Vicon motion capture trajectory format",
  "NDO": "NDO 3D model file format"
 }

@@ -1316,3 +1316,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - JIDM | Joint Inter-Domain Management (suggested: heisenbug) — Management specification/architecture, not a protocol.
 - OpenPGP (suggested: race) — Message format standard; formats are out
 - UnAPI (suggested: heisenbug) — Web API specification; APIs are out
+
+## 2026-12-22
+
+- Bell 202 (suggested: heisenbug) — Modem standard (modulation), not a network protocol.
+- Cisco Compatible EXtensions (suggested: heisenbug) — Vendor certification program for Wi-Fi extensions, not a single protocol.
+- New IP (suggested: race) — Proposed Huawei architecture, never specified as a protocol standard.

@@ -225,6 +225,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/timekeeping-bug.md: 5.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 06:05 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): 19100 bug, 9/9/99 problem, Airbus A350 149-hour bug, Azure leap day outage, HFS 2040 problem, Honda clock 2022 bug, ISO week-year bug, Qantas Amadeus leap second outage, Year 2000 leap year problem, Year 2262 problem, jiffies wraparound.
+- Folded into an existing answer as an alias (2): Cassandra TTL 2038 problem -> Year 2038 problem, MySQL TIMESTAMP 2038 limit -> Year 2038 problem.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 11/12 sampled answers are members (92%); 9/12 also have an acceptable tier. Not members: NTP era rollover (Duplicate of the NTP era rollover 2036 entry. It names the same family with the year dropped, so it is a variant of an existing answer.).

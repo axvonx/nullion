@@ -283,3 +283,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Triangle counting | triangles (suggested: leak) — Problem or property name, not a named algorithm.
 - Context-free language reachability (suggested: heisenbug) — Algorithmic problem in program analysis, not a named algorithm.
 - MaMF (suggested: heisenbug) — DNA motif-finding search algorithm; input is not a graph.
+
+## 2026-12-22
+
+- Bridge-finding | bridge (suggested: race) — Task description and graph concept, not a named algorithm.

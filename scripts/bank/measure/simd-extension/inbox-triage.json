@@ -9,6 +9,81 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "Intel's vendor brand for its VNNI/BF16 SIMD instruction extensions; brand names count."
+  },
+  {
+   "first_why": "Intel marketing umbrella for AVX-512 VNNI/BF16; not clearly its own extension, so owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): HiFi (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:55 UTC",
+   "why": "Intel's vendor brand for its VNNI/BF16 SIMD instruction extensions; brand names count."
+  }
+ ],
+ "HiFi": [
+  {
+   "outcome": "left: the precision guard flagged it (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): HiFi (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:55 UTC",
+   "why": "Cadence Tensilica HiFi is a real DSP core family with SIMD instruction extensions."
+  }
+ ],
+ "MIPS DSP ASE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): HiFi (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:55 UTC",
+   "why": "MIPS DSP ASE is a real MIPS SIMD-style DSP extension."
+  }
+ ],
+ "Paired singles": [
+  {
+   "first_why": "MIPS-3D paired-single is a data format/feature, not clearly a named extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): HiFi (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:55 UTC",
+   "why": "Gekko/Broadway PowerPC paired-single SIMD float extension, named by its vendor"
+  }
+ ],
+ "RISC-V P extension": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): HiFi (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:55 UTC",
+   "why": "RISC-V P (packed SIMD) extension is a real named extension."
+  }
+ ],
+ "SVE2.1": [
+  {
+   "first_why": "SVE2.1 is a real Arm version of SVE2; separate extension or alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SVE2",
+   "outcome": "aliased to SVE2",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): HiFi (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:55 UTC",
+   "why": "SVE2.1 is a version of SVE2"
+  }
+ ],
+ "VMX128": [
+  {
+   "first_why": "VMX128 is Xbox 360 AltiVec variant; separate extension or alias of AltiVec unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AltiVec",
+   "outcome": "aliased to AltiVec",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): HiFi (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:55 UTC",
+   "why": "Xbox 360 Xenon variant of VMX/AltiVec with 128 registers"
   }
  ]
 }

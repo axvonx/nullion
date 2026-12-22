@@ -1,4 +1,52 @@
 {
+ "Adaptive MALA": [
+  {
+   "first_why": "Adaptive MALA exists as a variant but is generic; unclear as a distinct name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Named adaptive MALA variant in the literature (Atchadé 2006); adaptive variants are in scope"
+  }
+ ],
+ "Adaptive rejection Metropolis sampling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "ARMS, Gilks et al. 1995, real MCMC sampler."
+  }
+ ],
+ "Carlin-Chib method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Carlin-Chib 1995 trans-dimensional MCMC method for model selection."
+  }
+ ],
+ "ChEES-HMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "ChEES-HMC is a real adaptive HMC variant (Hoffman et al. 2021)."
+  }
+ ],
+ "DREAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "DREAM (DiffeRential Evolution Adaptive Metropolis) by Vrugt is a real MCMC sampler."
+  }
+ ],
  "Differential Evolution Metropolis (DEMetropolis)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -6,6 +54,95 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:40 UTC",
+   "why": ""
+  }
+ ],
+ "Directed loop algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Directed loop algorithm is a real quantum Monte Carlo update scheme (Syljuåsen-Sandvik)."
+  }
+ ],
+ "Event-chain Monte Carlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Event-chain Monte Carlo is a real rejection-free MCMC (Bernard, Krauth)."
+  }
+ ],
+ "Evolutionary Monte Carlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Evolutionary Monte Carlo (Liang & Wong) is a population MCMC method."
+  }
+ ],
+ "Glauber dynamics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Glauber dynamics is a Gibbs-type MCMC for Ising sampling."
+  }
+ ],
+ "Griddy Gibbs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Griddy Gibbs (Ritter & Tanner) is a real Gibbs variant."
+  }
+ ],
+ "Invaded cluster algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Invaded cluster algorithm (Machta) is a real cluster MCMC."
+  }
+ ],
+ "Kawasaki dynamics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Kawasaki dynamics is a conserved-order-parameter Metropolis-type MCMC."
+  }
+ ],
+ "Kernel adaptive Metropolis-Hastings": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Kernel adaptive Metropolis-Hastings (Sejdinovic et al. 2014) is real."
+  }
+ ],
+ "Langevin Monte Carlo": [
+  {
+   "of": "MALA",
+   "outcome": "aliased to Metropolis-adjusted Langevin algorithm",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Langevin Monte Carlo commonly refers to MALA/ULA family; same method."
   }
  ],
  "Laplace Dynamic HMC": [
@@ -19,6 +156,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:31 UTC",
    "why": "Dynamic-trajectory-length variant of Laplace HMC"
+  },
+  {
+   "first_why": "Laplace-based dynamic HMC for latent Gaussian models, but it is a blackjax module name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Laplace HMC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Dynamic-trajectory-length variant of Laplace HMC"
   }
  ],
  "Laplace HMC": [
@@ -31,6 +179,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "Real HMC variant using an embedded Laplace approximation (Margossian et al.)"
+  }
+ ],
+ "Latent slice sampling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Latent slice sampling (Li & Walker) is a real slice variant."
+  }
+ ],
+ "Loop algorithm": [
+  {
+   "of": "Loop algorithm",
+   "outcome": "left: alias of 'Loop algorithm', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Self-referential; loop algorithm is a real cluster MCMC (Evertz)."
   }
  ],
  "Marginal Latent Gaussian": [
@@ -54,6 +221,24 @@
    "why": "Metropolis light transport is a named Metropolis-Hastings-based rendering algorithm."
   }
  ],
+ "Metropolis-Hastings-Green": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Metropolis-Hastings-Green is Green's generalization used for RJMCMC."
+  }
+ ],
+ "Microcanonical Hamiltonian Monte Carlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Microcanonical HMC (Robnik et al.) is a real sampler."
+  }
+ ],
  "Multicanonical ensemble": [
   {
    "first_why": "Multicanonical ensemble is the ensemble; the sampling method is multicanonical sampling, which is listed.",
@@ -74,6 +259,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:40 UTC",
+   "why": ""
   }
  ],
  "NUTS (NumPyro)": [
@@ -83,6 +275,67 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:40 UTC",
+   "why": ""
+  }
+ ],
+ "Neal's Algorithm 8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Neal's Algorithm 8 is a named MCMC for Dirichlet process mixtures."
+  }
+ ],
+ "Particle Gibbs with ancestor sampling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "PGAS (Lindsten et al.) is a real particle Gibbs variant."
+  }
+ ],
+ "Polar slice sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Polar slice sampler (Roberts & Rosenthal) is a real slice variant."
+  }
+ ],
+ "Population MCMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Population MCMC is a recognised family of multi-chain samplers."
+  }
+ ],
+ "Randomized HMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Randomized HMC is a real named HMC variant."
+  }
+ ],
+ "Reflective slice sampling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Reflective slice sampling is described by Neal 2003."
   }
  ],
  "Schrödinger–Föllmer sampler": [
@@ -92,6 +345,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "Schrödinger–Föllmer sampler is a named sampling method, though not strictly a Markov chain."
+  }
+ ],
+ "Shrinking rank slice sampling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Shrinking-rank slice sampling (Thompson & Neal) is real."
   }
  ],
  "Snaper HMC": [
@@ -104,6 +366,34 @@
    "why": "SNAPER HMC is an adaptive HMC scheme; the name given is an API call."
   }
  ],
+ "Split HMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Split HMC (Shahbaba et al.) is a real variant."
+  }
+ ],
+ "Split-merge sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Split-merge sampler (Jain & Neal) is a real MCMC for mixtures."
+  }
+ ],
+ "Systematic-scan Gibbs sampler": [
+  {
+   "of": "Gibbs sampling",
+   "outcome": "aliased to Gibbs sampling",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Systematic-scan is the standard Gibbs scan variant."
+  }
+ ],
  "UncalibratedLangevin": [
   {
    "first_why": "Langevin kernel in TFP; likely an MALA kernel, but the name is an API class.",
@@ -114,6 +404,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:31 UTC",
    "why": "TFP API class name; scope excludes API calls, like EnsembleSampler"
+  }
+ ],
+ "Underdamped Langevin Monte Carlo": [
+  {
+   "first_why": "Underdamped Langevin MC is real but overlaps with kinetic Langevin/HMC names.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Real named sampler (Cheng et al. 2018); kinetic Langevin is a synonym, not another answer"
+  }
+ ],
+ "Walk move": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Walk move is an ensemble move (Goodman-Weare) in emcee."
   }
  ],
  "adjusted_mclmc_dynamic": [

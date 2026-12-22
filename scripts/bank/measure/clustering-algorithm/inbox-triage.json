@@ -1,4 +1,31 @@
 {
+ "Adaptive Resonance Theory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Adaptive resonance theory is listed in scope under competitive and neural."
+  }
+ ],
+ "AutoClass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "AutoClass is a real Bayesian mixture-model clustering system (Cheeseman & Stutz)."
+  }
+ ],
+ "Bayesian Hierarchical Clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Heller & Ghahramani's hierarchical clustering algorithm; real and in scope."
+  }
+ ],
  "Conceptual clustering": [
   {
    "first_why": "Paradigm covering COBWEB etc., not a single named algorithm.",
@@ -11,6 +38,24 @@
    "why": "Paradigm covering COBWEB and others, not a single algorithm"
   }
  ],
+ "DBCLASD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "DBCLASD is a real distribution-based density clustering algorithm (Xu et al. 1998)."
+  }
+ ],
+ "DBSCAN++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "DBSCAN++ is named explicitly in scope as an In variant."
+  }
+ ],
  "Dendrite method": [
   {
    "first_why": "Real 1960s clustering method (Dendrite method), obscure; confirm it is a named algorithm.",
@@ -21,6 +66,26 @@
    "verdict": "accept",
    "when": "2026-12-18 01:23 UTC",
    "why": "Caliński–Harabasz 1974 MST-based clustering method, a real named algorithm"
+  },
+  {
+   "first_why": "Real 1960s clustering method (Dendrite method), obscure; confirm it is a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Caliński–Harabasz 1974 MST-based clustering method, a real named algorithm"
+  }
+ ],
+ "Dirichlet Process Mixture Model": [
+  {
+   "of": "Dirichlet process mixtures",
+   "outcome": "left: alias of 'Dirichlet process mixtures', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Same as scope's model-based Dirichlet process mixtures."
   }
  ],
  "Expectation–maximization algorithm": [
@@ -47,6 +112,15 @@
    "why": "Family of methods; fuzzy c-means is the named algorithm"
   }
  ],
+ "GDBSCAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "GDBSCAN is a real generalized density-based clustering algorithm (Sander et al.)."
+  }
+ ],
  "Information bottleneck method": [
   {
    "first_why": "Information bottleneck is a general method; used for clustering but not clearly a clustering algorithm.",
@@ -71,6 +145,33 @@
    "why": "Generic approach; specific algorithms like GMM by EM are answers"
   }
  ],
+ "OPTICS-Xi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "OPTICS-xi is named in scope as an In variant."
+  }
+ ],
+ "ORCLUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "ORCLUS is a real arbitrarily oriented subspace clustering algorithm (Aggarwal & Yu)."
+  }
+ ],
+ "Quick Shift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Quick Shift is listed in scope under mode-seeking."
+  }
+ ],
  "Sequence clustering": [
   {
    "first_why": "Broad topic (sequence clustering), not clearly a single named algorithm.",
@@ -81,6 +182,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:23 UTC",
    "why": "Task or topic (clustering biological sequences), not a named algorithm"
+  }
+ ],
+ "Spectral Co-clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Spectral co-clustering is explicitly In under co-clustering algorithms."
+  }
+ ],
+ "WaveCluster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "WaveCluster is listed in scope under grid and subspace."
   }
  ]
 }

@@ -45,6 +45,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DeLorean.js": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "DerivableJS": [
   {
    "source": "https://github.com/mariusandra/awesome-react-state-management",
@@ -73,6 +81,14 @@
    "text": "Easy React State",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Elf": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Eventrix": [
@@ -171,6 +187,14 @@
    "when": "2026-12-06"
   }
  ],
+ "McFly": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Microstate": [
   {
    "source": "https://github.com/prodo-dev/state-management",
@@ -193,6 +217,14 @@
    "text": "mobx.dart",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NgRx SignalStore": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Prodo": [
@@ -355,6 +387,14 @@
    "text": "westore",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XState Store": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Zedux": [

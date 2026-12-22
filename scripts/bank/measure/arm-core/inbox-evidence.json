@@ -30,12 +30,85 @@
    "when": "2026-12-06"
   }
  ],
+ "ARM1156": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "Thumb-2 technology was introduced in the ARM1156 core",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM11",
+   "text": "ARM1156, introduced Thumb2 instructions",
+   "under": "ARM11; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM1156T2F-S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM11",
+   "text": "ARM1136J(F)-S, ARM1156T2(F)-S, ARM1176JZ(F)-S, and ARM11MPCore",
+   "under": "ARM11; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "text": "ARM1156T2(F)-S | 9-stage pipeline, SIMD, Thumb-2",
+   "under": "List of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM11MPCore": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM11",
+   "text": "ARM1136J(F)-S, ARM1156T2(F)-S, ARM1176JZ(F)-S, and ARM11MPCore",
+   "under": "ARM11; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "text": "ARM11MPCore | As ARM1136EJ(F)-S, 1–4 core SMP",
+   "under": "List of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "ARM2": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
    "text": "ARM2aS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ARM250": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "ARM2, ARM250, ARM3",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "text": "ARM250 | Integrated MEMC (MMU), graphics and I/O processor.",
+   "under": "List of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM60": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "text": "ARM60 | ARMv3 first to support 32-bit memory address space",
+   "under": "List of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "ARM600": [
@@ -52,6 +125,22 @@
    "text": "ARM610",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ARM700": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM7",
+   "text": "The ARM7 core family consists of ARM700, ARM710, ARM7DI, ARM710a, ARM720T",
+   "under": "ARM7; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "text": "ARM700 | coprocessor bus (for FPA11 floating-point unit)",
+   "under": "List of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "ARM710": [
@@ -78,6 +167,31 @@
    "when": "2026-12-06"
   }
  ],
+ "ARM7DI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "The difference between the ARM7DI and ARM7DMI cores",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM7",
+   "text": "The ARM7 core family consists of ARM700, ARM710, ARM7DI, ARM710a, ARM720T",
+   "under": "ARM7; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM7DMI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "The difference between the ARM7DI and ARM7DMI cores",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "ARM7EJ-S": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
@@ -86,12 +200,30 @@
    "when": "2026-12-06"
   }
  ],
+ "ARM7TDI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM7",
+   "text": "dual ARM7TDI cores",
+   "under": "ARM7; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "ARM8": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
    "text": "ARM8",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ARM810": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "text": "ARM810 | 5-stage pipeline, static branch prediction",
+   "under": "List of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "ARM966E-S": [
@@ -118,6 +250,135 @@
    "when": "2026-12-06"
   }
  ],
+ "ARM9E-S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM9",
+   "text": "The ARM9 core family consists of ARM9TDMI, ARM940T, ARM9E-S, ARM966E-S, ARM920T",
+   "under": "ARM9; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM9EJ-S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "in ARM9EJ-S and ARM7EJ-S core names",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM9",
+   "text": "ARM946E-S, ARM9EJ-S, ARM926EJ-S, ARM968E-S, ARM996HS",
+   "under": "ARM9; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Everest": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Everest |rowspan=\"2\"|2022 |ARMv8.6‑A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Mistral": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Mistral |ARMv8.2‑A |{{dunno}} |3-wide |12",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Sawtooth": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Sawtooth |ARMv8.6‑A |{{dunno}} |4-wide",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Tempest": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Tempest |ARMv8.3‑A |{{dunno}} |3-wide |12",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Thunder": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Thunder |ARMv8.4‑A |{{dunno}} |3-wide |12",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Twister": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "Apple Cyclone (A7)/Typhoon (A8, A8X)/Twister (A9, A9X)",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! Twister | 2015 | ARMv8.0‑A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Typhoon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "Apple Cyclone (A7)/Typhoon (A8, A8X)/Twister (A9, A9X)",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! Typhoon | 2014 | ARMv8.0‑A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Vortex": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Vortex |rowspan=\"2\"|2018 |ARMv8.3‑A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Apple Zephyr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Zephyr |ARMv8.0‑A |{{dunno}} |3-wide |12",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Applied Micro Helix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Helix | 2014 || {{dunno}}",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Arm C1": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
@@ -132,6 +393,13 @@
    "text": "Avalanche",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!Avalanche |rowspan=\"2\"|2021 |ARMv8.6‑A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Blizzard": [
@@ -154,6 +422,31 @@
    "text": "Broadcom Brahma-B15",
    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cavium ThunderX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "Nvidia Denver 1/2, Cavium ThunderX, AMD K12",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!ThunderX | 2014 | ARMv8-A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cavium ThunderX2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "Cavium ThunderX2",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Cortex-A12": [
@@ -238,6 +531,15 @@
    "when": "2026-12-06"
   }
  ],
+ "Cortex-M42": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_Cortex-M",
+   "text": "The Cortex-M42 core was announced in November 2026 and based on the Armv8.1-M architecture",
+   "under": "ARM Cortex-M; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Cortex-M52": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
@@ -260,6 +562,14 @@
    "text": "Cortex-R82",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cortex-X1C": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Denver 2": [
@@ -408,6 +718,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Kryo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! rowspan=\"2\" |Kryo 200 | rowspan=\"2\" | 2016",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! rowspan=\"2\" |Kryo 300 | rowspan=\"2\" |2017",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! rowspan=\"2\" |Kryo 400 | rowspan=\"2\" |2018",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! rowspan=\"2\" |Kryo 500 | rowspan=\"2\" |2019",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! rowspan=\"2\" |Kryo 600 | rowspan=\"2\" |2020",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Lightning": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
@@ -444,12 +791,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Marvell ThunderX3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "Marvell ThunderX3 (v8.3+)",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Mongoose": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Neoverse E2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_Neoverse",
+   "text": "Neoverse E2 is derived from the Cortex-A510 and implements",
+   "under": "ARM Neoverse; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "text": "ARM Neoverse E2, ARM Neoverse N2, ARM Neoverse V2",
+   "under": "ARM architecture family; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "text": "Neoverse E2 Neoverse N2",
+   "under": "List of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Qualcomm Krait": [
@@ -480,6 +859,51 @@
    "text": "Qualcomm Scorpion",
    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Samsung M1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! M1 | 2016 | ARMv8-A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Samsung M2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!M2 |2017 |ARMv8-A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Samsung M3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! M3 | 2018 | ARMv8.2-A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Samsung M4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "! M4 |2019 |ARMv8.2-A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Samsung M5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "text": "!M5 |2020 |ARMv8.2-A",
+   "under": "Comparison of ARM processors; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Scorpion": [
@@ -514,22 +938,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
    "text": "X-Gene",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "X-Gene 2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
-   "text": "X-Gene 2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "X-Gene 3": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
-   "text": "X-Gene 3 [ 76 ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

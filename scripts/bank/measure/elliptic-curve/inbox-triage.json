@@ -8,6 +8,15 @@
    "why": "Curve family category on neuromancer.sk, not a specific named curve."
   }
  ],
+ "BLS48-581": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "BLS48-581 is a real pairing-friendly curve, used in the MIRACL library."
+  }
+ ],
  "BN": [
   {
    "outcome": "rejected",
@@ -17,6 +26,24 @@
    "why": "Family label (Barreto-Naehrig), not a specific curve; BN254 is the named curve."
   }
  ],
+ "BN462": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "BN462 is a real pairing-friendly Barreto-Naehrig curve, used in the ISO/IEC 15946-5 and IETF pairing drafts."
+  }
+ ],
+ "Bandersnatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Bandersnatch is a real curve (Ethereum Verkle trees), defined in a paper."
+  }
+ ],
  "Brainpool": [
   {
    "outcome": "rejected",
@@ -24,6 +51,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "Category/family name on curve catalogues, not a single curve; specific ones are brainpoolP256r1 etc."
+  }
+ ],
+ "CP6-782": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "CP6-782 is a real Cocks-Pinch curve named in the libsnark/ZEXE literature."
+  }
+ ],
+ "Curve3617": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Curve3617 is a real Bernstein-style curve (M-221 family, SafeCurves)."
+  }
+ ],
+ "Curve9767": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Curve9767 is a real Pornin curve over F_{9767^19}."
+  }
+ ],
+ "Ed-on-BLS12-377": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Ed-on-BLS12-377 is a real curve from the Zexe paper and arkworks."
   }
  ],
  "KSS": [
@@ -44,6 +107,24 @@
    "why": "Family label (Miyaji-Nakabayashi-Takano), not a specific curve; MNT4-753 is."
   }
  ],
+ "MNT4-298": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "MNT4-298 is a real Miyaji-Nakabayashi-Takano pairing curve."
+  }
+ ],
+ "MNT6-298": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "MNT6-298 is a real MNT pairing curve."
+  }
+ ],
  "NUMS": [
   {
    "outcome": "rejected",
@@ -51,6 +132,88 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "Category of curves (NUMS) on catalogues, not a specific curve name."
+  }
+ ],
+ "Tweedledee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Tweedledee is the real name of one curve in the Pasta cycle (Pasta/Halo), paired with Tweedledum."
+  }
+ ],
+ "Tweedledum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Tweedledum is a real curve in the Tweedledum/Tweedledee cycle for Halo."
+  }
+ ],
+ "Wei25519": [
+  {
+   "of": "Curve25519",
+   "outcome": "aliased to Curve25519",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Wei25519 is the Weierstrass form of Curve25519, the same curve."
+  }
+ ],
+ "id-GostR3410-2001-CryptoPro-A-ParamSet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "A real GOST R 34.10-2001 CryptoPro parameter set curve, named in RFC 4357."
+  }
+ ],
+ "id-tc26-gost-3410-2012-256-paramSetA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "A real TC26 GOST R 34.10-2012 curve parameter set, from RFC 7836."
+  }
+ ],
+ "prime192v2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "prime192v2 is a real X9.62 curve."
+  }
+ ],
+ "prime239v1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "prime239v1 is a real X9.62 curve."
+  }
+ ],
+ "secp112r1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "secp112r1 is a real SEC 2 curve."
+  }
+ ],
+ "secq256k1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "secq256k1 is a real curve, the secp256k1 cycle partner, used in Zero-knowledge circuits (Secq)."
   }
  ]
 }

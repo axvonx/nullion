@@ -7,12 +7,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Cascaded shadow maps": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Cube mapping": [
   {
    "source": "https://en.wikipedia.org/wiki/Cube_mapping",
    "text": "Method of environment mapping in computer graphics",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Fast Phong shading": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Hanrahan–Krueger": [
@@ -37,12 +65,84 @@
    "when": "2026-12-06"
   }
  ],
+ "Inferred lighting": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Irradiance caching": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Microfacet model": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
    "text": "microfacets",
    "via": "authority-finds.py (shading-technique.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Per-vertex lighting": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Percentage-closer filtering": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Percentage-closer soft shadows": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ray marching": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Schlick's approximation": [
@@ -75,6 +175,20 @@
    "text": "Environment mapping technique",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Variance shadow maps": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Ward anisotropic model": [

@@ -204,3 +204,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/memory-consistency-model.md: 5.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:41 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): DRFrlx, RISC-V Ztso, Delayed consistency, z/Architecture storage model.
+- Folded into an existing answer as an alias (3): DRF-SC -> DRF-0, Rust memory model -> C++11 memory model, Data-race-free -> DRF-0.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/memory-consistency-model.md: 4.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

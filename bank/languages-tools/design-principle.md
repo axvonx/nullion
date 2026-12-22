@@ -55,6 +55,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Favor composition over inheritance (auto)
 - High cohesion | Cohesion (auto)
 - Low Coupling | Coupling (auto)
+- Program to an interface (auto)
 
 ## Memory leak
 - Amdahl's law | Amdahl's argument | Amdahl law (auto)
@@ -70,6 +71,10 @@ id: design-principle · domain: languages-tools · status: approved
 - Everything is a file (auto)
 - Privilege separation (auto)
 - The Zen of Python | Zen of Python | PEP 20 | Import this (auto)
+- Rule of clarity (auto)
+- Rule of economy (auto)
+- Rule of modularity (auto)
+- Rule of simplicity (auto)
 
 ## Race condition
 - Gall's law (auto)
@@ -80,6 +85,12 @@ id: design-principle · domain: languages-tools · status: approved
 - Design by contract | DbC | Programming by contract (auto)
 - Local-first software (auto)
 - Offensive programming (auto)
+- Tolerant Reader (auto)
+- Let it crash (auto)
+- Rule of parsimony (auto)
+- Rule of repair (auto)
+- Rule of silence (auto)
+- Zero-overhead principle (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
@@ -91,7 +102,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Psychological acceptability (auto)
 - Zero, one, infinity rule (auto)
 - Gustafson's law | Gustafson–Barsis law | Gustafson–Barsis's law | Gesetz von Gustafson-Barsis (auto)
-- Stable abstractions principle (auto)
+- Stable abstractions principle | SAP (auto)
 - Common closure principle | CCP (auto)
 - Common reuse principle | CRP (auto)
 - Reuse/release equivalence principle | REP (auto)
@@ -127,4 +138,4 @@ id: design-principle · domain: languages-tools · status: approved
 ## Inbox
 - Avoid premature optimization (suggested: npe)
 - DRY (Don't Repeat Yourself) | Keep things DRY (suggested: npe)
-- Tolerant Reader (suggested: race)
+- Physical data independence (suggested: race)

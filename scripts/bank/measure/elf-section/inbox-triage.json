@@ -1,4 +1,368 @@
 {
+ ".ARM.exidx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "ARM EHABI unwind index section"
+  }
+ ],
+ ".ARM.extab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "ARM EHABI exception table section"
+  }
+ ],
+ ".altinstr_replacement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Linux kernel alternatives replacement section"
+  }
+ ],
+ ".altinstructions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Linux kernel alternatives records section"
+  }
+ ],
+ ".data.rel.ro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "GNU ld/gcc relro data section"
+  }
+ ],
+ ".debug_line_str": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "DWARF 5 line string section"
+  }
+ ],
+ ".debug_loc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "DWARF 2-4 location lists section"
+  }
+ ],
+ ".debug_loclists": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "DWARF 5 location lists section"
+  }
+ ],
+ ".debug_macro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "DWARF macro information section"
+  }
+ ],
+ ".debug_pubnames": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "DWARF public names section"
+  }
+ ],
+ ".debug_rnglists": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "DWARF 5 range lists section"
+  }
+ ],
+ ".debug_str_offsets": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "DWARF 5 string offsets section"
+  }
+ ],
+ ".debug_types": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "DWARF 4 type units section"
+  }
+ ],
+ ".exit.text": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Linux kernel exit code section"
+  }
+ ],
+ ".gdb_index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "GDB index section documented by GDB/binutils"
+  }
+ ],
+ ".gnu.attributes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "GNU object attributes section"
+  }
+ ],
+ ".gnu.conflict": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Prelink conflict section, in binutils/glibc"
+  }
+ ],
+ ".gnu.liblist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Prelink library list section"
+  }
+ ],
+ ".gnu.version_d": [
+  {
+   "of": ".gnu.version_d",
+   "outcome": "left: alias of '.gnu.version_d', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Real section; .gnu.version_d is the canonical name"
+  }
+ ],
+ ".gnu.warning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "GNU link-time warning section"
+  }
+ ],
+ ".group": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "ELF gABI section group"
+  }
+ ],
+ ".head.text": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Linux kernel head code section"
+  }
+ ],
+ ".igot.plt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "binutils IFUNC GOT section"
+  }
+ ],
+ ".iplt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "binutils IFUNC PLT section"
+  }
+ ],
+ ".jcr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "GCJ Java class registration section"
+  }
+ ],
+ ".llvm_addrsig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "LLVM address-significance table section"
+  }
+ ],
+ ".note.package": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Package metadata note section"
+  }
+ ],
+ ".orc_unwind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Linux kernel ORC unwind section"
+  }
+ ],
+ ".plt.sec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "IBT secure PLT section"
+  }
+ ],
+ ".rel.text": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Standard REL relocation section for .text"
+  }
+ ],
+ ".rela.data": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Standard RELA relocation section for .data"
+  }
+ ],
+ ".rela.eh_frame": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Standard RELA relocation section for .eh_frame"
+  }
+ ],
+ ".riscv.attributes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "RISC-V ELF psABI attributes section"
+  }
+ ],
+ ".smp_locks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Linux kernel SMP lock prefix locations section"
+  }
+ ],
+ ".stabstr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Stabs string table section"
+  }
+ ],
+ ".stack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Listed in scope sub-kinds"
+  }
+ ],
+ ".static_call_sites": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Linux kernel static call sites section"
+  }
+ ],
+ ".tdata1": [
+  {
+   "first_why": "Seen in some ABIs/linker scripts; not confident of a source",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Solaris/Oracle linker guide lists .tdata1 for initialized thread-local data, like .data1"
+  }
+ ],
+ ".text.startup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "GCC startup code section"
+  }
+ ],
+ ".text.unlikely": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "GCC cold code section"
+  }
+ ],
  "SUNW_ancillary_strtab": [
   {
    "outcome": "accepted",
@@ -42,6 +406,51 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "SUNW_version is a Solaris linker special section, vendor-specific ELF."
+  }
+ ],
+ "__bug_table": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Real kernel section __bug_table, used by BUG() macros in kernel and modules."
+  }
+ ],
+ "__kcrctab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Real kernel section __kcrctab holding exported symbol CRCs for modversions."
+  }
+ ],
+ "__ksymtab_gpl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Real kernel section __ksymtab_gpl for GPL-only exported symbols."
+  }
+ ],
+ "__mcount_loc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Real kernel section __mcount_loc listing ftrace call sites."
+  }
+ ],
+ "__versions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Real module section __versions holding modversions CRC table."
   }
  ]
 }

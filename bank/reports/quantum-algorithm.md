@@ -228,3 +228,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/quantum-algorithm.md: 9.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:50 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): Abelian Hidden Subgroup, Gaussian Boson Sampling, Quantum Adiabatic Algorithm, Approximate quantum Fourier transform, Forrelation algorithm, Glued trees algorithm, Grover–Rudolph state preparation, Kerenidis–Prakash recommendation algorithm, MNRS quantum walk framework, Quantum natural gradient, Quantum simulation by qubitization, Recursive Fourier sampling, Semiclassical quantum Fourier transform, Taylor series Hamiltonian simulation.
+- Folded into an existing answer as an alias (1): Quantum eigenvalue estimation -> quantum phase estimation.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/quantum-algorithm.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

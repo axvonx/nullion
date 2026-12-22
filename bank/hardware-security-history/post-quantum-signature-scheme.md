@@ -21,6 +21,12 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - DRS | Diagonal Reduction Signature (auto)
 - 3WISE | 3WISE by Daniel Smith-Tone [ 90 ] (auto)
 - HuFu [ 75 ] (auto)
+- CFS (auto)
+- CSI-FiSh | Commutative Supersingular Isogeny Fiat-Shamir (auto)
+- FORS | Forest of Random Subsets (auto)
+- HORS | Hash to Obtain Random Subset (auto)
+- SFLASH (auto)
+- Stern signature scheme (auto)
 
 ## Heisenbug
 - CROSS | Codes and Restricted Objects Signature Scheme (auto)
@@ -29,7 +35,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - QR-UOV (auto)
 - SDitH | SD-in-the-Head | Syndrome Decoding in the Head (auto)
 - SNOVA (auto)
-- GLP (auto)
+- GLP | Güneysu-Lyubashevsky-Pöppelmann signature (auto)
 - PERK (auto)
 - RYDE (auto)
 - Mirath (auto)
@@ -81,6 +87,15 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - eMLE-Sig 2.0 (auto)
 - HFE | Hidden Field Equations (auto)
 - PORS (auto)
+- Banquet (auto)
+- De Feo-Jao-Plût signature (auto)
+- Durandal (auto)
+- HORST (auto)
+- Peregrine (auto)
+- SOLMAE (auto)
+- SQIsignHD (auto)
+- SeaSign (auto)
+- Véron signature scheme (auto)
 
 ## Bit Flip
 - SQIsign
@@ -89,3 +104,5 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 ## Inbox
 - PRISM (suggested: heisenbug)
 - LMS (Leighton-Micali Signature) | cisco/hash-sigs (suggested: race)
+- SQIsign2D-East (suggested: heisenbug)
+- SQIsign2D-West (suggested: heisenbug)

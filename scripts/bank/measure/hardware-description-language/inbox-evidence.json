@@ -31,6 +31,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CDL": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Calyx": [
   {
    "source": "https://github.com/emanueledelsozzo/awesome-fpga-programming",
@@ -45,6 +53,14 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DDL": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "DFHDL": [
@@ -102,6 +118,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HDCaml": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "HDLRuby": [
   {
    "source": "https://github.com/emanueledelsozzo/awesome-fpga-programming",
@@ -116,6 +140,14 @@
    "text": "HWT",
    "via": "authority-finds.py (hardware-description-language.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hawk": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Hdl21": [
@@ -156,6 +188,14 @@
    "text": "kaze",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lucid": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PHDL": [
@@ -250,12 +290,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SAFL": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SCALD": [
   {
    "source": "https://en.wikipedia.org/wiki/SCALD",
    "text": "SCALD",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SFL": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Spatial": [

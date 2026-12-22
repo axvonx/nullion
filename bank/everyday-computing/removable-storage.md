@@ -82,11 +82,13 @@ id: removable-storage · domain: everyday-computing · status: approved
 - RDX (auto)
 - Versatile Multilayer Disc (auto)
 - Shaped compact disc (auto)
+- Amstrad 3-inch disk (auto)
+- GIGAMO (auto)
 
 ## Heisenbug
-- MD Data (auto)
+- MD Data | MiniDisc Data (auto)
 - VCDHD | Versatile Compact Disc High Density | DVHD | Disc Versatile High Density (auto)
-- Super Density Disc (auto)
+- Super Density Disc | SDD (auto)
 - Total Hi Def | THD (auto)
 - HD NVD (auto)
 - Distribution Media Format | DMF (auto)
@@ -94,7 +96,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - BD-R LTH (auto)
 - DVD-VR | DVD Video Recording Format (auto)
 - CD-MO (auto)
-- MO disc | Magneto-optical disc | Magneto-optical disk (auto)
+- MO disc | Magneto-optical disc | Magneto-optical disk | 5.25-inch magneto-optical disk | 5.25-inch magneto-optical disc (auto)
 - Jaz | Iomega Jaz | Jaz disk | Jaz drive (auto)
 - SyQuest EZ135 | EZ135 (auto)
 - Super Video CD | SVCD | Super Video Compact Disc (auto)
@@ -107,7 +109,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Sony HiFD | HiFD | HiFD disk (auto)
 - PocketZip | PocketZip disk | Pocket Zip drive | Iomega Pocket Zip drive (auto)
 - Photo CD | PCD (auto)
-- Picture CD (auto)
+- Picture CD | Kodak Picture CD (auto)
 - Video Single Disc | VSD (auto)
 - Double-density compact disc | DDCD (auto)
 - Extended Resolution Compact Disc | XRCD (auto)
@@ -150,6 +152,9 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Famicom Disk System disk (auto)
 - RL01/RL02 (auto)
 - Thor-CD | Tandy THOR (auto)
+- Holographic Versatile Card (auto)
+- IVDR (auto)
+- DynaMO (auto)
 
 ## Bit Flip
 - DiscoVision
@@ -157,8 +162,3 @@ id: removable-storage · domain: everyday-computing · status: approved
 
 ## Inbox
 - MGT (SAM Coupé) (suggested: race)
-- Astron Card (suggested: heisenbug)
-- Holographic Versatile Card (suggested: heisenbug)
-- IVDR (suggested: heisenbug)
-- Music Screeners (suggested: heisenbug)
-- XDCAM (suggested: race)

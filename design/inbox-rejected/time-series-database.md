@@ -18,3 +18,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Librato | https://www.librato.com/ (suggested: race) — Librato is a metrics monitoring SaaS, not a named store
 - Outlyer | https://www.outlyer.com/ (suggested: heisenbug) — Outlyer is a monitoring SaaS, not a named store
 - Wavefront | https://www.wavefront.com/ (suggested: race) — Wavefront is a monitoring and analytics service, not a named store
+
+## 2026-12-22
+
+- https://github.com/mattbostock/timbala (suggested: heisenbug) — URL, not a typed name; add Timbala as its own line
+- https://github.com/pinusdb/pinusdb (suggested: heisenbug) — URL, not a typed name; add PinusDB as its own line
+- Chronosphere (suggested: heisenbug) — Observability platform, not a named store; its storage is M3DB
+- Hydrolix (suggested: heisenbug) — Streaming log data lake built on ClickHouse, not primarily a measurement store

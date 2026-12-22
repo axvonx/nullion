@@ -23,7 +23,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - Lark | Lark parser (auto)
 - Nearley (auto)
 - GOLD Parser | GOLD (auto)
-- Xtext (auto)
+- Xtext | Eclipse Xtext (auto)
 - Jison (auto)
 - ocamlyacc (auto)
 - FsYacc (auto)
@@ -36,13 +36,15 @@ id: parser-generator · domain: languages-tools · status: approved
 - textX (auto)
 - Parsimonious | https://github.com/erikrose/parsimonious (auto)
 - Parboiled (auto)
+- ASF+SDF (auto)
+- Brooker-Morris Compiler Compiler (auto)
 
 ## Race condition
 - Coco/R | Coco (auto)
 - SableCC (auto)
 - LALRPOP (auto)
 - yecc (auto)
-- Spirit Parser Framework | Boost Spirit | Spirit | Spirit Framework (auto)
+- Spirit Parser Framework | Boost Spirit | Spirit | Spirit Framework | Boost.Spirit 2 | Spirit2 (auto)
 - CookCC (auto)
 - DParser (auto)
 - JS/CC (auto)
@@ -75,6 +77,17 @@ id: parser-generator · domain: languages-tools · status: approved
 - Arpeggio (auto)
 - LPeg (auto)
 - PyPy rlib (auto)
+- lrparsing | https://pypi.org/project/lrparsing/ (auto)
+- Accent (auto)
+- Bisonc++ (auto)
+- CWIC (auto)
+- Instaparse (auto)
+- Jacc (auto)
+- Langium (auto)
+- Marpa (auto)
+- Ohm (auto)
+- Parse::RecDescent (auto)
+- Spoofax (auto)
 
 ## Heisenbug
 - JetPAG | Jet Parser Auto-Generator (auto)
@@ -98,7 +111,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - Elkhound (auto)
 - Dypgen (auto)
 - gocc | Go Compiler Compiler (auto)
-- Ayacc (auto)
+- Ayacc | Ada yacc (auto)
 - Eyapp (auto)
 - Happy (auto)
 - OMeta (auto)
@@ -154,13 +167,13 @@ id: parser-generator · domain: languages-tools · status: approved
 - grammar::peg (auto)
 - peg.rkt (auto)
 - xtc (auto)
+- MSTA (auto)
 
 ## Bit Flip
 - S/SL | S/SL programming language
   note: The University of Toronto's table-driven Syntax/Semantic Language, used to build the Concurrent Euclid, PT Pascal and Turing compilers.
 
 ## Inbox
-- Boost.Spirit 2 | Spirit2 (suggested: heisenbug)
 - PLY (Python Lex-Yacc) | http://www.dabeaz.com/ply/ (suggested: leak)
-- lrparsing | https://pypi.org/project/lrparsing/ (suggested: race)
 - Camlp4 (suggested: race)
+- PQCC (suggested: heisenbug)

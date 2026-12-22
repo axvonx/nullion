@@ -15,6 +15,14 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Al Rafidain Al Fanni is a real Apple font; version stripped."
+  },
+  {
+   "of": "Al Rafidain Al Fanni",
+   "outcome": "left: alias of 'Al Rafidain Al Fanni', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Family name with Apple version string appended."
   }
  ],
  "Apple Braille Outline 6 Dot": [
@@ -105,6 +113,14 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Asphalt is a real macOS font; weight and version stripped."
+  },
+  {
+   "of": "Asphalt",
+   "outcome": "left: alias of 'Asphalt', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Asphalt family, weight and version string appended."
   }
  ],
  "BM DoHyeon": [
@@ -250,6 +266,23 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Capitals is a real macOS font; version stripped."
+  },
+  {
+   "of": "Capitals",
+   "outcome": "left: alias of 'Capitals', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Capitals is the family; the version string is not part of the name."
+  }
+ ],
+ "Chiller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Chiller is a real Microsoft Office display typeface."
   }
  ],
  "Dear Joe Four Small": [
@@ -261,6 +294,15 @@
    "why": "Dear Joe Four Small is a real macOS font."
   }
  ],
+ "Edwardian Script": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Edwardian Script is a real ITC script typeface shipped with Windows and Office."
+  }
+ ],
  "Galvji 14.0d1e3": [
   {
    "outcome": "left: the precision guard flagged it (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
@@ -268,6 +310,14 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Galvji is a real macOS Gujarati font."
+  },
+  {
+   "of": "Galvji",
+   "outcome": "left: alias of 'Galvji', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Galvji family with version string appended."
   }
  ],
  "HeadLineA Regular 13.0d3e1": [
@@ -277,6 +327,14 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "HeadLineA is a real macOS Japanese font; style stripped."
+  },
+  {
+   "of": "HeadLineA",
+   "outcome": "left: alias of 'HeadLineA', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "HeadLineA family with style and version string."
   }
  ],
  "Hei Regular 13.0d1e4": [
@@ -286,6 +344,14 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Hei is a real macOS Chinese font; style stripped."
+  },
+  {
+   "of": "Hei",
+   "outcome": "left: alias of 'Hei', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Hei family with style and version string."
   }
  ],
  "Humanist 521": [
@@ -307,6 +373,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "MDA bitmap font; Wikipedia's monospaced list names it, like the VGA font"
+  },
+  {
+   "first_why": "IBM MDA is a display adapter's font; name as typeface is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "MDA bitmap font; Wikipedia's monospaced list names it, like the VGA font"
   }
  ],
  "Inai Mathi": [
@@ -316,6 +392,14 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "InaiMathi is a real macOS Tamil font."
+  },
+  {
+   "of": "InaiMathi",
+   "outcome": "aliased to InaiMathi",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Same Tamil font InaiMathi, spaced spelling."
   }
  ],
  "Journal Sans New Inline 13.0d4e1": [
@@ -325,6 +409,14 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Journal Sans New Inline is a real macOS font."
+  },
+  {
+   "of": "Journal Sans New",
+   "outcome": "left: alias of 'Journal Sans New', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Journal Sans New family; Inline is a style, plus version string."
   }
  ],
  "Kai Regular 13.0d1e2": [
@@ -334,6 +426,14 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Kai is a real macOS Chinese font; style stripped."
+  },
+  {
+   "of": "Kai",
+   "outcome": "left: alias of 'Kai', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Kai family with style and version string."
   }
  ],
  "Katari Black 20.0d1e3": [
@@ -346,6 +446,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Katari family"
+  },
+  {
+   "first_why": "Version string and weight; Katari family unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Katari",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Katari family"
   }
  ],
@@ -369,6 +480,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Nisan Arabic family"
+  },
+  {
+   "first_why": "Version string with weight; Nisan family unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Nisan",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Nisan Arabic family"
   }
  ],
  "October": [
@@ -381,6 +503,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Apple's October family listed on Apple fonts page; month article is namesake"
+  },
+  {
+   "first_why": "Apple's October family is plausible, but the Wikipedia evidence may be a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Apple's October family listed on Apple fonts page; month article is namesake"
   }
  ],
  "October Compressed Odia Hairline 18.0d1e3": [
@@ -391,6 +523,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight of Apple's October Compressed family, with version string."
+  },
+  {
+   "of": "October Compressed Odia",
+   "outcome": "left: alias of 'October Compressed Odia', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version string of the October Compressed Odia family."
   }
  ],
  "October Compressed Odia Heavy 18.0d1e3": [
@@ -401,6 +541,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight of Apple's October Compressed family, with version string."
+  },
+  {
+   "of": "October Compressed Odia",
+   "outcome": "left: alias of 'October Compressed Odia', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version string of the October Compressed Odia family."
   }
  ],
  "October Compressed Odia Light 18.0d1e3": [
@@ -411,6 +559,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight of Apple's October Compressed family, with version string."
+  },
+  {
+   "of": "October Compressed Odia",
+   "outcome": "left: alias of 'October Compressed Odia', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version string of the October Compressed Odia family."
   }
  ],
  "October Compressed Odia Medium 18.0d1e3": [
@@ -421,6 +577,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight of Apple's October Compressed family, with version string."
+  },
+  {
+   "of": "October Compressed Odia",
+   "outcome": "left: alias of 'October Compressed Odia', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version string of the October Compressed Odia family."
   }
  ],
  "October Compressed Odia Regular 18.0d1e3": [
@@ -431,6 +595,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight of Apple's October Compressed family, with version string."
+  },
+  {
+   "of": "October Compressed Odia",
+   "outcome": "left: alias of 'October Compressed Odia', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version string of the October Compressed Odia family."
   }
  ],
  "October Compressed Odia Thin 18.0d1e3": [
@@ -441,6 +613,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight of Apple's October Compressed family, with version string."
+  },
+  {
+   "of": "October Compressed Odia",
+   "outcome": "left: alias of 'October Compressed Odia', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version string of the October Compressed Odia family."
   }
  ],
  "October Compressed Ol Chiki Black 18.0d1e3": [
@@ -451,6 +631,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight of Apple's October Compressed family, with version string."
+  },
+  {
+   "of": "October Compressed Ol Chiki",
+   "outcome": "left: alias of 'October Compressed Ol Chiki', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version string of the October Compressed Ol Chiki family."
   }
  ],
  "Phosphate Inline": [
@@ -463,6 +651,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Inline style of macOS Phosphate family"
+  },
+  {
+   "first_why": "Phosphate is a real macOS font; Inline is a style of it.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Phosphate",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Inline style of macOS Phosphate family"
   }
  ],
@@ -477,6 +676,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Solid style of macOS Phosphate family"
+  },
+  {
+   "first_why": "Phosphate is a real macOS font; Solid is a style of it.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Phosphate",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Solid style of macOS Phosphate family"
   }
  ],
  "Sama Malayalam Bold 20.0d1e2": [
@@ -489,6 +699,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Sama Malayalam family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Malayalam family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Malayalam",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Sama Malayalam family"
   }
  ],
@@ -503,6 +724,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Sama Malayalam family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Malayalam family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Malayalam",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Sama Malayalam family"
   }
  ],
  "Sama Malayalam ExtraBold 20.0d1e2": [
@@ -515,6 +747,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Sama Malayalam family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Malayalam family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Malayalam",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Sama Malayalam family"
   }
  ],
@@ -529,6 +772,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Sama Malayalam family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Malayalam family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Malayalam",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Sama Malayalam family"
   }
  ],
  "Sama Malayalam Regular 20.0d1e2": [
@@ -541,6 +795,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Sama Malayalam family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Malayalam family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Malayalam",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Sama Malayalam family"
   }
  ],
@@ -555,6 +820,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Sama Malayalam family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Malayalam family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Malayalam",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Sama Malayalam family"
   }
  ],
  "Sama Tamil Bold 20.0d1e2": [
@@ -567,6 +843,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Sama Tamil family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Tamil family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Tamil",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Sama Tamil family"
   }
  ],
@@ -581,6 +868,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Sama Tamil family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Tamil family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Tamil",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Sama Tamil family"
   }
  ],
  "Sama Tamil ExtraBold 20.0d1e2": [
@@ -593,6 +891,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Sama Tamil family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Tamil family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Tamil",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Sama Tamil family"
   }
  ],
@@ -607,6 +916,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Sama Tamil family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Tamil family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Tamil",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Sama Tamil family"
   }
  ],
  "Sama Tamil Regular 20.0d1e2": [
@@ -619,6 +939,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Sama Tamil family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Tamil family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Tamil",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Sama Tamil family"
   }
  ],
@@ -633,6 +964,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Sama Tamil family"
+  },
+  {
+   "first_why": "Weight with version string; Sama Tamil family unverified as a standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sama Tamil",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Sama Tamil family"
   }
  ],
  "Sana Regular 13.0d1e4": [
@@ -645,6 +987,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Sana Arabic family"
+  },
+  {
+   "first_why": "Version string with weight; Sana family unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sana",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Sana Arabic family"
   }
  ],
@@ -677,6 +1030,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Somer Arabic family"
+  },
+  {
+   "first_why": "Version string with weight; Somer family unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Somer",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Somer Arabic family"
   }
  ],
  "Spot Mono Bold 16.0d2e2": [
@@ -689,6 +1053,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Weight and version of Apple's Spot Mono family"
+  },
+  {
+   "first_why": "Spot Mono looks like a real Apple family; this line is a weight with version string.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Spot Mono",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Weight and version of Apple's Spot Mono family"
   }
  ],
@@ -703,6 +1078,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Spot Mono family"
+  },
+  {
+   "first_why": "Spot Mono looks like a real Apple family; this line is a weight with version string.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Spot Mono",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Spot Mono family"
   }
  ],
  "Spot Mono Regular 16.0d2e2": [
@@ -716,6 +1102,38 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Weight and version of Apple's Spot Mono family"
+  },
+  {
+   "first_why": "Spot Mono looks like a real Apple family; this line is a weight with version string.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Spot Mono",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Weight and version of Apple's Spot Mono family"
+  }
+ ],
+ "Textura": [
+  {
+   "first_why": "Textura is a blackletter style, not clearly a single named typeface.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Blackletter face name, parallel to Fraktur, which the scope lists as an example."
+  }
+ ],
+ "Topaz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Topaz is the Amiga's Workbench font, with a Topaz Unicode revival."
   }
  ],
  "Zawra Bold": [
@@ -729,6 +1147,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Bold weight of Apple's Zawra Arabic family"
+  },
+  {
+   "first_why": "Zawra family unverified; this line is a weight.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zawra",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
+   "why": "Bold weight of Apple's Zawra Arabic family"
   }
  ],
  "Zawra Heavy": [
@@ -741,6 +1170,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (19 more, 4 more flagged); flagged (stayed in the Inbox): October (The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.); Hei Regular 13.0d1e4 (Includes a version string and the weight 'Regular'; the family is 'Hei', and a single weight is not its own answer.); Capitals 13.0d1e2 (The name includes a version string; the base family is 'Capitals', which should be listed instead. This entry is a variant spelling of that name.); HeadLineA Regular 13.0d3e1 (Includes a weight and version string; the family name is HeadLineA, so this exact answer is a style and version variant, not a family name.); Kai Regular 13.0d1e2 (Includes a weight and version string; the family is Kai, so this exact answer is a style and version variant, not the family name.); Al Rafidain Al Fanni 18.0d1e1 (Apple support line with version suffix; the family is Al Rafidain Al Fanni, so this is a version variant of the name and not a clean entry.); Asphalt Medium 13.1d1e1 (Name includes a weight and version number; it is a style of the Asphalt family, so this is not a family name.); IBM MDA (IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.); Journal Sans New Inline 13.0d4e1 (The listed name includes the version suffix 13.0d4e1, which is not part of a font name. The family itself would be Journal Sans New, with Inline a style, so this entry is a variant and not a clean answer.); Galvji 14.0d1e3 (The listed name includes the version suffix, so it is a variant spelling of the base name Galvji and not a clean answer. Galvji itself is a real Gujarati font.)",
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
+   "why": "Heavy weight of Apple's Zawra Arabic family"
+  },
+  {
+   "first_why": "Zawra family unverified; this line is a weight.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zawra",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Textura (Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:06 UTC",
    "why": "Heavy weight of Apple's Zawra Arabic family"
   }
  ]

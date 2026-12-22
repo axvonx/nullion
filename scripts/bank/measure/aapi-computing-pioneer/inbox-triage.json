@@ -11,6 +11,15 @@
    "why": "Indian emigrant; American computer scientist at MIT"
   }
  ],
+ "Anand Rajaraman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Indian-American computer scientist, Kosmix founder, Stanford professor."
+  }
+ ],
  "Apoorva Mehta": [
   {
    "first_why": "Instacart founder; computing pioneer status borderline.",
@@ -21,6 +30,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Asian American founder of Instacart; former Amazon engineer"
+  }
+ ],
+ "Ashish Vaswani": [
+  {
+   "first_why": "Transformer author; Wikipedia's AAPI classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/9",
+   "verdict": "reject",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Wikipedia categories classify him as Indian, not Asian American."
   }
  ],
  "Ashutosh Saxena": [
@@ -45,6 +66,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Indian American co-founder of the Robinhood fintech app"
+  },
+  {
+   "first_why": "Robinhood co-founder; fintech, computing notability borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Indian American co-founder of the Robinhood fintech app"
+  }
+ ],
+ "Chih-Tang Sah": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Chinese-American engineer, CMOS co-inventor, central to computing hardware."
   }
  ],
  "Chih-Tang Sun": [
@@ -93,6 +133,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Taiwanese American computer scientist per Wikipedia categories"
+  },
+  {
+   "first_why": "Namesake ambiguity; computing notability unknown.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Taiwanese American computer scientist per Wikipedia categories"
+  }
+ ],
+ "Dado Banatao": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Filipino-American chip designer, founder of Mostron and Chips and Technologies."
   }
  ],
  "Dennis Hong": [
@@ -116,6 +175,16 @@
    "run": "precision check 5/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Subbarao Kambhampati (Real AI researcher (Arizona State, AAAI president), but there is no source line and I'm unsure Wikipedia classifies him as Asian American.); Ravi Sandhu (Real computer security researcher (RBAC, UTSA), but there is no source line and I'm unsure of the Asian American classification; unsure so rejected.); Divya Narendra (American businessman and co-founder of ConnectU, known for the Facebook lawsuit; notability is business and legal, not documented computing work, and the evidence shows no Asian American classification.); Prabhat Mishra (Prabhat Mishra is an Indian-American computer science professor (University of Florida), but I'm not sure he is classified as Asian American on Wikipedia; unsure, so rejected.); Guy Kawasaki (Japanese American, but notable as an Apple evangelist and marketer, venture capitalist and author rather than for documented computing work of his own; borderline, rejected.); Syed Jafar (The article is probably the wireless/information-theory EE professor, whose computing notability and AAPI classification on Wikipedia are doubtful. I am unsure, so false.); Baiju Bhatt (Listed as Asian American, but he is known as a co-founder of Robinhood, a brokerage fintech company. His notability is financial rather than computing, so it is out of scope.); Crystal Lee (The name is on a Taiwanese Americans list, but I cannot confirm that this Crystal Lee is a computing pioneer. I am unsure, so false.)",
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
+   "why": "Indian American co-founder of ConnectU social network and SumZero"
+  },
+  {
+   "first_why": "ConnectU co-founder; businessman, computing notability borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
    "why": "Indian American co-founder of ConnectU social network and SumZero"
   }
  ],
@@ -143,6 +212,15 @@
    "why": "Navy officer, not computing"
   }
  ],
+ "Gururaj Deshpande": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Indian-American founder of Sycamore Networks, a networking company."
+  }
+ ],
  "Guy Kawasaki": [
   {
    "first_why": "Apple evangelist; marketing rather than computing work, borderline.",
@@ -152,6 +230,16 @@
    "run": "precision check 5/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Subbarao Kambhampati (Real AI researcher (Arizona State, AAAI president), but there is no source line and I'm unsure Wikipedia classifies him as Asian American.); Ravi Sandhu (Real computer security researcher (RBAC, UTSA), but there is no source line and I'm unsure of the Asian American classification; unsure so rejected.); Divya Narendra (American businessman and co-founder of ConnectU, known for the Facebook lawsuit; notability is business and legal, not documented computing work, and the evidence shows no Asian American classification.); Prabhat Mishra (Prabhat Mishra is an Indian-American computer science professor (University of Florida), but I'm not sure he is classified as Asian American on Wikipedia; unsure, so rejected.); Guy Kawasaki (Japanese American, but notable as an Apple evangelist and marketer, venture capitalist and author rather than for documented computing work of his own; borderline, rejected.); Syed Jafar (The article is probably the wireless/information-theory EE professor, whose computing notability and AAPI classification on Wikipedia are doubtful. I am unsure, so false.); Baiju Bhatt (Listed as Asian American, but he is known as a co-founder of Robinhood, a brokerage fintech company. His notability is financial rather than computing, so it is out of scope.); Crystal Lee (The name is on a Taiwanese Americans list, but I cannot confirm that this Crystal Lee is a computing pioneer. I am unsure, so false.)",
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
+   "why": "Japanese American Apple Macintosh evangelist, tech industry figure"
+  },
+  {
+   "first_why": "Apple evangelist; marketing rather than computing work, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
    "why": "Japanese American Apple Macintosh evangelist, tech industry figure"
   }
  ],
@@ -164,6 +252,16 @@
    "run": "precision check 5/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Subbarao Kambhampati (Real AI researcher (Arizona State, AAAI president), but there is no source line and I'm unsure Wikipedia classifies him as Asian American.); Ravi Sandhu (Real computer security researcher (RBAC, UTSA), but there is no source line and I'm unsure of the Asian American classification; unsure so rejected.); Divya Narendra (American businessman and co-founder of ConnectU, known for the Facebook lawsuit; notability is business and legal, not documented computing work, and the evidence shows no Asian American classification.); Prabhat Mishra (Prabhat Mishra is an Indian-American computer science professor (University of Florida), but I'm not sure he is classified as Asian American on Wikipedia; unsure, so rejected.); Guy Kawasaki (Japanese American, but notable as an Apple evangelist and marketer, venture capitalist and author rather than for documented computing work of his own; borderline, rejected.); Syed Jafar (The article is probably the wireless/information-theory EE professor, whose computing notability and AAPI classification on Wikipedia are doubtful. I am unsure, so false.); Baiju Bhatt (Listed as Asian American, but he is known as a co-founder of Robinhood, a brokerage fintech company. His notability is financial rather than computing, so it is out of scope.); Crystal Lee (The name is on a Taiwanese Americans list, but I cannot confirm that this Crystal Lee is a computing pioneer. I am unsure, so false.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:52 UTC",
+   "why": "Unknown person; no article or computing evidence"
+  },
+  {
+   "first_why": "Obscure; computing notability unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:10 UTC",
    "why": "Unknown person; no article or computing evidence"
   }
  ],
@@ -188,6 +286,16 @@
    "run": "precision check 5/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Subbarao Kambhampati (Real AI researcher (Arizona State, AAAI president), but there is no source line and I'm unsure Wikipedia classifies him as Asian American.); Ravi Sandhu (Real computer security researcher (RBAC, UTSA), but there is no source line and I'm unsure of the Asian American classification; unsure so rejected.); Divya Narendra (American businessman and co-founder of ConnectU, known for the Facebook lawsuit; notability is business and legal, not documented computing work, and the evidence shows no Asian American classification.); Prabhat Mishra (Prabhat Mishra is an Indian-American computer science professor (University of Florida), but I'm not sure he is classified as Asian American on Wikipedia; unsure, so rejected.); Guy Kawasaki (Japanese American, but notable as an Apple evangelist and marketer, venture capitalist and author rather than for documented computing work of his own; borderline, rejected.); Syed Jafar (The article is probably the wireless/information-theory EE professor, whose computing notability and AAPI classification on Wikipedia are doubtful. I am unsure, so false.); Baiju Bhatt (Listed as Asian American, but he is known as a co-founder of Robinhood, a brokerage fintech company. His notability is financial rather than computing, so it is out of scope.); Crystal Lee (The name is on a Taiwanese Americans list, but I cannot confirm that this Crystal Lee is a computing pioneer. I am unsure, so false.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:52 UTC",
+   "why": "Disambiguation page; cannot tell which Jack Hsu is listed"
+  },
+  {
+   "first_why": "Disambiguation page; subject unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:10 UTC",
    "why": "Disambiguation page; cannot tell which Jack Hsu is listed"
   }
  ],
@@ -227,6 +335,18 @@
    "why": "Video game peripheral/publisher founder, no own article; not computing notability"
   }
  ],
+ "Kai Hwang": [
+  {
+   "first_why": "Computer architecture professor; Wikipedia classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Real computer architecture professor; Wikipedia AAPI classification unknown, no lookup."
+  }
+ ],
  "Kaitlyn Chen": [
   {
    "first_why": "Obscure; computing notability unknown.",
@@ -237,6 +357,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:52 UTC",
    "why": "Basketball player"
+  }
+ ],
+ "Kanwal Rekhi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Indian-American founder of Excelan, networking pioneer."
   }
  ],
  "Kavita Bala": [
@@ -287,6 +416,18 @@
    "why": "Chinese architect and painter"
   }
  ],
+ "Min Kao": [
+  {
+   "first_why": "Garmin co-founder; GPS electronics, computing notability uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Wikipedia lists American of Chinese descent; co-founded Garmin, a GPS hardware company."
+  }
+ ],
  "Ming-Hsuan Yang": [
   {
    "first_why": "Computer vision researcher; AAPI classification unverified.",
@@ -297,6 +438,28 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:52 UTC",
    "why": "US-based vision researcher; categories show no AAPI classification"
+  },
+  {
+   "first_why": "Computer vision researcher; AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "US-based vision researcher; categories show no AAPI classification"
+  }
+ ],
+ "Niki Parmar": [
+  {
+   "first_why": "Transformer co-author; AAPI classification on Wikipedia unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Transformer co-author; no Wikipedia article or AAPI classification found."
   }
  ],
  "Prabhat Mishra": [
@@ -308,6 +471,16 @@
    "run": "precision check 5/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Subbarao Kambhampati (Real AI researcher (Arizona State, AAAI president), but there is no source line and I'm unsure Wikipedia classifies him as Asian American.); Ravi Sandhu (Real computer security researcher (RBAC, UTSA), but there is no source line and I'm unsure of the Asian American classification; unsure so rejected.); Divya Narendra (American businessman and co-founder of ConnectU, known for the Facebook lawsuit; notability is business and legal, not documented computing work, and the evidence shows no Asian American classification.); Prabhat Mishra (Prabhat Mishra is an Indian-American computer science professor (University of Florida), but I'm not sure he is classified as Asian American on Wikipedia; unsure, so rejected.); Guy Kawasaki (Japanese American, but notable as an Apple evangelist and marketer, venture capitalist and author rather than for documented computing work of his own; borderline, rejected.); Syed Jafar (The article is probably the wireless/information-theory EE professor, whose computing notability and AAPI classification on Wikipedia are doubtful. I am unsure, so false.); Baiju Bhatt (Listed as Asian American, but he is known as a co-founder of Robinhood, a brokerage fintech company. His notability is financial rather than computing, so it is out of scope.); Crystal Lee (The name is on a Taiwanese Americans list, but I cannot confirm that this Crystal Lee is a computing pioneer. I am unsure, so false.)",
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
+   "why": "Indian emigrant; American computer scientist, hardware researcher"
+  },
+  {
+   "first_why": "Computer scientist; Wikipedia AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
    "why": "Indian emigrant; American computer scientist, hardware researcher"
   }
  ],
@@ -345,6 +518,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Indian American security pioneer, role-based access control"
+  },
+  {
+   "first_why": "Security researcher; AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Indian American security pioneer, role-based access control"
   }
  ],
  "Sebastian Seung": [
@@ -359,6 +542,15 @@
    "why": "Korean American computational neuroscientist; machine learning and connectomics"
   }
  ],
+ "Shang-Hua Teng": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Chinese-American theoretical computer scientist, smoothed analysis; in registry."
+  }
+ ],
  "Shih-Fu Chang": [
   {
    "first_why": "Multimedia researcher; AAPI classification unverified.",
@@ -371,6 +563,18 @@
    "why": "Classified only as Taiwanese; no AAPI classification"
   }
  ],
+ "Simon Sze": [
+  {
+   "first_why": "Semiconductor device physicist; computing notability borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "American of Chinese descent; co-invented the floating-gate MOSFET behind flash memory."
+  }
+ ],
  "Subbarao Kambhampati": [
   {
    "first_why": "AI researcher; AAPI classification unverified.",
@@ -381,6 +585,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Indian American AI researcher at ASU, former AAAI president"
+  },
+  {
+   "first_why": "AI researcher; AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Indian American AI researcher at ASU, former AAAI president"
+  }
+ ],
+ "Suhas Patil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Indian-American Cirrus Logic founder, VLSI and computing entrepreneur."
   }
  ],
  "Syed Jafar": [
@@ -392,6 +615,16 @@
    "run": "precision check 5/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Subbarao Kambhampati (Real AI researcher (Arizona State, AAAI president), but there is no source line and I'm unsure Wikipedia classifies him as Asian American.); Ravi Sandhu (Real computer security researcher (RBAC, UTSA), but there is no source line and I'm unsure of the Asian American classification; unsure so rejected.); Divya Narendra (American businessman and co-founder of ConnectU, known for the Facebook lawsuit; notability is business and legal, not documented computing work, and the evidence shows no Asian American classification.); Prabhat Mishra (Prabhat Mishra is an Indian-American computer science professor (University of Florida), but I'm not sure he is classified as Asian American on Wikipedia; unsure, so rejected.); Guy Kawasaki (Japanese American, but notable as an Apple evangelist and marketer, venture capitalist and author rather than for documented computing work of his own; borderline, rejected.); Syed Jafar (The article is probably the wireless/information-theory EE professor, whose computing notability and AAPI classification on Wikipedia are doubtful. I am unsure, so false.); Baiju Bhatt (Listed as Asian American, but he is known as a co-founder of Robinhood, a brokerage fintech company. His notability is financial rather than computing, so it is out of scope.); Crystal Lee (The name is on a Taiwanese Americans list, but I cannot confirm that this Crystal Lee is a computing pioneer. I am unsure, so false.)",
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
+   "why": "Indian emigrant to US; American information theorist, computer scientist"
+  },
+  {
+   "first_why": "Information theorist; AAPI classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
    "why": "Indian emigrant to US; American information theorist, computer scientist"
   }
  ],

@@ -31,12 +31,70 @@
    "when": "2026-12-06"
   }
  ],
+ "debug.kprobes-optimization": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "dentry-state": [
   {
    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
    "text": "dentry-state",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "dev.cdrom.autoclose": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "dev.cdrom.autoeject": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "dev.hpet.max-user-freq": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "dev.scsi.logging_level": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "dirty_background_bytes": [
@@ -109,6 +167,48 @@
    "text": "extfrag_threshold",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "fs.file-nr": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "fs.inotify.max_user_instances": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "fs.mqueue.msg_max": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ftrace_enabled": [
@@ -463,6 +563,36 @@
    "when": "2026-12-06"
   }
  ],
+ "kernel.sched_autogroup_enabled": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "kernel.sched_child_runs_first": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "kernel.sched_rt_runtime_us": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "kernel.sched_util_clamp_max": [
   {
    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
@@ -655,6 +785,170 @@
    "when": "2026-12-06"
   }
  ],
+ "net.core.busy_poll": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.core.netdev_budget": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.core.rmem_default": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.core.wmem_default": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.icmp_echo_ignore_broadcasts": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.ip_nonlocal_bind": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.ip_unprivileged_port_start": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_congestion_control": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_ecn": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_max_syn_backlog": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_max_tw_buckets": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_notsent_lowat": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_rmem": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_sack": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_slow_start_after_idle": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.tcp_wmem": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "nmi_wd_lpm_factor": [
   {
    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
@@ -839,12 +1133,96 @@
    "when": "2026-12-06"
   }
  ],
+ "user.max_cgroup_namespaces": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "user.max_mnt_namespaces": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "user.max_net_namespaces": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "user.max_pid_namespaces": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "user.max_uts_namespaces": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "vm.admin_reserve_kbytes": [
   {
    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
    "text": "admin_reserve_kbytes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "vm.laptop_mode": [
+  {
+   "source": "model memory",
+   "under": "claude-opus-5-5",
+   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "vm.memory_failure_early_kill": [

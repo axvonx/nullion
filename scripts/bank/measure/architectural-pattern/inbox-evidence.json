@@ -101,6 +101,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Client-queue-client": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Client-side UI composition": [
   {
    "source": "https://microservices.io/patterns/",
@@ -141,6 +149,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Component-based architecture": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Compute Resource Consolidation": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
@@ -179,6 +195,14 @@
    "text": "Software architecture",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Dataflow architecture": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Decompose by business capability": [
@@ -325,6 +349,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Hub-and-spoke architecture": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Hybrid transactional/analytical processing": [
   {
    "source": "https://en.wikipedia.org/wiki/Hybrid_transactional/analytical_processing",
@@ -355,6 +387,30 @@
    "text": "JSP model 2 architecture",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MapReduce": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Medallion architecture": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mediator topology": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Microservice chassis": [
@@ -413,12 +469,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Reactive architecture": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Remote Procedure Invocation": [
   {
    "source": "https://microservices.io/patterns/",
    "text": "Remote Procedure Invocation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Repository architecture": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Resource-oriented architecture": [
@@ -571,6 +643,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Shared-everything architecture": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Sidecar": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
@@ -681,6 +761,14 @@
    "text": "XRX (web application architecture)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zeta architecture": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "client-server": [

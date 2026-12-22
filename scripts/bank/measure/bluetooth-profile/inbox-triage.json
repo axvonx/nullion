@@ -1,4 +1,13 @@
 {
+ "Common ISDN Access Profile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "CIP is a real Bluetooth SIG profile (Common ISDN Access Profile), legacy/withdrawn."
+  }
+ ],
  "IrMC Synchronization Profile": [
   {
    "outcome": "accepted",
@@ -27,6 +36,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:51 UTC",
    "why": "Real Bluetooth SIG profile specification (NLCP), listed in SIG acronyms list."
+  }
+ ],
+ "Service Discovery Application Profile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "SDAP is a real Bluetooth SIG profile (Service Discovery Application Profile), legacy."
   }
  ]
 }

@@ -79,6 +79,14 @@
    "when": "2026-12-07"
   }
  ],
+ "fetchmail": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "giFT": [
   {
    "source": "https://en.wikipedia.org/wiki/GiFT",
@@ -87,12 +95,28 @@
    "when": "2026-12-07"
   }
  ],
+ "hald": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "mrd6": [
   {
    "source": "https://en.wikipedia.org/wiki/Multicast_Routing_Daemon_v6",
    "text": "Multicast Routing Daemon v6",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "pagedaemon": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "qpsmtpd": [

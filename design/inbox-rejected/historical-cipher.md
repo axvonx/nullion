@@ -98,3 +98,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Floradora (suggested: heisenbug) — Diplomatic codebook with additive; scope rules codebooks out
 - KL-51 (suggested: heisenbug) — Electronic NSA device from the 1970s, after the scope's era
 - Russian copulation (suggested: heisenbug) — Message-splitting procedure applied before encryption, not a cipher
+
+## 2026-12-22
+
+- Mary Queen of Scots cipher (suggested: leak) — A specific nomenclator for one correspondence: a key or codebook, not a system.
+- Scherbius machine (suggested: leak) — Descriptive label for Scherbius's inventions, not a named system.

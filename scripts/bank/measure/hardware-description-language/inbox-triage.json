@@ -9,6 +9,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Yale's ACT is a language for describing asynchronous circuits"
+  },
+  {
+   "first_why": "ACT is an async circuit language from Caltech/Yale; ambiguous name, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Yale's ACT is a language for describing asynchronous circuits"
   }
  ],
  "AMPLE": [
@@ -35,6 +45,18 @@
    "why": "Describes boundary-scan test features, not hardware for simulation or synthesis"
   }
  ],
+ "CDL": [
+  {
+   "first_why": "Computer Design Language (HDL) vs Circuit Description Language (netlist); ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Chu's Computer Design Language (1965) is a historical HDL; netlist sense aside."
+  }
+ ],
  "Calyx": [
   {
    "outcome": "accepted",
@@ -42,6 +64,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Calyx is an intermediate language for hardware accelerators; experts call it HDL-like."
+  }
+ ],
+ "DDL": [
+  {
+   "first_why": "Digital Design Language was a historical HDL, but the name is ambiguous and lightly sourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Digital Design Language (Duley and Dietmeyer, 1968) is a historical HDL."
   }
  ],
  "DFiant": [
@@ -60,6 +94,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Esterel is a synchronous language used for hardware; Wikipedia lists it under HDLs."
+  }
+ ],
+ "HDCaml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "HDCaml is an OCaml-embedded hardware description language."
+  }
+ ],
+ "Hawk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Hawk is a Haskell-embedded hardware description language for microarchitecture modelling."
   }
  ],
  "Hierarchical Asynchronous Circuit Kompiler Toolkit": [
@@ -84,6 +136,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Julia-embedded hardware description that generates Verilog, listed as an HDL"
+  },
+  {
+   "first_why": "Julia-Verilog is likely a Julia tool for Verilog, not clearly a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Julia-embedded hardware description that generates Verilog, listed as an HDL"
+  }
+ ],
+ "Lucid": [
+  {
+   "first_why": "Alchitry's Lucid is an FPGA HDL, but the name is shared with a dataflow language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Alchitry's Lucid is an FPGA hardware description language."
   }
  ],
  "PHDL": [
@@ -117,6 +191,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Quokka is a C#-embedded hardware language targeting Verilog/VHDL"
+  }
+ ],
+ "SAFL": [
+  {
+   "first_why": "SAFL is a functional language for hardware synthesis; whether experts call it an HDL is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Mycroft and Sharp's functional language for describing and synthesising hardware."
+  }
+ ],
+ "SFL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lucid (Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "SFL (Structured Function description Language) is NTT's hardware description language."
   }
  ],
  "Spatial": [

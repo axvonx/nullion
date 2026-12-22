@@ -1,4 +1,25 @@
 {
+ "ALINE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "ALINE is Kondrak's phonetic alignment algorithm/similarity score for cognate words."
+  }
+ ],
+ "Generalized Jaccard": [
+  {
+   "first_why": "Generalized Jaccard exists (weighted/Ruzicka variants), but not clearly a distinct named string measure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Named hybrid measure, e.g. GeneralizedJaccard in py_stringmatching; Jaccard with soft token matching."
+  }
+ ],
  "Information distance": [
   {
    "first_why": "Normalized information distance is a real measure, but the generic title is broad; related to NCD.",
@@ -9,6 +30,55 @@
    "verdict": "accept",
    "when": "2026-12-18 01:34 UTC",
    "why": "Kolmogorov-complexity distance between two strings; NCD approximates its normalized form"
+  },
+  {
+   "first_why": "Normalized information distance is a real measure, but the generic title is broad; related to NCD.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Kolmogorov-complexity distance between two strings; NCD approximates its normalized form"
+  }
+ ],
+ "Kondrak N-gram distance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Kondrak's N-gram distance (2005) is a real named string measure."
+  }
+ ],
+ "Lempel-Ziv distance": [
+  {
+   "first_why": "Lempel-Ziv distance exists as compression-based measure, but naming is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Named compression-based distance between sequences (Otu-Sayood LZ complexity distance)."
+  }
+ ],
+ "Sift3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Sift3 is Siderite's predecessor of Sift4, a real string distance."
+  }
+ ],
+ "Smith-Waterman-Gotoh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Smith-Waterman-Gotoh is a named local alignment with affine gaps, used in libraries."
   }
  ],
  "String kernel": [
@@ -30,6 +100,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:34 UTC",
    "why": "Van der Loo distance is a named string metric in stringdist, from van der Loo's paper."
+  }
+ ],
+ "Weighted Levenshtein distance": [
+  {
+   "of": "Levenshtein",
+   "outcome": "aliased to Levenshtein distance",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Weighted Levenshtein is Levenshtein with custom costs, a variant."
+  }
+ ],
+ "Ziv-Merhav cross parsing": [
+  {
+   "first_why": "Ziv-Merhav is a real cross-parsing relative entropy measure for sequences; string fit uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Generalized Jaccard (Generalized Jaccard is a variant of Jaccard (weighted or multiset), a different form of the same index, and no source names it separately. Treated as an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Named compression measure: Ziv-Merhav cross-parsing estimates relative entropy between two strings."
   }
  ]
 }

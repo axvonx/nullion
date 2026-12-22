@@ -17,3 +17,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - EPUB (suggested: npe) — Ebook packaging format; the content markup inside is XHTML.
 - Page Interchange Language (suggested: heisenbug) — Page layout and description language; page description languages are out.
 - XSL (suggested: race) — XSL is a stylesheet/transform language family, excluded like XSLT.
+
+## 2026-12-22
+
+- Javadoc (suggested: leak) — Javadoc is a documentation tool; its comment tags are not a standalone markup language.

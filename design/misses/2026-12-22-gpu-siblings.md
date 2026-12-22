@@ -1,0 +1,1384 @@
+# nullion missed guesses (Sibling pass (GitHub #11))
+
+## graphics-card · Name a graphics card
+- 3D Rage 128 · ×1
+- 3D Rage II+ · ×1
+- 3D Rage Pro · ×1
+- AMD Radeon Pro · ×1
+- ATI 8514/Ultra · ×1
+- ATI Mach 64 CT · ×1
+- ATI Mach 64 CX · ×1
+- ATI Mach 64 GX · ×1
+- ATI Mach 64 VT · ×1
+- ATI Mach 64 VT2 · ×1
+- ATI Mach 64 VT4 · ×1
+- ATI Radeon (R100) · ×1
+- ATI Radeon 7200 · ×1
+- ATI Radeon 8500 · ×1
+- ATI Rage 128 MAXX · ×1
+- ATI Rage 128 Pro · ×1
+- ATI Rage Pro · ×1
+- Adreno 100 · ×1
+- Adreno 110 · ×1
+- Adreno 120 · ×1
+- Adreno 130 · ×1
+- Adreno 200 · ×1
+- Adreno 203 · ×1
+- Adreno 205 · ×1
+- Adreno 220 · ×1
+- Adreno 225 · ×1
+- Adreno 302 · ×1
+- Adreno 304 · ×1
+- Adreno 305 · ×1
+- Adreno 306 · ×1
+- Adreno 308 · ×1
+- Adreno 320 · ×1
+- Adreno 330 · ×1
+- Adreno 405 · ×1
+- Adreno 418 · ×1
+- Adreno 420 · ×1
+- Adreno 430 · ×1
+- Adreno 504 · ×1
+- Adreno 505 · ×1
+- Adreno 506 · ×1
+- Adreno 508 · ×1
+- Adreno 509 · ×1
+- Adreno 510 · ×1
+- Adreno 512 · ×1
+- Adreno 530 · ×1
+- Adreno 540 · ×1
+- Adreno 605 · ×1
+- Adreno 608 · ×1
+- Adreno 610 · ×1
+- Adreno 611 · ×1
+- Adreno 612 · ×1
+- Adreno 613 · ×1
+- Adreno 615 · ×1
+- Adreno 616 · ×1
+- Adreno 618 · ×1
+- Adreno 619 · ×1
+- Adreno 619L · ×1
+- Adreno 620 · ×1
+- Adreno 622 · ×1
+- Adreno 623 · ×1
+- Adreno 629 · ×1
+- Adreno 630 · ×1
+- Adreno 640 · ×1
+- Adreno 642 · ×1
+- Adreno 642L · ×1
+- Adreno 643L · ×1
+- Adreno 644 · ×1
+- Adreno 650 · ×1
+- Adreno 660 · ×1
+- Adreno 663 · ×1
+- Adreno 675 · ×1
+- Adreno 680 · ×1
+- Adreno 685 · ×1
+- Adreno 690 · ×1
+- Adreno 702 · ×1
+- Adreno 710 · ×1
+- Adreno 720 · ×1
+- Adreno 722 · ×1
+- Adreno 725 · ×1
+- Adreno 726 · ×1
+- Adreno 730 · ×1
+- Adreno 732 · ×1
+- Adreno 735 · ×1
+- Adreno 741 · ×1
+- Adreno 750 · ×1
+- Adreno 810 · ×1
+- Adreno 812 · ×1
+- Adreno 825 · ×1
+- Adreno 829 · ×1
+- Adreno 830 · ×1
+- Adreno 840 · ×1
+- Adreno 845 · ×1
+- Adreno 850 · ×1
+- Adreno A11 · ×1
+- Adreno A12 · ×1
+- Adreno A21 · ×1
+- Adreno A22 · ×1
+- Adreno A32 · ×1
+- Adreno A33 · ×1
+- Adreno X1-45 · ×1
+- Adreno X1-85 · ×1
+- Adreno X2-45 · ×1
+- Adreno X2-85 · ×1
+- Adreno X2-90 · ×1
+- All-In-Wonder Radeon 8500 128 MB · ×1
+- All-In-Wonder Radeon 8500 DV · ×1
+- All-in-Wonder 2006 PCI Express · ×1
+- All-in-Wonder 9000 Pro · ×1
+- All-in-Wonder 9200 · ×1
+- All-in-Wonder 9600 · ×1
+- All-in-Wonder 9700 · ×1
+- All-in-Wonder 9800 · ×1
+- All-in-Wonder HD · ×1
+- All-in-Wonder HD 3650 · ×1
+- All-in-Wonder Pro · ×1
+- All-in-Wonder Radeon 7500 · ×1
+- All-in-Wonder Radeon 8500 · ×1
+- All-in-Wonder VE · ×1
+- All-in-Wonder X1800 XL · ×1
+- All-in-Wonder X1900 · ×1
+- All-in-Wonder X600 Pro · ×1
+- All-in-Wonder X800 · ×1
+- Amiga A2410 · ×1
+- Arc B-Series · ×1
+- Aura Scuzzygraph · ×1
+- Aurora64V+ · ×1
+- Chips & Technologies 82C480 · ×1
+- Chips and Technologies F82C481 · ×1
+- Chrome 1080 · ×1
+- Chrome 1190 · ×1
+- Chrome 430 · ×1
+- Chrome 430 GT · ×1
+- Chrome 430 ULP · ×1
+- Chrome 435 ULP · ×1
+- Chrome 440 · ×1
+- Chrome 440 GTX · ×1
+- Chrome 440 ULP · ×1
+- Chrome 460 · ×1
+- Chrome 520 · ×1
+- Chrome 530 GT · ×1
+- Chrome 540 GTX · ×1
+- Chrome 640 · ×1
+- Chrome 645 · ×1
+- Chrome 860 · ×1
+- Chrome 960 · ×1
+- Chrome S25 · ×1
+- Chrome S27 · ×1
+- Chrome9 HC · ×1
+- Chrome9 HC3 · ×1
+- Chrome9 HCM · ×1
+- Chrome9 HD · ×1
+- Dell NEC MVA-1024 · ×1
+- DeltaChrome S4 Pro · ×1
+- DeltaChrome S8 · ×1
+- DeltaChrome S8 Nitro · ×1
+- DeltaChrome S8 ULP · ×1
+- EGS SPECTRUM 110/24 · ×1
+- FireGL 8700 · ×1
+- FireGL 8800 · ×1
+- FireGL T2-128 · ×1
+- FireGL T2-64 · ×1
+- FireGL V3100 · ×1
+- FireGL V3200 · ×1
+- FireGL V3300 · ×1
+- FireGL V3350 · ×1
+- FireGL V3400 · ×1
+- FireGL V3600 · ×1
+- FireGL V5100 · ×1
+- FireGL V5200 · ×1
+- FireGL V5600 · ×1
+- FireGL V7100 · ×1
+- FireGL V7200 · ×1
+- FireGL V7350 · ×1
+- FireGL V7400 · ×1
+- FireGL V7600 · ×1
+- FireGL V7700 · ×1
+- FireGL V8600 · ×1
+- FireGL V8650 · ×1
+- FireGL X1-128 · ×1
+- FireGL X1-256 · ×1
+- FireGL X2-256 · ×1
+- FireGL X2-256T · ×1
+- FireGL X3-256 · ×1
+- FireGL Z1-128 · ×1
+- FireMV 2200 PCI · ×1
+- FireMV 2250 · ×1
+- FireMV 2260 · ×1
+- FireMV 2270 · ×1
+- FireMV 2400 PCI · ×1
+- FireMV 2450 · ×1
+- FireMV 2460 · ×1
+- FirePro 2250 · ×1
+- FirePro 2270 · ×1
+- FirePro 3D V3700 · ×1
+- FirePro 3D V3750 · ×1
+- FirePro 3D V3800 · ×1
+- FirePro 3D V4800 · ×1
+- FirePro 3D V5700 · ×1
+- FirePro 3D V5800 · ×1
+- FirePro 3D V7750 · ×1
+- FirePro 3D V7800 · ×1
+- FirePro 3D V8700 · ×1
+- FirePro 3D V8750 · ×1
+- FirePro 3D V8800 · ×1
+- FirePro 3D V9800 · ×1
+- FirePro R5000 · ×1
+- FirePro RG220 · ×1
+- FirePro S4000x · ×1
+- FirePro V3900 · ×1
+- FirePro V4900 · ×1
+- FirePro W2100 · ×1
+- FirePro W4300 · ×1
+- FirePro W5000 · ×1
+- FirePro W600 · ×1
+- FireStream 9170 · ×1
+- GammaChrome S14 · ×1
+- GammaChrome S18 · ×1
+- GammaChrome S18 CE · ×1
+- GammaChrome S18 PRO · ×1
+- GammaChrome S19 · ×1
+- GeForce 205 · ×1
+- GeForce 210 · ×1
+- GeForce 305M · ×1
+- GeForce 310 · ×1
+- GeForce 310M · ×1
+- GeForce 315 · ×1
+- GeForce 315M · ×1
+- GeForce 320M · ×1
+- GeForce 405 · ×1
+- GeForce 410M · ×1
+- GeForce 505 · ×1
+- GeForce 510 · ×1
+- GeForce 600M series · ×1
+- GeForce 605 · ×1
+- GeForce 6100 · ×1
+- GeForce 610M · ×1
+- GeForce 615 · ×1
+- GeForce 6150 · ×1
+- GeForce 6150LE · ×1
+- GeForce 6150SE · ×1
+- GeForce 6200 · ×1
+- GeForce 6200 AGP · ×1
+- GeForce 6200 LE · ×1
+- GeForce 6200 LE 512 · ×1
+- GeForce 6200 PCI · ×1
+- GeForce 6200 SE TurboCache · ×1
+- GeForce 6200 TurboCache · ×1
+- GeForce 6200 X2 · ×1
+- GeForce 6200A · ×1
+- GeForce 6500 · ×1
+- GeForce 6600 GT Dual · ×1
+- GeForce 6600 LE · ×1
+- GeForce 6600 VE · ×1
+- GeForce 6610 XL · ×1
+- GeForce 6700 XL · ×1
+- GeForce 6800 GS · ×1
+- GeForce 6800 GT AGP · ×1
+- GeForce 6800 GT Dual · ×1
+- GeForce 6800 GTO · ×1
+- GeForce 6800 LE · ×1
+- GeForce 6800 LE AGP · ×1
+- GeForce 6800 Ultra AGP · ×1
+- GeForce 6800 Ultra Extreme Edition · ×1
+- GeForce 6800 XE · ×1
+- GeForce 6800 XT · ×1
+- GeForce 7000M · ×1
+- GeForce 7025 + nForce 630a · ×1
+- GeForce 7050 + nForce 610i · ×1
+- GeForce 7100 GS · ×1
+- GeForce 710M · ×1
+- GeForce 7150M · ×1
+- GeForce 7200 · ×1
+- GeForce 7200 GS · ×1
+- GeForce 7300 · ×1
+- GeForce 7300 GS · ×1
+- GeForce 7300 GT · ×1
+- GeForce 7300 GT AGP · ×1
+- GeForce 7300 LE · ×1
+- GeForce 7300 SE · ×1
+- GeForce 7350 LE · ×1
+- GeForce 7500 LE · ×1
+- GeForce 7600 GS AGP · ×1
+- GeForce 7600 GT · ×1
+- GeForce 7600 GT AGP · ×1
+- GeForce 7600 LE · ×1
+- GeForce 7650 GS · ×1
+- GeForce 7800 GS AGP · ×1
+- GeForce 7800 GS+ AGP · ×1
+- GeForce 7800 GT · ×1
+- GeForce 7800 GTX 512 · ×1
+- GeForce 7900 GS · ×1
+- GeForce 7900 GS AGP · ×1
+- GeForce 7900 GT · ×1
+- GeForce 7900 GTO · ×1
+- GeForce 7900 series · ×1
+- GeForce 7950 GT · ×1
+- GeForce 7950 GT AGP · ×1
+- GeForce 8100 + nForce 720a · ×1
+- GeForce 8100 mGPU · ×1
+- GeForce 810M · ×1
+- GeForce 8200 mGPU · ×1
+- GeForce 8200M G · ×1
+- GeForce 820M · ×1
+- GeForce 825M · ×1
+- GeForce 8300 · ×1
+- GeForce 8300 GS · ×1
+- GeForce 8300 mGPU · ×1
+- GeForce 830M · ×1
+- GeForce 8400 · ×1
+- GeForce 8400 GS · ×1
+- GeForce 8400 GS PCI · ×1
+- GeForce 8400 GS PCI Rev.2 · ×1
+- GeForce 8400 GS Rev. 2 · ×1
+- GeForce 8400 GS Rev. 3 · ×1
+- GeForce 8400 SE · ×1
+- GeForce 8400M G · ×1
+- GeForce 8400M GS · ×1
+- GeForce 8400M GT · ×1
+- GeForce 840M · ×1
+- GeForce 845M · ×1
+- GeForce 8500 · ×1
+- GeForce 8500 GT · ×1
+- GeForce 8600 GS · ×1
+- GeForce 8600 GT Mac Edition · ×1
+- GeForce 8600 GTS · ×1
+- GeForce 8600M GS · ×1
+- GeForce 8600M GT · ×1
+- GeForce 8700M GT · ×1
+- GeForce 8800 GS · ×1
+- GeForce 8800 GTS 320 · ×1
+- GeForce 8800 GTS 512 · ×1
+- GeForce 8800 GTS 640 · ×1
+- GeForce 8800M GTS · ×1
+- GeForce 9100 · ×1
+- GeForce 9100M G · ×1
+- GeForce 910M · ×1
+- GeForce 9200 · ×1
+- GeForce 9200M · ×1
+- GeForce 9200M GS · ×1
+- GeForce 920M · ×1
+- GeForce 920MX · ×1
+- GeForce 9300 GE · ×1
+- GeForce 9300 GS · ×1
+- GeForce 9300 SE · ×1
+- GeForce 9300 mGPU · ×1
+- GeForce 9300M G · ×1
+- GeForce 9300M GS · ×1
+- GeForce 930M · ×1
+- GeForce 930MX · ×1
+- GeForce 9400 · ×1
+- GeForce 9400 GT · ×1
+- GeForce 9400 mGPU · ×1
+- GeForce 9400M G · ×1
+- GeForce 940M · ×1
+- GeForce 940MX · ×1
+- GeForce 945M · ×1
+- GeForce 9500 GS · ×1
+- GeForce 9500 GT · ×1
+- GeForce 9500M G · ×1
+- GeForce 9500M GS · ×1
+- GeForce 9600 GS · ×1
+- GeForce 9600 GSO · ×1
+- GeForce 9600 GT Green Edition · ×1
+- GeForce 9600 GTX · ×1
+- GeForce 9600M GS · ×1
+- GeForce 9600M GT · ×1
+- GeForce 9650M GS · ×1
+- GeForce 9650M GT · ×1
+- GeForce 9700M GT · ×1
+- GeForce 9700M GTS · ×1
+- GeForce 9800 GT Green Edition · ×1
+- GeForce 9800 GTX+ · ×1
+- GeForce 9800M GS · ×1
+- GeForce 9800M GT · ×1
+- GeForce 9800M GTS · ×1
+- GeForce FX 5100 · ×1
+- GeForce FX 5200 LE · ×1
+- GeForce FX 5200 Ultra · ×1
+- GeForce FX 5500 · ×1
+- GeForce FX 5600 · ×1
+- GeForce FX 5600 Ultra · ×1
+- GeForce FX 5600 XT · ×1
+- GeForce FX 5700 · ×1
+- GeForce FX 5700 EP · ×1
+- GeForce FX 5700 LE · ×1
+- GeForce FX 5700 Ultra · ×1
+- GeForce FX 5700 VE · ×1
+- GeForce FX 5800 Ultra · ×1
+- GeForce FX 5900 XT · ×1
+- GeForce FX 5900 ZT · ×1
+- GeForce FX Go 5100 · ×1
+- GeForce FX Go 5500 · ×1
+- GeForce FX Go 5650 · ×1
+- GeForce FX Go 5700 · ×1
+- GeForce G 102M · ×1
+- GeForce G 103M · ×1
+- GeForce G 105M · ×1
+- GeForce G 110M · ×1
+- GeForce G100 · ×1
+- GeForce G210 · ×1
+- GeForce G210M · ×1
+- GeForce GT 1010 OEM · ×1
+- GeForce GT 120M · ×1
+- GeForce GT 130M · ×1
+- GeForce GT 140 · ×1
+- GeForce GT 220M · ×1
+- GeForce GT 230 · ×1
+- GeForce GT 230M · ×1
+- GeForce GT 240M · ×1
+- GeForce GT 320 · ×1
+- GeForce GT 320M · ×1
+- GeForce GT 325M · ×1
+- GeForce GT 330 · ×1
+- GeForce GT 330M · ×1
+- GeForce GT 335M · ×1
+- GeForce GT 340 · ×1
+- GeForce GT 405 · ×1
+- GeForce GT 415 · ×1
+- GeForce GT 415M · ×1
+- GeForce GT 420 · ×1
+- GeForce GT 420M · ×1
+- GeForce GT 425M · ×1
+- GeForce GT 430 · ×1
+- GeForce GT 435M · ×1
+- GeForce GT 440 · ×1
+- GeForce GT 445M · ×1
+- GeForce GT 520 · ×1
+- GeForce GT 520M · ×1
+- GeForce GT 520MX · ×1
+- GeForce GT 525M · ×1
+- GeForce GT 530 · ×1
+- GeForce GT 540M · ×1
+- GeForce GT 545 · ×1
+- GeForce GT 550M · ×1
+- GeForce GT 555M · ×1
+- GeForce GT 610 · ×1
+- GeForce GT 620 · ×1
+- GeForce GT 620M · ×1
+- GeForce GT 625 · ×1
+- GeForce GT 625M · ×1
+- GeForce GT 630 · ×1
+- GeForce GT 630M · ×1
+- GeForce GT 635 · ×1
+- GeForce GT 635M · ×1
+- GeForce GT 640 · ×1
+- GeForce GT 640M · ×1
+- GeForce GT 640M LE · ×1
+- GeForce GT 645 · ×1
+- GeForce GT 645M · ×1
+- GeForce GT 650M · ×1
+- GeForce GT 705 OEM · ×1
+- GeForce GT 710 OEM · ×1
+- GeForce GT 720 · ×1
+- GeForce GT 720 OEM · ×1
+- GeForce GT 720M · ×1
+- GeForce GT 730 OEM · ×1
+- GeForce GT 730M · ×1
+- GeForce GT 735M · ×1
+- GeForce GT 740 · ×1
+- GeForce GT 740 OEM · ×1
+- GeForce GT 740M · ×1
+- GeForce GT 745M · ×1
+- GeForce GT 750M · ×1
+- GeForce GT 755M · ×1
+- GeForce GT 830M · ×1
+- GeForce GT 840M · ×1
+- GeForce GT 945A · ×1
+- GeForce GTS 150 · ×1
+- GeForce GTS 150M · ×1
+- GeForce GTS 160M · ×1
+- GeForce GTS 240 · ×1
+- GeForce GTS 250 · ×1
+- GeForce GTS 250M · ×1
+- GeForce GTS 260M · ×1
+- GeForce GTS 350M · ×1
+- GeForce GTS 360M · ×1
+- GeForce GTS 450 · ×1
+- GeForce GTX 10 series · ×1
+- GeForce GTX 1060 Max-Q · ×1
+- GeForce GTX 1070 Max-Q · ×1
+- GeForce GTX 1080 Max-Q · ×1
+- GeForce GTX 1650 Max-Q · ×1
+- GeForce GTX 1650 Ti · ×1
+- GeForce GTX 1650 Ti Max-Q · ×1
+- GeForce GTX 1660 Ti Max-Q · ×1
+- GeForce GTX 260M · ×1
+- GeForce GTX 280M · ×1
+- GeForce GTX 285M · ×1
+- GeForce GTX 460 SE · ×1
+- GeForce GTX 460 X2 · ×1
+- GeForce GTX 460M · ×1
+- GeForce GTX 470M · ×1
+- GeForce GTX 480M · ×1
+- GeForce GTX 485M · ×1
+- GeForce GTX 555 · ×1
+- GeForce GTX 560 · ×1
+- GeForce GTX 560 SE · ×1
+- GeForce GTX 560 Ti 448 · ×1
+- GeForce GTX 560 Ti 448 Cores · ×1
+- GeForce GTX 560 Ti X2 · ×1
+- GeForce GTX 560M · ×1
+- GeForce GTX 570M · ×1
+- GeForce GTX 580M · ×1
+- GeForce GTX 645 · ×1
+- GeForce GTX 650 · ×1
+- GeForce GTX 650 Ti BOOST · ×1
+- GeForce GTX 660 · ×1
+- GeForce GTX 660M · ×1
+- GeForce GTX 670M · ×1
+- GeForce GTX 670MX · ×1
+- GeForce GTX 675M · ×1
+- GeForce GTX 675MX · ×1
+- GeForce GTX 680M · ×1
+- GeForce GTX 680MX · ×1
+- GeForce GTX 745 · ×1
+- GeForce GTX 745 OEM · ×1
+- GeForce GTX 760 · ×1
+- GeForce GTX 760 Ti OEM · ×1
+- GeForce GTX 760 X2 · ×1
+- GeForce GTX 760M · ×1
+- GeForce GTX 765M · ×1
+- GeForce GTX 770M · ×1
+- GeForce GTX 780M · ×1
+- GeForce GTX 850M · ×1
+- GeForce GTX 860M · ×1
+- GeForce GTX 870M · ×1
+- GeForce GTX 880M · ×1
+- GeForce GTX 950 · ×1
+- GeForce GTX 950 (OEM) · ×1
+- GeForce GTX 950M · ×1
+- GeForce GTX 960 (OEM) · ×1
+- GeForce GTX 960M · ×1
+- GeForce GTX 965M · ×1
+- GeForce GTX 970M · ×1
+- GeForce GTX 980M · ×1
+- GeForce Go 6100 · ×1
+- GeForce Go 6150 · ×1
+- GeForce Go 6200 · ×1
+- GeForce Go 6400 · ×1
+- GeForce Go 6600 · ×1
+- GeForce Go 6800 Ultra · ×1
+- GeForce Go 7200 · ×1
+- GeForce Go 7300 · ×1
+- GeForce Go 7400 · ×1
+- GeForce Go 7600 · ×1
+- GeForce Go 7600 GT · ×1
+- GeForce Go 7700 · ×1
+- GeForce Go 7800 · ×1
+- GeForce Go 7900 GS · ×1
+- GeForce Go 7950 GTX · ×1
+- GeForce MX130 · ×1
+- GeForce MX230 · ×1
+- GeForce MX330 · ×1
+- GeForce MX550 · ×1
+- GeForce MX570 · ×1
+- GeForce PCX 5750 · ×1
+- GeForce RTX 2060 Max-Q · ×1
+- GeForce RTX 2070 Max-Q · ×1
+- GeForce RTX 2070 Super Max-Q · ×1
+- GeForce RTX 2080 Max-Q · ×1
+- GeForce RTX 2080 Super Max-Q · ×1
+- GeForce RTX 3050 Ti · ×1
+- GeForce RTX 3070 Ti Mobile · ×1
+- GeForce RTX 3080 12GB · ×1
+- GeForce RTX 3080 16GB · ×1
+- GeForce RTX 3080 Mobile · ×1
+- GeForce RTX 3080 Ti Mobile · ×1
+- GeForce RTX 4050 · ×1
+- GeForce RTX 4050 Mobile · ×1
+- GeForce RTX 4060 Laptop · ×1
+- GeForce RTX 4060 Mobile · ×1
+- GeForce RTX 4070 Laptop · ×1
+- GeForce RTX 4070 Mobile · ×1
+- GeForce RTX 4070 Ti Super · ×1
+- GeForce RTX 4080 Laptop · ×1
+- GeForce RTX 4080 Mobile · ×1
+- GeForce RTX 4090 Laptop · ×1
+- GeForce RTX 4090 Mobile · ×1
+- GeForce RTX 5050 Laptop · ×1
+- GeForce RTX 5060 Laptop · ×1
+- GeForce RTX 5070 Laptop · ×1
+- GeForce RTX 5070 Ti Laptop · ×1
+- GeForce RTX 5080 Laptop · ×1
+- GeForce RTX 5090 Laptop · ×1
+- GeForce2 Go 100 · ×1
+- GeForce2 Go 200 · ×1
+- GeForce4 Go 410 · ×1
+- GeForce4 Go 420 · ×1
+- GeForce4 Go 4200 · ×1
+- GeForce4 Go 460 · ×1
+- GeForce4 Go 488 · ×1
+- GeForce4 MX 440 8x · ×1
+- GeForce4 MX 440 SE · ×1
+- GeForce4 Ti 4200 8x · ×1
+- GeForce4 Ti 4400 · ×1
+- GeForce4 Ti 4800 · ×1
+- GeForce4 Ti 4800 SE · ×1
+- Graphics Wonder · ×1
+- IBM 1501 PGC · ×1
+- IMG AXE-1-16 · ×1
+- IMG AXE-2-16 · ×1
+- IMG AXM-8-256 · ×1
+- IMG AXT-16-512 · ×1
+- IMG AXT-32-1024 · ×1
+- IMG AXT-48-1536 · ×1
+- IMG AXT-64-2048 · ×1
+- IMG BXE-1-16 · ×1
+- IMG BXE-2-32 · ×1
+- IMG BXM-4-64 · ×1
+- IMG BXM-8-256 · ×1
+- IMG BXS-1-16 · ×1
+- IMG BXS-16-512 · ×1
+- IMG BXS-2-32 · ×1
+- IMG BXS-32-1024 · ×1
+- IMG BXS-4-32 · ×1
+- IMG BXS-4-64 · ×1
+- IMG BXS-8-256 · ×1
+- IMG BXT-16-512 · ×1
+- IMG BXT-32-1024 · ×1
+- IMG CXM-2-64 · ×1
+- IMG CXM-4-128 · ×1
+- IMG CXM-4-64 · ×1
+- IMG DXD-72-2304 · ×1
+- IMG DXS-48-1536 · ×1
+- IMG DXS-8-256 · ×1
+- IMG DXT-48-1536 · ×1
+- IMG DXT-64-2048 · ×1
+- IMG DXT-72-2304 · ×1
+- IMG DXT-8-256 · ×1
+- IMG DXTP-48-1536 · ×1
+- IMG DXTP-64-2048 · ×1
+- IMG DXTP-72-2304 · ×1
+- IMG EXT-16-512 · ×1
+- IMG EXT-24-768 · ×1
+- IMG EXT-32-1024 · ×1
+- IMG EXT-48-1536 · ×1
+- IMG EXT-64-2048 · ×1
+- IMG EXT-8-256 · ×1
+- INMOS G300 · ×1
+- INMOS G332 · ×1
+- Immortalis-G715 · ×1
+- Immortalis-G720 · ×1
+- Immortalis-G925 · ×1
+- Intel 82720 · ×1
+- Intel 82750DA · ×1
+- Intel 82750DB · ×1
+- Intel 82750PA · ×1
+- Intel 82750PB · ×1
+- Intel 82750PD · ×1
+- Intel 82786 · ×1
+- Intel Arc B-Series · ×1
+- Intel Extreme Graphics 2 · ×1
+- Intel GMA 3000 · ×1
+- Intel GMA 3100 · ×1
+- Intel GMA 3150 · ×1
+- Intel GMA 3600 · ×1
+- Intel GMA 3650 · ×1
+- Intel GMA 4500 · ×1
+- Intel GMA 4500MHD · ×1
+- Intel GMA 500 · ×1
+- Intel GMA 600 · ×1
+- Intel GMA 900 · ×1
+- Intel GMA X3500 · ×1
+- Intel GMA X4500 · ×1
+- Intel GMA X4500HD · ×1
+- Intel HD Graphics 2000 · ×1
+- Intel HD Graphics 2500 · ×1
+- Intel HD Graphics 3000 · ×1
+- Intel HD Graphics 4000 · ×1
+- Intel HD Graphics 4200 · ×1
+- Intel HD Graphics 4400 · ×1
+- Intel HD Graphics 4600 · ×1
+- Intel HD Graphics 500 · ×1
+- Intel HD Graphics 5000 · ×1
+- Intel HD Graphics 505 · ×1
+- Intel HD Graphics 510 · ×1
+- Intel HD Graphics 515 · ×1
+- Intel HD Graphics 520 · ×1
+- Intel HD Graphics 530 · ×1
+- Intel HD Graphics 5300 · ×1
+- Intel HD Graphics 5500 · ×1
+- Intel HD Graphics 5600 · ×1
+- Intel HD Graphics 6000 · ×1
+- Intel HD Graphics 610 · ×1
+- Intel HD Graphics 615 · ×1
+- Intel HD Graphics 620 · ×1
+- Intel HD Graphics 630 · ×1
+- Intel HD Graphics P3000 · ×1
+- Intel HD Graphics P4000 · ×1
+- Intel HD Graphics P4600 · ×1
+- Intel HD Graphics P4700 · ×1
+- Intel HD Graphics P530 · ×1
+- Intel HD Graphics P5700 · ×1
+- Intel HD Graphics P630 · ×1
+- Intel Iris Graphics 5100 · ×1
+- Intel Iris Graphics 540 · ×1
+- Intel Iris Graphics 550 · ×1
+- Intel Iris Graphics 6100 · ×1
+- Intel Iris Plus Graphics 640 · ×1
+- Intel Iris Plus Graphics 645 · ×1
+- Intel Iris Plus Graphics 650 · ×1
+- Intel Iris Plus Graphics 655 · ×1
+- Intel Iris Pro Graphics 5200 · ×1
+- Intel Iris Pro Graphics 580 · ×1
+- Intel Iris Pro Graphics 6200 · ×1
+- Intel Iris Pro Graphics P555 · ×1
+- Intel Iris Pro Graphics P580 · ×1
+- Intel Iris Pro Graphics P6300 · ×1
+- Intel Iris Xe Graphics · ×1
+- Intel Iris Xe Max · ×1
+- Intel UHD Graphics 600 · ×1
+- Intel UHD Graphics 605 · ×1
+- Intel UHD Graphics 610 · ×1
+- Intel UHD Graphics 620 · ×1
+- Intel UHD Graphics 630 · ×1
+- Intel UHD Graphics 710 · ×1
+- Intel UHD Graphics 730 · ×1
+- Intel UHD Graphics 750 · ×1
+- Intel UHD Graphics 770 · ×1
+- Intel i754 · ×1
+- MOS Technology 8563 · ×1
+- Mali-200 · ×1
+- Mali-300 · ×1
+- Mali-450 · ×1
+- Mali-470 · ×1
+- Mali-G1 Ultra · ×1
+- Mali-G31 · ×1
+- Mali-G310 · ×1
+- Mali-G51 · ×1
+- Mali-G510 · ×1
+- Mali-G52 · ×1
+- Mali-G57 · ×1
+- Mali-G610 · ×1
+- Mali-G615 · ×1
+- Mali-G620 · ×1
+- Mali-G68 · ×1
+- Mali-G71 · ×1
+- Mali-G710 · ×1
+- Mali-G715 · ×1
+- Mali-G72 · ×1
+- Mali-G720 · ×1
+- Mali-G76 · ×1
+- Mali-G77 · ×1
+- Mali-T604 · ×1
+- Mali-T622 · ×1
+- Mali-T624 · ×1
+- Mali-T628 · ×1
+- Mali-T658 · ×1
+- Mali-T678 · ×1
+- Mali-T720 · ×1
+- Mali-T820 · ×1
+- Mali-T830 · ×1
+- Mali-T860 · ×1
+- Mali-T880 · ×1
+- Matrox ALT-256 · ×1
+- Matrox ALT-512 · ×1
+- Matrox C420 LP · ×1
+- Matrox C680 · ×1
+- Matrox C900 · ×1
+- Matrox G100 · ×1
+- Matrox G200 MMS · ×1
+- Matrox G200A · ×1
+- Matrox G200e · ×1
+- Matrox G200eH · ×1
+- Matrox G200eH3 · ×1
+- Matrox G200eH5 · ×1
+- Matrox G200eR · ×1
+- Matrox G200eR2 · ×1
+- Matrox G200eV · ×1
+- Matrox G200eW · ×1
+- Matrox G200eW3 · ×1
+- Matrox G200se · ×1
+- Matrox G250 · ×1
+- Matrox G450 · ×1
+- Matrox G550 · ×1
+- Matrox Impression · ×1
+- Matrox Impression Plus · ×1
+- Matrox Marvel G400-TV · ×1
+- Matrox Marvel G450 eTV · ×1
+- Matrox Millennium G200A · ×1
+- Matrox Millennium G250 · ×1
+- Matrox Millennium G400 MAX · ×1
+- Matrox Millennium G450 · ×1
+- Matrox Millennium G800 · ×1
+- Matrox Mystique 220 · ×1
+- Matrox PG-1280 · ×1
+- Matrox PG-640 · ×1
+- Matrox QG-640 · ×1
+- Matrox VG-640 · ×1
+- Matrox m3D · ×1
+- Millennium G200 · ×1
+- Mobility Radeon 7000 · ×1
+- Mobility Radeon 7500 · ×1
+- Mobility Radeon 9000 · ×1
+- Mobility Radeon 9200 · ×1
+- Mobility Radeon 9500 · ×1
+- Mobility Radeon 9550 · ×1
+- Mobility Radeon 9600 · ×1
+- Mobility Radeon 9600 Pro · ×1
+- Mobility Radeon 9800 · ×1
+- Mobility Radeon HD 2300 · ×1
+- Mobility Radeon HD 2400 · ×1
+- Mobility Radeon HD 2400 XT · ×1
+- Mobility Radeon HD 2600 · ×1
+- Mobility Radeon HD 2600 XT · ×1
+- Mobility Radeon HD 2700 · ×1
+- Mobility Radeon HD 3000 series · ×1
+- Mobility Radeon HD 3100 · ×1
+- Mobility Radeon HD 3200 · ×1
+- Mobility Radeon HD 3400 · ×1
+- Mobility Radeon HD 3410 · ×1
+- Mobility Radeon HD 3430 · ×1
+- Mobility Radeon HD 3450 · ×1
+- Mobility Radeon HD 3470 · ×1
+- Mobility Radeon HD 3600 · ×1
+- Mobility Radeon HD 3650 · ×1
+- Mobility Radeon HD 3670 · ×1
+- Mobility Radeon HD 3850 · ×1
+- Mobility Radeon HD 3850 X2 · ×1
+- Mobility Radeon HD 3870 · ×1
+- Mobility Radeon HD 3870 X2 · ×1
+- Mobility Radeon HD 4200 · ×1
+- Mobility Radeon HD 4225 · ×1
+- Mobility Radeon HD 4250 · ×1
+- Mobility Radeon HD 4270 · ×1
+- Mobility Radeon HD 4330 · ×1
+- Mobility Radeon HD 4530 · ×1
+- Mobility Radeon HD 4550 · ×1
+- Mobility Radeon HD 4570 · ×1
+- Mobility Radeon HD 4650 · ×1
+- Mobility Radeon HD 4670 · ×1
+- Mobility Radeon HD 4830 · ×1
+- Mobility Radeon HD 4860 · ×1
+- Mobility Radeon HD 4870 · ×1
+- Mobility Radeon HD 4870 X2 · ×1
+- Mobility Radeon HD 5000 series · ×1
+- Mobility Radeon HD 5145 · ×1
+- Mobility Radeon HD 5165 · ×1
+- Mobility Radeon HD 530v · ×1
+- Mobility Radeon HD 5430 · ×1
+- Mobility Radeon HD 5450 · ×1
+- Mobility Radeon HD 545v · ×1
+- Mobility Radeon HD 5470 · ×1
+- Mobility Radeon HD 550v · ×1
+- Mobility Radeon HD 560v · ×1
+- Mobility Radeon HD 5650 · ×1
+- Mobility Radeon HD 565v · ×1
+- Mobility Radeon HD 5730 · ×1
+- Mobility Radeon HD 5750 · ×1
+- Mobility Radeon HD 5770 · ×1
+- Mobility Radeon HD 5830 · ×1
+- Mobility Radeon HD 5850 · ×1
+- Mobility Radeon X1300 · ×1
+- Mobility Radeon X1350 · ×1
+- Mobility Radeon X1400 · ×1
+- Mobility Radeon X1450 · ×1
+- Mobility Radeon X1700 · ×1
+- Mobility Radeon X1800 · ×1
+- Mobility Radeon X1800 XT · ×1
+- Mobility Radeon X1900 · ×1
+- Mobility Radeon X2300 · ×1
+- Mobility Radeon X2500 · ×1
+- Mobility Radeon X300 · ×1
+- Mobility Radeon X600 · ×1
+- Mobility Radeon X700 · ×1
+- Mobility Radeon X800 · ×1
+- Mobility Radeon X800 XT · ×1
+- Motorola 6847Y · ×1
+- Motorola MC6847 · ×1
+- Motorola MC6847T1 · ×1
+- NVIDIA GeForce 2 · ×1
+- NVIDIA GeForce 256 · ×1
+- NVIDIA GeForce 3 · ×1
+- NVIDIA TNT2 Ultra · ×1
+- NVS 2100M · ×1
+- NVS 4200M · ×1
+- NVS 5400M · ×1
+- Nvidia GeForce RTX 3090 · ×1
+- Nvidia Quadro FX 4500 · ×1
+- Nvidia Quadro FX 4700 X2 · ×1
+- Nvidia Quadro FX 5600 · ×1
+- Nvidia Quadro FX 5800 · ×1
+- Nvidia Titan X · ×1
+- PowerVR CLX2 · ×1
+- PowerVR G6050 · ×1
+- PowerVR G6060 · ×1
+- PowerVR G6100 · ×1
+- PowerVR G6110 · ×1
+- PowerVR G6200 · ×1
+- PowerVR G6230 · ×1
+- PowerVR G6400 · ×1
+- PowerVR G6430 · ×1
+- PowerVR G6630 · ×1
+- PowerVR GE7400 · ×1
+- PowerVR GE7800 · ×1
+- PowerVR GE8100 · ×1
+- PowerVR GE8200 · ×1
+- PowerVR GE8300 · ×1
+- PowerVR GE8310 · ×1
+- PowerVR GE8320 · ×1
+- PowerVR GE8325 · ×1
+- PowerVR GE8340 · ×1
+- PowerVR GE8430 · ×1
+- PowerVR GE9000 · ×1
+- PowerVR GE9100 · ×1
+- PowerVR GE9115 · ×1
+- PowerVR GE9210 · ×1
+- PowerVR GE9215 · ×1
+- PowerVR GE9420 · ×1
+- PowerVR GE9608 · ×1
+- PowerVR GE9610 · ×1
+- PowerVR GE9710 · ×1
+- PowerVR GE9920 · ×1
+- PowerVR GM9125 · ×1
+- PowerVR GM9220 · ×1
+- PowerVR GM9226 · ×1
+- PowerVR GM9240 · ×1
+- PowerVR GM9446 · ×1
+- PowerVR GM9740 · ×1
+- PowerVR GT7200 · ×1
+- PowerVR GT7200 Plus · ×1
+- PowerVR GT7400 · ×1
+- PowerVR GT7400 Plus · ×1
+- PowerVR GT7600 · ×1
+- PowerVR GT7600 Plus · ×1
+- PowerVR GT7800 · ×1
+- PowerVR GT7900 · ×1
+- PowerVR GT8525 · ×1
+- PowerVR GT8540 · ×1
+- PowerVR GT9524 · ×1
+- PowerVR GTA7850 · ×1
+- PowerVR GX5300 · ×1
+- PowerVR GX6240 · ×1
+- PowerVR GX6250 · ×1
+- PowerVR GX6450 · ×1
+- PowerVR GX6650 · ×1
+- PowerVR GXA6850 · ×1
+- PowerVR KYRO · ×1
+- PowerVR KYRO II · ×1
+- PowerVR KYRO II SE · ×1
+- PowerVR KYRO III · ×1
+- PowerVR MBX · ×1
+- PowerVR MBX Lite · ×1
+- PowerVR Midas3 · ×1
+- PowerVR Neon 250 · ×1
+- PowerVR PCX2 · ×1
+- PowerVR PMX1 · ×1
+- PowerVR SGX520 · ×1
+- PowerVR SGX530 · ×1
+- PowerVR SGX531 · ×1
+- PowerVR SGX535 · ×1
+- PowerVR SGX540 · ×1
+- PowerVR SGX543 · ×1
+- PowerVR SGX544 · ×1
+- PowerVR SGX545 · ×1
+- PowerVR2 · ×1
+- ProSavage · ×1
+- Quadro 2000 · ×1
+- Quadro 4000 · ×1
+- Quadro 5000 · ×1
+- Quadro 600 · ×1
+- Quadro 7000 · ×1
+- Quadro FX 1700 · ×1
+- Quadro FX 3400 · ×1
+- Quadro FX 3800 · ×1
+- Quadro FX 4400 · ×1
+- Quadro K2200 · ×1
+- Quadro K2200M · ×1
+- Quadro K5000M · ×1
+- Quadro K5200 · ×1
+- Quadro M1000M · ×1
+- Quadro M1200 Mobile · ×1
+- Quadro M2000M · ×1
+- Quadro M2200 Mobile · ×1
+- Quadro M3000M · ×1
+- Quadro M4000M · ×1
+- Quadro M5000 · ×1
+- Quadro M5000M · ×1
+- Quadro M500M · ×1
+- Quadro M520 Mobile · ×1
+- Quadro M5500 Mobile · ×1
+- Quadro M600M · ×1
+- Quadro M620 Mobile · ×1
+- Quadro NVS 100 · ×1
+- Quadro NVS 120M · ×1
+- Quadro NVS 160M · ×1
+- Quadro NVS 200 · ×1
+- Quadro NVS 280 · ×1
+- Quadro NVS 290 · ×1
+- Quadro NVS 295 · ×1
+- Quadro NVS 300 · ×1
+- Quadro NVS 320M · ×1
+- Quadro NVS 50 · ×1
+- Quadro NVS 510 · ×1
+- Quadro NVS 810 · ×1
+- Quadro P1000 Mobile · ×1
+- Quadro P2000 Mobile · ×1
+- Quadro P2200 · ×1
+- Quadro P3000 Mobile · ×1
+- Quadro P3200 Mobile · ×1
+- Quadro P4000 Mobile · ×1
+- Quadro P4200 Mobile · ×1
+- Quadro P500 Mobile · ×1
+- Quadro P5000 Mobile · ×1
+- Quadro P5200 Mobile · ×1
+- Quadro P600 · ×1
+- Quadro P600 Mobile · ×1
+- Quadro P620 · ×1
+- Quadro RTX 3000 Mobile · ×1
+- Quadro RTX 4000 Mobile · ×1
+- Quadro RTX 5000 Mobile · ×1
+- Quadro RTX 6000 Mobile · ×1
+- Quadro T1000 Mobile · ×1
+- Quadro T1200 Mobile · ×1
+- Quadro T2000 Mobile · ×1
+- Quadro T500 Mobile · ×1
+- Quadro T550 Mobile · ×1
+- Quadro T600 Mobile · ×1
+- RTX 1000 Mobile Ada Generation · ×1
+- RTX 2000 Ada Generation · ×1
+- RTX 2000 Mobile Ada Generation · ×1
+- RTX 3000 Mobile Ada Generation · ×1
+- RTX 3500 Mobile Ada Generation · ×1
+- RTX 4000 Mobile Ada Generation · ×1
+- RTX 4500 Ada Generation · ×1
+- RTX 500 Mobile Ada Generation · ×1
+- RTX 5000 Mobile Ada Generation · ×1
+- RTX A1000 Mobile · ×1
+- RTX A2000 Mobile · ×1
+- RTX A3000 Mobile · ×1
+- RTX A4000 Mobile · ×1
+- RTX A4500 Mobile · ×1
+- RTX A500 Mobile · ×1
+- RTX A5000 Mobile · ×1
+- RTX A5500 Mobile · ×1
+- RTX PRO 1000 Blackwell Mobile · ×1
+- RTX PRO 2000 Blackwell · ×1
+- RTX PRO 2000 Blackwell Mobile · ×1
+- RTX PRO 3000 Blackwell Mobile · ×1
+- RTX PRO 4000 Blackwell · ×1
+- RTX PRO 4000 Blackwell Mobile · ×1
+- RTX PRO 4000 Blackwell SFF Edition · ×1
+- RTX PRO 4500 Blackwell · ×1
+- RTX PRO 500 Blackwell Mobile · ×1
+- RTX PRO 5000 Blackwell Mobile · ×1
+- RTX PRO 6000 Blackwell Max-Q Workstation Edition · ×1
+- Radeon 3000 Graphics · ×1
+- Radeon 3100 Graphics · ×1
+- Radeon 320 · ×1
+- Radeon 330 · ×1
+- Radeon 340 · ×1
+- Radeon 520 · ×1
+- Radeon 530 · ×1
+- Radeon 535 · ×1
+- Radeon 540 · ×1
+- Radeon 540X · ×1
+- Radeon 550X · ×1
+- Radeon 610 · ×1
+- Radeon 620 · ×1
+- Radeon 625 · ×1
+- Radeon 630 · ×1
+- Radeon 7100 · ×1
+- Radeon 7200 · ×1
+- Radeon 740M · ×1
+- Radeon 8500XT · ×1
+- Radeon 9100 · ×1
+- Radeon 9100 Pro · ×1
+- Radeon 9250 · ×1
+- Radeon 9250 SE · ×1
+- Radeon 9550 · ×1
+- Radeon 9550 SE · ×1
+- Radeon 9600 SE · ×1
+- Radeon 9600 TX · ×1
+- Radeon 9650 · ×1
+- Radeon 9700 TX · ×1
+- Radeon 9800 SE · ×1
+- Radeon 9800 XL · ×1
+- Radeon 9800 XXL · ×1
+- Radeon DDR · ×1
+- Radeon E2400 · ×1
+- Radeon E4690 · ×1
+- Radeon E6460 · ×1
+- Radeon E6465 · ×1
+- Radeon E6760 · ×1
+- Radeon E8860 · ×1
+- Radeon E8870 · ×1
+- Radeon E8950 · ×1
+- Radeon E9171 · ×1
+- Radeon E9172 · ×1
+- Radeon E9173 · ×1
+- Radeon E9174 · ×1
+- Radeon E9175 · ×1
+- Radeon E9260 · ×1
+- Radeon E9390 · ×1
+- Radeon E9550 · ×1
+- Radeon E9560 · ×1
+- Radeon E9565 · ×1
+- Radeon HD 2350 · ×1
+- Radeon HD 2400 · ×1
+- Radeon HD 2400 Pro · ×1
+- Radeon HD 2400 XT · ×1
+- Radeon HD 2600 · ×1
+- Radeon HD 2600 Pro · ×1
+- Radeon HD 2600 X2 · ×1
+- Radeon HD 2900 · ×1
+- Radeon HD 2900 XTX · ×1
+- Radeon HD 3300 Graphics · ×1
+- Radeon HD 3410 · ×1
+- Radeon HD 3450 · ×1
+- Radeon HD 3470 · ×1
+- Radeon HD 3550 · ×1
+- Radeon HD 3570 · ×1
+- Radeon HD 3610 · ×1
+- Radeon HD 3650 · ×1
+- Radeon HD 3690 · ×1
+- Radeon HD 3730 · ×1
+- Radeon HD 3750 · ×1
+- Radeon HD 3800 series · ×1
+- Radeon HD 3830 · ×1
+- Radeon HD 3850 X2 · ×1
+- Radeon HD 4800 X2 · ×1
+- Radeon HD 5400 series · ×1
+- Radeon HD 5450 · ×1
+- Radeon HD 5500 series · ×1
+- Radeon HD 5550 · ×1
+- Radeon HD 5570 · ×1
+- Radeon HD 5600 series · ×1
+- Radeon HD 5670 · ×1
+- Radeon HD 5700 series · ×1
+- Radeon HD 5750 · ×1
+- Radeon HD 5770 · ×1
+- Radeon HD 5800 series · ×1
+- Radeon HD 5830 · ×1
+- Radeon HD 5850 · ×1
+- Radeon HD 5900 series · ×1
+- Radeon HD 5970 · ×1
+- Radeon HD 6300M · ×1
+- Radeon HD 6350 · ×1
+- Radeon HD 6380G · ×1
+- Radeon HD 6450 · ×1
+- Radeon HD 6480G · ×1
+- Radeon HD 6500M · ×1
+- Radeon HD 6520G · ×1
+- Radeon HD 6570 · ×1
+- Radeon HD 6620G · ×1
+- Radeon HD 6670 · ×1
+- Radeon HD 6750 · ×1
+- Radeon HD 6770 · ×1
+- Radeon HD 6790 · ×1
+- Radeon HD 6800M · ×1
+- Radeon HD 6850 · ×1
+- Radeon HD 6870 · ×1
+- Radeon HD 6930 · ×1
+- Radeon HD 6950 · ×1
+- Radeon HD 6970 · ×1
+- Radeon HD 6990 · ×1
+- Radeon HD 69xx Series · ×1
+- Radeon HD 7350 · ×1
+- Radeon HD 7450 · ×1
+- Radeon HD 7470 · ×1
+- Radeon HD 7510 · ×1
+- Radeon HD 7570 · ×1
+- Radeon HD 7670 · ×1
+- Radeon HD 7700 · ×1
+- Radeon HD 7730 · ×1
+- Radeon HD 7750 · ×1
+- Radeon HD 7770 · ×1
+- Radeon HD 7790 · ×1
+- Radeon HD 7800 · ×1
+- Radeon HD 7850 · ×1
+- Radeon HD 7870 · ×1
+- Radeon HD 7870 XT · ×1
+- Radeon HD 7900 · ×1
+- Radeon HD 7950 · ×1
+- Radeon HD 7970 · ×1
+- Radeon HD 7990 · ×1
+- Radeon HD 8310G · ×1
+- Radeon HD 8350G · ×1
+- Radeon HD 8370D · ×1
+- Radeon HD 8410G · ×1
+- Radeon HD 8450G · ×1
+- Radeon HD 8470D · ×1
+- Radeon HD 8510G · ×1
+- Radeon HD 8550G · ×1
+- Radeon HD 8570D · ×1
+- Radeon HD 8610G · ×1
+- Radeon HD 8650G · ×1
+- Radeon HD 8670D · ×1
+- Radeon HD 8770 · ×1
+- Radeon M300 · ×1
+- Radeon Pro WX 3200 · ×1
+- Radeon R420 · ×1
+- Radeon R5 220 · ×1
+- Radeon R5 230 · ×1
+- Radeon R5 235 · ×1
+- Radeon R5 235X · ×1
+- Radeon R5 240 · ×1
+- Radeon R5 310 · ×1
+- Radeon R5 330 · ×1
+- Radeon R5 340 · ×1
+- Radeon R5 340X · ×1
+- Radeon R5 420 · ×1
+- Radeon R5 430 · ×1
+- Radeon R5 435 · ×1
+- Radeon R5/R7/R9 200 series · ×1
+- Radeon R7 240 · ×1
+- Radeon R7 250 · ×1
+- Radeon R7 250E · ×1
+- Radeon R7 250X · ×1
+- Radeon R7 260 · ×1
+- Radeon R7 260X · ×1
+- Radeon R7 265 · ×1
+- Radeon R7 340 · ×1
+- Radeon R7 350 · ×1
+- Radeon R7 350X · ×1
+- Radeon R7 370 · ×1
+- Radeon R7 430 · ×1
+- Radeon R7 435 · ×1
+- Radeon R7 450 · ×1
+- Radeon R9 270 · ×1
+- Radeon R9 270X · ×1
+- Radeon R9 280 · ×1
+- Radeon R9 280X · ×1
+- Radeon R9 285 · ×1
+- Radeon R9 290 · ×1
+- Radeon R9 290X2 · ×1
+- Radeon R9 360 · ×1
+- Radeon R9 370 · ×1
+- Radeon R9 370X · ×1
+- Radeon R9 380 · ×1
+- Radeon R9 380X · ×1
+- Radeon R9 390 · ×1
+- Radeon R9 390 X2 · ×1
+- Radeon R9 390X · ×1
+- Radeon R9 Fury · ×1
+- Radeon R9 Nano · ×1
+- Radeon RX 200 series · ×1
+- Radeon RX 455 · ×1
+- Radeon RX 460 · ×1
+- Radeon RX 470 · ×1
+- Radeon RX 470D · ×1
+- Radeon RX 5300 · ×1
+- Radeon RX 5300 XT · ×1
+- Radeon RX 5300M · ×1
+- Radeon RX 540 · ×1
+- Radeon RX 540X · ×1
+- Radeon RX 550 · ×1
+- Radeon RX 5500 · ×1
+- Radeon RX 5500 XT · ×1
+- Radeon RX 5500M · ×1
+- Radeon RX 550X · ×1
+- Radeon RX 5600 · ×1
+- Radeon RX 5600 XT · ×1
+- Radeon RX 5600M · ×1
+- Radeon RX 560X · ×1
+- Radeon RX 570 · ×1
+- Radeon RX 5700 · ×1
+- Radeon RX 5700 XT · ×1
+- Radeon RX 5700 XT 50th Anniversary Edition · ×1
+- Radeon RX 5700M · ×1
+- Radeon RX 570X · ×1
+- Radeon RX 580X · ×1
+- Radeon RX 590 · ×1
+- Radeon RX 640 · ×1
+- Radeon RX 6400 · ×1
+- Radeon RX 9050 · ×1
+- Radeon RX 9060 · ×1
+- Radeon RX 9060 XT · ×1
+- Radeon RX 9070 · ×1
+- Radeon RX 9070 GRE · ×1
+- Radeon RX 9070 XT · ×1
+- Radeon X550 · ×1
+- Radeon X600 XT · ×1
+- Radeon X700 XT · ×1
+- Radeon X800 GT · ×1
+- Radeon X800 GTO · ×1
+- Radeon X800 XT PE · ×1
+- Radeon X850 XT PE · ×1
+- Radius PowerView · ×1
+- Radius SuperView · ×1
+- Rage Mobility M3 · ×1
+- Rage Mobility M4 · ×1
+- Rainbow III · ×1
+- Rendition Verite 2200 · ×1
+- Rendition Vérité V1000 · ×1
+- S3 801 · ×1
+- S3 805 · ×1
+- S3 805i · ×1
+- S3 805p · ×1
+- S3 911A · ×1
+- S3 924 · ×1
+- S3 928 · ×1
+- S3 928p · ×1
+- S3 Graphics 2300E · ×1
+- S3 Graphics 4300E · ×1
+- S3 Savage 2000 · ×1
+- S3 Savage 3D · ×1
+- S3 Trio 32 · ×1
+- S3 ViRGE/MX · ×1
+- S3 Vision864 · ×1
+- S3 Vision868 · ×1
+- S3 Vision964 · ×1
+- S3 Vision968 · ×1
+- Savage 3D · ×1
+- SavageXP · ×1
+- SiS 305 · ×1
+- SiS 530 · ×1
+- SiS 620 · ×1
+- SiS 6306 · ×1
+- Spectre 1000 · ×1
+- Spectre 2000 · ×1
+- Spectre 3000 · ×1
+- Sun CG5 · ×1
+- SuperSavage · ×1
+- TITAN ADA · ×1
+- TMS34020 · ×1
+- TMS9118 · ×1
+- TMS9128 · ×1
+- TMS9129 · ×1
+- TMS9928A · ×1
+- TMS9929A · ×1
+- Tesla C2050 · ×1
+- Tesla C2070 · ×1
+- Toshiba T6950 · ×1
+- Tseng ET4000/W32i · ×1
+- Tseng ET4000/W32p · ×1
+- Tseng ET4000AX · ×1
+- U82720 · ×1
+- Velocity 100 · ×1
+- Velocity 200 · ×1
+- Vermont Microsystems IM-1024 · ×1
+- Vermont Microsystems IM-640 · ×1
+- VideoLogic Apocalypse 3D · ×1
+- VideoLogic Apocalypse 3Dx · ×1
+- VideoLogic Apocalypse 5D Sonic · ×1
+- Voodoo 4 4500 · ×1
+- Voodoo 5 5000 · ×1
+- Voodoo 5 5500 · ×1
+- Voodoo 5 6000 · ×1
+- Voodoo3 2000 · ×1
+- Voodoo3 3000 · ×1
+- Voodoo4 4000 · ×1
+- Voodoo4 4800 · ×1
+- Voodoo4-2 4000 · ×1
+- Voodoo4-2 4200 · ×1
+- Vérité V1000 · ×1
+- Western Digital PWGA-1 · ×1
+- Western Digital WD9500 · ×1
+- XGI Volari V3XT · ×1
+
+## gpu-microarchitecture · Name a GPU microarchitecture
+- Gen 12.1 · ×1
+- Gen 12.5 · ×1
+- Gen 12.7 · ×1
+- Gen12.2 · ×1
+- Gen9.5 · ×1
+- Graphics Core Next 1 · ×1
+- Graphics Core Next 2 · ×1
+- Graphics Core Next 3 · ×1
+- Graphics Core Next 4 · ×1
+- Graphics Core Next 5 · ×1
+- IMG A-Series · ×1
+- IMG B-Series · ×1
+- IMG C-Series · ×1
+- IMG DXD · ×1
+- IMG DXS · ×1
+- IMG DXT · ×1
+- IMG DXTP · ×1
+- IMG EXT · ×1
+- Intel Xe 3 · ×1
+- Intel Xe 3P · ×1
+- Intel Xe 4 · ×1
+- PowerVR Furian · ×1
+- PowerVR Series2 · ×1
+- Utgard · ×1
+- Xe-HP · ×1
+- Xe-LPG · ×1
+- Xe-LPG+ · ×1
+- Xe2-HPG · ×1
+- Xe2-LPG · ×1
+- Xe3 · ×1

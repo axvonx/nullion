@@ -4,7 +4,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - Caesar cipher | caesar | Caesar shift | ROT13 | Caesar code | Shift cipher | Caesar's code | Caesar cypher | ROT3 | Caesarean cipher | Rotation cipher | Shift cypher (auto)
-- Enigma | Enigma machine | Enigma cipher | Schreibende Enigma | Enigma Uhr | Enigma cypher (auto)
+- Enigma | Enigma machine | Enigma cipher | Schreibende Enigma | Enigma Uhr | Enigma cypher | Spanish Enigma (auto)
 
 ## Null pointer exception
 - Affine cipher | affine | Affine code | Affine cypher (auto)
@@ -19,15 +19,16 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Polyalphabetic cipher | Polyalphabetic substitution | Polyalphabetic substitution cipher | Polyalphabetic cypher | Multialphabetic cipher (auto)
 - Atbash | Atbash cipher | Atbash code | Atbaš | Atbash cypher | Athbash | Atbaš cipher | Atbach Cipher (auto)
   note: The Hebrew substitution that maps the alphabet onto itself reversed, found in the Book of Jeremiah.
-- Rail fence cipher | railfence | zigzag cipher (auto)
+- Rail fence cipher | railfence | zigzag cipher | Redefence cipher (auto)
   note: A transposition that writes the message in a zigzag across rows, then reads it off row by row.
 - Enigma I (auto)
+- Checkerboard cipher (auto)
 
 ## Memory leak
 - pigpen cipher | pigpen | Freemason cipher | Masonic cipher | Rosicrucian cipher | Napoleon cipher | tic-tac-toe cipher | masonic cypher | Freemason's cypher | Napoleon cypher | tic-tac-toe cypher | pigpen cypher | Pigpen code | Mason cipher (auto)
 - Lorenz cipher | Lorenz machine | Lorenz SZ40 | Tunny | Lorenz SZ42 | Lorenz SZ42 machine cipher (auto)
 - Confederate Cipher Disc | Confederate cipher disk (auto)
-- Enigma M4 (auto)
+- Enigma M4 | M4 Enigma | Shark (auto)
 - Enigma T (auto)
 - PURPLE | Type 97 cipher machine (auto)
 - WWII 'Fish' ciphers | WWII 'Fish' cyphers (auto)
@@ -60,7 +61,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - KL-43 (auto)
 - Kryha (auto)
 - Naval Cypher No. 3 | Naval Cypher 3 (auto)
-- Schlüsselzusatz (auto)
+- Schlüsselzusatz | Schluesselzusatz (auto)
 - Strip Cipher (auto)
 - Swiss-K Enigma (auto)
 - Telekrypto-Gerät 35 (auto)
@@ -70,7 +71,18 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Hebern Code Machine | The Hebern Code Machine (auto)
 - Commercial Enigma | Enigma Commercial (auto)
 - Type B Cipher Machine (auto)
-- SIGSALY (auto)
+- SIGSALY | Project X (auto)
+- AMSCO cipher (auto)
+- Hagelin B-21 | Alexander Hagelin B-21 (auto)
+- Digrafid cipher (auto)
+- Disrupted transposition cipher | Disrupted transposition (auto)
+- Japanese Coral (auto)
+- KW-26 | ROMULUS (auto)
+- Nihilist transposition (auto)
+- Slidefair cipher (auto)
+- Tri-square cipher (auto)
+- Union Route Cipher (auto)
+- Wheatstone cryptograph (auto)
 
 ## Heisenbug
 - fractionated Morse | fracmorse | Fractionated Morse cipher (auto)
@@ -84,8 +96,8 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Bazeries cylinder | Bazeries (auto)
 - Cardan grille | Cardano grille | grille cipher | Grille | Grille (cryptography) (auto)
 - ADFGX | ADFGX cipher (auto)
-- Beaufort cipher | beaufort | Beaufort cypher (auto)
-- Bifid cipher | bifid (auto)
+- Beaufort cipher | beaufort | Beaufort cypher | Variant Beaufort cipher (auto)
+- Bifid cipher | bifid | Conjugated matrix bifid (auto)
 - Four-square cipher | foursquare | 4-square cipher (auto)
 - Gronsfeld cipher | gronsfeld (auto)
 - Rasterschlüssel 44 | Rasterschlussel | Rs 44 (auto)
@@ -110,7 +122,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - DRYAD | DRYAD Numeral Cipher/Authentication System (auto)
 - Wahlwort (auto)
 - SIGABA | ECM Mark I (SIGABA) | ECM Mark I | ECM Mark II | ECM Mk.II | CSP-2900 | CSP-888/889 | M-134 | Converter M-134 (auto)
-- Typex (auto)
+- Typex | Typex Mark 22 | Typex Mark II (auto)
 - Trifid cipher | Trifid (auto)
 - Two-square cipher | Two-square | double Playfair (auto)
 - Chaocipher (auto)
@@ -128,11 +140,11 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Trithemius cipher | Trithemius (auto)
 - Route cipher | Route (auto)
 - Keyword cipher (auto)
-- Homophonic substitution cipher (auto)
+- Homophonic substitution cipher | Homophonic cipher (auto)
 - Double transposition cipher | Double columnar transposition (auto)
 - Null cipher | Null | concealment cipher | Null cypher (auto)
 - Autokey cipher | autokey | autoclave cipher | Autoclave cypher | Autokey cypher (auto)
-- M-209 | Hagelin M-209 | Hagelin cipher machine | CSP-1500 (auto)
+- M-209 | Hagelin M-209 | Hagelin cipher machine | CSP-1500 | M-138 (auto)
   note: Hagelin's pin-and-lug cipher machine, a lunchbox-sized field unit of the US Army in WWII and Korea.
 - Abwehr Enigma | Enigma G | Enigma Abwehr (auto)
 - BC-38 | Hagelin BC-38 (auto)
@@ -146,7 +158,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Railway Enigma (auto)
 - SIGTOT (auto)
 - Siemens T-43 | T-43 (auto)
-- Siemens T-52 | T-52 | Geheimfernschreiber | Geheimschreiber | STURGEON (auto)
+- Siemens T-52 | T-52 | Geheimfernschreiber | Geheimschreiber | STURGEON | Siemens T52d (auto)
 - Yachta (auto)
 - A-21 (auto)
 - AFSAM-7 (auto)
@@ -168,6 +180,11 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Wadsworth's cipher | Wheatstone's cipher (auto)
 - Telekrypton (auto)
 - Noreen (auto)
+- Koch rotor machine (auto)
+- Morbit cipher (auto)
+- Phillips cipher (auto)
+- Siemens T37 (auto)
+- Übchi | Uebchi (auto)
 
 ## Bit Flip
 - VIC cipher | VIC
@@ -248,3 +265,4 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Transpositeur (suggested: race)
 - Underwood Code Machine (suggested: heisenbug)
 - Tableau de Concordance (suggested: heisenbug)
+- Telegraph Cipher Mixer | Telegraph cipher Teleprinter Mixer (suggested: heisenbug)

@@ -45,6 +45,9 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Tamil (auto)
 - Turkish (auto)
 - Esperanto | epo (auto)
+- Belgian AZERTY (auto)
+- Swiss QWERTZ (auto)
+- Zhuyin | Zhuyin keyboard layout (auto)
 
 ## Race condition
 - JCUKEN | ЙЦУКЕН | YCUKEN | Russian layout | ЙЦУКЕН layout | Russian (JCUKEN) | Russian | JTSUKEN (auto)
@@ -114,6 +117,13 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Central Atlas Tamazight (auto)
 - Tai Le (auto)
 - ETAOI keyboard (auto)
+- Bulgarian BDS (auto)
+- Canary (auto)
+- Hands Down (auto)
+- MTGAP (auto)
+- Polish Programmers (auto)
+- Probhat (auto)
+- Tarmak (auto)
 
 ## Heisenbug
 - Blickensderfer | Blickensderfer typewriter | DHIATENSOR (auto)
@@ -150,7 +160,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - German extended | German extended keyboard layout (auto)
 - Tamil 99 | TamilNet99 | தமிழ் 99 | Tamizh99 (auto)
 - Kedmanee | Thai Kedmanee keyboard layout | Thai Industrial Standard 820-2531 (auto)
-- FITALY (auto)
+- FITALY | Textware Solutions (auto)
 - Canadian French (auto)
 - Turkish Q (auto)
 - EurKEY (auto)
@@ -209,6 +219,10 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Nico Touch | Nico Touch [ ja ] (auto)
 - Printing Telegraph (auto)
 - Sesotho sa Leboa | Sepedi | Northern Sotho (auto)
+- AdNW (auto)
+- Asset (auto)
+- KOY (auto)
+- Sturdy (auto)
 
 ## Bit Flip
 - bit-paired keyboard
@@ -219,3 +233,4 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Lithuanian IBM (suggested: heisenbug)
 - OADG 109A (Japanese) | apple:jp_oadg109a (suggested: heisenbug)
 - PC 106 (Japanese) | apple:jp_pc106 (suggested: race)
+- Gallium (suggested: race)

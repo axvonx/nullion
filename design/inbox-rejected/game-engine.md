@@ -103,3 +103,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Hydra Engine (suggested: race) — Lucid Hydra Engine is multi-GPU graphics hardware, not a game engine.
 - MOLEK-SYNTEZ (suggested: heisenbug) — MOLEK-SYNTEZ is a game, not an engine.
 - CHASM (suggested: heisenbug) — CHASM is a game, not an engine.
+
+## 2026-12-22
+
+- Adventure Creator (suggested: race) — Unity asset plugin for adventure games, a tool not an engine
+- Daedalic Engine (suggested: race) — Daedalic used Visionaire Studio and Unity; no engine publicly named Daedalic Engine
+- Medium Engine (suggested: race) — The Medium is a Bloober game built on Unreal Engine 4

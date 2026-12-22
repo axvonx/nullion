@@ -63,3 +63,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PROPPER | Proactive network provider participation for P2P (suggested: heisenbug) — ISP-cooperation scheme for P2P traffic, not a sharing network or client.
 - VeryCD (suggested: race) — A website/community hosting eMule links, not a network or client.
 - YouTorrent (suggested: heisenbug) — Torrent search website, not a network, protocol or client
+
+## 2026-12-22
+
+- DarkMX HTTPS over Tor Protocol (suggested: race) — Description string from a list; the playable name is DarkMX itself.

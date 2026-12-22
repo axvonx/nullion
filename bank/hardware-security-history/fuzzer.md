@@ -43,7 +43,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - Fuzzinator (auto)
 - Grizzly (auto)
 - Hawkeye (auto)
-- IMF (auto)
+- IMF | Inferred Model-based Fuzzer (auto)
 - KernelFuzzer (auto)
 - MiniFuzz (auto)
 - RESTler (auto)
@@ -58,6 +58,9 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - autofz (auto)
 - Echidna (auto)
 - Shellphish Fuzzer (auto)
+- BFF | Basic Fuzzing Framework | CERT BFF (auto)
+- HALucinator (auto)
+- Moonshine (auto)
 
 ## Heisenbug
 - EcoFuzz (auto)
@@ -103,7 +106,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - Centipede (auto)
 - Eclipser (auto)
 - FairFuzz (auto)
-- LibAFL (auto)
+- LibAFL | libafl_libfuzzer (auto)
 - MOpt | MOpt-AFL (auto)
 - Go native fuzzing | Go fuzzing (auto)
 - AFLGo (auto)
@@ -215,6 +218,10 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - Rehepapp (auto)
 - FOE | Fuzzing with FOE (auto)
 - afl-compiler-fuzzer (auto)
+- WineAFL++ | WineAFLplusplusDEMO (auto)
+- GDBFuzz (auto)
+- Montage (auto)
+- Snowboard (auto)
 
 ## Bit Flip
 - Csmith
@@ -222,8 +229,6 @@ id: fuzzer · domain: hardware-security-history · status: approved
 
 ## Inbox
 - BFF (Basic Fuzzing Framework) | BFF from CERT (suggested: heisenbug)
-- WineAFL++ | WineAFLplusplusDEMO (suggested: heisenbug)
 - Eclipser (with AFL++) | eclipser_aflplusplus (suggested: heisenbug)
 - Fuzzolic (AFL++, fuzzy) (suggested: heisenbug)
 - Fuzzolic (AFL++, Z3) (suggested: heisenbug)
-- libafl_libfuzzer (suggested: heisenbug)

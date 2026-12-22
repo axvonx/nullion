@@ -141,6 +141,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/scheduling-algorithm.md: 7.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:52 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Affinity scheduling, Credit2, ForkJoinPool, Guaranteed scheduling, Quincy, SCHED_BATCH, Sparrow, Surplus Fair Scheduling, Windows NT thread scheduler, Work sharing, scx_rustland.
+- Folded into an existing answer as an alias (1): Maximum urgency first -> Least slack time scheduling.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/scheduling-algorithm.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.

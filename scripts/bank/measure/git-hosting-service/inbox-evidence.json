@@ -1,10 +1,26 @@
 {
+ "Alibaba Cloud Codeup": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Azure DevOps": [
   {
    "source": "https://t4d-gmbh.github.io/git-and-its-remotes/slides/content/remote_services/list.html",
    "text": "Azure DevOps",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bonobo Git Server": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "CloudForge": [
@@ -67,6 +83,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Framagit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Freedesktop.org": [
   {
    "source": "https://git.wiki.kernel.org/index.php/GitHosting",
@@ -91,12 +115,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Gitano": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Hugging Face": [
   {
    "source": "https://en.wikipedia.org/wiki/Hugging_Face",
    "text": "American machine learning company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "KDE Invent": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Mozdev.org": [
@@ -129,6 +169,14 @@
    "text": "OW2",
    "via": "authority-finds.py (git-hosting-service.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OpenDev": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Perforce Helix": [
@@ -191,6 +239,14 @@
    "text": "SourceForge.JP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sourceware": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Springloops": [

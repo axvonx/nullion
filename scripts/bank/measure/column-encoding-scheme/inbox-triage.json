@@ -1,4 +1,108 @@
 {
+ "Arrow dictionary array": [
+  {
+   "of": "dictionary encoding",
+   "outcome": "aliased to dictionary encoding",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Arrow's dictionary arrays are explicitly listed as dictionary sub-kind example."
+  }
+ ],
+ "Bit-vector encoding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Bit-vector encoding is a C-Store/Vertica literature column encoding."
+  }
+ ],
+ "Block dictionary": [
+  {
+   "outcome": "left: the precision guard flagged it (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Block dictionary is a Vertica-named encoding."
+  }
+ ],
+ "BtrBlocks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "BtrBlocks is listed as an example in scope."
+  }
+ ],
+ "Compressed common delta": [
+  {
+   "outcome": "left: the precision guard flagged it (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Compressed common delta is a Vertica-named column encoding."
+  }
+ ],
+ "Compressed delta range": [
+  {
+   "outcome": "left: the precision guard flagged it (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Compressed delta range is a Vertica-named column encoding."
+  }
+ ],
+ "Constant encoding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Constant encoding is a named column scheme in columnar literature (e.g. DuckDB)."
+  }
+ ],
+ "DICT_FSST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "DuckDB's DICT_FSST combines dictionary and FSST; a named column encoding."
+  }
+ ],
+ "Delta value encoding": [
+  {
+   "outcome": "left: the precision guard flagged it (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Delta value encoding is a Vertica-named column encoding."
+  }
+ ],
+ "Elias gamma coding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Elias gamma is a named integer code; sibling of Rice coding example."
+  }
+ ],
+ "Global dictionary": [
+  {
+   "first_why": "Global dictionary is a dictionary scope or placement variant, not clearly separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "dictionary encoding",
+   "outcome": "aliased to dictionary encoding",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Dictionary encoding with a table-wide dictionary; a scope variant"
+  }
+ ],
  "Huffman coding": [
   {
    "first_why": "Entropy coding, not strictly a column encoding; used inside codecs. Owner should rule.",
@@ -9,6 +113,60 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Entropy code used as a column encoding in column-store literature, like Rice coding"
+  }
+ ],
+ "Null suppression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Null suppression is a named column compression scheme from Abadi et al."
+  }
+ ],
+ "Order-preserving dictionary": [
+  {
+   "first_why": "Order-preserving dictionary is a dictionary variant named in literature; separate or alias?",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "dictionary encoding",
+   "outcome": "aliased to dictionary encoding",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Sorted-code variant of dictionary encoding (Binnig et al.)"
+  }
+ ],
+ "Partitioned Elias-Fano": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Partitioned Elias-Fano is a named scheme from Ottaviano and Venturini."
+  }
+ ],
+ "RLE_DICTIONARY": [
+  {
+   "of": "dictionary encoding",
+   "outcome": "aliased to dictionary encoding",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Parquet's RLE_DICTIONARY is an enum value selecting dictionary encoding."
+  }
+ ],
+ "TurboPFor": [
+  {
+   "first_why": "TurboPFor is a PFOR integer compression library, not clearly a scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "patched frame of reference",
+   "outcome": "aliased to patched frame of reference",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Block dictionary (Generic description of block-level dictionary encoding, which is a variant of dictionary encoding rather than a distinct widely named scheme. Not confirmed as its own name.); Compressed delta range (Not a recognised scheme name; looks like a made-up or garbled description of delta/range encoding.); Delta value encoding (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.); Compressed common delta (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "TurboPFor is a library implementing PFOR variants, not a distinct scheme"
   }
  ],
  "Variant Shredding": [

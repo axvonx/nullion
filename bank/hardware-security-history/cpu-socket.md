@@ -11,7 +11,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 ## Null pointer exception
 - LGA 1150 | Socket 1150 | Socket H3 | FCLGA1150 (auto)
 - LGA 1155 | Socket 1155 | Socket H2 | Intel Socket 1155pin | FCLGA1155 (auto)
-- LGA 2011 | Socket 2011 | Socket R | FCLGA2011 (auto)
+- LGA 2011 | Socket 2011 | Socket R | FCLGA2011 | LGA 2011-1 (auto)
 - Socket 7 (auto)
 - Socket 478 | mPGA478 | Socket PGA478 (auto)
 - AM5 | Socket AM5 | AM5 socket | LGA-1718 (auto)

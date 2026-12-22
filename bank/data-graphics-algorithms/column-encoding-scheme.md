@@ -4,7 +4,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 
 ## Off-by-one
 - run-length encoding | RLE | Run Length Encoding / Bit-Packing Hybrid | Run-length coded | RLE Compression | Run-length | Run length coding | RL Encoding (auto)
-- dictionary encoding | dictionary compression | dictionary | dict encoding | Byte dictionary | substitution coder (auto)
+- dictionary encoding | dictionary compression | dictionary | dict encoding | Byte dictionary | substitution coder | Arrow dictionary array | RLE_DICTIONARY | Global dictionary | Order-preserving dictionary (auto)
 
 ## Works on my machine
 
@@ -17,6 +17,9 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 
 ## Memory leak
 - Huffman coding | Huffman encoding (auto)
+- Bit-vector encoding (auto)
+- Constant encoding (auto)
+- Null suppression (auto)
 
 ## Race condition
 - FastLanes (auto)
@@ -24,6 +27,9 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - MOSTLY16 (auto)
 - MOSTLY32 (auto)
 - MOSTLY8 (auto)
+- BtrBlocks (auto)
+- DICT_FSST (auto)
+- Elias gamma coding | Elias gamma | gamma coding (auto)
 
 ## Heisenbug
 - T64 (auto)
@@ -51,7 +57,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Delta-length byte array (auto)
 - Simple-8b (auto)
 - FSST | Fast Static Symbol Table (auto)
-- patched frame of reference | PFOR (auto)
+- patched frame of reference | PFOR | TurboPFor (auto)
 - double delta encoding | DoubleDelta (auto)
 - RLE/bit-packing hybrid (auto)
 - Elias-Fano (auto)
@@ -71,7 +77,14 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - pseudodecimal encoding (auto)
 - Direct (auto)
 - Short Repeat (auto)
+- Partitioned Elias-Fano | PEF (auto)
 
 ## Bit Flip
 - Varint-G8IU
   note: Varint-G8IU was introduced in the CIKM 2011 paper 'SIMD-Based Decoding of Posting Lists' from Amazon's A9, co-authored by Alexander Stepanov, creator of the C++ Standard Template Library.
+
+## Inbox
+- Block dictionary (suggested: race)
+- Compressed common delta (suggested: race)
+- Compressed delta range | delta range compression (suggested: race)
+- Delta value encoding (suggested: race)

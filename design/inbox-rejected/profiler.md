@@ -16,3 +16,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - JConsole (suggested: race) — JMX monitoring console; no named profiling identity, falls under monitoring
 - Roofline (suggested: heisenbug) — Roofline is a performance model, not a profiler
+
+## 2026-12-22
+
+- Dyninst (suggested: race) — Binary instrumentation library for building tools; it does not itself profile

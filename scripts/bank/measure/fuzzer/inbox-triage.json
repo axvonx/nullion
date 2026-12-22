@@ -21,12 +21,28 @@
    "why": "AHA-Fuzz is a named research fuzzer listed on awesome-fuzzing."
   }
  ],
+ "BFF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "BFF, CERT Basic Fuzzing Framework, is a real mutational file fuzzer."
+  }
+ ],
  "BFF (Basic Fuzzing Framework)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/7",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:27 UTC",
    "why": ""
   }
  ],
@@ -66,6 +82,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/7",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:27 UTC",
    "why": ""
   }
  ],
@@ -133,6 +156,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/7",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:27 UTC",
+   "why": ""
   }
  ],
  "Fuzzolic (AFL++, fuzzy)": [
@@ -142,6 +172,49 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/7",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:27 UTC",
+   "why": ""
+  }
+ ],
+ "GDBFuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "GDBFuzz is a real embedded fuzzer using GDB hardware breakpoints."
+  }
+ ],
+ "HALucinator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "HALucinator is a real firmware rehosting tool used for fuzzing embedded firmware."
+  }
+ ],
+ "Montage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Montage is a real fuzzer using neural language model for JavaScript engines."
+  }
+ ],
+ "Moonshine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "MoonShine is a real syzkaller seed-distillation tool for kernel fuzzing."
   }
  ],
  "QSYM": [
@@ -186,6 +259,15 @@
    "why": "Shellphish's AFL-wrapping fuzzer from Mechanical Phish, a named project."
   }
  ],
+ "Snowboard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Snowboard is a real kernel concurrency fuzzer (SOSP 2021)."
+  }
+ ],
  "WebGL Fuzzer": [
   {
    "first_why": "WebGL fuzzer by name; a generic description, not clearly a named tool.",
@@ -206,6 +288,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:54 UTC",
    "why": "WineAFL++ is a variant of WineAFL, the Windows binary AFL port."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "WineAFL++ is a real AFL++-based fuzzer for Windows binaries under Wine; DEMO is a repo label."
   }
  ],
  "afl-compiler-fuzzer": [
@@ -227,6 +316,17 @@
    "verdict": "accept",
    "when": "2026-12-18 01:54 UTC",
    "why": "LibAFL's libFuzzer-compatible drop-in fuzzer, a named FuzzBench fuzzer."
+  },
+  {
+   "first_why": "LibAFL-based libFuzzer drop-in replacement; separate fuzzer or variant of LibAFL/libFuzzer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LibAFL",
+   "outcome": "aliased to LibAFL",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "LibAFL's libFuzzer-compatible front end, a LibAFL variant rather than separate fuzzer."
   }
  ],
  "pythia_effect_bb": [

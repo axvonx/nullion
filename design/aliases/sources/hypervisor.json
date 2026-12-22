@@ -771,6 +771,13 @@
    "redirect": true,
    "to": "VM (operating system)"
   },
+  "CP-67/CMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CP/CMS"
+  },
   "Citrix XenExpress": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -878,6 +885,13 @@
    "redirect": true,
    "to": "Xen"
   },
+  "Palacios VMM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Parallels Server": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -933,6 +947,13 @@
    "rcats": [],
    "redirect": true,
    "to": "VirtualBox"
+  },
+  "Secure KVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Sun xVM VirtualBox": {
    "disambiguation": false,
@@ -1085,6 +1106,13 @@
    "redirect": true,
    "to": "Virtual PC"
   },
+  "Windows Hyper-V Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Windows Server Hyper-V": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1126,6 +1154,13 @@
    "rcats": [],
    "redirect": true,
    "to": "VirtualBox"
+  },
+  "XenServer Express": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "XenSource": {
    "disambiguation": false,

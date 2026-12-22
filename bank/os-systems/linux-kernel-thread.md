@@ -18,6 +18,13 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - pdflush | pdflush daemon (auto)
 - watchdog | watchdog/0 (auto)
 
+## Race condition
+- bdi-default (auto)
+- hwrng (auto)
+- rcuc (auto)
+- rpciod (auto)
+- scsi_eh (auto)
+
 ## Heisenbug
 - kdamond (auto)
 - bdflush | buffer dirty flush (auto)
@@ -71,6 +78,16 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - kdmflush (auto)
 - irq thread | irq/9-acpi (auto)
 - swapper | idle task (auto)
+- jfsSync (auto)
+- kapmd (auto)
+- kipmi (auto)
+- kmmpd (auto)
+- knodemgrd (auto)
+- krfcommd (auto)
+- kseriod (auto)
+- kstopmachine (auto)
+- ktimersoftd (auto)
+- rcub (auto)
 
 ## Bit Flip
 - idle_inject | idle injection thread

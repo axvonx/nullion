@@ -11,6 +11,15 @@
    "why": "Chapter title, not a name a player would type."
   }
  ],
+ "A Behavior Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "ABL, Mateas/Stern's reactive planning language used in Façade; named game-AI architecture"
+  }
+ ],
  "Action selection": [
   {
    "first_why": "Generic concept of picking actions; may not be a named technique.",
@@ -21,6 +30,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "Generic AI problem, not a named technique."
+  }
+ ],
+ "Anytime Repairing A*": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "ARA* is a named anytime A* variant used in planning and games"
   }
  ],
  "Artificial neural network": [
@@ -56,6 +74,36 @@
    "why": "Broad field or family, not a single named technique."
   }
  ],
+ "Bayesian game": [
+  {
+   "first_why": "General game theory concept; used in poker AI but not clearly game-AI technique",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Class of games in game theory, not an agent technique"
+  }
+ ],
+ "Behavior Bricks": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Unity asset product for behaviour trees; tool, not technique name"
+  }
+ ],
+ "Belief-Desire-Intention": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "BDI is a named agent architecture used for game NPCs"
+  }
+ ],
  "Constraint satisfaction": [
   {
    "outcome": "rejected",
@@ -77,6 +125,18 @@
    "why": "Gameplay mechanic, not an agent decision technique."
   }
  ],
+ "Crowd simulation": [
+  {
+   "first_why": "Crowd simulation is a broad field, not a single technique",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Broad field, not a single technique"
+  }
+ ],
  "Crytek's Target Tracks Perception System": [
   {
    "first_why": "Chapter title naming a specific engine's perception system.",
@@ -89,6 +149,45 @@
    "why": "Named CryEngine perception system feature (Target Tracks)."
   }
  ],
+ "Curriculum learning": [
+  {
+   "first_why": "General ML method; used in game agents but not game-AI named",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General ML method, not named as a game-AI technique"
+  }
+ ],
+ "D* Lite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "D* Lite is a named incremental pathfinding algorithm widely used in games and robotics"
+  }
+ ],
+ "Decision-theoretic planning": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Broad family/field, not a single named technique"
+  }
+ ],
+ "Deep CFR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Deep CFR is a named paper variant of counterfactual regret minimisation"
+  }
+ ],
  "Deep learning": [
   {
    "outcome": "rejected",
@@ -96,6 +195,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "Broad ML family, not a specific game-AI technique."
+  }
+ ],
+ "Determinization": [
+  {
+   "first_why": "Determinization is a named technique for imperfect-information MCTS in games",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named game-AI technique for imperfect-information search (PIMC, ISMCTS)"
   }
  ],
  "Dialogue tree": [
@@ -110,6 +221,54 @@
    "why": "Dialogue structure, not an NPC decision or planning technique."
   }
  ],
+ "Double oracle": [
+  {
+   "first_why": "Double oracle is a game-solving algorithm; used in multi-agent RL, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named game-solving algorithm used for equilibria in games"
+  }
+ ],
+ "Dyna-Q": [
+  {
+   "first_why": "Dyna-Q is a named RL algorithm; general RL, not game-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General RL algorithm, not named as a game-AI technique"
+  }
+ ],
+ "ELF": [
+  {
+   "first_why": "ELF is Facebook's game RL research platform; ambiguous name, tooling",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Facebook's ELF game-AI research platform; Gym-style tooling is in scope"
+  }
+ ],
+ "Endgame solving": [
+  {
+   "first_why": "Endgame solving is a game-search concept; not clearly a named game-AI technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named poker-AI technique (Libratus subgame or endgame solving)"
+  }
+ ],
  "Evolutionary algorithm": [
   {
    "first_why": "Family of methods; neuroevolution is the listed specific form.",
@@ -122,6 +281,63 @@
    "why": "Family of general optimisation methods."
   }
  ],
+ "Expectimax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Expectimax is a named game-tree search algorithm for stochastic games."
+  }
+ ],
+ "Experience replay": [
+  {
+   "first_why": "General RL technique; game-AI use (DQN) but not listed as game-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General RL technique, not named as a game-AI technique"
+  }
+ ],
+ "Experience-driven procedural content generation": [
+  {
+   "first_why": "Named framework (Yannakakis) but about content generation, not agent control.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Content generation framework, not agent decision-making"
+  }
+ ],
+ "Façade drama manager": [
+  {
+   "first_why": "Façade's drama manager is a specific game's system, though beat-based manager is named",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "A specific game's AI system"
+  }
+ ],
+ "Fictitious play": [
+  {
+   "first_why": "Game-theory learning method; borderline whether game-AI literature names it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Equilibrium learning method used in game AI, e.g. poker's fictitious self-play."
+  }
+ ],
  "Flow fields / continuum crowds": [
   {
    "first_why": "Combines flow fields with continuum crowds, a related but distinct technique.",
@@ -132,6 +348,17 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
    "verdict": "alias",
    "when": "2026-12-18 01:28 UTC",
+   "why": "Flow field variant combined with continuum crowds."
+  },
+  {
+   "first_why": "Combines flow fields with continuum crowds, a related but distinct technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "flow field",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:28 UTC",
    "why": "Flow field variant combined with continuum crowds."
   }
  ],
@@ -147,6 +374,48 @@
    "why": "Generic word; not a named technique alone."
   }
  ],
+ "Funnel algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Funnel algorithm is the standard navmesh path smoothing technique in game AI."
+  }
+ ],
+ "Fuzzy state machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Fuzzy state machine is a named game-AI decision architecture."
+  }
+ ],
+ "Game tree search": [
+  {
+   "first_why": "Generic search family term; may be a family like heuristic search.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Family term covering minimax and alpha-beta, not one technique."
+  }
+ ],
+ "General Video Game AI": [
+  {
+   "first_why": "GVGAI is a competition/framework, not a technique; similar to Gym-style environments",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "GVGAI framework is game-AI research tooling, like Gym-style environments"
+  }
+ ],
  "General video game playing": [
   {
    "first_why": "Research field and competition rather than a technique.",
@@ -157,6 +426,99 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "Research field and competition, not a technique."
+  }
+ ],
+ "Generative adversarial imitation learning": [
+  {
+   "first_why": "Named imitation learning method; general ML, game-AI use uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named imitation-learning variant; GAIL is a Unity ML-Agents feature."
+  }
+ ],
+ "Godot NavigationServer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Engine API server class, a product feature not technique name"
+  }
+ ],
+ "Grid-based pathfinding": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Generic pathfinding, out of scope."
+  }
+ ],
+ "Havok AI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Middleware product name, not a technique"
+  }
+ ],
+ "Helbing social force model": [
+  {
+   "first_why": "Social force model is used in crowd simulation; game-AI status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named crowd steering model used for game agent movement"
+  }
+ ],
+ "Hierarchical navigation mesh": [
+  {
+   "first_why": "Hierarchical pathfinding on navmesh exists; not clearly a named technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Unclear if this is a named technique or a description of navmesh."
+  }
+ ],
+ "Hindsight experience replay": [
+  {
+   "first_why": "General RL method, not clearly game-AI named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General RL method that game-AI sources do not name as theirs."
+  }
+ ],
+ "Infinite Axis Utility System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Infinite Axis Utility System is Dave Mark's named utility AI architecture."
+  }
+ ],
+ "Information set Monte Carlo tree search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "ISMCTS is a named MCTS variant for imperfect-information games."
   }
  ],
  "Interest Search": [
@@ -181,6 +543,82 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Named AI pathfinding middleware, comparable to Recast/Detour in scope."
+  },
+  {
+   "first_why": "AI middleware product; scope allows only named features, not products.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named AI pathfinding middleware, comparable to Recast/Detour in scope."
+  }
+ ],
+ "L-system": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Procedural generation grammar, not agent decision technique"
+  }
+ ],
+ "Lemke-Howson algorithm": [
+  {
+   "first_why": "Nash equilibrium computation algorithm; general game theory, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Nash equilibrium solver, a listed sub-kind"
+  }
+ ],
+ "Lifelong Planning A*": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "LPA* is a named incremental A* variant for pathfinding"
+  }
+ ],
+ "Local avoidance": [
+  {
+   "first_why": "Local avoidance is a steering concept; may be generic rather than a named technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Steering technique game engines name directly, e.g. Unreal and Unity avoidance."
+  }
+ ],
+ "Malmo": [
+  {
+   "first_why": "Project Malmo is a Minecraft AI research platform; tooling, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Project Malmo, Minecraft agent research platform; game-AI tooling"
+  }
+ ],
+ "Mass AI": [
+  {
+   "first_why": "Unreal's Mass AI is a named engine feature for crowd agents; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Unreal's named Mass AI crowd agent feature"
   }
  ],
  "Modular Tactical Influence Maps": [
@@ -191,6 +629,59 @@
    "verdict": "alias",
    "when": "2026-12-18 01:28 UTC",
    "why": "Chapter on modular influence maps; a variant of influence maps."
+  },
+  {
+   "first_why": "Gameaipro article title about influence maps; technique is influence map, not this title",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "influence map",
+   "outcome": "left: alias of 'influence map', which is no tiered answer",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Dave Mark's modular variant of influence maps; GameAIPro article title"
+  }
+ ],
+ "Multi-agent reinforcement learning": [
+  {
+   "first_why": "General ML field; used in game agents but not listed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General ML field, out under the general-methods rule."
+  }
+ ],
+ "NEAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "NEAT is the named neuroevolution algorithm, widely used in game AI"
+  }
+ ],
+ "NVIDIA ACE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "NVIDIA product suite for digital humans, not a technique"
+  }
+ ],
+ "Narrative planning": [
+  {
+   "first_why": "Planning for story characters; named in research but borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named game-AI research technique where characters plan stories, e.g. Riedl and Young."
   }
  ],
  "Neural Replicator Dynamics": [
@@ -214,6 +705,37 @@
    "why": "Broad family of approaches, not one named technique."
   }
  ],
+ "Obstacle avoidance": [
+  {
+   "first_why": "Generic robotics/steering concept; borderline versus steering behaviours.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named Reynolds steering behaviour."
+  }
+ ],
+ "OpenAI Five": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "A specific AI system for Dota 2, not a technique"
+  }
+ ],
+ "Opponent modeling": [
+  {
+   "of": "opponent modelling",
+   "outcome": "left: alias of 'opponent modelling', which is no tiered answer",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Spelling variant of opponent modelling, listed in scope."
+  }
+ ],
  "PID controller": [
   {
    "outcome": "left: the precision guard flagged it (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.)",
@@ -221,6 +743,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "PID controller is named in game-AI literature for vehicle control."
+  },
+  {
+   "first_why": "PID controller is a general control method; used in game vehicle AI but not game-AI named",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "GameAIPro names PID controllers as a racing vehicle AI technique"
   }
  ],
  "POMDP (partially observable Markov decision process)": [
@@ -229,6 +761,13 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:28 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:28 UTC",
    "why": ""
   }
  ],
@@ -242,6 +781,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "Description of an optimisation, not a named technique."
+  }
+ ],
+ "Path following": [
+  {
+   "first_why": "Reynolds steering behaviour; may be counted under steering behaviours.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named Reynolds steering behaviour."
   }
  ],
  "Petri Nets and AI Arbitration": [
@@ -277,6 +828,18 @@
    "why": "Named game-AI player-modelling technique from the Yannakakis and Togelius literature."
   }
  ],
+ "Population-based training": [
+  {
+   "first_why": "General ML method used in game agents like AlphaStar; not game-AI named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General ML training method, not named as a game-AI technique."
+  }
+ ],
  "Possibility Maps for Opportunistic AI and Believable Worlds": [
   {
    "first_why": "Named chapter concept; unclear whether a standalone technique.",
@@ -287,6 +850,81 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "Full chapter title, not a typeable technique name."
+  }
+ ],
+ "Rainbow DQN": [
+  {
+   "first_why": "Rainbow DQN is a named RL agent evaluated on Atari; general RL",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named deep RL agent built and benchmarked on Atari games"
+  }
+ ],
+ "ReBeL": [
+  {
+   "first_why": "ReBeL is a named poker AI algorithm from Facebook; plausible technique",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named game-solving algorithm for imperfect-information games like poker"
+  }
+ ],
+ "Regret matching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Regret matching is the core update in CFR game-solving."
+  }
+ ],
+ "Rolling horizon evolutionary algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Rolling horizon evolutionary algorithm is a named general video game AI technique."
+  }
+ ],
+ "STRIPS planning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "STRIPS is the classic planning formalism underlying GOAP"
+  }
+ ],
+ "Scripted AI": [
+  {
+   "first_why": "Scripted sequences are in scope, but 'Scripted AI' is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Generic term, not a named technique."
+  }
+ ],
+ "Seek and flee": [
+  {
+   "first_why": "Basic Reynolds steering behaviours; may be part of steering behaviours family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Named basic Reynolds steering behaviours."
   }
  ],
  "Smart Zones": [
@@ -301,6 +939,15 @@
    "why": "Named ambient NPC behaviour technique from Game AI Pro."
   }
  ],
+ "Smart objects": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Smart objects (The Sims) are a named game-AI architecture."
+  }
+ ],
  "Soar": [
   {
    "outcome": "accepted",
@@ -308,6 +955,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Soar is a named cognitive architecture used for game agents."
+  }
+ ],
+ "Stackelberg equilibrium": [
+  {
+   "first_why": "Stackelberg equilibrium is general game theory; used in security games, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Equilibrium concept, not an agent technique"
   }
  ],
  "Stochastic Grammars": [
@@ -322,6 +981,134 @@
    "why": "General formal-grammar method, not a game-AI technique."
   }
  ],
+ "Storylet system": [
+  {
+   "first_why": "Narrative design structure; not clearly agent-control technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Narrative content structure, not control of agent behaviour."
+  }
+ ],
+ "Tactical waypoints": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Tactical waypoints are a named game-AI tactical positioning technique."
+  }
+ ],
+ "Threat map": [
+  {
+   "of": "influence map",
+   "outcome": "left: alias of 'influence map', which is no tiered answer",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Threat map is an influence map variant."
+  }
+ ],
+ "Tit for tat": [
+  {
+   "first_why": "Game-theory strategy; game-AI naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "A game-theory strategy, not a game AI technique."
+  }
+ ],
+ "Unity Behavior": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Unity product package name, not a technique"
+  }
+ ],
+ "Unreal Behavior Tree": [
+  {
+   "of": "behaviour tree",
+   "outcome": "aliased to behaviour tree",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Unreal's implementation of behaviour trees"
+  }
+ ],
+ "Visibility graph": [
+  {
+   "first_why": "Geometric pathfinding graph used in games; general method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Navigation graph representation named in game-AI pathfinding literature."
+  }
+ ],
+ "Visibility map": [
+  {
+   "first_why": "Visibility maps used in game AI; naming ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "The name is ambiguous; it may be a tactical-map variant."
+  }
+ ],
+ "Voronoi diagram pathing": [
+  {
+   "first_why": "Voronoi-based navigation is a real approach but name is descriptive",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Descriptive phrase, not a technique's name"
+  }
+ ],
+ "Wave function collapse": [
+  {
+   "first_why": "Procedural content generation, not agent control.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Procedural content generation, not agent decision-making."
+  }
+ ],
+ "Waypoint graph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Waypoint graph is a classic named game navigation structure."
+  }
+ ],
+ "Working memory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Working memory is a cognitive-science concept, not a named game AI technique."
+  }
+ ],
  "World models": [
   {
    "first_why": "General learning concept; not clearly a named game-AI technique.",
@@ -334,6 +1121,60 @@
    "why": "General ML concept, not a named game-AI technique."
   }
  ],
+ "abstraction in poker AI": [
+  {
+   "first_why": "Card abstraction is a poker AI technique, but phrase is descriptive",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Descriptive phrase, not a named technique"
+  }
+ ],
+ "bidirectional search": [
+  {
+   "first_why": "General search algorithm; falls under heuristic search family ruling",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General search algorithm, not named by the game-AI literature"
+  }
+ ],
+ "correlated equilibrium": [
+  {
+   "first_why": "General game theory concept, not clearly game-AI named technique",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Equilibrium concept, not an agent technique"
+  }
+ ],
+ "dual utility reasoner": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Dual utility reasoner is Dave Mark's named utility AI architecture"
+  }
+ ],
+ "emotional AI model": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Vague phrase, not a named technique."
+  }
+ ],
  "expert system": [
   {
    "first_why": "General AI paradigm; only Rete-style rule systems are named in scope.",
@@ -344,6 +1185,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "General AI paradigm; scope names Rete-style rule systems, not expert systems broadly."
+  }
+ ],
+ "fog of war inference": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Descriptive phrase, not a named technique."
   }
  ],
  "genetic programming": [
@@ -368,6 +1218,45 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "General ML method, not named as a game-AI technique."
+  }
+ ],
+ "minimax regret": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General decision-theory criterion, not game-AI technique."
+  }
+ ],
+ "occupancy map": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Occupancy map is listed under perception and memory sub-kinds."
+  }
+ ],
+ "propagation of alertness": [
+  {
+   "first_why": "Stealth-game AI alertness propagation; not clearly a named technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "A description, not a named technique."
+  }
+ ],
+ "stimulus-response model": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "General psychology model, not a game-AI technique."
   }
  ]
 }

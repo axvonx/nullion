@@ -188,3 +188,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/penetration-testing-tool.md: 229.
 - Left for you in the Inbox: 174 (154 unsure, 0 proposed aliases, 20 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:47 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): hackersh, aws-inventory, Brute Ratel C4, Mythic, Pixiewps, Retina, Seatbelt, hcxdumptool.
+- Folded into an existing answer as an alias (2): Binwalk3 -> Binwalk, crack-md5 -> Crack.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/penetration-testing-tool.md: 1.
+- Left for you in the Inbox: 169 (149 unsure, 0 proposed aliases, 20 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

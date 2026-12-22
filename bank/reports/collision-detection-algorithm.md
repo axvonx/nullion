@@ -193,3 +193,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/collision-detection-algorithm.md: 2.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:14 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Box pruning, Bridson continuous collision detection, Devillers–Guigue triangle test, Muller–Preparata algorithm, Multi-SAP, Speculative contacts, Voxmap-PointShell.
+- Folded into an existing answer as an alias (3): Cameron's enhanced GJK -> GJK, Gottschalk OBB overlap test -> separating axis theorem, Optimized spatial hashing -> spatial hash.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/collision-detection-algorithm.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

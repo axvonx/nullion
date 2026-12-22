@@ -68,6 +68,8 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGINFO (auto)
 - SIGLWP | LWP (auto)
 - SIGXRES (auto)
+- SIGCKPT (auto)
+- SIGCKPTEXIT (auto)
 
 ## Bit Flip
 - SIGDANGER

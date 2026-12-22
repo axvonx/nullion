@@ -2616,6 +2616,13 @@
    "redirect": true,
    "to": "100 Gigabit Ethernet"
   },
+  "100VG-AnyLAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100BaseVG"
+  },
   "10Base2 thinnet coaxial cable": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2801,12 +2808,35 @@
    "redirect": true,
    "to": "100 Gigabit Ethernet"
   },
+  "5 GbE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "2.5GBASE-T and 5GBASE-T"
+  },
+  "5 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "2.5GBASE-T and 5GBASE-T"
+  },
   "50 Gigabit Ethernet": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "25 Gigabit Ethernet"
+  },
+  "5GBASE-T": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "2.5GBASE-T and 5GBASE-T"
   },
   "60 GHz Wi-Fi": {
    "disambiguation": false,
@@ -3166,6 +3196,13 @@
    "redirect": true,
    "to": "BroadR-Reach"
   },
+  "CBS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CBS"
+  },
   "Classic Bluetooth": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3194,12 +3231,26 @@
    "redirect": true,
    "to": "Bluetooth"
   },
+  "Credit-Based Shaper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Data Center Ethernet": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Data center bridging"
+  },
+  "Distributed Queue Dual Bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distributed-queue dual-bus"
   },
   "EAPOL": {
    "disambiguation": false,
@@ -3745,6 +3796,13 @@
    "redirect": false,
    "to": null
   },
+  "MGBASE-T": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "2.5GBASE-T and 5GBASE-T"
+  },
   "MaxAge Timer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3768,6 +3826,13 @@
    "redirect": true,
    "to": "IEEE 802.20"
   },
+  "Mobile WiMAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
   "Mobile WiMAX Release 2": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3782,12 +3847,30 @@
    "redirect": true,
    "to": "Link aggregation"
   },
+  "Multi-Gig": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from synonyms"
+   ],
+   "redirect": true,
+   "to": "2.5GBASE-T and 5GBASE-T"
+  },
   "NAUN": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Token Ring"
+  },
+  "NBASE-T": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "2.5GBASE-T and 5GBASE-T"
   },
   "NIC bonding": {
    "disambiguation": false,
@@ -4012,6 +4095,13 @@
    "redirect": true,
    "to": "Spanning Tree Protocol"
   },
+  "Station and Media Access Control Connectivity Discovery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Super Wi-Fi": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4082,12 +4172,28 @@
    "redirect": true,
    "to": "Spanning Tree Protocol"
   },
+  "UWB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "UWB"
+  },
   "Ultra Fast Ethernet": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "10 Gigabit Ethernet"
+  },
+  "Ultra-Wideband": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ultra-wideband"
   },
   "Video Bridge": {
    "disambiguation": false,

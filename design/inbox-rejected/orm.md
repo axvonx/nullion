@@ -13,3 +13,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - GoBatis (suggested: race) — MyBatis-style SQL-first mapper, which is out of scope.
 - jOOQ | JOOQ Object Oriented Querying (suggested: leak) — jOOQ is a query builder, explicitly out of scope.
 - iBoxDB Resources (suggested: heisenbug) — iBoxDB is a database engine, not an ORM.
+
+## 2026-12-22
+
+- Massive (suggested: heisenbug) — Massive.js is a SQL-first Postgres data mapper and says it is not an ORM.

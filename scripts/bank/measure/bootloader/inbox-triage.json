@@ -1,4 +1,31 @@
 {
+ "AT91Bootstrap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "AT91Bootstrap is Microchip/Atmel's first-stage bootloader for AT91 ARM chips."
+  }
+ ],
+ "FreeBSD loader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "FreeBSD's loader is the third-stage bootloader (loader(8)); a named stage."
+  }
+ ],
+ "GAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "GAG (Graphical Boot Manager) is a real multi-boot PC boot manager."
+  }
+ ],
  "LinuxBoot": [
   {
    "first_why": "LinuxBoot is a firmware-resident Linux kernel/runtime replacing UEFI drivers; arguably firmware, not a loader.",
@@ -9,6 +36,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:51 UTC",
    "why": "Linux-in-flash loader that kexecs the target OS, like Petitboot; listed among bootloaders"
+  },
+  {
+   "first_why": "LinuxBoot is a firmware-resident Linux kernel/runtime replacing UEFI drivers; arguably firmware, not a loader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Linux-in-flash loader that kexecs the target OS, like Petitboot; listed among bootloaders"
+  }
+ ],
+ "MLO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "MLO is the TI OMAP first-stage U-Boot SPL image loaded by ROM."
   }
  ],
  "Open Network Install Environment (ONIE)": [
@@ -33,6 +79,64 @@
    "verdict": "accept",
    "when": "2026-12-18 01:51 UTC",
    "why": "Ventoy's boot menu loads and boots ISO images; listed among bootloaders"
+  },
+  {
+   "first_why": "Ventoy is a tool creating multi-boot USB drives with its own boot menu; borderline installer/loader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Ventoy's boot menu loads and boots ISO images; listed among bootloaders"
+  }
+ ],
+ "boot-132": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "boot-132 is a real Darwin/Hackintosh boot loader derived from Apple's boot."
+  }
+ ],
+ "kexecboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "kexecboot is a real kexec-based Linux bootloader for embedded devices."
+  }
+ ],
+ "winresume.exe": [
+  {
+   "first_why": "winresume.exe resumes Windows from hibernation; a boot-chain stage, not clearly a loader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Microsoft's 'Windows Resume Loader' boot application; bootmgr runs it to load the hibernated OS."
+  }
+ ],
+ "zfsboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "zfsboot is FreeBSD's boot stage for booting from ZFS."
+  }
+ ],
+ "zipl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "zipl is the real Linux on IBM Z (s390) bootloader."
   }
  ]
 }

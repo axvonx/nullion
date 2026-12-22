@@ -1,4 +1,13 @@
 {
+ "AirDC++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "AirDC++ is a real Direct Connect client."
+  }
+ ],
  "AirDrop": [
   {
    "first_why": "Device-to-device file sharing, not a P2P network in the usual sense.",
@@ -8,6 +17,16 @@
    "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
    "verdict": "accept",
    "when": "2026-12-18 01:41 UTC",
+   "why": "Apple's peer-to-peer device file-sharing program"
+  },
+  {
+   "first_why": "Device-to-device file sharing, not a P2P network in the usual sense.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
    "why": "Apple's peer-to-peer device file-sharing program"
   }
  ],
@@ -33,6 +52,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:41 UTC",
    "why": "Phone app for sharing files between devices"
+  },
+  {
+   "first_why": "Discontinued phone file sharing app; not a P2P network clearly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Phone app for sharing files between devices"
   }
  ],
  "DarkMX HTTPS over Tor Protocol": [
@@ -42,6 +71,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:41 UTC",
    "why": "Named P2P file-sharing protocol listed in Wikipedia's list of P2P protocols."
+  },
+  {
+   "first_why": "Wikipedia list entry is a protocol description string; real DarkMX exists, name form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/3",
+   "verdict": "reject",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Description string from a list; the playable name is DarkMX itself."
   }
  ],
  "Didiom": [
@@ -133,6 +172,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:41 UTC",
    "why": "Former name of Google's Quick Share"
+  },
+  {
+   "first_why": "Device-to-device proximity sharing, not a P2P network in classic sense.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Quick Share",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Former name of Google's Quick Share"
   }
  ],
  "Ono": [
@@ -154,6 +204,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:41 UTC",
    "why": "PPStream is a real P2P streaming network and client in file sharing category."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "PPStream/PPS.tv is a real P2P streaming network, listed in Wikipedia file sharing networks category."
   }
  ],
  "PROPPER": [
@@ -211,6 +268,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:41 UTC",
    "why": "P2P music file-sharing software"
+  },
+  {
+   "first_why": "Ad-supported music service that planned P2P Gnutella-based downloads.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "P2P music file-sharing software"
   }
  ],
  "Quick Share": [
@@ -223,6 +290,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:41 UTC",
    "why": "Samsung/Google peer-to-peer device file-sharing program"
+  },
+  {
+   "first_why": "Device-to-device proximity sharing, not a P2P network in classic sense.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "Samsung/Google peer-to-peer device file-sharing program"
   }
  ],
  "Spots": [
@@ -232,6 +309,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:41 UTC",
    "why": "Spotnet-style Usenet-based file sharing network, real named system."
+  }
+ ],
+ "StrongDC++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:26 UTC",
+   "why": "StrongDC++ is a real Direct Connect client."
   }
  ],
  "The Circle": [
@@ -276,6 +362,16 @@
    "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:41 UTC",
+   "why": "Unknown name on P2P protocol list; cannot verify what it is"
+  },
+  {
+   "first_why": "Obscure name in P2P protocol list; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:26 UTC",
    "why": "Unknown name on P2P protocol list; cannot verify what it is"
   }
  ],

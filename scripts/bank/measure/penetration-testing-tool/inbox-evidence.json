@@ -871,9 +871,7 @@
    "text": "binwalk binwalk $ binwalk",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Binwalk3": [
+  },
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "binwalk3 binwalk3 $ binwalk3",
@@ -1011,6 +1009,14 @@
    "text": "Brakeman",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Brute Ratel C4": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "BruteForce Wallet": [
@@ -1555,6 +1561,12 @@
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ Crack",
+   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.kali.org/tools/all-tools",
+   "text": "crack-md5 $ Crack",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -4665,6 +4677,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Mythic": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "NBNSpoof": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -5613,6 +5633,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pixiewps": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Pocsuite3": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -6121,6 +6149,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Retina": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Retire.js": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -6561,6 +6597,14 @@
    "text": "scrying",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Seatbelt": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SecretFinder": [
@@ -10207,14 +10251,6 @@
    "when": "2026-12-06"
   }
  ],
- "crack-md5": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "crack-md5 $ Crack",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "cracken": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -12899,6 +12935,14 @@
    "text": "hcraft",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "hcxdumptool": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "hcxtools": [
@@ -18901,14 +18945,6 @@
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ tcpreplay",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "tcpreplay-edit": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ tcpreplay-edit",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }

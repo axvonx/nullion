@@ -50,3 +50,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Shapiro (suggested: heisenbug) — Bare surname; not a filter name by itself.
 - Structure tensor | Structure tensor Generalized structure tensor (suggested: race) — Feature-analysis tensor descriptor, not a pixel-transforming filter.
 - Zero-crossing (suggested: leak) — Zero-crossing is a criterion, not a named filter.
+
+## 2026-12-22
+
+- Ridge operator | Ridge operators (suggested: race) — Family name covering Frangi, Sato and Meijering, not one filter
+- Ridge detector (suggested: leak) — Generic term for a class of detectors
+- Huang's algorithm (suggested: heisenbug) — Huang's algorithm is a distributed termination detection algorithm, a namesake, not an image filter.
+- Convex hull filter (suggested: heisenbug) — Not an established named filter
+- Gaussian mixture denoising (suggested: race) — Family of denoising methods, not one named filter

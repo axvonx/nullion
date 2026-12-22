@@ -49,6 +49,11 @@ id: documentation-generator · domain: languages-tools · status: approved
 - perldoc (auto)
 - documentation.js (auto)
 - Jupyter Book (auto)
+- ApiGen (auto)
+- Codox (auto)
+- Ddoc (auto)
+- QDoc (auto)
+- roxygen2 (auto)
 
 ## Race condition
 - HeaderDoc (auto)
@@ -73,6 +78,15 @@ id: documentation-generator · domain: languages-tools · status: approved
 - NSwag (auto)
 - drf-yasg | Yet Another Swagger Generator (auto)
 - dartdoc_modern (auto)
+- Breathe (auto)
+- Compodoc (auto)
+- Documenter.jl (auto)
+- JSDuck (auto)
+- OCamldoc (auto)
+- PasDoc (auto)
+- Valadoc (auto)
+- appledoc (auto)
+- gi-docgen (auto)
 
 ## Heisenbug
 - mandown (auto)
@@ -114,6 +128,14 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Orchid (auto)
 - SourceKitten | sourcekitten 1 (auto)
 - xyd (auto)
+- Doc++ (auto)
+- Groc (auto)
+- HappyDoc (auto)
+- Hawkmoth (auto)
+- Kdoc (auto)
+- Scribble (auto)
+- VSdocman (auto)
+- cldoc (auto)
 
 ## Bit Flip
 - TestDox
@@ -123,5 +145,4 @@ id: documentation-generator · domain: languages-tools · status: approved
 - JDiff (suggested: heisenbug)
 - Flexible REST API Visualizer (suggested: heisenbug)
 - OST (suggested: race)
-- coreapi 1 (suggested: leak)
 - Notabene (suggested: race)

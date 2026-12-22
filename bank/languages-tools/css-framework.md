@@ -37,6 +37,7 @@ id: css-framework · domain: languages-tools · status: approved
 - U.S. Web Design System | USWDS (auto)
 - XP.css (auto)
 - awsm.css (auto)
+- UnoCSS (auto)
 
 ## Race condition
 - PatternFly (auto)
@@ -44,7 +45,7 @@ id: css-framework · domain: languages-tools · status: approved
 - Sakura | Sakura CSS (auto)
 - Phonon | PhononJs (auto)
 - Tachyons (auto)
-- Pico CSS (auto)
+- Pico CSS | Pico (auto)
 - 7.css (auto)
 - 98.css (auto)
 - Marx (auto)
@@ -55,6 +56,10 @@ id: css-framework · domain: languages-tools · status: approved
 - W3C Core Styles (auto)
 - shadcn-classless (auto)
 - Open Props (auto)
+- Cirrus CSS (auto)
+- PaperCSS (auto)
+- Topcoat (auto)
+- Writ (auto)
 
 ## Heisenbug
 - Bootcards (auto)
@@ -79,7 +84,7 @@ id: css-framework · domain: languages-tools · status: approved
 - Kube CSS | Kube (auto)
 - Tacit (auto)
 - Concrete | Concrete CSS (auto)
-- Picnic CSS (auto)
+- Picnic CSS | Picnic (auto)
 - Oat (auto)
 - BeerCSS (auto)
 - Skeleton | Skeleton CSS (auto)
@@ -129,3 +134,4 @@ id: css-framework · domain: languages-tools · status: approved
 ## Inbox
 - Material Components for the Web (suggested: race)
 - FONG (suggested: heisenbug)
+- Atomic CSS (suggested: npe)

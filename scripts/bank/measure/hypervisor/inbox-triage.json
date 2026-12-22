@@ -1,4 +1,31 @@
 {
+ "BitVisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "BitVisor is a real thin security-oriented hypervisor from Japan."
+  }
+ ],
+ "Bromium Microvisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Bromium Microvisor is a real Xen-based microvisor for micro-virtualization."
+  }
+ ],
+ "Disco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Disco is a Stanford VMM research system (1997 paper) for ccNUMA machines."
+  }
+ ],
  "EmbeddedXEN": [
   {
    "outcome": "accepted",
@@ -6,6 +33,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:56 UTC",
    "why": "EmbeddedXEN is a named Xen-based embedded hypervisor project."
+  }
+ ],
+ "HyperKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "HyperKit is a real macOS hypervisor toolkit based on xhyve, used by Docker."
   }
  ],
  "Merge": [
@@ -18,6 +54,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:56 UTC",
    "why": "SCO/Locus Merge ran DOS/Windows guests via virtual 8086 mode"
+  },
+  {
+   "first_why": "Merge is a Windows-on-Unix virtualization software; unclear whether it is a true VMM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "SCO/Locus Merge ran DOS/Windows guests via virtual 8086 mode"
+  }
+ ],
+ "Palacios": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Palacios is a real VMM from Northwestern/UNM for HPC."
   }
  ],
  "Proxmox Virtual Environment": [
@@ -70,6 +125,35 @@
    "verdict": "alias",
    "when": "2026-12-18 01:56 UTC",
    "why": "Version-year variant of SVISTA."
+  },
+  {
+   "first_why": "SVISTA 2004 is a versioned product name of SVISTA (Serenity Virtual Station); alias target unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SVISTA",
+   "outcome": "aliased to SVISTA",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Versioned name of SVISTA (Serenity Virtual Station), a hosted hypervisor."
+  }
+ ],
+ "SeKVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "SeKVM is a real verified KVM variant from Columbia research."
+  }
+ ],
+ "SimpleVisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "SimpleVisor is a real minimalist Intel VT-x hypervisor by Alex Ionescu."
   }
  ],
  "SubVirt": [
@@ -137,6 +221,16 @@
    "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
    "verdict": "accept",
    "when": "2026-12-18 01:56 UTC",
+   "why": "Ran Windows guests on Linux via Merge, later QEMU/KQEMU"
+  },
+  {
+   "first_why": "Win4Lin ran Windows on Linux via a modified QEMU/virtualization; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Ran Windows guests on Linux via Merge, later QEMU/KQEMU"
   }
  ],

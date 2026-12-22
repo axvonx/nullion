@@ -6,6 +6,61 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Attack-based testing (Whittaker's attack patterns) is a named exploratory testing technique."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Wikipedia category page title; attack patterns are security catalogue, not a named technique"
+  }
+ ],
+ "Big bang integration testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Standard integration testing strategy in ISTQB literature"
+  }
+ ],
+ "Bottom-up integration testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Standard integration testing strategy"
+  }
+ ],
+ "Breakpoint testing": [
+  {
+   "first_why": "Ambiguous; could be stress breakpoint testing or debugger use",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Load-testing type that raises load until the system breaks (k6, Grafana)"
+  }
+ ],
+ "Capacity testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Recognized performance testing type determining maximum capacity"
+  }
+ ],
+ "Checklist-based testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named test technique in ISTQB experience-based techniques"
   }
  ],
  "Component-based usability testing": [
@@ -17,6 +72,25 @@
    "why": "Named usability testing approach in software engineering, with its own article."
   }
  ],
+ "Configuration testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Recognized named testing type in literature"
+  }
+ ],
+ "Cyclomatic complexity path testing": [
+  {
+   "of": "basis path testing",
+   "outcome": "aliased to basis path testing",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Basis path testing uses cyclomatic complexity; same technique"
+  }
+ ],
  "Delta debugging": [
   {
    "outcome": "left: the precision guard flagged it (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.)",
@@ -24,6 +98,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Delta debugging is a named automated test-case minimization technique."
+  },
+  {
+   "first_why": "Debugging/test-case minimization technique; testing technique status borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Zeller's automated failure-isolation and test-input minimization technique from the testing literature"
+  }
+ ],
+ "Directed fuzzing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named fuzzing approach in research (AFLGo, directed greybox fuzzing)"
   }
  ],
  "Fagan inspection": [
@@ -36,6 +129,61 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Named inspection technique; ISTQB static testing; Wikipedia software testing category."
+  },
+  {
+   "first_why": "Fagan inspection is a review technique, not exercising software; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named inspection technique; ISTQB static testing; Wikipedia software testing category."
+  }
+ ],
+ "Fault-based testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named technique in testing literature (Morell, fault-based testing)"
+  }
+ ],
+ "Feedback-directed random testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named technique from Pacheco et al. paper; Randoop implements it"
+  }
+ ],
+ "Generation-based fuzzing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Established fuzzing variant, generation-based vs mutation-based"
+  }
+ ],
+ "Grammar-based fuzzing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Established fuzzing variant using grammars"
+  }
+ ],
+ "Higher-order mutation testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named mutation testing variant (Jia and Harman)"
   }
  ],
  "Lightweight software test automation": [
@@ -50,6 +198,15 @@
    "why": "Named test automation approach described in the testing literature (McCaffrey)."
   }
  ],
+ "Localization testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Recognized named testing type for locale adaptation"
+  }
+ ],
  "Loop coverage": [
   {
    "first_why": "Loop testing is a real white-box technique; 'Loop coverage' is a less standard name.",
@@ -60,6 +217,34 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Real coverage criterion for loop iterations (zero, one, many), used by coverage tools."
+  }
+ ],
+ "Multiple condition coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Standard coverage criterion in testing literature"
+  }
+ ],
+ "Mutation coverage": [
+  {
+   "of": "mutation testing",
+   "outcome": "left: proposed as an alias of mutation testing (a confirmed line: the owner applies)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Scope lists mutation coverage; scope example, but near-duplicate of mutation testing"
+  }
+ ],
+ "Mutation-based fuzzing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Established fuzzing variant"
   }
  ],
  "Pluralistic walkthrough": [
@@ -74,6 +259,24 @@
    "why": "Usability inspection method for UI design, not a software testing technique."
   }
  ],
+ "Prime path coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Coverage criterion from Ammann and Offutt"
+  }
+ ],
+ "Pseudo-oracle testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named oracle approach in testing literature (Davis and Weyuker)"
+  }
+ ],
  "RITE Method": [
   {
    "outcome": "left: the precision guard flagged it (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.)",
@@ -81,6 +284,72 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "RITE is a named iterative usability testing method."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "RITE is usability testing method, not software defect testing technique"
+  }
+ ],
+ "Randoop feedback-directed random testing": [
+  {
+   "of": "Feedback-directed random testing",
+   "outcome": "left: alias of 'Feedback-directed random testing', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Randoop is the tool implementing the technique"
+  }
+ ],
+ "Regression test selection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named regression testing technique in literature"
+  }
+ ],
+ "Retest-all": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named regression strategy in literature, contrasted with selection"
+  }
+ ],
+ "Runtime verification": [
+  {
+   "first_why": "Verification technique; borderline as testing technique",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Dynamic technique that checks executions against formal specs, a recognised testing approach"
+  }
+ ],
+ "Search-based software testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Established research field and named approach (Harman, McMinn)"
+  }
+ ],
+ "Selective regression testing": [
+  {
+   "of": "Regression test selection",
+   "outcome": "left: alias of 'Regression test selection', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Same technique under another name"
   }
  ],
  "Self-healing test automation": [
@@ -107,6 +376,15 @@
    "why": "Test environment practice emulating dependencies, akin to test doubles."
   }
  ],
+ "Session-based test management": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named exploratory testing process (Bach)"
+  }
+ ],
  "Software inspection": [
   {
    "first_why": "Peer review, not exercising software; borderline under scope.",
@@ -117,6 +395,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "ISTQB static testing review technique for finding defects."
+  },
+  {
+   "first_why": "Peer review, not exercising software; borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "ISTQB static testing review technique for finding defects."
   }
  ],
  "Spiral testing": [
@@ -126,6 +414,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Spiral is a development model, not a testing technique; 'Spiral testing' is dubious."
+  }
+ ],
+ "Stateful fuzzing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Recognized fuzzing variant for stateful protocols"
   }
  ],
  "Static application security testing": [
@@ -150,6 +447,34 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "ISTQB names static analysis as a static testing technique."
+  },
+  {
+   "first_why": "Static analysis is a verification technique but doesn't exercise software; scope says exercising.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "ISTQB names static analysis as a static testing technique."
+  }
+ ],
+ "Syntax testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named test design technique (Beizer)"
+  }
+ ],
+ "Test case prioritization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named regression testing technique in literature"
   }
  ],
  "Tester-driven development": [
@@ -164,6 +489,24 @@
    "why": "Joke anti-pattern describing a development process, not a testing technique."
   }
  ],
+ "Testing in production": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named production-facing practice in testing literature"
+  }
+ ],
+ "Top-down integration testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Standard integration testing strategy"
+  }
+ ],
  "Trace table": [
   {
    "first_why": "Manual dry-run technique for tracing program values; more debugging/education than testing.",
@@ -174,6 +517,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Desk-check dry-run technique for testing algorithms by hand."
+  },
+  {
+   "first_why": "Manual dry-run technique for tracing program values; more debugging/education than testing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Desk-check dry-run technique for testing algorithms by hand."
+  }
+ ],
+ "Traffic replay testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Named production-facing testing approach using recorded traffic"
   }
  ],
  "V-model": [
@@ -186,6 +548,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Development lifecycle process model, not a testing technique."
+  }
+ ],
+ "Visual regression testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:12 UTC",
+   "why": "Recognized named testing technique comparing screenshots"
   }
  ]
 }

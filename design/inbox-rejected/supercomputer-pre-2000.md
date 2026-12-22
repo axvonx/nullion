@@ -39,3 +39,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - 1600SW (suggested: heisenbug) — 1600SW is a fragment; not a recognized machine name.
 - Colossus (suggested: leak) — Colossus was a codebreaking computer, ambiguous disambiguation page, not a supercomputer.
 - AN/FSQ-32 (suggested: heisenbug) — AN/FSQ-32 was a SAGE-derived command system, not a supercomputer.
+
+## 2026-12-22
+
+- C.mmp (suggested: race) — PDP-11 multiprocessor built for OS research, not called a supercomputer

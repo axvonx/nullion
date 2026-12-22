@@ -1,4 +1,31 @@
 {
+ "Abseil Logging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Abseil's C++ logging library (absl/log), real and named."
+  }
+ ],
+ "Common.Logging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Common.Logging is a real .NET logging facade library."
+  }
+ ],
+ "Elixir Logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Elixir's standard Logger module is a named logging library/framework."
+  }
+ ],
  "Exceptionless": [
   {
    "first_why": "Exceptionless is an error/event tracking service with client libraries; closer to error tracker.",
@@ -11,6 +38,33 @@
    "why": "Error and event tracking service; error trackers are out"
   }
  ],
+ "JBoss Logging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "JBoss Logging is a real logging facade/bridge for JVM."
+  }
+ ],
+ "Katip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Katip is a real Haskell structured logging library."
+  }
+ ],
+ "Log4s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "log4s is a real Scala logging wrapper around SLF4J."
+  }
+ ],
  "Logrusly": [
   {
    "first_why": "Logrusly is a logrus hook sending logs to Loggly; an add-on.",
@@ -21,6 +75,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "Logrus hook shipping logs to the Loggly service; a transport add-on"
+  }
+ ],
+ "Nim logging": [
+  {
+   "first_why": "Nim's standard logging module; generic name, not clearly a distinct project name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Nim's standard library logging module, like Python's logging; a real built-in library."
+  }
+ ],
+ "OCaml Logs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Logs is a real OCaml logging library by Daniel Bünzli."
   }
  ],
  "PSR-3": [
@@ -54,6 +129,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "kean/Pulse is a published Swift logging framework with a log store"
+  },
+  {
+   "first_why": "Pulse is a Swift network logger and inspector; partly a viewer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "kean/Pulse is a published Swift logging framework with a log store"
   }
  ],
  "Symfony MonologBundle": [
@@ -68,6 +153,45 @@
    "why": "Symfony integration bundle for Monolog, not a logging library itself"
   }
  ],
+ "System.Logger": [
+  {
+   "first_why": "JDK's System.Logger is a facade API in Java 9+; API versus library unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "JDK platform logging facade (JEP 264), built-in JVM logging library, not a call."
+  }
+ ],
+ "Timbre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Timbre is a real Clojure logging library."
+  }
+ ],
+ "ZLogger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "ZLogger is a real .NET zero-allocation logging library by Cysharp."
+  }
+ ],
+ "apex/log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "apex/log is a real Go structured logging library."
+  }
+ ],
  "debug": [
   {
    "outcome": "rejected",
@@ -75,6 +199,36 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "Generic word 'debug', a log level or topic, not a library."
+  }
+ ],
+ "hslogger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "hslogger is a real Haskell logging library."
+  }
+ ],
+ "logging (Ruby gem)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:38 UTC",
+   "why": ""
+  }
+ ],
+ "morgan": [
+  {
+   "first_why": "morgan is Node HTTP request logger middleware; not clearly a general logging library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Published Node.js request logging library, commonly listed among Node loggers."
   }
  ],
  "p6spy": [
@@ -87,6 +241,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "JDBC proxy that intercepts SQL; a tracer, not a diagnostic logging library"
+  }
+ ],
+ "picologging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "picologging is a real Microsoft high-performance Python logging library."
+  }
+ ],
+ "simplelog": [
+  {
+   "first_why": "Generic name; several libraries named simplelog (Rust, Go), unclear which.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Real Rust crate simplelog, a published logging library on crates.io."
   }
  ],
  "slog-datadog": [
@@ -108,6 +283,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "Published slog-to-logrus bridge library; bridges are in scope"
+  },
+  {
+   "first_why": "slog-logrus bridges slog and logrus; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Published slog-to-logrus bridge library; bridges are in scope"
   }
  ],
  "slog-loki": [
@@ -128,6 +313,16 @@
    "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
+   "why": "Published Go slog handler library for fanout and pipelines"
+  },
+  {
+   "first_why": "slog-multi offers slog handler pipelines and fanout; a handler toolkit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
    "why": "Published Go slog handler library for fanout and pipelines"
   }
  ],
@@ -159,6 +354,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "Published slog-to-zap bridge library; bridges are in scope"
+  },
+  {
+   "first_why": "slog-zap bridges slog to zap; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Published slog-to-zap bridge library; bridges are in scope"
   }
  ],
  "slog-zerolog": [
@@ -171,6 +376,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "Published slog-to-zerolog bridge library; bridges are in scope"
+  },
+  {
+   "first_why": "slog-zerolog bridges slog to zerolog; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Published slog-to-zerolog bridge library; bridges are in scope"
   }
  ],
  "tint": [
@@ -180,6 +395,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "tint is a Go slog handler library for colored log output."
+  }
+ ],
+ "tools.logging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "tools.logging is a real Clojure logging facade library."
   }
  ]
 }

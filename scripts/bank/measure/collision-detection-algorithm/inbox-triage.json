@@ -1,0 +1,126 @@
+{
+ "Box pruning": [
+  {
+   "first_why": "Box pruning is a real broad-phase method (Terdiman), but near sweep-and-prune; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Terdiman's named single-axis broad-phase method in OPCODE, distinct from full sweep and prune."
+  }
+ ],
+ "Bridson continuous collision detection": [
+  {
+   "first_why": "Bridson et al. robust CCD for cloth is real; naming as 'Bridson CCD' uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Bridson–Fedkiw–Anderson robust cloth CCD; 'Bridson's method' is a common name for it."
+  }
+ ],
+ "Cameron's enhanced GJK": [
+  {
+   "of": "GJK",
+   "outcome": "aliased to GJK",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Cameron's enhanced GJK is a variant of GJK (hill-climbing/caching)."
+  }
+ ],
+ "Devillers–Guigue triangle test": [
+  {
+   "first_why": "Real triangle-triangle test, but scope lists single tests as out; Möller's is the in-scope exemplar.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Named triangle–triangle test; scope lists Möller's triangle–triangle test as in."
+  }
+ ],
+ "Gottschalk OBB overlap test": [
+  {
+   "of": "separating axis theorem",
+   "outcome": "aliased to separating axis theorem",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Gottschalk's OBB overlap test is SAT applied to OBBs (RAPID)."
+  }
+ ],
+ "Muller–Preparata algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Muller–Preparata is a real convex polyhedra intersection detection algorithm using Dobkin–Kirkpatrick-style hierarchy."
+  }
+ ],
+ "Multi-SAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Multi-SAP is a real broad-phase method (Bullet's multi sweep and prune)."
+  }
+ ],
+ "Nesterov-accelerated GJK": [
+  {
+   "first_why": "Nesterov-accelerated GJK is a real 2023 paper variant of GJK; naming by variant uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gilbert–Johnson–Keerthi (GJK)",
+   "outcome": "left: alias of 'Gilbert–Johnson–Keerthi (GJK)', which is no tiered answer",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Montaut et al.'s accelerated variant of GJK."
+  }
+ ],
+ "O'Rourke convex polygon intersection": [
+  {
+   "outcome": "left: the precision guard flagged it (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "O'Rourke's convex polygon intersection is a real named linear-time algorithm."
+  }
+ ],
+ "Optimized spatial hashing": [
+  {
+   "of": "spatial hash",
+   "outcome": "aliased to spatial hash",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Optimized spatial hashing (Teschner et al.) is a spatial hash variant."
+  }
+ ],
+ "Speculative contacts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Speculative contacts is a named continuous collision detection technique."
+  }
+ ],
+ "Voxmap-PointShell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's algorithm computes the intersection region of two convex polygons, not an overlap or collision test; it is a computational geometry construction, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Voxmap-PointShell is a real Boeing collision detection algorithm (McNeely et al.)."
+  }
+ ]
+}

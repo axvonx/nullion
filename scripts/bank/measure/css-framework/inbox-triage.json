@@ -1,4 +1,25 @@
 {
+ "Atomic CSS": [
+  {
+   "first_why": "Atomic CSS is a methodology/approach; Acss library exists but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Atomic CSS (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Yahoo's Atomic CSS (ACSS/Atomizer) is a named published utility-class system."
+  }
+ ],
+ "Cirrus CSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Atomic CSS (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Cirrus CSS is a real named CSS framework (Cirrus by Spiderpig86)."
+  }
+ ],
  "FONG": [
   {
    "first_why": "FONG appears in an awesome list but I can't confirm what it is.",
@@ -8,6 +29,16 @@
    "run": "precision check 1/2; flagged (stayed in the Inbox): Material Components for the Web (MDC Web is Google's JavaScript/Sass component library for Material Design, closer to a JS component set than a stylesheet framework; no source evidence. Tier race is also doubtful.)",
    "verdict": "unsure",
    "when": "2026-12-18 02:10 UTC",
+   "why": "Unknown name; source list also covers JS UI libraries"
+  },
+  {
+   "first_why": "FONG appears in an awesome list but I can't confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Atomic CSS (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:19 UTC",
    "why": "Unknown name; source list also covers JS UI libraries"
   }
  ],
@@ -21,6 +52,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "MDC Web: framework-agnostic Sass/CSS component kit, not a React/Vue/Angular library"
+  },
+  {
+   "first_why": "Google's Material Design web components library (MDC Web); a JS/Sass component set, not clearly a CSS framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Atomic CSS (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "MDC Web: framework-agnostic Sass/CSS component kit, not a React/Vue/Angular library"
   }
  ],
  "Open Props": [
@@ -33,6 +74,45 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Named published CSS library of design-token variables; widely listed as a CSS framework"
+  }
+ ],
+ "PaperCSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Atomic CSS (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "PaperCSS is a real hand-drawn style CSS framework."
+  }
+ ],
+ "Topcoat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Atomic CSS (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Topcoat was Adobe's real CSS library for web UI components."
+  }
+ ],
+ "UnoCSS": [
+  {
+   "first_why": "UnoCSS is an atomic CSS engine; utility-first like Windi CSS, but engine-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Atomic CSS (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Named utility-first atomic CSS system, peer of Windi CSS."
+  }
+ ],
+ "Writ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Atomic CSS (Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Writ is a real classless CSS typographic framework by Zachary Kerr."
   }
  ]
 }

@@ -21,16 +21,22 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
   note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
 - Consensus clustering | Ensemble clustering | cluster ensembles (auto)
 - Expectation–maximization algorithm | Expectation-maximisation algorithm (auto)
+- AutoClass (auto)
 
 ## Race condition
 - self-organizing map | SOM | Kohonen map | Kohonen network | self-organising map | self-organizing feature map | SOFM (auto)
 - LEACH | Low-energy adaptive clustering hierarchy (auto)
 - HCS clustering algorithm | Highly Connected Subgraphs (HCS) clustering algorithm (auto)
-- Correlation clustering (auto)
+- Correlation clustering | Correlation cluster (auto)
 - Web-scale k-means clustering (auto)
 - Hybrid Kohonen self-organizing map (auto)
 - Leiden algorithm | Leiden (auto)
 - Information bottleneck method | IB method (auto)
+- Bayesian Hierarchical Clustering (auto)
+- DBSCAN++ (auto)
+- OPTICS-Xi (auto)
+- Quick Shift (auto)
+- Adaptive Resonance Theory | ART (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -95,6 +101,11 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Suffix tree clustering | STC (auto)
 - UCLUST (auto)
 - Louvain method | Louvain (auto)
+- DBCLASD (auto)
+- GDBSCAN | Generalized DBSCAN (auto)
+- ORCLUS (auto)
+- WaveCluster (auto)
+- Spectral Co-clustering (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies
@@ -102,3 +113,4 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Dendrite method | A Dendrite Method for Cluster Analysis (suggested: heisenbug)
+- Dirichlet Process Mixture Model (suggested: race)

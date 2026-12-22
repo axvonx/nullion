@@ -372,3 +372,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-kernel-config-option.md: 103.
 - Left for you in the Inbox: 86 (86 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:37 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): CONFIG_CFS_BANDWIDTH, CONFIG_NO_HZ, CONFIG_PREEMPT_VOLUNTARY, CONFIG_SCHED_AUTOGROUP, CONFIG_CGROUP_SCHED, CONFIG_MEMCG, CONFIG_SCHED_CLASS_EXT, CONFIG_UPROBES, CONFIG_UCLAMP_TASK.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-kernel-config-option.md: 0.
+- Left for you in the Inbox: 86 (86 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -57,3 +57,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Kris Dim (suggested: heisenbug) — Bodybuilder
 - Liu Jipiao (suggested: heisenbug) — Chinese architect and painter
 - Kavita Bala (suggested: race) — Classified only as Indian computer scientist; scope excludes nationality-only
+
+## 2026-12-22
+
+- Ashish Vaswani (suggested: leak) — Wikipedia categories classify him as Indian, not Asian American.

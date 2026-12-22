@@ -1,4 +1,49 @@
 {
+ "ATTO Disk Benchmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "ATTO Disk Benchmark is a well-known storage benchmark tool."
+  }
+ ],
+ "AndEBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "AndEBench is EEMBC's Android benchmark."
+  }
+ ],
+ "Basemark GPU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Basemark GPU is a real graphics benchmark."
+  }
+ ],
+ "BurnInTest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "BurnInTest by PassMark is a stress/burn-in tool; scope includes burn-in."
+  }
+ ],
+ "ClickBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "ClickBench is ClickHouse's analytical database benchmark."
+  }
+ ],
  "Epoch Capabilities Index": [
   {
    "outcome": "accepted",
@@ -6,6 +51,69 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Epoch AI's named composite benchmark of AI model capabilities."
+  }
+ ],
+ "Flent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Flent is a network benchmarking tool wrapper for netperf etc."
+  }
+ ],
+ "GSM8K": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "GSM8K is a named AI math reasoning benchmark."
+  }
+ ],
+ "HELM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "HELM is Stanford's Holistic Evaluation of Language Models benchmark."
+  }
+ ],
+ "IO500": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "IO500 is an HPC storage benchmark suite."
+  }
+ ],
+ "Intel Memory Latency Checker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Intel MLC is a memory latency and bandwidth measuring tool."
+  }
+ ],
+ "IntelBurnTest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "IntelBurnTest is a Linpack-based stress test tool."
+  }
+ ],
+ "Join Order Benchmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Join Order Benchmark is a named database query optimizer benchmark."
   }
  ],
  "LAMMPS Benchmarks": [
@@ -18,6 +126,34 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Standard LAMMPS benchmark problem set, widely used in HPC performance comparisons."
+  },
+  {
+   "first_why": "LAMMPS benchmark set exists, but may be workloads within LAMMPS, not a named suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Standard LAMMPS benchmark problem set, widely used in HPC performance comparisons."
+  }
+ ],
+ "LDBC Social Network Benchmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "LDBC SNB is a named graph database benchmark."
+  }
+ ],
+ "LULESH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "LULESH is a well-known HPC proxy application benchmark."
   }
  ],
  "Lighthouse": [
@@ -32,6 +168,78 @@
    "why": "Google Lighthouse measures web page performance; the Wikipedia namesake is unrelated."
   }
  ],
+ "LinkBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "LinkBench is Facebook's database benchmark."
+  }
+ ],
+ "LiveCodeBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "LiveCodeBench is a named LLM code benchmark."
+  }
+ ],
+ "MLMark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "MLMark is EEMBC's machine learning benchmark."
+  }
+ ],
+ "MQT Bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "MQT Bench is a quantum circuit benchmark suite."
+  }
+ ],
+ "MT-Bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "MT-Bench is a named LLM multi-turn benchmark."
+  }
+ ],
+ "MobileMark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "MobileMark is BAPCo's battery life and performance benchmark."
+  }
+ ],
+ "MotionMark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "MotionMark is WebKit's browser graphics benchmark."
+  }
+ ],
+ "OCCT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "OCCT is a stress-test and benchmarking tool for PCs."
+  }
+ ],
  "PageSpeed Insights": [
   {
    "first_why": "Web page performance analysis tool; measures quality, not clearly a benchmark or load tool.",
@@ -44,6 +252,52 @@
    "why": "Google tool that measures and scores web page performance."
   }
  ],
+ "SPEChpc 2021": [
+  {
+   "of": "SPEC HPC",
+   "outcome": "left: alias of 'SPEC HPC', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "SPEChpc 2021 is a version of SPEC's HPC suite."
+  }
+ ],
+ "SPECjvm2008": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "SPECjvm2008 is a named Java benchmark suite."
+  }
+ ],
+ "SPECworkstation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "SPECworkstation is a SPEC workstation benchmark."
+  }
+ ],
+ "SPLASH-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "SPLASH-2 is a well-known parallel benchmark suite."
+  }
+ ],
+ "SYSmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "SYSmark is BAPCo's application performance benchmark."
+  }
+ ],
  "Speedof.me": [
   {
    "first_why": "Internet speed test service; measures bandwidth, borderline benchmark tool.",
@@ -54,6 +308,43 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Named internet speed test measuring network bandwidth performance."
+  },
+  {
+   "first_why": "Internet speed test service; measures bandwidth, borderline benchmark tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Named internet speed test measuring network bandwidth performance."
+  }
+ ],
+ "Star Schema Benchmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Star Schema Benchmark is a named data warehouse benchmark."
+  }
+ ],
+ "SupermarQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "SupermarQ is a quantum benchmark suite."
+  }
+ ],
+ "TPC-DI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "TPC-DI is a TPC data integration benchmark."
   }
  ],
  "TPTP (Test & Performance Tools Platform)": [
@@ -63,6 +354,49 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:16 UTC",
+   "why": ""
+  }
+ ],
+ "TRex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "TRex is Cisco's traffic generator for load testing."
+  }
+ ],
+ "ULPMark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "ULPMark is EEMBC's ultra-low-power benchmark."
+  }
+ ],
+ "WinoGrande": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "WinoGrande is a named AI commonsense benchmark."
+  }
+ ],
+ "Wisconsin Benchmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Wisconsin Benchmark is a classic database benchmark."
   }
  ],
  "YSlow": [
@@ -75,6 +409,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Yahoo web page performance grading tool, a named performance tester."
+  }
+ ],
+ "cpuburn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "cpuburn is a CPU stress-testing program."
+  }
+ ],
+ "db_bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "db_bench is RocksDB's benchmarking tool."
   }
  ],
  "httping": [

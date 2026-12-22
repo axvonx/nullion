@@ -67,6 +67,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Inferno shell": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Janet Shell": [
   {
    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
@@ -253,6 +261,14 @@
    "when": "2026-12-07"
   }
  ],
+ "dtksh": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "execline": [
   {
    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
@@ -275,12 +291,36 @@
    "when": "2026-12-06"
   }
  ],
+ "ksh93": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "mash (Inferno shell)": [
   {
    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
    "text": "Inferno mash shell",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "rash": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "sh": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "shed": [

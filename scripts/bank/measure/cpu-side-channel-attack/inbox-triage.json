@@ -1,4 +1,79 @@
 {
+ "AnC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "AnC: ASLR-breaking cache attack on MMU page walks (VUSec)"
+  }
+ ],
+ "Bernstein's AES cache-timing attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Listed explicitly in scope sub-kinds"
+  }
+ ],
+ "Branch Shadowing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Branch Shadowing: SGX branch predictor leak (USENIX Security 2017)"
+  }
+ ],
+ "Cache Template Attacks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Cache Template Attacks, Gruss et al., USENIX Security 2015"
+  }
+ ],
+ "CacheBleed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "CacheBleed: Intel L1 cache-bank conflict timing attack on OpenSSL"
+  }
+ ],
+ "Collide+Probe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Collide+Probe: Lipp et al., cache attack via L1 collisions"
+  }
+ ],
+ "Correlation power analysis": [
+  {
+   "first_why": "CPA is a generic power analysis technique, not a specific named CPU attack",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Named power-analysis attack like DPA, which the scope includes"
+  }
+ ],
+ "DRAMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "DRAMA listed in scope sub-kinds"
+  }
+ ],
  "Dedup Est Machina": [
   {
    "outcome": "accepted",
@@ -6,6 +81,45 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Dedup Est Machina is a real memory deduplication side-channel attack (Bosman et al, 2016)."
+  }
+ ],
+ "Half&Half": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Half&Half: 2023 branch predictor attack paper"
+  }
+ ],
+ "Hot Pixels": [
+  {
+   "first_why": "Hot Pixels leaks via CPU/GPU frequency and power; real attack, but browser-pixel framing",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Real 2023 attack leaking pixels via CPU/GPU frequency, power and temperature"
+  }
+ ],
+ "Jump Over ASLR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Jump Over ASLR listed in scope sub-kinds"
+  }
+ ],
+ "Load+Reload": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Load+Reload: Intel cache coherence-based side channel"
   }
  ],
  "LoongLeak": [
@@ -17,6 +131,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:52 UTC",
+   "why": "Unknown name with no source or lookup to verify"
+  },
+  {
+   "first_why": "Unknown name; possibly a LoongArch attack, can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:18 UTC",
    "why": "Unknown name with no source or lookup to verify"
   }
  ],
@@ -44,6 +168,15 @@
    "why": "Compound of two Meltdown variants; not a single typeable name"
   }
  ],
+ "MemJam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "MemJam: false dependency attack on SGX/Intel L1 cache"
+  }
+ ],
  "Osvik-Shamir-Tromer attack": [
   {
    "outcome": "left: the precision guard flagged it (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
@@ -51,6 +184,34 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Osvik-Shamir-Tromer AES cache attack is a real named cache-timing attack."
+  },
+  {
+   "first_why": "Osvik-Shamir-Tromer's cache attacks (Evict+Time, Prime+Probe) are real, but the name is a author-list label",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Author-list label covering two attacks (Prime+Probe, Evict+Time), not one named attack"
+  }
+ ],
+ "Pathfinder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Pathfinder: 2024 Intel branch predictor history attacks"
+  }
+ ],
+ "Prime+Scope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Prime+Scope: high-resolution cache attack on non-inclusive caches"
   }
  ],
  "RSA-PAD": [
@@ -63,6 +224,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:52 UTC",
    "why": "Possibly a benchmark target label in the paper, not an attack"
+  },
+  {
+   "first_why": "RSA-PAD unclear; possibly a padding oracle attack, which is out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Possibly a benchmark target label in the paper, not an attack"
+  }
+ ],
+ "Reload+Refresh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Reload+Refresh: cache attack exploiting replacement policy"
   }
  ],
  "Spectre (CVE-2017-5715, variant 2)": [
@@ -73,6 +253,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "CVE-2017-5715 is Spectre variant 2, branch target injection."
+  },
+  {
+   "of": "Spectre",
+   "outcome": "aliased to Spectre",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Spectre v2 is a variant of Spectre; CVE id alias"
   }
  ],
  "Spectre variant 2": [
@@ -83,6 +271,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Spectre variant 2 is the same as Branch Target Injection."
+  },
+  {
+   "of": "Spectre",
+   "outcome": "aliased to Spectre",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Variant 2 of Spectre; scope lists Spectre v2 under branch predictor"
   }
  ],
  "Spectre-BTB-SA-IP and Spectre-BTB-SA-OP": [
@@ -110,6 +306,15 @@
    "why": "Canella et al. taxonomy variant of Spectre-PHT"
   }
  ],
+ "SpectreRewind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "SpectreRewind: transient-execution covert channel using contention"
+  }
+ ],
  "Speculative buffer overflows": [
   {
    "outcome": "accepted",
@@ -117,6 +322,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Speculative buffer overflows is a real Kiriansky-Waldspurger transient-execution attack."
+  }
+ ],
+ "Streamline": [
+  {
+   "first_why": "Streamline is a cache covert channel, not clearly a secret-recovering attack",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "Covert channel between colluding processes; recovers no victim's secret data"
+  }
+ ],
+ "TagBleed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:18 UTC",
+   "why": "TagBleed: TLB tag leak attack on Intel SMT"
   }
  ],
  "Timer-Free L3 Cache": [

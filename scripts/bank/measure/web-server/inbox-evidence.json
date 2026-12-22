@@ -1,4 +1,12 @@
 {
+ "Apache TomEE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "BusyBox httpd": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -68,6 +76,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Grizzly": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "HFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -103,6 +119,14 @@
    "under": "Wikipedia Category:Web server software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hunchentoot": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "IBM WebSphere Application Server": [
@@ -209,6 +233,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Merecat": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Mobile Web Server": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_Web_Server",
@@ -255,6 +287,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Netscape FastTrack Server": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "OmniHTTPd": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Open Liberty": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "OpenBSD httpd": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -299,6 +355,14 @@
    "text": "Orion Application Server",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Payara Server": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Perlbal": [
@@ -382,6 +446,14 @@
    "under": "Wikipedia Category:Web server software programmed in Java (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TinyWeb": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "TivoWeb": [
@@ -530,6 +602,14 @@
    "text": "pshs",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "publicfile": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

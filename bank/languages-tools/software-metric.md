@@ -20,13 +20,13 @@ id: software-metric · domain: languages-tools · status: approved
 - DORA metrics | DORA | DORA metric (auto)
 - velocity | team velocity (auto)
 - branch coverage | decision coverage (auto)
-- MTTR | Mean time to repair | mean time to recovery | mean time to restore (auto)
+- MTTR | Mean time to repair | mean time to recovery | mean time to restore | Time to restore service (auto)
 - deployment frequency (auto)
 - lead time | lead time for changes (auto)
 - mean time to failure | MTTF (auto)
 - code churn | churn | churn rate (auto)
 - mean time between failures | MTBF | mean time between failure (auto)
-- availability | uptime | system availability | nines | Availableness (auto)
+- availability | uptime | system availability | nines | Availableness | Nines of availability (auto)
 - throughput | system throughput | Thruput (auto)
 - NOM | number of methods (auto)
 - fan-in (auto)
@@ -57,6 +57,9 @@ id: software-metric · domain: languages-tools · status: approved
 - Cohesion (auto)
 - Coupling (auto)
 - change failure rate (auto)
+- Core Web Vitals | CWV (auto)
+- KLOC | kSLOC (auto)
+- Person-months | man-month (auto)
 
 ## Memory leak
 - Comment density | Comment density [ 3 ] (auto)
@@ -66,6 +69,12 @@ id: software-metric · domain: languages-tools · status: approved
 - Comment lines (auto)
 - Duplicated Lines | Duplications (auto)
 - Duplicated Lines and Blocks (auto)
+- Abstractness (auto)
+- COCOMO | Constructive Cost Model (auto)
+- Ideal days (auto)
+- Logical lines of code (auto)
+- Nesting depth (auto)
+- Service level indicator | SLI (auto)
 
 ## Race condition
 - Apdex | Application Performance Index (auto)
@@ -78,6 +87,22 @@ id: software-metric · domain: languages-tools · status: approved
 - Cost per line of code | Cost to develop one line of code (auto)
 - Karp–Flatt metric (auto)
 - Object point (auto)
+- Afferent coupling (auto)
+- Clone coverage (auto)
+- Halstead delivered bugs (auto)
+- Halstead length (auto)
+- LCOM4 (auto)
+- MOOD metrics | Metrics for Object-Oriented Design (auto)
+- NPath complexity (auto)
+- Rework ratio (auto)
+- Defect detection percentage | DDP (auto)
+- Defect leakage (auto)
+- Flow efficiency (auto)
+- Four golden signals | golden signals (auto)
+- Largest Contentful Paint (LCP) | largest contentful paint | LCP (auto)
+- Maintainability rating (auto)
+- Requirements coverage (auto)
+- Time to first byte (TTFB) | time to first byte | TTFB (auto)
 
 ## Heisenbug
 - number of arguments | NARGS (auto)
@@ -117,10 +142,19 @@ id: software-metric · domain: languages-tools · status: approved
 - Instruction path length | IPL (auto)
 - Chidamber and Kemerer metrics | CK metrics (auto)
 - WEAVE score (auto)
+- SQALE | Software Quality Assessment based on Lifecycle Expectations (auto)
+- Distance from the main sequence (auto)
+- Loose Class Cohesion (LCC) | loose class cohesion | LCC (auto)
+- Method Inheritance Factor (MIF) | method inheritance factor | MIF (auto)
+- Tight Class Cohesion (TCC) | tight class cohesion | TCC (auto)
 
 ## Bit Flip
 - Halstead effort
   note: Halstead turned effort into predicted programming time by dividing it by 18, the 'Stroud number', which he took from psychologist John Stroud's estimate of how many elementary mental discriminations a person makes per second.
 
 ## Inbox
-- Proportional set size (suggested: heisenbug)
+- COCOMO II (suggested: race)
+- Error budget (suggested: leak)
+- Putnam model (suggested: race)
+- SQALE index (suggested: heisenbug)
+- Remediation cost (suggested: race)

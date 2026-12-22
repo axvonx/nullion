@@ -3,7 +3,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 > Any named gradient, cellular, spectral or other coherent noise function used to generate procedural content.
 
 ## Off-by-one
-- Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise | TYPE_PERLIN | Ken Perlin's noise | Perlin noise 3D (auto)
+- Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise | TYPE_PERLIN | Ken Perlin's noise | Perlin noise 3D | Gustavson classic noise | Improved Perlin noise (auto)
 
 ## Works on my machine
 - OpenSimplex | OpenSimplex noise
@@ -21,12 +21,13 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 
 ## Race condition
 - Wavelet turbulence (auto)
+- Squirrel noise (auto)
 
 ## Heisenbug
 - OpenSimplex2S (auto)
 - wavelet noise (auto)
 - turbulence | turbulence noise (auto)
-- OpenSimplex2 (auto)
+- OpenSimplex2 | OpenSimplex2F | SuperSimplex noise (auto)
 - ridged multifractal | ridged | ridged noise | RidgedMulti | Heterogeneous terrain multifractal (auto)
 - diamond-square algorithm | diamond-square | random midpoint displacement fractal | cloud fractal | plasma fractal (auto)
 - ping-pong noise | pingpong (auto)
@@ -35,7 +36,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - hybrid multifractal (auto)
 - Blender Original (auto)
 - multifractal (auto)
-- Gabor noise | Gabor | Lagae Gabor noise (auto)
+- Gabor noise | Gabor | Lagae Gabor noise | Anisotropic Gabor noise | Gabor noise by example (auto)
 - spot noise (auto)
 - heterogeneous multifractal (auto)
 - Voronoise (auto)
@@ -51,6 +52,9 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - psrdnoise | psrdnoise2D (auto)
 - Weierstrass–Mandelbrot function | Weierstrass-Mandelbrot | W-M function (auto)
   note: It descends from Weierstrass's 1872 function, the first published example of a function continuous everywhere but differentiable nowhere, which Hermite greeted with 'fright and horror'.
+- Local random-phase noise (auto)
+- Swiss turbulence (auto)
+- Texton noise (auto)
 
 ## Bit Flip
 - curl noise
@@ -60,4 +64,4 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Simplex noise (Gustavson) | Gustavson simplex noise (suggested: race)
 - PCG hash noise (suggested: heisenbug)
 - Gradient noise (Gonzalez) (suggested: leak)
-- 1/f noise (suggested: race)
+- Jordan turbulence (suggested: heisenbug)

@@ -11,6 +11,15 @@
    "why": "Ebook packaging format; the content markup inside is XHTML."
   }
  ],
+ "Javadoc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "Javadoc is a documentation tool; its comment tags are not a standalone markup language."
+  }
+ ],
  "MCDL": [
   {
    "outcome": "accepted",
@@ -41,6 +50,15 @@
    "why": "Page layout and description language; page description languages are out."
   }
  ],
+ "PmWiki markup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "PmWiki markup is a named wiki markup syntax, like DokuWiki syntax."
+  }
+ ],
  "QML": [
   {
    "outcome": "accepted",
@@ -59,6 +77,16 @@
    "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
+   "why": "IBM DCA Revisable-Form Text, a document markup used by DisplayWrite."
+  },
+  {
+   "first_why": "RFT ambiguous; likely Rich Format Text, unclear documentation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
    "why": "IBM DCA Revisable-Form Text, a document markup used by DisplayWrite."
   }
  ],
@@ -129,6 +157,13 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "WSDL is an XML vocabulary for describing web services."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "WSDL is an XML vocabulary describing web services; XML vocabularies are In."
   }
  ],
  "XSL": [
@@ -159,6 +194,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "Named alternative markup syntax for XML; listed among document markup languages."
+  }
+ ],
+ "eqn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "eqn is a troff-family math typesetting markup language, listed in Wikipedia's markup languages category."
+  }
+ ],
+ "mrkdwn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "mrkdwn is Slack's named lightweight markup variant, documented by Slack."
   }
  ]
 }

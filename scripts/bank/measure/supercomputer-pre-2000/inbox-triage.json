@@ -26,6 +26,30 @@
    "why": "Air-defense SAGE computer, not called a supercomputer."
   }
  ],
+ "C.mmp": [
+  {
+   "first_why": "CMU multiprocessor research machine; not clearly called a supercomputer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "PDP-11 multiprocessor built for OS research, not called a supercomputer"
+  }
+ ],
+ "CDC 6400": [
+  {
+   "first_why": "Lower 6000-series model; the supercomputer is the 6600, so membership unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Model of the CDC 6000 supercomputer series, delivered in 1960s"
+  }
+ ],
  "CDC Cyber": [
   {
    "outcome": "left: the precision guard flagged it (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.)",
@@ -33,6 +57,35 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "CDC Cyber series described as supercomputers; Cyber 205 was vector supercomputer."
+  },
+  {
+   "first_why": "Cyber family spans mainframes and the Cyber 205; scope excludes general mainframes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "CDC supercomputer family including the Cyber 205; Wikipedia lists it under Supercomputers"
+  }
+ ],
+ "CM-1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "CM-1 is explicitly listed in the scope's massively parallel sub-kind."
+  }
+ ],
+ "CM-200": [
+  {
+   "of": "CM-2",
+   "outcome": "aliased to Connection Machine",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "CM-200 is an upgraded CM-2 variant."
   }
  ],
  "Colossus": [
@@ -68,6 +121,16 @@
    "why": "S-MP was a SPARC SMP server, not a supercomputer."
   }
  ],
+ "Cray T3E-1200": [
+  {
+   "of": "Cray T3E",
+   "outcome": "aliased to Cray T3E",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "T3E-1200 is a T3E configuration; scope counts models as the family."
+  }
+ ],
  "Cray XMS": [
   {
    "first_why": "Cray XMS was a 1990 minisupercomputer; scope fit uncertain.",
@@ -98,6 +161,27 @@
    "why": "ERA 1103 was a scientific mainframe, not called a supercomputer."
   }
  ],
+ "Fujitsu VPP5000": [
+  {
+   "first_why": "VPP5000 delivered around 1999-2000; date borderline and distinct from VPP500.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Announced 1999; unclear whether first delivery came before 2000"
+  }
+ ],
+ "Hyglac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Hyglac was Caltech/JPL's 1997 Beowulf cluster, a named early cluster."
+  }
+ ],
  "IBM 7950 Harvest": [
   {
    "outcome": "accepted",
@@ -105,6 +189,91 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "IBM 7950 Harvest was built 1962 as a supercomputer-class Stretch system."
+  }
+ ],
+ "IBM GF11": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "IBM GF11 was a 1980s special-purpose parallel supercomputer for QCD."
+  }
+ ],
+ "IBM RP3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "IBM RP3 was a 1980s research parallel supercomputer prototype."
+  }
+ ],
+ "IBM SP1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "IBM SP1 was the 1993 parallel supercomputer preceding SP2."
+  }
+ ],
+ "Intel Touchstone Sigma": [
+  {
+   "first_why": "Touchstone Sigma was a prototype in Intel's Touchstone series; naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel Paragon",
+   "outcome": "aliased to Intel Paragon",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Touchstone Sigma was the development project that became the Paragon"
+  }
+ ],
+ "M-10": [
+  {
+   "first_why": "Soviet M-10 from the 1970s; supercomputer status uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Kartsev's Soviet M-10, 1973, among the fastest Soviet machines"
+  }
+ ],
+ "M-13": [
+  {
+   "first_why": "Soviet M-13 vector machine of 1984; plausible but unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Kartsev's Soviet M-13 high-performance machine, mid-1980s"
+  }
+ ],
+ "MIT Alewife": [
+  {
+   "first_why": "MIT Alewife was a research multiprocessor; supercomputer status uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "MIT scalable multiprocessor research prototype, like J-Machine and NYU Ultracomputer"
+  }
+ ],
+ "NEC SX-5": [
+  {
+   "outcome": "left: the precision guard flagged it (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.)",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "NEC SX-5 vector supercomputer delivered in 1998."
   }
  ],
  "Origin 2000": [
@@ -116,6 +285,16 @@
    "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
+   "why": "Scalable ccNUMA system on TOP500, basis of ASCI Blue Mountain, 1996."
+  },
+  {
+   "first_why": "Origin 2000 was a ccNUMA server used in ASCI Blue Mountain; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
    "why": "Scalable ccNUMA system on TOP500, basis of ASCI Blue Mountain, 1996."
   }
  ],
@@ -139,6 +318,16 @@
    "verdict": "alias",
    "when": "2026-12-18 02:02 UTC",
    "why": "Same machine as Origin 2000 with vendor prefix."
+  },
+  {
+   "first_why": "Origin 2000 is a ccNUMA server line; often used in supercomputing, but borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.)",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "1996 ccNUMA system on TOP500 lists; ASCI Blue Mountain was built from it"
   }
  ],
  "STARAN": [
@@ -151,6 +340,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "Goodyear massively parallel associative processor (1972), precursor of the Goodyear MPP."
+  },
+  {
+   "first_why": "STARAN was an associative array processor; not clearly a supercomputer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Goodyear massively parallel associative processor (1972), precursor of the Goodyear MPP."
+  }
+ ],
+ "Stanford DASH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NEC SX-5 (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.); SGI Origin 2000 (Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.); CDC 6400 (CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Stanford DASH was a 1990s research prototype parallel machine."
   }
  ]
 }

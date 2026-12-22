@@ -43,17 +43,42 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - noresume (auto)
 - nosmp (auto)
 - vga | vga= (auto)
+- intel_pstate (auto)
+- noinitrd (auto)
 
 ## Memory leak
 - ftrace | Function Tracer (auto)
 - lockdown (auto)
 - apparmor | apparmor=0 | AppArmour (auto)
 - vmalloc (auto)
+- acpi_osi (auto)
+- blkdevparts (auto)
+- checkreqprot (auto)
+- cma | contiguous memory allocator (auto)
+- default_hugepagesz (auto)
+- initcall_debug (auto)
+- log_buf_len (auto)
+- loop.max_loop (auto)
+- module_blacklist (auto)
+- nr_cpus (auto)
 
 ## Race condition
 - audit | audit=1 (auto)
 - memmap (auto)
 - mce | machine check exception (auto)
+- acpi_backlight (auto)
+- dm-mod.create (auto)
+- i8042.nopnp (auto)
+- ima_hash (auto)
+- initcall_blacklist (auto)
+- irqaffinity (auto)
+- md (auto)
+- mtdparts (auto)
+- no_console_suspend (auto)
+- nolapic (auto)
+- page_owner (auto)
+- ubi.mtd (auto)
+- zswap.enabled (auto)
 
 ## Heisenbug
 - noapic (auto)
@@ -164,6 +189,13 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - cgroup_disable (auto)
 - slub_debug (auto)
 - nopat (auto)
+- audit_backlog_limit (auto)
+- memhp_default_state (auto)
+- nvme_core.default_ps_max_latency_us (auto)
+- printk.devkmsg (auto)
+- resume_offset (auto)
+- skew_tick (auto)
+- spec_rstack_overflow (auto)
 
 ## Bit Flip
 - srbds | special register buffer data sampling

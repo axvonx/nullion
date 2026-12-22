@@ -11,6 +11,89 @@
    "why": "Measured, data-driven reflectance model used to shade surfaces; sits beside analytic reflectance models"
   }
  ],
+ "Cascaded shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Cascaded shadow maps is a well-known real shadow technique."
+  }
+ ],
+ "Fast Phong shading": [
+  {
+   "first_why": "Fast Phong shading is a real approximation (Bishop-Weimer), but a variant of Phong shading.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Phong shading",
+   "outcome": "left: proposed as an alias of Phong shading (a confirmed line: the owner applies)",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Bishop-Weimer Taylor-series approximation of Phong shading; a variant."
+  }
+ ],
+ "Inferred lighting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Inferred lighting is a real deferred-style lighting technique (Kircher, Lawrance)."
+  }
+ ],
+ "Irradiance caching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Irradiance caching is a real global illumination method (Ward)."
+  }
+ ],
+ "Per-vertex lighting": [
+  {
+   "first_why": "Generic description of per-vertex shading; probably covered by Gouraud shading.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gouraud shading",
+   "outcome": "left: proposed as an alias of Gouraud shading (a confirmed line: the owner applies)",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Generic name for per-vertex lighting, i.e. Gouraud-style shading."
+  }
+ ],
+ "Percentage-closer filtering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Percentage-closer filtering is a standard shadow mapping technique."
+  }
+ ],
+ "Percentage-closer soft shadows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Percentage-closer soft shadows is a named soft shadow technique (Fernando)."
+  }
+ ],
+ "Ray marching": [
+  {
+   "first_why": "Ray marching is a rendering method; whether it counts as shading or lighting is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Named rendering/light-transport technique (sphere tracing, volumetric lighting); fits light transport sub-kind."
+  }
+ ],
  "Texture mapping": [
   {
    "outcome": "rejected",
@@ -18,6 +101,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:34 UTC",
    "why": "Texture mapping is a texture/sampling method, excluded by scope; not a shading technique itself."
+  }
+ ],
+ "Variance shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Variance shadow maps is a named shadowing technique (Donnelly, Lauritzen)."
   }
  ]
 }

@@ -210,3 +210,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/software-metric.md: 2.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:58 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.))
+
+- Accepted into their suggested tiers as (auto), no source names them (32): Abstractness, Afferent coupling, COCOMO, Clone coverage, Core Web Vitals, Halstead delivered bugs, Halstead length, Ideal days, KLOC, LCOM4, Logical lines of code, MOOD metrics, NPath complexity, Nesting depth, Rework ratio, SQALE, Service level indicator, Defect detection percentage, Defect leakage, Distance from the main sequence, Flow efficiency, Four golden signals, Largest Contentful Paint (LCP), Latency, Loose Class Cohesion (LCC), Maintainability rating, Method Inheritance Factor (MIF), Person-months, Requirements coverage, Response time, Tight Class Cohesion (TCC), Time to first byte (TTFB).
+- Folded into an existing answer as an alias (2): Nines of availability -> availability, Time to restore service -> MTTR.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/software-metric.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

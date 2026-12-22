@@ -1,4 +1,34 @@
 {
+ "Browserify": [
+  {
+   "first_why": "Bundler for Node; builds browser bundles, but scope lists webpack/Rollup; likely in, owner should confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "JavaScript bundler that builds browser bundles from source; bundlers are in scope."
+  }
+ ],
+ "Cake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Cake (C# Make) is a real .NET build automation system."
+  }
+ ],
+ "FAKE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "FAKE is a real F# Make build system."
+  }
+ ],
  "Incredibuild": [
   {
    "first_why": "Distributed build acceleration tool, doesn't read dependency description itself; borderline.",
@@ -46,6 +76,28 @@
    "verdict": "accept",
    "when": "2026-12-18 02:07 UTC",
    "why": "Embedded Linux build system that runs recipe-driven builds via BitBake/Poky"
+  },
+  {
+   "first_why": "Yocto builds embedded Linux distros via BitBake; a build framework, borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Embedded Linux build system that runs recipe-driven builds via BitBake/Poky"
+  }
+ ],
+ "xmkmf": [
+  {
+   "first_why": "Script wrapping imake to generate Makefiles; a generator front end, not clearly a separate tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "X11 program that generates Makefiles from Imakefiles via imake; a distinct generator front end."
   }
  ]
 }

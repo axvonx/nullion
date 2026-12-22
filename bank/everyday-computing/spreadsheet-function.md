@@ -192,6 +192,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - WEIBULL (auto)
 - WRAPCOLS (auto)
 - WRAPROWS (auto)
+- QUERY (auto)
 
 ## Race condition
 - UNICHAR (auto)

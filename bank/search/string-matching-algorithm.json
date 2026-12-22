@@ -5,12 +5,14 @@
  "Rabin-Karp": "Rabin-Karp string matching algorithm",
  "Boyer-Moore-Horspool": "Boyer-Moore-Horspool string matching algorithm",
  "Aho-Corasick": "Aho-Corasick string matching algorithm",
+ "Sellers algorithm": "Sellers algorithm approximate string matching",
  "Galil–Giancarlo algorithm": "Galil-Giancarlo string matching algorithm",
  "KMP Skip Search": "KMP Skip Search string matching algorithm",
  "Maximal Shift algorithm": "Maximal Shift string matching algorithm",
  "Tuned Boyer-Moore algorithm": "Tuned Boyer-Moore string matching algorithm",
  "Turbo-BM algorithm": "Turbo-BM string matching algorithm",
  "Fischer–Paterson": "Fischer-Paterson string matching algorithm",
+ "Teddy": "Teddy SIMD multi-pattern string matching Hyperscan",
  "Apostolico-Giancarlo": "Apostolico-Giancarlo string matching algorithm",
  "FM-index": "FM-index compressed full-text index pattern search",
  "Ukkonen": "Ukkonen suffix tree online construction algorithm",
@@ -77,5 +79,7 @@
  "String Matching on Ordered Alphabets": "String Matching on Ordered Alphabets algorithm",
  "Turbo Reverse Factor algorithm": "Turbo Reverse Factor string matching algorithm",
  "Zhu-Takaoka algorithm": "Zhu-Takaoka string matching algorithm",
+ "Baeza-Yates-Perleberg": "Baeza-Yates-Perleberg string matching algorithm",
+ "r-index": "r-index run-length compressed index string search",
  "Weiner's algorithm": "Weiner suffix tree construction algorithm"
 }

@@ -3945,6 +3945,13 @@
    "redirect": true,
    "to": "Microsoft Access"
   },
+  "4D Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ACE": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -4040,6 +4047,13 @@
    "to": null
   },
   "Actian NoSQL Database": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Actian Vortex": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -4150,6 +4164,13 @@
    "redirect": false,
    "to": null
   },
+  "Atlas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Atlas"
+  },
   "Aurora database analytics engine": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4186,6 +4207,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Borland Database Engine"
+  },
+  "BRS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BRS"
   },
   "BS12": {
    "disambiguation": true,
@@ -4325,6 +4353,13 @@
    "to": null
   },
   "Cirrus Database Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Claris FileMaker": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -4549,6 +4584,13 @@
    "redirect": false,
    "to": "Datamaster"
   },
+  "Db2 Event Store": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Db2 Warehouse": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4662,6 +4704,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "FastExport": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Teradata"
   },
   "Fastexport": {
    "disambiguation": false,
@@ -4847,6 +4898,13 @@
    "redirect": false,
    "to": "H2 Database Engine"
   },
+  "HP NonStop SQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "HSQL Database Engine": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4874,6 +4932,13 @@
    "rcats": [],
    "redirect": true,
    "to": "SAP HANA"
+  },
+  "Hitachi HiRDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Hochwertig Aufführung Haushaltsgeräte Analytik": {
    "disambiguation": false,
@@ -4996,12 +5061,26 @@
    "redirect": true,
    "to": "Rocket U2"
   },
+  "IBM solidDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ICS/DL/I": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "IDS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "IDS"
   },
   "IData Mobile Plus": {
    "disambiguation": false,
@@ -5157,6 +5236,13 @@
    "redirect": true,
    "to": "Access Database Engine"
   },
+  "Jethro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Jethro"
+  },
   "Joint Engine Technology": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5235,6 +5321,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "MapD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "HEAVY.AI"
   },
   "MapR Data Platform": {
    "disambiguation": false,
@@ -5514,6 +5609,13 @@
    "rcats": [],
    "redirect": false,
    "to": "OTS"
+  },
+  "Objectivity": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Objectivity"
   },
   "Office Access": {
    "disambiguation": false,
@@ -5902,6 +6004,13 @@
    "redirect": true,
    "to": "IBM Db2"
   },
+  "QDBM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tkrzw"
+  },
   "Qdbm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5941,6 +6050,20 @@
    "redirect": false,
    "to": "RDM"
   },
+  "RDMS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RDMS"
+  },
+  "RDMS 2200": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "RDS": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -5975,6 +6098,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Redis"
+  },
+  "Reflex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Reflex"
   },
   "Remote Technical Assistance Information Network": {
    "disambiguation": false,
@@ -6494,6 +6624,13 @@
    "redirect": false,
    "to": null
   },
+  "TitanDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Tokutek": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -6635,6 +6772,13 @@
    "to": null
   },
   "Winisis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "XtremeDB": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

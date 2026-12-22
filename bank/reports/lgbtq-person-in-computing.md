@@ -176,6 +176,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 21.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:35 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 4/5; flagged (stayed in the Inbox): Chris Hughes (Facebook co-founder Chris Hughes is openly gay and is notable in computing, so he fits the scope. Memory leak tier is too deep for a fairly well-known tech founder; race or leak would suit better.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Anna Anthropy, David Bohnett, Martine Rothblatt, Naomi Ceder.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 16/16 sampled answers are members (100%); 13/16 also have an acceptable tier. Not members: none.

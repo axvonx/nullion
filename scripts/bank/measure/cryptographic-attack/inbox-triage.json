@@ -1,4 +1,13 @@
 {
+ "Bernstein's cache-timing attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Bernstein's AES cache-timing attack is a named side-channel attack."
+  }
+ ],
  "EFAIL": [
   {
    "first_why": "EFAIL is a named attack on S/MIME and OpenPGP email encryption, but product-style vulnerability name.",
@@ -9,6 +18,149 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "Named attack using CBC/CFB malleability gadgets against OpenPGP and S/MIME"
+  }
+ ],
+ "Flush+Flush": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Flush+Flush is a named cache attack, sibling of Flush+Reload."
+  }
+ ],
+ "Frey-Rück attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Frey-Rück attack is a named discrete-log reduction on elliptic curves."
+  }
+ ],
+ "HEIST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "HEIST is a named TLS attack extending BREACH/CRIME."
+  }
+ ],
+ "Herding attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Herding attack is Kelsey-Kohno's named hash attack."
+  }
+ ],
+ "Identical-prefix collision attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Identical-prefix collision attack is a standard named collision type."
+  }
+ ],
+ "Joux's multicollision attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Joux's multicollision attack on iterated hashes is a named method."
+  }
+ ],
+ "Kelsey-Schneier second-preimage attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Kelsey-Schneier second-preimage attack is a named hash attack."
+  }
+ ],
+ "Lattice attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Lattice attack is a named family against public-key schemes."
+  }
+ ],
+ "Lucky Microseconds": [
+  {
+   "first_why": "Lucky Microseconds is a real Lucky 13 variant on Amazon s2n; obscure naming.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Albrecht–Paterson 2016 named Lucky 13 variant against Amazon s2n"
+  }
+ ],
+ "MOV attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "MOV attack reduces ECDLP to finite fields; named method."
+  }
+ ],
+ "Multicollision attack": [
+  {
+   "of": "Joux's multicollision attack",
+   "outcome": "left: alias of \"Joux's multicollision attack\", which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Multicollision attack is Joux's method generically."
+  }
+ ],
+ "Nonce reuse attack": [
+  {
+   "first_why": "Generic description of nonce misuse; not clearly a named attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Established attack family name, e.g. GCM nonce reuse; scope covers nonce misuse"
+  }
+ ],
+ "Oechslin's rainbow table tradeoff": [
+  {
+   "of": "rainbow table",
+   "outcome": "aliased to rainbow table",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Oechslin's rainbow tables are the rainbow table method."
+  }
+ ],
+ "PTW attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "PTW attack is a named WEP key-recovery attack."
+  }
+ ],
+ "Pollard's p-1 algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Pollard's p-1 is a named factoring attack on RSA moduli."
   }
  ],
  "ROCA": [
@@ -23,6 +175,24 @@
    "why": "Return of Coppersmith's Attack: named factoring attack on weak RSA keygen"
   }
  ],
+ "Raccoon attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Raccoon attack is a named TLS timing attack on DH."
+  }
+ ],
+ "SLOTH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "SLOTH is a named attack on TLS using weak hashes in transcripts."
+  }
+ ],
  "SigSpoof": [
   {
    "outcome": "rejected",
@@ -30,6 +200,16 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "SigSpoof is a GnuPG signature-spoofing bug, a vulnerability not a cryptanalytic method."
+  }
+ ],
+ "Smart's attack": [
+  {
+   "of": "Smart's attack",
+   "outcome": "left: alias of \"Smart's attack\", which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Smart's attack is a named ECDLP attack on anomalous curves."
   }
  ],
  "TEMPEST": [
@@ -44,6 +224,15 @@
    "why": "NSA emanation-security standard codename, not an attack method"
   }
  ],
+ "Template attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Template attack is a named side-channel attack."
+  }
+ ],
  "Traffic analysis": [
   {
    "outcome": "accepted",
@@ -51,6 +240,122 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "Traffic analysis is a named cryptanalytic attack family, listed in Wikipedia's Cryptographic attacks category."
+  }
+ ],
+ "Twist attack": [
+  {
+   "of": "invalid curve attack",
+   "outcome": "aliased to invalid curve attack",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Twist attack is a close variant of invalid curve attacks."
+  }
+ ],
+ "Vaudenay's padding oracle attack": [
+  {
+   "of": "padding oracle attack",
+   "outcome": "aliased to padding oracle attack",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Vaudenay's attack is the padding oracle attack."
+  }
+ ],
+ "Wang's attack": [
+  {
+   "first_why": "Wang's MD5/SHA-1 collision attacks are real but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Literature name for Wang's differential collision attacks on MD5/SHA-1"
+  }
+ ],
+ "Zero-correlation linear cryptanalysis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Zero-correlation linear cryptanalysis is a named block cipher technique."
+  }
+ ],
+ "Zombie POODLE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Zombie POODLE is a named TLS padding oracle variant."
+  }
+ ],
+ "chopchop attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "chopchop is a named WEP attack by KoreK."
+  }
+ ],
+ "compression oracle attack": [
+  {
+   "first_why": "Generic term; CRIME/BREACH are specific named compression oracle attacks.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Named attack family covering CRIME, BREACH, TIME, like padding oracle attack"
+  }
+ ],
+ "correlation power analysis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Correlation power analysis is a named power analysis attack."
+  }
+ ],
+ "crib dragging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Crib dragging is a named attack on reused keystreams."
+  }
+ ],
+ "expandable message attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Expandable message attack is a named method by Kelsey-Schneier."
+  }
+ ],
+ "forbidden attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Forbidden attack is a named nonce-reuse attack on AES-GCM."
+  }
+ ],
+ "generalized birthday attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Generalized birthday attack is Wagner's named algorithm."
   }
  ]
 }

@@ -33,7 +33,7 @@ id: test-framework · domain: languages-tools · status: approved
 - Jasmine | jasmine.js (auto)
 - RSpec | rspec-core (auto)
 - doctest (auto)
-- nose (auto)
+- nose | nosetests (auto)
 - testthat (auto)
 - CppUnit (auto)
 - Espresso (auto)
@@ -43,6 +43,7 @@ id: test-framework · domain: languages-tools · status: approved
 - Test::More (auto)
 - TestCafe (auto)
 - Robolectric (auto)
+- go test | golang testing (auto)
 
 ## Memory leak
 - Hspec | hspec-core (auto)
@@ -107,6 +108,7 @@ id: test-framework · domain: languages-tools · status: approved
 - SoapUI (auto)
 - Unified Functional Testing (auto)
 - UFT One (auto)
+- Detox (auto)
 
 ## Race condition
 - SmallCheck (auto)
@@ -136,7 +138,7 @@ id: test-framework · domain: languages-tools · status: approved
 - DOH | Dojo Objective Harness (auto)
 - DbUnit (auto)
 - FPCUnit (auto)
-- FRUIT (auto)
+- FRUIT | Fortran Unit Test (auto)
 - FiveAM (auto)
 - FlexUnit | FlexUni (auto)
 - GHUnit (auto)
@@ -156,7 +158,7 @@ id: test-framework · domain: languages-tools · status: approved
 - Midje (auto)
 - Nette Tester (auto)
 - Nodeunit (auto)
-- OCUnit (auto)
+- OCUnit | SenTestingKit (auto)
 - QtTest (auto)
 - Quick (auto)
 - QuickTest Professional | QuickTest | QTP (auto)
@@ -187,7 +189,7 @@ id: test-framework · domain: languages-tools · status: approved
 - Gauge (auto)
 - Agitar (auto)
 - Foundry (auto)
-- Squish (auto)
+- Squish | Squish GUI Tester (auto)
 - Test::Builder (auto)
 - Testim (auto)
 - VectorCAST/C (auto)
@@ -197,6 +199,9 @@ id: test-framework · domain: languages-tools · status: approved
 - QF-Test (auto)
 - Ranorex Studio | Ranorex (auto)
 - Test Studio | Telerik Test Studio (auto)
+- Godog (auto)
+- Proptest (auto)
+- WebdriverIO | WDIO (auto)
 
 ## Heisenbug
 - LeanCheck (auto)
@@ -396,7 +401,7 @@ id: test-framework · domain: languages-tools · status: approved
 - RestQA | https://github.com/restqa/restqa (auto)
 - Cram (auto)
 - Galen Framework (auto)
-- JavaTest harness (auto)
+- JavaTest harness | JavaTest (auto)
 - Linux Desktop Testing Project (LDTP) | Linux Desktop Testing Project | LDTP (auto)
 - TestStand | NI TestStand (auto)
 - Balder (auto)
@@ -417,18 +422,26 @@ id: test-framework · domain: languages-tools · status: approved
 - Puppetry | https://puppetry.app/ (auto)
 - AutoTester (auto)
 - ECATT | Extended Computer Aided Test Tool (auto)
-- Eggplant Functional (auto)
+- Eggplant Functional | Eggplant (auto)
 - Java Device Test Suite (auto)
 - Oracle Application Testing Suite | OATS (auto)
 - Spec Explorer (auto)
 - TestPartner (auto)
 - Visual Test (auto)
+- LLVM lit | LLVM Integrated Tester (auto)
+- PropEr (auto)
+- TAEF | Test Authoring and Execution Framework (auto)
+- blktests (auto)
+- jtreg (auto)
+- kvm-unit-tests (auto)
+- pg_regress (auto)
+- xfstests (auto)
 
 ## Bit Flip
 - Pester
   note: Pester, the community-built PowerShell test framework, was bundled with Windows 10, an early case of Microsoft shipping a community open-source project inside Windows itself.
 
 ## Inbox
-- go test (suggested: npe)
 - FIT (Framework for Integrated Test) | Framework for integrated test (suggested: heisenbug)
 - STAF (Software Testing Automation Framework) | Software Testing Automation Framework (suggested: heisenbug)
+- Solaris Test Framework (suggested: heisenbug)

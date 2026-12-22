@@ -266,3 +266,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/numerical-root-finding-method.md: 1.
 - Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:44 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Chun's method, Cordero–Torregrosa method, Grant–Hitchins method, Maheshwari's method, Newton–Fourier method.
+- Folded into an existing answer as an alias (4): Hybrid Newton–bisection method -> rtsafe, Steffensen's method for systems -> Steffensen's method, Traub's method -> Steffensen's method, Traub–Steffensen method -> Steffensen's method.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/numerical-root-finding-method.md: 4.
+- Left for you in the Inbox: 10 (9 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

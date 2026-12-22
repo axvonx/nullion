@@ -22,3 +22,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - bin2ml (suggested: heisenbug) — Extracts ML features from binaries via radare2; not itself a disassembler.
+
+## 2026-12-22
+
+- Luyten (suggested: race) — Luyten is a Java decompiler GUI, but evidence is an astronomer; actually Luyten is real. Doubtful.

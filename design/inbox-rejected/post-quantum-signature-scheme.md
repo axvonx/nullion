@@ -11,3 +11,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - HK17 by Daniel J. Bernstein and Tanja Lange [ 25 ] (suggested: heisenbug) — HK17 is a key exchange/encryption submission.
 - RVB by Lorenz Panny [ 23 ] (suggested: heisenbug) — RVB is an encryption/KEM submission.
 - SRTPI | SRTPI by Bo-Yin Yang [ 26 ] (suggested: heisenbug) — SRTPI is an encryption submission, not a signature.
+
+## 2026-12-22
+
+- Balanced Oil and Vinegar (suggested: race) — Classical-style multivariate primitive name; UOV family is covered by Oil and Vinegar, not a PQ scheme answer.

@@ -19,11 +19,18 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 ## Memory leak
 - Decisional linear assumption | Decision linear (auto)
 - NTRU (auto)
+- Approximate GCD problem (auto)
+- Learning With Rounding | LWR (auto)
 
 ## Race condition
 - subset sum problem | SSP | Sum of subsets (auto)
 - Planted clique | hidden clique | planted clique conjecture (auto)
 - XDH (auto)
+- Hidden subset sum problem | HSSP (auto)
+- Inhomogeneous SIS (auto)
+- MinRank problem (auto)
+- One-more discrete logarithm | OMDL (auto)
+- Square Diffie-Hellman (auto)
 
 ## Heisenbug
 - decisional composite residuosity | Decisional composite residuosity assumption | DCR (auto)
@@ -36,7 +43,7 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - module short integer solution | M-SIS | Module-SIS (auto)
 - one-more RSA inversion | one-more RSA assumption (auto)
 - decisional RSA assumption (auto)
-- knowledge of exponent assumption (auto)
+- knowledge of exponent assumption | KEA (auto)
 - hyperelliptic curve discrete logarithm problem | HECDLP | hyperelliptic curve discrete log (auto)
 - q-Diffie-Hellman exponent problem | q-DHE (auto)
 - bilinear Diffie-Hellman inversion | BDHI (auto)
@@ -49,7 +56,7 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - short integer solution | Short integer solution problem | SIS | Short Integer Solution (SIS) Problem (auto)
 - learning with errors | LWE | LWE problem (auto)
 - learning parity with noise | LPN (auto)
-- syndrome decoding problem (auto)
+- syndrome decoding problem | SDP (auto)
 - elliptic curve decisional Diffie-Hellman | Elliptic curve DDH | ECDDH (auto)
 - decisional linear | Decision Linear assumption | DLIN (auto)
 - bilinear Diffie-Hellman | BDH | bilinear DH (auto)
@@ -81,6 +88,11 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - square root modulo n problem (SQROOT) | Square roots modulo a composite (auto)
 - sub-group hiding | subgroup decision assumption | subgroup hiding assumption (auto)
 - co-DDH | co-decisional Diffie-Hellman (auto)
+- Goppa code distinguishing problem (auto)
+- Middle-product learning with errors (auto)
+- Pairing inversion problem (auto)
+- Regular syndrome decoding (auto)
+- q-Bilinear Diffie-Hellman Exponent (auto)
 
 ## Bit Flip
 - computational supersingular isogeny problem | CSSI
@@ -88,3 +100,6 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 
 ## Inbox
 - Knapsack problem (suggested: race)
+- General decoding problem (suggested: race)
+- Modular subset sum (suggested: race)
+- SIDH problem (suggested: race)

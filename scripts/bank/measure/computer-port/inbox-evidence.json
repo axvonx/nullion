@@ -71,6 +71,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Amphenol 50-pin": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Apple AAUI": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -115,6 +123,14 @@
    "text": "CoaXPress",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Commodore 64 user port": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "D-Sub": [
@@ -431,6 +447,22 @@
    "when": "2026-12-06"
   }
  ],
+ "IEC C7": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "IEEE 1284-C": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Keystone module": [
   {
    "source": "https://en.wikipedia.org/wiki/Keystone_module",
@@ -637,6 +669,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Shugart floppy connector": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Small Form-factor Pluggable (SFP)": [
   {
    "source": "https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
@@ -713,14 +753,6 @@
    "when": "2026-12-06"
   }
  ],
- "TRS phone connector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "TRS phone connectors",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "TagConnect": [
   {
    "source": "https://en.wikipedia.org/wiki/TagConnect",
@@ -789,6 +821,14 @@
    "text": "10 gigabit per second modular fiber optic interface intended for use in routers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "phone connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/D-subminiature",
+   "text": "TRS phone connectors",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ]
 }

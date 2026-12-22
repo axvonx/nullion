@@ -3,7 +3,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 > Any named DHT protocol or overlay design from peer-to-peer research or deployed systems.
 
 ## Off-by-one
-- Kademlia | Kad | Kademlia DHT (auto)
+- Kademlia | Kad | Kademlia DHT | Storj Kademlia | libp2p Kademlia DHT (auto)
 - Chord | Chord DHT | Chord protocol | Chord peer-to-peer lookup service (auto)
 
 ## Works on my machine
@@ -28,8 +28,18 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - ScyllaDB | Scylla (auto)
 - BATON | BATON Overlay (auto)
 - TomP2P (auto)
-- Prefix hash tree (auto)
+- Prefix hash tree | PHT (auto)
 - Elliptics (auto)
+- Chord# (auto)
+- D1HT (auto)
+- DHash (auto)
+- Distance Halving DHT (auto)
+- Dynomite (auto)
+- GlusterFS elastic hash (auto)
+- HyperCup (auto)
+- I2P NetDB (auto)
+- Meghdoot (auto)
+- ZHT (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -82,6 +92,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - OpenStack Swift ring | Swift ring (auto)
 - Simple Sloppy Semantic Database (auto)
 - Vuze DHT | Azureus DHT (auto)
+- Rainbow Skip Graph (auto)
 
 ## Bit Flip
 - Overnet
@@ -91,3 +102,5 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Freenet (suggested: npe)
 - GNUnet (suggested: race)
 - Chimera (suggested: race)
+- HyperDex (suggested: race)
+- Ulysses (suggested: heisenbug)

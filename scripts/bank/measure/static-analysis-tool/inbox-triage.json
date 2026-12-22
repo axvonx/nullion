@@ -6,6 +6,13 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "AppChecker is a static analyser for C/C++ and Java security."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "AppChecker is a real static analyser; strip the © symbol."
   }
  ],
  "Binary Ninja": [
@@ -27,6 +34,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Black Duck is a software composition/static analysis product (Synopsys/Coverity lineage)."
+  }
+ ],
+ "Boogie": [
+  {
+   "first_why": "Boogie is a verification intermediate language and verifier; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Microsoft Research Boogie static program verifier; verifiers are in scope."
   }
  ],
  "CAST": [
@@ -84,6 +103,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Ambiguous name; cannot tell which listed tool or its function"
+  },
+  {
+   "first_why": "CodeFlow is Microsoft's code review tool; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Ambiguous name; cannot tell which listed tool or its function"
   }
  ],
  "CyberTest": [
@@ -98,6 +127,18 @@
    "why": "Named tool on NIST's source code security analyzer list"
   }
  ],
+ "Dafny": [
+  {
+   "first_why": "Dafny is a verification language with a static verifier; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Verification-aware programming language, not a tool that analyses existing code."
+  }
+ ],
  "DepWarden": [
   {
    "first_why": "Obscure; may be a dependency scanner rather than a code analyser.",
@@ -107,6 +148,16 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (12 more, 4 more flagged); flagged (stayed in the Inbox): ReSharper (JetBrains Visual Studio extension whose code inspections are IDE inspections, which the scope excludes; also not a plausible 'npe' tier.); GitGuardian (GitGuardian is a secrets detection service (scans repos for leaked credentials); listed by NIST, but it is mostly a secret scanner, borderline; accepted as security scanner only loosely. Marked false as not code bug/vulnerability analysis proper.); codespell (Spell checker for source code; it checks typos, not bugs, style or vulnerabilities in the code sense, so it is out of scope.); cqmetrics ⚠️ (Name has a warning emoji appended, a variant of the listing text; cqmetrics itself is a code-quality metrics tool, not a bug finder, so not a clear fit.); yardstick (yardstick is a benchmarking tool that compares the results of vulnerability scanners. It does not analyse code itself, so it is not a static analysis tool. The listing carries a warning mark, and the Wikipedia match is a namesake.); AppChecker ©️ (The name carries a stray © emoji from the source listing. It is a spelling variant of AppChecker, which would be the proper entry, so this exact string is not a clean answer.); WhiteHat Sentinel (WhiteHat Sentinel is primarily a dynamic application security testing (DAST) service. The evidence lists it under a different name, 'WhiteHat Application Security Platform', and it does not clearly fit as a static analyser.); Trunk (Trunk is a code-quality meta-tool/linter runner, but the name 'trunk' is a common English word and too generic; reject.); buf (buf is a Protobuf tool whose lint and breaking-change checks are listed on analysis-tools-dev, but it is chiefly a schema build/format tool with too-short generic name (3 characters, common word fragment) and a poor fit; reject.); Moose (Moose is a platform for software and data analysis (code visualization/metrics), listed on Wikipedia's static analysis tools list, but it is an analysis platform rather than a bug/style/vulnerability finder; borderline. Its tier is also off. Rejected as not clearly a static analyser in the sense of the rule.); stc ⚠️ (The name includes a warning emoji, a list-formatting artifact from the analysis-tools-dev page. 'stc' is a short abbreviation (3 characters) and a not-clearly-identified tool, so it is not a verifiable named static analyser. Reject.)",
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
+   "why": "Unknown; might be a dependency scanner rather than a code analyser"
+  },
+  {
+   "first_why": "Obscure; may be a dependency scanner rather than a code analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:00 UTC",
    "why": "Unknown; might be a dependency scanner rather than a code analyser"
   }
  ],
@@ -153,6 +204,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown repo tool; cannot confirm it finds bugs statically"
+  },
+  {
+   "first_why": "Unknown repo analysis tool; not sure it is static analysis.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Unknown repo tool; cannot confirm it finds bugs statically"
   }
  ],
  "GitGuardian": [
@@ -164,6 +225,16 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (12 more, 4 more flagged); flagged (stayed in the Inbox): ReSharper (JetBrains Visual Studio extension whose code inspections are IDE inspections, which the scope excludes; also not a plausible 'npe' tier.); GitGuardian (GitGuardian is a secrets detection service (scans repos for leaked credentials); listed by NIST, but it is mostly a secret scanner, borderline; accepted as security scanner only loosely. Marked false as not code bug/vulnerability analysis proper.); codespell (Spell checker for source code; it checks typos, not bugs, style or vulnerabilities in the code sense, so it is out of scope.); cqmetrics ⚠️ (Name has a warning emoji appended, a variant of the listing text; cqmetrics itself is a code-quality metrics tool, not a bug finder, so not a clear fit.); yardstick (yardstick is a benchmarking tool that compares the results of vulnerability scanners. It does not analyse code itself, so it is not a static analysis tool. The listing carries a warning mark, and the Wikipedia match is a namesake.); AppChecker ©️ (The name carries a stray © emoji from the source listing. It is a spelling variant of AppChecker, which would be the proper entry, so this exact string is not a clean answer.); WhiteHat Sentinel (WhiteHat Sentinel is primarily a dynamic application security testing (DAST) service. The evidence lists it under a different name, 'WhiteHat Application Security Platform', and it does not clearly fit as a static analyser.); Trunk (Trunk is a code-quality meta-tool/linter runner, but the name 'trunk' is a common English word and too generic; reject.); buf (buf is a Protobuf tool whose lint and breaking-change checks are listed on analysis-tools-dev, but it is chiefly a schema build/format tool with too-short generic name (3 characters, common word fragment) and a poor fit; reject.); Moose (Moose is a platform for software and data analysis (code visualization/metrics), listed on Wikipedia's static analysis tools list, but it is an analysis platform rather than a bug/style/vulnerability finder; borderline. Its tier is also off. Rejected as not clearly a static analyser in the sense of the rule.); stc ⚠️ (The name includes a warning emoji, a list-formatting artifact from the analysis-tools-dev page. 'stc' is a short abbreviation (3 characters) and a not-clearly-identified tool, so it is not a verifiable named static analyser. Reject.)",
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
+   "why": "Statically scans source code for hardcoded secrets, a security scanner"
+  },
+  {
+   "first_why": "GitGuardian is a secrets-detection platform; mostly scans repos, not classic static analysis.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
    "why": "Statically scans source code for hardcoded secrets, a security scanner"
   }
  ],
@@ -183,6 +254,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Hound CI is an automated linting review service for pull requests."
+  }
+ ],
+ "ITS4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "ITS4 is a static security scanner for C/C++ source."
   }
  ],
  "Inkog": [
@@ -231,6 +311,49 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown; may lint prompts or configs rather than code"
+  },
+  {
+   "first_why": "Unfamiliar; listed on analysis-tools list but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Unknown; may lint prompts or configs rather than code"
+  }
+ ],
+ "Linux Driver Verification": [
+  {
+   "first_why": "Linux Driver Verification is a project/framework using model checkers; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "LDV project statically verifies Linux drivers with model checkers like CPAchecker."
+  }
+ ],
+ "MIRAI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "MIRAI is a Rust MIR abstract interpreter static analyser."
+  }
+ ],
+ "MSVC Code Analysis": [
+  {
+   "first_why": "MSVC Code Analysis is a compiler-integrated analyser; name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "MSVC /analyze (PREfast-based) compiler-integrated analyser, like GCC -fanalyzer."
   }
  ],
  "Malcat": [
@@ -288,6 +411,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Moose is a platform for software and data analysis, listed on Wikipedia."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Moose is a software analysis platform listed among static analysis tools."
+  }
+ ],
+ "Mygcc": [
+  {
+   "first_why": "Mygcc is a research tool for custom static checks; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Volanschi's GCC-based tool for user-defined static checks, published 2006."
   }
  ],
  "NET Security Guard": [
@@ -356,6 +498,15 @@
    "why": "C/C++ development environment with runtime error checking"
   }
  ],
+ "OpenJML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "OpenJML is a static verifier for Java JML specs."
+  }
+ ],
  "OpenTaint": [
   {
    "first_why": "OpenTaint is obscure; unverified taint analysis tool.",
@@ -401,6 +552,24 @@
    "why": "Parasoft Test is a static analysis and testing suite for C/C++, Java and .NET."
   }
  ],
+ "RELAY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "RELAY is a static data race detector for C research tool."
+  }
+ ],
+ "RacerX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "RacerX is a static race and deadlock checker from Engler's group."
+  }
+ ],
  "ReSharper": [
   {
    "outcome": "left: the precision guard flagged it (JetBrains Visual Studio extension whose code inspections are IDE inspections, which the scope excludes; also not a plausible 'npe' tier.)",
@@ -408,6 +577,13 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "ReSharper performs static code analysis for .NET as a Visual Studio extension."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "ReSharper performs static code analysis for .NET; a named tool, though IDE-integrated."
   }
  ],
  "Rector": [
@@ -432,6 +608,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Rates repository security practices, not code"
+  }
+ ],
+ "SeaHorn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "SeaHorn is a LLVM-based verification framework for C."
   }
  ],
  "SecureAssist": [
@@ -484,6 +669,14 @@
    "verdict": "alias",
    "when": "2026-12-18 02:55 UTC",
    "why": "SonarLint's current name, SonarQube for IDE."
+  },
+  {
+   "of": "SonarQube",
+   "outcome": "aliased to SonarQube",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "IDE plugin variant of SonarLint/SonarQube; same project family."
   }
  ],
  "Squore": [
@@ -493,6 +686,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Squore is a software analytics and static analysis platform."
+  }
+ ],
+ "Static Driver Verifier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Static Driver Verifier is Microsoft's static driver checking tool."
   }
  ],
  "StaticLint": [
@@ -517,6 +719,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Trunk Check meta-linter, like golangci-lint"
+  },
+  {
+   "first_why": "Trunk is a meta-linter tool runner; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Trunk Check meta-linter, like golangci-lint"
   }
  ],
  "Tuli": [
@@ -529,6 +741,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "Obscure, flagged with warning; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Unknown name; cannot verify"
+  }
+ ],
+ "Ultimate Automizer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Ultimate Automizer is a software model checker/verifier."
   }
  ],
  "Verilator": [
@@ -538,6 +769,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Verilator lints Verilog/SystemVerilog, though mainly a simulator."
+  }
+ ],
+ "Warlock": [
+  {
+   "first_why": "Warlock is a static lock-checking tool for C, but obscure and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Warlock (Sterling 1993): static data race analysis tool for C."
   }
  ],
  "WhiteHat Sentinel": [
@@ -550,6 +793,34 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "WhiteHat platform included the Sentinel Source static analyser"
+  },
+  {
+   "first_why": "WhiteHat Sentinel is mainly dynamic web scanning, with a source offering.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "WhiteHat platform included the Sentinel Source static analyser"
+  }
+ ],
+ "Why3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Why3 is a deductive program verification platform."
+  }
+ ],
+ "aiT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "aiT is AbsInt's static WCET analyser working on binaries."
   }
  ],
  "buf": [
@@ -559,6 +830,13 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "buf lints Protobuf files and detects breaking changes."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "buf lints Protobuf files; a real linter."
   }
  ],
  "cargo-deny": [
@@ -585,6 +863,15 @@
    "why": "Helm chart lint and install testing, config not code"
   }
  ],
+ "checkpatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "checkpatch.pl is the Linux kernel's style and error checker script."
+  }
+ ],
  "codespell": [
   {
    "first_why": "codespell checks spelling in code; style-only, borderline.",
@@ -594,6 +881,16 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (12 more, 4 more flagged); flagged (stayed in the Inbox): ReSharper (JetBrains Visual Studio extension whose code inspections are IDE inspections, which the scope excludes; also not a plausible 'npe' tier.); GitGuardian (GitGuardian is a secrets detection service (scans repos for leaked credentials); listed by NIST, but it is mostly a secret scanner, borderline; accepted as security scanner only loosely. Marked false as not code bug/vulnerability analysis proper.); codespell (Spell checker for source code; it checks typos, not bugs, style or vulnerabilities in the code sense, so it is out of scope.); cqmetrics ⚠️ (Name has a warning emoji appended, a variant of the listing text; cqmetrics itself is a code-quality metrics tool, not a bug finder, so not a clear fit.); yardstick (yardstick is a benchmarking tool that compares the results of vulnerability scanners. It does not analyse code itself, so it is not a static analysis tool. The listing carries a warning mark, and the Wikipedia match is a namesake.); AppChecker ©️ (The name carries a stray © emoji from the source listing. It is a spelling variant of AppChecker, which would be the proper entry, so this exact string is not a clean answer.); WhiteHat Sentinel (WhiteHat Sentinel is primarily a dynamic application security testing (DAST) service. The evidence lists it under a different name, 'WhiteHat Application Security Platform', and it does not clearly fit as a static analyser.); Trunk (Trunk is a code-quality meta-tool/linter runner, but the name 'trunk' is a common English word and too generic; reject.); buf (buf is a Protobuf tool whose lint and breaking-change checks are listed on analysis-tools-dev, but it is chiefly a schema build/format tool with too-short generic name (3 characters, common word fragment) and a poor fit; reject.); Moose (Moose is a platform for software and data analysis (code visualization/metrics), listed on Wikipedia's static analysis tools list, but it is an analysis platform rather than a bug/style/vulnerability finder; borderline. Its tier is also off. Rejected as not clearly a static analyser in the sense of the rule.); stc ⚠️ (The name includes a warning emoji, a list-formatting artifact from the analysis-tools-dev page. 'stc' is a short abbreviation (3 characters) and a not-clearly-identified tool, so it is not a verifiable named static analyser. Reject.)",
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
+   "why": "Checker that flags misspellings in source code"
+  },
+  {
+   "first_why": "codespell checks spelling in code; style-only, borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
    "why": "Checker that flags misspellings in source code"
   }
  ],
@@ -619,6 +916,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Spinellis's static C code quality and style metrics tool"
+  },
+  {
+   "first_why": "Code quality metrics tool; unmaintained; metrics may not count as analysis.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Spinellis's static C code quality and style metrics tool"
   }
  ],
  "ggshield": [
@@ -632,6 +939,17 @@
    "verdict": "alias",
    "when": "2026-12-18 02:55 UTC",
    "why": "GitGuardian's CLI scanner"
+  },
+  {
+   "first_why": "ggshield scans for secrets; borderline static analysis; alias of GitGuardian questionable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GitGuardian",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "GitGuardian's CLI scanner"
   }
  ],
  "gotype": [
@@ -641,6 +959,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "gotype type-checks Go source without running it."
+  }
+ ],
+ "klint": [
+  {
+   "first_why": "klint is a Rust-for-Linux static analysis tool, but I'm not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Rust-for-Linux klint: static lints for kernel Rust, like atomic context checks."
   }
  ],
  "kubeconform": [
@@ -664,6 +994,16 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (12 more, 4 more flagged); flagged (stayed in the Inbox): ReSharper (JetBrains Visual Studio extension whose code inspections are IDE inspections, which the scope excludes; also not a plausible 'npe' tier.); GitGuardian (GitGuardian is a secrets detection service (scans repos for leaked credentials); listed by NIST, but it is mostly a secret scanner, borderline; accepted as security scanner only loosely. Marked false as not code bug/vulnerability analysis proper.); codespell (Spell checker for source code; it checks typos, not bugs, style or vulnerabilities in the code sense, so it is out of scope.); cqmetrics ⚠️ (Name has a warning emoji appended, a variant of the listing text; cqmetrics itself is a code-quality metrics tool, not a bug finder, so not a clear fit.); yardstick (yardstick is a benchmarking tool that compares the results of vulnerability scanners. It does not analyse code itself, so it is not a static analysis tool. The listing carries a warning mark, and the Wikipedia match is a namesake.); AppChecker ©️ (The name carries a stray © emoji from the source listing. It is a spelling variant of AppChecker, which would be the proper entry, so this exact string is not a clean answer.); WhiteHat Sentinel (WhiteHat Sentinel is primarily a dynamic application security testing (DAST) service. The evidence lists it under a different name, 'WhiteHat Application Security Platform', and it does not clearly fit as a static analyser.); Trunk (Trunk is a code-quality meta-tool/linter runner, but the name 'trunk' is a common English word and too generic; reject.); buf (buf is a Protobuf tool whose lint and breaking-change checks are listed on analysis-tools-dev, but it is chiefly a schema build/format tool with too-short generic name (3 characters, common word fragment) and a poor fit; reject.); Moose (Moose is a platform for software and data analysis (code visualization/metrics), listed on Wikipedia's static analysis tools list, but it is an analysis platform rather than a bug/style/vulnerability finder; borderline. Its tier is also off. Rejected as not clearly a static analyser in the sense of the rule.); stc ⚠️ (The name includes a warning emoji, a list-formatting artifact from the analysis-tools-dev page. 'stc' is a short abbreviation (3 characters) and a not-clearly-identified tool, so it is not a verifiable named static analyser. Reject.)",
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
+   "why": "Ambiguous name; cannot verify which tool this is"
+  },
+  {
+   "first_why": "Obscure, flagged with warning; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:00 UTC",
    "why": "Ambiguous name; cannot verify which tool this is"
   }
  ],
@@ -698,6 +1038,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:55 UTC",
    "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "Obscure, flagged with warning; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Unknown name; cannot verify"
   }
  ],
  "stc ⚠️": [
@@ -710,6 +1060,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Speedy TypeScript type checker; type checkers count as analysers"
+  },
+  {
+   "first_why": "Obscure, flagged with warning; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Speedy TypeScript type checker; type checkers count as analysers"
   }
  ],
  "yardstick": [
@@ -721,6 +1081,16 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (12 more, 4 more flagged); flagged (stayed in the Inbox): ReSharper (JetBrains Visual Studio extension whose code inspections are IDE inspections, which the scope excludes; also not a plausible 'npe' tier.); GitGuardian (GitGuardian is a secrets detection service (scans repos for leaked credentials); listed by NIST, but it is mostly a secret scanner, borderline; accepted as security scanner only loosely. Marked false as not code bug/vulnerability analysis proper.); codespell (Spell checker for source code; it checks typos, not bugs, style or vulnerabilities in the code sense, so it is out of scope.); cqmetrics ⚠️ (Name has a warning emoji appended, a variant of the listing text; cqmetrics itself is a code-quality metrics tool, not a bug finder, so not a clear fit.); yardstick (yardstick is a benchmarking tool that compares the results of vulnerability scanners. It does not analyse code itself, so it is not a static analysis tool. The listing carries a warning mark, and the Wikipedia match is a namesake.); AppChecker ©️ (The name carries a stray © emoji from the source listing. It is a spelling variant of AppChecker, which would be the proper entry, so this exact string is not a clean answer.); WhiteHat Sentinel (WhiteHat Sentinel is primarily a dynamic application security testing (DAST) service. The evidence lists it under a different name, 'WhiteHat Application Security Platform', and it does not clearly fit as a static analyser.); Trunk (Trunk is a code-quality meta-tool/linter runner, but the name 'trunk' is a common English word and too generic; reject.); buf (buf is a Protobuf tool whose lint and breaking-change checks are listed on analysis-tools-dev, but it is chiefly a schema build/format tool with too-short generic name (3 characters, common word fragment) and a poor fit; reject.); Moose (Moose is a platform for software and data analysis (code visualization/metrics), listed on Wikipedia's static analysis tools list, but it is an analysis platform rather than a bug/style/vulnerability finder; borderline. Its tier is also off. Rejected as not clearly a static analyser in the sense of the rule.); stc ⚠️ (The name includes a warning emoji, a list-formatting artifact from the analysis-tools-dev page. 'stc' is a short abbreviation (3 characters) and a not-clearly-identified tool, so it is not a verifiable named static analyser. Reject.)",
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
+   "why": "Ruby tool that statically checks YARD documentation coverage and quality"
+  },
+  {
+   "first_why": "Name is ambiguous; cannot verify it as a static analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
    "why": "Ruby tool that statically checks YARD documentation coverage and quality"
   }
  ]

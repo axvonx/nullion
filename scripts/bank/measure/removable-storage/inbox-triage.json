@@ -1,4 +1,23 @@
 {
+ "5.25-inch magneto-optical disk": [
+  {
+   "of": "MO disc",
+   "outcome": "aliased to MO disc",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Size variant of the magneto-optical disc."
+  }
+ ],
+ "Amstrad 3-inch disk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Real removable floppy format (Compact Floppy Disk, 3-inch) used by Amstrad."
+  }
+ ],
  "Astron Card": [
   {
    "outcome": "left: the precision guard flagged it (Wikipedia describes it as a storage medium for software, but it is a card format (memory-card-like/Astron card for Sega-related?), not a disc or cartridge disk; uncertain and likely chip/card media, so out.)",
@@ -6,6 +25,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Astron Card was a removable storage card medium for software, early 1990s."
+  },
+  {
+   "first_why": "Card-type software medium; unclear whether it counts as disc or cartridge format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Solid-state MSX ROM software card; memory chip media are out of scope."
+  }
+ ],
+ "DynaMO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Real 3.5-inch magneto-optical disc format from Fujitsu."
   }
  ],
  "Famicom Disk System disk": [
@@ -15,6 +53,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Famicom Disk System used proprietary 'Disk Card' removable floppy-like disks; real removable medium."
+  }
+ ],
+ "GIGAMO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Real 1.3 GB magneto-optical disc format (GIGAMO) from Fujitsu."
   }
  ],
  "Gray Audograph": [
@@ -36,6 +83,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "HVC is a holographic optical disc-card format, removable medium."
+  },
+  {
+   "first_why": "Optical holographic card, not a disc or cartridge; scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Named removable holographic optical storage medium format, proposed but real."
   }
  ],
  "IVDR": [
@@ -45,6 +102,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "IVDR is a removable HDD cartridge standard; removable cartridge medium."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Removable HDD cartridge standard (Information Versatile Disk for Removable usage); fits removable cartridge disks."
   }
  ],
  "LS-R": [
@@ -76,6 +140,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:50 UTC",
+   "why": ""
   }
  ],
  "MSD Super Disk": [
@@ -97,6 +168,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Music Screeners were magneto-optical discs, a removable MO medium."
+  },
+  {
+   "first_why": "Description matches MiniDisc, but the title looks like a namesake or mislabel.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Sony music video screensaver product; MiniDisc description is a mislabel."
   }
  ],
  "NCR CRAM": [
@@ -157,6 +238,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "XDCAM is Sony's professional optical disc recording format."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Product family of camcorders and recording systems, not a medium itself."
   }
  ]
 }

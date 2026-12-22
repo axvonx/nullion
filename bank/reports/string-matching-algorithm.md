@@ -192,3 +192,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/string-matching-algorithm.md: 3.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:02 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 4/6; flagged (stayed in the Inbox): Ukkonen's cutoff (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.); Karp-Miller-Rosenberg (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Baeza-Yates-Perleberg, Sellers algorithm, Teddy, r-index.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/string-matching-algorithm.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

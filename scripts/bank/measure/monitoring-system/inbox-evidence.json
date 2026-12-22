@@ -700,6 +700,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Humio": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Hyperping": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -1509,6 +1517,14 @@
    "text": "Panorama9",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Papertrail": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PathSolutions TotalView": [

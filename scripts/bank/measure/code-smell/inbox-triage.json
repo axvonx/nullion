@@ -1,4 +1,40 @@
 {
+ "BaseBean": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "BaseBean is a named anti-pattern in the Wikipedia list (inheriting from a utility class)."
+  }
+ ],
+ "Class Data Should Be Private": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "A principle/guideline phrased as a sentence, not a smell name."
+  }
+ ],
+ "Entity-Attribute-Value": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Entity-Attribute-Value is a named database anti-pattern in the Wikipedia list and SQL Antipatterns."
+  }
+ ],
+ "Gold Plating": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Gold Plating is a named anti-pattern in the Wikipedia list."
+  }
+ ],
  "Indirect Testing": [
   {
    "outcome": "accepted",
@@ -8,6 +44,15 @@
    "why": "Indirect Testing is a named test smell from the Meszaros xUnit Test Patterns catalogue."
   }
  ],
+ "Keyless Entry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Keyless Entry is a named SQL Antipatterns entry (missing foreign key constraints)."
+  }
+ ],
  "Lazy Test": [
   {
    "outcome": "accepted",
@@ -15,6 +60,57 @@
    "verdict": "accept",
    "when": "2026-12-18 02:08 UTC",
    "why": "Lazy Test is a named test smell (van Deursen/Meszaros): several tests check the same method."
+  }
+ ],
+ "N+1 Query Problem": [
+  {
+   "first_why": "Widely named, but arguably a performance bug or error class rather than a smell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Widely named ORM/database anti-pattern in published smell and antipattern literature."
+  }
+ ],
+ "Polymorphic Associations": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Polymorphic Associations is a named database antipattern in SQL Antipatterns."
+  }
+ ],
+ "Resource Optimism": [
+  {
+   "outcome": "left: the precision guard flagged it (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Resource Optimism is a named SQL Antipatterns/anti-pattern entry."
+  }
+ ],
+ "Soft Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Soft Code is a named anti-pattern in the Wikipedia list."
+  }
+ ],
+ "Solution Sprawl": [
+  {
+   "first_why": "Solution Sprawl is an enterprise-architecture anti-pattern, not clearly a code smell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Resource Optimism (Not recognized as a code smell or published anti-pattern; no source evidence, and I am unsure it exists.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Not a smell I recognize from AntiPatterns books; no source given."
   }
  ]
 }

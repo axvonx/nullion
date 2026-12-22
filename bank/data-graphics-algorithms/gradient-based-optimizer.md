@@ -4,7 +4,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 
 ## Off-by-one
 - SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD | GradientDescentOptimizer | MomentumOptimizer | mini-batch SGD | Gradient descent in machine learning | Incremental gradient descent | Gradient with momentum (auto)
-- Adam | Adaptive Moment Estimation (auto)
+- Adam | Adaptive Moment Estimation | Optimistic Adam v2 | optax.optimistic_adam_v2 (auto)
 
 ## Null pointer exception
 - AdamW | Adam with decoupled weight decay (auto)
@@ -19,6 +19,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Levenberg-Marquardt | LM | damped least-squares | LMA | DLS | Levenberg-Marquardt nonlinear least squares fitting algorithm | Marquardt-Levenberg algorithm (auto)
 - DP-SGD | optax.contrib.dpsgd | Differentially private SGD (auto)
 - Subgradient method | subgradient descent (auto)
+- AMSBound (auto)
 
 ## Race condition
 - BFGS | Broyden-Fletcher-Goldfarb-Shanno (auto)
@@ -27,6 +28,12 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - conjugate gradient | CG | Method of conjugate gradients | Method of conjugate gradient (auto)
 - Proximal Adagrad | ProximalAdagradOptimizer (auto)
 - Optimistic Gradient Descent | Optimistic Gradient Descent in a Bilinear Min-Max Problem (auto)
+- AdamP (auto)
+- Full-matrix Adagrad (auto)
+- LARC (auto)
+- SAG | Stochastic Average Gradient (auto)
+- SAGA | Stochastic Average Gradient Accelerated (auto)
+- SVRG | Stochastic Variance Reduced Gradient (auto)
 
 ## Heisenbug
 - Schedule-Free AdamW | Schedule-Free (auto)
@@ -54,7 +61,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - AdaBelief | Adapting stepsizes by the belief in observed gradients (auto)
 - Sophia | Second-order Clipped Stochastic Optimization (auto)
 - K-FAC | Kronecker-Factored Approximate Curvature (auto)
-- Hessian-free optimization (auto)
+- Hessian-free optimization | HF optimization (auto)
 - signSGD (auto)
 - NAdam | Nesterov-accelerated Adam | NAdamW | optax.nadamw (auto)
 - Adamax | AdamaxW | optax.adamaxw (auto)
@@ -91,9 +98,13 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Mechanic | optax.contrib.MechanicState (auto)
 - MoMo-Adam | optax.contrib.MomoAdamState (auto)
 - Schedule-Free SGD | optax.contrib.schedule_free_sgd (auto)
-- Quickprop (auto)
+- Quickprop | Quick propagation (auto)
 - Stochastic gradient Langevin dynamics | SGLD (auto)
 - Kron (auto)
+- EKFAC | Eigenvalue-corrected K-FAC (auto)
+- GGT (auto)
+- Nero (auto)
+- Padam (auto)
 
 ## Bit Flip
 - Shampoo
@@ -101,5 +112,5 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 
 ## Inbox
 - Noisy SGD | optax.noisy_sgd (suggested: heisenbug)
-- Optimistic Adam v2 | optax.optimistic_adam_v2 (suggested: race)
 - Random coordinate descent (suggested: race)
+- iRprop+ (suggested: heisenbug)

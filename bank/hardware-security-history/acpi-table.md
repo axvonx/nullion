@@ -29,6 +29,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - TCPA | Trusted Computing Platform Alliance table (auto)
 - WDDT | Watchdog Descriptor Table (auto)
 - ACPI RAS Feature Table | 5.2.20. ACPI RAS Feature Table (auto)
+- CRAT | Component Resource Attribute Table (auto)
 
 ## Heisenbug
 - ERST | record serialization table | Error Record Serialization Table (auto)
@@ -58,7 +59,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - SDEV | Secure Devices Table (auto)
 - SPMI | Server Platform Management Interface Table (auto)
 - CPEP | Corrected Platform Error Polling Table (auto)
-- VFCT (auto)
+- VFCT | VBIOS Function Table (auto)
 - WSMT | Windows SMM Security Mitigations Table (auto)
 - PDTT | Platform Debug Trigger Table (auto)
 - XSDT | Extended System Description Table (auto)
@@ -92,6 +93,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - CC Event Log Table | 5.2.34. CC Event Log ACPI Table (auto)
 - SVKL (auto)
 - Storage Volume Key Location Table | 5.2.35. Storage Volume Key Location Table (auto)
+- NHLT | Non-HDA Link Table (auto)
 
 ## Bit Flip
 - WPBT

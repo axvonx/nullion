@@ -57,6 +57,10 @@
  "SAP NetWeaver": "SAP NetWeaver application server",
  "Virtuoso Universal Server": "Virtuoso Universal Server web server",
  "RoadRunner": "RoadRunner Go application server Spiral",
+ "Apache TomEE": "Apache TomEE Java server",
+ "Grizzly": "Grizzly Java NIO web server",
+ "Open Liberty": "Open Liberty Java application server",
+ "Payara Server": "Payara Server Java application server",
  "micro_httpd": "micro_httpd tiny web server",
  "Mathopd": "Mathopd web server",
  "nostromo": "nostromo nhttpd web server",
@@ -128,5 +132,11 @@
  "Webduino": "Webduino Arduino web server",
  "Perlbal": "Perlbal Perl HTTP reverse proxy server",
  "Mobile Web Server": "Microsoft Mobile Web Server HTTP server",
+ "Hunchentoot": "Hunchentoot Common Lisp web server",
+ "Merecat": "Merecat web server",
+ "Netscape FastTrack Server": "Netscape FastTrack Server web server",
+ "OmniHTTPd": "OmniHTTPd Windows web server",
+ "TinyWeb": "TinyWeb web server",
+ "publicfile": "publicfile web server Bernstein",
  "khttpd": "khttpd Linux kernel web server"
 }

@@ -26,3 +26,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - .fur (suggested: heisenbug) — OpenNIC alternative-root TLD, not in the DNS root zone.
 - .geo (suggested: race) — .geo was proposed but never delegated.
 - .ngo and .ong (suggested: race) — Two TLDs combined in one article title; not a single answer.
+
+## 2026-12-22
+
+- 日本 (suggested: heisenbug) — Japan never delegated an IDN ccTLD 日本; only .jp exists

@@ -1013,6 +1013,25 @@
    "redirect": true,
    "to": "3DMark"
   },
+  "ACT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Act"
+  },
+  "ATTO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms"
+   ],
+   "redirect": true,
+   "to": "Amazon Tall Tower Observatory"
+  },
   "Ahl's Simple Benchmark": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1041,6 +1060,13 @@
    "redirect": true,
    "to": "Commercial Processing Workload"
   },
+  "DEISA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distributed European Infrastructure for Supercomputing Applications"
+  },
   "DaCapo Benchmark Suite": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1062,7 +1088,21 @@
    "redirect": false,
    "to": "ECI"
   },
+  "FLExible Network Tester": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Geekbench ML": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Geeks3D FurMark": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -1083,6 +1123,13 @@
    "redirect": false,
    "to": null
   },
+  "Grade School Math 8K": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Grinder": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -1096,6 +1143,13 @@
    "rcats": [],
    "redirect": true,
    "to": "HPC Challenge Benchmark"
+  },
+  "Holistic Evaluation of Language Models": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "IBM iSeries benchmarks": {
    "disambiguation": false,
@@ -1113,6 +1167,23 @@
    "redirect": false,
    "to": null
   },
+  "Intel MLC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JOB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Work (human activity)"
+  },
   "Jakarta jmeter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1127,6 +1198,13 @@
    "redirect": true,
    "to": "Whetstone (benchmark)"
   },
+  "Knuth's man or boy test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Ksi2k": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1134,12 +1212,33 @@
    "redirect": true,
    "to": "Standard Performance Evaluation Corporation"
   },
+  "LDBC SNB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Larabel": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Phoronix Test Suite"
+  },
+  "Livermore Unstructured Lagrangian Explicit Shock Hydrodynamics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MLC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MLC"
   },
   "MWIPS": {
    "disambiguation": false,
@@ -1163,6 +1262,13 @@
    "to": null
   },
   "Micro Focus LoadRunner": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mozilla Kraken": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -1204,6 +1310,13 @@
    "redirect": false,
    "to": null
   },
+  "OverClock Checking Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PARSEC Benchmark Suite": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1225,12 +1338,26 @@
    "redirect": true,
    "to": "Geekbench"
   },
+  "Qualcomm Vellamo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Rmax": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "R max"
+  },
+  "Rodinia Benchmark Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "SPEC SFS 1": {
    "disambiguation": false,
@@ -1240,6 +1367,13 @@
    "to": "Standard Performance Evaluation Corporation"
   },
   "SPECpower ssj2008": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SPECpower"
+  },
+  "SPECpower_ssj2008": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -1273,6 +1407,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Standard Performance Evaluation Corporation"
+  },
+  "SSB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSB"
   },
   "Specmark": {
    "disambiguation": false,

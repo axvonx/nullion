@@ -31,6 +31,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
    "why": "Fairchild 9440 Microflame, a single-chip Nova-compatible CPU"
+  },
+  {
+   "first_why": "Fairchild 9440 Microflame is a real CPU, but a bare number is hard to type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Fairchild 9440 Microflame, a single-chip Nova-compatible CPU"
   }
  ],
  "A100/A110": [
@@ -54,6 +64,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Model numbers of the Stealey processor"
+  },
+  {
+   "first_why": "Paired part numbers for Intel Stealey chips; codename unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel Stealey",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Model numbers of the Stealey processor"
   }
  ],
@@ -156,6 +177,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 7003 series (Milan)": [
@@ -171,6 +199,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
    "why": ""
   }
  ],
@@ -188,6 +223,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 9004 series (Genoa)": [
@@ -203,6 +245,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
    "why": ""
   }
  ],
@@ -220,6 +269,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 9005 series (Turin)": [
@@ -235,6 +291,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
    "why": ""
   }
  ],
@@ -259,6 +322,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Dense Zen 5c variant of Turin"
+  },
+  {
+   "first_why": "Zen 5c-based Epyc variant; unclear if a separate design or a brand line.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AMD Turin",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Dense Zen 5c variant of Turin"
   }
  ],
@@ -303,6 +377,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
+   "why": ""
   }
  ],
  "AMD K10 series APUs": [
@@ -335,6 +416,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "List heading for the K10 microarchitecture"
+  },
+  {
+   "first_why": "Heading for K10 family; K10 may be an answer, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AMD K10",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "List heading for the K10 microarchitecture"
   }
  ],
@@ -410,6 +502,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
+   "why": ""
   }
  ],
  "AMD Ryzen 6000 series (Rembrandt)": [
@@ -425,6 +524,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
    "why": ""
   }
  ],
@@ -442,6 +548,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
+   "why": ""
   }
  ],
  "AMD Ryzen 8040/8045 series (Hawk Point)": [
@@ -457,6 +570,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
    "why": ""
   }
  ],
@@ -474,6 +594,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
+   "why": ""
   }
  ],
  "AMD Ryzen AI 300 series (Strix Point)": [
@@ -489,6 +616,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
    "why": ""
   }
  ],
@@ -575,6 +709,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
    "why": "x86 embedded processor family with full 486-class CPU core"
+  },
+  {
+   "first_why": "Élan is an embedded x86 SoC/microcontroller family; scope boundary unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "x86 embedded processor family with full 486-class CPU core"
   }
  ],
  "ARM Cortex-A57": [
@@ -594,6 +738,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Cortex-A7 MPCore is the multicore configuration of the Cortex-A7."
+  },
+  {
+   "first_why": "MPCore variant of Cortex-A7; unclear if separate answer or alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ARM Cortex-A7",
+   "outcome": "left: alias of 'ARM Cortex-A7', which is no tiered answer",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "MPCore is Arm's multicore configuration name for the Cortex-A7 core."
   }
  ],
  "ARM Cortex-A73": [
@@ -649,6 +804,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Cortex-A9 MPCore is the multicore configuration of the Cortex-A9."
+  },
+  {
+   "first_why": "MPCore variant of Cortex-A9; unclear if separate answer or alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ARM Cortex-A9",
+   "outcome": "aliased to ARM Cortex-A9",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "MPCore is Arm's multicore configuration name for the Cortex-A9 core."
   }
  ],
  "ARM3": [
@@ -689,6 +855,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Low-cost shrink variant of the 21066 family, not a separate design"
+  },
+  {
+   "first_why": "Variant of 21066 with its own name; may be a separate chip or alias.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Alpha 21066",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Low-cost shrink variant of the 21066 family, not a separate design"
   }
  ],
  "Alpha 21068": [
@@ -710,6 +887,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of 21068/21066A line, same design"
+  },
+  {
+   "first_why": "Variant of 21068; separate chip or alias uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Alpha 21068",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Variant of 21068/21066A line, same design"
   }
  ],
@@ -829,6 +1017,13 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "EV68CB is the codename of the 21264C."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Real named Alpha core, EV68CB, used in the 21364."
   }
  ],
  "Alpha EV7z": [
@@ -875,6 +1070,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Tablet variant of the Bay Trail design"
+  },
+  {
+   "first_why": "Variant of Bay Trail; Bay Trail itself isn't confirmed in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Bay Trail",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Tablet variant of the Bay Trail design"
   }
  ],
  "CP3-F": [
@@ -909,6 +1115,13 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Same chip, shortened name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Real Cyrix 486DLC chip, a named single-chip CPU."
   }
  ],
  "Cyrix 6x86L": [
@@ -998,6 +1211,29 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "MII is a rebrand of the 6x86MX."
+  },
+  {
+   "first_why": "Real Cyrix chip, but may be a rebrand of 6x86MX.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Cyrix 6x86MX",
+   "outcome": "aliased to Cyrix 6x86MX",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "The MII is the 6x86MX renamed with higher clock grades."
+  }
+ ],
+ "DEC F-11": [
+  {
+   "first_why": "F-11 was a DEC PDP-11 chipset; single-chip status uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "F-11 was a multi-chip PDP-11 chipset, not a single-chip CPU."
   }
  ],
  "DEC MCP-1600": [
@@ -1052,6 +1288,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Axis CPU chip family that runs Linux"
+  },
+  {
+   "first_why": "Embedded SoC series with a CRIS core; microcontroller status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Axis CPU chip family that runs Linux"
   }
  ],
@@ -1413,6 +1659,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Combined entry; SH-2 is the main named chip"
+  },
+  {
+   "first_why": "Combined two-chip entry; SuperH is embedded RISC, so microcontroller status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hitachi SH-2",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Combined entry; SH-2 is the main named chip"
   }
  ],
  "Honeywell 29KII": [
@@ -1475,6 +1732,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Clock-doubled version of IBM 486SLC"
+  },
+  {
+   "first_why": "Clock-doubled variant of 486SLC; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "IBM 486SLC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Clock-doubled version of IBM 486SLC"
   }
  ],
  "IBM 486SLC3": [
@@ -1487,6 +1755,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Clock-tripled version of IBM 486SLC"
+  },
+  {
+   "first_why": "Variant of 486DLC with 16-bit bus; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "IBM 486SLC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Clock-tripled version of IBM 486SLC"
   }
  ],
@@ -1628,6 +1907,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "3.3 V low-voltage variant of the R4700"
+  },
+  {
+   "first_why": "Low-voltage variant of R4700; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "R4700",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "3.3 V low-voltage variant of the R4700"
   }
  ],
@@ -2049,6 +2339,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
+   "why": ""
   }
  ],
  "Intel Centerton": [
@@ -2300,6 +2597,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Renamed C0 revision of the PXA250"
+  },
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA250",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Renamed C0 revision of the PXA250"
   }
  ],
  "Intel PXA260": [
@@ -2325,6 +2633,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "PXA260 variant with stacked memory"
+  },
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA260",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "PXA260 variant with stacked memory"
   }
  ],
  "Intel PXA262": [
@@ -2338,6 +2657,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "PXA260 variant with stacked memory"
+  },
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA260",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "PXA260 variant with stacked memory"
   }
  ],
  "Intel PXA263": [
@@ -2350,6 +2680,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "PXA260 variant with stacked memory"
+  },
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA260",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "PXA260 variant with stacked memory"
   }
  ],
@@ -2376,6 +2717,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Memory-stacked package variant of the PXA27x XScale processor"
+  },
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA27x",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Memory-stacked package variant of the PXA27x XScale processor"
   }
  ],
  "Intel PXA272": [
@@ -2388,6 +2740,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Package or memory variant of the PXA27x XScale processor"
+  },
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA27x",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Package or memory variant of the PXA27x XScale processor"
   }
  ],
@@ -2451,6 +2814,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
    "why": ""
   }
  ],
@@ -2564,6 +2934,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:41 UTC",
    "why": ""
   }
  ],
@@ -2843,6 +3220,13 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Same chip under the full vendor name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Real MOS 6501, a 6800-pinout 6502 variant."
   }
  ],
  "MOS Technology 6503": [
@@ -2853,6 +3237,13 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Same chip under the full vendor name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Real MOS 6503, a 28-pin 650x CPU variant."
   }
  ],
  "MOS Technology 6505": [
@@ -2915,6 +3306,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Dual-core variant of the MPC8640"
+  },
+  {
+   "first_why": "Dual-core e600 part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MPC8640",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Dual-core variant of the MPC8640"
   }
  ],
  "MPC8641": [
@@ -2939,6 +3341,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Dual-core variant of the MPC8641"
+  },
+  {
+   "first_why": "Dual-core e600 part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MPC8641",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Dual-core variant of the MPC8641"
   }
  ],
@@ -3065,6 +3478,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "A 6802 with its RAM disabled, sold under another number."
+  },
+  {
+   "first_why": "Defective-RAM 6802 relabel; barely its own chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola MC6802",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "A 6802 with its RAM disabled, sold under another number."
   }
  ],
  "Motorola 68SEC000": [
@@ -3099,6 +3523,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
+   "why": "68k-based application CPU of Palm PDAs, without on-chip flash"
+  },
+  {
+   "first_why": "68000-based chip that Wikipedia calls a microcontroller; the property test is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
    "why": "68k-based application CPU of Palm PDAs, without on-chip flash"
   }
  ],
@@ -3725,6 +4159,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Same chip as the NC4000, renamed after release"
+  },
+  {
+   "first_why": "NC4000 renamed NC4016; possibly the same chip, so possibly an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Novix NC4000",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Same chip as the NC4000, renamed after release"
   }
  ],
  "Novix NC5016": [
@@ -3823,6 +4268,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Part number of the PWRficient chip"
+  },
+  {
+   "first_why": "Part number of a PWRficient chip; the family name is the likelier answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PWRficient",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Part number of the PWRficient chip"
   }
  ],
@@ -4060,6 +4516,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Low-power revision of the 740"
+  },
+  {
+   "first_why": "Lonestar low-power 740 variant; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 740",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Low-power revision of the 740"
   }
  ],
  "PowerPC 7410": [
@@ -4109,6 +4576,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Revision of the 7447"
+  },
+  {
+   "first_why": "Revision of the 7447; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 7447",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Revision of the 7447"
   }
  ],
  "PowerPC 7447B": [
@@ -4121,6 +4599,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Higher-frequency 7447A revision"
+  },
+  {
+   "first_why": "Frequency revision of the 7447A; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 7447",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Higher-frequency 7447A revision"
   }
  ],
@@ -4180,6 +4669,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Revision of the 7457"
+  },
+  {
+   "first_why": "Revision of 7457; separate answer or alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 7457",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Revision of the 7457"
   }
  ],
  "PowerPC 750CL": [
@@ -4220,6 +4720,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Cost-reduced 750CXe, itself a 750CX variant"
+  },
+  {
+   "first_why": "Cost-reduced 750CXe variant; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 750CX",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Cost-reduced 750CXe, itself a 750CX variant"
   }
  ],
  "PowerPC 750FL": [
@@ -4232,6 +4743,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Low-power version of the 750FX"
+  },
+  {
+   "first_why": "Low-power 750FX variant; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 750FX",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Low-power version of the 750FX"
   }
  ],
@@ -4254,6 +4776,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Low-power version of the 750GX"
+  },
+  {
+   "first_why": "Low-power 750GX variant; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 750GX",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Low-power version of the 750GX"
   }
  ],
@@ -4479,6 +5012,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
    "why": "PowerPC communications processor family with application-class cores"
+  },
+  {
+   "first_why": "Communications SoC family; Wikipedia calls them microcontrollers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "PowerPC communications processor family with application-class cores"
   }
  ],
  "Prescott-2M": [
@@ -4544,6 +5087,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Later variant of the RM5230."
+  },
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "QED RM5230",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Later variant of the RM5230."
   }
  ],
  "QED RM5260": [
@@ -4569,6 +5123,17 @@
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
    "why": "Later variant of the RM5260."
+  },
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "QED RM5260",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Later variant of the RM5260."
   }
  ],
  "QED RM5270": [
@@ -4593,6 +5158,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Later variant of the RM5270."
+  },
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "QED RM5270",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Later variant of the RM5270."
   }
  ],
@@ -4633,6 +5209,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
+   "why": "MC68360 integrated processor with a CPU32 core and no flash"
+  },
+  {
+   "first_why": "Communications coprocessor core; unclear if a CPU.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
    "why": "MC68360 integrated processor with a CPU32 core and no flash"
   }
  ],
@@ -4782,6 +5368,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
+   "why": "DEC Rigel VAX microprocessor chip"
+  },
+  {
+   "first_why": "Bare name; unclear which Rigel processor design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
    "why": "DEC Rigel VAX microprocessor chip"
   }
  ],
@@ -5278,6 +5874,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
    "why": "Intel processor codename on the Intel processors list"
+  },
+  {
+   "first_why": "Disambiguation-only; Intel codename unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Intel processor codename on the Intel processors list"
   }
  ],
  "Vortex86": [
@@ -5380,6 +5986,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
    "why": "RMI XLS multicore MIPS processor family"
+  },
+  {
+   "first_why": "RMI XLS series MIPS multicore; 'series' naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "RMI XLS multicore MIPS processor family"
   }
  ],
  "Xeon Nehalem-EX": [
@@ -5403,6 +6019,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 03:39 UTC",
+   "why": "Expandable server variant of Nehalem"
+  },
+  {
+   "first_why": "Nehalem-EX is a real codename but may be a variant of Nehalem.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Nehalem",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:41 UTC",
    "why": "Expandable server variant of Nehalem"
   }
  ],
@@ -5667,6 +6294,16 @@
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
    "why": "Early NEC microprocessor set named by its chips"
+  },
+  {
+   "first_why": "Paired NEC part numbers; unclear if one answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
+   "why": "Early NEC microprocessor set named by its chips"
   }
  ],
  "μPD780C/μPD780C-1": [
@@ -5688,6 +6325,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 03:39 UTC",
+   "why": "NEC's Z80-compatible CPU chip, a distinct commercial product"
+  },
+  {
+   "first_why": "NEC Z80 clone, real, but the combined slash name is awkward.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:41 UTC",
    "why": "NEC's Z80-compatible CPU chip, a distinct commercial product"
   }
  ]

@@ -265,3 +265,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/compiler.md: 6.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:15 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): 8cc, AssemblyScript, Closure Compiler, Cyclone Scheme, GopherJS, Larceny, M2-Planet, Opal, Pythran, ReScript, elixirc, groovyc, js_of_ocaml, luac, solc.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

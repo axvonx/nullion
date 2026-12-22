@@ -31,6 +31,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CDC 6400": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CDC 6600": [
   {
    "source": "https://en.wikipedia.org/wiki/CDC_6000_series",
@@ -47,6 +55,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CM-1": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CP-PACS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
@@ -61,6 +77,12 @@
    "text": "CM-5/1024",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Connection Machine CM-200": [
@@ -176,6 +198,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Cray T3E": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Cray X-MP": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
@@ -282,6 +312,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Fujitsu VPP5000": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "GRAPE": [
   {
    "source": "https://en.wikipedia.org/wiki/GRAPE",
@@ -310,6 +348,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Hyglac": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "IBM 7950 Harvest": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_7950_Harvest",
@@ -318,12 +364,36 @@
    "when": "2026-12-07"
   }
  ],
+ "IBM GF11": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "IBM Naval Ordnance Research Calculator": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_Naval_Ordnance_Research_Calculator",
    "text": "1950s computer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IBM RP3": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM SP1": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "IBM SP2": [
@@ -434,6 +504,36 @@
    "text": "XP/S-MP 41,",
    "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "M-10": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "M-13": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "MIT Alewife": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "NEC SX-3": [
@@ -442,6 +542,14 @@
    "text": "SX-3/44",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NEC SX-5": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Origin 2000": [
@@ -466,6 +574,14 @@
    "text": "STARAN",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Stanford DASH": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Supertek S-1": [

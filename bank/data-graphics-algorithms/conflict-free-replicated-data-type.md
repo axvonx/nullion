@@ -14,19 +14,26 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - LWW-Element-Set | last-writer-wins element set (auto)
 - G-Counter | grow-only counter | GCounter design (auto)
 - PN-Counter | positive-negative counter (auto)
-- OR-Set | Observed-remove set | CmRDT OR-Set | CRDT.Cm.ORSet | CvRDT OR-Set | CRDT.Cv.ORSet (auto)
+- OR-Set | Observed-remove set | CmRDT OR-Set | CRDT.Cm.ORSet | CvRDT OR-Set | CRDT.Cv.ORSet | Add-wins set (auto)
 - counter (auto)
 - RW-Set | Remove-wins set (auto)
 
 ## Memory leak
 - Op-based counter | CRDT.Cm.Counter (auto)
+- OR-Map (auto)
+- Resettable counter (auto)
 
 ## Race condition
 - Max-register | CRDT.Cv.Max (auto)
+- Add-only monotonic DAG (auto)
+- Disable-wins flag | DW-Flag (auto)
+- Enable-wins flag | EW-Flag (auto)
+- Optimized OR-Set (auto)
+- U-Set (auto)
 
 ## Heisenbug
 - Riak DT map | Riak data type map (auto)
-- Bounded counter (auto)
+- Bounded counter | BCounter (auto)
 - Chronofold (auto)
 - Logoot-Undo (auto)
 - 2P2P-Graph (auto)
@@ -47,6 +54,14 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - PN-Set (auto)
 - Logoot (auto)
 - Replayable Event Graph (auto)
+- Add-Remove Partial Order (auto)
+- C-Set (auto)
+- Causal length set (auto)
+- RGASplit (auto)
+- Replicated Fixed-Size Array (auto)
+- Riak flag (auto)
+- WOOTH (auto)
+- WOOTO (auto)
 
 ## Bit Flip
 - Kleppmann's replicated tree

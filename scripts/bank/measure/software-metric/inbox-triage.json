@@ -1,4 +1,53 @@
 {
+ "Abstractness": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Martin's abstractness metric (A) for packages"
+  }
+ ],
+ "Afferent coupling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Martin's afferent coupling (Ca), listed in scope"
+  }
+ ],
+ "COCOMO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "COCOMO listed in scope estimation sub-kind"
+  }
+ ],
+ "COCOMO II": [
+  {
+   "of": "COCOMO",
+   "outcome": "left: alias of 'COCOMO', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Successor version of COCOMO model"
+  }
+ ],
+ "Clone coverage": [
+  {
+   "first_why": "Clone detection measure; published definition uncertain",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Published clone-detection metric: share of code covered by clones (Juergens, ConQAT)."
+  }
+ ],
  "Complexity": [
   {
    "outcome": "rejected",
@@ -6,6 +55,165 @@
    "verdict": "reject",
    "when": "2026-12-18 02:52 UTC",
    "why": "Complexity is a family; ruling 2026-12-09 puts it out until redirect exists."
+  }
+ ],
+ "Core Web Vitals": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Named metric family, like DORA metrics"
+  }
+ ],
+ "Defect detection percentage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Defect detection percentage, a known testing metric"
+  }
+ ],
+ "Defect leakage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Defect leakage, a known quality metric"
+  }
+ ],
+ "Distance from the main sequence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Martin's distance from the main sequence (D)"
+  }
+ ],
+ "Error budget": [
+  {
+   "first_why": "SRE concept; a budget more than a measure",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Defined SRE reliability measure: allowed unreliability, 1 minus the SLO."
+  }
+ ],
+ "Flow efficiency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Flow efficiency, a lean delivery metric"
+  }
+ ],
+ "Four golden signals": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Named metric family from Google SRE book"
+  }
+ ],
+ "Halstead delivered bugs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Halstead's delivered bugs estimate (B), named in literature"
+  }
+ ],
+ "Halstead length": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Halstead program length (N)"
+  }
+ ],
+ "Ideal days": [
+  {
+   "first_why": "Estimation unit like story points; less formally defined",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Named agile estimation unit (Cohn), analogous to story points, which are in scope."
+  }
+ ],
+ "KLOC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "KLOC listed in scope size"
+  }
+ ],
+ "LCOM4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "LCOM4 is a named cohesion variant, distinct definition"
+  }
+ ],
+ "Largest Contentful Paint (LCP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "LCP, a Core Web Vitals metric"
+  }
+ ],
+ "Latency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Latency named in performance sub-kind"
+  }
+ ],
+ "Logical lines of code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Logical lines of code, a size metric (LLOC)"
+  }
+ ],
+ "Loose Class Cohesion (LCC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "LCC, Bieman and Kang cohesion metric"
+  }
+ ],
+ "MOOD metrics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "MOOD metrics a named OO metric family"
   }
  ],
  "Maintainability": [
@@ -20,6 +228,67 @@
    "why": "Quality attribute or category, not a named measure; Maintainability Index/rating are the metrics."
   }
  ],
+ "Maintainability rating": [
+  {
+   "first_why": "SonarQube rating; tool-defined, not literature metric",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "SonarQube-documented metric; tool-named metrics are in scope."
+  }
+ ],
+ "Method Inheritance Factor (MIF)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "MIF, MOOD metric"
+  }
+ ],
+ "NPath complexity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "NPath complexity, Nejmeh's published metric"
+  }
+ ],
+ "Nesting depth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Nesting depth listed in scope complexity"
+  }
+ ],
+ "Nines of availability": [
+  {
+   "of": "availability",
+   "outcome": "aliased to availability",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Nines express availability"
+  }
+ ],
+ "Person-months": [
+  {
+   "first_why": "Effort unit, COCOMO output; borderline unit not metric",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "COCOMO's effort unit, listed under the size sub-kind."
+  }
+ ],
  "Proportional set size": [
   {
    "outcome": "left: the precision guard flagged it (PSS is an OS memory-accounting measure of a process (Linux smaps), not a software engineering metric of an artefact or process in the literature; it is a per-process measured value, outside the scope spec's metric sub-kinds.)",
@@ -27,6 +296,120 @@
    "verdict": "accept",
    "when": "2026-12-18 02:52 UTC",
    "why": "Proportional set size (PSS) is a named memory measure of process memory use."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Memory measure, not a software engineering metric with literature definition; out of scope"
+  }
+ ],
+ "Putnam model": [
+  {
+   "first_why": "Estimation model, like COCOMO, but not a metric per se",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Named estimation model like COCOMO, which the estimation sub-kind includes."
+  }
+ ],
+ "Remediation cost": [
+  {
+   "first_why": "SQALE/Sonar concept; generic term",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Defined SQALE measure behind the technical debt index."
+  }
+ ],
+ "Requirements coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Requirements coverage, a testing coverage metric"
+  }
+ ],
+ "Response time": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Response time, a standard performance metric"
+  }
+ ],
+ "Rework ratio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Rework ratio listed in scope"
+  }
+ ],
+ "SQALE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "SQALE listed in scope"
+  }
+ ],
+ "SQALE index": [
+  {
+   "of": "SQALE",
+   "outcome": "left: alias of 'SQALE', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "SQALE's index is the SQALE measure"
+  }
+ ],
+ "Service level indicator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "SLI is a named measure of service performance"
+  }
+ ],
+ "Tight Class Cohesion (TCC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "TCC, Bieman and Kang cohesion metric"
+  }
+ ],
+ "Time to first byte (TTFB)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "TTFB, a named web performance metric"
+  }
+ ],
+ "Time to restore service": [
+  {
+   "of": "MTTR",
+   "outcome": "aliased to MTTR",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Remediation cost (A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.); Putnam model (An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.); Error budget (An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:58 UTC",
+   "why": "Time to restore service is MTTR/DORA recovery time"
   }
  ],
  "WEAVE score": [

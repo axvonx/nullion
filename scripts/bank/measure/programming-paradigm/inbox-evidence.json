@@ -129,6 +129,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Context-oriented programming": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Distributed programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
@@ -212,6 +220,22 @@
    "text": "Invariant-based",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Join calculus": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Linda": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Message passing": [
@@ -412,6 +436,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Self-adjusting computation": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Service-oriented programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_paradigms",
@@ -482,6 +514,14 @@
    "text": "Visual programming",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "constraint imperative programming": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "von Neumann languages": [

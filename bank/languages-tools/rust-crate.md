@@ -255,6 +255,9 @@ id: rust-crate · domain: languages-tools · status: approved
 - mac_address (auto)
 - gix | gitoxide (auto)
 - Polars (auto)
+- Borsh (auto)
+- failure (auto)
+- Tide (auto)
 
 ## Race condition
 - resvg (auto)
@@ -295,6 +298,11 @@ id: rust-crate · domain: languages-tools · status: approved
 - wayland-server | wayland-server-0.29 (auto)
 - bstr (auto)
 - gitignore (auto)
+- fxhash (auto)
+- im (auto)
+- Poem (auto)
+- rmp-serde (auto)
+- ureq (auto)
 
 ## Heisenbug
 - wit-dylib (auto)
@@ -929,6 +937,9 @@ id: rust-crate · domain: languages-tools · status: approved
 - ao (auto)
 - ap (auto)
 - aq (auto)
+- Glommio (auto)
+- Monoio (auto)
+- pico-args (auto)
 
 ## Bit Flip
 - wycheproof

@@ -555,6 +555,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Eclipse": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments",
+   "text": "Eclipse JDT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "Eclipse CDT": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments",
@@ -579,14 +587,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Category:Integrated_development_environments",
    "text": "Eclipse Che",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Eclipse JDT": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments",
-   "text": "Eclipse JDT",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1519,6 +1519,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Positron": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "PowerBuilder": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments",
@@ -1783,6 +1791,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SEGGER Embedded Studio": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Scratch": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments",
@@ -1932,6 +1948,14 @@
    "when": "2026-12-06"
   }
  ],
+ "StackBlitz": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Stagecast Creator": [
   {
    "source": "https://en.wikipedia.org/wiki/Stagecast_Creator",
@@ -2026,6 +2050,14 @@
    "text": "Programming language and IDE for interactive fiction",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Think Pascal": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Toad for Oracle": [

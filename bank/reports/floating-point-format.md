@@ -196,3 +196,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/floating-point-format.md: 1.
 - Left for you in the Inbox: 15 (0 unsure, 0 proposed aliases, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:26 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): E8M0, Flexpoint, RGB9E5, decimal256.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/floating-point-format.md: 2.
+- Left for you in the Inbox: 20 (5 unsure, 0 proposed aliases, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

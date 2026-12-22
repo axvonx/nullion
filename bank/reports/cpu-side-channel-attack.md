@@ -74,3 +74,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 3.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:18 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): AnC, Bernstein's AES cache-timing attack, Branch Shadowing, Cache Template Attacks, CacheBleed, Collide+Probe, Correlation power analysis, DRAMA, Half&Half, Hot Pixels, Jump Over ASLR, Load+Reload, MemJam, Pathfinder, Prime+Scope, Reload+Refresh, SpectreRewind, TagBleed.
+- Folded into an existing answer as an alias (2): Spectre (CVE-2017-5715, variant 2) -> Spectre, Spectre variant 2 -> Spectre.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -33,6 +33,8 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - cycle sort (auto)
 - Powersort (auto)
 - pancake sorting | Pancake sort | Pancake problem (auto)
+- AKS sorting network | AKS network | Ajtai Komlós Szemerédi sorting network (auto)
+- Driftsort (auto)
 
 ## Heisenbug
 - pdqsort | pattern-defeating quicksort
@@ -81,6 +83,11 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - Weak-heap sort (auto)
 - Cartesian tree sort (auto)
 - J sort (auto)
+- Columnsort (auto)
+- Grailsort (auto)
+- Ipnsort (auto)
+- IPS4o | In-place Parallel Super Scalar Samplesort (auto)
+- Shearsort (auto)
 
 ## Bit Flip
 - spaghetti sort

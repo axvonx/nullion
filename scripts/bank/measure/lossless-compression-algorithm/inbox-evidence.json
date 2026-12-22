@@ -1,4 +1,12 @@
 {
+ "BCIF": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "BriefLZ": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -13,6 +21,22 @@
    "text": "mbrotli 0.5.2 -0",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Brunsli": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "CALIC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "CSC": [
@@ -51,6 +75,20 @@
    "text": "slz 1.4.0",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "slz_gzip 1.3.1 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DEFLATE64": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Density": [
@@ -59,6 +97,14 @@
    "text": "density 0.16.6",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Elias-Fano encoding": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Freeman chain code": [
@@ -125,6 +171,14 @@
    "when": "2026-12-07"
   }
  ],
+ "LZ-End": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "LZ4": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -177,6 +231,14 @@
    "text": "fast-lzma2 1.0.1",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LZMS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LZO1": [
@@ -259,6 +321,14 @@
    "when": "2026-12-07"
   }
  ],
+ "LZSA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "LZSS": [
   {
    "source": "model memory",
@@ -323,12 +393,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Lepton": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "MPEG-4 SLS": [
   {
    "source": "https://en.wikipedia.org/wiki/Lossless_compression",
    "text": "MPEG-4 SLS",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MQ-coder": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "MemLZ": [
@@ -371,6 +457,22 @@
    "when": "2026-12-07"
   }
  ],
+ "PForDelta": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "PPM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Pack200": [
   {
    "source": "https://www.iana.org/assignments/http-parameters/http-parameters.xhtml",
@@ -379,19 +481,19 @@
    "when": "2026-12-07"
   }
  ],
+ "QM-coder": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SDCH": [
   {
    "source": "https://en.wikipedia.org/wiki/SDCH",
    "text": "Dictionary-based compression algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "SLZ gzip": [
-  {
-   "source": "https://github.com/inikep/lzbench",
-   "text": "slz_gzip 1.3.1 -1",
-   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -417,6 +519,30 @@
    "text": "Family of proprietary lossless video codecs developed by BitJazz Inc",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Simple-8b": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Simple-9": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Stream VByte": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Tamp": [
@@ -451,6 +577,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Yaz0": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Zling": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -483,6 +617,14 @@
    "when": "2026-12-07"
   }
  ],
+ "lpaq": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "lzmat 1.01 v1.0": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -513,6 +655,14 @@
    "text": "mzstd 0.2.15",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "packJPG": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "rzip": [

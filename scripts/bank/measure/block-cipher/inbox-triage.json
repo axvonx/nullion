@@ -1,4 +1,22 @@
 {
+ "CHAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "CHAM is a real lightweight ARX block cipher family published by Korean researchers (2017)."
+  }
+ ],
+ "KATAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "KATAN is a real lightweight block cipher family (KATAN/KTANTAN, CHES 2009), named in the scope examples."
+  }
+ ],
  "Khufu and Khafre": [
   {
    "first_why": "Combined title covers two ciphers, Khufu and Khafre; the game may want them split.",
@@ -9,6 +27,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:51 UTC",
    "why": "Combined title naming two ciphers; Khufu and Khafre are separate answers."
+  }
+ ],
+ "Midori": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Midori is a real lightweight block cipher (Asiacrypt 2015)."
   }
  ],
  "PC1 cipher": [
@@ -23,6 +50,15 @@
    "why": "Pukall's PC1 encrypts byte by byte with a keystream, so it is a stream cipher."
   }
  ],
+ "RECTANGLE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "RECTANGLE is a real lightweight SPN block cipher (2014/2015)."
+  }
+ ],
  "SDES": [
   {
    "outcome": "left: the precision guard flagged it (The Wikipedia page 'SDES' is a disambiguation-style namesake, mainly SDP Security Descriptions for SRTP key exchange, which is not a cipher. The educational block cipher is 'Simplified DES' (S-DES), so SDES would only be an abbreviation of that entry, i.e. an alias.)",
@@ -30,6 +66,26 @@
    "verdict": "accept",
    "when": "2026-12-18 01:51 UTC",
    "why": "Simplified DES is a published educational block cipher, a distinct design from DES."
+  },
+  {
+   "first_why": "S-DES is a teaching simplification of DES; the Wikipedia SDES page may be a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DES",
+   "outcome": "aliased to DES",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Simplified DES is a scaled-down teaching variant of DES; Wikipedia SDES is a namesake protocol"
+  }
+ ],
+ "SPARX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "SPARX is a real ARX-based lightweight block cipher family (Asiacrypt 2016)."
   }
  ]
 }

@@ -7,12 +7,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Aging": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Clock2Q+": [
   {
    "source": "https://github.com/1a1a11a/libCacheSim",
    "text": "Clock2QPlus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EVA": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "FIFO-Merge": [
@@ -55,6 +71,30 @@
    "when": "2026-12-06"
   }
  ],
+ "LNC-R-W3": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Leeway": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "NFU": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "QD-LP": [
   {
    "source": "https://github.com/1a1a11a/libCacheSim",
@@ -63,12 +103,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Round-robin": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "S4-FIFO": [
   {
    "source": "https://github.com/1a1a11a/libCacheSim",
    "text": "S4-FIFO",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "WSClock": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Working Set": [

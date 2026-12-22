@@ -1,4 +1,13 @@
 {
+ "Baeza-Yates-Perleberg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Ukkonen's cutoff (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.); Karp-Miller-Rosenberg (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Baeza-Yates–Perleberg is a named approximate k-mismatch pattern search algorithm."
+  }
+ ],
  "Cole-Gottlieb-Lewenstein": [
   {
    "first_why": "Cole-Gottlieb-Lewenstein is a dictionary matching with k errors paper; named method unclear.",
@@ -8,6 +17,16 @@
    "run": "precision check 1/2; flagged (stayed in the Inbox): Cole-Gottlieb-Lewenstein (Cole-Gottlieb-Lewenstein is a 2004 paper on dictionary matching and indexing with errors (k-mismatch/edit distance), a data structure/technique, not a commonly named string matching algorithm. No source line; memory only, and unsure it is a named algorithm.)",
    "verdict": "accept",
    "when": "2026-12-18 01:34 UTC",
+   "why": "Real indexed dictionary matching with errors method (k-errata tree), named after its authors"
+  },
+  {
+   "first_why": "Cole-Gottlieb-Lewenstein is a dictionary matching with k errors paper; named method unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Ukkonen's cutoff (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.); Karp-Miller-Rosenberg (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
    "why": "Real indexed dictionary matching with errors method (k-errata tree), named after its authors"
   }
  ],
@@ -35,6 +54,27 @@
    "why": "Fischer-Paterson 1974 FFT string matching with don't-cares; a named method"
   }
  ],
+ "Karp-Miller-Rosenberg": [
+  {
+   "first_why": "KMR labels substrings; used for matching but not clearly a pattern search method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.)",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Ukkonen's cutoff (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.); Karp-Miller-Rosenberg (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Named doubling method; Crochemore-Rytter apply it to pattern matching."
+  }
+ ],
+ "Sellers algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Ukkonen's cutoff (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.); Karp-Miller-Rosenberg (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Sellers' DP finds approximate pattern occurrences in text; named in the literature."
+  }
+ ],
  "Simon algorithm": [
   {
    "outcome": "rejected",
@@ -54,6 +94,39 @@
    "verdict": "reject",
    "when": "2026-12-18 01:34 UTC",
    "why": "Data structure named alone; scope excludes bare index structures"
+  }
+ ],
+ "Teddy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Ukkonen's cutoff (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.); Karp-Miller-Rosenberg (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Teddy is Hyperscan's SIMD multi-pattern matcher, also in Rust aho-corasick."
+  }
+ ],
+ "Ukkonen's cutoff": [
+  {
+   "first_why": "Ukkonen's cutoff is a DP optimization for edit distance, not clearly a search.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.)",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Ukkonen's cutoff (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.); Karp-Miller-Rosenberg (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Named approximate pattern search speedup (Ukkonen 1985 k-differences cutoff heuristic)."
+  }
+ ],
+ "r-index": [
+  {
+   "first_why": "r-index is a BWT-based index for repetitive texts; may be a data structure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Ukkonen's cutoff (Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope.); Karp-Miller-Rosenberg (KMR is a substring-naming/labeling method for repetitions and string structure, not a pattern-search algorithm by itself; unsure it counts as named string matching.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:02 UTC",
+   "why": "Named BWT-based index search method like FM-index (Gagie-Navarro-Prezza)."
   }
  ]
 }

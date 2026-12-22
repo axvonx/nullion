@@ -31,6 +31,7 @@ id: logging-library · domain: languages-tools · status: approved
 - glog | google-glog (auto)
 - Bunyan | node-bunyan (auto)
 - Apache Commons Logging | commons-logging | JCL (auto)
+- Elixir Logger (auto)
 
 ## Memory leak
 - log4cplus (auto)
@@ -47,6 +48,11 @@ id: logging-library · domain: languages-tools · status: approved
 - SwiftyBeaver | https://github.com/SwiftyBeaver/SwiftyBeaver (auto)
 - swift-log | https://github.com/apple/swift-log (auto)
 - charmbracelet/log | https://github.com/charmbracelet/log (auto)
+- Abseil Logging (auto)
+- Common.Logging (auto)
+- JBoss Logging (auto)
+- System.Logger (auto)
+- morgan (auto)
 
 ## Race condition
 - Flogger | Google Flogger (auto)
@@ -66,6 +72,11 @@ id: logging-library · domain: languages-tools · status: approved
 - caarlos0/log (auto)
 - EasyLogger | https://github.com/armink/EasyLogger (auto)
 - tint (auto)
+- Katip (auto)
+- Log4s (auto)
+- Nim logging (auto)
+- Timbre (auto)
+- tools.logging (auto)
 
 ## Heisenbug
 - log4shib (auto)
@@ -106,6 +117,12 @@ id: logging-library · domain: languages-tools · status: approved
 - zkits-logger (auto)
 - Timber (auto)
 - Perf4J (auto)
+- OCaml Logs (auto)
+- ZLogger (auto)
+- apex/log (auto)
+- hslogger (auto)
+- picologging (auto)
+- simplelog (auto)
 
 ## Bit Flip
 - NanoLog
@@ -117,3 +134,4 @@ id: logging-library · domain: languages-tools · status: approved
 - slog-multi (suggested: heisenbug)
 - slog-zap (suggested: race)
 - slog-zerolog (suggested: race)
+- logging (Ruby gem) | logging gem (suggested: leak)

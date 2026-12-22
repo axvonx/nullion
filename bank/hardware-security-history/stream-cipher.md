@@ -21,6 +21,9 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - FISH (auto)
 - XChaCha20 (auto)
 - CipherSaber (auto)
+- A5/GMR-1 | GMR-1 (auto)
+- Geheimschreiber | T52 | Siemens T52 (auto)
+- Hagelin M-209 (auto)
 
 ## Heisenbug
 - SNOW 2.0 | SNOW2 (auto)
@@ -74,7 +77,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - NLS (auto)
 - Pike (auto)
 - QUAD (auto)
-- VEST (auto)
+- VEST | NLPFSR (auto)
 - Hermes8 | Hermes8-128 | Hermes8F | Hermes8F-128 (auto)
 - SFINKS (auto)
 - Mir-1 (auto)
@@ -85,7 +88,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - SSS | SSS (cipher) (auto)
 - TSC-3 (auto)
 - Schlüsselgerät 41 | SG-41 | Schluesselgeraet 41 | Hitler mill (auto)
-- TRBDK3 YAEA (auto)
+- TRBDK3 YAEA | YAEA (auto)
 - Grain 128a (auto)
 - ABC | ABC v1 | ABC v2 | ABC v3 (auto)
 - Moustique (auto)
@@ -98,7 +101,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
   note: Daniel J. Bernstein's ARX cipher — everyone's go-to pick right beside ChaCha20.
 - GEA-1 (auto)
 - GEA-2 (auto)
-- DECT Standard Cipher (auto)
+- DECT Standard Cipher | DSC (auto)
 - Turing | Turing (cipher) (auto)
 - Pypy (auto)
 - ORYX (auto)
@@ -107,7 +110,12 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - TPy6 | TPy6 limited to 2^64 bytes per key (auto)
 - CJCSG (auto)
 - DICING (auto)
+- A5/GMR-2 | GMR-2 (auto)
+- KW-26 (auto)
 
 ## Bit Flip
 - Content Scramble System | CSS cipher
   note: DVD's CSS cipher was cracked by DeCSS in 1999, leading to the prosecution and acquittal of Norwegian teenager Jon Lech Johansen and to the 'illegal prime' whose digits encode the DeCSS program.
+
+## Inbox
+- TSC-4 (suggested: heisenbug)

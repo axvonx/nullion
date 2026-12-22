@@ -19,7 +19,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - kprobes | kprobe | kprobetrace | Kprobe-based Event Tracing | Kernel probes (auto)
 - sysdig (auto)
 - DTrace | DTrace for Linux | dtrace4linux (auto)
-- Perfetto (auto)
+- Perfetto | Perfetto UI (auto)
 - trace (auto)
 - eprobes | eprobetrace (auto)
 - trace events | Event Tracing | kmem trace events | power trace events (auto)
@@ -39,6 +39,8 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - USDT | User Statically Defined Tracing (auto)
 - magic-trace (auto)
 - ACPICA Trace Facility (auto)
+- DTraceToolkit (auto)
+- Babeltrace (auto)
 
 ## Race condition
 - Tracee (auto)
@@ -52,7 +54,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - timerlat | timerlat-tracer | rtla timerlat | rtla timerlat-top | rtla timerlat-hist
 - hwlat | hwlat_detector | Hardware Latency Detector
 - irqsoff
-- uprobes | uprobe | uprobetracer (auto)
+- uprobes | uprobe | uprobetracer | uretprobes (auto)
 - Perfetto trace processor (auto)
 - Linux Trace Toolkit | LTT (auto)
 - LatencyTOP (auto)
@@ -63,6 +65,10 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - Bytehound (auto)
 - Palanteer (auto)
 - ftrace histogram triggers | 2. Histogram Trigger Command (auto)
+- trace_printk | Using trace_printk (auto)
+- Systrace (auto)
+- ETMv4 (auto)
+- Inspektor Gadget (auto)
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -123,7 +129,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - writeback (auto)
 - ktap (auto)
 - retsnoop (auto)
-- tracepoints | kernel tracepoints | Linux kernel tracepoints | Using the Linux Kernel Tracepoints (auto)
+- tracepoints | kernel tracepoints | Linux kernel tracepoints | Using the Linux Kernel Tracepoints | raw tracepoints (auto)
 - bashreadline (auto)
 - biolatency | biolatency-kp (auto)
 - biosnoop (auto)
@@ -254,6 +260,16 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - CoreSight System Configuration Manager (auto)
 - System Trace Module (STM) | System Trace Module stm_source (auto)
 - relayfs | relayfs or something (auto)
+- Arm ETE | Embedded Trace Extension (auto)
+- Branch Trace Store (auto)
+- LLVM XRay | XRay (auto)
+- LTTng Analyses (auto)
+- Undo LiveRecorder | LiveRecorder (auto)
+- hist triggers (auto)
+- jprobes (auto)
+- kubectl-trace (auto)
+- latrace (auto)
+- synthetic events (auto)
 
 ## Bit Flip
 - mmiotrace
@@ -261,16 +277,15 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 
 ## Inbox
 - RV wip monitor | Monitor wip (suggested: heisenbug)
-- trace_printk | Using trace_printk (suggested: race)
-- stm_console (suggested: heisenbug)
 - CoreSight TPDA (suggested: heisenbug)
-- Systrace (suggested: race)
 - S390 Debug Feature (suggested: heisenbug)
 - rv-mon (suggested: race)
 - Hardware Trace Macro | HTM (Hardware Trace Macro) (suggested: heisenbug)
-- ETMv4 (suggested: race)
 - CoreSight Embedded Cross Trigger (suggested: heisenbug)
-- DTraceToolkit (suggested: leak)
 - BCC (BPF Compiler Collection) | The bcc frontend for eBPF (suggested: leak)
 - Trace performance monitoring and diagnostics monitor (suggested: heisenbug)
 - SystemTap lwtools (suggested: heisenbug)
+- Last Branch Record (suggested: heisenbug)
+- Pernosco (suggested: heisenbug)
+- perf script (suggested: race)
+- perf trace (suggested: leak)

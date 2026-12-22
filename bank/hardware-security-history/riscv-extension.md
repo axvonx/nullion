@@ -15,9 +15,23 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - V extension | V | Vector | RVV | Vector Extension (auto)
   note: The Vector extension — the headline RISC-V letter almost everyone names first.
 - I (auto)
+- Sv39 (auto)
 
 ## Memory leak
 - H | Hypervisor | H extension (auto)
+
+## Race condition
+- J (auto)
+- L (auto)
+- N (auto)
+- Sha (auto)
+- Smaia (auto)
+- Smctr (auto)
+- Smrnmi (auto)
+- Ssctr (auto)
+- Sv32 (auto)
+- Svade (auto)
+- Zalrsc (auto)
 
 ## Heisenbug
 - Zbkb (auto)
@@ -88,6 +102,26 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - P extension | Packed SIMD (auto)
 - Zk | Scalar Cryptography (auto)
 - Embedded Base Integer (RV32E) | E (auto)
+- Sdext (auto)
+- Shcounterenw (auto)
+- Smcntrpmf (auto)
+- Smcsrind (auto)
+- Smdbltrp (auto)
+- Smnpm (auto)
+- Ssccptr (auto)
+- Sscsrind (auto)
+- Ssdbltrp (auto)
+- Ssnpm (auto)
+- Sspm (auto)
+- Sstvala (auto)
+- Sstvecd (auto)
+- Ssu64xl (auto)
+- Svadu (auto)
+- Svukte (auto)
+- Svvptc (auto)
+- T (auto)
+- Zcmop (auto)
+- Zve64d (auto)
 
 ## Bit Flip
 - Zimop

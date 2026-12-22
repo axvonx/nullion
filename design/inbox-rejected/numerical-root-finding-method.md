@@ -22,3 +22,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Segner's method | J. A. De Segner (suggested: heisenbug) — Person's name; Segner is known for a rule-of-signs proof, not a method.
+
+## 2026-12-22
+
+- Hybrid secant–bisection method (suggested: leak) — Generic description; Dekker and Brent are the named hybrids.
+- Madsen–Reid method (suggested: heisenbug) — Madsen–Reid is a least-squares/sparse optimisation method, not root finding.
+- Ostrowski–Dekker method (suggested: race) — No such known method; likely conflation of Ostrowski and Dekker.
+- Vincent's theorem method (suggested: heisenbug) — Describes a theorem; real-root isolation, not a named root iteration.

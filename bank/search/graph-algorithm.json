@@ -66,6 +66,10 @@
  "Out-of-kilter algorithm": "out-of-kilter algorithm min cost flow",
  "Capacity Scaling Minimum Cost Flow": "capacity scaling minimum cost flow algorithm",
  "Auction algorithm": "Bertsekas auction algorithm assignment problem",
+ "Prüfer coding": "Prüfer coding labelled tree encoding",
+ "Boyer-Myrvold planarity test": "Boyer-Myrvold planarity test graph algorithm",
+ "Lengauer-Tarjan dominator algorithm": "Lengauer-Tarjan dominator tree algorithm control flow graph",
+ "Successive shortest path algorithm": "successive shortest path min cost flow algorithm",
  "Christofides algorithm": "Christofides algorithm traveling salesman approximation",
  "Brandes' algorithm": "Brandes algorithm betweenness centrality",
  "Yen's algorithm": "Yen's k shortest paths algorithm",
@@ -141,5 +145,7 @@
  "Collaborative diffusion": "collaborative diffusion algorithm graph",
  "Hoshen–Kopelman algorithm": "Hoshen-Kopelman cluster labeling algorithm",
  "Kleene's algorithm": "Kleene's algorithm graph paths",
+ "Eades-Lin-Smyth algorithm": "Eades Lin Smyth feedback arc set algorithm",
+ "Micali-Vazirani algorithm": "Micali-Vazirani maximum matching algorithm general graphs",
  "Gomory-Hu tree": "Gomory-Hu tree minimum cut graph"
 }

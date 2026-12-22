@@ -237,6 +237,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/data-structure.md: 11.
 - Left for you in the Inbox: 17 (10 unsure, 2 proposed aliases, 1 titles to name, 4 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:19 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Flajolet-Martin sketch, Bitmap index, Compressed sparse row, q-digest, t-digest, Tiered vector, Timing wheel.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/data-structure.md: 1.
+- Left for you in the Inbox: 16 (9 unsure, 2 proposed aliases, 1 titles to name, 4 clash with a tiered name, 0 the matcher can't key: none).
+
 ## data-structure
 _Name a data structure_
 

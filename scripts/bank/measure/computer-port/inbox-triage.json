@@ -1,4 +1,13 @@
 {
+ "Amphenol 50-pin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Amphenol 50-pin is listed in scope examples as a connector (SCSI Centronics 50)."
+  }
+ ],
  "CoaXPress": [
   {
    "outcome": "accepted",
@@ -6,6 +15,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "CoaXPress is a coax-based interface standard with defined connectors (DIN 1.0/2.3, BNC) used for cameras."
+  }
+ ],
+ "Commodore 64 user port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Commodore 64 user port is a real proprietary edge connector."
   }
  ],
  "Digital Control Bus": [
@@ -18,6 +36,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Proprietary Yamaha MIDI-like port, a real named physical port."
+  },
+  {
+   "first_why": "Digital Control Bus is a proprietary MIDI-like port on Yamaha gear; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Proprietary Yamaha MIDI-like port, a real named physical port."
   }
  ],
  "Digital Interface for Video and Audio": [
@@ -28,6 +56,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "Full name of DiiVA."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "DiiVA is a real audio/video connector standard using Cat6A with its own connector."
   }
  ],
  "DiiVA": [
@@ -60,6 +95,16 @@
    "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
+   "why": "Pluggable transceiver port on network equipment, named by its standard."
+  },
+  {
+   "first_why": "GBIC is a transceiver module, not exactly a connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
    "why": "Pluggable transceiver port on network equipment, named by its standard."
   }
  ],
@@ -97,6 +142,34 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Insulation-displacement connector, a named connector family used on ribbon cables."
+  },
+  {
+   "first_why": "IDC is a termination method; used on ribbon connectors, not a port per se.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Insulation-displacement connector, a named connector family used on ribbon cables."
+  }
+ ],
+ "IEC C7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "IEC C7 is a real figure-8 power connector, same family as C13/C14."
+  }
+ ],
+ "IEEE 1284-C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "IEEE 1284-C is the real mini-Centronics 36-pin parallel connector type."
   }
  ],
  "MHF": [
@@ -116,6 +189,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "Minijack is another name for the 3.5 mm phone jack."
+  },
+  {
+   "of": "3.5 mm TRS jack",
+   "outcome": "left: alias of '3.5 mm TRS jack', which is no tiered answer",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Minijack is another name for the 3.5 mm phone connector."
   }
  ],
  "OpenLDI": [
@@ -184,6 +265,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "SCSI connector is the SCSI port; category lists SCSI 50-pin."
+  },
+  {
+   "of": "SCSI 50-pin",
+   "outcome": "left: alias of 'SCSI 50-pin', which is no tiered answer",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "SCSI connector names the family; scope lists SCSI 50-pin as the answer."
   }
  ],
  "SDI": [
@@ -216,6 +305,18 @@
    "why": "SMC is an RF connector, not a computer port."
   }
  ],
+ "Shugart floppy connector": [
+  {
+   "first_why": "Shugart interface is a real 34-pin floppy connector, but the name is informal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Real 34-pin Shugart floppy interface connector, named by its vendor."
+  }
+ ],
  "Small Form-factor Pluggable (SFP)": [
   {
    "first_why": "SFP is a transceiver module cage; borderline connector.",
@@ -225,6 +326,16 @@
    "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
+   "why": "SFP cage ports on switches are a named physical pluggable interface."
+  },
+  {
+   "first_why": "SFP is a transceiver module cage; borderline connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
    "why": "SFP cage ports on switches are a named physical pluggable interface."
   }
  ],
@@ -257,6 +368,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "TRS phone connector is the same family as TRS jack."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Phone connector (TRS) is a real audio connector family, distinct from 3.5 mm specifically."
   }
  ],
  "Telephone jack and plug": [
@@ -280,6 +398,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "Triax is short form of triaxial connector."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Triax is a real connector type (triaxial connector) used in broadcast video."
   }
  ],
  "Triaxial": [
@@ -303,6 +428,16 @@
    "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
+   "why": "Twinax connectors and ports on IBM midrange terminals are a real named connector."
+  },
+  {
+   "first_why": "Twinax is a cable type with connectors; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
    "why": "Twinax connectors and ports on IBM midrange terminals are a real named connector."
   }
  ],
@@ -329,6 +464,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "Abbreviation of Video-in video-out."
+  },
+  {
+   "first_why": "VIVO is a video-in video-out port capability, not a connector.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Video-in video-out",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Abbreviation of Video-in video-out."
   }
  ],
  "Video-in video-out": [
@@ -352,6 +498,16 @@
    "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
+   "why": "10G pluggable transceiver port form factor on routers and switches."
+  },
+  {
+   "first_why": "X2 is a 10G transceiver module form factor; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
    "why": "10G pluggable transceiver port form factor on routers and switches."
   }
  ],

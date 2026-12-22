@@ -28,6 +28,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - Internet Protocol Support Profile | IPSP (auto)
 - Microphone Control Profile (auto)
 - Weight Scale Profile (auto)
+- Service Discovery Application Profile | SDAP (auto)
 
 ## Race condition
 - Asset Tracking Profile (auto)
@@ -43,6 +44,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - Reconnection Configuration Profile (auto)
 - Multi-Profile Specification | MPS (auto)
 - Mesh Profile | Bluetooth Mesh Profile (auto)
+- Common ISDN Access Profile | CIP (auto)
 
 ## Heisenbug
 - HCRP | Hardcopy Cable Replacement Profile | Hardcopy Cable Replacement (auto)

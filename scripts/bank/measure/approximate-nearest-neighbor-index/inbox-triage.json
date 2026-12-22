@@ -35,6 +35,15 @@
    "why": "Faiss GPU backend integration config, not a distinct design"
   }
  ],
+ "Filtered-DiskANN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Filtered-DiskANN is a published filtered-search graph index (WWW 2023)."
+  }
+ ],
  "IVFPQR": [
   {
    "of": "IVF-PQ",
@@ -52,6 +61,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:23 UTC",
    "why": "Knowhere is Milvus's vector search engine, listed in ann-benchmarks."
+  }
+ ],
+ "LOPQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Locally Optimized Product Quantization (Kalantidis & Avrithis 2014), a named PQ variant."
   }
  ],
  "PDX": [
@@ -78,6 +96,15 @@
    "why": "Paper title; the method's name is FLINNG"
   }
  ],
+ "QALSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Query-aware LSH (Huang et al., VLDB 2015), published ANN hashing method."
+  }
+ ],
  "RAFT": [
   {
    "first_why": "RAFT is NVIDIA's GPU library containing ANN algorithms; now cuVS; not clearly an index itself.",
@@ -87,6 +114,16 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
    "verdict": "accept",
    "when": "2026-12-18 01:23 UTC",
+   "why": "NVIDIA RAFT GPU ANN library (CAGRA, IVF-PQ), named in ann-benchmarks"
+  },
+  {
+   "first_why": "RAFT is NVIDIA's GPU library containing ANN algorithms; now cuVS; not clearly an index itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
    "why": "NVIDIA RAFT GPU ANN library (CAGRA, IVF-PQ), named in ann-benchmarks"
   }
  ],
@@ -100,6 +137,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:23 UTC",
    "why": "Paper title; the method's name is QINCo"
+  }
+ ],
+ "SOAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "SOAR: spilling with orthogonality-amplified residuals, ScaNN's published IVF improvement (Google 2023)."
+  }
+ ],
+ "SPFresh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "SPFresh: incremental in-place update for SPANN-style vector index (SOSP 2023)."
   }
  ],
  "Scalable Nearest Neighbor Search with Compact Codes": [
@@ -121,6 +176,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:23 UTC",
    "why": "Vector-quantization ANN search library listed on awesome-vector-search"
+  }
+ ],
+ "randomized k-d trees": [
+  {
+   "of": "FLANN randomized KD-trees",
+   "outcome": "left: alias of 'FLANN randomized KD-trees', which is no tiered answer",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-22 05:10 UTC",
+   "why": "Randomized KD-tree forests are the same design as FLANN's randomized KD-trees."
   }
  ]
 }

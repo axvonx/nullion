@@ -55,6 +55,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - DoNotPay (auto)
 - Devin AI | Devin (auto)
 - Rabbit R1 (auto)
+- Erica (auto)
 
 ## Race condition
 - SmarterChild | SmarterChild bot (auto)
@@ -68,10 +69,10 @@ id: chatbot · domain: everyday-computing · status: approved
 - ChatGLM | GLM | General Language Model (auto)
 - Duer | Baidu Duer (auto)
 - Evi (auto)
-- Harvey (auto)
+- Harvey | Harvey AI (auto)
 - Jasper Chat (auto)
 - Kagi Assistant (auto)
-- Lumo (auto)
+- Lumo | Proton Lumo (auto)
 - Mya (auto)
 - Negobot | Lolita | Lolita chatbot (auto)
 - OpenAssistant | OASST (auto)
@@ -93,6 +94,11 @@ id: chatbot · domain: everyday-computing · status: approved
 - SEPIA | https://github.com/SEPIA-Framework (auto)
 - Kalliope | https://github.com/kalliope-project (auto)
 - Lenovo Smart Assistant (auto)
+- Xiaoi (auto)
+- Elbot (auto)
+- Nomi | Nomi AI (auto)
+- Rinna (auto)
+- Wysa | Wysa AI (auto)
 
 ## Heisenbug
 - PARRY (auto)
@@ -139,7 +145,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Lyra (auto)
 - Stephanie | https://github.com/slapbot/stephanie-va (auto)
 - Agentforce | Salesforce Agentforce (auto)
-- Genspark (auto)
+- Genspark | Genspark AI (auto)
 - Microsoft Voice Command (auto)
 - Neuroflash (auto)
 - SILVIA | Symbolically Isolated Linguistically Variable Intelligence Algorithms (auto)
@@ -160,6 +166,9 @@ id: chatbot · domain: everyday-computing · status: approved
 - Prody Parrot (auto)
 - Claude Cowork | Cowork (auto)
 - OpenCode (auto)
+- Eno | Capital One Eno (auto)
+- Rose (auto)
+- Ruuh (auto)
 
 ## Bit Flip
 - Robot Monk Xian'er
@@ -174,4 +183,3 @@ id: chatbot · domain: everyday-computing · status: approved
 - Cluely (suggested: race)
 - OpenEvidence (suggested: race)
 - Talkie (suggested: race)
-- Xiaoi (suggested: race)

@@ -2572,6 +2572,13 @@
    "redirect": true,
    "to": "GIF"
   },
+  "AAI Dune": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ANSI IT8.8": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2587,6 +2594,13 @@
    "to": "TIFF"
   },
   "AOL compressed image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVS X": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -2624,6 +2638,13 @@
    ],
    "redirect": true,
    "to": "Encapsulated PostScript"
+  },
+  "Adobe Illustrator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Adobe Illustrator"
   },
   "Adobe TIFF": {
    "disambiguation": false,
@@ -2754,6 +2775,13 @@
    ],
    "redirect": true,
    "to": "TIFF"
+  },
+  "Alias PIX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Amiga IFF": {
    "disambiguation": false,
@@ -3125,6 +3153,13 @@
    "redirect": false,
    "to": null
   },
+  "Corel Photo Paint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Corel Photo-Paint"
+  },
   "DC-008": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3152,6 +3187,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Exif"
+  },
+  "DEGAS Elite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "DJVU file": {
    "disambiguation": false,
@@ -3231,6 +3273,13 @@
    "rcats": [],
    "redirect": true,
    "to": "OpenEXR"
+  },
+  "Encapsulated PostScript Interchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Eps file": {
    "disambiguation": false,
@@ -4281,6 +4330,13 @@
    "redirect": false,
    "to": null
   },
+  "Krita": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Krita"
+  },
   "Large Document Format": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4513,6 +4569,13 @@
    "redirect": true,
    "to": "Multiple-image Network Graphics"
   },
+  "Multi-page PCX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Multiple Network Graphics": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4541,12 +4604,26 @@
    "redirect": false,
    "to": null
   },
+  "OpenDocument Drawing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PC Paintbrush bitmap": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "PGB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PGB"
   },
   "PING": {
    "disambiguation": false,
@@ -4604,6 +4681,13 @@
    "redirect": true,
    "to": "PNG"
   },
+  "PSX TIM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Paeth filter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4617,6 +4701,15 @@
    "rcats": [],
    "redirect": true,
    "to": "PaintShop Pro"
+  },
+  "Paint Tool SAI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "PaintTool SAI"
   },
   "Paint.NET": {
    "disambiguation": false,
@@ -4652,6 +4745,13 @@
    "rcats": [],
    "redirect": true,
    "to": "PNG"
+  },
+  "Portable Float Map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Progressive Graphics Format": {
    "disambiguation": false,
@@ -5242,6 +5342,13 @@
    "redirect": true,
    "to": "Royal Air Force"
   },
+  "Utah Raster Toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "VICAR JPL image bitmap": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5380,6 +5487,16 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Xara Xtreme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Xara Designer Pro+"
   },
   "Xicn": {
    "disambiguation": false,

@@ -26,3 +26,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Downgrade attack (suggested: leak) — Generic protocol attack (TLS, SSH, Bluetooth); not web-specific, like man-in-the-middle
 - Form grabbing (suggested: race) — Form grabbing is a malware technique for stealing form data, not a web attack class.
 - Pharming (suggested: leak) — DNS or hosts-file redirection to fake sites; phishing-adjacent, not an attack on web apps
+
+## 2026-12-22
+
+- Account takeover (suggested: npe) — Outcome of many attacks, not itself a web attack technique.
+- Race condition attack (suggested: race) — Generic attack, not web-specific under this name.
+- Session replay attack (suggested: leak) — Generic replay attack; the name is unclear and not an established web term.
+- Watering hole attack (suggested: leak) — Targets users via compromised sites; a campaign tactic, not a web-specific attack class.

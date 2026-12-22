@@ -19,7 +19,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - common subexpression elimination | CSE | EarlyCSE | subexpression elimination | Elimination of common sub expressions (auto)
 - constant propagation (auto)
 - dead code elimination | DCE | unreachable code elimination | unreachable code | dead code removal | dead-code stripping | dead-code strip (auto)
-- speculative execution (auto)
+- speculative execution | Speculative evaluation (auto)
 - tail call optimization | tail call elimination | tail recursion elimination | TCO | last call optimization (auto)
 - constant folding | Constant folding and propagation (auto)
 - register allocation | regalloc (auto)
@@ -30,7 +30,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - full unrolling | full loop unrolling (auto)
 - partial unrolling | partial loop unrolling (auto)
 - automatic parallelization | auto-parallelization | Automatic parallelizing (auto)
-- code motion (auto)
+- code motion | code movement (auto)
 - bypass slow division (auto)
 - peephole optimization | peephole optimisation (auto)
   note: The classic sliding-window instruction tweak everyone recalls from compilers class.
@@ -40,6 +40,9 @@ id: compiler-optimization · domain: languages-tools · status: approved
 ## Memory leak
 - escape analysis (auto)
 - copy elision (auto)
+- Identical code folding | ICF (auto)
+- Interprocedural constant propagation | IPCP (auto)
+- Value range propagation | VRP (auto)
 
 ## Race condition
 - whole-program devirtualization | devirtualization | WholeProgramDevirt (auto)
@@ -47,6 +50,12 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - partial evaluation | Partial evaluator (auto)
 - Loop fission and fusion | loop fusion and fission (auto)
 - Inline caching | inline cache | Polymorphic Inline Cache (auto)
+- Branch chaining (auto)
+- Delay slot filling | delay slot scheduling (auto)
+- Global code motion | GCM (auto)
+- Lock elision (auto)
+- Store-to-load forwarding | store forwarding (auto)
+- Tail merging | cross jumping (auto)
 
 ## Heisenbug
 - argument promotion (auto)
@@ -129,6 +138,8 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - Enabling transformation (auto)
 - Loop perforation (auto)
 - Defunctionalization (auto)
+- Dominator-based value numbering (auto)
+- Superblock formation (auto)
 
 ## Bit Flip
 - DFA jump threading

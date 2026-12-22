@@ -1,4 +1,13 @@
 {
+ "Antlers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Antlers is Statamic's real template language with its own name and grammar."
+  }
+ ],
  "Barber": [
   {
    "outcome": "accepted",
@@ -6,6 +15,142 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "Barber is a Handlebars-style template engine for Ember/Rust-ish ecosystems, listed on awesome-template-engine."
+  }
+ ],
+ "Beetl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Beetl is a real Java template engine."
+  }
+ ],
+ "Chunk Templates": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Chunk is a real Java template engine, also called Chunk Templates."
+  }
+ ],
+ "ClearSilver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "ClearSilver is a real C template system from Neotonic."
+  }
+ ],
+ "Djula": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Djula is a real Common Lisp template engine, Django-style."
+  }
+ ],
+ "ECR": [
+  {
+   "outcome": "left: the precision guard flagged it (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "ECR is Crystal's embedded template engine, like ERB."
+  }
+ ],
+ "Edge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Edge is AdonisJS's real template engine, with its own name."
+  }
+ ],
+ "Ginger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Ginger is a real Haskell template engine, Jinja-like."
+  }
+ ],
+ "HTML::Mason": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "HTML::Mason is a real Perl templating system."
+  }
+ ],
+ "Hamlet": [
+  {
+   "first_why": "Hamlet is Yesod's Haskell HTML template language, but a bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Yesod's Haskell HTML template language; the Wikipedia play is a namesake."
+  }
+ ],
+ "Hastache": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Hastache is a real Haskell Mustache implementation with its own name."
+  }
+ ],
+ "Heist": [
+  {
+   "first_why": "Heist is a real Haskell template library, but I'm less certain of it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Snap framework's Haskell HTML template library, a real named engine."
+  }
+ ],
+ "Jade4j": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Jade4j is a real Java implementation of Jade, now Pug."
+  }
+ ],
+ "Kainjow Mustache": [
+  {
+   "first_why": "Kainjow Mustache is a C++ Mustache implementation, probably not a distinct engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Mustache",
+   "outcome": "aliased to Mustache",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "kainjow's C++ implementation of Mustache, not a distinct engine."
+  }
+ ],
+ "Leaf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Leaf is Vapor's real Swift templating language."
   }
  ],
  "Manifold": [
@@ -18,6 +163,108 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Manifold is a Java compiler-plugin framework; its template engine is ManTL"
+  }
+ ],
+ "Mojo::Template": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Mojo::Template is Mojolicious's real Perl template engine."
+  }
+ ],
+ "PHPTAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "PHPTAL is a real PHP implementation of TAL."
+  }
+ ],
+ "Petal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Petal is a real Perl TAL-style template engine."
+  }
+ ],
+ "Plim": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Plim is a real Python template engine, Mako-based and Slim-like."
+  }
+ ],
+ "Ramhorn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Ramhorn is a real Rust Mustache-like template engine."
+  }
+ ],
+ "Rythm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Rythm is a real Java template engine."
+  }
+ ],
+ "Sailfish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Sailfish is a real Rust template engine."
+  }
+ ],
+ "Shpaml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Shpaml is a real Python indentation-based HTML templating tool."
+  }
+ ],
+ "Text::Xslate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Text::Xslate is a real Perl template engine."
+  }
+ ],
+ "Underscore.js templates": [
+  {
+   "first_why": "Underscore's _.template is a real engine, but it is a library function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Underscore templates are a named JS micro-template engine, like Go templates."
+  }
+ ],
+ "templ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "templ is a real Go HTML templating language."
   }
  ]
 }

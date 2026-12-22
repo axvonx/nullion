@@ -64,3 +64,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Scannerless Boolean Parser (suggested: heisenbug) — Parser generator tool (Java, BSD), out of scope like yacc or ANTLR
 - Backtracking parser | backtracking (suggested: npe) — Generic strategy family, not one named algorithm, like shift-reduce
 - YAEP (suggested: heisenbug) — Earley parser library, a tool rather than a distinct algorithm
+
+## 2026-12-22
+
+- Floyd–Evans production language (suggested: heisenbug) — A notation for writing parsers, not a parsing algorithm

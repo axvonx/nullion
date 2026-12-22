@@ -20,7 +20,7 @@ id: computer-port · domain: everyday-computing · status: approved
 
 ## Null pointer exception
 - DVI | Digital Visual Interface | dvi connector | DVI-D | DVI-I | DVI-A | DVI port (auto)
-- phone connector | Phone connector (audio) | headphone jack | audio jack | 3.5 mm jack | TRS jack | phone jack | headphone connector | Jack plug | Jack plugs | Tiny Telephone | Microphone jack | Microphone plug | Stereo jack plug | Stereo jack | Mic jack | Tip, ring and sleeve | Stereo plug | Mini-stereo | Headset Jack | Mp3 Jack | Auxiliary connector | Auxiliary jack | U174 (auto)
+- phone connector | Phone connector (audio) | headphone jack | audio jack | 3.5 mm jack | TRS jack | phone jack | headphone connector | Jack plug | Jack plugs | Tiny Telephone | Microphone jack | Microphone plug | Stereo jack plug | Stereo jack | Mic jack | Tip, ring and sleeve | Stereo plug | Mini-stereo | Headset Jack | Mp3 Jack | Auxiliary connector | Auxiliary jack | U174 | TRS phone connector | TRS phone connectors (auto)
 - eSATA | External SATA | eSATA port | ext SATA (auto)
 - RJ-11 | 6P4C | Telephone jack and plug (auto)
 - Mini-USB | USB Mini-B (auto)
@@ -39,7 +39,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - Molex connector | Molex | Molex 4-pin | Molex power | PATA power connector | ATA power connector | IDE power connector | AMP MATE-N-LOK 1-480424-0 Power connector | Molex plug (auto)
 - coaxial power connector | barrel connector | Barrel jack | DC barrel jack | power jack | concentric barrel connectors | tip connectors | barrel plug | concentric barrel connector | Coaxial DC Power Connectors | Barrel power connector (auto)
 - DB-25 | 25-pin D-sub (auto)
-- AUI (auto)
+- AUI | DIX connector (auto)
 - DIN (auto)
 - TRS connector | TRS (auto)
 - 3.5mm TRS | 1/8" tip-ring-sleeve mini jack | 3.5mm (auto)
@@ -65,6 +65,9 @@ id: computer-port · domain: everyday-computing · status: approved
 - SMA (auto)
 - Enhanced mini-USB | EMU | EMU connector (auto)
 - FC connector (auto)
+- Commodore 64 user port | C64 user port (auto)
+- IEC C7 | IEC 60320 C7 | figure 8 connector (auto)
+- Shugart floppy connector (auto)
 
 ## Race condition
 - DIN connector (auto)
@@ -92,7 +95,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - 6P2C (auto)
 - FME (auto)
 - Hirose W.FL | W.FL (auto)
-- RP-TNC (auto)
+- RP-TNC | Reverse Polarity TNC (auto)
 - SMB (auto)
 - 7/16 DIN | 7/16 DIN connector | 7/16 | 7/16 connector (auto)
 - DockPort (auto)
@@ -106,6 +109,8 @@ id: computer-port · domain: everyday-computing · status: approved
 - HSSI | High-Speed Serial Interface (auto)
 - OpenLDI | Open LVDS Display Interface (auto)
 - Unified Display Interface | UDI (auto)
+- Amphenol 50-pin (auto)
+- IEEE 1284-C (auto)
 
 ## Heisenbug
 - DB13W3 (auto)
@@ -188,7 +193,8 @@ id: computer-port · domain: everyday-computing · status: approved
 - TagConnect (auto)
 - VESA Plug and Display | Plug and Display | M1-DA | VESA Plug & Display | Plug & Display (auto)
 - DiiVA | DIVA (auto)
-- Video-in video-out (auto)
+- Video-in video-out | VIVO card (auto)
+- Digital Interface for Video and Audio (auto)
 
 ## Bit Flip
 - XJACK
@@ -198,12 +204,10 @@ id: computer-port · domain: everyday-computing · status: approved
 - IDC (suggested: leak)
 - Mini-jack (suggested: npe)
 - SCSI (suggested: npe)
-- TRS phone connector | TRS phone connectors (suggested: npe)
 - Triax (suggested: race)
 - Twinax (suggested: race)
 - VIVO (suggested: heisenbug)
 - Digital Control Bus (suggested: heisenbug)
-- Digital Interface for Video and Audio (suggested: heisenbug)
 - GBIC | Gigabit interface converter (suggested: leak)
 - Small Form-factor Pluggable (SFP) | Small Form-factor Pluggable (suggested: leak)
 - X2 transceiver (suggested: heisenbug)

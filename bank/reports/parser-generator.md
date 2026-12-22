@@ -352,3 +352,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/parser-generator.md: 5.
 - Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:46 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): lrparsing, ASF+SDF, Accent, Bisonc++, Brooker-Morris Compiler Compiler, CWIC, Instaparse, Jacc, Langium, MSTA, Marpa, Ohm, Parse::RecDescent, Spoofax.
+- Folded into an existing answer as an alias (1): Boost.Spirit 2 -> Spirit Parser Framework.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/parser-generator.md: 1.
+- Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

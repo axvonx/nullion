@@ -48,6 +48,9 @@
  "autofz": "autofz fuzzing framework",
  "Echidna": "Echidna Ethereum smart contract fuzzer",
  "Shellphish Fuzzer": "Shellphish Fuzzer CTF team fuzzing",
+ "BFF": "BFF Basic Fuzzing Framework fuzzer",
+ "HALucinator": "HALucinator firmware fuzzer",
+ "Moonshine": "Moonshine fuzzer seed distillation",
  "EcoFuzz": "EcoFuzz fuzzer",
  "FAFuzz": "FAFuzz fuzzer",
  "Gramatron": "Gramatron grammar fuzzer",
@@ -203,5 +206,9 @@
  "Rehepapp": "Rehepapp fuzzer",
  "FOE": "FOE Failure Observation Engine fuzzing",
  "afl-compiler-fuzzer": "afl-compiler-fuzzer AFL fuzzing",
+ "WineAFL++": "WineAFL++ AFL++ Wine Windows fuzzer",
+ "GDBFuzz": "GDBFuzz embedded firmware fuzzer",
+ "Montage": "Montage JavaScript engine fuzzer neural network",
+ "Snowboard": "Snowboard kernel concurrency fuzzer",
  "Csmith": "Csmith C compiler fuzzer"
 }

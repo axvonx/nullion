@@ -1,4 +1,20 @@
 {
+ "Alienbrain": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "ArX": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Autodesk Vault": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_version-control_software",
@@ -110,6 +126,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Got": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "IBM Configuration Management Version Control": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_Configuration_Management_Version_Control",
@@ -138,6 +162,14 @@
    "text": "Integrity",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Meta-CVS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "OSTree": [
@@ -180,6 +212,14 @@
    "text": "QVCS Enterprise",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SRC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SourceAnywhere": [

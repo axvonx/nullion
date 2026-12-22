@@ -125,3 +125,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/historical-cipher.md: 39.
 - Left for you in the Inbox: 74 (72 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:31 UTC (Sonnet; its 6 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (17): AMSCO cipher, Hagelin B-21, Checkerboard cipher, Digrafid cipher, Disrupted transposition cipher, Japanese Coral, KW-26, Koch rotor machine, Morbit cipher, Nihilist transposition, Phillips cipher, Siemens T37, Slidefair cipher, Tri-square cipher, Union Route Cipher, Wheatstone cryptograph, Übchi.
+- Folded into an existing answer as an alias (8): Conjugated matrix bifid -> Bifid cipher, M-138 -> M-209, Redefence cipher -> Rail fence cipher, Siemens T52d -> Siemens T-52, Spanish Enigma -> Enigma, Typex Mark 22 -> Typex, Typex Mark II -> Typex, Variant Beaufort cipher -> Beaufort cipher.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/historical-cipher.md: 2.
+- Left for you in the Inbox: 75 (73 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

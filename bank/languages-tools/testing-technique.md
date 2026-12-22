@@ -16,6 +16,8 @@ id: testing-technique · domain: languages-tools · status: approved
 - white-box testing | glass box testing | clear box testing | structural testing | transparent box testing | White box test (auto)
 - stress testing | stress test | stress tests | Software stress test | Software stress testing (auto)
 - alpha testing (auto)
+- Big bang integration testing (auto)
+- Bottom-up integration testing | Bottom-up testing (auto)
 
 ## Works on my machine
 - mutation testing | mutation analysis | mutation test
@@ -60,7 +62,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - shift-left testing (auto)
 - risk-based testing (auto)
 - scenario testing | Scenario test (auto)
-- software reliability testing (auto)
+- software reliability testing | Testing reliability (auto)
 - crowdsourced testing | crowd testing | Crowdsource testing (auto)
 - domain testing (auto)
 - pair testing (auto)
@@ -82,10 +84,14 @@ id: testing-technique · domain: languages-tools · status: approved
 - API testing (auto)
 - Control flow testing | Control flow (auto)
 - Happy path testing | Happy path | happy flow | happy day scenario (auto)
-- Static program analysis (auto)
+- Static program analysis | Static analysis (auto)
 - Benchmark testing | Benchmark (auto)
 - Agile testing | Xqa (auto)
 - Continuous testing (auto)
+- Capacity testing (auto)
+- Checklist-based testing (auto)
+- Configuration testing (auto)
+- Localization testing | L10n testing (auto)
 
 ## Memory leak
 - symbolic execution | symbolic execution testing | symbolic evaluation | symbex (auto)
@@ -94,6 +100,13 @@ id: testing-technique · domain: languages-tools · status: approved
 - Incremental testing | Incremental (auto)
 - Category partition testing | categories (auto)
 - Object-oriented testing | object-oriented (auto)
+- Multiple condition coverage | MCC (auto)
+- Prime path coverage (auto)
+- Regression test selection | RTS (auto)
+- Test case prioritization | Test prioritisation | Test case prioritisation (auto)
+- Testing in production | TiP (auto)
+- Top-down integration testing | Top-down testing (auto)
+- Visual regression testing | Screenshot testing (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC | MCDC testing (auto)
@@ -115,6 +128,18 @@ id: testing-technique · domain: languages-tools · status: approved
 - Component-based usability testing | CBUT (auto)
 - Lightweight software test automation (auto)
 - Static application security testing | SAST (auto)
+- Directed fuzzing (auto)
+- Fault-based testing (auto)
+- Feedback-directed random testing | FDRT (auto)
+- Generation-based fuzzing | Generational fuzzing (auto)
+- Grammar-based fuzzing | Grammar fuzzing (auto)
+- Higher-order mutation testing (auto)
+- Mutation-based fuzzing | Mutational fuzzing (auto)
+- Pseudo-oracle testing (auto)
+- Retest-all (auto)
+- Stateful fuzzing (auto)
+- Syntax testing (auto)
+- Traffic replay testing (auto)
 
 ## Heisenbug
 - lazy systematic unit testing (auto)
@@ -136,7 +161,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - metamorphic testing (auto)
 - operational acceptance testing | OAT | operational readiness testing | ORT | operations readiness and assurance testing | OR&A (auto)
 - session-based testing | Session-based test (auto)
-- basis path testing | basis path method (auto)
+- basis path testing | basis path method | Cyclomatic complexity path testing (auto)
 - classification tree method | CTM (auto)
 - soak testing | endurance testing | soak test (auto)
 - characterization test | characterization testing | characterisation test | characterisation testing | Golden Master test (auto)
@@ -152,16 +177,21 @@ id: testing-technique · domain: languages-tools · status: approved
 - shadow testing (auto)
 - Runtime predictive analysis | predictive analysis (auto)
 - March test | March algorithm (auto)
+- Search-based software testing | SBST | Search-based testing (auto)
+- Session-based test management | SBTM (auto)
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine
   note: Holcombe and Ipate proved that under its design-for-test conditions Stream X-machine testing finds every fault, so testing can show correctness, not just bugs.
 
 ## Inbox
-- Attack patterns (suggested: race)
 - Static code analysis (suggested: npe)
 - Delta debugging (suggested: race)
 - Fagan inspection (suggested: race)
-- RITE Method (suggested: race)
 - Software inspection (suggested: race)
 - Trace table (suggested: leak)
+- Breakpoint testing (suggested: race)
+- Mutation coverage (suggested: leak)
+- Randoop feedback-directed random testing (suggested: race)
+- Runtime verification (suggested: race)
+- Selective regression testing (suggested: leak)

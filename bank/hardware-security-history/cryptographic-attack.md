@@ -15,7 +15,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - known-plaintext attack | known plaintext | KPA (auto)
 - length extension attack | hash length extension attack | length extension (auto)
 - collision attack | hash collision attack | collision attacks (auto)
-- padding oracle attack | padding oracle | padding oracle attacks | CBC padding oracle | CBC padding oracle attack (auto)
+- padding oracle attack | padding oracle | padding oracle attacks | CBC padding oracle | CBC padding oracle attack | Vaudenay's padding oracle attack (auto)
 - differential cryptanalysis | differential attack | differential cryptanalysis attack (auto)
 - chosen-ciphertext attack | chosen ciphertext | Lunchtime attack | Lunchtime | CCA (auto)
 - BREACH | BREACH attack | Browser Reconnaissance and Exfiltration via Adaptive Compression of Hypertext (auto)
@@ -23,7 +23,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - chosen-plaintext attack | chosen plaintext | Adaptive chosen-plaintext attack | Chosen-plaintext Adaptive | CPA (auto)
 - frequency analysis | letter frequency analysis | frequency attack | counting letters (auto)
 - birthday attack | birthday paradox attack | birthday paradox (auto)
-- rainbow table | rainbow tables | rainbow table attack | Rainbow attack (auto)
+- rainbow table | rainbow tables | rainbow table attack | Rainbow attack | Oechslin's rainbow table tradeoff (auto)
 - side-channel attack | side-channel analysis | SCA (auto)
 - timing attack | timing side-channel attack | timing-channel attack (auto)
 - ciphertext-only attack | ciphertext-only | COA | known ciphertext attack (auto)
@@ -55,6 +55,8 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Coppersmith's method | Coppersmith method (auto)
 - ROCA | ROCA vulnerability | Return of the Coppersmith Attack | Return Of Coppersmith Attack | CVE-2017-15361 (auto)
 - Traffic analysis (auto)
+- Bernstein's cache-timing attack (auto)
+- Nonce reuse attack (auto)
 
 ## Race condition
 - evil maid attack | evil maid (auto)
@@ -69,6 +71,18 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Pohlig–Hellman algorithm (auto)
 - Reflection attack (auto)
 - EFAIL (auto)
+- Frey-Rück attack (auto)
+- MOV attack | Menezes-Okamoto-Vanstone attack (auto)
+- PTW attack | Pyshkin-Tews-Weinmann attack (auto)
+- Pollard's p-1 algorithm (auto)
+- chopchop attack (auto)
+- correlation power analysis (auto)
+- crib dragging (auto)
+- generalized birthday attack (auto)
+- Herding attack (auto)
+- Identical-prefix collision attack (auto)
+- Lattice attack (auto)
+- Template attack (auto)
 
 ## Heisenbug
 - 3-subset meet-in-the-middle attack (auto)
@@ -95,7 +109,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Bleichenbacher's attack (auto)
 - pre-play attack (auto)
 - chosen-prefix collision attack | chosen prefix attack (auto)
-- invalid curve attack (auto)
+- invalid curve attack | Twist attack (auto)
 - Hellman time-memory tradeoff | Hellman tradeoff (auto)
 - Pollard's kangaroo | Pollard's lambda method (auto)
 - Joux multicollision attack (auto)
@@ -134,7 +148,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Prime+Probe | Prime and Probe (auto)
 - electromagnetic analysis | EM analysis | EMA (auto)
 - Pohlig-Hellman attack (auto)
-- Hertzbleed (auto)
+- Hertzbleed | CVE-2022-24436 (auto)
 - sandwich attack (auto)
 - Banburismus | Scritchmus (auto)
 - triple handshake attack (auto)
@@ -151,7 +165,24 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Bicycle attack (auto)
 - GoFetch (auto)
 - TLBleed (auto)
+- Flush+Flush (auto)
+- HEIST | HTTP Encrypted Information can be Stolen Through TCP-windows (auto)
+- Joux's multicollision attack (auto)
+- Kelsey-Schneier second-preimage attack (auto)
+- Raccoon attack (auto)
+- SLOTH (auto)
+- Zombie POODLE (auto)
+- expandable message attack (auto)
+- forbidden attack (auto)
+- Zero-correlation linear cryptanalysis | zero-correlation attack (auto)
 
 ## Bit Flip
 - Bar mitzvah attack
   note: Itsik Mantin named it in 2015 because the RC4 invariance weakness it exploits, found in 2001, had just turned 13.
+
+## Inbox
+- Lucky Microseconds (suggested: heisenbug)
+- Smart's attack (suggested: race)
+- Wang's attack (suggested: leak)
+- compression oracle attack (suggested: leak)
+- Multicollision attack (suggested: heisenbug)

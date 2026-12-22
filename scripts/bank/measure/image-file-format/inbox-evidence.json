@@ -152,6 +152,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CGM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CIN": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -341,14 +349,6 @@
    "text": "DICONDE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DRG": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Digital_raster_graphic",
-   "text": "Digital raster graphic",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "DjVu": [
@@ -542,6 +542,14 @@
    "text": "application/vnd.g3pix.g3fc",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "GEM Metafile": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "GIF": [
@@ -1071,14 +1079,6 @@
    "when": "2026-12-06"
   }
  ],
- "ODG": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Image_file_format",
-   "text": "ODG",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ORF": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
@@ -1101,20 +1101,24 @@
    "when": "2026-12-07"
   }
  ],
- "OpenDocument Graphics": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Image_file_format",
-   "text": "OpenDocument Graphics",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "OpenDocument Graphics (ODG)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.oasis.opendocument.graphics",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "ODG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "OpenDocument Graphics",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "OpenDocument Image": [
@@ -1169,6 +1173,14 @@
    "text": "PEF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PFM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PGML": [

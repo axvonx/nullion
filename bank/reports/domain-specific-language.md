@@ -508,3 +508,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/domain-specific-language.md: 18.
 - Left for you in the Inbox: 11 (7 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:23 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Gradle Groovy DSL, HiveQL, KCL, Nickel, qmake, Textile, VDM.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/domain-specific-language.md: 2.
+- Left for you in the Inbox: 11 (7 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

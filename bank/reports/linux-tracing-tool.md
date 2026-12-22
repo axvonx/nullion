@@ -88,3 +88,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-tracing-tool.md: 6.
 - Left for you in the Inbox: 14 (13 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:38 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (16): trace_printk, Systrace, ETMv4, DTraceToolkit, Arm ETE, Babeltrace, Branch Trace Store, Inspektor Gadget, LLVM XRay, LTTng Analyses, Undo LiveRecorder, hist triggers, jprobes, kubectl-trace, latrace, synthetic events.
+- Folded into an existing answer as an alias (3): Perfetto UI -> Perfetto, raw tracepoints -> tracepoints, uretprobes -> uprobes.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-tracing-tool.md: 2.
+- Left for you in the Inbox: 13 (12 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

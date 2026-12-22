@@ -4,7 +4,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - hash join | In-memory hash join (auto)
-- nested-loop join | nested loops join | NLJ | Nested loops (auto)
+- nested-loop join | nested loops join | NLJ | Nested loops | Simple nested-loop join (auto)
 
 ## Null pointer exception
 - sort-merge join | merge join | SMJ | Sort merge (auto)
@@ -22,6 +22,13 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 ## Race condition
 - Partition-wise join (auto)
 - Colocated join | Colocate join (auto)
+- Flow-Join (auto)
+- SplitJoin (auto)
+- Stack-Tree join (auto)
+- Early hash join (auto)
+- Handshake join (auto)
+- Hash teams (auto)
+- Rank join (auto)
 
 ## Heisenbug
 - piecewise merge join (auto)
@@ -63,6 +70,8 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - Grace hash join | GHJ | Grace join (auto)
 - leapfrog triejoin | LFTJ (auto)
 - IEJoin (auto)
+- Cyclo-Join (auto)
+- Overlap interval partition join (auto)
 
 ## Bit Flip
 - NPRR
@@ -70,3 +79,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Parallel hash join (suggested: race)
+- TwigStack (suggested: race)
+- Concise hash table join (suggested: race)
+- Forward scan join (suggested: race)
+- Staircase join (suggested: race)

@@ -69,6 +69,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Cathode": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ConsoleZ": [
   {
    "source": "https://github.com/cdleon/awesome-terminals",
@@ -146,6 +154,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DomTerm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Electerm": [
   {
    "source": "https://github.com/cdleon/awesome-terminals",
@@ -218,6 +234,14 @@
    "text": "Kermit 95",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kuake": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Liri Terminal": [
@@ -348,6 +372,14 @@
    "text": "shellinabox",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SwiftTerm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SyncTERM": [
@@ -510,30 +542,6 @@
    "when": "2026-12-06"
   }
  ],
- "https://apps.kde.org/kwi/": [
-  {
-   "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
-   "text": "https://apps.kde.org/kwi/",
-   "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://github.com/endaaman/tym/": [
-  {
-   "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
-   "text": "https://github.com/endaaman/tym/",
-   "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://gt5.sourceforge.net": [
-  {
-   "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
-   "text": "https://gt5.sourceforge.net",
-   "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "https://vanitty.dev": [
   {
    "source": "https://github.com/cdleon/awesome-terminals",
@@ -546,22 +554,6 @@
   {
    "source": "https://github.com/cdleon/awesome-terminals",
    "text": "https://wess.io/sinclair/",
-   "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://www.muppetlabs.com/~breadbox/software/chd.html": [
-  {
-   "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
-   "text": "https://www.muppetlabs.com/~breadbox/software/chd.html",
-   "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://www.nongnu.org/gap/terminal/": [
-  {
-   "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
-   "text": "https://www.nongnu.org/gap/terminal/",
    "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -626,14 +618,6 @@
    "text": "wsltty",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "xavionsfcronq": [
-  {
-   "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
-   "text": "https://sites.google.com/site/xavionsfcronq/",
-   "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

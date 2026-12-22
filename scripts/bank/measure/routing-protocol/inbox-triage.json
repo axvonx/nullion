@@ -6,6 +6,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/7",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:52 UTC",
+   "why": ""
   }
  ],
  "DSDV (Destination-Sequenced Distance-Vector)": [
@@ -14,6 +21,13 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
    "verdict": "not asked",
    "when": "2026-12-18 03:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/7",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:52 UTC",
    "why": ""
   }
  ],
@@ -24,6 +38,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/7",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:52 UTC",
+   "why": ""
   }
  ],
  "HARP (Hybrid Ad-hoc Routing Protocol)": [
@@ -33,6 +54,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/7",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:52 UTC",
+   "why": ""
+  }
+ ],
+ "HELLO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "HELLO is the historical Fuzzball/DCN routing protocol (RFC 891)."
   }
  ],
  "LISP": [
@@ -57,6 +94,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:01 UTC",
    "why": "MORE: MIT's opportunistic routing protocol for wireless mesh networks"
+  },
+  {
+   "first_why": "MORE is a network-coding opportunistic routing protocol for mesh networks, but evidence is only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "MORE: MIT's opportunistic routing protocol for wireless mesh networks"
   }
  ],
  "MeshCore": [
@@ -66,6 +113,42 @@
    "verdict": "accept",
    "when": "2026-12-18 03:01 UTC",
    "why": "MeshCore is an open-source mesh networking protocol with routing, within the mesh scope."
+  }
+ ],
+ "PEGASIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "PEGASIS is a chain-based sensor network routing protocol, LEACH's successor."
+  }
+ ],
+ "RIFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "RIFT (Routing in Fat Trees) is an IETF data-centre routing protocol."
+  }
+ ],
+ "Rumor Routing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Rumor Routing is a named wireless sensor network routing protocol."
+  }
+ ],
+ "SPIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "SPIN is a sensor-network data dissemination and routing protocol, comparable to Directed Diffusion."
   }
  ],
  "Server Routing Protocol": [
@@ -78,6 +161,24 @@
    "verdict": "reject",
    "when": "2026-12-18 03:01 UTC",
    "why": "Application-layer protocol, not exchanging network routing information between routers"
+  }
+ ],
+ "TEEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "TEEN is a threshold-sensitive sensor network routing protocol, LEACH-family."
+  }
+ ],
+ "VINES RTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:52 UTC",
+   "why": "Banyan VINES RTP is the routing table protocol of the historical VINES stack."
   }
  ]
 }

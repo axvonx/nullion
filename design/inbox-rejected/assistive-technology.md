@@ -64,3 +64,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Soundhawk (suggested: heisenbug) — Soundhawk is a general hearing-enhancement wearable, not specifically assistive.
 - Tapete (suggested: heisenbug) — Talking-book cassette media format; formats are out of scope.
 - Total Conversation (suggested: race) — ITU-T telecommunications standard; standards are out of scope.
+
+## 2026-12-22
+
+- Voice Typing (suggested: npe) — General dictation feature, not a disability-specific assistive technology

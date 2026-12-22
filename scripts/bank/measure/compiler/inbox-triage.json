@@ -1,4 +1,22 @@
 {
+ "8cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "8cc is Rui Ueyama's small C compiler."
+  }
+ ],
+ "AssemblyScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "AssemblyScript compiles a TypeScript variant to WebAssembly."
+  }
+ ],
  "Atlast": [
   {
    "first_why": "Atlast is Forth-like interpreter; likely not a compiler.",
@@ -23,6 +41,27 @@
    "why": "Compiled BASIC to intermediate code before running; on Wikipedia's list of compilers."
   }
  ],
+ "Ceylon compiler": [
+  {
+   "first_why": "Ceylon's compiler exists (ceylonc), but this name is a descriptive phrase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Descriptive phrase; the program is ceylonc / ceylon compile"
+  }
+ ],
+ "Closure Compiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Closure Compiler is Google's JavaScript-to-JavaScript optimizing compiler."
+  }
+ ],
  "Cranelift": [
   {
    "outcome": "rejected",
@@ -30,6 +69,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:10 UTC",
    "why": "Cranelift is a compiler backend library, infrastructure."
+  }
+ ],
+ "Cyclone Scheme": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Cyclone Scheme compiles Scheme to C."
   }
  ],
  "Digital Mars": [
@@ -110,6 +158,15 @@
    "why": "GNU Forth system that compiles to threaded code; on Wikipedia's list of compilers."
   }
  ],
+ "GopherJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "GopherJS compiles Go to JavaScript."
+  }
+ ],
  "Harmony Compiler": [
   {
    "outcome": "accepted",
@@ -117,6 +174,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Harmony Compiler is a historical music compiler by Peter Samson."
+  }
+ ],
+ "Hermes compiler": [
+  {
+   "first_why": "Hermes is a JS engine with bytecode compiler; 'Hermes compiler' ambiguous, also Hermes Erlang-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Descriptive phrase; Hermes is a JS engine, its compiler is hermesc"
   }
  ],
  "Icarus Verilog": [
@@ -137,6 +206,15 @@
    "why": "Impulse C is a C-to-hardware (FPGA) compiler."
   }
  ],
+ "Larceny": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Larceny is a Scheme implementation with native compiler."
+  }
+ ],
  "LuaJIT": [
   {
    "outcome": "rejected",
@@ -144,6 +222,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:10 UTC",
    "why": "LuaJIT is a JIT runtime; JIT tiers out of scope."
+  }
+ ],
+ "M2-Planet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "M2-Planet is a bootstrap C subset compiler from stage0/live-bootstrap."
+  }
+ ],
+ "Opal": [
+  {
+   "first_why": "Opal is a functional language with compiler, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Opal: Ruby-to-JavaScript source-to-source compiler; article found is the gemstone"
   }
  ],
  "Oracle C compiler": [
@@ -182,6 +281,15 @@
    "why": "Psyco is a JIT specializing extension for Python, a JIT tier not a compiler."
   }
  ],
+ "Pythran": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Pythran is an ahead-of-time Python-to-C++ compiler."
+  }
+ ],
  "ROSE": [
   {
    "outcome": "accepted",
@@ -201,6 +309,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:10 UTC",
    "why": "State-machine and lexer generator, which the scope rules out with parser generators."
+  }
+ ],
+ "ReScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "ReScript compiles to JavaScript; listed in Wikipedia compilers category."
   }
  ],
  "Regulus Grammar Compiler": [
@@ -225,6 +342,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Retro Forth compiles words to Nga VM bytecode; it is a real Forth compiler system."
+  },
+  {
+   "first_why": "Forth system; compiles words to threaded code, but compiler status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Retro Forth compiles words to Nga VM bytecode; it is a real Forth compiler system."
   }
  ],
  "Scheme 48": [
@@ -248,6 +375,15 @@
    "why": "Triton is a language and compiler for GPU kernels."
   }
  ],
+ "elixirc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "elixirc is the Elixir compiler command, like erlc."
+  }
+ ],
  "esbuild": [
   {
    "outcome": "rejected",
@@ -255,6 +391,33 @@
    "verdict": "reject",
    "when": "2026-12-18 02:10 UTC",
    "why": "esbuild is a bundler/minifier, not primarily a compiler."
+  }
+ ],
+ "groovyc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "groovyc is the Groovy compiler to JVM bytecode."
+  }
+ ],
+ "js_of_ocaml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "js_of_ocaml compiles OCaml bytecode to JavaScript."
+  }
+ ],
+ "luac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "luac is the Lua bytecode compiler."
   }
  ],
  "noForth": [
@@ -279,6 +442,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Forth implementation that compiles words to threaded code; on Wikipedia's list of compilers."
+  }
+ ],
+ "solc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "solc is the Solidity compiler to EVM bytecode."
   }
  ]
 }

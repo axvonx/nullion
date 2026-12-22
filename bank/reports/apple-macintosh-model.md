@@ -331,3 +331,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/apple-macintosh-model.md: 0.
 - Left for you in the Inbox: 9 (2 unsure, 0 proposed aliases, 7 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:09 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Macintosh NC.
+- Folded into an existing answer as an alias (2): MacBook Air M1 -> MacBook Air, MacBook Pro with Retina display -> MacBook Pro.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/apple-macintosh-model.md: 0.
+- Left for you in the Inbox: 8 (1 unsure, 0 proposed aliases, 7 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -41,7 +41,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - search tree (auto)
 - edge list | Edge list representation (auto)
 - approximate membership query filter | AMQ filter (auto)
-- lookup table (auto)
+- lookup table | LUT (auto)
 - decision tree (auto)
 - record | Passive data structure | compound data type | compound data (auto)
 - bloom filter (auto)
@@ -135,6 +135,8 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Cons cell | Cons (auto)
 - Process control block | PCB (auto)
 - Run queue (auto)
+- Compressed sparse row | CSR (auto)
+- Timing wheel (auto)
 
 ## Race condition
 - Fenwick tree | binary indexed tree | BIT
@@ -244,6 +246,8 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Oblivious data structure (auto)
 - Compressed data structure (auto)
 - File Control Block | FCB (auto)
+- Bitmap index (auto)
+- t-digest (auto)
 
 ## Heisenbug
 - skew heap
@@ -344,7 +348,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - quad-edge (auto)
 - e-graph | equality graph (auto)
 - B-heap (auto)
-- dancing links (auto)
+- dancing links | DLX (auto)
 - count sketch (auto)
 - counting Bloom filter | CBF (auto)
 - beap | bi-parental heap (auto)
@@ -358,7 +362,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - PH-tree (auto)
 - palindrome tree | eertree | Palindromic tree (auto)
 - parent pointer tree (auto)
-- priority R-tree (auto)
+- priority R-tree | PR-tree (auto)
 - simplex tree (auto)
 - skew binomial heap | skew binomial queue (auto)
 - strict Fibonacci heap (auto)
@@ -420,7 +424,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - bounding interval hierarchy | BIH (auto)
 - multigraph (auto)
 - ball tree (auto)
-- priority search tree (auto)
+- priority search tree | PST (auto)
 - Stern–Brocot tree (auto)
 - algebraic decision diagram | ADD | multi-terminal binary decision diagram (auto)
 - pagoda | Pagoda (data structure) (auto)
@@ -513,6 +517,9 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Shadow table (auto)
 - Shared snapshot objects (auto)
 - Triangulated irregular network | TIN | triangular irregular network (auto)
+- Flajolet-Martin sketch | FM sketch (auto)
+- q-digest (auto)
+- Tiered vector (auto)
 
 ## Bit Flip
 - fusion tree
@@ -532,7 +539,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Data control block (suggested: heisenbug)
 - Frame (suggested: heisenbug)
 - Grid (suggested: npe)
-- Hash filter (suggested: heisenbug)
 - Level set (suggested: heisenbug)
 - Task Control Block (suggested: race)
 - XML tree (suggested: off-by-one)

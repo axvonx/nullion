@@ -4,7 +4,7 @@ id: block-cipher · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - AES | Rijndael | Advanced Encryption Standard | Rijndael encryption algorithm | FIPS 197 | AES encryption (auto)
-- DES | Data Encryption Standard | des_generic (auto)
+- DES | Data Encryption Standard | des_generic | SDES (auto)
 
 ## Null pointer exception
 - Blowfish | blowfish_common | blowfish_generic | Blowfish encryption algorithm (auto)
@@ -12,9 +12,16 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - Twofish | twofish_common | twofish_generic | Twofish encryption algorithm (auto)
   note: Bruce Schneier's AES finalist — the classic 'I know more than AES' pick.
 
+## Memory leak
+- Midori (auto)
+
 ## Race condition
 - XTEA | eXtended TEA (auto)
 - XXTEA | Corrected Block TEA | Corrected BTEA (auto)
+- CHAM (auto)
+- KATAN (auto)
+- RECTANGLE (auto)
+- SPARX (auto)
 
 ## Heisenbug
 - Anubis (auto)
@@ -128,6 +135,3 @@ id: block-cipher · domain: hardware-security-history · status: approved
 ## Bit Flip
 - Khufu
   note: Ralph Merkle's 1989 fast software block cipher with key-dependent S-boxes.
-
-## Inbox
-- SDES (suggested: race)

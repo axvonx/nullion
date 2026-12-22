@@ -1,10 +1,26 @@
 {
+ "BitVisor": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Blue Pill": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtualization_software",
    "text": "Blue Pill",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bromium Microvisor": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "CHARON": [
@@ -53,6 +69,14 @@
    "text": "Cooperative Linux",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Disco": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "EmbeddedXEN": [
@@ -107,6 +131,14 @@
    "text": "Microsoft Hyper-V Server 2016 [ 54 ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HyperKit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "IBM CP-40": [
@@ -211,6 +243,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Palacios": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Parallels Server for Mac": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -303,14 +343,28 @@
    "text": "SVISTA",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "SVISTA 2004": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
    "text": "SVISTA 2004",
    "via": "authority-finds.py (hypervisor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "SeKVM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "SimpleVisor": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SmartOS": [

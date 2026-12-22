@@ -16,15 +16,16 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - IBM SP2 | SP2 | IBM SP2/160 | SP2/160, | IBM SP2/256 | SP2/256, | IBM SP2/400 | SP2/400, | IBM SP2/512 | SP2/512, | IBM SP2/55 | SP2/55, | IBM RS/6000 SP (auto)
 - Intel ASCI Red | ASCI Option Red | ASCI Red | TFLOPS | Intel TFLOPS (auto)
 - CDC 6600 | Control Data 6600 | CDC 6000 series (auto)
-- Connection Machine | CM-2 | CM-5 | Connection Machine CM-2 | CM-5/1024 | Thinking Machines CM-2 (auto)
+- Connection Machine | CM-2 | CM-5 | Connection Machine CM-2 | CM-5/1024 | Thinking Machines CM-2 | CM-200 (auto)
 - Cray X-MP | Cray X-MP/4 | X-MP/4 (auto)
 - Cray C90 | C90 | Y-MP C90 | Cray Y-MP C90 (auto)
 - Cray T3D | T3D | Cray T3D MPP | T3D MC1024-8, | T3D MC128-8, | T3D MC256-8, | T3D MC320-8, | T3D MC512-8, | T3D MCA128-2, | T3D MCA128-8, | T3D SC192-8/464, | T3D SC256-8/264, | T3D SC256-8/364, | T3D SC256-8/464, (auto)
-- Cray T3E | T3E | Cray T3E-900 (auto)
+- Cray T3E | T3E | Cray T3E-900 | Cray T3E-1200 (auto)
 - Cray-2 | Cray II (auto)
 - Cray J90 | J90 (auto)
 - Cray T90 | T90 (auto)
 - Cray SV1 | SV1 (auto)
+- CM-1 (auto)
 
 ## Memory leak
 - Connection Machine CM-5 | CM-5/1056, (auto)
@@ -36,6 +37,8 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - ASCI Blue Pacific | Blue Pacific (auto)
 - IBM System/360 Model 195 | 360/195 | IBM 360/195 | S/360 Model 195 (auto)
 - Cray XMS (auto)
+- CDC Cyber (auto)
+- IBM SP1 | Scalable POWERparallel 1 (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -70,7 +73,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Parsytec GC (auto)
 - NEC Cenju-3 | Cenju-3 (auto)
 - FPS T Series | Floating Point Systems T Series (auto)
-- Intel Paragon | Paragon XPS | Intel XP/S | Paragon XP/S 140 | Intel Paragon XP/S-MP 14 | XP/S-MP 14, | Intel Paragon XP/S-MP 150 | XP/S-MP 150, | Intel Paragon XP/S-MP 41 | XP/S-MP 41, | Intel Paragon XP/S 140 | XP/S140, | Intel Paragon XP/S 25 | XP/S25, | Intel Paragon XP/S 30 | XP/S30, | Intel Paragon XP/S 35 | XP/S35, | Paragon (auto)
+- Intel Paragon | Paragon XPS | Intel XP/S | Paragon XP/S 140 | Intel Paragon XP/S-MP 14 | XP/S-MP 14, | Intel Paragon XP/S-MP 150 | XP/S-MP 150, | Intel Paragon XP/S-MP 41 | XP/S-MP 41, | Intel Paragon XP/S 140 | XP/S140, | Intel Paragon XP/S 25 | XP/S25, | Intel Paragon XP/S 30 | XP/S30, | Intel Paragon XP/S 35 | XP/S35, | Paragon | Intel Touchstone Sigma (auto)
 - Numerical Wind Tunnel | Fujitsu Numerical Wind Tunnel | NWT | 数値風洞 (auto)
 - MasPar MP-1 | MP-1 | MasPar (auto)
 - Hitachi SR2201 | SR2201 (auto)
@@ -118,6 +121,13 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - IBM Naval Ordnance Research Calculator | NORC | IBM NORC (auto)
 - ILLIAC II | ILLIAC 2 (auto)
 - IBM 7950 Harvest | Harvest (auto)
+- Hyglac (auto)
+- IBM GF11 (auto)
+- IBM RP3 | Research Parallel Processor Prototype (auto)
+- M-10 (auto)
+- M-13 (auto)
+- MIT Alewife (auto)
+- Stanford DASH | Directory Architecture for Shared Memory (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP
@@ -126,5 +136,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 ## Inbox
 - Origin 2000 (suggested: leak)
 - SGI Origin 2000 (suggested: leak)
-- CDC Cyber (suggested: race)
 - STARAN (suggested: race)
+- CDC 6400 (suggested: race)
+- Fujitsu VPP5000 (suggested: race)
+- NEC SX-5 (suggested: race)

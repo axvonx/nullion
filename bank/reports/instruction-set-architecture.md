@@ -111,3 +111,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/instruction-set-architecture.md: 19.
 - Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:34 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Eclipse, Elbrus, Fairchild F8, IBM 801, Multiflow TRACE, SC/MP, STM8, Y86.
+- Folded into an existing answer as an alias (1): Nios -> Nios II.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 2.
+- Left for you in the Inbox: 9 (9 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

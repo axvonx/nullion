@@ -121,14 +121,6 @@
    "when": "2026-12-07"
   }
  ],
- "ActionScript 3.0": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
-   "text": "ActionScript 3.0",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Adobe Graphics Assembly Language": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -899,6 +891,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Gradle": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Gradle Groovy DSL": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Grammatical Framework": [
   {
    "source": "https://en.wikipedia.org/wiki/Grammatical_Framework_%28programming_language%29",
@@ -936,6 +944,20 @@
    "text": "Gri graphical language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "HiveQL": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "IDEF1X": [
@@ -1015,6 +1037,22 @@
    "under": "vim/vim/runtime/syntax (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Justfile": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "KCL": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Keysight VEE": [
@@ -1345,6 +1383,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Nickel": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "OPS5": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -1540,14 +1586,6 @@
    "text": "dbr :Programmable_Macro_Language",
    "via": "authority-finds.py (domain-specific-language.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Progress 4GL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
-   "text": "Progress 4GL",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Pure Data": [
@@ -1981,6 +2019,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Textile": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "TidalCycles": [
   {
    "source": "https://en.wikipedia.org/wiki/TidalCycles",
@@ -2074,6 +2120,14 @@
    "text": "UnrealScript",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VDM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "VDML": [
@@ -2296,6 +2350,14 @@
    "text": "dbr :Psake",
    "via": "authority-finds.py (domain-specific-language.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "qmake": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "vvvv": [

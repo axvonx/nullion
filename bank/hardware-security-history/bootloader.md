@@ -18,10 +18,11 @@ id: bootloader · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - iPXE | gPXE | iPXE boot (auto)
-- pxeboot (auto)
+- pxeboot | Preboot eXecution Environment | PXE (auto)
 - Limine | Limine Bootloader (auto)
 - Acronis OS Selector (auto)
 - Grub2Win (auto)
+- FreeBSD loader (auto)
 
 ## Race condition
 - ZFSBootMenu | ZBM (auto)
@@ -31,6 +32,8 @@ id: bootloader · domain: hardware-security-history · status: approved
 - OpeniBoot (auto)
 - System Commander (auto)
 - wolfBoot (auto)
+- MLO (auto)
+- zipl (auto)
 
 ## Heisenbug
 - rEFInd (auto)
@@ -64,7 +67,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - PXELINUX (auto)
 - SILO | SPARC Improved Boot Loader (auto)
 - aboot (auto)
-- MILO (auto)
+- MILO | Mini Loader (auto)
 - RedBoot | Red Hat Embedded Debug and Bootstrap firmware (auto)
 - boot2 (auto)
 - boot.efi (auto)
@@ -74,12 +77,18 @@ id: bootloader · domain: hardware-security-history · status: approved
 - U-Boot SPL | Secondary Program Loader | SPL (auto)
 - MCUboot (auto)
 - Petitboot (auto)
-- Clover (auto)
+- Clover | Clover EFI (auto)
 - Smart Boot Manager (auto)
 - OpenCore (auto)
 - PALO | PA-RISC Linux Boot Loader (auto)
 - shim (auto)
 - Little Kernel (auto)
+- AT91Bootstrap (auto)
+- GAG (auto)
+- boot-132 (auto)
+- kexecboot (auto)
+- winresume.exe (auto)
+- zfsboot (auto)
 
 ## Bit Flip
 - iBoot

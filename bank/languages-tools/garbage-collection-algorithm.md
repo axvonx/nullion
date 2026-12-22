@@ -11,7 +11,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 
 ## Null pointer exception
 - G1 | G1GC | Garbage-First | Garbage-First GC (auto)
-- mark-sweep | Mark-and-sweep (auto)
+- mark-sweep | Mark-and-sweep | McCarthy's mark-sweep (auto)
 - mark-compact | mark and compact | mark-sweep-compact (auto)
 - generational garbage collection | generational GC | generational (auto)
 - copying garbage collection | stop-and-copy | semispace GC | semi-space | copying collector | copying collection | copying GC | semispace collector (auto)
@@ -25,11 +25,13 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
   note: Java's sub-millisecond colored-pointer collector — everyone's modern GC flex.
 - Mark-compact algorithm (auto)
 - Automatic Reference Counting | ARC (auto)
+- CPython reference counting with cycle collector | CPython refcount with cycle collector (auto)
 
 ## Memory leak
 - Boehm GC | Boehm-Demers-Weiser | Boehm | Boehm collector | libgc (auto)
 - Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector | CMS collector (auto)
 - Tracing garbage collection | Tracing GC (auto)
+- Go's concurrent tri-color collector (auto)
 
 ## Race condition
 - Shenandoah | Shenandoah GC (auto)
@@ -38,12 +40,24 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - One-bit reference counting (auto)
 - Boehm–Demers–Weiser garbage collector | Boehm garbage collector (auto)
 - Garbage-First (G1) collector | Garbage-first collector | G1 collector (auto)
+- Balanced GC (auto)
+- Dijkstra on-the-fly collector (auto)
+- Fenichel-Yochelson (auto)
+- Gencon (auto)
+- ParNew (auto)
+- Biased reference counting (auto)
+- generational reference counting (auto)
+- Lazy sweeping (auto)
+- mark-copy (auto)
+- Mostly parallel collection (auto)
+- Older-first (auto)
+- Sticky mark bits (auto)
 
 ## Heisenbug
 - Immix | mark-region | Immix GC | mark-region GC (auto)
 - Baker's algorithm | Baker's treadmill | incremental copying | Treadmill garbage collection | Treadmill collection (auto)
 - Lisp2 algorithm (auto)
-- Compressor (auto)
+- Compressor | Kermany-Petrank compressor (auto)
 - Morris algorithm (auto)
 - Sapphire (auto)
 - Deutsch-Schorr-Waite algorithm | Schorr-Waite (auto)
@@ -54,7 +68,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - snapshot-at-the-beginning | SATB (auto)
 - Brooks forwarding pointer | Brooks pointer (auto)
 - mostly parallel GC (auto)
-- RC Immix (auto)
+- RC Immix | reference counting Immix (auto)
 - Ulterior reference counting | URC (auto)
 - trial deletion | cycle collection (auto)
 - Oilpan | Blink Oilpan (auto)
@@ -69,7 +83,21 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Appel-Ellis-Li real-time concurrent collection | Appel-Ellis-Li collector (auto)
 - Bartlett's mostly-copying collection | Bartlett's conservative-compacting collection | mostly-copying GC (auto)
 - Goldberg's tagless garbage collection | Goldberg's tagless collection (auto)
+- Collins's reference counting (auto)
+- Doligez-Leroy-Gonthier (auto)
+- Jonkers compaction (auto)
+- Recycler (auto)
+- Steele's collector (auto)
+- Sticky Immix (auto)
+- coalesced reference counting (auto)
+- lazy mark-scan cycle collection (auto)
+- Mostly-copying collection (auto)
+- Two-finger compaction (auto)
 
 ## Bit Flip
 - train algorithm | Mature Object Space
   note: Hudson and Moss's mature-object-space collector that evacuates cyclic garbage car by car.
+
+## Inbox
+- .NET garbage collector (suggested: npe)
+- Generation scavenging (suggested: race)

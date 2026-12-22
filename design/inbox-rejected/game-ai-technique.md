@@ -104,3 +104,41 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Possibility Maps for Opportunistic AI and Believable Worlds (suggested: heisenbug) — Full chapter title, not a typeable technique name.
 - Stochastic Grammars (suggested: race) — General formal-grammar method, not a game-AI technique.
 - Artificial stupidity (suggested: leak) — Design concept of deliberate errors, not a technique.
+
+## 2026-12-22
+
+- Bayesian game (suggested: race) — Class of games in game theory, not an agent technique
+- Behavior Bricks (suggested: race) — Unity asset product for behaviour trees; tool, not technique name
+- Dyna-Q (suggested: leak) — General RL algorithm, not named as a game-AI technique
+- Façade drama manager (suggested: race) — A specific game's AI system
+- Godot NavigationServer (suggested: race) — Engine API server class, a product feature not technique name
+- Havok AI (suggested: race) — Middleware product name, not a technique
+- L-system (suggested: npe) — Procedural generation grammar, not agent decision technique
+- NVIDIA ACE (suggested: race) — NVIDIA product suite for digital humans, not a technique
+- OpenAI Five (suggested: race) — A specific AI system for Dota 2, not a technique
+- Stackelberg equilibrium (suggested: race) — Equilibrium concept, not an agent technique
+- Unity Behavior (suggested: leak) — Unity product package name, not a technique
+- Voronoi diagram pathing (suggested: race) — Descriptive phrase, not a technique's name
+- abstraction in poker AI (suggested: race) — Descriptive phrase, not a named technique
+- bidirectional search (suggested: leak) — General search algorithm, not named by the game-AI literature
+- correlated equilibrium (suggested: race) — Equilibrium concept, not an agent technique
+- Crowd simulation (suggested: npe) — Broad field, not a single technique
+- Curriculum learning (suggested: leak) — General ML method, not named as a game-AI technique
+- Decision-theoretic planning (suggested: race) — Broad family/field, not a single named technique
+- emotional AI model (suggested: npe) — Vague phrase, not a named technique.
+- Experience replay (suggested: leak) — General RL technique, not named as a game-AI technique
+- Experience-driven procedural content generation (suggested: heisenbug) — Content generation framework, not agent decision-making
+- fog of war inference (suggested: race) — Descriptive phrase, not a named technique.
+- Game tree search (suggested: npe) — Family term covering minimax and alpha-beta, not one technique.
+- Grid-based pathfinding (suggested: npe) — Generic pathfinding, out of scope.
+- Hindsight experience replay (suggested: heisenbug) — General RL method that game-AI sources do not name as theirs.
+- minimax regret (suggested: race) — General decision-theory criterion, not game-AI technique.
+- Multi-agent reinforcement learning (suggested: leak) — General ML field, out under the general-methods rule.
+- Population-based training (suggested: race) — General ML training method, not named as a game-AI technique.
+- propagation of alertness (suggested: race) — A description, not a named technique.
+- Scripted AI (suggested: off-by-one) — Generic term, not a named technique.
+- stimulus-response model (suggested: race) — General psychology model, not a game-AI technique.
+- Storylet system (suggested: leak) — Narrative content structure, not control of agent behaviour.
+- Tit for tat (suggested: leak) — A game-theory strategy, not a game AI technique.
+- Wave function collapse (suggested: leak) — Procedural content generation, not agent decision-making.
+- Working memory (suggested: race) — Working memory is a cognitive-science concept, not a named game AI technique.

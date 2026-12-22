@@ -117,6 +117,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Sega Genesis": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Sega Nomad": [
   {
    "source": "https://en.wikipedia.org/wiki/Fifth_generation_of_video_game_consoles",

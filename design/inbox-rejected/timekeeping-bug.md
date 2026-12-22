@@ -52,3 +52,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Lotus 1-2-3 (suggested: race) — Spreadsheet product; its 1900 leap-year bug needs a bug name.
 - leap years (suggested: npe) — Generic concept of leap years, not a named bug.
 - Year 2007 problem (suggested: race) — Concerns 2007 daylight-saving rule changes, which are out of scope.
+
+## 2026-12-22
+
+- lost timer ticks (suggested: race) — Generic phenomenon, not a named date/time bug; often hardware or virtualization related.

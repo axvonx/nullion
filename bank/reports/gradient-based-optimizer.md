@@ -154,3 +154,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/gradient-based-optimizer.md: 2.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:30 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): AMSBound, AdamP, EKFAC, Full-matrix Adagrad, GGT, LARC, Nero, Padam, SAG, SAGA, SVRG.
+- Folded into an existing answer as an alias (1): Optimistic Adam v2 -> Adam.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/gradient-based-optimizer.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -22,3 +22,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - AMULET (suggested: heisenbug) — Series name for AMULET1/2/3 cores; family names without model number are out
+
+## 2026-12-22
+
+- X-Gene 2 (suggested: heisenbug) — AppliedMicro SoC generation; its core is Shadowcat, not X-Gene 2
+- X-Gene 3 | X-Gene 3 [ 76 ] (suggested: heisenbug) — AppliedMicro/Ampere SoC generation; its core is Skylark

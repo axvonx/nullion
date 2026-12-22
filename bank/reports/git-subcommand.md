@@ -226,3 +226,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/git-subcommand.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-22 05:29 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 0/1; flagged (stayed in the Inbox): gitk (gitk is a Tcl/Tk repository browser listed in git(1) as an ancillary interface, not a git subcommand in `git help -a`'s porcelain/plumbing lists. It is a separate program, not run as `git gitk`. The source line is only a file name in Documentation. Tier is also off: it is not an npe-level answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/git-subcommand.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

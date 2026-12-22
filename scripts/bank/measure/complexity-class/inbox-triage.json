@@ -6,6 +6,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "ACC0 is a standard circuit class."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "ACC0 is a standard circuit class in Complexity Zoo and Wikipedia."
   }
  ],
  "AC^0/poly": [
@@ -15,6 +22,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Nonuniform AC0 with polynomial advice; standard variant."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "AC0 with polynomial advice; nonuniform class in the literature."
   }
  ],
  "APP": [
@@ -39,6 +53,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Standard approximation complexity class; Wikipedia category Complexity classes."
+  },
+  {
+   "first_why": "Optimization approximation class, not clearly decision problems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Standard approximation complexity class; Wikipedia category Complexity classes."
   }
  ],
  "BH_2": [
@@ -62,12 +86,28 @@
    "why": "Complexity Zoo class BP.PP, the BP operator applied to PP."
   }
  ],
+ "BQP^A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "BQP relativized to oracle A; relativized classes are in scope."
+  }
+ ],
  "CL (Catalytic Logspace)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:26 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:15 UTC",
    "why": ""
   }
  ],
@@ -80,6 +120,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Complexity Zoo class; bank already accepts counting classes such as #P."
+  },
+  {
+   "first_why": "Counting-style class; not confirmed as a decision class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class; bank already accepts counting classes such as #P."
   }
  ],
@@ -94,6 +144,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:26 UTC",
    "why": "Zoo lists D#P as another name for GapP."
+  },
+  {
+   "first_why": "Counting-related Zoo class; scope excludes counting classes.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GapP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Zoo lists D#P as another name for GapP."
   }
  ],
  "DiffAC⁰": [
@@ -105,6 +166,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Complexity Zoo class: difference of #AC0 functions."
+  },
+  {
+   "first_why": "Zoo-style class but likely a function class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class: difference of #AC0 functions."
   }
  ],
@@ -130,6 +201,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Zoo class of problems reducible to graph isomorphism."
+  },
+  {
+   "first_why": "Graph isomorphism class versus the problem; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Zoo class of problems reducible to graph isomorphism."
   }
  ],
  "GI-complete": [
@@ -141,6 +222,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Named class of problems complete for GI, like NP-complete; listed among complexity classes."
+  },
+  {
+   "first_why": "Set of problems complete for GI; not clearly a class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Named class of problems complete for GI, like NP-complete; listed among complexity classes."
   }
  ],
@@ -154,6 +245,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Complexity Zoo class GapAC0."
+  },
+  {
+   "first_why": "Gap function class; may be out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Complexity Zoo class GapAC0."
   }
  ],
  "IOP": [
@@ -166,6 +267,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:26 UTC",
    "why": "Interactive oracle proofs: unsure it is used as a class name."
+  },
+  {
+   "first_why": "Interactive oracle proofs is a proof system, not clearly a class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Interactive oracle proofs: unsure it is used as a class name."
   }
  ],
  "L/poly": [
@@ -175,6 +286,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Nonuniform logspace with polynomial advice; real class."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Nonuniform logspace with polynomial advice; Wikipedia article exists."
   }
  ],
  "LogLog": [
@@ -186,6 +304,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Cannot confirm a class named LogLog."
+  },
+  {
+   "first_why": "Unclear what class this names.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Cannot confirm a class named LogLog."
   }
  ],
@@ -211,6 +339,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Complexity Zoo class: majority of AC0."
+  },
+  {
+   "first_why": "Unverified; unclear Zoo class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Complexity Zoo class: majority of AC0."
   }
  ],
  "MaxNP": [
@@ -235,6 +373,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Complexity Zoo class MaxSNP."
+  },
+  {
+   "first_why": "Optimization class, not decision problems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Complexity Zoo class MaxSNP."
   }
  ],
  "MaxSNP_0": [
@@ -246,6 +394,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Complexity Zoo class MaxSNP0, the generating class of MaxSNP."
+  },
+  {
+   "first_why": "Optimization class variant; not decision problems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class MaxSNP0, the generating class of MaxSNP."
   }
  ],
@@ -259,6 +417,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Complexity Zoo modular counting class ModP."
+  },
+  {
+   "first_why": "Modular counting class; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Complexity Zoo modular counting class ModP."
   }
  ],
  "NP-equivalent": [
@@ -270,6 +438,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Wikipedia complexity class; function classes are in per the 2026-12-09 ruling."
+  },
+  {
+   "first_why": "Concerns function problems; scope ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Wikipedia complexity class; function classes are in per the 2026-12-09 ruling."
   }
  ],
@@ -289,6 +467,22 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "NP with one bit of advice; real advice class."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.)",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "NP with one bit of advice; Complexity Zoo lists NP/1."
+  }
+ ],
+ "NP^A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "NP relativized to oracle A; in scope as relativized class."
   }
  ],
  "P-LOCAL": [
@@ -300,6 +494,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Complexity Zoo distributed class P-LOCAL."
+  },
+  {
+   "first_why": "Local-search-style class; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo distributed class P-LOCAL."
   }
  ],
@@ -313,6 +517,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Complexity Zoo randomized distributed class P-RLOCAL."
+  },
+  {
+   "first_why": "Local-search-style class; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Complexity Zoo randomized distributed class P-RLOCAL."
   }
  ],
  "PAC^0": [
@@ -324,6 +538,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Complexity Zoo class: probabilistic AC0."
+  },
+  {
+   "first_why": "Possible probabilistic AC0 class; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class: probabilistic AC0."
   }
  ],
@@ -337,6 +561,34 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:26 UTC",
    "why": "Ambiguous acronym; cannot confirm as a class."
+  },
+  {
+   "first_why": "Ambiguous acronym.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Ambiguous acronym; cannot confirm as a class."
+  }
+ ],
+ "PSPACE^PSPACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Listed explicitly in scope sub-kinds as oracle-relative class."
+  }
+ ],
+ "P^A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "P^A named explicitly in scope as relativized class."
   }
  ],
  "QL": [
@@ -348,6 +600,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Possibly quantum logspace; cannot confirm this name."
+  },
+  {
+   "first_why": "Possibly quantum logspace; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:15 UTC",
    "why": "Possibly quantum logspace; cannot confirm this name."
   }
  ],
@@ -385,6 +647,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:26 UTC",
    "why": "Cannot confirm a complexity class named XL."
+  },
+  {
+   "first_why": "Ambiguous; unclear class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:15 UTC",
+   "why": "Cannot confirm a complexity class named XL."
   }
  ],
  "coCSL": [
@@ -405,6 +677,16 @@
    "run": "precision check 5/10, second sample 2/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): MaxSNP (MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.); APX (APX is a class of optimization problems (approximable), not decision problems; the scope excludes non-decision classes, though it is on the Wikipedia category.); NP/1 (No evidence; NP/1 (one bit of advice) is not a standard named class I can confirm in the Zoo, so unsure it exists as such.); MAC^0 (No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.); PAC^0 (No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.); CL#P (Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.); NP-equivalent (Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.); GapAC0 (GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.); GI (GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.); ModP (ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.); MaxSNP_0 (MaxSNP0 is an optimization/approximation class, not a decision-problem class.); P-RLOCAL (A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.); AC^0/poly (No evidence; nonuniform AC0 is already AC0/poly-ish and the name is unattested. Unsure it exists as a named class.); DiffAC⁰ (No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.); GI-complete (GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.); P-LOCAL (PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:26 UTC",
+   "why": "May be a garbled Delta_2P; cannot confirm."
+  },
+  {
+   "first_why": "Garbled form of Delta_2P perhaps.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:15 UTC",
    "why": "May be a garbled Delta_2P; cannot confirm."
   }
  ]

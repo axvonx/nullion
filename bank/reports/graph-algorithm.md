@@ -109,3 +109,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/graph-algorithm.md: 52.
 - Left for you in the Inbox: 15 (9 unsure, 0 proposed aliases, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:30 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Prüfer coding, Boyer-Myrvold planarity test, Eades-Lin-Smyth algorithm, Lengauer-Tarjan dominator algorithm, Micali-Vazirani algorithm, Successive shortest path algorithm.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/graph-algorithm.md: 2.
+- Left for you in the Inbox: 13 (7 unsure, 0 proposed aliases, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

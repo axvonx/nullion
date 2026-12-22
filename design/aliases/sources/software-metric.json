@@ -599,12 +599,26 @@
    "redirect": false,
    "to": "CFP"
   },
+  "CFR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CFR"
+  },
   "COSMIC function points": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "CWV": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CWV"
   },
   "Channel efficiency": {
    "disambiguation": false,
@@ -626,6 +640,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Cognitive complexity"
+  },
+  "Constructive Cost Model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Coverage testing": {
    "disambiguation": false,
@@ -649,6 +670,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Cyclomatic complexity"
+  },
+  "DDP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DDP"
   },
   "Data-flow coverage": {
    "disambiguation": false,
@@ -741,6 +769,13 @@
    "redirect": true,
    "to": "Network throughput"
   },
+  "LLOC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Line of code": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -794,6 +829,13 @@
    "redirect": true,
    "to": "Cyclomatic complexity"
   },
+  "Metrics for Object-Oriented Design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Mission capable rate": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -837,6 +879,22 @@
    "rcats": [],
    "redirect": false,
    "to": "RPS"
+  },
+  "SLI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SLI"
+  },
+  "Software Quality Assessment based on Lifecycle Expectations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "SQALE"
   },
   "Source line of code": {
    "disambiguation": false,
@@ -940,6 +998,27 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "golden signals": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "kSLOC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "man-month": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-hour"
   },
   "mean time to resolution": {
    "disambiguation": false,

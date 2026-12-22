@@ -349,3 +349,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/home-computer-1980s.md: 2.
 - Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:31 UTC (Sonnet; its 4 unsure to Opus, which answered 3; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Amstrad CPC 6128, Amstrad CPC 664, Atari 260ST, Franklin Ace 1000, Mikrosha, Oric Telestrat.
+- Folded into an existing answer as an alias (2): Atari 800XE -> Atari 800, NEC PC-8801mkII -> NEC PC-8801.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/home-computer-1980s.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

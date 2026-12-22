@@ -1,12 +1,4 @@
 {
- "#inqlude": [
-  {
-   "source": "https://github.com/damon-kwok/awesome-package-manager",
-   "text": "#inqlude",
-   "via": "authority-finds.py (package-manager.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "APT-RPM": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
@@ -51,6 +43,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AppMan": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Automatix": [
   {
    "source": "https://en.wikipedia.org/wiki/Automatix_%28software%29",
@@ -83,6 +83,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Buckaroo": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Bun": [
   {
    "source": "https://github.com/damon-kwok/awesome-package-manager",
@@ -99,6 +107,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CPPAN": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Cask": [
   {
    "source": "https://github.com/damon-kwok/awesome-package-manager",
@@ -113,6 +129,14 @@
    "text": "chromebrew",
    "via": "authority-finds.py (package-manager.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Conary": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Corral": [
@@ -139,12 +163,28 @@
    "when": "2026-12-06"
   }
  ],
+ "EasyBuild": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "EasyInstall": [
   {
    "source": "https://github.com/nilsding/awesome-package-management",
    "text": "EasyInstall",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Enstaller": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Enthought Canopy": [
@@ -185,6 +225,14 @@
    "text": "F-Droid",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Go modules": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Haxelib": [
@@ -388,6 +436,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Paludis": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Pamac": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
@@ -474,6 +530,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Rudix": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SMP/E": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
@@ -533,6 +597,14 @@
    "text": "Tazpkg",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tigerbrew": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Trizen": [
@@ -619,6 +691,14 @@
    "text": "ZYpp",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zero Install": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "apk": [
@@ -714,6 +794,14 @@
    "when": "2026-12-07"
   }
  ],
+ "dports": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "dselect": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
@@ -770,12 +858,28 @@
    "when": "2026-12-07"
   }
  ],
+ "mamba": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "netpkg": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
    "text": "netpkg",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "opkg": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "pacm": [
@@ -786,12 +890,52 @@
    "when": "2026-12-06"
   }
  ],
+ "pixi": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "pkgcore": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "portmaster": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "portupgrade": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "progsbase": [
   {
    "source": "https://github.com/damon-kwok/awesome-package-manager",
    "text": "progsbase",
    "via": "authority-finds.py (package-manager.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "prt-get": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "psc-package": [
@@ -826,6 +970,14 @@
    "when": "2026-12-06"
   }
  ],
+ "sbopkg": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "slapt-get": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
@@ -848,6 +1000,14 @@
    "text": "swaret",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "tdnf": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "tlmgr": [

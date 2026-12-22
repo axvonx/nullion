@@ -104,3 +104,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Vera Rubin (suggested: npe) — Vera Rubin is a person; the architecture is Rubin
 - Intel i752 | i752 (suggested: heisenbug) — Single Intel graphics chip or product, not an architecture
 - AMD Horus (suggested: heisenbug) — Opteron HyperTransport interconnect chip, not a GPU
+
+## 2026-12-22
+
+- Intel i740 | i740 (suggested: race) — Single chip/product (Intel740, codename Auburn), not a named architecture family.
+- GeForce 256 (suggested: leak) — Product/chip (NV10); its architecture is named Celsius.

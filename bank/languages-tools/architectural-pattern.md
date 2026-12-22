@@ -55,6 +55,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Circuit Breaker (auto)
 - Bulkhead (auto)
 - Sharding (auto)
+- Component-based architecture (auto)
 
 ## Memory leak
 - passive view | Passive View pattern (auto)
@@ -78,10 +79,13 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Static Content Hosting (auto)
 - Transactional outbox (auto)
 - Ambassador (auto)
-- Asynchronous Request-Reply (auto)
+- Asynchronous Request-Reply | Async request-reply (auto)
 - Cache-Aside (auto)
 - Choreography (auto)
 - JAMstack (auto)
+- Hub-and-spoke architecture | Hub and spoke (auto)
+- Reactive architecture (auto)
+- Repository architecture (auto)
 
 ## Race condition
 - model-view-intent | MVI (auto)
@@ -119,12 +123,15 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Transactional inbox and outbox | Inbox and outbox pattern (auto)
 - Polyglot persistence (auto)
 - Sidecar proxy (auto)
+- Medallion architecture (auto)
+- Mediator topology (auto)
+- Shared-everything architecture (auto)
 
 ## Heisenbug
 - space-based architecture | Space-based (auto)
 - LCHH architecture | Loader–Content–Handler–Handler | LCHH (auto)
 - presentation-abstraction-control | PAC (auto)
-- reflection architecture (auto)
+- reflection architecture | Reflective architecture (auto)
 - batch sequential | Batch sequential architecture (auto)
 - forwarder-receiver (auto)
 - implicit invocation (auto)
@@ -137,7 +144,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - kappa architecture (auto)
 - document-view architecture (auto)
 - vertical slice architecture (auto)
-- event-carried state transfer (auto)
+- event-carried state transfer | ECST (auto)
 - half-sync/half-async | HSHA (auto)
 - proactor | Proactor design pattern (auto)
 - Erlang process model (auto)
@@ -153,7 +160,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Subsumption architecture (auto)
 - System prevalence (auto)
 - Web-oriented architecture | WOA (auto)
-- XRX (auto)
+- XRX | XForms REST XML (auto)
 - Data lakehouse | lakehouse (auto)
 - Command-side replica (auto)
 - Distributed Data Management Architecture | DDM (auto)
@@ -167,7 +174,13 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Node graph architecture (auto)
 - Resource-oriented computing (auto)
 - Service normalization pattern (auto)
+- Client-queue-client (auto)
+- Zeta architecture (auto)
 
 ## Bit Flip
 - tuple space
   note: Tuple spaces were introduced in David Gelernter's Linda coordination language at Yale, and Gelernter was badly injured by a Unabomber mail bomb in 1993.
+
+## Inbox
+- Dataflow architecture (suggested: npe)
+- MapReduce (suggested: npe)

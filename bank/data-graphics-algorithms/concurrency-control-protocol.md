@@ -25,6 +25,11 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 
 ## Race condition
 - Index locking | Index lock (auto)
+- Altruistic locking (auto)
+- HyPer MVCC (auto)
+- No-wait (auto)
+- Precision locking (auto)
+- Serialization graph testing | SGT (auto)
 
 ## Heisenbug
 - TicToc (auto)
@@ -34,7 +39,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - mostly-optimistic concurrency control | MOCC (auto)
 - Bayer-Schkolnick B-tree locking (auto)
 - optimistic lock coupling | OLC (auto)
-- Silberschatz-Kedem tree locking (auto)
+- Silberschatz-Kedem tree locking | Tree protocol (auto)
 - write snapshot isolation | WSI (auto)
 - two-version two-phase locking | 2V2PL | two-version 2PL (auto)
 - Cicada (auto)
@@ -43,8 +48,8 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - QueCC (auto)
 - Sundial (auto)
 - Serial Safety Net | SSN (auto)
-- parallel snapshot isolation (auto)
-- ARIES/KVL (auto)
+- parallel snapshot isolation | PSI (auto)
+- ARIES/KVL | KVL (auto)
 - transactional boosting (auto)
 - RingSTM (auto)
 - McRT-STM (auto)
@@ -73,7 +78,15 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - Thomas write rule | TWR (auto)
 - Kung–Robinson optimistic concurrency control | Kung-Robinson OCC (auto)
 - commitment ordering | Commit ordering (auto)
+- Cautious waiting (auto)
+- LSA (auto)
+- MaaT (auto)
+- Orthogonal key-value locking | OKVL (auto)
+- Wait-depth limited (auto)
 
 ## Bit Flip
 - Lehman-Yao B-link protocol
   note: Lehman and Yao's 1981 B-link tree adds right-link pointers so that searches take no locks at all, and PostgreSQL's B-tree indexes (nbtree) implement it to this day.
+
+## Inbox
+- ARIES/IM (suggested: race)

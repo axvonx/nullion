@@ -6,6 +6,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Google's conversational AI Mode in Search is a chat assistant"
+  },
+  {
+   "first_why": "Google Search conversational feature; product-name status uncertain, not clearly a named assistant",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Google's named conversational AI chat mode in Search, multi-turn dialogue product"
   }
  ],
  "Alexaphone": [
@@ -39,6 +49,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Named Anthropic agent product you converse with in natural language"
+  },
+  {
+   "first_why": "Coding agent used via chat in terminal; borderline product of Claude",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Named Anthropic agent product you converse with in natural language"
   }
  ],
  "Cluely": [
@@ -51,6 +71,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Cluely is a named real-time AI assistant product"
+  },
+  {
+   "first_why": "Company name; its product is an AI assistant, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Cluely is a named real-time AI assistant product"
   }
  ],
  "Devin AI": [
@@ -62,6 +92,15 @@
    "why": "Devin is a named AI software engineer agent you converse with"
   }
  ],
+ "Elbot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Elbot is a real chatbot, Loebner Prize 2008 winner"
+  }
+ ],
  "ElliQ": [
   {
    "outcome": "accepted",
@@ -69,6 +108,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "ElliQ is a voice companion robot assistant"
+  }
+ ],
+ "Eno": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Eno is Capital One's real text-based virtual assistant"
+  }
+ ],
+ "Erica": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Erica is Bank of America's real virtual financial assistant"
   }
  ],
  "Fred": [
@@ -103,6 +160,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:38 UTC",
    "why": "Model version name; counts only as alias of its product"
+  },
+  {
+   "of": "Z.ai",
+   "outcome": "left: alias of 'Z.ai', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "GLM is a model name; product is Z.ai chat, and Z.ai may not be in the category"
   }
  ],
  "Humane AI Pin": [
@@ -126,6 +191,16 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
+   "why": "Listed in German Wikipedia's list of chatbots; Internxt's AI chat assistant"
+  },
+  {
+   "first_why": "Obscure; unclear if a conversational assistant",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
    "why": "Listed in German Wikipedia's list of chatbots; Internxt's AI chat assistant"
   }
  ],
@@ -189,6 +264,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:38 UTC",
    "why": "Variant in Meta's Muse family; listed among chatbots"
+  },
+  {
+   "first_why": "Unclear; possibly a Meta model name, not verified",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Muse",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Variant in Meta's Muse family; listed among chatbots"
   }
  ],
  "Musio": [
@@ -201,6 +287,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Musio is a social robot built for spoken conversation"
+  }
+ ],
+ "Nomi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Nomi is a real AI companion chatbot app"
   }
  ],
  "OpenAI Codex": [
@@ -224,6 +319,16 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
+   "why": "Clinicians ask OpenEvidence questions conversationally; it is an LLM assistant"
+  },
+  {
+   "first_why": "Medical AI Q&A platform; chat-like but borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
    "why": "Clinicians ask OpenEvidence questions conversationally; it is an LLM assistant"
   }
  ],
@@ -257,6 +362,36 @@
    "why": "Rhasspy is a voice toolkit/framework, out of scope"
   }
  ],
+ "Rinna": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Rinna is Microsoft Japan's real chatbot"
+  }
+ ],
+ "Rose": [
+  {
+   "first_why": "Rose is a Loebner-winning chatbot by Bruce Wilcox, but name is ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Bruce Wilcox's chatbot Rose, Loebner Prize winner 2014 and 2015"
+  }
+ ],
+ "Ruuh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Ruuh is Microsoft India's real chatbot"
+  }
+ ],
  "SEPIA": [
   {
    "outcome": "accepted",
@@ -276,6 +411,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Talkie is also MiniMax's AI companion chat app"
+  },
+  {
+   "first_why": "Language model name; chat product Talkie also exists, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Talkie is also MiniMax's AI companion chat app"
   }
  ],
  "The Digital Village": [
@@ -287,6 +432,15 @@
    "why": "Website/community, not a chatbot"
   }
  ],
+ "Wysa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Wysa is a real AI mental health chatbot"
+  }
+ ],
  "Xiaoi": [
   {
    "outcome": "left: the precision guard flagged it (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.)",
@@ -294,6 +448,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Xiao-i is a Chinese chatbot/assistant brand"
+  },
+  {
+   "first_why": "Xiao-i is a company; its assistant is Xiaoi Robot, unclear which name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): AI Mode (Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Xiao-i Robot, well-known Chinese chatbot on MSN/QQ, commonly called Xiaoi"
   }
  ]
 }

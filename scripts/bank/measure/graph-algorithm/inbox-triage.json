@@ -42,6 +42,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:30 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:30 UTC",
+   "why": ""
   }
  ],
  "Auction algorithm": [
@@ -77,6 +84,15 @@
    "why": "Flow concept or subroutine of Dinic's, not standalone"
   }
  ],
+ "Boyer-Myrvold planarity test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Real planarity testing algorithm by Boyer and Myrvold; graph input."
+  }
+ ],
  "Bridge-finding": [
   {
    "of": "Hopcroft-Tarjan articulation points and bridges",
@@ -85,6 +101,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:30 UTC",
    "why": "Bridge-finding is the Hopcroft-Tarjan bridges algorithm."
+  },
+  {
+   "first_why": "Bridge-finding is a task; named version is Hopcroft-Tarjan/Tarjan's bridge algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Task description and graph concept, not a named algorithm."
   }
  ],
  "Burt's constraint": [
@@ -184,6 +210,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:30 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:30 UTC",
+   "why": ""
   }
  ],
  "Current-flow betweenness centrality": [
@@ -255,6 +288,15 @@
    "why": "Problem with several algorithms, not one named algorithm."
   }
  ],
+ "Eades-Lin-Smyth algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Eades-Lin-Smyth is a real feedback arc set heuristic on graphs."
+  }
+ ],
  "Euler tour": [
   {
    "first_why": "Euler tour technique is a tree-traversal method; Euler tour is also a path concept.",
@@ -298,6 +340,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:30 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:30 UTC",
+   "why": ""
   }
  ],
  "Graph isomorphism (is_isomorphic)": [
@@ -307,6 +356,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:30 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:30 UTC",
+   "why": ""
   }
  ],
  "Hamiltonian path in tournaments (NetworkX hamiltonian_path)": [
@@ -315,6 +371,13 @@
    "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:30 UTC",
    "why": ""
   }
  ],
@@ -354,6 +417,16 @@
    "why": "Family of algorithms, not one named algorithm"
   }
  ],
+ "Johnson's algorithm for elementary circuits": [
+  {
+   "of": "Johnson's algorithm for elementary circuits",
+   "outcome": "left: alias of \"Johnson's algorithm for elementary circuits\", which is no tiered answer",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Exact scope-listed answer, spelled identically."
+  }
+ ],
  "Kleene's algorithm": [
   {
    "outcome": "accepted",
@@ -385,6 +458,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Named community detection algorithm on graphs (Raghavan et al.)."
+  }
+ ],
+ "Lengauer-Tarjan dominator algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Lengauer-Tarjan computes dominators in flow graphs; real, well known."
   }
  ],
  "Lowest common ancestor": [
@@ -433,6 +515,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:30 UTC",
    "why": "Unknown DADS entry; cannot confirm what it is"
+  },
+  {
+   "first_why": "Marlena is a DADS entry for a graph/string algorithm; unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Unknown DADS entry; cannot confirm what it is"
   }
  ],
  "Matula–Beck smallest-last coloring": [
@@ -444,6 +536,16 @@
    "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
+   "why": "Named smallest-last ordering algorithm for colouring and degeneracy."
+  },
+  {
+   "first_why": "Smallest-last ordering greedy colouring (Matula-Beck); colouring is a model, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
    "why": "Named smallest-last ordering algorithm for colouring and degeneracy."
   }
  ],
@@ -469,6 +571,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:30 UTC",
    "why": "Graph problem or object; algorithms like Luby's are separate"
+  }
+ ],
+ "Micali-Vazirani algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Micali-Vazirani is a real maximum matching algorithm for general graphs."
   }
  ],
  "Minimum bottleneck spanning tree": [
@@ -514,6 +625,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Nearest neighbour heuristic for TSP on graphs; listed in Wikipedia Graph algorithms category."
+  },
+  {
+   "first_why": "Nearest neighbour heuristic for TSP; graph input but TSP heuristic, scope excludes TSP problem itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Named TSP heuristic; graph input, outputs a tour; heuristics are algorithms."
   }
  ],
  "NumberOfSpanningTrees": [
@@ -560,6 +681,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:30 UTC",
    "why": "Prüfer coding is the same encoding as the Prüfer sequence."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Prüfer coding is a named algorithm converting labeled trees to sequences; tree input."
   }
  ],
  "Prüfer sequence": [
@@ -622,6 +750,15 @@
    "why": "Graph object or function, produced by Dijkstra"
   }
  ],
+ "Successive shortest path algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Successive shortest path is a standard named min-cost flow algorithm."
+  }
+ ],
  "Transitive closure": [
   {
    "outcome": "left: the precision guard flagged it (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.)",
@@ -629,6 +766,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Transitive closure of a graph is a standard graph algorithm problem (Warshall's algorithm)."
+  },
+  {
+   "first_why": "Transitive closure is a problem/property; named algorithms are Warshall's; no named algorithm itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Graph property/problem; the algorithm is Warshall's, not this name."
   }
  ],
  "Triad census": [
@@ -713,6 +860,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Named heuristic finding Hamiltonian knight's tour paths on knight graph."
+  },
+  {
+   "first_why": "Heuristic for knight's tour, a Hamiltonian path on the knight graph; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Named heuristic finding Hamiltonian knight's tour paths on knight graph."
   }
  ],
  "Weisfeiler-Lehman subgraph hashes": [
@@ -726,6 +883,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:30 UTC",
    "why": "Hashing application of the Weisfeiler-Leman colour refinement algorithm."
+  },
+  {
+   "first_why": "A Weisfeiler-Lehman hashing function; graph hashing is borderline versus a graph property.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Weisfeiler-Leman algorithm",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Hashing application of the Weisfeiler-Leman colour refinement algorithm."
   }
  ],
  "find_threshold_graph (NetworkX)": [
@@ -734,6 +902,13 @@
    "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:30 UTC",
    "why": ""
   }
  ],
@@ -831,6 +1006,17 @@
    "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
    "verdict": "alias",
    "when": "2026-12-18 01:30 UTC",
+   "why": "Priority-queue Kahn variant giving the lexicographically smallest order."
+  },
+  {
+   "first_why": "A variant of topological sort, but this is a function name rather than a standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "topological sort (Kahn's algorithm)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Nearest neighbour algorithm (Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:30 UTC",
    "why": "Priority-queue Kahn variant giving the lexicographically smallest order."
   }
  ],

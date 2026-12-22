@@ -85,3 +85,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - R215F (suggested: heisenbug) — R215F is a disk drive, not a computer
 - SZ12 (suggested: heisenbug) — SZ12 is a serial line board, not a computer
 - SZ16 (suggested: heisenbug) — SZ16 is a serial line board, not a computer
+
+## 2026-12-22
+
+- AlphaServer ES40 6/833 (suggested: heisenbug) — ES40 is a Compaq-era 1999 machine; this is also just a configuration
+- AlphaServer ES47 (suggested: heisenbug) — HP-era AlphaServer released after DEC was absorbed
+- AlphaServer ES80 (suggested: heisenbug) — HP-era AlphaServer released after DEC was absorbed
+- AlphaServer GS1280 (suggested: leak) — HP-era AlphaServer released after DEC was absorbed
+- AlphaStation XP1000 (suggested: race) — Compaq-era 1999 workstation released after the DEC acquisition
+- VAXstation 100 (suggested: race) — Graphics terminal, not a computer; scope excludes terminals
+
+## 2026-12-22
+
+- AlphaPC 164 (suggested: race) — Digital Semiconductor ATX motherboard for OEMs, not a complete DEC computer model.

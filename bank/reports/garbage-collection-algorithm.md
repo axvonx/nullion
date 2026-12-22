@@ -108,3 +108,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/garbage-collection-algorithm.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:28 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 9/10; flagged (stayed in the Inbox): .NET garbage collector (A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds.))
+
+- Accepted into their suggested tiers as (auto), no source names them (24): Balanced GC, CPython reference counting with cycle collector, Collins's reference counting, Dijkstra on-the-fly collector, Doligez-Leroy-Gonthier, Fenichel-Yochelson, Gencon, Go's concurrent tri-color collector, Jonkers compaction, ParNew, Recycler, Steele's collector, Sticky Immix, Biased reference counting, coalesced reference counting, generational reference counting, lazy mark-scan cycle collection, Lazy sweeping, mark-copy, Mostly parallel collection, Mostly-copying collection, Older-first, Sticky mark bits, Two-finger compaction.
+- Folded into an existing answer as an alias (1): McCarthy's mark-sweep -> mark-sweep.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/garbage-collection-algorithm.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

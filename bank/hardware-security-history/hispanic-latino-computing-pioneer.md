@@ -17,6 +17,16 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Juan Meza | Juan C. Meza (auto)
 - Richard A. Tapia | Richard Tapia (auto)
 - Teófilo F. Gonzalez | Teofilo Gonzalez (auto)
+- Arturo Rosenblueth (auto)
+- Fernando Flores (auto)
+- Gaston Gonnet (auto)
+- Guillermo Sapiro (auto)
+- Jorge Nocedal (auto)
+- Juan Garay (auto)
+- Marcelo Weinberger (auto)
+- Pablo Moscato (auto)
+- Sebastián Uchitel (auto)
+- Tomás Lozano-Pérez (auto)
 
 ## Heisenbug
 - Manuel Blum | Blum (auto)
@@ -55,11 +65,16 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Héctor Geffner (auto)
 - Jaime Carbonell (auto)
 - Federico Mena Quintero (auto)
-- Juan Linietsky (auto)
+- Juan Linietsky | reduz (auto)
 - Fernando Pérez (auto)
 - M. Angélica Salazar Aguilar | Angelica Salazar Aguilar (auto)
 - Alejandro López-Ortiz (auto)
 - Carlos Guestrin | Guestrin (auto)
+- Alfredo Viola (auto)
+- Cecilia Berdichevsky (auto)
+- Claudio Gutiérrez (auto)
+- Patricio Poblete (auto)
+- Rebeca Guber (auto)
 
 ## Bit Flip
 - Manuel Sadosky
@@ -70,3 +85,5 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Ernesto Gonzalez (suggested: race)
 - Georgina García Riedel (suggested: heisenbug)
 - Jo-Ann Feigofsky Burdian (suggested: heisenbug)
+- Gerardo Pardo-Castellote (suggested: heisenbug)
+- José M. Hernández (suggested: heisenbug)

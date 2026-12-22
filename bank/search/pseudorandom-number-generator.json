@@ -20,6 +20,10 @@
  "Knuth ran": "Donald Knuth ran pseudorandom number generator",
  "xorshiftr+": "xorshiftr plus pseudorandom number generator",
  "Alternating step generator": "alternating step generator pseudorandom number generator",
+ "ANSI X9.31": "ANSI X9.31 pseudorandom number generator",
+ "LFSR113": "LFSR113 combined Tausworthe random number generator",
+ "Mother of All": "Marsaglia Mother of All random number generator",
+ "PCG64 DXSM": "PCG64 DXSM pseudorandom number generator",
  "Tausworthe generator": "Tausworthe generator pseudorandom number",
  "combined multiple recursive generator": "combined multiple recursive generator L'Ecuyer random number",
  "RANLUX": "RANLUX random number generator Luscher",
@@ -105,5 +109,7 @@
  "Vector inversion generator": "vector inversion generator pseudorandom number generator",
  "Maximally periodic reciprocals": "maximally periodic reciprocals pseudorandom number generator",
  "uni32": "uni32 random number generator",
+ "MRG31k3p": "MRG31k3p L Ecuyer multiple recursive random number generator",
+ "MTGP": "MTGP Mersenne Twister for Graphic Processors",
  "R250": "R250 lagged Fibonacci random number generator"
 }

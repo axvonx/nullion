@@ -197,6 +197,13 @@
    "redirect": false,
    "to": "ERC"
   },
+  "IBM z/Architecture memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Immediate consistency": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -236,6 +243,13 @@
    "redirect": true,
    "to": "Linearizability"
   },
+  "Midway entry consistency": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Power ISA": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -258,6 +272,20 @@
    "to": null
   },
   "RC11 memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RISC-V TSO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SPARC Total Store Order": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -300,6 +328,20 @@
    "to": null
   },
   "pre-JSR-133 Java memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "release consistent processor consistent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "release consistent sequentially consistent": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

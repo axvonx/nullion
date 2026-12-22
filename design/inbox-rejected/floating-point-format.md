@@ -35,3 +35,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - IEEE 854-1987 (suggested: race) — IEEE 854 is a radix-independent standard document, not a named format; out of scope.
+
+## 2026-12-22
+
+- DPD encoding (suggested: heisenbug) — DPD is a decimal digit encoding for IEEE decimal significands, not a format itself.
+- decNumber (suggested: heisenbug) — decNumber is a C library implementing decimal arithmetic, not a format.

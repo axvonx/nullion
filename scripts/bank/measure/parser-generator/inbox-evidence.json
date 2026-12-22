@@ -15,6 +15,22 @@
    "when": "2026-12-07"
   }
  ],
+ "ASF+SDF": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Accent": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Arpeggio": [
   {
    "source": "https://github.com/xnuinside/big-parsers-generators-comparison",
@@ -31,12 +47,20 @@
    "when": "2026-12-07"
   }
  ],
- "Boost.Spirit 2": [
+ "Bisonc++": [
   {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
-   "text": "Spirit2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Brooker-Morris Compiler Compiler": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "BtYacc": [
@@ -83,6 +107,14 @@
    "text": "ctpg",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CWIC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Camlp4": [
@@ -165,6 +197,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Instaparse": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "IronMeta": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
@@ -187,6 +227,14 @@
    "text": "JS/CC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Jacc": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "KDevelop-PG-Qt": [
@@ -245,6 +293,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Langium": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Lapg": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
@@ -275,6 +331,22 @@
    "text": "ML-Yacc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MSTA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Marpa": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ModelCC": [
@@ -335,6 +407,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ohm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "PEGTL": [
   {
    "source": "https://bford.info/packrat",
@@ -349,6 +429,14 @@
    "text": "http://www.dabeaz.com/ply/",
    "via": "authority-finds.py (parser-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "PQCC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PackCC": [
@@ -392,6 +480,14 @@
    "text": "Parser Grammar Engine",
    "via": "authority-finds.py (parser-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Parse::RecDescent": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Parser Objects": [
@@ -497,6 +593,20 @@
    "under": "Wikipedia Category:Parser generators (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+   "text": "Spirit2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Spoofax": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Sweet Parser": [

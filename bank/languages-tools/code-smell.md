@@ -52,6 +52,7 @@ id: code-smell · domain: languages-tools · status: approved
 - cargo cult programming | cargo cult | cargo cult code | Cargo cult software engineering (auto)
 - Magic Strings (auto)
 - Premature Optimization | premature optimisation (auto)
+- N+1 Query Problem | N plus one query problem (auto)
 
 ## Memory leak
 - analysis paralysis | Paralysis by Analysis | Paralysis of analysis (auto)
@@ -59,6 +60,8 @@ id: code-smell · domain: languages-tools · status: approved
 - Object Cesspool (auto)
 - Clever Code (auto)
 - Circular Dependency | cyclic dependency (auto)
+- Entity-Attribute-Value | EAV (auto)
+- Gold Plating (auto)
 
 ## Race condition
 - slow tests (auto)
@@ -66,6 +69,8 @@ id: code-smell · domain: languages-tools · status: approved
 - Coding by Exception (auto)
 - Programming by permutation (auto)
 - Reinventing the square wheel (auto)
+- Polymorphic Associations (auto)
+- Soft Code (auto)
 
 ## Heisenbug
 - alternative classes with different interfaces (auto)
@@ -136,7 +141,13 @@ id: code-smell · domain: languages-tools · status: approved
 - Ambiguous Viewpoint (auto)
 - Lazy Test (auto)
 - Indirect Testing (auto)
+- BaseBean (auto)
+- Keyless Entry (auto)
 
 ## Bit Flip
 - jaywalking
   note: In Bill Karwin's book SQL Antipatterns (2010), storing comma-separated lists in a column is called Jaywalking because it avoids the intersection, meaning the many-to-many intersection table.
+
+## Inbox
+- Resource Optimism (suggested: heisenbug)
+- Solution Sprawl (suggested: heisenbug)

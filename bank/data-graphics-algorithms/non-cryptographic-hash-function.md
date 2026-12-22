@@ -4,7 +4,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 
 ## Off-by-one
 - CRC32 | crc32c | crc | crc32_hw | Cyclic redundancy check | cyclical redundancy check | Cyclic redundancy code | Cyclical redundancy checking | CRC check (auto)
-- MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 | MurmurHash2_160 | PMurHash32 (auto)
+- MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 | MurmurHash2_160 | PMurHash32 | MurmurHash64A | MurmurHash64B (auto)
   note: Austin Appleby's fast hash — the first non-crypto name almost every engineer thinks of.
 
 ## Null pointer exception
@@ -12,7 +12,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - Rabin-Karp rolling hash | rolling hash | polynomial rolling hash | Rabin-Karp hash | Rolling hashing (auto)
 - xxHash | xxh3 | XXH64 | XXH32 | xxHash3 (auto)
 - FNV-1a | FNV | Fowler-Noll-Vo | Fowler–Noll–Vo hash function | FNV1a_YT | FNV-64 | Fowler-Noll-Vo hashing function | Fnv hash (auto)
-- djb2 | Bernstein hash | djb2 hash (auto)
+- djb2 | Bernstein hash | djb2 hash | DJBX33A (auto)
 - Adler-32 | Adler checksum (auto)
 - cksum | POSIX cksum (auto)
 - CRC-8 (auto)
@@ -26,6 +26,9 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - MurmurHash3_x86_32 | Murmur3A (auto)
 - MurmurHash3_x86_128 | Murmur3C (auto)
 - MurmurHash3_x64_128 | Murmur3F (auto)
+- BKDR hash (auto)
+- CRC-16-CCITT | CRC-CCITT | CCITT CRC (auto)
+- loselose (auto)
 
 ## Race condition
 - CityHash | City | CityCrc (auto)
@@ -39,6 +42,8 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - HighwayHash64 (auto)
 - multiply-shift (auto)
 - MurmurOAAT (auto)
+- CRC-64-ECMA (auto)
+- Fletcher-64 (auto)
 
 ## Heisenbug
 - a5hash (auto)

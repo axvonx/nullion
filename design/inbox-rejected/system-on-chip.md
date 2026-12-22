@@ -44,3 +44,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - iconX G310 (suggested: heisenbug) — Samsung earbuds product, a device rather than a chip
 - Alpha 21364 (suggested: heisenbug) — Alpha 21364 is a CPU with integrated memory controller; mainly a microprocessor
 - Azure Sphere (suggested: race) — Software and computing platform; the chip is the MT3620
+
+## 2026-12-22
+
+- Apple N1 (suggested: heisenbug) — Wireless connectivity chip with no CPU system, not an SoC.
+- Apple U1 (suggested: heisenbug) — Ultra-wideband radio chip, not a whole-computer SoC.
+- Apple U2 (suggested: heisenbug) — Ultra-wideband radio chip, not a whole-computer SoC.
+- Apple W2 (suggested: heisenbug) — Wireless connectivity chip, not an SoC with a CPU system.
+- Apple W3 (suggested: heisenbug) — Wireless connectivity chip, not an SoC with a CPU system.
+- Ascend 910D (suggested: heisenbug) — Only reported in testing; no public docs.
+- MediaTek MT7991 (suggested: heisenbug) — Wi-Fi radio companion chip paired with a host SoC
+- MediaTek MT7992 (suggested: heisenbug) — Wi-Fi 7 radio companion chip paired with a host SoC
+- MediaTek MT7995 (suggested: heisenbug) — Wi-Fi radio companion chip paired with a host SoC
+- MediaTek MT7996 (suggested: race) — Wi-Fi 7 radio companion chip for the MT7988 host

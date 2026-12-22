@@ -242,6 +242,13 @@
   }
  },
  "names": {
+  "APR pools": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Buddy allocation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -319,6 +326,13 @@
    "redirect": false,
    "to": null
   },
+  "Universal Memory Allocator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Windows Low Fragmentation Heap": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -327,6 +341,20 @@
    "to": null
   },
   "lock-free malloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "obmalloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "oneTBB scalable allocator": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

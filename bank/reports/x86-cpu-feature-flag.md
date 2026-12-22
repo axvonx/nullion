@@ -208,3 +208,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 2.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:09 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (48): PTI, PTS, amd_ssbd, amx_bf16, amx_int8, arat, arch_capabilities, avic, avx512_fp16, avx512_vbmi, avx512_vpopcntdq, avx512bw, avx512cd, avx512dq, avx512ifma, decodeassists, ept_ad, flexpriority, flush_l1d, fsgsbase, ibrs_enhanced, ibt, md_clear, mds_no, nonstop_tsc, ospke, pause_filter, PGE, RTM_ALWAYS_ABORT, SEV, SEV-ES, SEV-SNP, SPEC_CTRL, SSB_NO, taa_no, TPR_SHADOW, TSC_ADJUST, TSC_KNOWN_FREQ, TSX_FORCE_ABORT, TSXLDTRK, UMIP, VAES, VGIF, VIRT_SSBD, vmcb_clean, VNMI, VPCLMULQDQ, VPID.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

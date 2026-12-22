@@ -94,3 +94,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Velotype (suggested: heisenbug) — Chorded keyboard device; Wikipedia categorizes it under computer keyboard models.
 - Latam (suggested: leak) — XKB identifier, excluded; not a layout name as people use it.
+
+## 2026-12-22
+
+- Sholes and Glidden (suggested: leak) — Typewriter model, not a layout name; keyboard models are out of scope

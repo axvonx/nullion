@@ -11,6 +11,27 @@
    "why": "Cerbero's suite includes the Carbon interactive disassembler and a decompiler."
   }
  ],
+ "DREAM": [
+  {
+   "first_why": "DREAM decompiler exists (academic, 'No More Gotos'), but obscure; name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.)",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "DREAM: Yakdan et al.'s decompiler from 'No More Gotos' (NDSS 2015)."
+  }
+ ],
+ "Dare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Dare is a real Dalvik-to-Java bytecode retargeting/decompiler tool (Octeau et al.)."
+  }
+ ],
  "EDB (Evan's Debugger)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -18,6 +39,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:53 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:22 UTC",
+   "why": ""
+  }
+ ],
+ "JustDecompile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "JustDecompile is Telerik's real .NET decompiler."
   }
  ],
  "LDasm": [
@@ -27,6 +64,43 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "LDasm is a named length disassembler engine."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "LDasm is a real length disassembler engine/library."
+  }
+ ],
+ "Luyten": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Luyten is a Java decompiler GUI, but evidence is an astronomer; actually Luyten is real. Doubtful."
+  }
+ ],
+ "Medusa": [
+  {
+   "first_why": "Medusa is a real disassembler (wisk/medusa), but name collides with other tools.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Medusa (wisk/medusa): real open-source interactive multi-architecture disassembler."
+  }
+ ],
+ "Metasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Metasm is a real Ruby assembler/disassembler/decompiler framework."
   }
  ],
  "OllyDbg": [
@@ -48,6 +122,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "Online Disassembler (ODA) is a named web disassembler."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "Online Disassembler (ODA) is a real web disassembler; name is 'Online Disassembler'."
   }
  ],
  "PE Explorer": [
@@ -75,6 +156,22 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "UQBT includes a decompiler/binary translator; known name; accepted as UQBT."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "UQBT is a real retargetable binary translator with decompilation; Boomerang's predecessor. Named project."
+  }
+ ],
+ "W32Dasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "W32Dasm is a well-known Windows disassembler."
   }
  ],
  "angr": [
@@ -86,6 +183,16 @@
    "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
+   "why": "angr disassembles binaries and ships a named decompiler, also used in angr-management."
+  },
+  {
+   "first_why": "angr is a binary analysis framework; lifts to VEX IR, disassembly via Capstone; not clearly a disassembler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
    "why": "angr disassembles binaries and ships a named decompiler, also used in angr-management."
   }
  ],
@@ -99,6 +206,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "Extracts ML features from binaries via radare2; not itself a disassembler."
+  }
+ ],
+ "ded": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "ded is a real Android Dalvik-to-Java decompiler (Enck et al.)."
+  }
+ ],
+ "dedexer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "dedexer is a real Dalvik DEX disassembler."
+  }
+ ],
+ "dewolf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "dewolf is a real decompiler by Fraunhofer FKIE, a Binary Ninja plugin."
+  }
+ ],
+ "libopcodes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:22 UTC",
+   "why": "libopcodes is the binutils disassembly library, a named engine used by objdump."
   }
  ]
 }

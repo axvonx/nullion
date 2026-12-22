@@ -1,4 +1,22 @@
 {
+ "Aging-related bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Software aging bug is an established taxonomy term (Mandelbug subtype)."
+  }
+ ],
+ "Atomicity violation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Atomicity violation is a standard concurrency bug class in literature."
+  }
+ ],
  "Bufferbloat": [
   {
    "first_why": "Bufferbloat is a network latency phenomenon from buffering design; arguably a defect, not clearly a bug type.",
@@ -9,6 +27,45 @@
    "verdict": "reject",
    "when": "2026-12-18 02:06 UTC",
    "why": "Network latency phenomenon from buffer design; a lag symptom, not a defect kind"
+  }
+ ],
+ "Copy-paste bug": [
+  {
+   "first_why": "Common folk term but not a formal class; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named defect class; copy-paste errors studied in papers (e.g., CP-Miner)."
+  }
+ ],
+ "Dangling else": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Dangling else is a named grammar ambiguity causing a well-known defect class."
+  }
+ ],
+ "Double fetch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Double fetch is a recognized kernel vulnerability/TOCTOU-like bug class."
+  }
+ ],
+ "Fall-through bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Switch fall-through is a well-known named defect class."
   }
  ],
  "Freeze": [
@@ -35,6 +92,139 @@
    "why": "One specific historical display bug in one program; an instance, not a kind"
   }
  ],
+ "Integer truncation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Integer truncation is a recognized numeric defect class."
+  }
+ ],
+ "Invalid free": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Invalid free is a recognized memory error class (CWE-590/763)."
+  }
+ ],
+ "Lock convoy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Lock convoy is a named concurrency performance defect."
+  }
+ ],
+ "Lock order inversion": [
+  {
+   "of": "deadlock",
+   "outcome": "left: proposed as an alias of deadlock (a confirmed line: the owner applies)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Lock order inversion is a cause/variant of deadlock."
+  }
+ ],
+ "Lost update": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Lost update is a named concurrency/database anomaly defect."
+  }
+ ],
+ "Lost wakeup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Lost wakeup is a named concurrency defect."
+  }
+ ],
+ "Memory ordering bug": [
+  {
+   "first_why": "Descriptive phrase; borderline, may be a generic category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Recognized concurrency defect class from weak memory models and missing barriers."
+  }
+ ],
+ "Order violation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Order violation is a standard concurrency bug class alongside atomicity violation."
+  }
+ ],
+ "Reference counting bug": [
+  {
+   "first_why": "Descriptive phrase for a class of bugs; not clearly a formal name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Recognized defect class: refcount leaks/underflows, common in kernel bug literature."
+  }
+ ],
+ "Sign extension bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Sign extension bug is a recognized numeric defect class."
+  }
+ ],
+ "Signedness bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Signedness bug is a recognized numeric defect class."
+  }
+ ],
+ "Sleeping in atomic context": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named Linux kernel bug class (scheduling while atomic)."
+  }
+ ],
+ "Spurious wakeup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Spurious wakeup is a named concurrency defect/behavior."
+  }
+ ],
+ "Stack clash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Stack clash is a named memory-error class."
+  }
+ ],
  "Stack underflow": [
   {
    "outcome": "accepted",
@@ -44,6 +234,15 @@
    "why": "Stack underflow is a named, standard class of memory/stack error, akin to stack overflow."
   }
  ],
+ "Starvation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Starvation is a named concurrency failure."
+  }
+ ],
  "Uncontrolled format string": [
   {
    "outcome": "accepted",
@@ -51,6 +250,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Uncontrolled format string is a named class of programming defect, recognized in CWE-134."
+  }
+ ],
+ "Unreachable code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Unreachable code is a named code defect."
   }
  ],
  "Y10K problem": [
@@ -84,6 +292,31 @@
    "verdict": "accept",
    "when": "2026-12-22 03:40 UTC",
    "why": "Named leap-year defect class (2100 not a leap year), a date-calculation bug kind."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Named date-handling defect class (leap year rule failure in 2100), like Y2K."
+  }
+ ],
+ "use-after-return": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Use-after-return is a named memory error class."
+  }
+ ],
+ "use-after-scope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Copy-paste bug (Describes a cause of bugs, a generic description rather than an established named defect kind; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Use-after-scope is a named memory error class."
   }
  ]
 }

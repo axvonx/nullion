@@ -11,6 +11,15 @@
    "why": "AT&T computer-making company, disestablished 1989."
   }
  ],
+ "Alchemy Semiconductor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Alchemy Semiconductor, MIPS chip maker, acquired by AMD 2002, no longer exists."
+  }
+ ],
  "Ambra Personal Computers": [
   {
    "outcome": "accepted",
@@ -54,6 +63,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
    "why": "UK computer maker; cannot confirm whether it still trades"
+  },
+  {
+   "first_why": "Obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "UK computer maker; cannot confirm whether it still trades"
   }
  ],
  "Celio Technology Corporation": [
@@ -68,6 +87,15 @@
    "why": "Made REDFLY mobile companion hardware; company defunct"
   }
  ],
+ "Centaur Technology": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Centaur Technology, x86 CPU designer, listed in defunct hardware category; absorbed by Via/Intel."
+  }
+ ],
  "Chinon Industries": [
   {
    "first_why": "Camera maker; also made drives; unclear.",
@@ -77,6 +105,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Made floppy/CD-ROM drives and scanners; absorbed by Kodak 2004"
+  },
+  {
+   "first_why": "Camera maker; also made drives; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Made floppy/CD-ROM drives and scanners; absorbed by Kodak 2004"
   }
  ],
@@ -99,6 +137,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Defunct UK accelerator chip maker."
+  }
+ ],
+ "Coleco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Coleco made Colecovision consoles and Adam computer; bankrupt 1988."
   }
  ],
  "Columbia Data Products": [
@@ -186,6 +233,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "AR headset maker, collapsed 2019."
+  },
+  {
+   "first_why": "Daqri AR headset maker shut down 2019; assets sold; hardware scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Defunct AR headset hardware maker, shut down 2019; head-mounted displays are peripherals."
   }
  ],
  "Davidge Data Systems": [
@@ -197,6 +254,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Electronic trading firm; hardware role unclear"
+  },
+  {
+   "first_why": "Obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Electronic trading firm; hardware role unclear"
   }
  ],
@@ -210,6 +277,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "Punched-card subsidiary renamed IBM Deutschland; still exists"
+  }
+ ],
+ "Denelcor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Denelcor made HEP supercomputer; went defunct 1985."
   }
  ],
  "Edge Tech Corp": [
@@ -239,6 +315,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Soviet brand across many factories; company status unclear"
+  },
+  {
+   "first_why": "Elektronika is a Soviet/Russian brand and electronics firm; existence status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Soviet brand across many factories; company status unclear"
   }
  ],
@@ -285,6 +371,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
    "why": "UK Amiga hardware firm; whether it still trades is unclear from evidence."
+  },
+  {
+   "first_why": "Small UK Amiga hardware firm; current status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "UK Amiga hardware firm; whether it still trades is unclear from evidence."
   }
  ],
  "Facit": [
@@ -296,6 +392,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Made calculators, computers and printers; defunct Swedish firm"
+  },
+  {
+   "first_why": "Facit made calculators and computers, but is an industrial conglomerate; status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Made calculators, computers and printers; defunct Swedish firm"
   }
  ],
@@ -321,6 +427,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
    "why": "Defunct BAE unit; unclear whether it made computer hardware"
+  },
+  {
+   "first_why": "Fairchild Systems unclear what it made.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Defunct BAE unit; unclear whether it made computer hardware"
   }
  ],
  "Finisar": [
@@ -344,6 +460,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Lookup is First Class Peripherals; unclear this name refers to it."
+  },
+  {
+   "first_why": "Obscure; evidence points to a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Lookup is First Class Peripherals; unclear this name refers to it."
   }
  ],
@@ -377,6 +503,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Fujitsu subsidiary; whether it still operates is unclear"
+  },
+  {
+   "first_why": "Fujitsu Computer Products of America was a Fujitsu storage subsidiary; likely defunct, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Fujitsu subsidiary; whether it still operates is unclear"
   }
  ],
@@ -465,6 +601,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
    "why": "Unclear which Hyundai entity is meant or whether it exists."
+  },
+  {
+   "first_why": "Unclear entity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Unclear which Hyundai entity is meant or whether it exists."
   }
  ],
  "Information Control Systems": [
@@ -486,6 +632,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Chip maker absorbed by Renesas 2017"
+  },
+  {
+   "first_why": "Intersil made semiconductors; acquired by Renesas, and the brand is retired.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Chip maker absorbed by Renesas 2017"
   }
  ],
  "Lear Siegler": [
@@ -497,6 +653,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Made ADM terminals; conglomerate broken up"
+  },
+  {
+   "first_why": "Lear Siegler is a conglomerate that made ADM terminals; mostly not a computer company.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Made ADM terminals; conglomerate broken up"
   }
  ],
@@ -542,6 +708,15 @@
    "why": "Marchant made mechanical calculators, merged into SCM; in the defunct hardware category."
   }
  ],
+ "Micron Electronics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Micron Electronics PC maker, merged into Interland 2002; name gone."
+  }
+ ],
  "Monroe Systems for Business": [
   {
    "first_why": "Monroe made calculators; the company's status is unclear.",
@@ -552,6 +727,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "Still trades under its own name"
+  }
+ ],
+ "Morrow Designs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Morrow Designs, S-100 and CP/M computer maker, defunct."
   }
  ],
  "Nervana Systems": [
@@ -699,6 +883,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
    "why": "Dutch graphics card maker; unclear whether it still trades."
+  },
+  {
+   "first_why": "Point of View is a graphics card maker; it may still trade.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Dutch graphics card maker; unclear whether it still trades."
   }
  ],
  "PrimeSense": [
@@ -722,6 +916,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Absorbed by Turtle Beach; brand retired in 2024."
+  },
+  {
+   "first_why": "Absorbed by Turtle Beach; brand status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Absorbed by Turtle Beach; brand retired in 2024."
   }
  ],
@@ -747,6 +951,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
    "why": "Obscure French Thomson-related firm; status and nature unclear."
+  },
+  {
+   "first_why": "Obscure Thomson-related entity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Obscure French Thomson-related firm; status and nature unclear."
   }
  ],
  "SOHOware Incorporated": [
@@ -758,6 +972,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Networking products maker; defunct status and hardware role unclear."
+  },
+  {
+   "first_why": "SOHOware made network adapters, a networking firm; details unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Networking products maker; defunct status and hardware role unclear."
   }
  ],
@@ -771,6 +995,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
    "why": "XML appliance vendor, but Wikipedia classes it as a software company."
+  },
+  {
+   "first_why": "Sarvega made XML appliances, acquired by Intel; borderline hardware.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "XML appliance vendor, but Wikipedia classes it as a software company."
   }
  ],
  "Schneider Rundfunkwerke": [
@@ -782,6 +1016,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Sold Schneider CPC and PC computers; absorbed by TCL in 2002."
+  },
+  {
+   "first_why": "Schneider Rundfunkwerke made audio gear and Amstrad-style PCs; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Sold Schneider CPC and PC computers; absorbed by TCL in 2002."
   }
  ],
@@ -807,6 +1051,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "Taiwanese power supply maker, still trading."
+  }
+ ],
+ "SiByte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "SiByte MIPS chip designer, acquired by Broadcom 2000."
   }
  ],
  "Silicon Gaming": [
@@ -845,6 +1098,15 @@
    "why": "Built computer hardware under contract; absorbed by Flextronics in 2007."
   }
  ],
+ "Supercomputer Systems Inc.": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Supercomputer Systems Inc., Steve Chen's firm, closed 1993."
+  }
+ ],
  "Syntax-Brillian Corporation": [
   {
    "first_why": "Defunct LCD TV/display maker; computer hardware status doubtful",
@@ -866,6 +1128,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (30 more, 2 more flagged); flagged (stayed in the Inbox): Facit (Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.); Roccat (Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.); Lear Siegler (Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.); Intersil (Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.); Schneider Rundfunkwerke (Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.); Chinon Industries (Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.); Daqri (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:55 UTC",
+   "why": "Tablet maker; no evidence it has closed."
+  },
+  {
+   "first_why": "Status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Tablet maker; no evidence it has closed."
   }
  ],
@@ -935,6 +1207,15 @@
    "why": "Umax still trades under its own name."
   }
  ],
+ "VideoLogic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "VideoLogic graphics chip maker, renamed Imagination Technologies; original name gone."
+  }
+ ],
  "Videx": [
   {
    "first_why": "Videx made Apple II peripherals; unclear whether it still exists",
@@ -981,6 +1262,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "Visioneer scanners are still sold under the name."
+  }
+ ],
+ "Vobis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Vobis German PC maker, defunct after 1990s insolvency."
   }
  ],
  "ZUK Mobile": [

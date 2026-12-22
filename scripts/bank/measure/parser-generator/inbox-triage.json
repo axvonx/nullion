@@ -1,4 +1,31 @@
 {
+ "ASF+SDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "ASF+SDF Meta-Environment generates parsers from SDF grammars; real language workbench"
+  }
+ ],
+ "Accent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Accent is a real compiler-compiler by Friedrich Schröer, Yacc-like, handles ambiguous grammars"
+  }
+ ],
+ "Bisonc++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Bisonc++ is a real C++ parser generator derived from Bison"
+  }
+ ],
  "Boost.Spirit 2": [
   {
    "of": "Spirit",
@@ -7,6 +34,23 @@
    "verdict": "alias",
    "when": "2026-12-18 02:48 UTC",
    "why": "Boost.Spirit 2 is a version of Spirit; Spirit's grammar tools are in scope."
+  },
+  {
+   "of": "Boost.Spirit",
+   "outcome": "aliased to Spirit Parser Framework",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Spirit2 is a version of Boost.Spirit; scope lists Spirit's grammar tools as one answer"
+  }
+ ],
+ "Brooker-Morris Compiler Compiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Brooker-Morris Compiler Compiler is a real early 1960s compiler-compiler (Atlas)"
   }
  ],
  "CSLY": [
@@ -21,6 +65,15 @@
    "why": "C# lex/yacc; builds a parser from BNF rules given in attributes"
   }
  ],
+ "CWIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "CWIC is a real 1970s compiler-compiler by Val Schorre and others at SDC"
+  }
+ ],
  "Camlp4": [
   {
    "first_why": "Camlp4 is an OCaml preprocessor with extensible grammars; borderline as a parser generator.",
@@ -31,6 +84,34 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Extensible-grammar system that builds OCaml parsers from grammar rules"
+  },
+  {
+   "first_why": "Camlp4 is an OCaml preprocessor with extensible grammars; borderline as a parser generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Extensible-grammar system that builds OCaml parsers from grammar rules"
+  }
+ ],
+ "Instaparse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Instaparse is a real Clojure parser generator from EBNF/ABNF grammars"
+  }
+ ],
+ "Jacc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Jacc is a real Java LALR parser generator by Mark P. Jones, like yacc"
   }
  ],
  "LPeg": [
@@ -57,6 +138,42 @@
    "why": "PEG parser generator listed in Wikipedia's comparison of parser generators"
   }
  ],
+ "Langium": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Langium is a real language engineering framework generating parsers from grammars, built on Chevrotain"
+  }
+ ],
+ "MSTA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "MSTA is a real LALR(k)/LR(k) parser generator from the Dino project, Bison-compatible"
+  }
+ ],
+ "Marpa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Marpa is a real Earley-based parser generator, with a Perl and C implementation"
+  }
+ ],
+ "Ohm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Ohm is a real JavaScript PEG-based parsing toolkit generating parsers from grammars"
+  }
+ ],
  "Orlando Hill": [
   {
    "outcome": "rejected",
@@ -73,6 +190,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:46 UTC",
+   "why": ""
+  }
+ ],
+ "PQCC": [
+  {
+   "outcome": "left: the precision guard flagged it (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "PQCC, Production Quality Compiler-Compiler, is a real CMU project"
   }
  ],
  "Parboiled": [
@@ -82,6 +215,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Parboiled is a Java PEG parser generation library, in Wikipedia's Parser generators category."
+  }
+ ],
+ "Parse::RecDescent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Parse::RecDescent is a real Perl recursive-descent parser generator from grammar text"
   }
  ],
  "Parser Objects": [
@@ -144,6 +286,27 @@
    "why": "Compiles grammars into speech-recognition language models, not parsers"
   }
  ],
+ "Spoofax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "Spoofax is a real language workbench generating parsers via SDF3 and SGLR"
+  }
+ ],
+ "TXL": [
+  {
+   "first_why": "TXL is a real source-transformation language with grammar-driven parsing; borderline as parser generator",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "TXL is a source-transformation language that interprets grammars, not a parser generator"
+  }
+ ],
  "Tunnel Parsing": [
   {
    "first_why": "Tunnel Parsing is listed in the comparison, but it is more a technique than a named tool.",
@@ -188,6 +351,16 @@
    "verdict": "alias",
    "when": "2026-12-18 02:48 UTC",
    "why": "Entry is the PyPI URL for lrparsing; the name is the answer, though it is a library."
+  },
+  {
+   "first_why": "Line is a PyPI URL; lrparsing is a real Python LR(1) parser generator, name needs fixing",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PQCC (PQCC (Production Quality Compiler-Compiler) is a CMU research project for whole-compiler generation, not a parser generator specifically; borderline, and the Wikipedia article exists, but it is a compiler-construction project rather than a tool that produces a parser from a grammar.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:46 UTC",
+   "why": "lrparsing: real Python LR(1) parser generator; the PyPI URL names it"
   }
  ],
  "neogeny": [

@@ -115,3 +115,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/serialization-format.md: 202.
 - Left for you in the Inbox: 48 (7 unsure, 0 proposed aliases, 41 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:54 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Linkset (JSON), SensML (JSON), ASN.1 DER, BJSON, Colfer, MS-NRBF, NestedText, Transit, tnetstrings.
+- Folded into an existing answer as an alias (2): Avro Object Container File -> Avro, Protocol Buffers text format -> Protocol Buffers.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/serialization-format.md: 5.
+- Left for you in the Inbox: 49 (6 unsure, 0 proposed aliases, 43 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

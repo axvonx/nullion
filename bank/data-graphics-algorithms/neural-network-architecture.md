@@ -33,7 +33,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Siamese neural network | Siamese network | twin neural network (auto)
 - MobileNetV2 (auto)
 - WaveNet | Google WaveNet | DeepMind WaveNet (auto)
-- Bidirectional RNN (auto)
+- Bidirectional RNN | BRNN (auto)
 - Seq2seq | sequence-to-sequence (auto)
 - Diffusion model (auto)
 - YOLO | You Only Look Once (auto)
@@ -48,6 +48,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - State space model (auto)
 - StyleGAN (auto)
 - XLNet (auto)
+- T5 | Text-to-Text Transfer Transformer (auto)
 
 ## Race condition
 - efficiently updatable neural network | NNUE | ƎUИИ | Efficiently-Updating Neural Network | Efficiently updateable neural network (auto)
@@ -75,10 +76,14 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Neural field | implicit neural representation | neural implicit | coordinate-based neural network | INR (auto)
 - Neural operators (auto)
 - Word2Vec (auto)
+- Linformer (auto)
+- Performer (auto)
+- RetNet | Retentive Network (auto)
+- Sparse autoencoder (auto)
 
 ## Heisenbug
 - differentiable neural computer | DNC (auto)
-- highway network (auto)
+- highway network | HighwayNet (auto)
 - neural Turing machine | NTM (auto)
 - extreme learning machine | ELM (auto)
 - liquid state machine | LSM (auto)
@@ -89,8 +94,8 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Wasserstein GAN | WGAN | Wasserstein Generative Adversarial Network (auto)
 - neural gas (auto)
 - adaptive resonance theory | ART (auto)
-- Grossberg network (auto)
-- random neural network (auto)
+- Grossberg network | Cohen-Grossberg neural network (auto)
+- random neural network | Gelenbe network (auto)
 - interactive activation and competition networks | IAC | Interactive activation and competition (IAC) networks | Interactive activation model | Interactive Activation and Competition (auto)
 - ADALINE | Adaptive linear neuron | Adaptive Linear Element (auto)
 - Inception-ResNet-v2 (auto)
@@ -110,7 +115,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - capsule neural network | CapsNet | Capsule network | capsule net (auto)
 - cellular neural network | CeNN | Cellular Nonlinear Networks | cellular nonlinear network (auto)
 - RegNet (auto)
-- MaxViT (auto)
+- MaxViT | Multi-Axis Vision Transformer (auto)
 - MNASNet (auto)
 - NASNet (auto)
 - Xception (auto)
@@ -165,8 +170,9 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Spatial neural network | dbr :Spatial_neural_network (auto)
 - RAMnets (auto)
 - Unorganised machine | Unorganized machine (auto)
-- CoDi (auto)
+- CoDi | Composable Diffusion (auto)
 - Neural modeling fields (auto)
+- S5 | Simplified State Space Layers for Sequence Modeling (auto)
 
 ## Bit Flip
 - compositional pattern-producing network | CPPN
@@ -174,4 +180,3 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 
 ## Inbox
 - Neural radiance field (NeRF) | Neural radiance field (suggested: leak)
-- T5 (suggested: leak)

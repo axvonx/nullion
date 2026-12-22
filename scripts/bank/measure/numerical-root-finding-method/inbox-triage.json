@@ -9,6 +9,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Named fixed-point iteration scheme by Agarwal, O'Regan and Sahu."
+  },
+  {
+   "first_why": "Agarwal S-iteration is an operator fixed-point scheme; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Named fixed-point iteration scheme by Agarwal, O'Regan and Sahu."
   }
  ],
  "Brent's method (brenth)": [
@@ -18,6 +28,92 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:44 UTC",
+   "why": ""
+  }
+ ],
+ "Broyden's bad method": [
+  {
+   "outcome": "left: the precision guard flagged it (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.)",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Broyden's 'bad' method is a real named quasi-Newton update for systems."
+  }
+ ],
+ "Chun's method": [
+  {
+   "first_why": "Chun's methods exist as high-order Newton variants, but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Changbum Chun's published high-order Newton-type iterative methods, cited as Chun's method."
+  }
+ ],
+ "Cordero–Torregrosa method": [
+  {
+   "first_why": "Cordero–Torregrosa have several multipoint methods; plausibly real but unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Cordero–Torregrosa multipoint iterative methods are published and cited under this name."
+  }
+ ],
+ "Grant–Hitchins method": [
+  {
+   "first_why": "Grant–Hitchins is a known method for nonlinear equations, but uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Grant–Hitchins 1975 polynomial root-finding algorithm, used in NAG routines."
+  }
+ ],
+ "Homotopy continuation": [
+  {
+   "first_why": "Homotopy continuation finds polynomial system roots; a general technique, scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.)",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Named numerical method for finding roots of polynomial systems."
+  }
+ ],
+ "Hybrid Newton–bisection method": [
+  {
+   "of": "rtsafe",
+   "outcome": "aliased to rtsafe",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Newton with bisection fallback is rtsafe-type hybrid."
+  }
+ ],
+ "Hybrid secant–bisection method": [
+  {
+   "first_why": "Generic description of hybrid; Brent/Dekker are the named instances.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Generic description; Dekker and Brent are the named hybrids."
   }
  ],
  "Ishikawa iteration": [
@@ -29,6 +125,16 @@
    "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
+   "why": "Named two-step fixed-point iteration, also used for solving nonlinear equations."
+  },
+  {
+   "first_why": "Operator fixed-point iteration from approximation theory; scope fit unclear, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
    "why": "Named two-step fixed-point iteration, also used for solving nonlinear equations."
   }
  ],
@@ -43,6 +149,50 @@
    "verdict": "alias",
    "when": "2026-12-18 01:32 UTC",
    "why": "Krasnosel'skii–Mann averaging; Mann iteration with constant step one half."
+  },
+  {
+   "first_why": "Krasnosel'skii iteration is operator fixed-point averaging; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Mann iteration",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Krasnosel'skii–Mann averaging; Mann iteration with constant step one half."
+  }
+ ],
+ "Lin's method": [
+  {
+   "first_why": "Lin's method is real (Lin–Bairstow), but ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Lin's method finds quadratic factors of polynomials; precursor of Bairstow."
+  }
+ ],
+ "Madsen–Reid method": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Madsen–Reid is a least-squares/sparse optimisation method, not root finding."
+  }
+ ],
+ "Maheshwari's method": [
+  {
+   "first_why": "Maheshwari's method is a published fourth-order method, but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Maheshwari's published fourth-order iterative method for nonlinear equations."
   }
  ],
  "Mann iteration": [
@@ -55,6 +205,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Named fixed-point iteration scheme; fixed-point methods are an in-scope sub-kind."
+  },
+  {
+   "first_why": "Fixed-point scheme for operators; unclear whether it counts as root-finding under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Named fixed-point iteration scheme; fixed-point methods are an in-scope sub-kind."
+  }
+ ],
+ "Newton–Fourier method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Newton–Fourier method is a real named root-finding method with error bounds."
   }
  ],
  "Noor iteration": [
@@ -67,6 +236,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Named three-step fixed-point iteration scheme by Muhammad Aslam Noor."
+  },
+  {
+   "first_why": "Noor iteration is a fixed-point scheme; not clearly scalar root-finding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Named three-step fixed-point iteration scheme by Muhammad Aslam Noor."
+  }
+ ],
+ "Ostrowski–Dekker method": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "No such known method; likely conflation of Ostrowski and Dekker."
   }
  ],
  "Quasi-Newton methods": [
@@ -81,6 +269,18 @@
    "why": "Named class of root-finding methods for systems, e.g. Broyden's."
   }
  ],
+ "Schubert's method": [
+  {
+   "first_why": "Schubert's method is a known Broyden-type update, uncertain for root finding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.)",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Schubert's sparse quasi-Newton update for solving nonlinear systems."
+  }
+ ],
  "Segner's method": [
   {
    "first_why": "Listed as a person on Wikipedia; unclear that Segner's method is a named method.",
@@ -91,6 +291,51 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "Person's name; Segner is known for a rule-of-signs proof, not a method."
+  }
+ ],
+ "Steffensen's method for systems": [
+  {
+   "of": "Steffensen's method",
+   "outcome": "aliased to Steffensen's method",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Multidimensional extension of Steffensen's method, not separate."
+  }
+ ],
+ "Traub's method": [
+  {
+   "of": "Steffensen's method",
+   "outcome": "aliased to Steffensen's method",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Ambiguous; Traub's methods cover several families, unclear which."
+  }
+ ],
+ "Traub–Steffensen method": [
+  {
+   "first_why": "Traub–Steffensen is a real derivative-free variant, but may alias Steffensen.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Steffensen's method",
+   "outcome": "aliased to Steffensen's method",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Parameterised variant of Steffensen's method."
+  }
+ ],
+ "Vincent's theorem method": [
+  {
+   "first_why": "Vincent's theorem underlies real-root isolation methods (VCA), not a root iteration.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/9; flagged (stayed in the Inbox): Schubert's method (Schubert is known for the Schubert quasi-Newton update, and the name is not recognized as a distinct root-finding method. Unsure it exists, so reject.); Broyden's bad method (Broyden's 'bad' method is a variant of Broyden's method for systems, so it is an alias/variant of the Broyden's method entry, not a separate answer.); Homotopy continuation (A general technique for solving polynomial systems (numerical algebraic geometry), not a named scalar root-finding method as the scope defines it. The Wikipedia article is a namesake, not the method.); Lin's method (Lin's method is a real polynomial factor-finding method (Lin's method for quadratic factors, related to Bairstow), but the bare name is ambiguous and unverified. Unsure it is a distinct named entry, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:44 UTC",
+   "why": "Describes a theorem; real-root isolation, not a named root iteration."
   }
  ]
 }

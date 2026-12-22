@@ -46,3 +46,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - graph sparsification (suggested: heisenbug) — Names a problem or task, not a named quantum algorithm.
 - Principal ideal problem | principal ideal (suggested: race) — Number-theory problem solved by Hallgren's algorithm; not an algorithm name.
 - Counterfactual quantum computation (suggested: race) — An interaction-free computation phenomenon or protocol, not an algorithm.
+
+## 2026-12-22
+
+- Feynman's algorithm (suggested: race) — Classical path-sum simulation of quantum circuits, not a quantum algorithm
+- Quantum phase estimation for chemistry (suggested: heisenbug) — Application description of phase estimation, not a separate named algorithm

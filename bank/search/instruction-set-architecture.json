@@ -46,6 +46,8 @@
  "IBM Stretch": "IBM Stretch supercomputer",
  "7700 Family": "Mitsubishi 7700 Family microcontroller",
  "Intel 8008": "Intel 8008 microprocessor",
+ "IBM 801": "IBM 801 RISC processor architecture",
+ "Y86": "Y86 instruction set architecture CS:APP",
  "z/Architecture": "IBM z/Architecture instruction set",
  "SuperH": "Hitachi SuperH SH instruction set architecture",
  "Renesas RL78": "Renesas RL78 microcontroller instruction set",
@@ -107,6 +109,9 @@
  "CDC Cyber 70/170": "Control Data Cyber 70 170 series instruction set architecture",
  "Cell Broadband Engine Architecture": "Cell Broadband Engine Architecture processor instruction set",
  "Simplified Instructional Computer": "Simplified Instructional Computer SIC instruction set architecture",
+ "Eclipse": "Data General Eclipse minicomputer instruction set",
+ "Elbrus": "Elbrus processor architecture E2K",
+ "Fairchild F8": "Fairchild F8 microprocessor instruction set",
  "C-SKY": "C-SKY processor instruction set architecture",
  "TI C6000": "Texas Instruments TMS320C6000 DSP instruction set",
  "Fujitsu FR30": "Fujitsu FR30 microcontroller instruction set",
@@ -246,5 +251,8 @@
  "CEVA-X": "CEVA-X DSP instruction set architecture",
  "CEVA-XC": "CEVA-XC DSP instruction set architecture",
  "VISC architecture": "VISC Virtual Instruction Set Computer architecture",
+ "Multiflow TRACE": "Multiflow TRACE VLIW architecture",
+ "SC/MP": "SC/MP National Semiconductor microprocessor",
+ "STM8": "STM8 microcontroller instruction set architecture",
  "MMIX": "MMIX Knuth 64-bit RISC instruction set"
 }

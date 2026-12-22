@@ -29,3 +29,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Sola Access Information Language (suggested: heisenbug) — Financial trading protocol, not a programming language
 - Spacecraft command language (suggested: heisenbug) — Generic category of languages, not a single named language
 - Standard Interchange Language (suggested: heisenbug) — Standard Interchange Language is a data interchange format
+
+## 2026-12-22
+
+- ASSIST (suggested: heisenbug) — ASSIST is an IBM 370 assembler/interpreter program for students, not a language.

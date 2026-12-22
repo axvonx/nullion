@@ -1,0 +1,416 @@
+{
+ "BR_INST_RETIRED.ALL_BRANCHES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel PMU event in perf list"
+  }
+ ],
+ "BR_MISP_RETIRED.ALL_BRANCHES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel PMU event in perf list"
+  }
+ ],
+ "BR_MIS_PRED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "ARM PMU event br_mis_pred, named in ARM docs"
+  }
+ ],
+ "CPU_CLK_UNHALTED.REF_TSC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel PMU event in perf list"
+  }
+ ],
+ "CPU_CLK_UNHALTED.THREAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel PMU event in perf list"
+  }
+ ],
+ "INST_RETIRED.ANY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel PMU event in perf list"
+  }
+ ],
+ "L1-dcache-prefetches": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Generic cache event in perf_event_open(2)"
+  }
+ ],
+ "L1-dcache-stores": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Generic cache event in perf list"
+  }
+ ],
+ "L1D.REPLACEMENT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel PMU event in perf list"
+  }
+ ],
+ "L1I_CACHE_REFILL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "ARM PMU event l1i_cache_refill"
+  }
+ ],
+ "UOPS_ISSUED.ANY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel PMU event in perf list"
+  }
+ ],
+ "UOPS_RETIRED.RETIRE_SLOTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel PMU event in perf list"
+  }
+ ],
+ "block:block_rq_complete": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real block tracepoint"
+  }
+ ],
+ "branch-load-misses": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Generic cache event"
+  }
+ ],
+ "branch-loads": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Generic cache event"
+  }
+ ],
+ "cstate_core/c6-residency/": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real cstate_core PMU event"
+  }
+ ],
+ "cstate_pkg/c2-residency/": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real cstate_pkg PMU event"
+  }
+ ],
+ "ex_ret_brn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "AMD PMU event"
+  }
+ ],
+ "ex_ret_cops": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "AMD Zen PMU event"
+  }
+ ],
+ "iTLB-loads": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Generic cache event"
+  }
+ ],
+ "irq:softirq_entry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real irq tracepoint"
+  }
+ ],
+ "kmem:kfree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real kmem tracepoint"
+  }
+ ],
+ "kmem:mm_page_alloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real kmem tracepoint"
+  }
+ ],
+ "msr/aperf/": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real msr PMU event"
+  }
+ ],
+ "msr/mperf/": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real msr PMU event"
+  }
+ ],
+ "msr/smi/": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real msr PMU event"
+  }
+ ],
+ "msr/tsc/": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real msr PMU event"
+  }
+ ],
+ "net:netif_receive_skb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real net tracepoint"
+  }
+ ],
+ "node-stores": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Generic cache event"
+  }
+ ],
+ "power/energy-gpu/": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real RAPL power event"
+  }
+ ],
+ "power/energy-psys/": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real RAPL power event"
+  }
+ ],
+ "power:cpu_idle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real power tracepoint"
+  }
+ ],
+ "raw_syscalls:sys_enter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real raw_syscalls tracepoint"
+  }
+ ],
+ "sched:sched_process_exec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real sched tracepoint"
+  }
+ ],
+ "sched:sched_process_exit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real sched tracepoint"
+  }
+ ],
+ "sched:sched_process_fork": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real sched tracepoint"
+  }
+ ],
+ "signal:signal_generate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real signal tracepoint"
+  }
+ ],
+ "slots": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Intel topdown slots event in perf list"
+  }
+ ],
+ "sock:inet_sock_set_state": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real sock tracepoint"
+  }
+ ],
+ "task:task_newtask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real task tracepoint"
+  }
+ ],
+ "tcp:tcp_retransmit_skb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real tcp tracepoint, listed by perf list."
+  }
+ ],
+ "timer:timer_start": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real timer tracepoint, listed by perf list."
+  }
+ ],
+ "topdown-br-mispredict": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real Intel topdown level-2 event on Golden Cove and later."
+  }
+ ],
+ "topdown-fetch-lat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real Intel topdown level-2 event on Golden Cove and later."
+  }
+ ],
+ "topdown-heavy-ops": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real Intel topdown level-2 event on Golden Cove and later."
+  }
+ ],
+ "topdown-mem-bound": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real Intel topdown level-2 event on Golden Cove and later."
+  }
+ ]
+}

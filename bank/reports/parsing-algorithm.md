@@ -183,3 +183,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/parsing-algorithm.md: 4.
 - Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:46 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Aycock–Horspool algorithm, BRNGLR, Graham–Harrison–Ruzzo algorithm, Irons' algorithm, LALR(k), LC(k), LL-regular parsing, Lang's algorithm, Leo's algorithm, RNGLR, SLL(k), Sakai's algorithm, Samelson–Bauer algorithm, head-corner parsing, mixed strategy precedence parsing, probabilistic CYK, recursive ascent-descent parsing, weak precedence parsing.
+- Folded into an existing answer as an alias (2): DeRemer–Pennello algorithm -> LALR parser, left-recursive packrat -> packrat parser.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/parsing-algorithm.md: 1.
+- Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

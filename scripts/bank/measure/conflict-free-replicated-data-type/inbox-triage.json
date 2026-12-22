@@ -1,4 +1,50 @@
 {
+ "Add-Remove Partial Order": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "ARPO, named design in Shapiro et al.'s comprehensive CRDT study."
+  }
+ ],
+ "Add-only monotonic DAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Named add-only monotonic DAG specification in Shapiro et al.'s CRDT study."
+  }
+ ],
+ "Add-wins set": [
+  {
+   "of": "OR-Set",
+   "outcome": "aliased to OR-Set",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Add-wins semantics of the observed-remove set under another name."
+  }
+ ],
+ "C-Set": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Counting Set, a published set CRDT in Shapiro et al.'s study."
+  }
+ ],
+ "Causal length set": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Causal length set, published by Yu and Rostad (2020)."
+  }
+ ],
  "Continuous Sequence": [
   {
    "first_why": "No source; not a recognised CRDT name, possibly a description of Logoot-like designs.",
@@ -9,6 +55,43 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Named sequence spec in Shapiro et al.'s comprehensive CRDT study."
+  },
+  {
+   "first_why": "No source; not a recognised CRDT name, possibly a description of Logoot-like designs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Named sequence spec in Shapiro et al.'s comprehensive CRDT study."
+  }
+ ],
+ "Disable-wins flag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Disable-wins flag, a published flag CRDT (Baquero et al.)."
+  }
+ ],
+ "Enable-wins flag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Enable-wins flag, a published flag CRDT (Baquero et al.)."
+  }
+ ],
+ "OR-Map": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "OR-Map, named observed-remove map CRDT in the literature."
   }
  ],
  "Op-based counter": [
@@ -23,6 +106,27 @@
    "why": "Op-based counter is a named spec in Shapiro et al., distinct from PN-Counter."
   }
  ],
+ "Optimized OR-Set": [
+  {
+   "first_why": "Optimized OR-Set (Bieniusa et al.) may be a variant of OR-Set; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Bieniusa et al.'s published, distinctly named OR-Set design without tombstones; counts as its own type."
+  }
+ ],
+ "RGASplit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "RGASplit, a published sequence CRDT (Briot et al.)."
+  }
+ ],
  "Replayable Event Graph": [
   {
    "first_why": "Listed as an implementation, not clearly a distinct CRDT type.",
@@ -35,6 +139,15 @@
    "why": "Gentle and Kleppmann's event-graph sequence design (Eg-walker), listed on crdt.tech."
   }
  ],
+ "Replicated Fixed-Size Array": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Replicated Fixed-Size Array, named in Shapiro et al.'s CRDT study."
+  }
+ ],
  "Replicated Object Notation": [
   {
    "outcome": "rejected",
@@ -42,6 +155,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "RON is a data format and protocol, a product-like technique, not a CRDT type."
+  }
+ ],
+ "Resettable counter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Resettable counter, a published counter CRDT design."
+  }
+ ],
+ "Riak flag": [
+  {
+   "first_why": "Riak flag is a product data type; scope counts only Riak DT map.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "Riak's documented flag CRDT (enable/disable-wins), named like Riak DT map."
   }
  ],
  "Rich-CRDTs": [
@@ -54,6 +188,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Framework that adds invariants to CRDTs; a technique, not a type."
+  }
+ ],
+ "U-Set": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "U-Set (unique set), a published set CRDT."
+  }
+ ],
+ "WOOTH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "WOOTH, a published WOOT variant using hashing."
+  }
+ ],
+ "WOOTO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:17 UTC",
+   "why": "WOOTO, a published optimized WOOT variant."
   }
  ]
 }

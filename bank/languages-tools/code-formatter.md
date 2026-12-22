@@ -51,6 +51,8 @@ id: code-formatter · domain: languages-tools · status: approved
 - buf (auto)
 - isort (auto)
 - xmllint (auto)
+- BSD indent (auto)
+- Rome (auto)
 
 ## Race condition
 - pg_format | pgFormatter (auto)
@@ -99,6 +101,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - Mago (auto)
 - toml-sort (auto)
 - Pretty Diff (auto)
+- pgindent (auto)
 
 ## Heisenbug
 - cabal-fmt (auto)
@@ -194,7 +197,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - palantir-java-format (auto)
 - Scalariform (auto)
 - gnatpp | GNAT Pretty Printer (auto)
-- hackfmt (auto)
+- hackfmt | hh_format (auto)
 - JuliaFormatter (auto)
 - txtpbfmt (auto)
 - phpcbf | PHP Code Beautifier and Fixer (auto)
@@ -244,6 +247,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - usort (auto)
 - md-padding (auto)
 - shed (auto)
+- cb (auto)
 
 ## Bit Flip
 - fourmolu
@@ -252,4 +256,3 @@ id: code-formatter · domain: languages-tools · status: approved
 ## Inbox
 - rumdl (suggested: heisenbug)
 - XML Indent (suggested: heisenbug)
-- dcm:format (suggested: heisenbug)

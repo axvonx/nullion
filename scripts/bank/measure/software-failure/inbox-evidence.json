@@ -56,12 +56,44 @@
    "when": "2026-12-07"
   }
  ],
+ "AMD Barcelona TLB bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Airbus A400M Seville crash": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Bank of New York 1985 computer failure": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Boeing 737 MAX": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_failed_and_overbudget_custom_software_projects",
    "text": "Boeing 737 MAX",
    "via": "authority-finds.py (software-failure.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Boeing Starliner OFT": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "British Post Office scandal": [
@@ -152,6 +184,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Excel COVID-19 case loss": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Expeditionary Combat Support System": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_failed_and_overbudget_custom_software_projects",
@@ -160,12 +200,28 @@
    "when": "2026-12-07"
   }
  ],
+ "F-22 International Date Line": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "F-22 Raptors date line failure": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_bugs",
    "text": "F-22 Raptors",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Haswell TSX bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "HealthCare.gov": [
@@ -198,6 +254,14 @@
    "text": "INCIS",
    "via": "authority-finds.py (software-failure.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Intel Cougar Point SATA bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Knight Capital Group": [
@@ -288,12 +352,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Panama radiation therapy overdoses": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Patriot missile Dhahran failure": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_bugs",
    "text": "software error of a MIM-104 Patriot",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Phobos-Grunt": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Post Office Horizon scandal": [
@@ -328,12 +408,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Ryzen segfault bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Schiaparelli Mars lander": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_bugs",
    "text": "Schiaparelli Mars lander",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Skylake hyperthreading bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sleipner A platform collapse": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Sudden unintended acceleration": [
@@ -368,12 +472,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Titan IV Centaur failure": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Toyota unintended acceleration": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_bugs",
    "text": "Toyota's electronic throttle control system",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "USS Yorktown smart ship failure": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "USS Yorktown smart ship incident": [
@@ -400,12 +520,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Windows 95 49.7 day bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Windows Genuine Advantage": [
   {
    "source": "https://www.computerworld.com/article/1524595/epic-failures-11-infamous-software-bugs.html",
    "text": "Windows Genuine Advantage",
    "via": "authority-finds.py (software-failure.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Y2K22 Exchange bug": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Year 2038 problem": [

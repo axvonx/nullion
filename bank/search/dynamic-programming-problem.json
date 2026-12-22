@@ -28,6 +28,8 @@
  "longest bitonic subsequence": "longest bitonic subsequence algorithm",
  "maximum sum increasing subsequence": "maximum sum increasing subsequence algorithm",
  "longest palindromic substring": "longest palindromic substring algorithm",
+ "House robber problem": "House robber problem dynamic programming",
+ "Longest path problem in a DAG": "longest path in a directed acyclic graph dynamic programming",
  "integer partition": "integer partition problem",
  "Viterbi algorithm": "Viterbi algorithm hidden Markov model",
  "Multiple sequence alignment": "multiple sequence alignment bioinformatics",
@@ -42,6 +44,9 @@
  "Maximum Size Square Sub-matrix with All 1s": "maximum size square submatrix all 1s dynamic programming",
  "RNA secondary structure prediction": "RNA secondary structure prediction folding",
  "Binomial coefficient": "binomial coefficient combinatorics",
+ "Dreyfus–Wagner algorithm": "Dreyfus Wagner algorithm Steiner tree dynamic programming",
+ "Earley parser": "Earley parser algorithm context-free grammar",
+ "Inside–outside algorithm": "inside outside algorithm probabilistic context-free grammar",
  "optimal polygon triangulation": "optimal polygon triangulation dynamic programming",
  "optimal string alignment": "optimal string alignment distance",
  "linear partition problem": "linear partition problem",
@@ -75,5 +80,9 @@
  "Maximum Sum Rectangle in a 2D Matrix": "maximum sum rectangle 2D matrix dynamic programming",
  "Minimum Insertions to Form a Palindrome": "minimum insertions to form a palindrome dynamic programming",
  "Ruzzo–Tompa algorithm": "Ruzzo–Tompa algorithm maximal scoring subsequences",
+ "Hunt–Szymanski algorithm": "Hunt Szymanski algorithm longest common subsequence",
+ "Wagner–Whitin algorithm": "Wagner Whitin algorithm lot sizing dynamic programming",
+ "Waterman–Eggert algorithm": "Waterman Eggert algorithm suboptimal sequence alignment",
+ "Zuker algorithm": "Zuker algorithm RNA secondary structure folding",
  "Knuth–Plass line breaking algorithm": "Knuth-Plass line breaking algorithm TeX"
 }

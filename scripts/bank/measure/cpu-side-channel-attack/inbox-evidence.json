@@ -1,4 +1,20 @@
 {
+ "AnC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Bernstein's AES cache-timing attack": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Bounds Check Bypass Store (CVE-2018-3693)": [
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
@@ -7,12 +23,60 @@
    "when": "2026-12-07"
   }
  ],
+ "Branch Shadowing": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "BranchScope": [
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
    "text": "CVE-2018-9056",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cache Template Attacks": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "CacheBleed": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Collide+Probe": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Correlation power analysis": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "DRAMA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Dedup Est Machina": [
@@ -29,6 +93,30 @@
    "text": "CVE-2018-12126",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Half&Half": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Hot Pixels": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Jump Over ASLR": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Kocher timing attack": [
@@ -59,6 +147,14 @@
    "text": "CVE-2018-3665",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Load+Reload": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LoongLeak": [
@@ -92,6 +188,14 @@
    "when": "2026-12-07"
   }
  ],
+ "MemJam": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Native BHI": [
   {
    "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
@@ -100,12 +204,12 @@
    "when": "2026-12-07"
   }
  ],
- "Osvik-Shamir-Tromer attack": [
+ "Pathfinder": [
   {
-   "source": "https://arxiv.org/html/2505.04896v1",
-   "text": "Osvik et al",
-   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PortSmash": [
@@ -114,6 +218,14 @@
    "text": "CVE-2018-5407",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Prime+Scope": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "RIDL": [
@@ -130,6 +242,14 @@
    "text": "RSA-PAD",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Reload+Refresh": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SLAM": [
@@ -165,17 +285,13 @@
    "text": "Spectre-PHT-CA-OP",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Spectre (CVE-2017-5715, variant 2)": [
+  },
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
    "text": "CVE-2017-5715",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Spectre variant 2": [
+  },
   {
    "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
    "text": "Spectre variant 2",
@@ -196,6 +312,14 @@
    "text": "CVE-2018-15572",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "SpectreRewind": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Speculative Store Bypass (CVE-2018-3639)": [
@@ -220,6 +344,14 @@
    "text": "CVE-2019-11135",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "TagBleed": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ZombieLoad": [

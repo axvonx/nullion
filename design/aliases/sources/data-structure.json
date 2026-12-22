@@ -3548,6 +3548,20 @@
    "redirect": false,
    "to": "CFG"
   },
+  "CLH": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CLH"
+  },
+  "CM sketch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Count–min sketch"
+  },
   "CMS": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -3570,6 +3584,13 @@
    ],
    "redirect": true,
    "to": "Cavity ring-down spectroscopy"
+  },
+  "CSR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CSR"
   },
   "Call detail recording": {
    "disambiguation": false,
@@ -3995,6 +4016,13 @@
    "redirect": true,
    "to": "Fib"
   },
+  "FM sketch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FSM": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -4114,6 +4142,13 @@
    "redirect": true,
    "to": "Doubly connected edge list"
   },
+  "Hashed B-tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Height-balanced binary search tree": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4213,6 +4248,13 @@
    "rcats": [],
    "redirect": false,
    "to": "MDL"
+  },
+  "MVP Tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vantage-point tree"
   },
   "MVP tree": {
    "disambiguation": false,
@@ -4335,6 +4377,13 @@
    "redirect": false,
    "to": "PSP"
   },
+  "PST": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PST"
+  },
   "Palindromic tree": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4393,6 +4442,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Self-balancing binary search tree"
+  },
+  "Robin Hood hash table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Root balance": {
    "disambiguation": false,
@@ -4817,6 +4873,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "inverted file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inverted index"
   },
   "inverted list": {
    "disambiguation": false,

@@ -43,6 +43,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Aurelia": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Blaze": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
@@ -63,6 +71,22 @@
    "text": "JavaScript library",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Blueprint.js": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cappuccino": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Closure Library": [
@@ -123,6 +147,14 @@
    "text": "expanz",
    "via": "authority-finds.py (frontend-ui-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Fluent UI": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Framework7": [

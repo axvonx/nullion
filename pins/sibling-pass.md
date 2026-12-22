@@ -3,7 +3,7 @@ kind: work
 pinned: 2026-12-14
 reviewed: 2026-12-21
 size: session
-wake: woke: 2026-12-21 built and run on three categories; the other numbered families are left
+wake: when: ibm-computer is approved (the pass takes approved categories only)
 ---
 # Sibling pass: enumerate numbered families and sibling sets (GitHub #11)
 
@@ -44,5 +44,10 @@ R8000 (a multi-chip set), 750VX (never shown to exist), with 750GL and 750FL in 
 and the 2500 is a variant, so both stay out.
 
 **Check after each run:** the judges accept one chip under two names (MC88110 beside 88110; a second source's R4600).
-41 were merged by hand in `microprocessor`. Left: the other numbered families (gpu-microarchitecture, graphics-card,
-system-on-chip, dec-computer, ibm-computer, arm-core and the like).
+41 were merged by hand in `microprocessor`.
+
+**Second run, 2026-12-22** (answers before and after): `graphics-card` 368 to 1,483, `system-on-chip` 1,157 to 1,662,
+`dec-computer` 298 to 390, `gpu-microarchitecture` 115 to 140, `arm-core` 140 to 172. Duplicate names were merged by hand
+in each (72 graphics cards, 31 SoCs). The counts include the probe names judged the same day.
+
+Left: `ibm-computer`, which is still a draft.

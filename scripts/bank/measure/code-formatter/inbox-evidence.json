@@ -21,6 +21,14 @@
    "when": "2026-12-07"
   }
  ],
+ "BSD indent": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Biome": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -171,6 +179,14 @@
    "text": "Pretty Diff",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rome": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Ruff": [
@@ -386,6 +402,14 @@
    "when": "2026-12-06"
   }
  ],
+ "cb": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "conform.nvim": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -426,21 +450,6 @@
    "source": "https://github.com/jwiegley/emacs-format-all-the-code",
    "text": "dartfmt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "dcm:format": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "dcm:format",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 49",
-   "text": "dcm_format",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -721,6 +730,14 @@
    "text": "nginxbeautifier",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pgindent": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "phpCB": [

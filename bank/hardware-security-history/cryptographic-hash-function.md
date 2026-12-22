@@ -6,7 +6,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - MD5 | Message-Digest 5 | MD5 message-digest algorithm | Message Digest Algorithm 5 | MD5 - A Message Digest Algorithm | MD5 Hash (auto)
 - SHA-1 | sha1dgst | SHA-1 hash | Secure Hash Algorithm 1 (auto)
 - SHA-256 | SHA2-256 (auto)
-- SHA-2 (auto)
+- SHA-2 | Secure Hash Algorithm 2 (auto)
 - Secure Hash Algorithms | SHA (auto)
 
 ## Null pointer exception
@@ -22,6 +22,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 ## Race condition
 - RIPEMD-160 | RIPEMD | rmd160 | RIPE Message Digest | RIPEMD-160 hash (auto)
 - BLAKE2b | BLAKE2 | BLAKE2X (auto)
+- Edon-R (auto)
 
 ## Heisenbug
 - Streebog | streebog_generic | GOST R 34.11-2012 | Stribog (auto)
@@ -35,7 +36,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - CubeHash (auto)
 - Shabal (auto)
 - SHAvite-3 (auto)
-- Blue Midnight Wish (auto)
+- Blue Midnight Wish | BMW (auto)
 - Panama | Panama (cryptography) (auto)
 - SWIFFT (auto)
 - KangarooTwelve | K12 | KT128 (auto)
@@ -56,12 +57,12 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - SHA-384 | SHA2-384 (auto)
 - SHA-512/256 | SHA2-512/256 (auto)
 - ECHO (auto)
-- SHA-0 (auto)
+- SHA-0 | Secure Hash Algorithm 0 (auto)
 - SHAKE128 (auto)
 - SHAKE256 (auto)
 - BLAKE | BLAKE-256 | BLAKE-512 | BLAKE (hash function) (auto)
 - BLAKE2s (auto)
-- Tiger | Tiger (hash function) | Tiger-192 | Tiger-160 | Tiger-128 | Tiger hash (auto)
+- Tiger | Tiger (hash function) | Tiger-192 | Tiger-160 | Tiger-128 | Tiger hash | Tiger2 (auto)
 - LSH | LSH (hash function) (auto)
 - MASH-1 | Modular Arithmetic Secure Hash (auto)
 - HAS-V (auto)
@@ -69,7 +70,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - SMASH | SMASH (hash) (auto)
 - SANDstorm hash | SANDstorm (auto)
 - Very smooth hash (auto)
-- VEST (auto)
+- VEST | NLPFSR (auto)
 - NaSHA (auto)
 - UUHash (auto)
 - Fast syndrome-based hash (auto)
@@ -89,6 +90,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - FSB (auto)
 - SHA-512/224 | SHA2-512/224 (auto)
 - SIMD (auto)
+- Lesamnta (auto)
 
 ## Bit Flip
 - RadioGatun

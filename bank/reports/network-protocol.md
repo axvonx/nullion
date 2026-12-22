@@ -443,3 +443,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/network-protocol.md: 20.
 - Left for you in the Inbox: 51 (34 unsure, 0 proposed aliases, 17 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:42 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 4/9; flagged (stayed in the Inbox): HELLO (HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.); DKIM (DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.); H.460 (H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.); H.235 (H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.); H.241 (H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): H.239, H.450, Non-access stratum, TP4.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/network-protocol.md: 3.
+- Left for you in the Inbox: 46 (29 unsure, 0 proposed aliases, 17 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

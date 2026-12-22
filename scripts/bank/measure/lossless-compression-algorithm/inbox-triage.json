@@ -1,4 +1,61 @@
 {
+ "BCIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "BCIF is a real lossless bi-level/image compression format by Kopf and Pfaff, named in papers."
+  }
+ ],
+ "Brunsli": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Brunsli is a lossless JPEG recompression algorithm by Google."
+  }
+ ],
+ "CALIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "CALIC is a real lossless image compression algorithm (Wu and Memon)."
+  }
+ ],
+ "DEFLATE64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Deflate64 is a distinct named variant with a larger window; real, typeable."
+  }
+ ],
+ "Elias-Fano encoding": [
+  {
+   "first_why": "Elias-Fano is a monotone sequence representation; compresses, but borderline as compression algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Named lossless encoding of monotone integer sequences; compresses, exactly invertible."
+  }
+ ],
+ "Greedy grammar compression": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Generic description of a grammar approach, not a specific named algorithm."
+  }
+ ],
  "JPEG 2000": [
   {
    "first_why": "JPEG 2000 is mainly lossy codec with a lossless mode; scope excludes JPEG family parts",
@@ -8,6 +65,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
+   "why": "Has a reversible lossless mode; lossless image codecs count, like lossless WebP"
+  },
+  {
+   "first_why": "JPEG 2000 is mainly lossy codec with a lossless mode; scope excludes JPEG family parts",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
    "why": "Has a reversible lossless mode; lossless image codecs count, like lossless WebP"
   }
  ],
@@ -35,6 +102,15 @@
    "why": "Supports lossless image coding; listed on Wikipedia's lossless compression page"
   }
  ],
+ "LZ-End": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "LZ-End is listed in the scope sub-kinds."
+  }
+ ],
  "LZFSE/LZVN": [
   {
    "outcome": "accepted",
@@ -42,6 +118,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "Apple's LZFSE is a named lossless algorithm (LZ plus FSE)"
+  }
+ ],
+ "LZMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "LZMS is a real Microsoft LZ-based compression algorithm used in WIM."
+  }
+ ],
+ "LZSA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "LZSA is a real LZ-based compressor for 8-bit systems."
   }
  ],
  "LZSSE2": [
@@ -79,6 +173,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:31 UTC",
    "why": "Fast-parser mode of LZSSE4"
+  },
+  {
+   "first_why": "LZSSE variant of LZSS with SSE; version-string name, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LZSSE4",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Fast-parser mode of LZSSE4"
   }
  ],
  "LZSSE8": [
@@ -91,6 +196,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "LZSSE family variant, distinct coder"
+  }
+ ],
+ "Lepton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Lepton is Dropbox's lossless JPEG recompression algorithm."
+  }
+ ],
+ "MQ-coder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "MQ-coder is the real binary arithmetic coder in JBIG2 and JPEG 2000."
   }
  ],
  "MemLZ": [
@@ -117,6 +240,45 @@
    "why": "Meta's named format-aware lossless compression framework"
   }
  ],
+ "PForDelta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "PForDelta is a real named integer compression algorithm, lossless."
+  }
+ ],
+ "PPM*": [
+  {
+   "of": "PPM",
+   "outcome": "aliased to PPM",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "PPM* is a variant of PPM with unbounded context length."
+  }
+ ],
+ "PPMC": [
+  {
+   "of": "PPM",
+   "outcome": "aliased to PPM",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "PPMC is a PPM variant with escape method C."
+  }
+ ],
+ "PPMZ": [
+  {
+   "of": "PPM",
+   "outcome": "aliased to PPM",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "PPMZ is a PPM variant by Bloom."
+  }
+ ],
  "Pack200": [
   {
    "outcome": "accepted",
@@ -124,6 +286,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "Pack200 is a named Java archive compression scheme using lossless transforms plus gzip"
+  }
+ ],
+ "QM-coder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "QM-coder is a real binary arithmetic coder used in JBIG and JPEG."
   }
  ],
  "SDCH": [
@@ -156,6 +327,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:31 UTC",
    "why": "SLZ gzip is the SLZ gzip-format output mode"
+  },
+  {
+   "of": "DEFLATE",
+   "outcome": "aliased to DEFLATE",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "SLZ is a zlib-compatible deflate implementation; lzbench entry with version string."
   }
  ],
  "SQUOZE": [
@@ -165,6 +344,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "SQUOZE is a lossless text compression scheme for symbol storage"
+  }
+ ],
+ "Schindler transform compression": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Not a standard named algorithm; Schindler transform is a pre-processing transform."
   }
  ],
  "Set redundancy compression": [
@@ -183,6 +371,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "SheerVideo is a named lossless video codec family"
+  }
+ ],
+ "Simple-8b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Simple-8b is a real integer compression algorithm by Anh and Moffat."
+  }
+ ],
+ "Simple-9": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Simple-9 is a real integer compression algorithm by Anh and Moffat."
+  }
+ ],
+ "Stream VByte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Stream VByte is a real integer compression algorithm with a paper."
   }
  ],
  "Tamp": [
@@ -228,6 +443,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "UCL is a real LZ-based lossless compression library by Oberhumer"
+  }
+ ],
+ "Yaz0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Yaz0 is a real Nintendo LZ-style compression algorithm."
   }
  ],
  "Zling": [
@@ -286,6 +510,28 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:31 UTC",
    "why": "Unknown GPU compressor; cannot confirm what it is"
+  },
+  {
+   "first_why": "obscure GPU compressor; unclear algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Unknown GPU compressor; cannot confirm what it is"
+  }
+ ],
+ "lpaq": [
+  {
+   "first_why": "lpaq is a real PAQ-family compressor; may be a program rather than algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Mahoney's lightweight PAQ descendant; PAQ descendants are explicitly in scope."
   }
  ],
  "mbrotli": [
@@ -321,6 +567,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:31 UTC",
    "why": "Version string of misa77"
+  },
+  {
+   "first_why": "misa77 is an LZ77 compressor; version string of same item as line 14",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "misa77",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Version string of misa77"
   }
  ],
  "mzstd 0.2.15": [
@@ -333,6 +590,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:31 UTC",
    "why": "Possibly a Zstandard variant or fork; cannot confirm"
+  },
+  {
+   "first_why": "mzstd appears to be a Zstandard variant or implementation; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Possibly a Zstandard variant or fork; cannot confirm"
+  }
+ ],
+ "packJPG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "packJPG is a real lossless JPEG recompression algorithm."
   }
  ],
  "rzip": [
@@ -389,6 +665,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:31 UTC",
+   "why": "Unknown recent compressor; Wikipedia hit is a namesake"
+  },
+  {
+   "first_why": "zxc is a recent compressor; unclear algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Elias-Fano encoding (Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:38 UTC",
    "why": "Unknown recent compressor; Wikipedia hit is a namesake"
   }
  ]

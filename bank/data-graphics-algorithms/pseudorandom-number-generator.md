@@ -33,6 +33,10 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Knuth ran | gsl_rng_knuthran (auto)
 - xorshiftr+ (auto)
 - Alternating step generator | ASG (auto)
+- ANSI X9.31 (auto)
+- LFSR113 (auto)
+- Mother of All (auto)
+- PCG64 DXSM (auto)
 
 ## Heisenbug
 - Tausworthe generator | taus | taus113 | taus88 | Tausworthe | taus2 | gsl_rng_taus2 (auto)
@@ -67,7 +71,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Xorshift1024* (auto)
 - SplitMix | SplitMix64 | SplittableRandom (auto)
 - Park-Miller minimal standard | MINSTD | Park-Miller (auto)
-- lagged Fibonacci generator | LFG | lagged Fibonacci | LFib (auto)
+- lagged Fibonacci generator | LFG | lagged Fibonacci | LFib | Additive lagged Fibonacci generator (auto)
 - ISAAC | ISAACRandom | ISAAC64 | ISAAC RNG | Indirection, Shift, Accumulate, Add, and Count (auto)
 - xorshift128+ (auto)
 - Yarrow | Yarrow algorithm (auto)
@@ -120,6 +124,8 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Vector inversion generator (auto)
 - Maximally periodic reciprocals (auto)
 - uni32 | gsl_rng_uni32 (auto)
+- MRG31k3p (auto)
+- MTGP | Mersenne Twister for Graphic Processors (auto)
 
 ## Bit Flip
 - R250

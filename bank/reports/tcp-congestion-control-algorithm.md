@@ -89,3 +89,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 2.
 - Left for you in the Inbox: 7 (6 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:02 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.))
+
+- Accepted into their suggested tiers as (auto), no source names them (13): DECbit, A-Reno, A2DTCP, BALIA, D2TCP, L2DCT, OLIA, TCP Africa, TCP LoLa, TCP Santa Cruz, TCP-Libra, TCP Peach, wVegas.
+- Folded into an existing answer as an alias (2): Vegas+ [ 37 ] -> TCP Vegas, TCP-Fusion -> FAST TCP.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 0.
+- Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -47,3 +47,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RDF (suggested: race) — RDF is a data model, not a language for instructions
 - DialogOS (suggested: heisenbug) — A dialog-system IDE/tool, not a named language
 - Object Description Language (suggested: heisenbug) — COM type-library interface schema, like protobuf IDL which scope excludes
+
+## 2026-12-22
+
+- ActionScript 3.0 (suggested: race) — ActionScript is a general-purpose scripting language; version variant anyway.
+- Progress 4GL (suggested: race) — OpenEdge ABL is a full object-oriented business application language, effectively general-purpose.

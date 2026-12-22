@@ -1,4 +1,16 @@
 {
+ "Apache TomEE": [
+  {
+   "first_why": "Java EE server built on Tomcat; scope covers app servers described as web servers, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Tomcat-based Java EE app server that answers HTTP by design"
+  }
+ ],
  "Copyparty": [
   {
    "first_why": "Copyparty is a file server serving over HTTP; real but file-sharing software.",
@@ -8,6 +20,16 @@
    "run": "precision check 5/7; flagged (stayed in the Inbox): Copyparty (Copyparty is a file-sharing server, and the evidence only says 'File sharing software'. It is not recorded in any web server category, so web server membership is not shown.); Twisted (Twisted is a Python networking framework, not a named web server. The only evidence is a disambiguation page, and the comparison-page listing does not make it a server by name.)",
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
+   "why": "HTTP file server; serving HTTP requests is its core job"
+  },
+  {
+   "first_why": "Copyparty is a file server serving over HTTP; real but file-sharing software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
    "why": "HTTP file server; serving HTTP requests is its core job"
   }
  ],
@@ -21,6 +43,36 @@
    "verdict": "reject",
    "when": "2026-12-18 02:57 UTC",
    "why": "Concurrency library; server is a module within it"
+  }
+ ],
+ "Grizzly": [
+  {
+   "first_why": "Grizzly is a Java NIO HTTP server framework (GlassFish); server vs library unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Grizzly ships a named HTTP server used by GlassFish"
+  }
+ ],
+ "Hunchentoot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Hunchentoot is a real Common Lisp web server."
+  }
+ ],
+ "Merecat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Merecat is a real thttpd fork web server."
   }
  ],
  "Mobile Web Server": [
@@ -44,6 +96,36 @@
    "why": "Python network library, not named as a server"
   }
  ],
+ "Netscape FastTrack Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Netscape FastTrack Server was a real historical Netscape web server."
+  }
+ ],
+ "OmniHTTPd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "OmniHTTPd was a real Windows shareware web server."
+  }
+ ],
+ "Open Liberty": [
+  {
+   "first_why": "Java app server runtime; web server status borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "IBM's open-source Liberty app server answers HTTP by design"
+  }
+ ],
  "OpenLink Virtuoso": [
   {
    "first_why": "Virtuoso is a database/universal server with HTTP server; same as line 5, borderline.",
@@ -55,6 +137,29 @@
    "verdict": "alias",
    "when": "2026-12-18 02:57 UTC",
    "why": "Same product as Virtuoso Universal Server"
+  },
+  {
+   "first_why": "Virtuoso is a database/universal server with HTTP server; same as line 5, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Virtuoso Universal Server",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "Same product as Virtuoso Universal Server"
+  }
+ ],
+ "Payara Server": [
+  {
+   "first_why": "Java EE app server derived from GlassFish; borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "GlassFish fork, a distinct app server that serves HTTP"
   }
  ],
  "Perlbal": [
@@ -93,6 +198,15 @@
    "why": "NetWeaver Application Server answers HTTP; listed in web server comparison and category"
   }
  ],
+ "TinyWeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "TinyWeb is a real tiny Windows web server."
+  }
+ ],
  "Twisted": [
   {
    "first_why": "Twisted is a framework with a web server; scope excludes frameworks not named as servers.",
@@ -102,6 +216,16 @@
    "run": "precision check 5/7; flagged (stayed in the Inbox): Copyparty (Copyparty is a file-sharing server, and the evidence only says 'File sharing software'. It is not recorded in any web server category, so web server membership is not shown.); Twisted (Twisted is a Python networking framework, not a named web server. The only evidence is a disambiguation page, and the comparison-page listing does not make it a server by name.)",
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
+   "why": "Twisted Web is a named HTTP server; in web server comparison"
+  },
+  {
+   "first_why": "Twisted is a framework with a web server; scope excludes frameworks not named as servers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
    "why": "Twisted Web is a named HTTP server; in web server comparison"
   }
  ],
@@ -163,6 +287,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:57 UTC",
    "why": "Module path, an API name rather than a server name"
+  }
+ ],
+ "publicfile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:08 UTC",
+   "why": "publicfile is Bernstein's real HTTP/FTP file server."
   }
  ]
 }

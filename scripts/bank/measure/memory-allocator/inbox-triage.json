@@ -1,4 +1,58 @@
 {
+ "Apache APR pools": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Apache APR pools named explicitly in scope examples."
+  }
+ ],
+ "Fibonacci buddy system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Fibonacci buddy system is a named buddy allocation variant algorithm."
+  }
+ ],
+ "FreeRTOS heap_1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "FreeRTOS heap_1 is a named embedded allocator, like heap_4."
+  }
+ ],
+ "FreeRTOS heap_2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "FreeRTOS heap_2 is a named embedded allocator, like heap_4."
+  }
+ ],
+ "FreeRTOS heap_4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "FreeRTOS heap_4 listed in scope sub-kinds."
+  }
+ ],
+ "Kingsley allocator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Kingsley allocator (4.2BSD malloc) is a known historical power-of-two allocator."
+  }
+ ],
  "PostgreSQL memory contexts": [
   {
    "first_why": "Real arena/region allocator (palloc, MemoryContext) in PostgreSQL, but a C-style region allocator; scope fit uncertain.",
@@ -9,6 +63,121 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "PostgreSQL's named region allocator (MemoryContext/palloc); arena allocators are in scope."
+  }
+ ],
+ "Quick Fit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Quick Fit is a known named allocation algorithm (Weinstock and Wulf)."
+  }
+ ],
+ "SLQB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "SLQB is a real Linux kernel slab allocator variant."
+  }
+ ],
+ "TBB scalable allocator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Intel TBB scalable allocator is a real named general-purpose allocator."
+  }
+ ],
+ "UMA": [
+  {
+   "first_why": "UMA is FreeBSD's zone allocator, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "FreeBSD's Universal Memory Allocator, the kernel slab/zone allocator; unambiguous in this category"
+  }
+ ],
+ "Zephyr sys_heap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Zephyr sys_heap is a named embedded allocator."
+  }
+ ],
+ "bget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "bget is John Walker's real memory allocator, used in embedded work."
+  }
+ ],
+ "bmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "bmalloc is WebKit's real allocator."
+  }
+ ],
+ "isoalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "IsoAlloc is a real security-focused allocator."
+  }
+ ],
+ "kalloc_type": [
+  {
+   "first_why": "kalloc_type is XNU's typed kernel allocator interface; allocator status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "XNU's type-isolated kernel heap allocator, a named security-focused kernel allocator"
+  }
+ ],
+ "nano-malloc": [
+  {
+   "of": "newlib's nano-malloc",
+   "outcome": "left: alias of \"newlib's nano-malloc\", which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "Same as newlib's nano-malloc named in scope."
+  }
+ ],
+ "o1heap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "o1heap is a real constant-time real-time allocator."
+  }
+ ],
+ "umm_malloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:40 UTC",
+   "why": "umm_malloc is a real embedded allocator library."
   }
  ]
 }

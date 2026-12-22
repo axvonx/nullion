@@ -1218,6 +1218,13 @@
    "redirect": true,
    "to": "Partial evaluation"
   },
+  "GCM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "GCM"
+  },
   "Global common subexpression elimination": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1231,6 +1238,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Register allocation"
+  },
+  "ICF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ICF"
+  },
+  "IPCP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "IPCP"
   },
   "In-line expand": {
    "disambiguation": false,
@@ -1354,6 +1375,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Loop optimization"
+  },
+  "MLSM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Megamorphic": {
    "disambiguation": false,
@@ -1509,6 +1537,13 @@
    "redirect": true,
    "to": "Loop unrolling"
   },
+  "VRP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "VRP"
+  },
   "Whole program compilation": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1585,6 +1620,13 @@
    "redirect": false,
    "to": null
   },
+  "code movement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "compile-time function evaluation": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1595,6 +1637,27 @@
   "compiler inlining": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "const prop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "copy prop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cross jumping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1628,6 +1691,13 @@
    "redirect": true,
    "to": "Dead-code elimination"
   },
+  "delay slot scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "general constant expressions": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1645,6 +1715,13 @@
    ],
    "redirect": true,
    "to": "Interprocedural optimization"
+  },
+  "jump chaining": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "last call optimization": {
    "disambiguation": false,
@@ -1732,6 +1809,13 @@
    ],
    "redirect": true,
    "to": "Loop-invariant code motion"
+  },
+  "store forwarding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

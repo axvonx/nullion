@@ -1,4 +1,43 @@
 {
+ "Alienbrain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Got (I can't confirm a VCS called Got. Possibly confused with Game of Trees (got), an OpenBSD Git-compatible tool, and the evidence only shows a disambiguation page. Unsure, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "Alienbrain is a real commercial version control system for game/art assets."
+  }
+ ],
+ "ArX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Got (I can't confirm a VCS called Got. Possibly confused with Game of Trees (got), an OpenBSD Git-compatible tool, and the evidence only shows a disambiguation page. Unsure, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "ArX is a real distributed VCS, a fork/successor of GNU Arch (tla)."
+  }
+ ],
+ "Got": [
+  {
+   "first_why": "Got is a small Git-like VCS by Ollie Hadfield?; not certain, name collides with other uses.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I can't confirm a VCS called Got. Possibly confused with Game of Trees (got), an OpenBSD Git-compatible tool, and the evidence only shows a disambiguation page. Unsure, so rejected.)",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Got (I can't confirm a VCS called Got. Possibly confused with Game of Trees (got), an OpenBSD Git-compatible tool, and the evidence only shows a disambiguation page. Unsure, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "Got (Game of Trees), OpenBSD's Git-repository-compatible VCS by Stefan Sperling."
+  }
+ ],
+ "Meta-CVS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Got (I can't confirm a VCS called Got. Possibly confused with Game of Trees (got), an OpenBSD Git-compatible tool, and the evidence only shows a disambiguation page. Unsure, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "Meta-CVS is a real CVS wrapper adding directory structure versioning, a named system."
+  }
+ ],
  "OSTree": [
   {
    "first_why": "OSTree is git-like content-addressed OS update system; versions filesystem trees but not a classic VCS.",
@@ -9,6 +48,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:56 UTC",
    "why": "Git-like content-addressed system with commits and refs that versions file trees"
+  }
+ ],
+ "SRC": [
+  {
+   "first_why": "SRC (Simple Revision Control, Eric Raymond) is real, but name is ambiguous for players.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Got (I can't confirm a VCS called Got. Possibly confused with Game of Trees (got), an OpenBSD Git-compatible tool, and the evidence only shows a disambiguation page. Unsure, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "SRC, Eric Raymond's Simple Revision Control for single files, is a real VCS."
   }
  ]
 }

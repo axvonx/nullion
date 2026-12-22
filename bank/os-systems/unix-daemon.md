@@ -154,6 +154,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - swupdate (auto)
 - syncthing (auto)
 - miniflux (auto)
+- hald (auto)
 
 ## Race condition
 - sympa (auto)
@@ -249,6 +250,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - esound | Enlightened Sound Daemon (auto)
 - fcron (auto)
 - spamd (auto)
+- fetchmail (auto)
 
 ## Heisenbug
 - auditdistd (auto)
@@ -777,7 +779,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - dmeventd | device-mapper event daemon (auto)
 - pcscd | PC/SC daemon (auto)
 - avahi-autoipd | autoipd (auto)
-- prometheus-process-exporter (auto)
+- prometheus-process-exporter | process-exporter (auto)
 - mountd | rpc.mountd (auto)
 - nscd | name service cache daemon (auto)
 - kswapd | kswapd0 (auto)
@@ -884,7 +886,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - virtlockd | libvirt-daemon-lock (auto)
 - gdomap (auto)
 - prometheus-nginx-exporter | nginx-prometheus-exporter (auto)
-- gnome-remote-desktop-daemon (auto)
+- gnome-remote-desktop-daemon | gnome-remote-desktop (auto)
 - nfsdcld (auto)
 - gkrellmd (auto)
 - clamd (auto)
@@ -1024,12 +1026,12 @@ id: unix-daemon · domain: os-systems · status: approved
 - glustereventsd (auto)
 - in.uucpd | uucpd (auto)
 - uusched (auto)
-- pacemaker-attrd (auto)
-- pacemaker-based (auto)
-- pacemaker-controld (auto)
+- pacemaker-attrd | attrd (auto)
+- pacemaker-based | cib (auto)
+- pacemaker-controld | crmd (auto)
 - pacemaker-execd (auto)
-- pacemaker-fenced (auto)
-- pacemaker-schedulerd (auto)
+- pacemaker-fenced | stonithd (auto)
+- pacemaker-schedulerd | pengine (auto)
 - pacemakerd (auto)
 - pgqd (auto)
 - merecat (auto)
@@ -1203,6 +1205,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - qpsmtpd (auto)
 - stratisd | Stratis (auto)
 - UnrealIRCd (auto)
+- pagedaemon (auto)
 
 ## Bit Flip
 - endlessh

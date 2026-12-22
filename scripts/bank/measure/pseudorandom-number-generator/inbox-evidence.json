@@ -1,4 +1,12 @@
 {
+ "ANSI X9.31": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Alternating step generator": [
   {
    "source": "https://en.wikipedia.org/wiki/Alternating_step_generator",
@@ -95,12 +103,36 @@
    "when": "2026-12-07"
   }
  ],
+ "LFSR113": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "MRG31k3p": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "MRG32k3a": [
   {
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
    "text": "gsl_rng_mrg",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MTGP": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Maximally periodic reciprocals": [
@@ -125,6 +157,14 @@
    "text": "Middle-Square Weyl Sequence RNG",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mother of All": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Naor–Reingold pseudorandom function": [
@@ -154,6 +194,14 @@
    "under": "Wikipedia Category:Pseudorandomness (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PCG64 DXSM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Park–Miller generator": [
@@ -280,6 +328,14 @@
    "text": "gsl_rng_zuf",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "lagged Fibonacci generator": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "rand48": [

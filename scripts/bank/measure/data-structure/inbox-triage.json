@@ -6,6 +6,22 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "2–3 heap is a real named heap data structure."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "2–3 heap is a real named heap data structure."
+  }
+ ],
+ "Bitmap index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Bitmap index is a real database index structure, like roaring bitmaps."
   }
  ],
  "Block addressing index": [
@@ -17,6 +33,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 4 more flagged); flagged (stayed in the Inbox): Hash filter (Wikipedia's Hash filter is a hashing-based filtering technique/concept, not an established named data structure; unclear and generic.); Edge-weighted graph (A graph variant (a property of a graph), listed on NIST DADS; not a distinct named data structure, just a weighted graph. Tier 'leak' would be too high anyway.); Data control block (IBM mainframe DCB is a control block describing a dataset (a struct for one file's access), more an API/system struct than a recognized data-structure kind.); XML tree (Just a tree representation of an XML document (a DOM-like tree); a generic tree instance, not a distinct named kind. Tier off-by-one is wrong.); weighted digraph (NIST DADS lists it, but it is a graph type/variant (directed graph with weights), a plain graph concept rather than a distinct structure; alias of directed graph/graph.); Grid (Bare 'Grid' is a disambiguation page; the spatial index is 'grid (spatial index)' and the bare name is too generic/ambiguous.); Block addressing index (No source line and no article; not a recognized named data structure, unsure it exists.); Frame (Bare 'Frame' is a disambiguation page and too generic; the AI frame is a knowledge representation concept, ambiguous with stack frame, so not a clear named structure answer.); Level set (Level set is a mathematical concept/method for shape representation; the data-structure article is a namesake and it is not a recognized data structure kind.); Task Control Block (A TCB is a per-thread kernel record (a subsystem's own struct for one object), not a general data structure kind; falls under 'a single subsystem's own struct type'.)",
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
+   "why": "Real inverted-index variant from IR literature (Glimpse-style block addressing)."
+  },
+  {
+   "first_why": "No source; unclear whether a recognized design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
    "why": "Real inverted-index variant from IR literature (Glimpse-style block addressing)."
   }
  ],
@@ -71,6 +97,15 @@
    "why": "Compressed data structure is a named family of structures."
   }
  ],
+ "Compressed sparse row": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Compressed sparse row is a real sparse matrix storage format and structure."
+  }
+ ],
  "Data control block": [
   {
    "first_why": "Data Control Block is an IBM OS control block; borderline system table.",
@@ -80,6 +115,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 4 more flagged); flagged (stayed in the Inbox): Hash filter (Wikipedia's Hash filter is a hashing-based filtering technique/concept, not an established named data structure; unclear and generic.); Edge-weighted graph (A graph variant (a property of a graph), listed on NIST DADS; not a distinct named data structure, just a weighted graph. Tier 'leak' would be too high anyway.); Data control block (IBM mainframe DCB is a control block describing a dataset (a struct for one file's access), more an API/system struct than a recognized data-structure kind.); XML tree (Just a tree representation of an XML document (a DOM-like tree); a generic tree instance, not a distinct named kind. Tier off-by-one is wrong.); weighted digraph (NIST DADS lists it, but it is a graph type/variant (directed graph with weights), a plain graph concept rather than a distinct structure; alias of directed graph/graph.); Grid (Bare 'Grid' is a disambiguation page; the spatial index is 'grid (spatial index)' and the bare name is too generic/ambiguous.); Block addressing index (No source line and no article; not a recognized named data structure, unsure it exists.); Frame (Bare 'Frame' is a disambiguation page and too generic; the AI frame is a knowledge representation concept, ambiguous with stack frame, so not a clear named structure answer.); Level set (Level set is a mathematical concept/method for shape representation; the data-structure article is a namesake and it is not a recognized data structure kind.); Task Control Block (A TCB is a per-thread kernel record (a subsystem's own struct for one object), not a general data structure kind; falls under 'a single subsystem's own struct type'.)",
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
+   "why": "IBM OS control block; named system table like a process table."
+  },
+  {
+   "first_why": "Data Control Block is an IBM OS control block; borderline system table.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
    "why": "IBM OS control block; named system table like a process table."
   }
  ],
@@ -118,6 +163,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:28 UTC",
    "why": "Dyadic tree is another name for binary tree."
+  },
+  {
+   "outcome": "left: proposed as an alias of binary tree (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:19 UTC",
+   "why": ""
   }
  ],
  "Edge-weighted graph": [
@@ -130,6 +182,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "NIST DADS lists edge-weighted graph as a named structure."
+  },
+  {
+   "first_why": "Edge-weighted graph is a graph variant; borderline separate answer.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "NIST DADS lists edge-weighted graph as a named structure."
   }
  ],
  "Enfilade (Xanadu)": [
@@ -138,6 +200,13 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 4 more flagged); flagged (stayed in the Inbox): Hash filter (Wikipedia's Hash filter is a hashing-based filtering technique/concept, not an established named data structure; unclear and generic.); Edge-weighted graph (A graph variant (a property of a graph), listed on NIST DADS; not a distinct named data structure, just a weighted graph. Tier 'leak' would be too high anyway.); Data control block (IBM mainframe DCB is a control block describing a dataset (a struct for one file's access), more an API/system struct than a recognized data-structure kind.); XML tree (Just a tree representation of an XML document (a DOM-like tree); a generic tree instance, not a distinct named kind. Tier off-by-one is wrong.); weighted digraph (NIST DADS lists it, but it is a graph type/variant (directed graph with weights), a plain graph concept rather than a distinct structure; alias of directed graph/graph.); Grid (Bare 'Grid' is a disambiguation page; the spatial index is 'grid (spatial index)' and the bare name is too generic/ambiguous.); Block addressing index (No source line and no article; not a recognized named data structure, unsure it exists.); Frame (Bare 'Frame' is a disambiguation page and too generic; the AI frame is a knowledge representation concept, ambiguous with stack frame, so not a clear named structure answer.); Level set (Level set is a mathematical concept/method for shape representation; the data-structure article is a namesake and it is not a recognized data structure kind.); Task Control Block (A TCB is a per-thread kernel record (a subsystem's own struct for one object), not a general data structure kind; falls under 'a single subsystem's own struct type'.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:28 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:19 UTC",
    "why": ""
   }
  ],
@@ -153,6 +222,15 @@
    "why": "Named CP/M and DOS file system structure."
   }
  ],
+ "Flajolet-Martin sketch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Flajolet-Martin sketch is a real probabilistic cardinality sketch."
+  }
+ ],
  "Frame": [
   {
    "first_why": "AI frame is a knowledge representation structure; ambiguous.",
@@ -162,6 +240,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 4 more flagged); flagged (stayed in the Inbox): Hash filter (Wikipedia's Hash filter is a hashing-based filtering technique/concept, not an established named data structure; unclear and generic.); Edge-weighted graph (A graph variant (a property of a graph), listed on NIST DADS; not a distinct named data structure, just a weighted graph. Tier 'leak' would be too high anyway.); Data control block (IBM mainframe DCB is a control block describing a dataset (a struct for one file's access), more an API/system struct than a recognized data-structure kind.); XML tree (Just a tree representation of an XML document (a DOM-like tree); a generic tree instance, not a distinct named kind. Tier off-by-one is wrong.); weighted digraph (NIST DADS lists it, but it is a graph type/variant (directed graph with weights), a plain graph concept rather than a distinct structure; alias of directed graph/graph.); Grid (Bare 'Grid' is a disambiguation page; the spatial index is 'grid (spatial index)' and the bare name is too generic/ambiguous.); Block addressing index (No source line and no article; not a recognized named data structure, unsure it exists.); Frame (Bare 'Frame' is a disambiguation page and too generic; the AI frame is a knowledge representation concept, ambiguous with stack frame, so not a clear named structure answer.); Level set (Level set is a mathematical concept/method for shape representation; the data-structure article is a namesake and it is not a recognized data structure kind.); Task Control Block (A TCB is a per-thread kernel record (a subsystem's own struct for one object), not a general data structure kind; falls under 'a single subsystem's own struct type'.)",
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
+   "why": "Wikipedia describes the AI frame as a data structure."
+  },
+  {
+   "first_why": "AI frame is a knowledge representation structure; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
    "why": "Wikipedia describes the AI frame as a data structure."
   }
  ],
@@ -175,6 +263,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Grid spatial index is a recognized spatial data structure."
+  },
+  {
+   "first_why": "Grid spatial index is a real structure but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Grid spatial index is a recognized spatial data structure."
   }
  ],
  "Hash filter": [
@@ -184,6 +282,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Hash filter is a hash-based structure on Wikipedia Hashing category."
+  },
+  {
+   "first_why": "Hash filter article exists; unclear whether it is a data structure or a technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Spam-filtering technique comparing hash sums, categorized security software, not a data structure."
   }
  ],
  "I/O request packet": [
@@ -214,6 +322,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Wikipedia has a level set (data structures) article."
+  },
+  {
+   "first_why": "Level set data structures exist but name is ambiguous with math concept.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Wikipedia has a level set (data structures) article."
   }
  ],
  "Luleå algorithm": [
@@ -235,6 +353,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Min/max kd-tree is a named k-d tree variant on Wikipedia."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Min/max kd-tree is a real k-d tree variant, Wikipedia article."
   }
  ],
  "Nef polygon": [
@@ -265,6 +390,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "PQ tree is a well-known named tree data structure."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "PQ tree is a real, well-known tree data structure."
   }
  ],
  "Packed storage matrix": [
@@ -335,6 +467,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "SPQR tree is a named graph/tree data structure."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "SPQR tree is a real graph/tree data structure."
   }
  ],
  "Schreier vector": [
@@ -404,6 +543,34 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Named OS/360 kernel structure representing a task, like process control block."
+  },
+  {
+   "first_why": "Task Control Block is an OS control block; borderline named design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Named OS/360 kernel structure representing a task, like process control block."
+  }
+ ],
+ "Tiered vector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Tiered vector is a real named dynamic array structure."
+  }
+ ],
+ "Timing wheel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Timing wheel is a real timer data structure used in kernels."
   }
  ],
  "Triangle strip": [
@@ -449,6 +616,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Recognized tree structure of XML documents, described as a data structure."
+  },
+  {
+   "first_why": "XML document tree is a real structure but resembles DOM/AST; borderline for scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "Recognized tree structure of XML documents, described as a data structure."
   }
  ],
  "bounded stack": [
@@ -459,6 +636,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:28 UTC",
    "why": "Bounded stack is a capacity-limited variant of stack."
+  },
+  {
+   "outcome": "left: proposed as an alias of stack (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:19 UTC",
+   "why": ""
   }
  ],
  "bucket array": [
@@ -473,6 +657,24 @@
    "why": "Component of a hash table, not a separate named design."
   }
  ],
+ "q-digest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "q-digest is a real quantile summary sketch."
+  }
+ ],
+ "t-digest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
+   "why": "t-digest is a real quantile sketch data structure."
+  }
+ ],
  "weighted digraph": [
   {
    "first_why": "Weighted digraph is a graph variant; borderline separate answer.",
@@ -482,6 +684,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 4 more flagged); flagged (stayed in the Inbox): Hash filter (Wikipedia's Hash filter is a hashing-based filtering technique/concept, not an established named data structure; unclear and generic.); Edge-weighted graph (A graph variant (a property of a graph), listed on NIST DADS; not a distinct named data structure, just a weighted graph. Tier 'leak' would be too high anyway.); Data control block (IBM mainframe DCB is a control block describing a dataset (a struct for one file's access), more an API/system struct than a recognized data-structure kind.); XML tree (Just a tree representation of an XML document (a DOM-like tree); a generic tree instance, not a distinct named kind. Tier off-by-one is wrong.); weighted digraph (NIST DADS lists it, but it is a graph type/variant (directed graph with weights), a plain graph concept rather than a distinct structure; alias of directed graph/graph.); Grid (Bare 'Grid' is a disambiguation page; the spatial index is 'grid (spatial index)' and the bare name is too generic/ambiguous.); Block addressing index (No source line and no article; not a recognized named data structure, unsure it exists.); Frame (Bare 'Frame' is a disambiguation page and too generic; the AI frame is a knowledge representation concept, ambiguous with stack frame, so not a clear named structure answer.); Level set (Level set is a mathematical concept/method for shape representation; the data-structure article is a namesake and it is not a recognized data structure kind.); Task Control Block (A TCB is a per-thread kernel record (a subsystem's own struct for one object), not a general data structure kind; falls under 'a single subsystem's own struct type'.)",
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
+   "why": "NIST DADS lists weighted digraph as a named structure."
+  },
+  {
+   "first_why": "Weighted digraph is a graph variant; borderline separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:19 UTC",
    "why": "NIST DADS lists weighted digraph as a named structure."
   }
  ]

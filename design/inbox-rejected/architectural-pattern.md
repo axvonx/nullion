@@ -19,3 +19,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Component-based Scalable Logical Architecture (suggested: heisenbug) — CBSLA is an obscure named architecture of one product, not a common pattern.
 - Windows DNA (suggested: race) — Windows DNA is a Microsoft product-specific architecture, out of scope.
 - Zero trust architecture (suggested: race) — Security model and principle, not a software system structure.
+
+## 2026-12-22
+
+- Acceptor-Connector (suggested: race) — POSA concurrency design pattern, component-level, not whole-system architecture
+- Active Object (suggested: race) — Concurrency design pattern at object level, not system architecture
+- Request-Reply (suggested: npe) — Messaging interaction idiom, not whole-system architecture
+- Screaming Architecture (suggested: race) — Robert Martin's principle about intent-revealing structure, not a pattern
+- Supervising Controller (suggested: race) — Fowler UI presentation pattern at class level, not whole-system

@@ -11,6 +11,15 @@
    "why": "Emergency phone-call procedure, not a computing assistive technology."
   }
  ],
+ "ACAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Intel's Assistive Context-Aware Toolkit, used by Stephen Hawking; real assistive software"
+  }
+ ],
  "AlterEgo": [
   {
    "first_why": "AlterEgo is a silent speech interface; the assistive purpose is partial.",
@@ -21,6 +30,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "MIT silent-speech wearable, categorised as augmentative and alternative communication."
+  }
+ ],
+ "Alva Braille Terminal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Alva braille terminal is a real refreshable braille display line"
+  }
+ ],
+ "Android Magnification": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Android's built-in magnification accessibility feature"
   }
  ],
  "Augmentative and alternative communication": [
@@ -44,6 +71,78 @@
    "why": "Bluetooth broadcast audio standard, a protocol rather than a computer assistive aid."
   }
  ],
+ "Blue2": [
+  {
+   "first_why": "Blue2 unclear; possibly a Bluetooth switch interface, unverifiable",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "AbleNet Blue2 Bluetooth switch interface for switch access"
+  }
+ ],
+ "Braillex": [
+  {
+   "first_why": "Braillex is a braille display line by Papenmeier; moderately certain but unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Papenmeier BRAILLEX refreshable braille display line"
+  }
+ ],
+ "Brailliant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Brailliant is HumanWare's refreshable braille display line"
+  }
+ ],
+ "COBRA": [
+  {
+   "first_why": "COBRA is a Freedom Scientific-linked screen reader name, but uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "BAUM COBRA screen reader and magnifier software"
+  }
+ ],
+ "Camera Switches": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Camera Switches is an Android Switch Access feature using face gestures"
+  }
+ ],
+ "Caster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Caster is a voice coding assistive tool built on Dragonfly"
+  }
+ ],
+ "Click-N-Type": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Click-N-Type is a real on-screen keyboard for accessibility"
+  }
+ ],
  "Cognitive orthotics": [
   {
    "first_why": "Concept of cognitive aids; not clearly a named product or feature.",
@@ -54,6 +153,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Recognised class of computer-based cognitive aids, like the generic 'screen reader'."
+  }
+ ],
+ "Color Inversion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Color Inversion is a named display accommodation on iOS and Android"
   }
  ],
  "Dragon Dictation": [
@@ -68,6 +176,63 @@
    "why": "Nuance dictation app; a speech input product in the Dragon family."
   }
  ],
+ "Dragonfly": [
+  {
+   "outcome": "left: the precision guard flagged it (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Dragonfly is a voice-control speech recognition framework for Dragon users"
+  }
+ ],
+ "Duxbury Braille Translator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Duxbury Braille Translator is a real braille translation software"
+  }
+ ],
+ "Enable Viacam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Enable Viacam is a webcam head-tracking mouse replacement"
+  }
+ ],
+ "Eye Tracking": [
+  {
+   "first_why": "Generic technique, not a named product; eye gaze is covered elsewhere",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Apple's built-in Eye Tracking accessibility feature in iOS/iPadOS"
+  }
+ ],
+ "EyeTech TM5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "EyeTech TM5 is an eye-tracking assistive device"
+  }
+ ],
+ "Focus Blue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Focus Blue is Freedom Scientific's braille display line"
+  }
+ ],
  "Forbrain": [
   {
    "outcome": "rejected",
@@ -77,6 +242,240 @@
    "why": "Forbrain is an auditory feedback headset for speech/attention, not computer accessibility."
   }
  ],
+ "HAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "HAL is Dolphin's screen reader, real historical product"
+  }
+ ],
+ "Handy Tech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Handy Tech is a braille display maker with drivers in NVDA and BRLTTY"
+  }
+ ],
+ "Head Pointer": [
+  {
+   "first_why": "Generic head-pointing device category; not a clearly named product",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "macOS Head Pointer accessibility feature; also a headstick aid"
+  }
+ ],
+ "Hook+": [
+  {
+   "first_why": "Hook+ is obscure; possibly a switch interface, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "AbleNet Hook+ switch interface for iOS switch access"
+  }
+ ],
+ "Immersive Reader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Microsoft Immersive Reader is a reading aid for dyslexia and low vision"
+  }
+ ],
+ "IntelliKeys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "IntelliKeys is an assistive alternative keyboard by IntelliTools"
+  }
+ ],
+ "Jouse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Jouse is a mouth-operated joystick for quadriplegic users"
+  }
+ ],
+ "KMag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "KMag is KDE's screen magnifier"
+  }
+ ],
+ "Ke:nx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Ke:nx is Don Johnston's accessible computing/overlay keyboard software"
+  }
+ ],
+ "Large Text": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Large Text is a named iOS/Android accessibility display feature"
+  }
+ ],
+ "Live Speech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Live Speech is an Apple text-to-speech accessibility feature"
+  }
+ ],
+ "Live Transcribe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Live Transcribe is Google's real-time captioning accessibility app"
+  }
+ ],
+ "Mobile Speak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Mobile Speak is a Code Factory mobile screen reader"
+  }
+ ],
+ "Monarch": [
+  {
+   "first_why": "Monarch is a Humanware/APH tactile graphics display; ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "APH/HumanWare Monarch multiline braille and tactile display"
+  }
+ ],
+ "Nuance Talks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Nuance Talks is a Symbian mobile screen reader"
+  }
+ ],
+ "Personal Voice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Personal Voice is an Apple accessibility feature for voice banking"
+  }
+ ],
+ "Predictable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Predictable is a Therapy Box AAC text-prediction app"
+  }
+ ],
+ "Project Gameface": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Project Gameface is Google's head-tracking hands-free mouse for gaming"
+  }
+ ],
+ "Proloquo2Go": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Proloquo2Go is a well-known AAC app"
+  }
+ ],
+ "Quadstick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Quadstick is a mouth-operated game controller for quadriplegics"
+  }
+ ],
+ "Smart Invert": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Smart Invert is a named iOS display accommodation"
+  }
+ ],
+ "SmartNav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "SmartNav is NaturalPoint's head-tracking mouse alternative"
+  }
+ ],
+ "Sound Actions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Real Android accessibility feature: Sound Actions, voice-free mouth-sound control."
+  }
+ ],
+ "Sound Amplifier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Android accessibility app amplifying audio for hearing-impaired users."
+  }
+ ],
+ "Sound Recognition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Real Android/iOS accessibility feature alerting deaf users to sounds."
+  }
+ ],
  "Soundhawk": [
   {
    "outcome": "rejected",
@@ -84,6 +483,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:36 UTC",
    "why": "Soundhawk is a general hearing-enhancement wearable, not specifically assistive."
+  }
+ ],
+ "Speak Screen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "iOS Speak Screen and Android Select to Speak are real built-in features."
   }
  ],
  "Speakable Items": [
@@ -105,6 +513,26 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Spoken is a named AAC app for people with speech impairments."
+  },
+  {
+   "first_why": "Spoken is an AAC app, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Spoken is a named AAC app for people with speech impairments."
+  }
+ ],
+ "Switch Scanning": [
+  {
+   "of": "Switch Access",
+   "outcome": "aliased to Switch Access",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Generic term for switch scanning; named features are Switch Control/Switch Access."
   }
  ],
  "Talking clock": [
@@ -117,6 +545,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:36 UTC",
    "why": "Standalone talking clock is not for using a computer."
+  }
+ ],
+ "Talon Voice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Talon is real hands-free voice and eye-tracking control software."
   }
  ],
  "Tapete": [
@@ -152,6 +589,15 @@
    "why": "Text-to-speech is a widely named assistive technology."
   }
  ],
+ "Tobii PCEye": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Tobii PCEye is real eye-tracking assistive hardware."
+  }
+ ],
  "Total Conversation": [
   {
    "first_why": "Total Conversation is an accessibility standard, which the scope excludes, though also a service.",
@@ -162,6 +608,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:36 UTC",
    "why": "ITU-T telecommunications standard; standards are out of scope."
+  }
+ ],
+ "TouchChat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "TouchChat is a real AAC app for speech-impaired users."
+  }
+ ],
+ "Tracker Pro": [
+  {
+   "first_why": "Tracker Pro is head-tracking pointer by Madentec; likely real but unsure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Madentec/AbleNet TrackerPro head-tracking mouse alternative"
   }
  ],
  "UserWay": [
@@ -176,6 +643,39 @@
    "why": "Named accessibility overlay widget, the same kind of product as accessiBe."
   }
  ],
+ "VarioPro": [
+  {
+   "first_why": "VarioPro likely Handy Tech/Baum braille display line; unsure of exact naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "BAUM VarioPro refreshable braille display"
+  }
+ ],
+ "Voice Typing": [
+  {
+   "first_why": "Real dictation features exist (Google Docs, Gboard), but generic and not clearly disability-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "General dictation feature, not a disability-specific assistive technology"
+  }
+ ],
+ "WiViK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "WiViK is a real on-screen keyboard for people with disabilities."
+  }
+ ],
  "Xbox Adaptive Controller": [
   {
    "first_why": "Xbox Adaptive Controller is assistive hardware, but resembles a game controller, which the scope excludes.",
@@ -186,6 +686,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Controller built specifically as assistive hardware, unlike general game controllers."
+  }
+ ],
+ "ZDSR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "ZDSR is a real Chinese screen reader for Windows."
   }
  ],
  "accessiBe": [
@@ -208,6 +717,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "Older name Mac OS X Accessibility, trailing semicolon is a scrape artifact."
+  },
+  {
+   "of": "VoiceOver",
+   "outcome": "aliased to VoiceOver",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:11 UTC",
+   "why": "Mac OS X accessibility umbrella; not a distinct named product, closest is VoiceOver"
   }
  ],
  "switches": [

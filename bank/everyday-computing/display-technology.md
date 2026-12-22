@@ -4,7 +4,7 @@ id: display-technology · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - liquid-crystal display | LCD | LED-backlit LCD | Liquid crystal | LCD screen | LCD panel | LC display | LCD panels | LCD screens | Liquid crystal (LC) display (auto)
-- OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED | Light-emitting polymer display | Super AMOLED | Flexible OLED | Flexible organic light-emitting diode (auto)
+- OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED | Light-emitting polymer display | Super AMOLED | Flexible OLED | Flexible organic light-emitting diode | PLED (auto)
 - cathode ray tube | CRT | CRT display | FD Trinitron | FD Trinitron/WEGA | Braun tube | picture tube | CRT screen | Cathode ray tube display (auto)
 - LED display | Light-emitting diode display (auto)
 - LED (auto)
@@ -44,6 +44,10 @@ id: display-technology · domain: everyday-computing · status: approved
 - Mechanical television | Mechanical TV | mechanical scan television | Electromechanical television (auto)
 - Parallax barrier (auto)
 - Vector display | Vector monitor (auto)
+- MVA | Multi-domain vertical alignment (auto)
+- PVA | Patterned vertical alignment (auto)
+- Passive-matrix LCD (auto)
+- Shadow-mask CRT (auto)
 
 ## Race condition
 - split-flap display | Solari board | split-flap | flap display | Solari departure board | Flapper board | Flap display board | Flip Display | Pragotron | Split-flap sign (auto)
@@ -89,6 +93,9 @@ id: display-technology · domain: everyday-computing · status: approved
 - Scophony (auto)
 - Super Fine TFT (auto)
 - Telechrome (auto)
+- Burroughs Self-Scan | Self-scan display (auto)
+- OCB | Optically compensated bend (auto)
+- PDLC | Polymer-dispersed liquid crystal (auto)
 
 ## Heisenbug
 - electrowetting | EWD (auto)
@@ -115,7 +122,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - twisted nematic field effect | Twisted nematic | TN | TN LCD | TN panel (auto)
 - 3LCD | Epson 3LCD (auto)
 - flip-disc display | Flip-dot display | flip-dot | Flip-dot sign (auto)
-- electroluminescent display | ELD | Electroluminescent | Electroluminescent (EL) display (auto)
+- electroluminescent display | ELD | Electroluminescent | Electroluminescent (EL) display | TFEL (auto)
 - field-emission display | FED | CNT-FED (auto)
 - segmented liquid-crystal display | Segmented LCD (auto)
 - Gyricon | Twisting ball display (auto)
@@ -170,6 +177,8 @@ id: display-technology · domain: everyday-computing · status: approved
 - RealD 3D | RealD (auto)
 - SmartSlab (auto)
 - Triniscope (auto)
+- Tactile electronic display | tactile electronic displays (auto)
+- SXRD | Silicon X-tal Reflective Display (auto)
 
 ## Bit Flip
 - Charactron
@@ -177,4 +186,3 @@ id: display-technology · domain: everyday-computing · status: approved
 
 ## Inbox
 - Electronic paper (e-paper) | Electronic paper technology (suggested: npe)
-- Tactile electronic display | tactile electronic displays (suggested: heisenbug)

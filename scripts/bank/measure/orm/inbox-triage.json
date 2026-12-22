@@ -1,4 +1,25 @@
 {
+ "ActiveAndroid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "ActiveAndroid is a real Android ActiveRecord-style ORM for SQLite."
+  }
+ ],
+ "Beam": [
+  {
+   "first_why": "Beam is ambiguous; Apache Beam isn't an ORM, no clear ORM by that name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Beam is a type-safe Haskell database library commonly called an ORM."
+  }
+ ],
  "CLSQL": [
   {
    "outcome": "accepted",
@@ -18,6 +39,118 @@
    "verdict": "accept",
    "when": "2026-12-18 02:16 UTC",
    "why": "Wikipedia lists it as ORM software; its built-in ORM is called CakePHP ORM."
+  },
+  {
+   "first_why": "CakePHP is a web framework with built-in ORM; listed, but name is the framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Wikipedia lists it as ORM software; its built-in ORM is called CakePHP ORM."
+  }
+ ],
+ "DBFlow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "DBFlow is a real Android SQLite ORM library."
+  }
+ ],
+ "Drift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Drift is a Dart/Flutter reactive persistence library and ORM (formerly Moor)."
+  }
+ ],
+ "Exposed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Exposed is JetBrains' Kotlin SQL framework with a DAO ORM layer."
+  }
+ ],
+ "GRDB.swift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "GRDB.swift is a Swift SQLite toolkit with record-mapping ORM features."
+  }
+ ],
+ "Isar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Isar is a Flutter/Dart NoSQL object database with object mapping."
+  }
+ ],
+ "JugglingDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "JugglingDB is a Node.js multi-database ORM."
+  }
+ ],
+ "Ktorm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Ktorm is a Kotlin ORM framework."
+  }
+ ],
+ "Massive": [
+  {
+   "first_why": "Massive.js is a data mapper for Postgres, but SQL-first; borderline micro-ORM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Massive.js is a SQL-first Postgres data mapper and says it is not an ORM."
+  }
+ ],
+ "MongoMapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "MongoMapper is a Ruby ODM for MongoDB."
+  }
+ ],
+ "NPoco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "NPoco is a .NET micro-ORM, fork of PetaPoco."
+  }
+ ],
+ "PetaPoco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "PetaPoco is a .NET micro-ORM."
   }
  ],
  "Prisma Client Go": [
@@ -27,6 +160,126 @@
    "verdict": "accept",
    "when": "2026-12-18 02:16 UTC",
    "why": "Prisma Client Go is a Prisma-based Go ORM-style client; listed on awesome-go-orms."
+  }
+ ],
+ "ROM-rb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "ROM-rb (Ruby Object Mapper) is a Ruby persistence and mapping framework."
+  }
+ ],
+ "RepoDb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "RepoDb is a hybrid ORM/micro-ORM for .NET."
+  }
+ ],
+ "Requery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Requery is a Java/Kotlin/Android object mapping and SQL generator ORM."
+  }
+ ],
+ "SQLModel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "SQLModel is a Python ORM built on SQLAlchemy and Pydantic."
+  }
+ ],
+ "Sequel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Sequel is a Ruby database toolkit with ORM."
+  }
+ ],
+ "Slick": [
+  {
+   "first_why": "Slick is a Scala functional relational mapping library; not strictly ORM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Slick, Scala's functional relational mapping library, is widely used as an ORM."
+  }
+ ],
+ "Speedment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Speedment is a Java ORM/stream-based database access toolkit."
+  }
+ ],
+ "Sql2o": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Sql2o is a Java micro-ORM mapping results to objects."
+  }
+ ],
+ "Squeryl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Squeryl is a Scala ORM with a DSL."
+  }
+ ],
+ "Sugar ORM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Sugar ORM is an Android SQLite ORM."
+  }
+ ],
+ "SwiftData": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "SwiftData is Apple's object persistence framework, successor to Core Data."
+  }
+ ],
+ "Typegoose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Typegoose is a TypeScript wrapper for Mongoose models, an ODM."
+  }
+ ],
+ "WatermelonDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "WatermelonDB is a React Native reactive database with model mapping."
   }
  ],
  "WebObjects": [
@@ -60,6 +313,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:16 UTC",
    "why": "Possibly a Redis key-value store, not an object-relational mapper; cannot verify."
+  },
+  {
+   "first_why": "go-store is obscure; unclear whether it is a true ORM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Possibly a Redis key-value store, not an object-relational mapper; cannot verify."
+  }
+ ],
+ "linq2db": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "linq2db is a .NET LINQ-based micro-ORM."
   }
  ],
  "relate": [

@@ -109,3 +109,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Block linear (suggested: heisenbug) — NVIDIA memory tiling layout, not a compression format
 - UASTC PAT (suggested: heisenbug) — Field or fragment within UASTC spec, not a separate format
+
+## 2026-12-22
+
+- Apple lossless texture compression (suggested: race) — Generic description of Apple GPU lossless compression, not a named format
+- Delta Color Compression (suggested: leak) — Framebuffer/memory bandwidth compression, not a texture format
+- Fixed-rate neural texture codec (suggested: heisenbug) — Generic description, not a specific named codec
+- LogLuv (suggested: leak) — Color encoding for HDR, not a block texture compression format
+- Oodle Texture (suggested: leak) — RAD encoder producing RDO BCn data; a tool, not a format
+- Real-Time DXT Compression (suggested: race) — Title of a paper/technique, not a format name
+- Universal Texture Compression (suggested: race) — Generic phrase, not a specific named format

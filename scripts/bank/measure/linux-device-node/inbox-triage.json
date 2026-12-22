@@ -7,5 +7,180 @@
    "when": "2026-12-18 02:58 UTC",
    "why": "Listed exactly in kernel devices documentation as a fixed node path; not a numbered instance."
   }
+ ],
+ "/dev/capi20": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "ISDN CAPI 2.0 node documented in devices.txt."
+  }
+ ],
+ "/dev/cpu_dma_latency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real misc char device for PM QoS CPU DMA latency."
+  }
+ ],
+ "/dev/dri/renderD128": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "DRM render node, listed in the scope's examples."
+  }
+ ],
+ "/dev/infiniband/rdma_cm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real RDMA connection manager char device."
+  }
+ ],
+ "/dev/kfd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real AMD Kernel Fusion Driver char device."
+  }
+ ],
+ "/dev/nvme-fabrics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real NVMe fabrics control misc char device."
+  }
+ ],
+ "/dev/pts/ptmx": [
+  {
+   "first_why": "Real devpts ptmx node, but a variant of /dev/ptmx; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "/dev/ptmx",
+   "outcome": "aliased to /dev/ptmx",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Devpts instance of the same 5:2 ptmx multiplexer; /dev/ptmx often links here."
+  }
+ ],
+ "/dev/rawctl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Raw device control node documented in devices.txt."
+  }
+ ],
+ "/dev/sev": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real AMD SEV firmware char device."
+  }
+ ],
+ "/dev/sgx_enclave": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real Intel SGX enclave char device."
+  }
+ ],
+ "/dev/snd/seq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real ALSA sequencer char device."
+  }
+ ],
+ "/dev/snd/timer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real ALSA timer char device."
+  }
+ ],
+ "/dev/ubi_ctrl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real UBI control char device."
+  }
+ ],
+ "/dev/ublk-control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real ublk control char device."
+  }
+ ],
+ "/dev/udmabuf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real udmabuf misc char device."
+  }
+ ],
+ "/dev/vcsu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Documented in devices.txt as the Unicode virtual console device."
+  }
+ ],
+ "/dev/vga_arbiter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real VGA arbiter char device."
+  }
+ ],
+ "/dev/vhci": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Virtual HCI Bluetooth node, documented in devices.txt."
+  }
+ ],
+ "/dev/vsock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Real vsock misc char device."
+  }
  ]
 }

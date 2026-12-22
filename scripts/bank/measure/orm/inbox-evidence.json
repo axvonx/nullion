@@ -7,6 +7,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ActiveAndroid": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Apache Empire-db": [
   {
    "source": "https://en.wikipedia.org/wiki/Apache_Empire-db",
@@ -37,6 +45,14 @@
    "text": "Batoo JPA",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Beam": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Beanie": [
@@ -87,6 +103,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DBFlow": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "DBIx::Class": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
@@ -123,6 +147,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Drift": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Drizzle ORM": [
   {
    "source": "https://www.sourceforge.net/directory/object-relational-mapping-orm",
@@ -139,12 +171,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Exposed": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "FreeSql": [
   {
    "source": "https://www.sourceforge.net/directory/object-relational-mapping-orm",
    "text": "FreeSql",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GRDB.swift": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Isar": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "JPA": [
@@ -171,6 +227,14 @@
    "when": "2026-12-07"
   }
  ],
+ "JugglingDB": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Kodo": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
@@ -179,12 +243,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Ktorm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "LiteSQL": [
   {
    "source": "https://www.sourceforge.net/directory/object-relational-mapping-orm",
    "text": "LiteSQL C++ Object Persistence Framework",
    "via": "authority-finds.py (orm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MongoMapper": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "NPoco": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "OpenRecord": [
@@ -201,6 +289,14 @@
    "text": "Orator",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PetaPoco": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Pop": [
@@ -227,6 +323,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ROM-rb": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "RedBeanPHP": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_object%E2%80%93relational_mapping_software",
@@ -243,6 +347,22 @@
    "when": "2026-12-06"
   }
  ],
+ "RepoDb": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Requery": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SQLBoiler": [
   {
    "source": "https://www.Github.com/d-tsuji/awesome-go-orms",
@@ -251,12 +371,92 @@
    "when": "2026-12-07"
   }
  ],
+ "SQLModel": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sequel": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Slick": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Speedment": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sql2o": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Squeryl": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sugar ORM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "SwiftData": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "TopLink for Smalltalk": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
    "text": "TOPLink/Smalltalk",
    "via": "authority-finds.py (orm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Typegoose": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "WatermelonDB": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "WebObjects": [
@@ -305,6 +505,14 @@
    "text": "gorp",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "linq2db": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "qbs": [

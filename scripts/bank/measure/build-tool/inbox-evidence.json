@@ -67,6 +67,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Browserify": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Buildroot": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Build_automation",
@@ -81,12 +89,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Cake": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "DUB": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
    "text": "Dub",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FAKE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "FASTBuild": [
@@ -191,6 +215,14 @@
    "text": "Xbuild",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "xmkmf": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "zc.buildout": [

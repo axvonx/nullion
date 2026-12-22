@@ -15,6 +15,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Abelian stabilizer problem algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Adiabatic Algorithms": [
   {
    "source": "https://quantumalgorithmzoo.org/",
@@ -45,6 +53,14 @@
    "text": "Algorithmic cooling",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Approximate quantum Fourier transform": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Boson Sampling": [
@@ -90,12 +106,12 @@
    "when": "2026-12-06"
   }
  ],
- "Feynman's algorithm": [
+ "Forrelation algorithm": [
   {
-   "source": "https://en.wikipedia.org/wiki/Feynman%27s_algorithm",
-   "text": "Feynman's algorithm",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Gaussian Boson Sampling": [
@@ -104,6 +120,14 @@
    "text": "GBS Gaussian Boson Sampling",
    "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Glued trees algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Gradient Estimation and Learning Polynomials": [
@@ -120,6 +144,14 @@
    "text": "group isomorphism",
    "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Grover–Rudolph state preparation": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "HOMFLY polynomial estimation": [
@@ -228,12 +260,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Kerenidis–Prakash recommendation algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Linear Combination of Unitaries (LCU)": [
   {
    "source": "https://arxiv.org/html/2407.05178v1",
    "text": "LCU Linear Combination of Unitaries",
    "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MNRS quantum walk framework": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "QGAN": [
@@ -300,6 +348,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Quantum natural gradient": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Quantum simulation by qubitization": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Quantum walk": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Quantum_algorithms",
@@ -329,6 +393,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Recursive Fourier sampling": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Semiclassical quantum Fourier transform": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Solovay–Kitaev algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
@@ -352,6 +432,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Taylor series Hamiltonian simulation": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Triangle finding algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
@@ -366,6 +454,14 @@
    "text": "Trotterized Hamiltonian Simulation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "quantum phase estimation": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

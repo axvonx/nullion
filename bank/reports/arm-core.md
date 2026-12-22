@@ -228,3 +228,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/arm-core.md: 1.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 04:44 UTC (Sonnet; its 14 unsure to Opus, which answered 14; precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.))
+
+- Accepted into their suggested tiers as (auto), no source names them (31): ARM1156T2F-S, ARM11MPCore, ARM250, ARM60, ARM700, ARM7DI, ARM7DMI, ARM7TDI, ARM810, ARM9E-S, ARM9EJ-S, Apple Avalanche, Apple Everest, Apple Mistral, Apple Sawtooth, Apple Tempest, Apple Thunder, Apple Twister, Apple Typhoon, Apple Vortex, Apple Zephyr, Applied Micro Helix, Cavium ThunderX, Cavium ThunderX2, Marvell ThunderX3, Neoverse E2, Samsung M1, Samsung M2, Samsung M3, Samsung M4, Samsung M5.
+- Folded into an existing answer as an alias (5): Kryo 200 -> Kryo, Kryo 300 -> Kryo, Kryo 400 -> Kryo, Kryo 500 -> Kryo, Kryo 600 -> Kryo.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/arm-core.md: 4.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:08 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): ARM1156, Cortex-X1C.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/arm-core.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

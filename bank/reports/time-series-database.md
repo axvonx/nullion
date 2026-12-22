@@ -191,3 +191,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/time-series-database.md: 9.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:04 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Amazon Managed Service for Prometheus, Azure Time Series Insights, Google Cloud Managed Service for Prometheus, Promscale.
+- Folded into an existing answer as an alias (3): InfluxDB 3 -> InfluxDB, InfluxDB Cloud -> InfluxDB, Timescale Cloud -> TimescaleDB.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/time-series-database.md: 4.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

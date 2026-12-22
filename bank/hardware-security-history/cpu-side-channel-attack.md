@@ -3,7 +3,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 > a named attack that infers secret data from CPU microarchitectural behaviour such as timing, caches or power, as described in papers or disclosures.
 
 ## Off-by-one
-- Spectre | Spectre (CVE-2017-5753, variant 1) | CVE-2017-5753 | Spectre variant 1 | Spectre-PHT-CA-OP | Spectre vulnerability | GPZ V1 | GPZ Variant 1 | Google Project Zero Variant 1 | Spectre bug (auto)
+- Spectre | Spectre (CVE-2017-5753, variant 1) | CVE-2017-5753 | Spectre variant 1 | Spectre-PHT-CA-OP | Spectre vulnerability | GPZ V1 | GPZ Variant 1 | Google Project Zero Variant 1 | Spectre bug | Spectre (CVE-2017-5715, variant 2) | CVE-2017-5715 | Spectre variant 2 (auto)
 - Meltdown | Rogue Data Cache Load | Meltdown (CVE-2017-5754) | CVE-2017-5754 | Meltdown v3 | Meltdown vulnerability | GPZ V3 | GPZ Variant 3 | Google Project Zero Variant 3 | Spectre3.0 | Meltdown bug | RDCL (auto)
 - Spectre-PHT (auto)
 
@@ -22,6 +22,9 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Kocher timing attack | Kocher (auto)
 - Speculative buffer overflows | Kiriansky and Waldspurger (auto)
 - MDS attacks (auto)
+- Bernstein's AES cache-timing attack (auto)
+- Correlation power analysis (auto)
+- Load+Reload (auto)
 
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
@@ -30,6 +33,20 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Software Grand Exposure | Brasser et al (auto)
 - MDSUM (CVE-2019-11091) | CVE-2019-11091 (auto)
 - Dedup Est Machina | Bosman et al (auto)
+- AnC (auto)
+- Branch Shadowing (auto)
+- Cache Template Attacks (auto)
+- CacheBleed (auto)
+- Collide+Probe (auto)
+- DRAMA (auto)
+- Half&Half (auto)
+- Hot Pixels (auto)
+- Jump Over ASLR (auto)
+- MemJam (auto)
+- Pathfinder (auto)
+- Prime+Scope (auto)
+- Reload+Refresh (auto)
+- SpectreRewind (auto)
 
 ## Heisenbug
 - VMSCAPE (auto)
@@ -95,6 +112,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - LazyFP (CVE-2018-3665) | CVE-2018-3665 (auto)
 - Bounds Check Bypass Store (CVE-2018-3693) | CVE-2018-3693 (auto)
 - Native BHI (auto)
+- TagBleed (auto)
 
 ## Bit Flip
 - NetSpectre
@@ -102,7 +120,4 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 
 ## Inbox
 - LoongLeak (suggested: heisenbug)
-- Spectre (CVE-2017-5715, variant 2) | CVE-2017-5715 (suggested: leak)
-- Osvik-Shamir-Tromer attack | Osvik et al (suggested: leak)
 - RSA-PAD (suggested: heisenbug)
-- Spectre variant 2 (suggested: leak)

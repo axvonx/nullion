@@ -3,7 +3,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 > Any named measure of similarity or distance between two strings, including alignment scores.
 
 ## Off-by-one
-- Levenshtein distance | Levenshtein | Levenshtein edit distance | Levenshtein detailed distance | Wagner–Fischer algorithm | adist | Levenshtein metric (auto)
+- Levenshtein distance | Levenshtein | Levenshtein edit distance | Levenshtein detailed distance | Wagner–Fischer algorithm | adist | Levenshtein metric | Weighted Levenshtein distance (auto)
 
 ## Works on my machine
 
@@ -17,7 +17,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - LCSseq | Longest common subsequence | LCS (auto)
 - Sorensen-Dice coefficient | Dice-Sørensen coefficient | Dice coefficient | Sorensen-Dice | Sørensen-Dice | Dice's coefficient | Sørensen–Dice coefficient | Sorensen | Dice | DSC | Sørensen index | Sørensen similarity index | Sorensen similarity index | Sorenson index | Dice similarity coefficient (auto)
 - Editex (auto)
-- Jaccard distance (auto)
+- Jaccard distance | Jaccard dissimilarity (auto)
 
 ## Memory leak
 - Longest common subsequence distance | LCS distance (auto)
@@ -28,17 +28,21 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Smith-Waterman | Smith–Waterman algorithm (auto)
 - Manhattan distance | Block distance or L1 distance or City block distance | Block distance | Taxicab distance | Manhattan (auto)
 - Fuzzy score (auto)
+- ALINE (auto)
+- Kondrak N-gram distance (auto)
+- Lempel-Ziv distance (auto)
+- Smith-Waterman-Gotoh (auto)
 
 ## Heisenbug
 - Lee distance | Lee metric (auto)
 - Gotoh's affine-gap alignment (auto)
 - Braun-Blanquet coefficient (auto)
-- Ruzicka similarity (auto)
-- normalized information distance (auto)
+- Ruzicka similarity | weighted Jaccard (auto)
+- normalized information distance | NID (auto)
 - Sokal-Sneath coefficient (auto)
-- mismatch kernel (auto)
-- local alignment kernel (auto)
-- Lowrance-Wagner distance (auto)
+- mismatch kernel | mismatch string kernel (auto)
+- local alignment kernel | LA kernel (auto)
+- Lowrance-Wagner distance | Lowrance-Wagner edit distance (auto)
 - compression-based dissimilarity measure | CDM (auto)
 - Lempel-Ziv Jaccard distance | LZJD (auto)
 - Kondrak n-gram similarity (auto)
@@ -48,7 +52,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Chapman mean length (auto)
 - Chapman length deviation (auto)
 - Mongeau-Sankoff distance (auto)
-- weighted degree kernel (auto)
+- weighted degree kernel | WD kernel | weighted degree string kernel (auto)
 - Russell-Rao coefficient (auto)
 - Sokal-Michener coefficient (auto)
 - Hamann coefficient (auto)
@@ -58,8 +62,8 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Monge-Elkan (auto)
 - indel distance | Indel (auto)
 - overlap coefficient | Szymkiewicz-Simpson coefficient (auto)
-- q-gram distance (auto)
-- longest common substring (auto)
+- q-gram distance | Ukkonen q-gram distance (auto)
+- longest common substring | Longest common subword (auto)
 - optimal string alignment distance | OSA | OSA distance | Optimal string alignment (auto)
 - Gotoh's algorithm | Gotoh (auto)
 - soft TF-IDF (auto)
@@ -68,17 +72,19 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Ochiai coefficient | Ochiai-Barkman coefficient | Otsuka-Ochiai coefficient | Ochiai (auto)
 - Kulczynski coefficient (auto)
 - Bray-Curtis dissimilarity | Bray-Curtis distance | Bray–Curtis (auto)
-- soft cosine measure (auto)
+- soft cosine measure | soft cosine similarity (auto)
 - strcmp95 (auto)
-- spectrum kernel (auto)
-- string subsequence kernel (auto)
+- spectrum kernel | spectrum string kernel (auto)
+- string subsequence kernel | SSK (auto)
 - greedy string tiling | GST (auto)
 - simple matching coefficient | SMC | Rand similarity coefficient (auto)
 - Ratcliff/Obershelp | Gestalt pattern matching (auto)
-- Strike a Match (auto)
+- Strike a Match | Simon White similarity (auto)
 - Trigram similarity (auto)
-- Most frequent k characters (auto)
+- Most frequent k characters | MFKC (auto)
 - Van der Loo (auto)
+- Sift3 (auto)
+- Ziv-Merhav cross parsing (auto)
 
 ## Bit Flip
 - normalized compression distance | NCD
@@ -86,3 +92,4 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 
 ## Inbox
 - Information distance (suggested: race)
+- Generalized Jaccard (suggested: leak)

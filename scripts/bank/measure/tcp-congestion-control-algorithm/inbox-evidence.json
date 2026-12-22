@@ -1,10 +1,34 @@
 {
+ "A-Reno": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "A2DTCP": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Appropriate Byte Counting": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc5681",
    "text": "RFC 3465",
    "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "BALIA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "BBR": [
@@ -39,12 +63,28 @@
    "when": "2026-12-06"
   }
  ],
+ "D2TCP": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "DECbit": [
   {
    "source": "https://en.wikipedia.org/wiki/DECbit",
    "text": "TCP congestion control technique",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "FAST TCP": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Generalized FAST TCP": [
@@ -70,6 +110,14 @@
    "when": "2026-12-06"
   }
  ],
+ "L2DCT": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Limited Slow-Start": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc9438",
@@ -78,11 +126,27 @@
    "when": "2026-12-06"
   }
  ],
+ "MPTCP LIA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "MaxNet": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OLIA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Proportional Rate Reduction (PRR)": [
@@ -117,10 +181,50 @@
    "when": "2026-12-06"
   }
  ],
+ "TCP Africa": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "TCP Alternative Backoff (ABE)": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc9438",
    "text": "https:// www .rfc- editor .org /info /rfc8511",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TCP LoLa": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "TCP Peach": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "TCP Santa Cruz": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "TCP Vegas": [
+  {
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001",
+   "text": "Vegas+ [ 37 ]",
    "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -133,19 +237,19 @@
    "when": "2026-12-06"
   }
  ],
+ "TCP-Libra": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "VCP": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Vegas+ [ 37 ]": [
-  {
-   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001",
-   "text": "Vegas+ [ 37 ]",
-   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Vegas-A [ 39 ]": [
@@ -177,6 +281,14 @@
    "text": "tcp_roccet.c",
    "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "wVegas": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

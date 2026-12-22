@@ -110,3 +110,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/complexity-class.md: 3.
 - Left for you in the Inbox: 26 (23 unsure, 0 proposed aliases, 1 titles to name, 2 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:15 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): BQP^A, NP^A, PSPACE^PSPACE, P^A.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/complexity-class.md: 0.
+- Left for you in the Inbox: 26 (23 unsure, 0 proposed aliases, 1 titles to name, 2 clash with a tiered name, 0 the matcher can't key: none).

@@ -173,3 +173,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - OmniLedger | Kokoris-Kogias et al (suggested: race) — Sharded ledger system; its consensus protocol is ByzCoinX, so OmniLedger is the product
 - TTP | Kopetz and Grunsteidl (suggested: heisenbug) — Time-Triggered Protocol is a fieldbus communication protocol, not a consensus algorithm.
+
+## 2026-12-22
+
+- Casper the Friendly Ghost (suggested: race) — Cartoon ghost, not a protocol.
+- Conflux (suggested: race) — Public blockchain system; its protocol is Tree-Graph/GHAST, products are out

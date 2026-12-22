@@ -81,3 +81,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
 - Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:47 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Banquet, CFS, CSI-FiSh, De Feo-Jao-Plût signature, Durandal, FORS, HORS, HORST, Peregrine, SFLASH, SOLMAE, SQIsignHD, SeaSign, Stern signature scheme, Véron signature scheme.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (2): SQIsign2D-East -> SQIsign, SQIsign2D-West -> SQIsign.
+- Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 1.
+- Left for you in the Inbox: 4 (1 unsure, 2 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -198,3 +198,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/distributed-hash-table.md: 7.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:23 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Chord#, D1HT, DHash, Distance Halving DHT, Dynomite, GlusterFS elastic hash, HyperCup, I2P NetDB, Meghdoot, Rainbow Skip Graph, ZHT.
+- Folded into an existing answer as an alias (2): Storj Kademlia -> Kademlia, libp2p Kademlia DHT -> Kademlia.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/distributed-hash-table.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

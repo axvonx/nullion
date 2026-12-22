@@ -1,4 +1,16 @@
 {
+ "Aiven for Apache Flink": [
+  {
+   "first_why": "Managed Flink service; scope lists managed services like Amazon's, but vendor offering of Flink uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Real managed Flink service; scope admits managed services like Amazon's."
+  }
+ ],
  "Apache Flume": [
   {
    "outcome": "rejected",
@@ -39,6 +51,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:35 UTC",
    "why": "Cannot verify what beava is"
+  },
+  {
+   "first_why": "Obscure project; cannot verify what it is.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Cannot verify what beava is"
   }
  ],
  "Brooklin": [
@@ -63,6 +85,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:35 UTC",
    "why": "Unclear which Bruin is meant; may be a batch pipeline tool"
+  },
+  {
+   "first_why": "Ambiguous name; unclear project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Unclear which Bruin is meant; may be a batch pipeline tool"
   }
  ],
  "COMA": [
@@ -74,6 +106,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot identify the COMA stream system"
+  },
+  {
+   "first_why": "Listed on Wikipedia stream processing page; COMA is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
    "why": "Cannot identify the COMA stream system"
   }
  ],
@@ -99,6 +141,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Incremental, continuously updating data transformation framework"
+  }
+ ],
+ "Confluent Cloud for Apache Flink": [
+  {
+   "first_why": "Managed Flink service by Confluent; scope allows managed services, but owner should decide on vendor variants.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Real Confluent managed Flink service; managed services are in scope."
   }
  ],
  "Databus": [
@@ -135,6 +189,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:35 UTC",
    "why": "Cannot identify which Flotilla project is meant"
+  },
+  {
+   "first_why": "Ambiguous; Flotilla may be a streaming project, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Cannot identify which Flotilla project is meant"
   }
  ],
  "Gazette": [
@@ -147,6 +211,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Gazette streaming broker with a stateful consumer processing framework"
+  }
+ ],
+ "Hydroflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Hydroflow is a real Rust dataflow runtime from Berkeley for distributed/streaming programs."
   }
  ],
  "Jubatus": [
@@ -168,6 +241,25 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:35 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:01 UTC",
+   "why": ""
+  }
+ ],
+ "Noria": [
+  {
+   "first_why": "Noria is a streaming dataflow database for materialized views; fits streaming databases but not classic stream processing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "MIT OSDI 2018 streaming dataflow system; the Wikipedia article is a namesake."
   }
  ],
  "RudderStack": [
@@ -177,6 +269,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "RudderStack is a customer data pipeline product, not a stream processing system."
+  }
+ ],
+ "SEEP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "SEEP is a real research stateful stream processing system from Imperial College."
   }
  ],
  "Scramjet Cloud Platform": [
@@ -191,6 +292,15 @@
    "why": "Scramjet's platform for running stream processing sequences"
   }
  ],
+ "Storm Trident": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Trident is a named high-level stream processing API/abstraction on Apache Storm."
+  }
+ ],
  "Straw": [
   {
    "first_why": "Straw is a Storm-based research prototype, but unverified.",
@@ -201,6 +311,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Straw real-time streaming search platform"
+  }
+ ],
+ "StreamBase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "StreamBase was a real commercial CEP and stream processing system, derived from Aurora."
   }
  ],
  "StreamSets Data Collector": [
@@ -239,6 +358,15 @@
    "why": "Netflix event collector and dispatcher; ingestion, not processing"
   }
  ],
+ "TimeStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "TimeStream is a Microsoft research system for low-latency stream processing in the cloud."
+  }
+ ],
  "Tributary": [
   {
    "first_why": "Ambiguous name; unclear which streaming project it denotes.",
@@ -263,6 +391,15 @@
    "why": "Facebook's Turbine stream processing management platform"
   }
  ],
+ "ZIO Streams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "ZIO Streams is a named Scala streaming library, comparable to Akka Streams."
+  }
+ ],
  "faucet-stream": [
   {
    "first_why": "Obscure library; cannot verify as stream processing.",
@@ -272,6 +409,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot verify faucet-stream"
+  },
+  {
+   "first_why": "Obscure library; cannot verify as stream processing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
    "why": "Cannot verify faucet-stream"
   }
  ],
@@ -297,6 +444,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:35 UTC",
    "why": "Kafka continuation library; stream processing role unclear"
+  },
+  {
+   "first_why": "Kafka continuation library, likely not a stream processor; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Kafka continuation library; stream processing role unclear"
   }
  ],
  "mq-bridge": [
@@ -309,6 +466,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:35 UTC",
    "why": "Cannot verify whether it processes streams or only bridges brokers"
+  },
+  {
+   "first_why": "Message bridge, likely a broker connector rather than a processor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Cannot verify whether it processes streams or only bridges brokers"
   }
  ],
  "yasdb": [
@@ -320,6 +487,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot verify yasdb"
+  },
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
    "why": "Cannot verify yasdb"
   }
  ]

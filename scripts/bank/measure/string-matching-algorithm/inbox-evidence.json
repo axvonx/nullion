@@ -23,6 +23,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Baeza-Yates-Perleberg": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Berry–Ravindran algorithm": [
   {
    "source": "https://ligm.univ-eiffel.fr/~lecroq/string/",
@@ -77,6 +85,14 @@
    "text": "KMP Skip Search algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Karp-Miller-Rosenberg": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Knuth-Morris-Pratt": [
@@ -135,6 +151,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Sellers algorithm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Shift-Or": [
   {
    "source": "https://ligm.univ-eiffel.fr/~lecroq/string/",
@@ -157,6 +181,14 @@
    "text": "String Matching on Ordered Alphabets algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Teddy": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Tuned Boyer-Moore algorithm": [
@@ -183,12 +215,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Ukkonen's cutoff": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Zhu-Takaoka algorithm": [
   {
    "source": "https://ligm.univ-eiffel.fr/~lecroq/string/",
    "text": "Zhu-Takaoka algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "r-index": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

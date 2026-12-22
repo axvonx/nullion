@@ -24,6 +24,10 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Sarah Jamie Lewis (auto)
 - Edith Windsor (auto)
 - Peter Scott-Morgan (auto)
+- Anna Anthropy | Auntie Pixelante (auto)
+- David Bohnett (auto)
+- Martine Rothblatt (auto)
+- Naomi Ceder (auto)
 
 ## Heisenbug
 - Luca Trevisan (auto)
@@ -45,3 +49,6 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 ## Bit Flip
 - Rebecca Heineman
   note: Rebecca Heineman won the 1980 Atari National Space Invaders Championship, widely cited as the first national video game tournament, and went on to co-found Interplay.
+
+## Inbox
+- Chris Hughes (suggested: leak)

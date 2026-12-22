@@ -184,6 +184,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/keyboard-layout.md: 2.
 - Left for you in the Inbox: 4 (1 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:35 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): AdNW, Asset, Belgian AZERTY, Bulgarian BDS, Canary, Hands Down, KOY, MTGAP, Polish Programmers, Probhat, Sturdy, Swiss QWERTZ, Tarmak, Zhuyin.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 1.
+- Left for you in the Inbox: 5 (2 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## keyboard-layout
 _Name a keyboard layout_
 

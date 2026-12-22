@@ -1,4 +1,16 @@
 {
+ "ACDC": [
+  {
+   "first_why": "No known ODE solver by this name; likely a namesake",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "ACDC: Cash-Wright Fortran continuation BVP code for singularly perturbed problems"
+  }
+ ],
  "BDF (dense output)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -6,6 +18,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
+   "why": ""
+  }
+ ],
+ "Blanes-Moan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Blanes-Moan symplectic partitioned Runge-Kutta methods"
   }
  ],
  "Bulirsch–Stoer method": [
@@ -63,6 +91,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Named collocation method for ODE boundary-value and optimal-control problems."
+  },
+  {
+   "first_why": "Pseudospectral method is mainly for PDEs/BVPs; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Named collocation method for ODE boundary-value and optimal-control problems."
   }
  ],
  "Crank–Nicolson method": [
@@ -72,6 +110,82 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Crank–Nicolson is a named implicit ODE integrator (trapezoidal rule)."
+  }
+ ],
+ "DDRIV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "SLATEC DDRIV ODE driver package"
+  }
+ ],
+ "DDVERK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Enright's DDE solver built on DVERK"
+  }
+ ],
+ "DE/STEP/INTRP": [
+  {
+   "first_why": "Shampine-Gordon DE code's routine triple, not a single name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Shampine-Gordon",
+   "outcome": "left: alias of 'Shampine-Gordon', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "DE/STEP/INTRP routines form the Shampine-Gordon Adams code"
+  }
+ ],
+ "DEABM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "SLATEC Adams-Bashforth-Moulton solver"
+  }
+ ],
+ "DEBDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "SLATEC BDF stiff solver"
+  }
+ ],
+ "DKLAG6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Thompson and Corwin's DDE solver"
+  }
+ ],
+ "DVERK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Verner Runge-Kutta 6(5) code (IMSL/Hull-Enright-Jackson)"
+  }
+ ],
+ "FATODE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Fortran adjoint ODE solver package"
   }
  ],
  "FEHLBERG_13_7_8": [
@@ -134,6 +248,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:33 UTC",
    "why": "Khashin table label, possibly Hairer-Nørsett-Wanner tableau; cannot confirm."
+  },
+  {
+   "first_why": "HNV is a Runge-Kutta scheme name on Khashin's page; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Khashin table label, possibly Hairer-Nørsett-Wanner tableau; cannot confirm."
   }
  ],
  "Hairer4": [
@@ -148,12 +272,28 @@
    "why": "Hairer's fourth-order SDIRK method, a named OrdinaryDiffEq stiff solver."
   }
  ],
+ "Hamming's method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Hamming predictor-corrector multistep method"
+  }
+ ],
  "Heun's method (second order)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
    "why": ""
   }
  ],
@@ -164,6 +304,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
+   "why": ""
+  }
+ ],
+ "KenCarp4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Kennedy-Carpenter ARK4 IMEX method"
   }
  ],
  "Kutta method": [
@@ -176,6 +332,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Kutta's third-order method is a real named Runge-Kutta scheme."
+  },
+  {
+   "first_why": "Kutta method is real; GIKutta is a SciML wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Kutta's third-order method is a real named Runge-Kutta scheme."
+  }
+ ],
+ "LIMEX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Extrapolation code for linearly implicit DAEs/ODEs"
   }
  ],
  "Lie group integrator": [
@@ -194,6 +369,45 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Local linearization methods are named integrators for ODEs."
+  }
+ ],
+ "MEBDFI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Modified extended BDF solver for implicit systems"
+  }
+ ],
+ "Mathcad odesolve": [
+  {
+   "first_why": "Mathcad function wrapper; borderline as a named solver",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Mathcad's built-in Odesolve function is a named ODE solver routine"
+  }
+ ],
+ "Merson's method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Merson's Runge-Kutta method"
+  }
+ ],
+ "NDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Numerical differentiation formulas, the multistep family behind ode15s"
   }
  ],
  "Nonstandard finite difference scheme": [
@@ -217,6 +431,15 @@
    "why": "Numerov's method is a real multistep-style integrator for second-order ODEs."
   }
  ],
+ "ODEX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Hairer's extrapolation code"
+  }
+ ],
  "Operator splitting": [
   {
    "first_why": "Splitting methods are ODE integrators, but the line names a package; owner should decide.",
@@ -229,6 +452,33 @@
    "why": "Operator splitting (Lie-Trotter, Strang) is a real ODE integration method family."
   }
  ],
+ "Orthogonal collocation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Collocation method for BVPs and ODEs"
+  }
+ ],
+ "PASVA3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Lentini-Pereyra boundary-value ODE code"
+  }
+ ],
+ "PETSc TS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "PETSc time-stepping ODE/DAE solver library"
+  }
+ ],
  "PRK": [
   {
    "first_why": "PRK is a SciML package name for parallel RK; ambiguous term.",
@@ -239,6 +489,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Parallel/partitioned Runge-Kutta methods; SciML ships the OrdinaryDiffEqPRK solver package."
+  }
+ ],
+ "PSIDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Parallel stiff ODE/DAE solver"
   }
  ],
  "Parallel Diagonally Implicit Runge-Kutta Methods": [
@@ -382,6 +641,24 @@
    "why": "Generic stages/order label in Khashin's table, a description not a name."
   }
  ],
+ "RKSUITE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Brankin-Gladwell-Shampine Runge-Kutta suite"
+  }
+ ],
+ "Ralston's method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Ralston's optimal-error Runge-Kutta method"
+  }
+ ],
  "Reversible reference system propagation algorithm (RESPA)": [
   {
    "first_why": "Multiple time-step integrator for molecular dynamics ODEs; borderline, Verlet-like family.",
@@ -404,6 +681,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Runge's second-order method is a real named one-step method."
+  },
+  {
+   "first_why": "Runge's method is real; GIRunge is a wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Runge's second-order method is a real named one-step method."
   }
  ],
  "Runge-Kutta 3/8 method": [
@@ -415,6 +702,16 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
+   "why": "Kutta's 3/8-rule fourth-order Runge-Kutta method is a real named method."
+  },
+  {
+   "first_why": "Kutta's 3/8 rule is real; mapping to GIRK438 is not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
    "why": "Kutta's 3/8-rule fourth-order Runge-Kutta method is a real named method."
   }
  ],
@@ -428,6 +725,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "ARKODE Butcher-table constant passed as parameter, not a typed solver name."
+  }
+ ],
+ "STRIDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Burrage-Butcher-Chipman implicit RK code"
   }
  ],
  "Strang splitting": [
@@ -452,6 +758,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "SSPRK3 (Shu-Osher) is a well-known named ODE time integrator."
+  },
+  {
+   "first_why": "SSPRK3 is a real method; GISSPRK3 is a wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "SSPRK3 (Shu-Osher) is a well-known named ODE time integrator."
+  }
+ ],
+ "TR-BDF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Trapezoidal rule/BDF2 composite stiff method"
   }
  ],
  "TRBDF2_3_3_2": [
@@ -462,6 +787,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "TRBDF2_3_3_2 is a SciML variant of TR-BDF2."
+  },
+  {
+   "of": "TR-BDF2",
+   "outcome": "left: alias of 'TR-BDF2', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "DifferentialEquations.jl implementation variant of TR-BDF2"
   }
  ],
  "Variational integrator": [
@@ -512,6 +845,33 @@
    "why": "Combined doc heading, not one name; Verner methods belong on their own line."
   }
  ],
+ "Wisdom-Holman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Wisdom-Holman symplectic mapping integrator"
+  }
+ ],
+ "deSolve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "R package for solving differential equations"
+  }
+ ],
+ "diffrax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "JAX differential equation solver library"
+  }
+ ],
  "mstep": [
   {
    "first_why": "mstep is a SciML multistep solver name; unclear.",
@@ -522,6 +882,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:33 UTC",
    "why": "No known SciML solver by this name; may be a scraped fragment."
+  },
+  {
+   "first_why": "mstep is a SciML multistep solver name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "No known SciML solver by this name; may be a scraped fragment."
   }
  ],
  "ode23 (Bogacki–Shampine BS3)": [
@@ -530,6 +900,13 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
    "why": ""
   }
  ],
@@ -540,6 +917,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
+   "why": ""
   }
  ],
  "ode23t (trapezoidal rule)": [
@@ -548,6 +932,13 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
    "why": ""
   }
  ],
@@ -559,6 +950,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "ode23tb is MATLAB's TR-BDF2 implementation."
+  },
+  {
+   "first_why": "MATLAB ode23tb implements TR-BDF2; the line is a combined phrase, not a typeable name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "ode23tb is a real MATLAB stiff solver; the parenthetical just glosses TR-BDF2"
   }
  ],
  "ode45 (Dormand–Prince)": [
@@ -568,6 +969,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
+   "why": ""
+  }
+ ],
+ "ode89": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "MATLAB Verner 9(8) Runge-Kutta solver"
   }
  ],
  "predictor–corrector method": [
@@ -586,6 +1003,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
+   "why": ""
   }
  ],
  "rkMethod (deSolve)": [
@@ -595,6 +1019,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:45 UTC",
+   "why": ""
+  }
+ ],
+ "torchdiffeq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "PyTorch differentiable ODE solver library"
   }
  ]
 }

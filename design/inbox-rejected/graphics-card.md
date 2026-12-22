@@ -38,3 +38,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - PowerVR Rogue (suggested: race) — Rogue is PowerVR's Series6+ microarchitecture; microarchitectures are out of scope
+
+## 2026-12-22
+
+- GeForce 6600 GT Dual (suggested: heisenbug) — Partner-made dual-GPU board (Gigabyte 3D1), excluded by scope
+- GeForce 6800 GT Dual (suggested: heisenbug) — Partner-made dual-GPU board, excluded by scope
+- GeForce 9600 GTX (suggested: leak) — XFX partner-specific board, excluded by scope
+- GeForce GTX 460 X2 (suggested: race) — Partner-made dual-GPU board, excluded by scope
+- GeForce GTX 560 Ti X2 (suggested: heisenbug) — Partner-made dual-GPU board, excluded by scope
+- GeForce GTX 760 X2 (suggested: heisenbug) — Partner-made dual-GPU board (ASUS), excluded by scope
+- Matrox Millennium G800 (suggested: race) — Never released; no product shipped
+- Radeon 8500XT (suggested: race) — Planned chip, never released as a product
+- Radeon HD 2900 XTX (suggested: heisenbug) — Prototype only, never shipped
+- Radeon HD 4800 X2 (suggested: leak) — Informal grouping of the HD 4870 X2 and 4850 X2
+- Radeon R9 390X2 (suggested: race) — Partner-only dual board (PowerColor Devil 13), not an AMD SKU
+- Radeon X700 XT (suggested: leak) — Never released per source
+- TITAN ADA (suggested: heisenbug) — Rumoured name only; NVIDIA never announced a product by this name.

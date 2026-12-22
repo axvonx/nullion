@@ -178,3 +178,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/disassembler.md: 1.
 - Left for you in the Inbox: 5 (4 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:22 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): DREAM (DREAM is a real decompiler (DREAM, 'No More Gotos', Yakdan et al.), but no source line supports it here, only a disambiguation page. Unsure the bare name is how people say it, so reject.); Online Disassembler (ODA is a real web-based disassembler, but the listed answer is the generic phrase, with its alias a URL. ODA would be the name. A generic description is not a name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): UQBT, LDasm, Dare, JustDecompile, Medusa, Metasm, W32Dasm, ded, dedexer, dewolf, libopcodes.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/disassembler.md: 1.
+- Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

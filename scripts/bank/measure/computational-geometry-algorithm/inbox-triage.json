@@ -8,6 +8,49 @@
    "why": "Beam tracing is a named geometric ray-tracing variant using polygonal beams."
   }
  ],
+ "Chaikin's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Chaikin's corner-cutting curve subdivision is a real, named geometric algorithm."
+  }
+ ],
+ "Chazelle–Edelsbrunner algorithm": [
+  {
+   "first_why": "Chazelle–Edelsbrunner is real for segment intersection, but the name is rarely used alone.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Optimal 1992 segment intersection algorithm, cited by this name"
+  }
+ ],
+ "Clarkson–Shor algorithm": [
+  {
+   "first_why": "Clarkson–Shor randomized incremental technique is real, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Clarkson–Shor randomized incremental hull/intersection algorithms; a named method"
+  }
+ ],
+ "Clarkson–Shor segment intersection": [
+  {
+   "of": "Clarkson–Shor algorithm",
+   "outcome": "left: alias of 'Clarkson–Shor algorithm', which is no tiered answer",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Same Clarkson–Shor work applied to segment intersection; variant naming."
+  }
+ ],
  "Convex layers": [
   {
    "first_why": "Convex layers is a structure; onion peeling algorithm is the method.",
@@ -51,6 +94,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Named skeletonization algorithm on Wikipedia computer graphics algorithms list."
+  }
+ ],
+ "Divide-and-conquer convex hull": [
+  {
+   "first_why": "Generic descriptive name; Preparata–Hong divide and conquer hull is the named one.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Generic description; the named method is Preparata–Hong"
   }
  ],
  "Dubins path": [
@@ -110,6 +165,18 @@
    "why": "Theorem or problem, not a named algorithm"
   }
  ],
+ "Incremental convex hull": [
+  {
+   "first_why": "Descriptive name of a technique, not clearly a distinct named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Generic description of a technique, not a named algorithm"
+  }
+ ],
  "Jump flooding algorithm": [
   {
    "first_why": "Named distance-transform/Voronoi method, but raster GPU technique; borderline.",
@@ -142,6 +209,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:26 UTC",
    "why": "Same CGAL Kinetic Shape Partition method; ID string variant."
+  },
+  {
+   "first_why": "Kinetic shape partition is a real CGAL method, but the listed string is an odd identifier.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Real kinetic partitioning method (Bauchet–Lafarge) documented in CGAL; the odd string is only a package ID"
   }
  ],
  "Kinetic Surface Reconstruction": [
@@ -168,6 +245,15 @@
    "why": "Named kinetic polygon partitioning method by Bauchet and Lafarge"
   }
  ],
+ "Lang simplification": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Lang simplification is a known line simplification algorithm in GIS."
+  }
+ ],
  "Largest Inscribed k-gon": [
   {
    "first_why": "CGAL package/demo title for largest inscribed k-gon; library-derived, not clearly an algorithm name.",
@@ -180,6 +266,15 @@
    "why": "Problem or shape name from a CGAL demo, not a method"
   }
  ],
+ "Lee–Preparata chain method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Lee–Preparata chain method is a real point location algorithm."
+  }
+ ],
  "Local convex hull": [
   {
    "first_why": "Local convex hull is a concept/algorithm for hull approximation; unclear.",
@@ -189,6 +284,16 @@
    "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "LoCoH, a named method building unions of local hulls"
+  },
+  {
+   "first_why": "Local convex hull is a concept/algorithm for hull approximation; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
    "why": "LoCoH, a named method building unions of local hulls"
   }
  ],
@@ -202,6 +307,52 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:26 UTC",
    "why": "Unknown name; cannot verify what it refers to"
+  },
+  {
+   "first_why": "MAE1 is obscure; Wikipedia list entry, can't verify as geometric algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Unknown name; cannot verify what it refers to"
+  }
+ ],
+ "Maillot clipping": [
+  {
+   "first_why": "Maillot's polygon clipping exists (Maillot 1992), but is obscure; unsure of exact name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Maillot's polygon clipping algorithm, Graphics Gems III, 1992"
+  }
+ ],
+ "Megiddo's algorithm": [
+  {
+   "first_why": "Megiddo's prune-and-search for linear programming is real, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.)",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Megiddo's linear-time LP and enclosing-circle prune-and-search algorithm"
+  }
+ ],
+ "Mulmuley's segment intersection": [
+  {
+   "first_why": "Mulmuley's randomized segment intersection is real, but the name is not standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.)",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Mulmuley's randomized segment intersection algorithm, real named method"
   }
  ],
  "Nearest neighbour algorithm": [
@@ -211,6 +362,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Generic heuristic (TSP/ML); not specifically computational geometry; too ambiguous."
+  }
+ ],
+ "O'Rourke's minimum bounding box": [
+  {
+   "first_why": "Real rotating-calipers-based box method by O'Rourke, but not a common name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "O'Rourke's 1985 minimal enclosing box algorithm in 3D"
+  }
+ ],
+ "Opheim simplification": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Opheim simplification is a known polyline simplification algorithm."
   }
  ],
  "Optimal Transportation Curve Reconstruction": [
@@ -273,6 +445,15 @@
    "why": "Generic operation name or package title"
   }
  ],
+ "Quadric error metrics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Quadric error metrics (Garland–Heckbert) is a named mesh simplification method."
+  }
+ ],
  "RANSAC": [
   {
    "first_why": "RANSAC is a robust fitting method, used in geometry but not strictly computational geometry.",
@@ -282,6 +463,16 @@
    "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
+   "why": "Named method fitting geometric primitives to point sets"
+  },
+  {
+   "first_why": "RANSAC is a robust fitting method, used in geometry but not strictly computational geometry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
    "why": "Named method fitting geometric primitives to point sets"
   }
  ],
@@ -297,6 +488,24 @@
    "why": "Common name for the crossing-number point-in-polygon test"
   }
  ],
+ "Ritter's bounding sphere": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Ritter's bounding sphere algorithm is a well-known enclosing shape method."
+  }
+ ],
+ "Sarnak–Tarjan persistent point location": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Sarnak–Tarjan persistent search tree point location is a named classic method."
+  }
+ ],
  "Seidel's algorithm": [
   {
    "outcome": "accepted",
@@ -306,6 +515,27 @@
    "why": "Seidel's algorithm (randomized LP/trapezoidal decomposition) is named in scope."
   }
  ],
+ "Seidel's triangulation algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Seidel's randomized polygon triangulation algorithm is a real, named method."
+  }
+ ],
+ "Sloan's algorithm": [
+  {
+   "first_why": "Sloan's algorithm exists for Delaunay and also for bandwidth reduction; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Sloan's 1987 fast Delaunay triangulation algorithm; this category resolves the ambiguity"
+  }
+ ],
  "Warnock algorithm": [
   {
    "outcome": "left: the precision guard flagged it (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
@@ -313,6 +543,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Warnock's area-subdivision hidden surface algorithm; named geometric visibility method."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Warnock algorithm is a real hidden-surface area-subdivision algorithm; found in Wikipedia category."
   }
  ],
  "Well-separated pair decomposition": [
@@ -325,6 +562,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Decomposition or data structure, not a method"
+  }
+ ],
+ "Zhao–Saalfeld": [
+  {
+   "first_why": "Zhao–Saalfeld is a real line simplification algorithm, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.)",
+   "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:16 UTC",
+   "why": "Zhao–Saalfeld sleeve-fitting polyline simplification algorithm"
   }
  ],
  "k-nearest neighbors algorithm": [

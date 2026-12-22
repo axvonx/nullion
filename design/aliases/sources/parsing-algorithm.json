@@ -380,6 +380,20 @@
    "redirect": true,
    "to": "Augmented transition network"
   },
+  "BC parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BC parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CKY parsing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -436,6 +450,20 @@
    "redirect": true,
    "to": "Earley parser"
   },
+  "GHR algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GHR parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GLR parsing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -457,6 +485,13 @@
    "redirect": true,
    "to": "GLR parser"
   },
+  "Knuth LR parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "LALR(1) parsing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -470,6 +505,13 @@
    "rcats": [],
    "redirect": true,
    "to": "LL parser"
+  },
+  "LLR parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "LR grammar": {
    "disambiguation": false,
@@ -608,6 +650,13 @@
    "redirect": false,
    "to": null
   },
+  "binarised right-nulled GLR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "generalized left-to-right rightmost derivation parser": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -630,6 +679,20 @@
    "to": "Scannerless parsing"
   },
   "look-ahead, left-to-right, rightmost derivation parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "probabilistic CKY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "right-nulled GLR": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

@@ -32,3 +32,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Strong consistency (suggested: npe) — Generic term for strict replica consistency, not a specific named memory model.
 - Vector-field consistency (suggested: heisenbug) — Replica consistency for multiplayer games, not a shared-memory ordering model.
 - Safe semantics (suggested: heisenbug) — Lamport single-register semantics, not ordering across locations; like coherence
+
+## 2026-12-22
+
+- Speculative sequential consistency (suggested: heisenbug) — Hardware implementation technique for enforcing SC, not a model.
+- Quiescent consistency (suggested: heisenbug) — Concurrent-object correctness condition, not a memory ordering model.
+- Regular register (suggested: heisenbug) — Lamport register semantics level, not a memory consistency model.
+- x86-CC (suggested: heisenbug) — x86-CC is not an established model name; x86-TSO is the real one.

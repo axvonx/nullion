@@ -154,6 +154,20 @@
    "when": "2026-12-06"
   }
  ],
+ "BFF": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "BFF (Basic Fuzzing Framework)": [
   {
    "source": "https://github.com/secfigo/Awesome-Fuzzing",
@@ -461,6 +475,14 @@
    "when": "2026-12-06"
   }
  ],
+ "GDBFuzz": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Gramfuzz": [
   {
    "source": "https://github.com/secfigo/Awesome-Fuzzing",
@@ -483,6 +505,14 @@
    "text": "Grizzly",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HALucinator": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Hawkeye": [
@@ -605,6 +635,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LibAFL": [
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "libafl_libfuzzer",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "MALintent": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -667,6 +705,22 @@
    "text": "MiniFuzz",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Montage": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Moonshine": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Mutiny": [
@@ -819,6 +873,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Snowboard": [
+  {
+   "source": "model memory",
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SpecFuzz": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -933,14 +995,6 @@
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
    "text": "autofz",
-   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "libafl_libfuzzer": [
-  {
-   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
-   "text": "libafl_libfuzzer",
    "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

@@ -1121,12 +1121,26 @@
   }
  },
  "names": {
+  "ABL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ABL"
+  },
   "ANN": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "ANN"
+  },
+  "ARA*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Accepting state": {
    "disambiguation": false,
@@ -1183,6 +1197,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Any-angle path planning"
+  },
+  "BDI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BDI"
   },
   "Behavior model": {
    "disambiguation": false,
@@ -1523,6 +1544,13 @@
    "redirect": true,
    "to": "Floyd–Warshall algorithm"
   },
+  "GAIL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "GAIL"
+  },
   "GVGP": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1578,6 +1606,20 @@
    "redirect": true,
    "to": "Contraction hierarchies"
   },
+  "IAUS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Institute for Architecture and Urban Studies"
+  },
+  "ISMCTS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Informed RRT*": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1601,6 +1643,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Killer heuristic"
+  },
+  "LPA*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lifelong Planning A*"
   },
   "Leveled gameplay": {
    "disambiguation": false,
@@ -1690,6 +1739,15 @@
    "redirect": true,
    "to": "Endgame tablebase"
   },
+  "NeuroEvolution of Augmenting Topologies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Neuroevolution of augmenting topologies"
+  },
   "Opsive Behavior Designer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1739,6 +1797,13 @@
    "redirect": true,
    "to": "Decision tree"
   },
+  "RHEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "RL agent": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1766,6 +1831,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Radiant AI"
+  },
+  "Rainbow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Rainbow"
   },
   "Rapidly-exploring random graph": {
    "disambiguation": false,
@@ -1885,6 +1957,17 @@
    "rcats": [],
    "redirect": true,
    "to": "Dijkstra's algorithm"
+  },
+  "STRIPS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations",
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Strip"
   },
   "Separation": {
    "disambiguation": true,
@@ -2119,12 +2202,26 @@
    "redirect": false,
    "to": null
   },
+  "occupancy grid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occupancy grid mapping"
+  },
   "saddle point": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Saddle point"
+  },
+  "social force model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Crowd simulation"
   },
   "state machine": {
    "disambiguation": false,

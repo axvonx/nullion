@@ -8,7 +8,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Swendsen–Wang algorithm (auto)
 
 ## Null pointer exception
-- Gibbs sampling | Gibbs sampler | Gibbs (auto)
+- Gibbs sampling | Gibbs sampler | Gibbs | Systematic-scan Gibbs sampler | Systematic-scan Gibbs (auto)
 - Hamiltonian Monte Carlo | HMC | Hybrid Monte Carlo | Hamiltonian MC | Hamiltonian Monte Carlo (HMC) | HMC family | Multinomial HMC | mhmc / multinomial_hmc | Uncalibrated Hamiltonian Monte Carlo | class UncalibratedHamiltonianMonteCarlo | windowed adaptive HMC | Snaper HMC | sample_snaper_hmc (auto)
 - No-U-Turn Sampler | NUTS | No-U-Turn | No-U-Turn Sampler (NUTS) | pymc.step_methods.hmc.NUTS | windowed adaptive NUTS (auto)
 - random-walk Metropolis | RWM | Random-walk Metropolis-Hastings | rmh | Normal random walk Metropolis | additive_step_random_walk / normal_random_walk (auto)
@@ -16,6 +16,10 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 ## Memory leak
 - Preconditioned Hamiltonian Monte Carlo | Preconditioned HMC (auto)
 - Polya-Gamma Gibbs sampler | pymc.PolyaGamma (auto)
+- Adaptive MALA (auto)
+- DREAM | Differential Evolution Adaptive Metropolis (auto)
+- Glauber dynamics (auto)
+- Metropolis-Hastings-Green (auto)
 
 ## Race condition
 - Adaptive Mixture Metropolis | AMM (auto)
@@ -33,6 +37,16 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Pseudo-marginal Metropolis–Hastings algorithm (auto)
 - Schrödinger–Föllmer sampler | schrodinger_follmer (auto)
 - Metropolis light transport | MLT (auto)
+- Adaptive rejection Metropolis sampling | ARMS (auto)
+- Carlin-Chib method (auto)
+- Event-chain Monte Carlo | ECMC (auto)
+- Evolutionary Monte Carlo | EMC (auto)
+- Kawasaki dynamics (auto)
+- Population MCMC (auto)
+- Split HMC (auto)
+- Split-merge sampler (auto)
+- Underdamped Langevin Monte Carlo | ULMC (auto)
+- Walk move (auto)
 
 ## Heisenbug
 - demon algorithm | Creutz demon (auto)
@@ -61,7 +75,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - random-scan Gibbs (auto)
 - collapsed Gibbs (auto)
 - stretch move | affine-invariant ensemble sampler (auto)
-- Metropolis-adjusted Langevin algorithm | MALA (auto)
+- Metropolis-adjusted Langevin algorithm | MALA | Langevin Monte Carlo (auto)
 - Riemannian HMC | RMHMC (auto)
 - dynamic HMC | dynamic Hamiltonian Monte Carlo (auto)
 - heat-bath (auto)
@@ -112,6 +126,19 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Particle Markov chain Monte Carlo | Particle MCMC | PMCMC (auto)
 - Laplace HMC | blackjax.mcmc.laplace_hmc (auto)
 - Marginal Latent Gaussian | blackjax.mcmc.marginal_latent_gaussian (auto)
+- ChEES-HMC (auto)
+- Directed loop algorithm (auto)
+- Griddy Gibbs (auto)
+- Invaded cluster algorithm (auto)
+- Kernel adaptive Metropolis-Hastings (auto)
+- Latent slice sampling (auto)
+- Microcanonical Hamiltonian Monte Carlo (auto)
+- Neal's Algorithm 8 (auto)
+- Particle Gibbs with ancestor sampling | PGAS (auto)
+- Polar slice sampler (auto)
+- Randomized HMC (auto)
+- Reflective slice sampling (auto)
+- Shrinking rank slice sampling (auto)
 
 ## Bit Flip
 - coupling from the past | CFTP
@@ -122,3 +149,4 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - NUTS (BlackJAX) | pymc.sampling.jax.sample_blackjax_nuts (suggested: heisenbug)
 - NUTS (NumPyro) | pymc.sampling.jax.sample_numpyro_nuts (suggested: race)
 - Differential Evolution Metropolis (DEMetropolis) | pymc.step_methods.DEMetropolis (suggested: race)
+- Loop algorithm (suggested: race)

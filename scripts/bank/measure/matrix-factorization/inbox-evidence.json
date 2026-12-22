@@ -71,6 +71,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LDL decomposition": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "LDLᵀ": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
@@ -109,6 +117,12 @@
    "text": "Matrix reduction algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LU decomposition (tridiagonal)": [
@@ -239,6 +253,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Symplectic SVD": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Tomasi–Kanade factorization": [
   {
    "source": "https://en.wikipedia.org/wiki/Tomasi%E2%80%93Kanade_factorization",
@@ -253,6 +275,22 @@
    "text": "ul",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "ULV decomposition": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Williamson normal form": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "banded LU (gbtrf)": [
@@ -323,6 +361,12 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "rank-revealing QR": [
@@ -345,6 +389,14 @@
    "text": "LinearAlgebra.LAPACK.geqrt3!",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "singular value decomposition": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "singular value decomposition (gesdd)": [

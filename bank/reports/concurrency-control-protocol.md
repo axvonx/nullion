@@ -185,3 +185,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/concurrency-control-protocol.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:17 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 9/10; flagged (stayed in the Inbox): ARIES/IM (ARIES/IM is a B-tree index management and recovery method (Mohan); it includes index concurrency control but is primarily a recovery algorithm, so it is out of scope. Memory only.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Altruistic locking, Cautious waiting, HyPer MVCC, LSA, MaaT, No-wait, Orthogonal key-value locking, Precision locking, Serialization graph testing, Wait-depth limited.
+- Folded into an existing answer as an alias (1): Tree protocol -> Silberschatz-Kedem tree locking.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/concurrency-control-protocol.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

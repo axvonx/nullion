@@ -16,6 +16,10 @@
  "Smith-Waterman": "Smith-Waterman local sequence alignment algorithm",
  "Manhattan distance": "Manhattan distance string similarity",
  "Fuzzy score": "fuzzy score string matching",
+ "ALINE": "ALINE phonetic alignment algorithm",
+ "Kondrak N-gram distance": "Kondrak n-gram distance string similarity",
+ "Lempel-Ziv distance": "Lempel-Ziv distance string compression",
+ "Smith-Waterman-Gotoh": "Smith-Waterman-Gotoh alignment affine gap",
  "Lee distance": "Lee distance sequence metric",
  "Gotoh's affine-gap alignment": "Gotoh affine gap sequence alignment",
  "Braun-Blanquet coefficient": "Braun-Blanquet similarity coefficient",
@@ -65,5 +69,7 @@
  "Trigram similarity": "trigram similarity string matching measure",
  "Most frequent k characters": "most frequent k characters string distance",
  "Van der Loo": "Van der Loo string distance stringdist R",
+ "Sift3": "Sift3 string distance algorithm",
+ "Ziv-Merhav cross parsing": "Ziv-Merhav cross parsing compression distance",
  "normalized compression distance": "normalized compression distance NCD string similarity"
 }

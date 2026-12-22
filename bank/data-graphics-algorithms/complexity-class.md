@@ -13,7 +13,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - coNP | coNP-complete (auto)
 - PSPACE | polynomial space | PSPACE-complete (auto)
-- ESPACE (auto)
+- ESPACE | NESPACE (auto)
 - NC^1 (auto)
 - NP ∩ coNP (auto)
 - REG | regular languages (auto)
@@ -41,6 +41,8 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - PQP (auto)
 - EXPH (auto)
 - NP-intermediate (auto)
+- NP^A (auto)
+- P^A (auto)
 
 ## Race condition
 - RL | randomized logspace | Randomized Logarithmic-space | RLP | Randomized Logarithmic-space Polynomial-time (auto)
@@ -330,7 +332,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - L^DET (auto)
 - LogFew (auto)
 - LogFewNL (auto)
-- MMSNP (auto)
+- MMSNP | monotone monadic strict NP (auto)
 - ModPH (auto)
 - Mod_3P (auto)
 - Mod_5P (auto)
@@ -424,6 +426,8 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - BP·PP (auto)
 - coCSL (auto)
 - APP (auto)
+- BQP^A (auto)
+- PSPACE^PSPACE (auto)
 
 ## Bit Flip
 - BQP_CTC

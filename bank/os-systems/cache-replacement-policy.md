@@ -18,12 +18,14 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - LFRU | Least Frequently Recently Used (auto)
 - Belady's MIN | Belady's | Bélády's algorithm (auto)
 - LIFO | Last In First Out (auto)
+- Round-robin (auto)
 
 ## Memory leak
 - Working Set (auto)
 
 ## Race condition
 - LFU with dynamic aging (auto)
+- WSClock (auto)
 
 ## Heisenbug
 - GreedyDual (auto)
@@ -82,7 +84,14 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - QD-LP (auto)
 - S4-FIFO (auto)
 - 3LCache | 3LCache 3lcache (auto)
+- EVA (auto)
+- LNC-R-W3 (auto)
+- Leeway (auto)
 
 ## Bit Flip
 - 2Q | Two-Queue | 2-queue
   note: PostgreSQL 8.0.2 replaced its ARC buffer replacement with 2Q because IBM held a patent on ARC, and 8.1 then moved to clock sweep.
+
+## Inbox
+- Aging (suggested: leak)
+- NFU (suggested: leak)

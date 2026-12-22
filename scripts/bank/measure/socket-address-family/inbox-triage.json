@@ -1,4 +1,22 @@
 {
+ "AF_COIP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "AF_COIP (connection-oriented IP) is defined in BSD socket headers."
+  }
+ ],
+ "AF_DATAKIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "AF_DATAKIT is a historical BSD family for Datakit."
+  }
+ ],
  "AF_SECURITY": [
   {
    "first_why": "Real Linux AF_ constant, but a pseudo-family for security callbacks, sentinel-like; owner should rule.",
@@ -9,6 +27,24 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "Historical Linux family for firewall upcalls (2.1.30–2.1.99), listed in address_families(7)."
+  }
+ ],
+ "AF_SIP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "AF_SIP (Simple Internet Protocol) appears in OpenBSD socket headers."
+  }
+ ],
+ "AF_TRUSTED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "AF_TRUSTED is a Solaris Trusted Extensions address family."
   }
  ]
 }

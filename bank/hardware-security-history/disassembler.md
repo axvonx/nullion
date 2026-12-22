@@ -57,6 +57,12 @@ id: disassembler · domain: hardware-security-history · status: approved
 - obj2asm | http://www.digitalmars.com/ctg/obj2asm.html (auto)
 - PE Explorer | http://www.heaventools.com/PE_Explorer_disassembler.htm (auto)
 - Relyze | https://www.relyze.com/overview.html (auto)
+- UQBT | University of Queensland Binary Translator (auto)
+- JustDecompile | Telerik JustDecompile (auto)
+- Medusa (auto)
+- Metasm (auto)
+- W32Dasm (auto)
+- libopcodes (auto)
 
 ## Heisenbug
 - Boomerang (auto)
@@ -96,6 +102,11 @@ id: disassembler · domain: hardware-security-history · status: approved
 - BeaEngine | https://github.com/BeaEngine/beaengine (auto)
 - rev.ng | rev.ng-c (auto)
 - Cerbero Profiler (auto)
+- LDasm | http://www.tucows.com/preview/59983/LDasm (auto)
+- Dare (auto)
+- ded (auto)
+- dedexer (auto)
+- dewolf (auto)
 
 ## Bit Flip
 - WDasm | Windows Disassembler
@@ -103,7 +114,6 @@ id: disassembler · domain: hardware-security-history · status: approved
 
 ## Inbox
 - angr (suggested: leak)
-- UQBT | University of Queensland Binary Translator (suggested: race)
 - Online Disassembler | http://www.onlinedisassembler.com (suggested: race)
-- LDasm | http://www.tucows.com/preview/59983/LDasm (suggested: heisenbug)
 - EDB (Evan's Debugger) | https://github.com/eteran/edb-debugger (suggested: heisenbug)
+- DREAM (suggested: heisenbug)

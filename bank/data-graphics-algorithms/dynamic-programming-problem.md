@@ -37,6 +37,8 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - longest bitonic subsequence | LBS (auto)
 - maximum sum increasing subsequence (auto)
 - longest palindromic substring | longest symmetric factor (auto)
+- House robber problem (auto)
+- Longest path problem in a DAG (auto)
 
 ## Memory leak
 - integer partition | Partition of an integer | Partition of a number | Partition of numbers | Partitions of an integer (auto)
@@ -55,6 +57,9 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Maximum Size Square Sub-matrix with All 1s | maximal square (auto)
 - RNA secondary structure prediction | RNA structure prediction (auto)
 - Binomial coefficient | n choose k | nCr (auto)
+- Dreyfus–Wagner algorithm (auto)
+- Earley parser | Earley algorithm (auto)
+- Inside–outside algorithm (auto)
 
 ## Heisenbug
 - optimal polygon triangulation (auto)
@@ -90,6 +95,10 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Maximum Sum Rectangle in a 2D Matrix (auto)
 - Minimum Insertions to Form a Palindrome (auto)
 - Ruzzo–Tompa algorithm (auto)
+- Hunt–Szymanski algorithm (auto)
+- Wagner–Whitin algorithm (auto)
+- Waterman–Eggert algorithm (auto)
+- Zuker algorithm (auto)
 
 ## Bit Flip
 - Knuth–Plass line breaking algorithm | Knuth–Plass algorithm

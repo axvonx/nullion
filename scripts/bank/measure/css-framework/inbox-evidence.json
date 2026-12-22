@@ -23,6 +23,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Atomic CSS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Bahunya": [
   {
    "source": "https://github.com/dbohdan/classless-css",
@@ -129,6 +137,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Cirrus CSS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Concise CSS": [
   {
    "source": "https://github.com/troxler/awesome-css-frameworks",
@@ -217,6 +233,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PaperCSS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SASS-ZERO": [
   {
    "source": "https://github.com/dbohdan/classless-css",
@@ -265,6 +289,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Topcoat": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Tufte CSS": [
   {
    "source": "https://github.com/troxler/awesome-css-frameworks",
@@ -295,12 +327,28 @@
    "when": "2026-12-06"
   }
  ],
+ "UnoCSS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "W3C Core Styles": [
   {
    "source": "https://github.com/dbohdan/classless-css",
    "text": "W3C Core Styles",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Writ": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "XP.css": [

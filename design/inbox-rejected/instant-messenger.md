@@ -84,3 +84,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Unmute (suggested: heisenbug) — Voice-message app, not text messaging
 - Zipit Wireless Messenger (suggested: heisenbug) — A hardware device, not a messenger service, client or protocol.
 - Zumbl (suggested: heisenbug) — Random stranger video chat site, not an instant messenger
+
+## 2026-12-22
+
+- KakaoGroup (suggested: heisenbug) — KakaoGroup is a corporate conglomerate; its messenger is KakaoTalk, a separate answer.

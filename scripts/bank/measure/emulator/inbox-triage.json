@@ -1,4 +1,13 @@
 {
+ "Amiberry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Amiga emulator (UAE fork), packaged by distributions."
+  }
+ ],
  "BASin": [
   {
    "outcome": "accepted",
@@ -15,6 +24,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Ceibo emulator has its own Wikipedia article; in-circuit microcontroller emulator, hardware-related."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Has Wikipedia article; Ceibo in-circuit emulator for microcontrollers, hardware emulator."
   }
  ],
  "Charon-SSP/SS20": [
@@ -29,6 +45,34 @@
    "why": "Stromasys commercial SPARCstation hardware emulator, a notable real product"
   }
  ],
+ "ColEm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "ColecoVision emulator, packaged on os4depot; real emulator."
+  }
+ ],
+ "DOSBox Staging": [
+  {
+   "of": "DOSBox",
+   "outcome": "aliased to DOSBox",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Fork of DOSBox; packaged, but a variant of DOSBox."
+  }
+ ],
+ "Daphne": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Daphne is a laserdisc arcade emulator, widely packaged."
+  }
+ ],
  "Delta": [
   {
    "first_why": "Delta is an iOS Nintendo emulator; page may be a namesake, unclear article.",
@@ -41,6 +85,24 @@
    "why": "Riley Testut's iOS Nintendo console emulator, a widely covered real project"
   }
  ],
+ "Demul": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Demul is a Dreamcast/Naomi emulator with Wikipedia coverage."
+  }
+ ],
+ "Flex-ES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Flex-ES is a mainframe emulator by Fundamental Software."
+  }
+ ],
  "GO64": [
   {
    "outcome": "rejected",
@@ -48,6 +110,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:40 UTC",
    "why": "GO64 is a C64 mode on the Commodore 128, not an emulator project."
+  }
+ ],
+ "Genesis Plus GX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Sega console emulator, packaged in pkgsrc as libretro core but standalone project too."
   }
  ],
  "Genymotion": [
@@ -60,6 +131,45 @@
    "verdict": "reject",
    "when": "2026-12-18 01:40 UTC",
    "why": "VirtualBox-based x86 Android virtualiser, a hypervisor runner per scope"
+  }
+ ],
+ "GnGeo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Neo Geo emulator, packaged in T2 and elsewhere."
+  }
+ ],
+ "Hypseus Singe": [
+  {
+   "outcome": "left: the precision guard flagged it (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Laserdisc arcade emulator, Daphne fork; separate project, packaged in some distros."
+  }
+ ],
+ "Kawaks": [
+  {
+   "first_why": "Neo Geo/CPS emulator; Windows-only, packaging and Wikipedia article unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Real Neo Geo/CPS arcade emulator with an English Wikipedia article (Kawaks)."
+  }
+ ],
+ "Lime3DS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "3DS emulator, Citra fork; real project."
   }
  ],
  "MacWorks XL": [
@@ -89,6 +199,15 @@
    "why": "Minimig is an FPGA hardware re-implementation, not software emulator."
   }
  ],
+ "Model 2 Emulator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Sega Model 2 arcade emulator, well known, Wikipedia mention."
+  }
+ ],
  "MuMuPlayer": [
   {
    "first_why": "Android emulator in the Wikipedia emulator category; host-virtualising, scope doubtful.",
@@ -99,6 +218,57 @@
    "verdict": "reject",
    "when": "2026-12-18 01:40 UTC",
    "why": "Android app player virtualising x86 Android, not hardware emulation"
+  }
+ ],
+ "NO$GBA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Well-known GBA/DS emulator and debugger, has Wikipedia coverage."
+  }
+ ],
+ "Nebula": [
+  {
+   "first_why": "Arcade emulator Nebula exists, but notability and packaging unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "ElSemi's arcade emulator; lookup hit astronomy namesake, no article or packaging confirmed."
+  }
+ ],
+ "Nintendulator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "NES emulator, known project with Wikipedia mention."
+  }
+ ],
+ "NullDC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Dreamcast emulator, well known with Wikipedia coverage."
+  }
+ ],
+ "Ootake": [
+  {
+   "first_why": "PC Engine emulator; Wikipedia article and packaging unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Real PC Engine emulator; lookup hit a city, no article or packaging confirmed."
   }
  ],
  "PSPCAP32": [
@@ -125,6 +295,24 @@
    "why": "Hobby XT emulator with no article or distro package"
   }
  ],
+ "ProSystem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Atari 7800 emulator, packaged in pkgsrc and Liguros."
+  }
+ ],
+ "Raine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Arcade emulator, packaged in pkgsrc."
+  }
+ ],
  "SimNow": [
   {
    "outcome": "accepted",
@@ -144,6 +332,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Full-system hardware emulator with Wikipedia article, like QEMU in scope"
+  },
+  {
+   "first_why": "Simics is a full-system simulator; may be a research ISA simulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Full-system hardware emulator with Wikipedia article, like QEMU in scope"
   }
  ],
  "Spectre GCR": [
@@ -153,6 +351,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Spectre GCR is a Wikipedia-listed Atari ST Macintosh emulator."
+  }
+ ],
+ "Supermodel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Sega Model 3 emulator, packaged in pkgsrc."
   }
  ],
  "TI-Nspire Emulator": [
@@ -195,6 +402,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:40 UTC",
    "why": "Hobby C64 emulator with no article or distro package"
+  }
+ ],
+ "jzIntv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "Intellivision emulator, packaged in openSUSE."
+  }
+ ],
+ "puNES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:24 UTC",
+   "why": "NES emulator packaged in Liguros."
   }
  ],
  "vic20emu": [

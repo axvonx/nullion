@@ -10,6 +10,7 @@
  "Gaussian quadrature": "Gaussian quadrature numerical integration",
  "Adaptive Simpson's method": "adaptive Simpson's method numerical integration",
  "Romberg's method": "Romberg integration numerical quadrature",
+ "Corrected trapezoidal rule": "corrected trapezoidal rule numerical integration",
  "Sobol' sequence": "Sobol sequence quasi-Monte Carlo integration",
  "Chebyshev quadrature": "Chebyshev quadrature numerical integration",
  "Gregory's formula": "Gregory's formula numerical integration quadrature",
@@ -17,6 +18,7 @@
  "Patterson quadrature": "Patterson quadrature numerical integration",
  "Bayesian quadrature": "Bayesian quadrature numerical integration",
  "Sparse grids": "Smolyak sparse grids numerical integration",
+ "Levin method": "Levin method oscillatory integrals quadrature",
  "sinh–sinh quadrature": "sinh-sinh quadrature double exponential numerical integration",
  "Ooura Fourier integral quadrature": "Ooura Fourier integral quadrature oscillatory integrals",
  "Filon quadrature": "Filon quadrature oscillatory integrals",
@@ -75,5 +77,9 @@
  "Chebyshev–Radau quadrature": "Chebyshev-Radau quadrature numerical integration",
  "Woolhouse's Formulas": "Woolhouse formulas numerical integration quadrature",
  "Recursive Monotone Stable Quadrature": "Recursive Monotone Stable quadrature numerical integration",
+ "Cowper triangle rules": "Cowper triangle cubature rules",
+ "Gander–Gautschi adaptive Lobatto": "Gander Gautschi adaptive Lobatto quadrature",
+ "Hardy's rule": "Hardy's rule numerical integration",
+ "Smolyak–Gauss–Patterson": "Smolyak Gauss-Patterson sparse grid quadrature",
  "Bode's rule": "Bode's rule numerical integration Newton-Cotes"
 }

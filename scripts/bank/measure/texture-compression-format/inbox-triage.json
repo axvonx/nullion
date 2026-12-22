@@ -1,4 +1,105 @@
 {
+ "AFRC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Arm Fixed Rate Compression, named in Vulkan extension and Arm docs for ASTC-like lossy texture compression"
+  }
+ ],
+ "ASTC 3D": [
+  {
+   "of": "ASTC",
+   "outcome": "aliased to ASTC",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "3D is a profile/feature of ASTC family"
+  }
+ ],
+ "ASTC HDR 6x6 Intermediate": [
+  {
+   "outcome": "left: the precision guard flagged it (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.)",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Real Arm-named HDR 6x6 intermediate format, though might count as ASTC variant"
+  }
+ ],
+ "ASTC LDR": [
+  {
+   "of": "ASTC",
+   "outcome": "aliased to ASTC",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "LDR is a profile of ASTC"
+  }
+ ],
+ "ATC Explicit Alpha": [
+  {
+   "of": "ATC",
+   "outcome": "aliased to ATC",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Explicit alpha is a variant of ATC"
+  }
+ ],
+ "Apple lossless texture compression": [
+  {
+   "first_why": "Apple lossless texture compression is real but a generic description, not a named format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Generic description of Apple GPU lossless compression, not a named format"
+  }
+ ],
+ "Arm Frame Buffer Compression (AFBC)": [
+  {
+   "first_why": "AFBC is framebuffer/surface compression, not clearly texture format; owner decide",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Arm documents AFBC for compressing sampled textures as well as framebuffers"
+  }
+ ],
+ "BC6H SF16": [
+  {
+   "of": "BC6H",
+   "outcome": "aliased to BC6H",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Signed float variant of BC6H"
+  }
+ ],
+ "BC6H UF16": [
+  {
+   "of": "BC6H",
+   "outcome": "aliased to BC6H",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Unsigned float variant of BC6H"
+  }
+ ],
+ "Block Truncation Coding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "BTC is the ancestor of block-based texture codecs; named in papers"
+  }
+ ],
  "Block linear": [
   {
    "first_why": "Tiled layout name (NVIDIA block-linear); scope allows layouts only if named as a format.",
@@ -9,6 +110,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "NVIDIA memory tiling layout, not a compression format"
+  }
+ ],
+ "Color Cell Compression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "CCC (Campbell et al.) is the named precursor of S3TC, in papers"
   }
  ],
  "Crunch (DXT1)": [
@@ -51,6 +161,49 @@
    "why": "Unity's Crunch variant on ETC2; Crunch counted by name, not variant."
   }
  ],
+ "DXT5A": [
+  {
+   "of": "BC4",
+   "outcome": "aliased to BC4",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "DXT5A is the alternate name for BC4/ATI1"
+  }
+ ],
+ "Delta Color Compression": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Framebuffer/memory bandwidth compression, not a texture format"
+  }
+ ],
+ "Dreamcast VQ": [
+  {
+   "first_why": "Dreamcast VQ is real PowerVR VQ texture format, naming is informal",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Real vector-quantization texture compression format on the PowerVR2 Dreamcast GPU"
+  }
+ ],
+ "ETC1A4": [
+  {
+   "first_why": "3DS ETC1A4 is real hardware format but obscure; unclear naming in docs",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Real Nintendo 3DS GPU format: ETC1 with 4-bit alpha, named in 3DS tools"
+  }
+ ],
  "ETC2 RGB8A1 (punch-through alpha)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -58,6 +211,120 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:35 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:04 UTC",
+   "why": ""
+  }
+ ],
+ "ETC2 punchthrough alpha": [
+  {
+   "of": "ETC2",
+   "outcome": "aliased to ETC2",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Punchthrough alpha is an ETC2 mode"
+  }
+ ],
+ "Fixed-rate neural texture codec": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Generic description, not a specific named codec"
+  }
+ ],
+ "LogLuv": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Color encoding for HDR, not a block texture compression format"
+  }
+ ],
+ "Oodle Texture": [
+  {
+   "first_why": "Oodle Texture is a RDO tool/library from RAD; may be tool not format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "RAD encoder producing RDO BCn data; a tool, not a format"
+  }
+ ],
+ "PACKMAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "PACKMAN is the Ericsson paper format that preceded ETC1"
+  }
+ ],
+ "PVRTC 2bpp": [
+  {
+   "of": "PVRTC",
+   "outcome": "aliased to PVRTC",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Bit rate variant of PVRTC"
+  }
+ ],
+ "PVRTC 4bpp": [
+  {
+   "of": "PVRTC",
+   "outcome": "aliased to PVRTC",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Bit rate variant of PVRTC"
+  }
+ ],
+ "PVRTC1": [
+  {
+   "of": "PVRTC",
+   "outcome": "aliased to PVRTC",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Version of PVRTC"
+  }
+ ],
+ "Real-Time DXT Compression": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Title of a paper/technique, not a format name"
+  }
+ ],
+ "Scalable Texture Compression": [
+  {
+   "of": "ASTC",
+   "outcome": "aliased to ASTC",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Expanded name of ASTC (Adaptive Scalable Texture Compression)"
+  }
+ ],
+ "UASTC HDR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "UASTC HDR is a named Basis Universal format"
   }
  ],
  "UASTC PAT": [
@@ -72,6 +339,15 @@
    "why": "Field or fragment within UASTC spec, not a separate format"
   }
  ],
+ "Universal Texture Compression": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "Generic phrase, not a specific named format"
+  }
+ ],
  "VQ texture": [
   {
    "first_why": "Vector quantization texture compression is real (Dreamcast VQ), but generic term, not clearly a named format.",
@@ -82,6 +358,52 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "PowerVR2/Dreamcast vector-quantized texture format, named in vendor docs"
+  },
+  {
+   "first_why": "Vector quantization texture compression is real (Dreamcast VQ), but generic term, not clearly a named format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "PowerVR2/Dreamcast vector-quantized texture format, named in vendor docs"
+  }
+ ],
+ "Wii CMPR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "CMPR is the GameCube/Wii texture format, a DXT1 variant"
+  }
+ ],
+ "XUASTC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "XUASTC is a real Basis Universal format name"
+  }
+ ],
+ "Xbox 360 CTX1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "CTX1 is a real Xbox 360 two-channel format"
+  }
+ ],
+ "Xbox 360 DXT3A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:04 UTC",
+   "why": "DXT3A is a real Xbox 360 format"
   }
  ]
 }

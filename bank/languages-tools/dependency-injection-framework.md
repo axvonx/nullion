@@ -63,6 +63,10 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Bootique | https://github.com/bootique/bootique (auto)
 - GraphQL Modules | https://github.com/graphql-hive/graphql-modules (auto)
 - Ts.ED | https://github.com/tsedio/tsed (auto)
+- Apache Felix iPOJO | iPOJO (auto)
+- TinyIoC (auto)
+- dry-system (auto)
+- python-inject (auto)
 
 ## Heisenbug
 - Uber dig | dig (auto)
@@ -167,7 +171,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Uber fx (auto)
 - Governator | Netflix Governator (auto)
 - VS MEF | Managed Extensibility Framework | Visual Studio MEF (auto)
-- Quarkus ArC (auto)
+- Quarkus ArC | Arc (auto)
 - dependency-injector (auto)
 - injector (auto)
 - VContainer (auto)
@@ -186,6 +190,9 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - LoopBack (auto)
 - ActiveJ | https://github.com/activej/activej (auto)
 - DroidParts | https://github.com/droidparts/droidparts (auto)
+- PicoContainer.NET (auto)
+- NanoContainer (auto)
+- sarulabs/di (auto)
 
 ## Bit Flip
 - Apache Avalon | Avalon
@@ -194,6 +201,5 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 ## Inbox
 - Deepkit (suggested: heisenbug)
 - FoalTS | foal (suggested: heisenbug)
-- PicoContainer.NET (suggested: heisenbug)
 - Deepkit Framework | https://github.com/deepkit/deepkit-framework (suggested: race)
 - Frint | https://github.com/frintjs/frint (suggested: heisenbug)

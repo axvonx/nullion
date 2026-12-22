@@ -27,3 +27,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Zoho Projects (suggested: race) — Minor SaaS outage in a stats list, not famous
 - monday.com (suggested: race) — Minor SaaS outage in a stats list, not famous
 - Root DNS server DDoS attacks | Distributed denial-of-service attacks on root nameservers (suggested: race) — Several attacks across years, not one incident; little actual outage
+
+## 2026-12-22
+
+- iOS 8.0.1 update (suggested: race) — Bad update broke cellular but not an outage; version string.

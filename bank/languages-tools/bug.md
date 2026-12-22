@@ -39,7 +39,7 @@ id: bug · domain: languages-tools · status: approved
 - Stack-based buffer overflow | stack buffer overflow | stack buffer overrun | Stack smashing | Smashing the stack (auto)
 - Heap-based buffer overflow | heap overflow | heap buffer overflow | heap overrun | heap smashing | CWE-122 (auto)
 - Buffer underwrite | buffer underrun | buffer underflow (auto)
-- Buffer over-read (auto)
+- Buffer over-read | CWE-125 (auto)
 - Integer underflow (auto)
 - Path traversal | directory traversal | dot-dot-slash | Improper Limitation of a Pathname to a Restricted Directory | Path traversal vulnerability | Dot dot slash attack (auto)
 - Resource leak | Transmission of Private Resources into a New Sphere (auto)
@@ -53,6 +53,8 @@ id: bug · domain: languages-tools · status: approved
 - Y2K | y2k bug | millennium bug | Year 2000 problem | Ytwok | 2000 time problem | Y2K computer bug | Y2K glitch | Y2K error | Millennium computer bug (auto)
 - wild pointer (auto)
 - Server-side request forgery | SSRF | XSPA (auto)
+- Dangling else (auto)
+- Fall-through bug (auto)
 
 ## Memory leak
 - use-after-free | uaf
@@ -66,6 +68,11 @@ id: bug · domain: languages-tools · status: approved
 - Insecure direct object reference | IDOR | CWE-639 (auto)
 - bit flip | cosmic ray | cosmic ray bit flip (auto)
 - Stack underflow (auto)
+- Aging-related bug (auto)
+- Integer truncation (auto)
+- Invalid free (auto)
+- Reference counting bug (auto)
+- Unreachable code (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -98,6 +105,17 @@ id: bug · domain: languages-tools · status: approved
 - Z-fighting | z-buffer fighting (auto)
 - Uncontrolled format string (auto)
 - Y10K problem | Year 10,000 problem (auto)
+- Atomicity violation (auto)
+- Double fetch (auto)
+- Lost update (auto)
+- Lost wakeup | missed wakeup (auto)
+- Order violation (auto)
+- Sign extension bug (auto)
+- Signedness bug | signedness error (auto)
+- Spurious wakeup (auto)
+- Starvation (auto)
+- use-after-return (auto)
+- use-after-scope (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -149,10 +167,16 @@ id: bug · domain: languages-tools · status: approved
 - Cupertino effect | Auto incorrect (auto)
 - Fandango on core (auto)
 - Storage violation (auto)
+- Year 2100 problem (auto)
+- Lock convoy (auto)
+- Memory ordering bug (auto)
+- Sleeping in atomic context (auto)
+- Stack clash (auto)
 
 ## Bit Flip
 - moth | the moth
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
 
 ## Inbox
-- Year 2100 problem (suggested: heisenbug)
+- Copy-paste bug (suggested: npe)
+- Lock order inversion (suggested: race)

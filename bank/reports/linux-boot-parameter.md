@@ -257,3 +257,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/linux-boot-parameter.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-22 05:36 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (32): acpi_backlight, acpi_osi, audit_backlog_limit, blkdevparts, checkreqprot, cma, default_hugepagesz, dm-mod.create, i8042.nopnp, ima_hash, initcall_blacklist, initcall_debug, intel_pstate, irqaffinity, log_buf_len, loop.max_loop, md, memhp_default_state, module_blacklist, mtdparts, no_console_suspend, noinitrd, nolapic, nr_cpus, nvme_core.default_ps_max_latency_us, page_owner, printk.devkmsg, resume_offset, skew_tick, spec_rstack_overflow, ubi.mtd, zswap.enabled.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-boot-parameter.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

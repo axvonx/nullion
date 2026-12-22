@@ -161,3 +161,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/simd-extension.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:55 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 3/4; flagged (stayed in the Inbox): HiFi (HiFi (Cadence Tensilica HiFi) is a DSP core family, not a named SIMD extension; the only article is 'High fidelity', a namesake. No source line.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): MIPS DSP ASE, Paired singles, RISC-V P extension.
+- Folded into an existing answer as an alias (2): SVE2.1 -> SVE2, VMX128 -> AltiVec.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/simd-extension.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

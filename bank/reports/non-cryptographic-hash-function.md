@@ -95,3 +95,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 11.
 - Left for you in the Inbox: 10 (0 unsure, 0 proposed aliases, 10 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:43 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): BKDR hash, CRC-16-CCITT, CRC-64-ECMA, Fletcher-64, loselose.
+- Folded into an existing answer as an alias (3): DJBX33A -> djb2, MurmurHash64A -> MurmurHash, MurmurHash64B -> MurmurHash.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 0.
+- Left for you in the Inbox: 10 (0 unsure, 0 proposed aliases, 10 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

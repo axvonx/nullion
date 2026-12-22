@@ -36,3 +36,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://gitlab.com/dphillips/paramano (suggested: heisenbug) — Paramano is a system tray battery monitor, not a terminal
 - https://maxmcd.github.io/webtty/ (suggested: heisenbug) — WebTTY shares terminal sessions over WebRTC; a remote-session tool
 - Moro | https://moro.js.org/ (suggested: heisenbug) — Moro is a command-line work-hours time tracker, not an emulator
+
+## 2026-12-22
+
+- https://apps.kde.org/kwi/ (suggested: heisenbug) — Bare URL, not a typeable name; program identity unclear
+- https://github.com/endaaman/tym/ (suggested: heisenbug) — Bare URL; tym belongs as its own name, not as a link
+- https://gt5.sourceforge.net (suggested: heisenbug) — URL for gt5, a disk-usage tool, not a terminal emulator
+- xavionsfcronq | https://sites.google.com/site/xavionsfcronq/ (suggested: heisenbug) — Site-path fragment from a URL, not a named terminal emulator
+- https://www.muppetlabs.com/~breadbox/software/chd.html (suggested: heisenbug) — URL for breadbox's chd utility, not a terminal emulator
+- https://www.nongnu.org/gap/terminal/ (suggested: heisenbug) — Bare URL; GNUstep Terminal should be listed by its name

@@ -11,6 +11,42 @@
    "why": "German Hartz IV benefits software with documented bugs, on Wikipedia's software bugs list"
   }
  ],
+ "AMD Barcelona TLB bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "Named 2007 AMD Barcelona hardware flaw with documented story."
+  }
+ ],
+ "Airbus A400M Seville crash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "2015 crash from missing engine control software configuration; documented."
+  }
+ ],
+ "Bank of New York 1985 computer failure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "1985 BoNY counter overflow caused a $23B overdraft; well documented."
+  }
+ ],
+ "Boeing Starliner OFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "2019 Starliner uncrewed flight test hit a documented timer software bug."
+  }
+ ],
  "Copy Fail": [
   {
    "first_why": "2026 Linux vulnerability named Copy Fail; named vulnerability, but can't verify its story",
@@ -35,6 +71,24 @@
    "why": "Failed procurement project, not a named software failure incident"
   }
  ],
+ "Excel COVID-19 case loss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "2020 UK Excel row-limit loss of COVID cases; famous documented story."
+  }
+ ],
+ "F-22 International Date Line": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "2007 F-22 flight software crashed crossing the International Date Line."
+  }
+ ],
  "Guru Meditation": [
   {
    "outcome": "rejected",
@@ -42,6 +96,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Amiga error notice display; error code, not a specific failure"
+  }
+ ],
+ "Haswell TSX bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "Named Intel Haswell TSX defect, disabled by microcode."
   }
  ],
  "Hitomi": [
@@ -68,6 +131,33 @@
    "why": "IRS legacy database itself, not a named failure"
   }
  ],
+ "Intel Cougar Point SATA bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "Named 2011 Intel chipset SATA defect that caused a recall."
+  }
+ ],
+ "Panama radiation therapy overdoses": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "2000 Panama overdoses from treatment planning software; documented case."
+  }
+ ],
+ "Phobos-Grunt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "2011 Russian Mars probe failure, documented; Fobos-Grunt already an alias."
+  }
+ ],
  "Polsag": [
   {
    "first_why": "Polish/Australian Polsag payroll project failure; obscure, project failure not bug",
@@ -90,6 +180,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Failed or overbudget custom project, not a bug incident"
+  }
+ ],
+ "Ryzen segfault bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "Named 2017 Ryzen segfault defect with documented history."
   }
  ],
  "Sendmail security bug": [
@@ -116,6 +215,24 @@
    "why": "Description of an unnamed bug, not a nameable answer"
   }
  ],
+ "Skylake hyperthreading bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "Named 2016 Skylake hyperthreading defect fixed by microcode."
+  }
+ ],
+ "Sleipner A platform collapse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "1991 collapse from finite element analysis error; classic software failure case."
+  }
+ ],
  "Sony BMG copy protection rootkit scandal": [
   {
    "outcome": "rejected",
@@ -123,6 +240,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Security scandal over DRM rootkit; deliberate software, not a bug failure"
+  }
+ ],
+ "Titan IV Centaur failure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "1999 Titan IVB Centaur failure from wrong software roll-rate constant."
+  }
+ ],
+ "USS Yorktown smart ship failure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "1997 Yorktown dead in water from divide-by-zero; famous documented story."
   }
  ],
  "Universal Credit": [
@@ -137,6 +272,15 @@
    "why": "Welfare benefit and project, not a named software failure"
   }
  ],
+ "Windows 95 49.7 day bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "Named Windows 95 tick-counter overflow crash after 49.7 days."
+  }
+ ],
  "Windows Genuine Advantage": [
   {
    "first_why": "WGA false-positive piracy flagging 2006 incident; borderline named failure",
@@ -147,6 +291,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "2007 WGA server bug falsely flagged genuine Windows; listed among infamous bugs"
+  }
+ ],
+ "Y2K22 Exchange bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:56 UTC",
+   "why": "2022 Exchange date-parsing bug, widely documented under the Y2K22 name."
   }
  ]
 }

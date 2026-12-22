@@ -188,3 +188,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Dubins path (suggested: race) — A curve or path type, not a method
 - Kinetic Euclidean minimum spanning tree (suggested: heisenbug) — Kinetic data structure or problem
 - Well-separated pair decomposition (suggested: heisenbug) — Decomposition or data structure, not a method
+
+## 2026-12-22
+
+- Divide-and-conquer convex hull (suggested: npe) — Generic description; the named method is Preparata–Hong
+- Incremental convex hull (suggested: npe) — Generic description of a technique, not a named algorithm

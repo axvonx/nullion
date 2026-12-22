@@ -215,6 +215,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/aapi-computing-pioneer.md: 14.
 - Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:10 UTC (Sonnet; its 5 unsure to Opus, which answered 3; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Anand Rajaraman, Chih-Tang Sah, Dado Banatao, Gururaj Deshpande, Kanwal Rekhi, Min Kao, Shang-Hua Teng, Simon Sze, Suhas Patil.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/aapi-computing-pioneer.md: 1.
+- Left for you in the Inbox: 13 (13 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## aapi-computing-pioneer
 _Name an Asian American or Pacific Islander computing pioneer_
 

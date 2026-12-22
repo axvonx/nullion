@@ -1,4 +1,13 @@
 {
+ "bdi-default": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "bdi-default was the 2.6 writeback flusher thread, real historical kernel thread."
+  }
+ ],
  "cdrom": [
   {
    "first_why": "Listed in per-CPU kthreads doc, but unclear it names a thread rather than a workqueue or device.",
@@ -9,6 +18,135 @@
    "verdict": "reject",
    "when": "2026-12-18 02:59 UTC",
    "why": "CD-ROM driver or workqueue user, not a named kernel thread."
+  }
+ ],
+ "hwrng": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "hwrng is the hw_random kernel thread in ps output."
+  }
+ ],
+ "jfsSync": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "jfsSync is a real JFS kernel thread (alongside jfsIO, jfsCommit)."
+  }
+ ],
+ "kapmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "kapmd was the real APM BIOS kernel thread in 2.4/2.6."
+  }
+ ],
+ "kipmi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "kipmi is the IPMI system interface kernel thread (kipmi0)."
+  }
+ ],
+ "kmmpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "kmmpd is the ext4 multi-mount protection kernel thread."
+  }
+ ],
+ "knodemgrd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "knodemgrd is the real FireWire (ieee1394) node manager kernel thread."
+  }
+ ],
+ "krfcommd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "krfcommd is the Bluetooth RFCOMM kernel thread."
+  }
+ ],
+ "kseriod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "kseriod was the real serio port kernel thread in 2.6."
+  }
+ ],
+ "kstopmachine": [
+  {
+   "first_why": "kstopmachine was a 2.6 thread name, but later replaced by stop_machine/migration.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "Historical 2.6 stop_machine kthread, created by kthread_create as \"kstopmachine\"."
+  }
+ ],
+ "ktimersoftd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "ktimersoftd is the PREEMPT_RT timer softirq kernel thread."
+  }
+ ],
+ "rcub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "rcub is the RCU priority boosting kthread (rcub/N)."
+  }
+ ],
+ "rcuc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "rcuc is the RCU callback-processing per-CPU kthread, source evidence confirms."
+  }
+ ],
+ "rpciod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "rpciod is the real SunRPC kernel workqueue thread."
+  }
+ ],
+ "scsi_eh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "scsi_eh is the SCSI error handler kernel thread (scsi_eh_N)."
   }
  ]
 }

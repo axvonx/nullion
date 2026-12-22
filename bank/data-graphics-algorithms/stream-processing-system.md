@@ -33,6 +33,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - eKuiper | LF Edge eKuiper (auto)
 - Apache NiFi | NiFi (auto)
 - StreamSets Data Collector | StreamSets | SDC (auto)
+- StreamBase (auto)
 
 ## Race condition
 - Boyer–Moore majority vote algorithm | Boyer-Moore voting algorithm | Moore's voting algorithm | Majority vote algorithm | MJRTY (auto)
@@ -58,10 +59,15 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Apache StreamPipes | StreamPipes (auto)
 - IBM Streams (SPL) | SPL (auto)
 - Streamiz.Kafka.Net (auto)
-- Apama (auto)
+- Apama | Apama Streaming Analytics (auto)
 - Streamline (auto)
 - CocoIndex (auto)
 - Coast (auto)
+- Aiven for Apache Flink (auto)
+- Confluent Cloud for Apache Flink (auto)
+- Hydroflow (auto)
+- Storm Trident (auto)
+- ZIO Streams (auto)
 
 ## Heisenbug
 - Lossy Count Algorithm | Lossy Counting (auto)
@@ -80,7 +86,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Mantis | Netflix Mantis (auto)
 - Pathway (auto)
 - Arroyo (auto)
-- SQLstream (auto)
+- SQLstream | SQLstream Blaze (auto)
 - Striim (auto)
 - MillWheel | Google MillWheel (auto)
 - Apache Heron | Heron (auto)
@@ -103,7 +109,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - System S | IBM System S (auto)
 - Medusa (auto)
 - Apache Edgent | Edgent (auto)
-- Apache SAMOA (auto)
+- Apache SAMOA | Scalable Advanced Massive Online Analysis (auto)
 - ArkFlow (auto)
 - CapyMOA (auto)
 - Maki Nage (auto)
@@ -135,6 +141,9 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Embiot (auto)
 - hailstorm (auto)
 - Straw (auto)
+- Noria (auto)
+- SEEP (auto)
+- TimeStream (auto)
 
 ## Bit Flip
 - Gigascope

@@ -15,6 +15,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:27 UTC",
    "why": "Chimera is a known structured P2P overlay/DHT library (Tapestry/Pastry-based)."
+  },
+  {
+   "first_why": "Chimera may be a DHT-related storage system, but the listing is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.)",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Chimera: UCSB lightweight C structured overlay (Tapestry/Pastry-style) DHT implementation."
+  }
+ ],
+ "Chord#": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Chord# is a published Chord variant with order-preserving lookup, a named DHT design."
   }
  ],
  "Cjdns": [
@@ -27,6 +46,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:27 UTC",
    "why": "Mesh IPv6 network that uses a DHT internally, not named as one"
+  }
+ ],
+ "D1HT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "D1HT is a published one-hop DHT design."
+  }
+ ],
+ "DHash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "DHash is the MIT block storage layer built on Chord, a named DHT system."
+  }
+ ],
+ "Distance Halving DHT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Distance Halving DHT is a published constant-degree DHT design (Naor and Wieder)."
+  }
+ ],
+ "Dynomite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Netflix Dynomite is a Dynamo-style layer with consistent-hash token ring."
   }
  ],
  "Elliptics": [
@@ -52,6 +107,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:27 UTC",
    "why": "Players name Freenet for its key-based routing DHT"
+  },
+  {
+   "first_why": "Scope lists Freenet's key routing; bare Freenet is the system, not the DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Freenet's key routing",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Players name Freenet for its key-based routing DHT"
   }
  ],
  "GNUnet": [
@@ -64,6 +130,49 @@
    "verdict": "accept",
    "when": "2026-12-18 01:27 UTC",
    "why": "GNUnet's R5N DHT; key-based routing overlay, commonly named as GNUnet DHT"
+  },
+  {
+   "first_why": "GNUnet uses a R5N DHT, but bare name is the framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "GNUnet's R5N DHT; key-based routing overlay, commonly named as GNUnet DHT"
+  }
+ ],
+ "GlusterFS elastic hash": [
+  {
+   "first_why": "Elastic hashing places files by hash, but isn't commonly named as a DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "GlusterFS's DHT translator places files by its named elastic hashing algorithm."
+  }
+ ],
+ "HyperCup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "HyperCup is a published hypercube-based P2P overlay design."
+  }
+ ],
+ "HyperDex": [
+  {
+   "first_why": "HyperDex uses hyperspace hashing, a hash-based placement store, but not typically called a DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Distributed key-value store placing keys by named hyperspace hashing scheme."
   }
  ],
  "I2P": [
@@ -73,6 +182,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:27 UTC",
    "why": "Anonymity network; uses Kademlia netDb but not named as a DHT."
+  }
+ ],
+ "I2P NetDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "I2P NetDB is a Kademlia-derived distributed network database."
   }
  ],
  "IPFS": [
@@ -86,6 +204,70 @@
    "verdict": "alias",
    "when": "2026-12-18 01:27 UTC",
    "why": "Bare IPFS names the system whose DHT is in scope"
+  }
+ ],
+ "Meghdoot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Meghdoot is a published DHT-based content pub/sub system on CAN."
+  }
+ ],
+ "Rainbow Skip Graph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Rainbow Skip Graph is a published skip-graph overlay variant."
+  }
+ ],
+ "Scribe": [
+  {
+   "first_why": "Scribe is multicast built atop Pastry, not itself a DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Application-level multicast built on Pastry, not a DHT itself."
+  }
+ ],
+ "SplitStream": [
+  {
+   "first_why": "SplitStream is multicast built on Pastry/Scribe, not a DHT itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Streaming multicast built on Scribe/Pastry, not a DHT."
+  }
+ ],
+ "Squirrel": [
+  {
+   "first_why": "Squirrel is a Pastry-based P2P web cache, not a DHT itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Web cache application built on Pastry, not a DHT."
+  }
+ ],
+ "Storj Kademlia": [
+  {
+   "of": "Kademlia",
+   "outcome": "aliased to Kademlia",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Storj used a Kademlia DHT; a deployment variant, not a separate design."
   }
  ],
  "Tox": [
@@ -109,6 +291,18 @@
    "why": "File-sharing client, not a named DHT design or system"
   }
  ],
+ "Ulysses": [
+  {
+   "first_why": "Ulysses may be a DHT-based design, but identity is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.)",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Ulysses: butterfly-topology low-diameter DHT design by Kumar, Liu, Ross (2005)."
+  }
+ ],
  "YaCy": [
   {
    "outcome": "rejected",
@@ -118,6 +312,15 @@
    "why": "P2P search engine using a DHT, not a DHT design."
   }
  ],
+ "ZHT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "ZHT is a published zero-hop distributed hash table for HPC."
+  }
+ ],
  "etree": [
   {
    "outcome": "rejected",
@@ -125,6 +328,16 @@
    "verdict": "reject",
    "when": "2026-12-18 01:27 UTC",
    "why": "Listed as a Wikipedia DHT page link, but it is a music archive, not a DHT."
+  }
+ ],
+ "libp2p Kademlia DHT": [
+  {
+   "of": "Kademlia",
+   "outcome": "aliased to Kademlia",
+   "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "libp2p Kademlia DHT is an implementation of Kademlia, similar to IPFS DHT."
   }
  ]
 }

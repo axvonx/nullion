@@ -1,4 +1,13 @@
 {
+ "AdNW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "AdNW is a real German ergonomic layout (Arne Dräger's AdNW)."
+  }
+ ],
  "Adyghe": [
   {
    "outcome": "accepted",
@@ -44,6 +53,15 @@
    "why": "Assamese layout (InScript family), listed by Microsoft"
   }
  ],
+ "Asset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Asset is a real alternative layout (Colemak-like, 2006) by Pavel Serebrennikov."
+  }
+ ],
  "Belgian": [
   {
    "outcome": "accepted",
@@ -51,6 +69,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Belgian national layout (AZERTY variant)"
+  }
+ ],
+ "Belgian AZERTY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Belgian AZERTY is a named national regional variant."
   }
  ],
  "Belgian French": [
@@ -96,6 +123,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Bulgarian national layout"
+  }
+ ],
+ "Bulgarian BDS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Bulgarian BDS is the real Bulgarian standard layout."
+  }
+ ],
+ "Canary": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Canary is a real alternative layout (Colemak-style, by Canary project)."
   }
  ],
  "Catalan": [
@@ -246,6 +291,15 @@
    "why": "Galician layout"
   }
  ],
+ "Gallium": [
+  {
+   "outcome": "left: the precision guard flagged it (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Gallium is a real alternative layout from the Hands Down family."
+  }
+ ],
  "Greek": [
   {
    "outcome": "accepted",
@@ -295,6 +349,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Gujarati script layout"
+  }
+ ],
+ "Hands Down": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Hands Down is a real family of alternative layouts."
   }
  ],
  "Hausa": [
@@ -363,6 +426,15 @@
    "why": "Japanese JIS kana layout, explicitly in scope"
   }
  ],
+ "KOY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "KOY is a real German-language alternative layout."
+  }
+ ],
  "Kannada": [
   {
    "outcome": "accepted",
@@ -428,6 +500,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:43 UTC",
    "why": "IBM variant of the Lithuanian national layout"
+  },
+  {
+   "first_why": "IBM variant of Lithuanian; counted separately or not is unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lithuanian",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "IBM variant of the Lithuanian national layout"
   }
  ],
  "Lule Sámi": [
@@ -449,6 +532,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Luxembourgish layout"
+  }
+ ],
+ "MTGAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "MTGAP is a real alternative layout (Michael Capewell's MTGAP)."
   }
  ],
  "Macedonian": [
@@ -617,6 +709,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:35 UTC",
+   "why": ""
   }
  ],
  "PC 106 (Japanese)": [
@@ -626,6 +725,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:35 UTC",
+   "why": ""
+  }
+ ],
+ "Polish Programmers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Polish Programmers is a real named layout, standard on Windows."
   }
  ],
  "Printing Telegraph": [
@@ -640,12 +755,28 @@
    "why": "Historical layout in Wikipedia's list of Latin-script keyboard layouts."
   }
  ],
+ "Probhat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Probhat is a real Bengali layout."
+  }
+ ],
  "SS 1452 (Swedish)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:35 UTC",
    "why": ""
   }
  ],
@@ -707,6 +838,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Windows keyboard layout named Setswana; language-named layouts are in scope."
+  }
+ ],
+ "Sholes and Glidden": [
+  {
+   "first_why": "Typewriter name, not clearly a layout name; alias of QWERTY possible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Typewriter model, not a layout name; keyboard models are out of scope"
   }
  ],
  "Sinhala": [
@@ -793,6 +936,15 @@
    "why": "Spanish national QWERTY layout"
   }
  ],
+ "Sturdy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Sturdy is a real alternative layout (Oxey's Sturdy)."
+  }
+ ],
  "Swedish": [
   {
    "first_why": "Language name only; Swedish QWERTY variant.",
@@ -803,6 +955,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Swedish national QWERTY layout"
+  }
+ ],
+ "Swiss QWERTZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Swiss QWERTZ is a named regional variant of QWERTZ."
   }
  ],
  "Syriac": [
@@ -851,6 +1012,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Windows Tamil layout, distinct from Tamil 99; language-named layouts are in."
+  }
+ ],
+ "Tarmak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Tarmak is a real Colemak transition layout series."
   }
  ],
  "Tatar": [
@@ -1028,6 +1198,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Windows keyboard layout named Yoruba; language-named layouts are in scope."
+  }
+ ],
+ "Zhuyin": [
+  {
+   "first_why": "Zhuyin is mainly an input method/phonetic system; Bopomofo keyboard layout borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Standard Zhuyin/Bopomofo key layout on Taiwanese keyboards; script layout like kana"
   }
  ]
 }

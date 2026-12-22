@@ -48,7 +48,7 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Gemini Lake | GLK (auto)
 - Jasper Lake | JSL (auto)
 - Wolfdale (auto)
-- XScale (auto)
+- XScale | Intel XScale (auto)
 - Yorkfield (auto)
 
 ## Race condition
@@ -74,6 +74,8 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Dunnington (auto)
 - Lincroft (auto)
 - i960 | 80960 (auto)
+- Lakemont (auto)
+- Mendocino (auto)
 
 ## Heisenbug
 - Willamette (auto)
@@ -116,6 +118,8 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - iAPX 432 | Intel 432 (auto)
 - Beckton (auto)
 - Centerton (auto)
+- Knights Hill (auto)
+- Tillamook (auto)
 
 ## Bit Flip
 - Larrabee
@@ -140,3 +144,4 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Tulsa (suggested: leak)
 - Woodcrest (suggested: leak)
 - i860 (suggested: race)
+- Gallatin (suggested: race)

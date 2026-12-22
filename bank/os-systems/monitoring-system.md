@@ -93,7 +93,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Netcool | IBM Netcool (auto)
 - ManageEngine NetFlow Analyzer | Netflow Analyzer (auto)
 - NetView | HP NetView | IBM Tivoli NetView (auto)
-- OverOps (auto)
+- OverOps | Takipi (auto)
 - ScienceLogic | SL1 (auto)
 - SevOne | SevOne NetFlow | SevOne Netflow tool (auto)
 - SolarWinds Orion | Orion IP SLA Monitor | Orion VoIP Monitor (auto)
@@ -129,6 +129,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Prometheus Alertmanager | alertmanager github (auto)
 - Circonus (auto)
 - Elastic APM | Elastic Application Performance Monitoring (auto)
+- Papertrail | SolarWinds Papertrail (auto)
 
 ## Race condition
 - Observium (auto)
@@ -234,6 +235,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Raygun (auto)
 - Rollbar (auto)
 - VictoriaMetrics (auto)
+- Humio (auto)
 
 ## Heisenbug
 - Octopussy (auto)
@@ -299,7 +301,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - inspectIT | NovaSpy (auto)
 - JBoss Operations Network | JBoss ON (auto)
 - LPAR2RRD (auto)
-- MainView (auto)
+- MainView | BMC MainView (auto)
 - Plumbr (auto)
 - Runscope (auto)
 - STOR2RRD (auto)
@@ -334,7 +336,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Mackerel (auto)
 - NeDi (auto)
 - Perses (auto)
-- Seq (auto)
+- Seq | Datalust Seq (auto)
 - SigNoz (auto)
 - Stackify (auto)
 

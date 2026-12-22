@@ -186,3 +186,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/game-ai-technique.md: 22.
 - Left for you in the Inbox: 5 (4 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:28 UTC (Sonnet; its 44 unsure to Opus, which answered 42; precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): PID controller (General control-theory method; source line is a GameAIPro chapter title about racing vehicle control, not a game-AI technique named as its own. Not listed in sub-kinds.); ELF (Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.); Malmo (Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.); Seek and flee (Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.); General Video Game AI (GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.))
+
+- Accepted into their suggested tiers as (auto), no source names them (35): A Behavior Language, D* Lite, Deep CFR, Helbing social force model, Lemke-Howson algorithm, Lifelong Planning A*, Mass AI, NEAT, Rainbow DQN, ReBeL, STRIPS planning, Anytime Repairing A*, Belief-Desire-Intention, Determinization, Double oracle, dual utility reasoner, Endgame solving, Expectimax, Fictitious play, Funnel algorithm, Fuzzy state machine, Generative adversarial imitation learning, Infinite Axis Utility System, Information set Monte Carlo tree search, Local avoidance, Narrative planning, Obstacle avoidance, occupancy map, Path following, Regret matching, Rolling horizon evolutionary algorithm, Smart objects, Tactical waypoints, Visibility graph, Waypoint graph.
+- Folded into an existing answer as an alias (1): Unreal Behavior Tree -> behaviour tree.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/game-ai-technique.md: 35.
+- Left for you in the Inbox: 13 (12 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

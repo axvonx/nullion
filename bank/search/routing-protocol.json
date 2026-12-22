@@ -8,6 +8,7 @@
  "OSPFv3": "OSPFv3 OSPF version 3 IPv6 routing",
  "CTP": "CTP Collection Tree Protocol routing",
  "SCION": "SCION future internet routing architecture",
+ "RIFT": "RIFT Routing in Fat Trees routing protocol",
  "ADMR": "ADMR Adaptive Demand-driven Multicast Routing",
  "AMRIS": "AMRIS ad hoc multicast routing protocol",
  "ARA": "ARA ant routing ad hoc network protocol",
@@ -21,6 +22,9 @@
  "AMRoute": "AMRoute ad hoc multicast routing protocol",
  "GeoGRID": "GeoGRID geographic routing protocol wireless ad hoc",
  "LISP": "LISP Locator/ID Separation Protocol routing",
+ "HELLO": "HELLO routing protocol",
+ "SPIN": "SPIN Sensor Protocols for Information via Negotiation",
+ "VINES RTP": "Banyan VINES RTP routing protocol",
  "HSLS": "HSLS Hazy Sighted Link State routing protocol",
  "BGMP": "BGMP Border Gateway Multicast Protocol",
  "abiding geocast": "Abiding Geocast routing protocol ad hoc networks",
@@ -99,5 +103,8 @@
  "Netsukuku": "Netsukuku mesh network routing protocol",
  "PAROLI": "PAROLI ad hoc network routing protocol",
  "MeshCore": "MeshCore LoRa mesh networking",
+ "PEGASIS": "PEGASIS sensor network routing protocol",
+ "Rumor Routing": "Rumor Routing wireless sensor network protocol",
+ "TEEN": "TEEN threshold sensitive energy efficient sensor network protocol",
  "DCN Hello": "DCN Hello routing protocol"
 }

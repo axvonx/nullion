@@ -19,6 +19,9 @@
  "deferred shading": "deferred shading rendering G-buffer",
  "shadow mapping": "shadow mapping computer graphics depth map",
  "parallax mapping": "parallax mapping computer graphics texture",
+ "Cascaded shadow maps": "cascaded shadow maps real-time rendering",
+ "Percentage-closer filtering": "percentage closer filtering shadow mapping",
+ "Ray marching": "ray marching computer graphics",
  "subsurface scattering": "subsurface scattering rendering computer graphics",
  "Cook-Torrance": "Cook-Torrance shading model microfacet BRDF",
  "Oren-Nayar": "Oren-Nayar reflectance model rough surface",
@@ -37,6 +40,9 @@
  "Spectral rendering": "spectral rendering computer graphics light wavelengths",
  "Sphere mapping": "sphere mapping environment mapping computer graphics",
  "Bidirectional texture function": "bidirectional texture function BTF computer graphics",
+ "Inferred lighting": "inferred lighting deferred rendering",
+ "Variance shadow maps": "variance shadow maps rendering",
+ "Percentage-closer soft shadows": "percentage closer soft shadows PCSS",
  "visibility buffer": "visibility buffer rendering deferred shading",
  "spherical harmonic lighting": "spherical harmonic lighting computer graphics",
  "Minnaert shading": "Minnaert reflectance model shading",
@@ -107,5 +113,6 @@
  "horizon-based ambient occlusion": "Horizon-based ambient occlusion HBAO rendering",
  "Hanrahan–Krueger model": "Hanrahan Krueger subsurface scattering model",
  "Shader lamps": "Shader lamps projector augmented reality",
+ "Irradiance caching": "irradiance caching global illumination",
  "Lommel-Seeliger": "Lommel-Seeliger reflectance model shading"
 }

@@ -1,4 +1,40 @@
 {
+ "19100 bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real Y2K bug: years rendered as 19100 from printing 19 + 100."
+  }
+ ],
+ "9/9/99 problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real 9/9/99 problem: 9999 used as end-of-file/date sentinel in legacy software."
+  }
+ ],
+ "Airbus A350 149-hour bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real: A350 needed reboot every 149 hours due to counter overflow (FAA AD)."
+  }
+ ],
+ "Azure leap day outage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real: Feb 29 2012 Azure outage from leap-day certificate date computation."
+  }
+ ],
  "Boeing 787": [
   {
    "first_why": "Real 248-day overflow bug, but the line names only the aircraft, not the bug.",
@@ -9,6 +45,31 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Aircraft name, not a bug; the 248-day overflow bug is separate."
+  }
+ ],
+ "Cassandra TTL 2038 problem": [
+  {
+   "first_why": "Cassandra TTL 2038 limit is real but may be a feature limit; unsure naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Y2038 problem",
+   "outcome": "aliased to Year 2038 problem",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real Cassandra 32-bit expiry overflow (CASSANDRA-14092), a product instance of Y2038"
+  }
+ ],
+ "HFS 2040 problem": [
+  {
+   "first_why": "HFS dates overflow in 2040 (unsigned 32-bit from 1904); real but obscure naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real distinct rollover: HFS unsigned 32-bit seconds since 1904 overflow in 2040"
   }
  ],
  "HP 3000": [
@@ -23,6 +84,24 @@
    "why": "Computer product name, not a named date bug."
   }
  ],
+ "Honda clock 2022 bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real: Honda/Acura navigation clocks reset to 2002 after 2022 GPS rollover."
+  }
+ ],
+ "ISO week-year bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real named bug family: ISO week-year YYYY vs yyyy errors at year boundaries."
+  }
+ ],
  "Lotus 1-2-3": [
   {
    "first_why": "Lotus 1-2-3 has the 1900 leap-year bug, but the line names only the product.",
@@ -35,6 +114,34 @@
    "why": "Spreadsheet product; its 1900 leap-year bug needs a bug name."
   }
  ],
+ "MySQL TIMESTAMP 2038 limit": [
+  {
+   "of": "Y2038",
+   "outcome": "aliased to Year 2038 problem",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "MySQL TIMESTAMP limit is an instance of the 2038 32-bit overflow."
+  }
+ ],
+ "Qantas Amadeus leap second outage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real: Qantas Amadeus check-in outage on 30 June 2012 leap second."
+  }
+ ],
+ "Year 2000 leap year problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real Y2K-family bug: 2000 wrongly treated as non-leap year."
+  }
+ ],
  "Year 2007 problem": [
   {
    "outcome": "rejected",
@@ -44,6 +151,24 @@
    "why": "Concerns 2007 daylight-saving rule changes, which are out of scope."
   }
  ],
+ "Year 2262 problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real: 64-bit nanosecond timestamps (pandas, NumPy) overflow in 2262."
+  }
+ ],
+ "jiffies wraparound": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Real Linux kernel jiffies counter wraparound bug class, time-counter overflow."
+  }
+ ],
  "leap years": [
   {
    "outcome": "rejected",
@@ -51,6 +176,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Generic concept of leap years, not a named bug."
+  }
+ ],
+ "lost timer ticks": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 06:05 UTC",
+   "why": "Generic phenomenon, not a named date/time bug; often hardware or virtualization related."
   }
  ]
 }

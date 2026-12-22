@@ -224,3 +224,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/template-engine.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:03 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): ECR (ECR is a disambiguation page and I know of no template engine by this name. It is probably a confusion with ERB or EJS.); Heist (I know of no template engine named Heist, and there is no evidence it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Antlers, Beetl, Chunk Templates, ClearSilver, Djula, Edge, Ginger, HTML::Mason, Hamlet, Hastache, Jade4j, Leaf, Mojo::Template, PHPTAL, Petal, Plim, Ramhorn, Rythm, Sailfish, Shpaml, templ, Text::Xslate, Underscore.js templates.
+- Folded into an existing answer as an alias (1): Kainjow Mustache -> Mustache.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/template-engine.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

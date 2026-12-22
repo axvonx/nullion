@@ -141,3 +141,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/3d-model-file-format.md: 14.
 - Left for you in the Inbox: 27 (24 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:09 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): ASF/AMC, BGEO, DMX, HTR, M2, PCD, SMF, TRC, VTK.
+- Folded into an existing answer as an alias (1): X3DB -> X3D.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 1.
+- Left for you in the Inbox: 27 (24 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

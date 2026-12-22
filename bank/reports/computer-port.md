@@ -226,6 +226,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/computer-port.md: 10.
 - Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:16 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): TRS phone connector, Digital Interface for Video and Audio, Amphenol 50-pin, Commodore 64 user port, IEC C7, IEEE 1284-C, Shugart floppy connector.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/computer-port.md: 0.
+- Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.

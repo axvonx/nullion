@@ -9,6 +9,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:31 UTC",
    "why": "Constrained low-rank factorization X≈XBA (Cutler–Breiman); literature treats it alongside NMF."
+  },
+  {
+   "first_why": "Archetypal analysis is a matrix-factorization-like method, but not a classical named decomposition; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "Constrained low-rank factorization X≈XBA (Cutler–Breiman); literature treats it alongside NMF."
   }
  ],
  "Hessenberg reduction (gehrd)": [
@@ -17,6 +27,13 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
    "why": ""
   }
  ],
@@ -36,6 +53,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
   }
  ],
  "LU decomposition (tridiagonal)": [
@@ -45,6 +69,33 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  }
+ ],
+ "LU decomposition with complete pivoting": [
+  {
+   "of": "LU decomposition",
+   "outcome": "aliased to LU decomposition",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "LU with complete pivoting is a named variant; scope lists LU with full pivoting."
+  }
+ ],
+ "Non-negative matrix tri-factorization": [
+  {
+   "of": "non-negative matrix factorization",
+   "outcome": "aliased to non-negative matrix factorization",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "Tri-factorization is an NMF variant (Ding et al.), not separately counted."
   }
  ],
  "QL decomposition (geqlf)": [
@@ -53,6 +104,13 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
    "why": ""
   }
  ],
@@ -63,6 +121,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
   }
  ],
  "QR with column pivoting (geqp3)": [
@@ -71,6 +136,13 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
    "why": ""
   }
  ],
@@ -81,6 +153,26 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  }
+ ],
+ "Rook pivoting LDL": [
+  {
+   "first_why": "Rook pivoting LDL is a pivoting strategy variant; scope lists LDLᵀ and Bunch–Kaufman, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LDL decomposition",
+   "outcome": "aliased to LDL decomposition",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "LDLᵀ factorization under the rook pivoting strategy; a pivoting variant"
   }
  ],
  "SVD of bidiagonal matrix (bdsdc)": [
@@ -89,6 +181,13 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
    "why": ""
   }
  ],
@@ -99,6 +198,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
   }
  ],
  "Schur decomposition (gees)": [
@@ -108,6 +214,35 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  }
+ ],
+ "Symplectic SVD": [
+  {
+   "first_why": "Real (symplectic SVD / Williamson-related), but a specialized variant; scope silent.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "Named structured SVD variant that factors a matrix with symplectic factors"
+  }
+ ],
+ "Thin SVD": [
+  {
+   "of": "singular value decomposition",
+   "outcome": "aliased to singular value decomposition",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "Thin/economy SVD is a common variant of SVD."
   }
  ],
  "Tomasi–Kanade factorization": [
@@ -119,12 +254,40 @@
    "why": "Tomasi–Kanade factorization factors measurement matrix via SVD into shape and motion; named factorization."
   }
  ],
+ "ULV decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "ULV decomposition is a real rank-revealing two-sided orthogonal factorization."
+  }
+ ],
+ "Williamson normal form": [
+  {
+   "first_why": "Williamson normal form is a symplectic diagonalization theorem; real but borderline factorization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:39 UTC",
+   "why": "Williamson's theorem writes M = SᵀDS with S symplectic: a named factorization"
+  }
+ ],
  "banded LU (gbtrf)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
    "why": ""
   }
  ],
@@ -135,6 +298,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
   }
  ],
  "blocked QR (geqrt)": [
@@ -143,6 +313,13 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
    "why": ""
   }
  ],
@@ -153,6 +330,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
   }
  ],
  "eigendecomposition, expert driver (geevx)": [
@@ -161,6 +345,13 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
    "why": ""
   }
  ],
@@ -171,6 +362,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
+   "why": ""
   }
  ],
  "singular value decomposition (gesdd)": [
@@ -179,6 +377,13 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:39 UTC",
    "why": ""
   }
  ]

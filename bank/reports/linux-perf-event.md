@@ -186,3 +186,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/linux-perf-event.md: 2.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-22 05:37 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (46): BR_INST_RETIRED.ALL_BRANCHES, BR_MISP_RETIRED.ALL_BRANCHES, BR_MIS_PRED, CPU_CLK_UNHALTED.REF_TSC, CPU_CLK_UNHALTED.THREAD, INST_RETIRED.ANY, L1-dcache-prefetches, L1-dcache-stores, L1D.REPLACEMENT, L1I_CACHE_REFILL, UOPS_ISSUED.ANY, UOPS_RETIRED.RETIRE_SLOTS, block:block_rq_complete, branch-load-misses, branch-loads, cstate_core/c6-residency/, cstate_pkg/c2-residency/, ex_ret_brn, ex_ret_cops, iTLB-loads, irq:softirq_entry, kmem:kfree, kmem:mm_page_alloc, msr/aperf/, msr/mperf/, msr/smi/, msr/tsc/, net:netif_receive_skb, node-stores, power/energy-gpu/, power/energy-psys/, power:cpu_idle, raw_syscalls:sys_enter, sched:sched_process_exec, sched:sched_process_exit, sched:sched_process_fork, signal:signal_generate, slots, sock:inet_sock_set_state, task:task_newtask, tcp:tcp_retransmit_skb, timer:timer_start, topdown-br-mispredict, topdown-fetch-lat, topdown-heavy-ops, topdown-mem-bound.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-perf-event.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

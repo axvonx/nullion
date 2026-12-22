@@ -1,4 +1,13 @@
 {
+ "Artemis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Artemis is a real open-source/Python-era bug tracker (Artemis distributed tracker for Mercurial/Git)."
+  }
+ ],
  "Azure DevOps Services": [
   {
    "outcome": "accepted",
@@ -6,6 +15,48 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Microsoft's hosted work item/bug tracking service, listed in issue-tracker comparison."
+  }
+ ],
+ "Backlog": [
+  {
+   "first_why": "Nulab Backlog is an issue tracker, but name is generic; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Nulab Backlog is a real hosted issue and bug tracking product."
+  }
+ ],
+ "BugTracker.NET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "BugTracker.NET is a known open-source ASP.NET bug tracker."
+  }
+ ],
+ "CMVC": [
+  {
+   "first_why": "IBM CMVC is version control with defect tracking; borderline kind.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "IBM CMVC combined version control with a widely used defect-tracking system."
+  }
+ ],
+ "ClearDDTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "ClearDDTS is Rational/IBM's defect tracking system."
   }
  ],
  "GLPI": [
@@ -20,6 +71,28 @@
    "why": "Wikipedia lists it under bug and issue tracking software and comparison."
   }
  ],
+ "Gnatsweb": [
+  {
+   "of": "GNATS",
+   "outcome": "aliased to GNATS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Gnatsweb is the web front end for GNATS."
+  }
+ ],
+ "Gogs Issues": [
+  {
+   "first_why": "Gogs has built-in issues, but 'Gogs Issues' is rarely named as a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Forge-integrated issue list, like the in-scope Gitea issues."
+  }
+ ],
  "HP Application Lifecycle Management": [
   {
    "first_why": "ALM suite with defect tracking; overlaps Quality Center, test management excluded.",
@@ -30,6 +103,17 @@
    "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
    "verdict": "alias",
    "when": "2026-12-18 02:06 UTC",
+   "why": "Quality Center was renamed HP ALM from version 11."
+  },
+  {
+   "first_why": "ALM suite with defect tracking; overlaps Quality Center, test management excluded.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP Quality Center",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:12 UTC",
    "why": "Quality Center was renamed HP ALM from version 11."
   }
  ],
@@ -43,6 +127,34 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Widely used enterprise defect tracker; in bug-tracking category."
+  },
+  {
+   "first_why": "Test/ALM suite with defect tracking; scope excludes test-case management.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Widely used enterprise defect tracker; in bug-tracking category."
+  }
+ ],
+ "Issuezilla": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Issuezilla was the Bugzilla-derived tracker used by CollabNet/OpenOffice."
+  }
+ ],
+ "Jitterbug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Jitterbug was a classic web-based bug tracker by Samba's Andrew Tridgell."
   }
  ],
  "Networked Help Desk": [
@@ -98,6 +210,17 @@
    "verdict": "alias",
    "when": "2026-12-18 02:06 UTC",
    "why": "Same product, renamed after the OpenText acquisition."
+  },
+  {
+   "first_why": "Test management suite with defect module; same as HP Quality Center.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP Quality Center",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Same product, renamed after the OpenText acquisition."
   }
  ],
  "PTC Integrity": [
@@ -110,6 +233,45 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "MKS/PTC Integrity includes named issue and defect tracking."
+  }
+ ],
+ "PVCS Tracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "PVCS Tracker is a Merant/Serena defect tracking product."
+  }
+ ],
+ "Pagure Issues": [
+  {
+   "first_why": "Pagure has built-in issue tracking, but 'Pagure Issues' is a forge feature name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Forge-integrated tracker of the Pagure forge, used by Fedora."
+  }
+ ],
+ "Pitz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Pitz is a distributed, file-based bug tracker in Python."
+  }
+ ],
+ "SD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "SD (Simple Defects) is a peer-to-peer distributed bug tracker by Jesse Vincent."
   }
  ],
  "StarTeam": [
@@ -134,6 +296,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Commercial agile tool with dedicated bug entities and tracking."
+  },
+  {
+   "first_why": "Agile project management tool with bug tracking; borderline task board versus defect tracker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Commercial agile tool with dedicated bug entities and tracking."
   }
  ],
  "TeamForge": [
@@ -148,6 +320,42 @@
    "why": "ALM platform with tracker; in bug-tracking category."
   }
  ],
+ "TeamTrack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "TeamTrack is Serena's (formerly TeamShare) issue and defect tracking product."
+  }
+ ],
+ "TestTrack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "TestTrack is Seapine's issue and defect tracker, now Helix ALM."
+  }
+ ],
+ "The Bug Genie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "The Bug Genie is an open-source PHP bug tracker."
+  }
+ ],
+ "Visual Intercept": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Visual Intercept is a commercial defect tracking system by Elsinore."
+  }
+ ],
  "Zammad": [
   {
    "outcome": "rejected",
@@ -155,6 +363,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:06 UTC",
    "why": "Customer support ticketing system, not a bug tracker."
+  }
+ ],
+ "eTraxis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "eTraxis is an open-source bug tracking system."
+  }
+ ],
+ "iTracker": [
+  {
+   "first_why": "iTracker (Java open-source issue tracker) exists but is obscure; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:12 UTC",
+   "why": "Real open-source Java issue tracker hosted on SourceForge."
   }
  ]
 }

@@ -41,6 +41,15 @@
    "why": "A mechanism or concept; the architecture is the fast weight programmer."
   }
  ],
+ "Linformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Linformer is a named efficient Transformer architecture with linear self-attention."
+  }
+ ],
  "LipNet": [
   {
    "outcome": "rejected",
@@ -81,6 +90,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/6",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:42 UTC",
+   "why": ""
   }
  ],
  "PVLV": [
@@ -95,6 +111,42 @@
    "why": "Neuroscience learning model of Pavlovian conditioning, not a network architecture."
   }
  ],
+ "Performer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Performer is a named efficient Transformer architecture using FAVOR+ attention."
+  }
+ ],
+ "RetNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "RetNet (Retentive Network) is a named sequence architecture, a Transformer successor."
+  }
+ ],
+ "S5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "S5 is a named state-space sequence model, a simplified S4 successor."
+  }
+ ],
+ "Sparse autoencoder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "Sparse autoencoder is a named autoencoder variant treated as its own design."
+  }
+ ],
  "T5": [
   {
    "outcome": "left: the precision guard flagged it (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
@@ -102,6 +154,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "T5 is a named encoder-decoder transformer family."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-22 05:42 UTC",
+   "why": "T5 is a named encoder-decoder Transformer family; the architecture is named in the paper."
   }
  ],
  "TabPFN": [

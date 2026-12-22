@@ -36,3 +36,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Summation check (suggested: leak) — Generic description of summing for a checksum, no distinct named scheme.
 - Triple modular redundancy (suggested: npe) — Hardware fault-tolerance technique with voting, not a data error code.
 - Modulo-N code (suggested: leak) — Modulo-N code is a distributed source compression scheme, not error detection.
+
+## 2026-12-22
+
+- Product code (suggested: race) — Generic disambiguation title, not a specific named code.

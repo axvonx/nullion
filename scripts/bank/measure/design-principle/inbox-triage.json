@@ -7,6 +7,32 @@
    "verdict": "alias",
    "when": "2026-12-18 02:12 UTC",
    "why": "Variant phrasing of the premature optimization maxim; but unnamed maxim per scope, uncertain"
+  },
+  {
+   "of": "Premature optimization",
+   "outcome": "left: alias of 'Premature optimization', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Variant phrasing of the avoid-premature-optimization principle; if no such answer exists, accept instead."
+  }
+ ],
+ "Codd's information principle": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Relational database rule (Codd), not a software design principle."
+  }
+ ],
+ "Compromise recording": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Security evaluation criterion for logging, not a design principle in scope."
   }
  ],
  "Crash-only software": [
@@ -28,6 +54,31 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:12 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:21 UTC",
+   "why": ""
+  }
+ ],
+ "Guaranteed access rule": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Codd's relational database rule, not a software design principle."
+  }
+ ],
+ "Let it crash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Erlang's named design philosophy, widely cited as a principle."
   }
  ],
  "Local-first software": [
@@ -63,6 +114,90 @@
    "why": "Kiczales's named design principle that exposes implementation strategy, beyond the black box"
   }
  ],
+ "Physical data independence": [
+  {
+   "first_why": "Database concept; Codd-derived, arguably concept rather than design principle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Codd's rule 8 and an ANSI/SPARC design principle for databases"
+  }
+ ],
+ "Program to an interface": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "GoF named principle: program to an interface, not an implementation."
+  }
+ ],
+ "Rule of clarity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Unix philosophy rule from Raymond's Art of Unix Programming."
+  }
+ ],
+ "Rule of economy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Unix philosophy rule from Raymond's Art of Unix Programming."
+  }
+ ],
+ "Rule of modularity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Unix philosophy rule from Raymond's Art of Unix Programming."
+  }
+ ],
+ "Rule of parsimony": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Unix philosophy rule from Raymond's Art of Unix Programming."
+  }
+ ],
+ "Rule of repair": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Unix philosophy rule from Raymond's Art of Unix Programming."
+  }
+ ],
+ "Rule of silence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Unix philosophy rule from Raymond's Art of Unix Programming."
+  }
+ ],
+ "Rule of simplicity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Unix philosophy rule from Raymond's Art of Unix Programming."
+  }
+ ],
  "The Zen of Python": [
   {
    "outcome": "accepted",
@@ -79,6 +214,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Tolerant Reader is a named integration principle, listed in programming-principles sources"
+  },
+  {
+   "first_why": "Tolerant Reader is a pattern, related to Postel's law; owner should decide.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Fowler's named consumer-side robustness principle; listed in programming-principles collections"
+  }
+ ],
+ "Zero-overhead principle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Physical data independence (A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Stroustrup's named C++ design principle."
   }
  ]
 }

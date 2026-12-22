@@ -711,6 +711,13 @@
    "redirect": false,
    "to": null
   },
+  "BMC MainView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Codename Atlanta": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -726,6 +733,13 @@
    "to": null
   },
   "Datalust": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Datalust Seq": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -895,6 +909,13 @@
    "redirect": false,
    "to": "Kuma"
   },
+  "Logit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Logit"
+  },
   "MOM": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -1051,6 +1072,13 @@
    "redirect": false,
    "to": null
   },
+  "SolarWinds Papertrail": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SolarWinds Pingdom": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1086,6 +1114,13 @@
    "redirect": true,
    "to": "Splunk"
   },
+  "Stackify Retrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Sun Enterprise SyMON": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1099,6 +1134,16 @@
    "rcats": [],
    "redirect": true,
    "to": "Oracle Enterprise Manager Ops Center"
+  },
+  "Takipi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "OverOps"
   },
   "Trisul": {
    "disambiguation": false,

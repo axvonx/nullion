@@ -189,3 +189,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/consensus-protocol.md: 2.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:18 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): Atlas (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Blockmania, Canetti-Rabin, Casper CBC, Clock-RSM, Exponential Information Gathering, FloodSet, GHOSTDAG, Garay-Moses, Hurfin-Raynal, Lachesis, Mostefaoui-Raynal, NOPaxos, PHANTOM, QBFT, Rabia, Rabin's randomized consensus, Ring Paxos, SPECTRE, Snow White, Speculative Paxos, Stoppable Paxos, Tempo, Thunderella, TowerBFT, Turpin-Coan, WPaxos.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/consensus-protocol.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,4 +1,23 @@
 {
+ "2.5-opt": [
+  {
+   "of": "2-opt",
+   "outcome": "aliased to 2-opt",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "2.5-opt is a 2-opt variant with node insertion; no separate name needed."
+  }
+ ],
+ "BRKGA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Biased random-key genetic algorithm is a named GA variant for combinatorial optimization."
+  }
+ ],
  "Best-fit bin packing": [
   {
    "outcome": "accepted",
@@ -8,6 +27,15 @@
    "why": "Best-fit is a named bin packing heuristic, an online construction heuristic."
   }
  ],
+ "Chained Lin-Kernighan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Chained Lin-Kernighan is a named metaheuristic (Martin, Otto, Felten) with its own identity."
+  }
+ ],
  "Dujiangyan Irrigation System": [
   {
    "outcome": "left: the precision guard flagged it (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.)",
@@ -15,6 +43,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Dujiangyan Irrigation System Optimization is a listed nature-inspired metaheuristic in the Wikipedia table."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Dujiangyan Irrigation System Algorithm is a listed nature-inspired metaheuristic, though the name is odd."
   }
  ],
  "Espresso heuristic": [
@@ -27,6 +62,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Espresso is a named heuristic for NP-hard two-level logic minimization; the method is in scope."
+  },
+  {
+   "first_why": "Heuristic logic minimizer, but it is also a program; fit to the scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Espresso is a named heuristic for NP-hard two-level logic minimization; the method is in scope."
+  }
+ ],
+ "First Fit Decreasing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "First Fit Decreasing is a well-known bin packing construction heuristic."
   }
  ],
  "Iterated conditional modes": [
@@ -39,6 +93,52 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Named greedy local search for discrete MRF labeling, an NP-hard combinatorial problem."
+  },
+  {
+   "first_why": "Greedy local optimization for MRF labeling; discrete, but not clearly combinatorial optimization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Named greedy local search for discrete MRF labeling, an NP-hard combinatorial problem."
+  }
+ ],
+ "Multi-start local search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Multi-start local search is a named multistart metaheuristic scheme."
+  }
+ ],
+ "Nearest insertion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Nearest insertion is a classic TSP construction heuristic, like cheapest insertion."
+  }
+ ],
+ "Parallel tempering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Parallel tempering is a replica-exchange method used as a metaheuristic for combinatorial optimization."
+  }
+ ],
+ "Robust tabu search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Robust tabu search (Taillard) is a named tabu search variant for QAP."
   }
  ],
  "Secretary bird optimization algorithm": [
@@ -48,6 +148,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Secretary bird optimization is a named metaheuristic, though a recent one."
+  }
+ ],
+ "Space-filling curve heuristic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Space-filling curve heuristic (Platzman-Bartholdi) is a named TSP construction heuristic."
   }
  ],
  "Stochastic tunneling": [
@@ -60,6 +169,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Named Monte Carlo metaheuristic, annealing-like, applied to spin glasses and discrete problems."
+  }
+ ],
+ "Sweep algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Sweep algorithm (Gillett-Miller) is a named vehicle routing construction heuristic."
+  }
+ ],
+ "Variable neighbourhood descent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "Variable neighbourhood descent is a named VNS variant, a deterministic local search."
+  }
+ ],
+ "k-opt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:14 UTC",
+   "why": "k-opt is a named local search family generalizing 2-opt and 3-opt."
   }
  ]
 }

@@ -21,6 +21,24 @@
    "why": "Computing binomial coefficients is a standard textbook DP counting problem."
   }
  ],
+ "Dreyfus–Wagner algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Dreyfus–Wagner is a DP algorithm for the Steiner tree problem."
+  }
+ ],
+ "Earley parser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Earley parser is a chart-parsing DP algorithm for context-free grammars."
+  }
+ ],
  "Fibonacci numbers": [
   {
    "first_why": "Same as Fibonacci sequence: a DP teaching example, not a standard named DP problem.",
@@ -31,6 +49,17 @@
    "run": "precision check 2/2",
    "verdict": "alias",
    "when": "2026-12-18 01:27 UTC",
+   "why": "Same problem as Fibonacci sequence."
+  },
+  {
+   "first_why": "Same as Fibonacci sequence: a DP teaching example, not a standard named DP problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Fibonacci sequence",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "alias",
+   "when": "2026-12-22 05:23 UTC",
    "why": "Same problem as Fibonacci sequence."
   }
  ],
@@ -46,6 +75,45 @@
    "why": "Nth Fibonacci number is the canonical DP problem; Wikipedia lists it."
   }
  ],
+ "House robber problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "House robber is a classic named DP problem."
+  }
+ ],
+ "Hunt–Szymanski algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Hunt–Szymanski is a DP-based algorithm for longest common subsequence."
+  }
+ ],
+ "Inside–outside algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Inside–outside is a DP algorithm for PCFG parameter estimation, like Baum–Welch."
+  }
+ ],
+ "Longest path problem in a DAG": [
+  {
+   "first_why": "Longest path in a DAG is DP-solved but is a generic graph problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Named problem; longest path in a DAG is a textbook DP classic."
+  }
+ ],
  "Multiple subset sum": [
   {
    "of": "subset sum",
@@ -54,6 +122,24 @@
    "verdict": "alias",
    "when": "2026-12-18 01:27 UTC",
    "why": "Multiple subset sum is a variant of subset sum, solved with DP; the scope counts kinds once."
+  }
+ ],
+ "Wagner–Whitin algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Wagner–Whitin is a DP algorithm for dynamic lot-sizing."
+  }
+ ],
+ "Waterman–Eggert algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Waterman–Eggert is a DP algorithm for suboptimal local alignments, extending Smith–Waterman."
   }
  ],
  "Wrapping": [
@@ -66,6 +152,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:27 UTC",
    "why": "Bare fragment; the real answer would be word wrap (Knuth–Plass)."
+  }
+ ],
+ "Zuker algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 05:23 UTC",
+   "why": "Zuker algorithm is DP for RNA secondary structure minimum free energy prediction."
   }
  ]
 }

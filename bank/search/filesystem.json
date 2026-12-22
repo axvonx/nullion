@@ -51,6 +51,7 @@
  "DFS": "Microsoft DFS distributed file system",
  "Joliet": "Joliet file system CD-ROM extension",
  "Extended file system": "Linux extended file system ext",
+ "initramfs": "initramfs Linux initial RAM filesystem",
  "GFS2": "GFS2 Global File System 2 Red Hat",
  "F2FS": "F2FS Flash-Friendly File System",
  "Fossil": "Fossil file system Plan 9",
@@ -70,6 +71,9 @@
  "Professional File System": "Professional File System PFS Amiga",
  "ScoutFS": "ScoutFS Linux file system",
  "Linear Tape File System": "Linear Tape File System LTFS tape storage",
+ "SysV fs": "System V Unix file system SysV fs",
+ "Xenix fs": "Xenix file system Microsoft Unix",
+ "devtmpfs": "devtmpfs Linux device filesystem",
  "ntfs3": "ntfs3 Linux NTFS driver",
  "AFFS": "AFFS Amiga Fast File System",
  "configfs": "configfs Linux kernel file system",
@@ -197,5 +201,10 @@
  "QDOS": "QDOS Sinclair QL operating system file system",
  "VaultFS": "VaultFS file system",
  "CrossDOS": "CrossDOS file system DOS",
+ "binfmt_misc": "binfmt_misc Linux kernel feature",
+ "bpffs": "bpffs BPF filesystem Linux kernel",
+ "mqueue": "mqueue POSIX message queue filesystem Linux",
+ "securityfs": "securityfs Linux kernel filesystem",
+ "selinuxfs": "selinuxfs SELinux Linux filesystem",
  "spufs": "spufs Cell SPU file system Linux"
 }

@@ -712,6 +712,27 @@
   }
  },
  "names": {
+  "AbsInt": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "AbsInt"
+  },
+  "AbsInt aiT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Axivion": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Bauhaus Suite": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -732,6 +753,13 @@
    "rcats": [],
    "redirect": true,
    "to": "BLAST model checker"
+  },
+  "BlueClosure": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "CAST Application Intelligence Platform": {
    "disambiguation": false,
@@ -796,6 +824,13 @@
    "redirect": false,
    "to": "Dawn"
   },
+  "DeepCode": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snyk"
+  },
   "Facebook Flow": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -845,6 +880,13 @@
    "redirect": true,
    "to": "KeY"
   },
+  "LDV": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "LDV"
+  },
   "Lint error": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -873,6 +915,20 @@
    "redirect": true,
    "to": "Lint (software)"
   },
+  "MATLAB Code Analyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft.CodeAnalysis.NetAnalyzers": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Oxidation Compiler": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -880,9 +936,30 @@
    "redirect": false,
    "to": null
   },
+  "PHP Code Analyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PHP Magic Number Detector": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PHP SemVer Checker": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PHP Static Analyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -935,6 +1012,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Rome"
+  },
+  "SDV": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SDV"
   },
   "SPARK Ada": {
    "disambiguation": false,
@@ -1015,6 +1099,13 @@
    "redirect": false,
    "to": null
   },
+  "Visual Studio Code Analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Weeding tool": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1035,6 +1126,22 @@
    "rcats": [],
    "redirect": false,
    "to": "Why"
+  },
+  "checkpatch.pl": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "jQA": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "John Quincy Adams"
   },
   "linters": {
    "disambiguation": false,

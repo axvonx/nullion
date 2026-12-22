@@ -23,6 +23,15 @@
    "why": "Desktop/server file search for AppleShare, out of scope."
   }
  ],
+ "Censys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:53 UTC",
+   "why": "Censys is a search engine for internet-connected devices, like Shodan."
+  }
+ ],
  "Deepfish": [
   {
    "first_why": "Deepfish was a mobile browser experiment, not clearly a search engine.",
@@ -96,6 +105,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:45 UTC",
    "why": "Unknown name; the listing alone doesn't show what it searches."
+  },
+  {
+   "first_why": "Obscure listed engine; can't confirm it is a real web search engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:53 UTC",
+   "why": "Unknown name; the listing alone doesn't show what it searches."
   }
  ],
  "Priyo": [
@@ -114,6 +133,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "RankDex was Robin Li's early search engine, a real web search engine."
+  }
+ ],
+ "SavvySearch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:53 UTC",
+   "why": "SavvySearch was a real 1995 metasearch engine front end from Colorado State University."
   }
  ],
  "Scout": [
@@ -168,6 +196,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Searchable early web index; on the search-engine timeline."
+  }
+ ],
+ "ZoomEye": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 05:53 UTC",
+   "why": "ZoomEye is a Chinese search engine for internet-connected devices, like Shodan."
   }
  ],
  "eTBLAST": [

@@ -3,7 +3,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 > a named elliptic curve used in cryptography, defined in a standard or paper.
 
 ## Off-by-one
-- Curve25519 | x25519 | 0x00,0x1C-1D | 25519 | Cv25519 (auto)
+- Curve25519 | x25519 | 0x00,0x1C-1D | 25519 | Cv25519 | Wei25519 (auto)
 - P-256 | secp256r1 | prime256v1 | NIST P256 (auto)
 
 ## Null pointer exception
@@ -17,9 +17,16 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - NIST P-224 (auto)
+- prime192v2 (auto)
+- prime239v1 (auto)
 
 ## Race condition
 - ANSSI FRP256v1 | FRP256 (auto)
+- Bandersnatch (auto)
+- Ed-on-BLS12-377 (auto)
+- Tweedledee (auto)
+- Tweedledum (auto)
+- secp112r1 (auto)
 
 ## Heisenbug
 - BLS24-315 (auto)
@@ -52,14 +59,14 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - Jubjub (auto)
 - BN254 | alt_bn128 | bn128 (auto)
 - BLS12-377 (auto)
-- sect163k1 (auto)
+- sect163k1 | K-163 (auto)
 - Curve1174 (auto)
 - brainpoolP384r1 | brainpoolP384r1tls13 | 0x00,0x1B (auto)
-- sect571r1 (auto)
+- sect571r1 | B-571 (auto)
 - Pallas (auto)
-- sect571k1 (auto)
-- sect283k1 (auto)
-- sect233r1 (auto)
+- sect571k1 | K-571 (auto)
+- sect283k1 | K-283 (auto)
+- sect233r1 | B-233 (auto)
 - E-521 (auto)
 - M-221 (auto)
 - brainpoolP512t1 (auto)
@@ -69,12 +76,12 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - Curve383187 (auto)
 - MNT4-753 (auto)
 - Baby Jubjub (auto)
-- sect233k1 (auto)
+- sect233k1 | K-233 (auto)
 - brainpoolP320r1 (auto)
 - MNT6-753 (auto)
-- sect409k1 (auto)
-- sect409r1 (auto)
-- sect163r2 (auto)
+- sect409k1 | K-409 (auto)
+- sect409r1 | B-409 (auto)
+- sect163r2 | B-163 (auto)
 - brainpoolP224r1 (auto)
 - brainpoolP512r1 (auto)
 - Stark curve (auto)
@@ -94,6 +101,16 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - GC512A | 0x00,0x26 (auto)
 - GC512B | 0x00,0x27 (auto)
 - GC512C | 0x00,0x28 (auto)
+- BLS48-581 (auto)
+- BN462 (auto)
+- CP6-782 (auto)
+- Curve3617 (auto)
+- Curve9767 (auto)
+- MNT4-298 (auto)
+- MNT6-298 (auto)
+- id-GostR3410-2001-CryptoPro-A-ParamSet (auto)
+- id-tc26-gost-3410-2012-256-paramSetA (auto)
+- secq256k1 (auto)
 
 ## Bit Flip
 - FourQ

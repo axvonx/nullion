@@ -224,6 +224,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/assistive-technology.md: 8.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:11 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.))
+
+- Accepted into their suggested tiers as (auto), no source names them (49): ACAT, Alva Braille Terminal, Android Magnification, Blue2, Braillex, Brailliant, COBRA, Camera Switches, Caster, Click-N-Type, Color Inversion, Duxbury Braille Translator, Enable Viacam, Eye Tracking, EyeTech TM5, Focus Blue, HAL, Handy Tech, Head Pointer, Hook+, Immersive Reader, IntelliKeys, Jouse, KMag, Ke:nx, Large Text, Live Speech, Live Transcribe, Mobile Speak, Monarch, Nuance Talks, Personal Voice, Predictable, Project Gameface, Proloquo2Go, Quadstick, Smart Invert, SmartNav, Sound Actions, Sound Amplifier, Sound Recognition, Speak Screen, Talon Voice, Tobii PCEye, TouchChat, Tracker Pro, VarioPro, WiViK, ZDSR.
+- Folded into an existing answer as an alias (2): macOS Accessibility -> VoiceOver, Switch Scanning -> Switch Access.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/assistive-technology.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## assistive-technology
 _Name an assistive or accessibility technology_
 

@@ -1245,6 +1245,13 @@
    "redirect": true,
    "to": "Proportional-fair scheduling"
   },
+  "Quincy scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "RED buffer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1289,6 +1296,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Elevator algorithm"
+  },
+  "SFS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SFS"
   },
   "SJF scheduling": {
    "disambiguation": false,
@@ -1338,6 +1352,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Shortest remaining time"
+  },
+  "Sparrow scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Static-priority scheduling class": {
    "disambiguation": false,
@@ -1395,7 +1416,21 @@
    "redirect": true,
    "to": "Weighted round robin"
   },
+  "Xen Credit2 scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "cooperative test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "fork/join framework": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

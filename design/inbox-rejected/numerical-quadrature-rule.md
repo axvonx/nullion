@@ -39,3 +39,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Adaptive quadrature (suggested: npe) — General strategy, not a specific rule with fixed nodes and weights.
+
+## 2026-12-22
+
+- Euler–Maclaurin formula (suggested: leak) — Summation and error-expansion formula needing derivatives, not a function-sample quadrature rule.

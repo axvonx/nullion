@@ -113,6 +113,15 @@
    "why": "ASC CDL is a XML-based color decision data exchange format."
   }
  ],
+ "ASN.1 DER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "DER is a named ASN.1 encoding with its own spec, named in scope."
+  }
+ ],
  "ASTERIX": [
   {
    "outcome": "accepted",
@@ -173,12 +182,28 @@
    "why": "aecXML is an XML schema-based data exchange format."
   }
  ],
+ "Amazon Ion (text)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  }
+ ],
  "Amazon KF8 (MOBI 8)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -209,6 +234,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -269,6 +301,16 @@
    "why": "AutomationML is an XML-based data exchange format."
   }
  ],
+ "Avro Object Container File": [
+  {
+   "of": "Apache Avro",
+   "outcome": "aliased to Avro",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Container file layout defined within the Avro specification."
+  }
+ ],
  "BAG": [
   {
    "outcome": "accepted",
@@ -315,6 +357,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "BED is a named text format for genomic features."
+  }
+ ],
+ "BJSON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "BJSON is a real binary JSON format."
   }
  ],
  "BMS": [
@@ -390,6 +441,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "Binary XML": [
@@ -399,6 +457,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Generic binary encodings of XML; listed in Wikipedia's data serialization formats category."
+  }
+ ],
+ "BinaryPack": [
+  {
+   "first_why": "BinaryPack is a real serialization format but is mostly known as a JS library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "JavaScript library implementing a MessagePack-derived encoding, not a standalone format."
   }
  ],
  "BioPAX": [
@@ -527,6 +597,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -674,6 +751,15 @@
    "why": "Telephony protocol XML vocabulary, not a serialization format"
   }
  ],
+ "CSVW": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "CSVW is a metadata schema describing CSV, not an encoding."
+  }
+ ],
  "CellML": [
   {
    "first_why": "XML markup language for biological models; domain schema.",
@@ -792,6 +878,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Web-link description format for CoAP, application-specific"
+  }
+ ],
+ "Colfer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Colfer is a real binary serialization format with a schema."
   }
  ],
  "Common Alerting Protocol (CAP)": [
@@ -999,6 +1094,25 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  }
+ ],
+ "Dhall": [
+  {
+   "first_why": "Dhall is a configuration language, not clearly a serialization format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Programmable configuration language that compiles to JSON/YAML, not a serialization format."
   }
  ],
  "Digital Forensics XML": [
@@ -1044,6 +1158,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "EDHOC CID (CBOR sequence)": [
@@ -1052,6 +1173,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -1371,6 +1499,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "GENDEX": [
@@ -1572,6 +1707,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "Godot text resource (.tres)": [
@@ -1580,6 +1722,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -1755,6 +1904,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 ConceptItem (NewsML-G2)": [
@@ -1763,6 +1919,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -1773,6 +1936,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 NewsItem (NewsML-G2)": [
@@ -1781,6 +1951,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -1791,6 +1968,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 PackageItem (NewsML-G2)": [
@@ -1800,6 +1984,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 PlanningItem (NewsML-G2)": [
@@ -1808,6 +1999,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -2034,6 +2232,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "JSON Web Signature": [
@@ -2046,6 +2251,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Signature container standard; security format, like the out-of-scope encryption formats"
+  }
+ ],
+ "JSON-RPC": [
+  {
+   "first_why": "JSON-RPC is a protocol over JSON, though Wikipedia lists it in the serialization category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Remote procedure call protocol carried over JSON, not a format itself."
   }
  ],
  "JUMBF": [
@@ -2100,6 +2317,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "KDE Karbon (.karbon)": [
@@ -2108,6 +2332,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -2251,6 +2482,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "JSON serialization of Linkset; same named format."
+  },
+  {
+   "first_why": "Linkset is a real format (RFC 9264), but the listing is a media type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "RFC 9264 linkset format for link sets in JSON; a real named format."
   }
  ],
  "Log ASCII Standard (LAS)": [
@@ -2416,6 +2657,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  }
+ ],
+ "MS-NRBF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "MS-NRBF is the .NET Remoting Binary Format, a standalone spec."
   }
  ],
  "MT940": [
@@ -2526,6 +2783,18 @@
    "why": "Credit reporting record layout, domain-specific file format"
   }
  ],
+ "Microdata": [
+  {
+   "first_why": "Microdata is HTML-embedded data markup; the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "WHATWG spec for embedding structured data in HTML; scope lists HTML-embedded data."
+  }
+ ],
  "MoML": [
   {
    "first_why": "MoML is an XML modeling markup language; borderline.",
@@ -2622,6 +2891,15 @@
    "why": "XML format for exchanging phylogenetic data."
   }
  ],
+ "NestedText": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "NestedText is a real text data format."
+  }
+ ],
  "Newick": [
   {
    "outcome": "accepted",
@@ -2706,6 +2984,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -2839,6 +3124,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "PAGE XML": [
@@ -2898,6 +3190,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -2968,6 +3267,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "PKIX CRL (X.509 DER)": [
@@ -2977,6 +3283,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "PKIX certificate (X.509 DER)": [
@@ -2985,6 +3298,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -3061,6 +3381,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "Parasolid XT (text)": [
@@ -3069,6 +3396,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -3079,6 +3413,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "Parasolid transmit format (text X_T)": [
@@ -3088,6 +3429,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "Pickle (protocol 4)": [
@@ -3096,6 +3444,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -3115,6 +3470,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "Protocol Buffers (proto2)": [
@@ -3123,6 +3485,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -3133,6 +3502,23 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  }
+ ],
+ "Protocol Buffers text format": [
+  {
+   "of": "Protocol Buffers",
+   "outcome": "aliased to Protocol Buffers",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Text representation of Protocol Buffers messages."
   }
  ],
  "Pyon": [
@@ -3144,6 +3530,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 01:39 UTC",
+   "why": "Possibly a Python object notation format; no source confirms it"
+  },
+  {
+   "first_why": "Pyon is a JSON-based Python object notation; obscure, verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:54 UTC",
    "why": "Possibly a Python object notation format; no source confirms it"
   }
  ],
@@ -3199,6 +3595,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Named columnar file format for storing structured Hive data"
+  }
+ ],
+ "RESP (REdis Serialization Protocol)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "RIS": [
@@ -3417,6 +3822,18 @@
    "why": "Defines KLV, a general key-length-value binary data encoding"
   }
  ],
+ "SOAP": [
+  {
+   "first_why": "SOAP is a messaging protocol with an XML envelope; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Messaging protocol using an XML envelope, not a serialization format."
+  }
+ ],
  "SOAP 1.1": [
   {
    "first_why": "XML messaging protocol; listed in comparison page",
@@ -3427,6 +3844,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
+   "why": "Version of SOAP, listed on the serialization-format comparison page"
+  },
+  {
+   "first_why": "XML messaging protocol; listed in comparison page",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SOAP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:54 UTC",
    "why": "Version of SOAP, listed on the serialization-format comparison page"
   }
  ],
@@ -3440,6 +3868,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
+   "why": "Version of SOAP, listed on the serialization-format comparison page"
+  },
+  {
+   "first_why": "XML messaging protocol version; listed in comparison page",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SOAP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:54 UTC",
    "why": "Version of SOAP, listed on the serialization-format comparison page"
   }
  ],
@@ -3482,6 +3921,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -3539,6 +3985,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -3626,6 +4079,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "EXI serialization of SensML."
+  },
+  {
+   "first_why": "SenML EXI serialization; the listing is a media type and the name is spelled oddly.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SensML (JSON)",
+   "outcome": "left: alias of 'SensML (JSON)', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "EXI serialization of the same SensML format, defined in the same RFC."
   }
  ],
  "SensML (JSON)": [
@@ -3636,6 +4100,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "JSON serialization of SensML."
+  },
+  {
+   "first_why": "Likely SenML, a real format; the listing spells it SensML and is a media type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "SensML, the streaming SenML variant (RFC 8428); JSON is its main serialization."
   }
  ],
  "SensML (XML)": [
@@ -3646,6 +4120,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "XML serialization of SensML."
+  },
+  {
+   "first_why": "SenML XML serialization; the listing is a media type and the name is spelled oddly.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SensML (JSON)",
+   "outcome": "left: alias of 'SensML (JSON)', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "XML serialization of the same SensML format, defined in the same RFC."
   }
  ],
  "SensML+CBOR": [
@@ -3865,6 +4350,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Garmin XML format for exchanging fitness data"
+  }
+ ],
+ "Transit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "Transit is Cognitect's data interchange format over JSON and MessagePack."
   }
  ],
  "Translation Memory eXchange": [
@@ -4126,6 +4620,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "Well-known text (WKT)": [
@@ -4249,6 +4750,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "XMI (XML Metadata Interchange)": [
@@ -4257,6 +4765,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
    "why": ""
   }
  ],
@@ -4486,6 +5001,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:54 UTC",
+   "why": ""
   }
  ],
  "multipart/appledouble": [
@@ -4519,6 +5041,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "MIME type name for the directory profile, not a player-facing format name"
+  }
+ ],
+ "tnetstrings": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:54 UTC",
+   "why": "tnetstrings is a real typed netstrings serialization format."
   }
  ],
  "vnd.publishare-delta-tree": [

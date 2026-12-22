@@ -270,3 +270,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/testing-technique.md: 6.
 - Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 06:12 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (27): Big bang integration testing, Bottom-up integration testing, Capacity testing, Checklist-based testing, Configuration testing, Directed fuzzing, Fault-based testing, Feedback-directed random testing, Generation-based fuzzing, Grammar-based fuzzing, Higher-order mutation testing, Localization testing, Multiple condition coverage, Mutation-based fuzzing, Prime path coverage, Pseudo-oracle testing, Regression test selection, Retest-all, Search-based software testing, Session-based test management, Stateful fuzzing, Syntax testing, Test case prioritization, Testing in production, Top-down integration testing, Traffic replay testing, Visual regression testing.
+- Folded into an existing answer as an alias (1): Cyclomatic complexity path testing -> basis path testing.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Mutation coverage -> mutation testing.
+- Rejected to design/inbox-rejected/testing-technique.md: 2.
+- Left for you in the Inbox: 10 (9 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

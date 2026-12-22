@@ -14,6 +14,13 @@
  "hash-merge join": "hash-merge join algorithm",
  "Partition-wise join": "partition-wise join Oracle database",
  "Colocated join": "colocated join distributed database",
+ "Flow-Join": "Flow-Join adaptive skew handling distributed joins",
+ "SplitJoin": "SplitJoin parallel stream join algorithm",
+ "Stack-Tree join": "Stack-Tree join XML structural join algorithm",
+ "Early hash join": "early hash join database algorithm",
+ "Handshake join": "handshake join stream join multicore",
+ "Hash teams": "hash teams multiway hash join SQL Server",
+ "Rank join": "rank join top-k ranking join algorithm",
  "piecewise merge join": "piecewise merge join algorithm",
  "double pipelined hash join": "double pipelined hash join database",
  "free join": "free join worst-case optimal join",
@@ -53,5 +60,7 @@
  "Grace hash join": "Grace hash join algorithm",
  "leapfrog triejoin": "leapfrog triejoin worst-case optimal join",
  "IEJoin": "IEJoin inequality join algorithm",
+ "Cyclo-Join": "Cyclo-Join Data Cyclotron ring distributed join",
+ "Overlap interval partition join": "overlap interval partition join temporal database algorithm",
  "NPRR": "NPRR worst-case optimal join algorithm"
 }

@@ -11,6 +11,18 @@
    "why": "Kernel-documented facility tracing AML method execution."
   }
  ],
+ "Arm ETE": [
+  {
+   "first_why": "Arm ETE is hardware trace extension; CoreSight-adjacent, not clearly separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Armv9 Embedded Trace Extension; Linux CoreSight ETE driver records traces"
+  }
+ ],
  "BCC (BPF Compiler Collection)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -18,6 +30,34 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:00 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:38 UTC",
+   "why": ""
+  }
+ ],
+ "Babeltrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Babeltrace is the CTF trace reader/converter used with LTTng."
+  }
+ ],
+ "Branch Trace Store": [
+  {
+   "first_why": "Branch Trace Store is hardware trace feature; Linux exposure via perf uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Intel BTS records branch traces; exposed on Linux as perf intel_bts"
   }
  ],
  "CoreSight Embedded Cross Trigger": [
@@ -29,6 +69,16 @@
    "run": "precision check 1/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): Hardware Trace Macro (IBM POWER hardware trace unit; a hardware block and not a Linux tracing tool, with no evidence.); RV wip monitor (Kernel runtime-verification monitor (wip = wakeup in preemptive) checks a model; not a tracing tool itself, a specific monitor instance.); Systrace (Android-oriented trace tool built on ftrace/atrace; it is superseded by Perfetto and the Wikipedia article is likely an Android tool, not Linux-specific. Borderline, but unsure it fits the Linux scope.); CoreSight Embedded Cross Trigger (A CoreSight cross-trigger hardware mechanism for debug halting, not a tracing tool; listed in kernel docs but only a component of CoreSight.); CoreSight TPDA (A single CoreSight component (trace performance monitoring and diagnostics aggregator) driver, not a named tool; kept from memory only.); SystemTap lwtools (Brendan Gregg's list mentions systemtap-lwtools, a small SystemTap-related toolset; obscure and part of SystemTap, not clearly a distinct named tracer.); S390 Debug Feature (s390 kernel debug logging facility (s390dbf); not clearly an execution tracer, and no source evidence.); trace_printk (A kernel function/macro for writing to the trace buffer; functions and API calls never count.); ETMv4 (An ARM CoreSight Embedded Trace Macrocell version; a hardware component, a variant of CoreSight ETM, with no source.); stm_console (System Trace Module source driver (stm_console) that writes printk output to STM; a driver/module, not a tracing tool by itself; weak, though listed in kernel trace docs. Treated as a component, not a named tracer.); DTraceToolkit (A collection of DTrace scripts for Solaris/BSD, not a Linux tracing tool; the Gregg page mentions it only as a comparison.)",
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
+   "why": "CoreSight cross-trigger part of the kernel trace documentation."
+  },
+  {
+   "first_why": "CoreSight cross trigger is hardware component; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
    "why": "CoreSight cross-trigger part of the kernel trace documentation."
   }
  ],
@@ -54,6 +104,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "Named CoreSight trace aggregator hardware with a Linux driver."
+  },
+  {
+   "first_why": "CoreSight trace component (TPDA aggregator); component rather than tool, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Named CoreSight trace aggregator hardware with a Linux driver."
   }
  ],
  "Coresight CPU Debug Module": [
@@ -75,6 +135,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "DTraceToolkit is a named collection of DTrace scripts; historical tracing tool."
+  },
+  {
+   "first_why": "DTraceToolkit is a DTrace script collection, mainly Solaris; Linux relevance doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "DTrace script collection; DTrace for Linux is in, Gregg lists it for Linux"
   }
  ],
  "Dispatch Trace Log": [
@@ -96,6 +166,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "ETMv4 is ARM CoreSight Embedded Trace Macrocell, Linux driver exists; hardware tracing."
+  },
+  {
+   "first_why": "ETMv4 is an ARM trace hardware architecture; CoreSight family, not clearly separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Arm Embedded Trace Macrocell v4; Linux coresight-etm4x driver records instruction traces"
   }
  ],
  "Flame Graphs": [
@@ -135,6 +215,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "POWER hardware tracing exposed on Linux."
+  },
+  {
+   "first_why": "POWER hardware trace macro exposed on Linux; borderline hardware tracing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "POWER hardware tracing exposed on Linux."
   }
  ],
  "HiSilicon PCIe Tune and Trace device": [
@@ -149,6 +239,76 @@
    "why": "Traces PCIe bus TLP traffic, not execution; like packet capture."
   }
  ],
+ "Hotspot": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Hotspot is a sampled-profile viewer, explicitly Out in scope."
+  }
+ ],
+ "Inspektor Gadget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Inspektor Gadget is an eBPF-based tracing gadget collection for Kubernetes/Linux."
+  }
+ ],
+ "LLVM XRay": [
+  {
+   "first_why": "LLVM XRay is a function-call tracing system, Linux supported; not Linux-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "LLVM function-call tracing system that records traces on Linux"
+  }
+ ],
+ "LTTng Analyses": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "LTTng Analyses are named tools analysing LTTng kernel traces."
+  }
+ ],
+ "Last Branch Record": [
+  {
+   "first_why": "Last Branch Record is a hardware branch tracing feature, used with perf.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Intel LBR hardware branch recording, exposed through perf on Linux"
+  }
+ ],
+ "Perfetto UI": [
+  {
+   "of": "Perfetto",
+   "outcome": "aliased to Perfetto",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Perfetto UI is listed as a viewer; scope names it explicitly."
+  }
+ ],
+ "Pernosco": [
+  {
+   "outcome": "left: the precision guard flagged it (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Pernosco records and analyses execution traces on Linux, rr-based."
+  }
+ ],
  "RV wip monitor": [
   {
    "first_why": "RV monitor for kernel runtime verification; verifies, doesn't record traces; borderline.",
@@ -158,6 +318,16 @@
    "run": "precision check 1/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): Hardware Trace Macro (IBM POWER hardware trace unit; a hardware block and not a Linux tracing tool, with no evidence.); RV wip monitor (Kernel runtime-verification monitor (wip = wakeup in preemptive) checks a model; not a tracing tool itself, a specific monitor instance.); Systrace (Android-oriented trace tool built on ftrace/atrace; it is superseded by Perfetto and the Wikipedia article is likely an Android tool, not Linux-specific. Borderline, but unsure it fits the Linux scope.); CoreSight Embedded Cross Trigger (A CoreSight cross-trigger hardware mechanism for debug halting, not a tracing tool; listed in kernel docs but only a component of CoreSight.); CoreSight TPDA (A single CoreSight component (trace performance monitoring and diagnostics aggregator) driver, not a named tool; kept from memory only.); SystemTap lwtools (Brendan Gregg's list mentions systemtap-lwtools, a small SystemTap-related toolset; obscure and part of SystemTap, not clearly a distinct named tracer.); S390 Debug Feature (s390 kernel debug logging facility (s390dbf); not clearly an execution tracer, and no source evidence.); trace_printk (A kernel function/macro for writing to the trace buffer; functions and API calls never count.); ETMv4 (An ARM CoreSight Embedded Trace Macrocell version; a hardware component, a variant of CoreSight ETM, with no source.); stm_console (System Trace Module source driver (stm_console) that writes printk output to STM; a driver/module, not a tracing tool by itself; weak, though listed in kernel trace docs. Treated as a component, not a named tracer.); DTraceToolkit (A collection of DTrace scripts for Solaris/BSD, not a Linux tracing tool; the Gregg page mentions it only as a comparison.)",
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
+   "why": "Named kernel RV monitor that analyses traces of kernel events."
+  },
+  {
+   "first_why": "RV monitor for kernel runtime verification; verifies, doesn't record traces; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
    "why": "Named kernel RV monitor that analyses traces of kernel events."
   }
  ],
@@ -195,6 +365,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "s390dbf: kernel facility recording debug traces into ring buffers."
+  },
+  {
+   "first_why": "s390 debug feature is kernel tracing/logging facility; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "s390dbf: kernel facility recording debug traces into ring buffers."
   }
  ],
  "System Trace Module (STM)": [
@@ -213,6 +393,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "systemtap-lwtools is a real named lightweight SystemTap tool set."
+  },
+  {
+   "first_why": "systemtap-lwtools is a real SystemTap-related project, but obscure; membership unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Brendan Gregg's named SystemTap tracing script collection for Linux"
   }
  ],
  "Systrace": [
@@ -222,6 +412,13 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "Systrace is Android/Linux ftrace-based trace tool, real and named."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Systrace is a real Android/Linux kernel trace tool, superseded by Perfetto."
   }
  ],
  "Trace Buffer Extension (TRBE)": [
@@ -259,6 +456,26 @@
    "verdict": "alias",
    "when": "2026-12-18 03:00 UTC",
    "why": "Same component as line 4, different capitalisation."
+  },
+  {
+   "first_why": "Duplicate of TPDM line 9 phrase; hardware trace component, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Trace Performance Monitoring and Diagnostics Monitor (TPDM)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Same component as line 4, different capitalisation."
+  }
+ ],
+ "Undo LiveRecorder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Undo LiveRecorder records execution for replay on Linux, like rr."
   }
  ],
  "ftrace histogram triggers": [
@@ -273,6 +490,60 @@
    "why": "Named ftrace facility that analyses trace events."
   }
  ],
+ "hist triggers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Hist triggers are a named ftrace trace-event facility."
+  }
+ ],
+ "jprobes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "jprobes were a real kernel probe mechanism, now removed; historical counts."
+  }
+ ],
+ "kubectl-trace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "kubectl-trace runs bpftrace programs on Kubernetes nodes; a named tracing tool."
+  }
+ ],
+ "latrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "latrace is a user-space library call tracer, like ltrace."
+  }
+ ],
+ "perf script": [
+  {
+   "outcome": "left: the precision guard flagged it (A subcommand of perf, so an alias of perf rather than its own entry.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "perf script reads and analyses recorded perf traces; a named perf subcommand."
+  }
+ ],
+ "perf trace": [
+  {
+   "outcome": "left: the precision guard flagged it (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "perf trace is a strace-like tracer in perf."
+  }
+ ],
  "perf_event_open": [
   {
    "outcome": "rejected",
@@ -280,6 +551,19 @@
    "verdict": "reject",
    "when": "2026-12-18 03:00 UTC",
    "why": "A syscall underlying perf, not a tracing tool itself; alias text is a sentence."
+  }
+ ],
+ "raw tracepoints": [
+  {
+   "first_why": "Raw tracepoints are a BPF attach type; borderline vs tracepoints.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "tracepoints",
+   "outcome": "aliased to tracepoints",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "BPF raw attach variant of kernel tracepoints"
   }
  ],
  "relayfs": [
@@ -305,6 +589,17 @@
    "verdict": "alias",
    "when": "2026-12-18 03:00 UTC",
    "why": "Monitor subcommand of the rv tool for kernel runtime verification."
+  },
+  {
+   "first_why": "rv tool's monitor command; runtime verification, not clearly trace recording.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Runtime Verification",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Monitor subcommand of the rv tool for kernel runtime verification."
   }
  ],
  "stm_console": [
@@ -314,6 +609,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "stm_console is a System Trace Module source driver emitting kernel console traces."
+  },
+  {
+   "first_why": "stm_console is an STM trace driver; unclear if a named tracing tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "STM driver that routes console log output; logging, not an execution tracer"
   }
  ],
  "stm_ftrace": [
@@ -325,6 +630,15 @@
    "why": "stm_ftrace is an STM source exporting ftrace events to trace hardware."
   }
  ],
+ "synthetic events": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "Synthetic events are a named ftrace trace event mechanism."
+  }
+ ],
  "trace_printk": [
   {
    "outcome": "left: the precision guard flagged it (A kernel function/macro for writing to the trace buffer; functions and API calls never count.)",
@@ -332,6 +646,23 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "trace_printk is a named kernel ftrace facility for writing to trace buffer."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "trace_printk is a named kernel tracing facility in kernel/trace."
+  }
+ ],
+ "uretprobes": [
+  {
+   "of": "uprobes",
+   "outcome": "aliased to uprobes",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:38 UTC",
+   "why": "uretprobes are the return-probe variant of uprobes."
   }
  ]
 }

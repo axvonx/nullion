@@ -442,6 +442,14 @@
    "when": "2026-12-07"
   }
  ],
+ "PmWiki markup": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "PresentationML": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
@@ -868,6 +876,22 @@
    "text": "Xupl",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "eqn": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "mrkdwn": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

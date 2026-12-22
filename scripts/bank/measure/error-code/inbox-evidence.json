@@ -23,6 +23,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Bose-Lin code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CCIR 476": [
   {
    "source": "https://en.wikipedia.org/wiki/CCIR_476",
@@ -31,12 +39,36 @@
    "when": "2026-12-07"
   }
  ],
+ "CRC-64": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CSS code": [
   {
    "source": "https://en.wikipedia.org/wiki/CSS_code",
    "text": "Class of quantum error correcting codes",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CUSIP check digit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cauchy Reed-Solomon code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Chipkill": [
@@ -54,12 +86,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Concatenated code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Cyclic code": [
   {
    "source": "https://en.wikipedia.org/wiki/Cyclic_code",
    "text": "Type of block code",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Duo-binary turbo code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "EAN-13 check digit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Even-weight code": [
@@ -108,12 +164,28 @@
    "when": "2026-12-07"
   }
  ],
+ "IBAN check digits": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ISO/IEC 7064": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Error_detection_and_correction",
    "text": "ISO/IEC 7064",
    "via": "authority-finds.py (error-code.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Knuth balanced code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Lifted-product code": [
@@ -148,12 +220,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Punctured convolutional code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Quantum convolutional code": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_convolutional_code",
    "text": "Type of code in quantum computing",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Raptor code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Recursive systematic convolutional code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SFV (Simple File Verification)": [
@@ -241,12 +337,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Tail-biting convolutional code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Two-out-of-five code": [
   {
    "source": "https://en.wikipedia.org/wiki/Two-out-of-five_code",
    "text": "Error-detection code for decimal digits",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Two-rail code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "VIN check digit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "binary Golay code": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

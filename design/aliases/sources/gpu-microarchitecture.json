@@ -742,6 +742,25 @@
     "Intel Xᵉ"
    ]
   },
+  "Intel740": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Intel740</b>, or <b>i740</b> (codenamed <i>Auburn</i>), is a 350 nm graphics processing unit using the Accelerated Graphics Port (AGP) interface, released by Intel on February 12, 1998. Intel was hoping to use the i740 to popularize AGP while most graphics vendors were still using PCI. Released to enormous fanfare, the i740 proved to have disappointing real-world performance, and sank from view after only a few months on the market. Some of its technology lived on in the form of Intel Extreme Graphics, and the concept of an Intel produced graphics processor lives on in the form of Intel Graphics Technology and Intel Arc.",
+   "missing": false,
+   "qid": "Q286100",
+   "redirects": {
+    "I740": [
+     "Redirects from short names"
+    ],
+    "Intel 740": [],
+    "Intel i740": []
+   },
+   "title": "Intel740",
+   "wikidata": [
+    "I740",
+    "i740"
+   ]
+  },
   "Kelvin (microarchitecture)": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1768,12 +1787,26 @@
    "redirect": false,
    "to": "Fudo"
   },
+  "Furian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GCN 5th gen": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Graphics Core Next"
+  },
+  "Gen3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Grace Hopper GH200": {
    "disambiguation": false,
@@ -2062,6 +2095,13 @@
    "redirect": true,
    "to": "Intel Xe"
   },
+  "Intel i740": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel740"
+  },
   "Iris Graphics": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2329,6 +2369,23 @@
    "redirect": true,
    "to": "Graphics processing unit"
   },
+  "PICA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Pica"
+  },
+  "PS2 GS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PS3 GPU": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2388,6 +2445,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Radeon X1000 series"
+  },
+  "R800": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "R800"
+  },
+  "R900": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "RV350": {
    "disambiguation": false,
@@ -2821,6 +2892,15 @@
    "rcats": [],
    "redirect": true,
    "to": "Radeon R400 series"
+  },
+  "i740": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Intel740"
   }
  }
 }

@@ -42,7 +42,7 @@ id: text-editor · domain: languages-tools · status: approved
 ## Memory leak
 - jEdit (auto)
 - SciTE | Scintilla Text Editor | SCIntilla based Text Editor (auto)
-- Komodo Edit (auto)
+- Komodo Edit | ActiveState Komodo (auto)
 - Geany | Geany editor (auto)
 - BBEdit | Bare Bones BBEdit (auto)
 - TextWrangler (auto)
@@ -62,6 +62,7 @@ id: text-editor · domain: languages-tools · status: approved
 - Kakoune | kak (auto)
   note: A modal editor that selects first and acts second, Vim's grammar inverted.
 - Macromedia HomeSite | HomeSite | Allaire HomeSite | Adobe HomeSite (auto)
+- Notepad2 (auto)
 
 ## Race condition
 - NEdit | Nirvana Editor (auto)
@@ -95,6 +96,8 @@ id: text-editor · domain: languages-tools · status: approved
 - TeXstudio | TexmakerX (auto)
 - TeXworks (auto)
 - Texmaker (auto)
+- Edwood (auto)
+- Lem (auto)
 
 ## Heisenbug
 - Diakonos (auto)
@@ -192,7 +195,7 @@ id: text-editor · domain: languages-tools · status: approved
 - Univac Text Editor | ED-1100 (auto)
 - Edinburgh Compatible Context Editor | ecce (auto)
 - DEC SED | DEC SED (text editor) (auto)
-- Freemacs (auto)
+- Freemacs | MINT (auto)
 - Apostrophe | Apostrophe (text editor) | UberWriter (auto)
 - Fresh (auto)
 - FXite (auto)
@@ -201,13 +204,13 @@ id: text-editor · domain: languages-tools · status: approved
 - elementary Code (auto)
 - DeforaOS Editor (auto)
 - ED (CP/M) (auto)
-- QUED/M (auto)
+- QUED/M | QUED (auto)
 - GoMate (auto)
 - Aewan (auto)
-- MINCE (auto)
+- MINCE | MINCE Is Not Complete Emacs (auto)
 - MoonEdit (auto)
 - Source Program Maintenance Online II | SPM | SPM/OL (auto)
-- bvi (auto)
+- bvi | binary vi (auto)
 - aee (auto)
 - Xeditor (auto)
 - Cream (auto)

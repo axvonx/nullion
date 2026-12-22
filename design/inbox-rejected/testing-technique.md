@@ -35,3 +35,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Pluralistic walkthrough (suggested: race) — Usability inspection method for UI design, not a software testing technique.
 - Self-healing test automation (suggested: race) — Test maintenance practice that repairs tests; it does not find defects.
 - Tester-driven development (suggested: heisenbug) — Joke anti-pattern describing a development process, not a testing technique.
+
+## 2026-12-22
+
+- Attack patterns (suggested: race) — Wikipedia category page title; attack patterns are security attack catalog, not a named technique
+- Delta debugging (suggested: race) — Debugging technique that minimizes failure-inducing inputs after a failure; it does not test.
+- RITE Method (suggested: race) — Usability research method with users, not a defect-finding software testing technique.

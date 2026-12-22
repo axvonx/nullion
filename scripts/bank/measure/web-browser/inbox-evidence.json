@@ -198,6 +198,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Android Browser": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Argo": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -218,6 +226,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Avant Browser": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Baidu Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -234,6 +250,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Bobcat": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Brave": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Bromite": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "BumperCar": [
   {
    "source": "https://en.wikipedia.org/wiki/BumperCar",
@@ -248,6 +288,14 @@
    "text": "CCleaner Browser",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Charm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "ChatGPT Atlas": [
@@ -310,6 +358,14 @@
    "text": "Comodo IceDragon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cyberfox": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "DOS Applications for Internet Use": [
@@ -588,6 +644,14 @@
    "text": "HotJava",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hv3": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "IBM Home Page Reader": [
@@ -943,12 +1007,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Kiwi Browser": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Konqueror": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
    "text": "Konqueror Embedded",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kristall": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Kuniao Browser": [
@@ -966,6 +1046,14 @@
    "under": "Repology fdroid category Browser (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lobo": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "MSN Explorer": [
@@ -1151,6 +1239,14 @@
    "when": "2026-12-07"
   }
  ],
+ "NCSA Mosaic": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Naenara": [
   {
    "source": "https://en.wikipedia.org/wiki/Naenara_%28browser%29",
@@ -1219,6 +1315,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Netrik": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Nintendo DS Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -1242,12 +1346,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Openwave Mobile Browser": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Opera Neon": [
   {
    "source": "https://en.wikipedia.org/wiki/Timeline_of_web_browsers",
    "text": "Opera Neon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Opera Touch": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Oracle PowerBrowser": [
@@ -1268,6 +1388,14 @@
    "text": "Oracle PowerBrowser",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Orca Browser": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Origyn": [
@@ -1314,6 +1442,14 @@
    "text": "Orion Browser",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Phantom Browser": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PirateBrowser": [
@@ -1380,6 +1516,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Retawq": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "RockMelt": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -1426,6 +1570,14 @@
    "text": "SalamWeb",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Sidekick": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Silk": [
@@ -1493,6 +1645,14 @@
    "text": "SlimBrowser",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Slimjet": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SlipKnot": [
@@ -1680,6 +1840,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Via Browser": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Voyager": [
   {
    "source": "https://en.wikipedia.org/wiki/Voyager_%28web_browser%29",
@@ -1770,6 +1938,14 @@
    "text": "Web browser designed to run on both the Tor and XeroBank anonymity networks",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Xiaomi Browser": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Xombrero": [

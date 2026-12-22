@@ -18,7 +18,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - particle swarm optimization | PSO | particle swarm optimisation | particle swarm (auto)
 - steepest descent | steepest descent heuristic (auto)
 - beam search | beam search heuristic (auto)
-- 2-opt | two-opt (auto)
+- 2-opt | two-opt | 2.5-opt (auto)
 - nearest neighbour algorithm | nearest neighbor algorithm | nearest neighbour heuristic | NN heuristic (auto)
 - genetic algorithm | genetic algorithms (auto)
 - ant colony optimization | ACO | ant colony optimisation | ant colony | artificial ants (auto)
@@ -29,6 +29,8 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Harmony Search (auto)
 - Evolution strategies (auto)
 - Evolutionary Algorithm (auto)
+- First Fit Decreasing | FFD (auto)
+- k-opt (auto)
 
 ## Memory leak
 - Ant Lion Optimizer | ALO (auto)
@@ -50,6 +52,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Sine Cosine Algorithm | SCA (auto)
 - Adaptive simulated annealing | ASA (auto)
 - Best-fit bin packing (auto)
+- Multi-start local search (auto)
 
 ## Race condition
 - quantum annealing (auto)
@@ -59,7 +62,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Central Force Optimization | CFO (auto)
 - Chicken Swarm Optimization | CSO (auto)
 - Coral Reefs Optimization Algorithm | CRO (auto)
-- Cuckoo Optimization Algorithm (auto)
+- Cuckoo Optimization Algorithm | COA (auto)
 - Cultural Algorithm (auto)
 - Eagle Strategy (auto)
 - Flying Fox Optimization Algorithm (auto)
@@ -78,7 +81,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Owl Search Algorithm | OSA (auto)
 - Political Optimizer (auto)
 - Red Deer Algorithm | RDA (auto)
-- Seeker Optimization Algorithm (auto)
+- Seeker Optimization Algorithm | SOA (auto)
 - Spider Monkey Optimization | SMO (auto)
 - Squirrel Search Algorithm | SSA (auto)
 - Stochastic Diffusion Search | SDS (auto)
@@ -92,7 +95,11 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Fiduccia–Mattheyses algorithm (auto)
 - Greedy number partitioning (auto)
 - Min-conflicts algorithm (auto)
-- Shifting bottleneck heuristic (auto)
+- Shifting bottleneck heuristic | shifting bottleneck procedure (auto)
+- Chained Lin-Kernighan | CLK (auto)
+- Nearest insertion (auto)
+- Parallel tempering | replica exchange (auto)
+- Sweep algorithm (auto)
 
 ## Heisenbug
 - Kernighan–Lin algorithm | Kernighan-Lin | Kernighan-Lin algorithm | KL heuristic (auto)
@@ -108,9 +115,9 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - MOEA/D | multi-objective evolutionary algorithm based on decomposition (auto)
 - PAES | Pareto archived evolution strategy (auto)
 - IBEA | indicator-based evolutionary algorithm (auto)
-- SMPSO (auto)
-- OMOPSO (auto)
-- MOCell (auto)
+- SMPSO | speed-constrained multi-objective particle swarm optimization (auto)
+- OMOPSO | optimized multi-objective particle swarm optimization (auto)
+- MOCell | multi-objective cellular genetic algorithm (auto)
 - PESA-II | pesa2 | Pareto envelope-based selection algorithm II (auto)
 - LKH | Lin-Kernighan-Helsgaun (auto)
 - reactive tabu search | RTS (auto)
@@ -207,12 +214,16 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Very large-scale neighborhood search | VLSN | Very large-scale neighbourhood search (auto)
 - Secretary bird optimization algorithm | SBOA (auto)
 - Stochastic tunneling | STUN (auto)
+- Dujiangyan Irrigation System (auto)
+- BRKGA | biased random-key genetic algorithm (auto)
+- Robust tabu search (auto)
+- Space-filling curve heuristic (auto)
+- Variable neighbourhood descent | VND (auto)
 
 ## Bit Flip
 - min-conflicts heuristic
   note: Minton, Johnston, Philips and Laird (1990) derived it from the neural network used to schedule Hubble Space Telescope observations and showed it solving the million-queens problem in minutes.
 
 ## Inbox
-- Dujiangyan Irrigation System (suggested: heisenbug)
 - Espresso heuristic | Espresso heuristic logic minimizer (suggested: heisenbug)
 - Iterated conditional modes (suggested: heisenbug)

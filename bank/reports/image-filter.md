@@ -194,3 +194,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/image-filter.md: 5.
 - Left for you in the Inbox: 10 (8 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:33 UTC (Sonnet; its 13 unsure to Opus, which answered 13; precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.))
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Farid vertical, Adaptive median filter, Alpha-trimmed mean filter, Area averaging, Area opening, Charcoal, Holistically-nested edge detection, Ideal low-pass filter, Kaiser filter, Lanczos-2, Lens blur, Notch filter, Rolling guidance filter, Shen-Castan, Tilt-shift, Total variation denoising, Weighted median filter, feConvolveMatrix.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/image-filter.md: 5.
+- Left for you in the Inbox: 10 (8 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

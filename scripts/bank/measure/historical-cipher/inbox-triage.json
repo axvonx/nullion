@@ -1,4 +1,13 @@
 {
+ "AMSCO cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "AMSCO is a real classical transposition cipher."
+  }
+ ],
  "AN/CSZ-6": [
   {
    "first_why": "US Navy equipment designation; era and scope uncertain.",
@@ -8,6 +17,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "US designation; device and era unknown"
+  },
+  {
+   "first_why": "US Navy equipment designation; era and scope uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "US designation; device and era unknown"
   }
  ],
@@ -33,6 +52,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "UK BID designation; device and era unknown"
+  },
+  {
+   "first_why": "UK BID designation; unclear which device and era.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "UK BID designation; device and era unknown"
   }
  ],
  "BID/2510/16": [
@@ -44,6 +73,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "UK BID variant; device and era unknown"
+  },
+  {
+   "first_why": "UK BID designation variant; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "UK BID variant; device and era unknown"
   }
  ],
@@ -69,6 +108,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Short designation; device unidentified"
+  },
+  {
+   "first_why": "Ambiguous short name; unclear device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Short designation; device unidentified"
   }
  ],
  "CCD-8045": [
@@ -80,6 +129,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Designation unknown; era uncertain"
+  },
+  {
+   "first_why": "Equipment designation; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Designation unknown; era uncertain"
   }
  ],
@@ -93,6 +152,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era and design unverified"
+  },
+  {
+   "first_why": "Obscure name; era and design unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era and design unverified"
   }
  ],
  "CSP-1600": [
@@ -105,6 +174,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "US Navy CSP number; device and era not identified"
+  },
+  {
+   "first_why": "Equipment designation; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "US Navy CSP number; device and era not identified"
   }
  ],
  "CSP-1700": [
@@ -116,6 +195,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "US Navy CSP number; device and era not identified"
+  },
+  {
+   "first_why": "Equipment designation; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "US Navy CSP number; device and era not identified"
   }
  ],
@@ -142,6 +231,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era unverified"
+  },
+  {
+   "first_why": "Obscure cryptomuseum device; era and type unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era unverified"
   }
  ],
  "CX-52/30": [
@@ -154,6 +253,17 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "alias",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Sub-model number of the CX-52 machine"
+  },
+  {
+   "first_why": "Hagelin CX-52 variant; may be a separate system or alias of CX-52.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hagelin CX-52",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Sub-model number of the CX-52 machine"
   }
  ],
@@ -179,6 +289,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Surname label; cipher device unconfirmed"
+  },
+  {
+   "first_why": "Name is ambiguous; may be a person or company rather than a cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Surname label; cipher device unconfirmed"
+  }
+ ],
+ "Checkerboard cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Checkerboard cipher is a real classical fractionating cipher."
   }
  ],
  "Citadel I": [
@@ -227,6 +356,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; the Wikipedia match is a namesake"
+  },
+  {
+   "first_why": "Obscure cryptomuseum device; era unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; the Wikipedia match is a namesake"
   }
  ],
  "Communicator H": [
@@ -238,6 +377,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Likely a later electronic device, post-1970.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown device; era not established"
   }
  ],
@@ -251,6 +400,26 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Obscure device; era unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era not established"
+  }
+ ],
+ "Conjugated matrix bifid": [
+  {
+   "of": "Bifid cipher",
+   "outcome": "aliased to Bifid cipher",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Conjugated matrix bifid is a variant of the Bifid cipher."
   }
  ],
  "Coquelet 13": [
@@ -275,6 +444,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era unverified"
+  },
+  {
+   "first_why": "Obscure device; era and scope unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era unverified"
   }
  ],
  "Crypset 100": [
@@ -286,6 +465,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Likely later electronic device; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown device; era not established"
   }
  ],
@@ -299,6 +488,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era unverified"
+  },
+  {
+   "first_why": "Obscure cipher device; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era unverified"
   }
  ],
  "Cryptograph-CR": [
@@ -311,6 +510,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era unverified"
+  },
+  {
+   "first_why": "Obscure cipher device; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era unverified"
   }
  ],
  "Cryptrol": [
@@ -322,6 +531,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Possibly electronic; era unverified"
+  },
+  {
+   "first_why": "Possibly a later electronic device; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Possibly electronic; era unverified"
   }
  ],
@@ -347,6 +566,34 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; era unverified"
+  },
+  {
+   "first_why": "Obscure machine designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; era unverified"
+  }
+ ],
+ "Digrafid cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Digrafid is a real classical fractionating cipher, related to Trifid."
+  }
+ ],
+ "Disrupted transposition cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Disrupted transposition is a real classical transposition cipher."
   }
  ],
  "ED 6/2": [
@@ -358,6 +605,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown designation; era unverified"
+  },
+  {
+   "first_why": "Obscure machine designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown designation; era unverified"
   }
  ],
@@ -371,6 +628,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Family label; likely electronic, era unverified"
+  },
+  {
+   "first_why": "Family label, not a single named system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Family label; likely electronic, era unverified"
   }
  ],
  "EX 1-4D": [
@@ -382,6 +649,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown designation; era and type unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown designation; era and type unverified."
   }
  ],
@@ -492,6 +769,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Era and design not known without a source"
+  },
+  {
+   "first_why": "Real device on cryptomuseum, but date and scope uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Era and design not known without a source"
   }
  ],
  "Gretacoder": [
@@ -504,6 +791,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:58 UTC",
    "why": "Gretag electronic crypto line, 1970s onward; past cutoff."
+  }
+ ],
+ "Hagelin B-21": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Hagelin B-21 is a real Hagelin cipher machine."
+  }
+ ],
+ "Japanese Coral": [
+  {
+   "first_why": "Japanese Coral is a US name for Purple-related machine; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "CORAL: US codename for a real Japanese naval attaché cipher machine."
   }
  ],
  "KL-51": [
@@ -540,6 +848,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Possibly early cipher device; cannot verify."
+  },
+  {
+   "first_why": "Possibly an early-20th-century cipher device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Possibly early cipher device; cannot verify."
   }
  ],
  "KRISTALL": [
@@ -551,6 +869,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown device; era and type unverified."
+  },
+  {
+   "first_why": "Obscure cipher device; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown device; era and type unverified."
   }
  ],
@@ -564,6 +892,37 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; likely modern but unverified."
+  },
+  {
+   "first_why": "Likely a modern electronic device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; likely modern but unverified."
+  }
+ ],
+ "KW-26": [
+  {
+   "first_why": "KW-26 is a 1950s electronic teleprinter cipher, after the scope's rotor era.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Real 1950s NSA teleprinter cipher system, within the roughly 1970 cutoff."
+  }
+ ],
+ "Koch rotor machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Koch's rotor machine (Dutch 1919 patent) is a named rotor machine."
   }
  ],
  "Kryptofon": [
@@ -575,6 +934,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Possibly voice scrambler; type and era unclear."
+  },
+  {
+   "first_why": "Probably a secure telephone device; unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Possibly voice scrambler; type and era unclear."
   }
  ],
@@ -588,6 +957,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "German crypto teleprinter; era and identity unclear"
+  },
+  {
+   "first_why": "Real German teleprinter crypto device, but era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "German crypto teleprinter; era and identity unclear"
   }
  ],
  "KzU-63": [
@@ -599,6 +978,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Postwar German device; date relative to 1970 unclear"
+  },
+  {
+   "first_why": "Postwar German device; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Postwar German device; date relative to 1970 unclear"
   }
  ],
@@ -612,6 +1001,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Postwar German device; date relative to 1970 unclear"
+  },
+  {
+   "first_why": "Postwar German device; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Postwar German device; date relative to 1970 unclear"
   }
  ],
  "Lamberton": [
@@ -623,6 +1022,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Disambiguation name; cryptomuseum subject unknown."
+  },
+  {
+   "first_why": "Disambiguation name; unclear if a cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Disambiguation name; cryptomuseum subject unknown."
   }
  ],
@@ -636,6 +1045,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Wikipedia match is a brothel; the device's identity is unclear"
+  },
+  {
+   "first_why": "Possibly the same as Sphinx machine; alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Wikipedia match is a brothel; the device's identity is unclear"
   }
  ],
  "Lorenz SZ40 (Tunny)": [
@@ -645,6 +1064,35 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:58 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:31 UTC",
+   "why": ""
+  }
+ ],
+ "M-138": [
+  {
+   "of": "Hagelin M-209",
+   "outcome": "aliased to M-209",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "M-138 is a strip cipher, not M-209; distinct US device."
+  }
+ ],
+ "Mary Queen of Scots cipher": [
+  {
+   "first_why": "Mary Queen of Scots cipher is a nomenclator, a specific historical system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "A specific nomenclator for one correspondence: a key or codebook, not a system."
   }
  ],
  "Miniflex": [
@@ -657,6 +1105,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Wikipedia article is a namesake; device era unknown."
+  },
+  {
+   "first_why": "Name may belong to a different subject; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Wikipedia article is a namesake; device era unknown."
+  }
+ ],
+ "Morbit cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Morbit is a real Morse-based fractionating cipher."
   }
  ],
  "NBSV 45": [
@@ -669,6 +1136,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; era unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; era unverified."
+  }
+ ],
+ "Nihilist transposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Nihilist transposition is a real classical cipher."
   }
  ],
  "Noreen": [
@@ -718,6 +1204,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; era unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; era unverified."
   }
  ],
  "PGEb-96-2": [
@@ -729,6 +1225,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown designation; era unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown designation; era unverified."
   }
  ],
@@ -742,6 +1248,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; likely later electronic, unverified."
+  },
+  {
+   "first_why": "Obscure designation; likely a later electronic unit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; likely later electronic, unverified."
   }
  ],
  "PRM-4735": [
@@ -754,6 +1270,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; likely later electronic, unverified."
+  },
+  {
+   "first_why": "Obscure designation; likely a later electronic unit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; likely later electronic, unverified."
+  }
+ ],
+ "Phillips cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Phillips cipher is a real classical polyalphabetic cipher."
   }
  ],
  "Picoflex": [
@@ -766,6 +1301,26 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era unverified."
+  },
+  {
+   "first_why": "Likely a later electronic device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era unverified."
+  }
+ ],
+ "Redefence cipher": [
+  {
+   "of": "Rail fence cipher",
+   "outcome": "aliased to Rail fence cipher",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Redefence is a variant of the rail fence cipher."
   }
  ],
  "Russian copulation": [
@@ -790,6 +1345,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; era unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; era unverified."
   }
  ],
  "SA 5063/0": [
@@ -801,6 +1366,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown designation; variant status unclear."
+  },
+  {
+   "first_why": "Obscure designation; may be a variant of another answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown designation; variant status unclear."
   }
  ],
@@ -814,6 +1389,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; variant status unclear."
+  },
+  {
+   "first_why": "Obscure designation; may be a variant of another answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; variant status unclear."
   }
  ],
  "SAUTERNE": [
@@ -825,6 +1410,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown codename; era unverified."
+  },
+  {
+   "first_why": "Possibly a later NSA system; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown codename; era unverified."
   }
  ],
@@ -838,6 +1433,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Possibly later voice scrambler; unverified."
+  },
+  {
+   "first_why": "Possibly a later electronic system; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Possibly later voice scrambler; unverified."
   }
  ],
  "SIGJINGS": [
@@ -849,6 +1454,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "SIG-prefix suggests WWII US equipment; specifics unverified."
+  },
+  {
+   "first_why": "Likely a later NSA program name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "SIG-prefix suggests WWII US equipment; specifics unverified."
   }
  ],
@@ -871,6 +1486,28 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era unverified."
+  },
+  {
+   "first_why": "Likely a later electronic device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era unverified."
+  }
+ ],
+ "Scherbius machine": [
+  {
+   "first_why": "Scherbius machine is a generic label for Enigma's inventor's machines.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Descriptive label for Scherbius's inventions, not a named system."
   }
  ],
  "Sentyron": [
@@ -883,6 +1520,35 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era unverified."
+  },
+  {
+   "first_why": "Likely a later electronic device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era unverified."
+  }
+ ],
+ "Siemens T37": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Siemens T37 is a real teleprinter cipher machine."
+  }
+ ],
+ "Siemens T52d": [
+  {
+   "of": "Siemens T52",
+   "outcome": "aliased to Siemens T-52",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "T52d is a variant of the Siemens T52."
   }
  ],
  "Silk codes (one-time pads)": [
@@ -891,6 +1557,13 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:58 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:31 UTC",
    "why": ""
   }
  ],
@@ -916,6 +1589,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Obscure device; era unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era not established"
   }
  ],
  "Skanti DS-6001": [
@@ -930,6 +1613,28 @@
    "why": "Modern radio data terminal, not a pre-1970 cipher system"
   }
  ],
+ "Slidefair cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Slidefair is a real classical cipher variant of Playfair."
+  }
+ ],
+ "Spanish Enigma": [
+  {
+   "first_why": "Spanish Enigma refers to a Enigma variant used in Spain; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Enigma",
+   "outcome": "aliased to Enigma",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Descriptive name for Enigma units used in Spain, not a distinct designation."
+  }
+ ],
  "Spendex 10": [
   {
    "first_why": "Probably later electronic device; era uncertain.",
@@ -939,6 +1644,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Probably later electronic device; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown device; era not established"
   }
  ],
@@ -1000,6 +1715,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Cryptomuseum device unclear; pycipher hit is Sphinx docs tool"
+  },
+  {
+   "first_why": "Possibly French rotor machine Sphinx; ambiguous name.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Cryptomuseum device unclear; pycipher hit is Sphinx docs tool"
   }
  ],
  "T-1285-CA": [
@@ -1011,6 +1736,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown designation; era and design not determinable without a source"
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown designation; era and design not determinable without a source"
   }
  ],
@@ -1024,6 +1759,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Era and mechanism unknown; cannot place before or after the 1970 cutoff"
+  },
+  {
+   "first_why": "Siemens teleprinter-era designation; may be past the cutoff.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Era and mechanism unknown; cannot place before or after the 1970 cutoff"
   }
  ],
  "T-3000/II": [
@@ -1035,6 +1780,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Era and mechanism unknown; cannot place before or after the 1970 cutoff"
+  },
+  {
+   "first_why": "Siemens teleprinter-era designation; may be past the cutoff.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Era and mechanism unknown; cannot place before or after the 1970 cutoff"
   }
  ],
@@ -1048,6 +1803,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; era and mechanism unverified"
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; era and mechanism unverified"
   }
  ],
  "TCE-621/M": [
@@ -1059,6 +1824,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown device; era and mechanism unverified"
+  },
+  {
+   "first_why": "Late electronic crypto device; date and scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown device; era and mechanism unverified"
   }
  ],
@@ -1072,6 +1847,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Era unknown; possibly a post-1970 electronic device"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic device"
   }
  ],
  "TDS-2004": [
@@ -1083,6 +1868,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic device"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Era unknown; possibly a post-1970 electronic device"
   }
  ],
@@ -1096,6 +1891,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Era unknown; possibly a post-1970 electronic device"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic device"
   }
  ],
  "TGC-5578": [
@@ -1107,6 +1912,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic device"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Era unknown; possibly a post-1970 electronic device"
   }
  ],
@@ -1120,6 +1935,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown designation; era and design unverified"
+  },
+  {
+   "first_why": "Model designation; era and scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown designation; era and design unverified"
   }
  ],
  "TS-21 BLACKJACK": [
@@ -1131,6 +1956,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown device; era and function unverified"
+  },
+  {
+   "first_why": "Named device; era and design unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown device; era and function unverified"
   }
  ],
@@ -1276,6 +2111,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
   }
  ],
  "TVC-9001": [
@@ -1287,6 +2132,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
   }
  ],
@@ -1300,6 +2155,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
   }
  ],
  "TVC-9004": [
@@ -1311,6 +2176,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown model designation; era and type cannot be verified"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown model designation; era and type cannot be verified"
   }
  ],
@@ -1324,6 +2199,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown model designation; era and type cannot be verified"
+  },
+  {
+   "first_why": "Model designation; era and scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown model designation; era and type cannot be verified"
   }
  ],
  "Tableau de Concordance": [
@@ -1336,6 +2221,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:58 UTC",
    "why": "Named French WWI front-line cipher system"
+  },
+  {
+   "first_why": "French cipher table; real but unclear whether a system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Named French WWI front-line cipher system"
+  }
+ ],
+ "Telegraph Cipher Mixer": [
+  {
+   "first_why": "Name unclear; unverifiable device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Device name unrecognised, with no source or lookup behind it."
   }
  ],
  "Telekrypton": [
@@ -1360,6 +2267,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; no lookup or source details to confirm"
+  },
+  {
+   "first_why": "Cryptograph device, possibly 19th century; obscure, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; no lookup or source details to confirm"
   }
  ],
  "Transpositeur": [
@@ -1371,6 +2288,16 @@
    "run": "precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
+   "why": "Unknown device name; cannot confirm it is a cipher system"
+  },
+  {
+   "first_why": "Early transposition device; plausible member, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
    "why": "Unknown device name; cannot confirm it is a cipher system"
   }
  ],
@@ -1386,6 +2313,35 @@
    "why": "Swedish cipher machine manufacturer, not a cipher system"
   }
  ],
+ "Tri-square cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Tri-square cipher is a real classical cipher."
+  }
+ ],
+ "Typex Mark 22": [
+  {
+   "of": "Typex",
+   "outcome": "aliased to Typex",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Mark 22 is a Typex variant."
+  }
+ ],
+ "Typex Mark II": [
+  {
+   "of": "Typex",
+   "outcome": "aliased to Typex",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Mark II is a Typex variant."
+  }
+ ],
  "Underwood Code Machine": [
   {
    "first_why": "Typewriter-based code machine; plausible but unverified",
@@ -1396,6 +2352,35 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:58 UTC",
    "why": "Unknown device; cannot confirm design or era"
+  },
+  {
+   "first_why": "Typewriter-based code machine; plausible but unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Unknown device; cannot confirm design or era"
+  }
+ ],
+ "Union Route Cipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Union Route Cipher is a real Civil War transposition cipher."
+  }
+ ],
+ "Variant Beaufort cipher": [
+  {
+   "of": "Beaufort cipher",
+   "outcome": "aliased to Beaufort cipher",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Variant Beaufort is a variant of Beaufort."
   }
  ],
  "Wahllückenwalze": [
@@ -1410,6 +2395,15 @@
    "why": "Enigma rotor component, not a separate cipher system"
   }
  ],
+ "Wheatstone cryptograph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Wheatstone cryptograph is a named historical cipher device."
+  }
+ ],
  "X System": [
   {
    "first_why": "Possibly Bell Labs X System, precursor of SIGSALY; unclear.",
@@ -1421,6 +2415,26 @@
    "verdict": "alias",
    "when": "2026-12-18 01:58 UTC",
    "why": "Bell Labs X System is another name for SIGSALY"
+  },
+  {
+   "first_why": "Possibly Bell Labs X System, precursor of SIGSALY; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SIGSALY",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Bell Labs X System is another name for SIGSALY"
+  }
+ ],
+ "Übchi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Übchi was a real German double columnar transposition cipher in WWI."
   }
  ]
 }

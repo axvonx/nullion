@@ -1,4 +1,22 @@
 {
+ "AT&T long-distance crash 1990": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Named in scope: AT&T long-distance crash (1990)."
+  }
+ ],
+ "Amazon Prime Day 2018": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Named in scope: Amazon Prime Day 2018 overload."
+  }
+ ],
  "Atlanta ransomware attack (2018)": [
   {
    "first_why": "Ransomware knocked city services down; remembered for attack, borderline under malware-out rule",
@@ -9,6 +27,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Ransomware took city services down; listed among 2010s internet outages"
+  },
+  {
+   "first_why": "Ransomware knocked city services down; remembered for attack, borderline under malware-out rule",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Ransomware took city services down; listed among 2010s internet outages"
+  }
+ ],
+ "Australian Census 2016": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "2016 Census site crashed under load after DDoS; famous 'Censusfail'."
   }
  ],
  "Bank of Queensland": [
@@ -21,6 +58,46 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "2010 Bank of Queensland EFTPOS date bug took card terminals down"
+  },
+  {
+   "first_why": "Bank of Queensland incident unclear (outage vs bug); needs checking",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "2010 Bank of Queensland EFTPOS date bug took card terminals down"
+  }
+ ],
+ "CenturyLink Level 3 outage 2020": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Dec 2020 CenturyLink/Level 3 BGP flowspec outage took down many services."
+  }
+ ],
+ "Cloudflare outage 2013": [
+  {
+   "first_why": "Cloudflare 2013 DNS/router outage is real but less famous; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "March 2013 Juniper flowspec router bug took Cloudflare's whole network offline."
+  }
+ ],
+ "Code Spaces 2014": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Code Spaces destroyed by attacker deleting AWS data in 2014; service went down."
   }
  ],
  "Collins Aerospace": [
@@ -32,6 +109,16 @@
    "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
+   "why": "2025 MUSE check-in outage disrupted European airports; outage remembered"
+  },
+  {
+   "first_why": "2025 Collins Aerospace MUSE ransomware disrupted airports; remembered as attack, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
    "why": "2025 MUSE check-in outage disrupted European airports; outage remembered"
   }
  ],
@@ -45,6 +132,70 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Ransomware shut the pipeline down; the shutdown is what people remember"
+  },
+  {
+   "first_why": "Ransomware shut pipeline; remembered for attack and fuel shortage, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Ransomware shut the pipeline down; the shutdown is what people remember"
+  }
+ ],
+ "DBS outage 2023": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "DBS/Citibank Singapore outages 2023 were a notable banking outage, MAS penalty."
+  }
+ ],
+ "Danger Sidekick data loss 2009": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Danger/Microsoft Sidekick 2009 data loss and service outage."
+  }
+ ],
+ "Disney+ launch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Disney+ launch Nov 2019 overloaded; fits launch overloads."
+  }
+ ],
+ "FAA NOTAM outage 2023": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Jan 2023 FAA NOTAM outage grounded US flights."
+  }
+ ],
+ "Facebook outage 2010": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Facebook Sept 2010 outage of about 2.5 hours from config error."
+  }
+ ],
+ "Facebook outage 2019": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "March 2019 Facebook/Instagram outage, one of its longest."
   }
  ],
  "February 2010 Australian cyberattacks": [
@@ -59,6 +210,34 @@
    "why": "Anonymous DoS took Australian government sites down; an internet outage"
   }
  ],
+ "GitLab database deletion 2017": [
+  {
+   "of": "2017 GitLab database deletion",
+   "outcome": "aliased to GitLab database deletion",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Same incident as scope's GitLab database deletion; year variant."
+  }
+ ],
+ "Google BGP leak 2018": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Nov 2018 Google traffic rerouted via China/Russia BGP leak caused outages."
+  }
+ ],
+ "Google outage 2020": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Dec 2020 Google authentication outage took down Gmail, YouTube."
+  }
+ ],
  "Jaguar Land Rover cyberattack (2025)": [
   {
    "first_why": "Cyberattack halted production; remembered as attack, not clear service outage",
@@ -69,6 +248,37 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Cyberattack shut down JLR's systems and production for weeks"
+  },
+  {
+   "first_why": "Cyberattack halted production; remembered as attack, not clear service outage",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Cyberattack shut down JLR's systems and production for weeks"
+  }
+ ],
+ "Microsoft 365 outage 2023": [
+  {
+   "first_why": "Several Microsoft 365 outages in 2023; which is famous is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "January 2023 WAN router change took Microsoft 365 and Teams down globally."
+  }
+ ],
+ "NATS flight plan failure 2023": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Aug 2023 NATS flight plan system failure caused UK air chaos."
   }
  ],
  "Pinterest": [
@@ -83,6 +293,24 @@
    "why": "No famous Pinterest outage; its notable downtime was the 2012 AWS outage"
   }
  ],
+ "Rackspace Exchange outage 2022": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Dec 2022 Rackspace hosted Exchange ransomware outage, long-lasting."
+  }
+ ],
+ "Reddit Pi Day outage 2023": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Reddit Pi Day 2023 outage, Kubernetes upgrade, 5 hours down."
+  }
+ ],
  "Root DNS server DDoS attacks": [
   {
    "first_why": "Root server DDoS (2007, 2015) real attacks but few outages; borderline",
@@ -95,6 +323,37 @@
    "why": "Several attacks across years, not one incident; little actual outage"
   }
  ],
+ "Salesforce outage 2019": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "May 2019 Salesforce permissions/Pardot outage took service down."
+  }
+ ],
+ "Symantec Norton update bricks Chinese Windows XP 2007": [
+  {
+   "first_why": "2007 Norton false positive crippled Chinese XP; real but more a bad update.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "May 2007 Norton false positive deleted system DLLs, bricking Chinese XP machines."
+  }
+ ],
+ "Target Cyber Monday 2015": [
+  {
+   "of": "Target on Cyber Monday (2015)",
+   "outcome": "left: alias of 'Target on Cyber Monday (2015)', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Same incident as scope's Target Cyber Monday 2015."
+  }
+ ],
  "United Airlines": [
   {
    "first_why": "United had several outages (2015, 2019, 2025); bare name ambiguous",
@@ -105,6 +364,55 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "United Airlines system outages (2015 ground stop) are famous; bare name fits"
+  },
+  {
+   "first_why": "United had several outages (2015, 2019, 2025); bare name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "United Airlines system outages (2015 ground stop) are famous; bare name fits"
+  }
+ ],
+ "Verizon BGP leak 2019": [
+  {
+   "first_why": "2019 Verizon BGP leak real (Cloudflare impact); famous as route leak.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "June 2019 Verizon accepted a leaked route, knocking out Cloudflare and others."
+  }
+ ],
+ "Verizon outage 2024": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Jan 2024 Verizon nationwide outage; Sept 2024 also; well-known."
+  }
+ ],
+ "Visa outage 2018": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "June 2018 Visa Europe outage of card payments."
+  }
+ ],
+ "WhatsApp outage 2022": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Oct 2022 WhatsApp global outage of about two hours."
   }
  ],
  "Wikipedia": [
@@ -117,6 +425,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Wikipedia's 2019 DDoS outage is its famous incident; bare name fits"
+  },
+  {
+   "first_why": "Wikipedia outages exist but no single famous incident named; bare company",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Wikipedia's 2019 DDoS outage is its famous incident; bare name fits"
   }
  ],
  "Wix": [
@@ -128,6 +446,16 @@
    "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:42 UTC",
+   "why": "Bare company name; cannot identify a specific famous Wix outage"
+  },
+  {
+   "first_why": "Wix outage unclear which incident; bare company name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:35 UTC",
    "why": "Bare company name; cannot identify a specific famous Wix outage"
   }
  ],
@@ -144,6 +472,16 @@
    "why": "X is Twitter's later name; bare name gives no separate incident"
   }
  ],
+ "Xbox Live and PSN Christmas DDoS 2014": [
+  {
+   "of": "2014 Xbox Live and PSN Christmas DDoS",
+   "outcome": "left: alias of '2014 Xbox Live and PSN Christmas DDoS', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Same incident as scope's 2014 Christmas DDoS."
+  }
+ ],
  "YouTube": [
   {
    "first_why": "YouTube 2018 outage famous but bare name; possibly alias of a YouTube outage",
@@ -154,6 +492,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "YouTube's 2018 global outage is famous; bare name fits"
+  },
+  {
+   "first_why": "YouTube 2018 outage famous but bare name; possibly alias of a YouTube outage",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "YouTube's 2018 global outage is famous; bare name fits"
+  }
+ ],
+ "YouTube outage 2018": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Oct 2018 YouTube global outage, widely reported."
   }
  ],
  "Zoho Projects": [
@@ -163,6 +520,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:42 UTC",
    "why": "Minor SaaS outage in a stats list, not famous"
+  }
+ ],
+ "iOS 8.0.1 update": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:35 UTC",
+   "why": "Bad update broke cellular but not an outage; version string."
   }
  ],
  "monday.com": [

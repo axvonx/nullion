@@ -273,6 +273,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/media-player.md: 8.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:40 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Sony Connect Player, Herrie.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/media-player.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: xmms2 (A client-server music daemon like MPD, which the scope excludes as a playback server rather than the player application.).

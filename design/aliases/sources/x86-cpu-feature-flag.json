@@ -1756,6 +1756,16 @@
    "redirect": true,
    "to": "AES instruction set"
   },
+  "AMD SEV": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Zen (first generation)"
+  },
   "AMD SME": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1843,6 +1853,22 @@
    "redirect": true,
    "to": "AVX-512"
   },
+  "Advanced Virtual Interrupt Controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "X86 virtualization"
+  },
+  "Always Running APIC Timer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Bit Manipulation Instruction Set 1": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1895,6 +1921,13 @@
   "Enhanced 3DNow!": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Enhanced IBRS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2070,12 +2103,28 @@
    "redirect": true,
    "to": "X87"
   },
+  "IFMA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "IFMA"
+  },
   "ISSE": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "ISSE"
+  },
+  "Indirect Branch Tracking": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Indirect branch tracking"
   },
   "Intel": {
    "disambiguation": false,
@@ -2255,6 +2304,13 @@
    "redirect": true,
    "to": "Streaming SIMD Extensions"
   },
+  "L1D_FLUSH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "LaGrande": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2333,6 +2389,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Page attribute table"
+  },
+  "Page Global Enable": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Physical Addressing Extension": {
    "disambiguation": false,
@@ -2438,6 +2501,23 @@
    "redirect": true,
    "to": "Streaming SIMD Extensions"
   },
+  "Secure Encrypted Virtualization": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Zen (first generation)"
+  },
+  "Secure Encrypted Virtualization-Encrypted State": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Secure Memory Encryption": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2447,6 +2527,13 @@
    ],
    "redirect": true,
    "to": "Zen (first generation)"
+  },
+  "Secure Nested Paging": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "SpeedStep Technology": {
    "disambiguation": false,
@@ -2518,6 +2605,27 @@
    "redirect": false,
    "to": null
   },
+  "TSC deadline": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TSX suspend load address tracking": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TSX suspend load tracking": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "TSX-NI": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2548,6 +2656,34 @@
    "redirect": true,
    "to": "Trusted Execution Technology"
   },
+  "User-Mode Instruction Prevention": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VBMI": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VMCB clean bits": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VPOPCNTDQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Vanderpool Technology": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2555,12 +2691,47 @@
    "redirect": true,
    "to": "X86 virtualization"
   },
+  "Vector AES": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Vector Neural Network Instructions": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "AVX-512"
+  },
+  "Vector PCLMULQDQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Virtual GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Virtual NMI": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Virtual Processor Identifiers": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "X87 FPU": {
    "disambiguation": false,
@@ -2593,6 +2764,13 @@
    ],
    "redirect": true,
    "to": "NX bit"
+  },
+  "eIBRS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "no-execute bit": {
    "disambiguation": false,

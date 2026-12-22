@@ -11,6 +11,18 @@
    "why": "Java platform that ships its own DI library, ActiveJ Inject"
   }
  ],
+ "Apache Felix iPOJO": [
+  {
+   "first_why": "iPOJO is an OSGi component framework with injection; borderline DI container.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Real OSGi component container that injects service dependencies into POJOs via IoC."
+  }
+ ],
  "Bootique": [
   {
    "first_why": "Java app framework built on Guice; borderline",
@@ -33,6 +45,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:11 UTC",
    "why": "TypeScript framework built around its own named injector, @deepkit/injector"
+  },
+  {
+   "first_why": "TypeScript framework with its own injector; general framework, owner decides",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "TypeScript framework built around its own named injector, @deepkit/injector"
   }
  ],
  "Deepkit Framework": [
@@ -45,6 +67,17 @@
    "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
    "verdict": "alias",
    "when": "2026-12-18 02:11 UTC",
+   "why": "Same project as Deepkit"
+  },
+  {
+   "first_why": "Same project as Deepkit; pending ruling on line 0",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Deepkit",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-22 05:21 UTC",
    "why": "Same project as Deepkit"
   }
  ],
@@ -82,6 +115,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:11 UTC",
    "why": "Node web framework with a built-in service manager; NestJS precedent unclear here"
+  },
+  {
+   "first_why": "Node web framework with built-in DI; scope borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "Node web framework with a built-in service manager; NestJS precedent unclear here"
   }
  ],
  "Frint": [
@@ -93,6 +136,16 @@
    "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
    "verdict": "accept",
    "when": "2026-12-18 02:11 UTC",
+   "why": "Modular JavaScript framework built on its own DI container"
+  },
+  {
+   "first_why": "Modular JS framework with DI; obscure, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
    "why": "Modular JavaScript framework built on its own DI container"
   }
  ],
@@ -168,6 +221,15 @@
    "why": "LoopBack 4 is built around its own IoC context container"
   }
  ],
+ "NanoContainer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "NanoContainer is a real JVM DI container built on PicoContainer."
+  }
+ ],
  "PicoContainer.NET": [
   {
    "outcome": "left: the precision guard flagged it (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.)",
@@ -175,6 +237,13 @@
    "verdict": "accept",
    "when": "2026-12-18 02:11 UTC",
    "why": "Real .NET port of PicoContainer, listed among .NET DI containers"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "PicoContainer's .NET port, a real DI container listed by Hanselman."
   }
  ],
  "Provider": [
@@ -199,6 +268,15 @@
    "why": "Spring Boot is built on Spring Framework's container"
   }
  ],
+ "TinyIoC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "TinyIoC is a real .NET IoC container."
+  }
+ ],
  "Ts.ED": [
   {
    "first_why": "TypeScript framework with its own DI container; borderline",
@@ -209,6 +287,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:11 UTC",
    "why": "TypeScript framework built around its own @tsed/di container"
+  }
+ ],
+ "dry-system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "dry-system is a Ruby dry-rb framework with container-based auto-injection."
   }
  ],
  "https://github.com/cellbang/cell": [
@@ -233,6 +320,24 @@
    "verdict": "reject",
    "when": "2026-12-18 02:11 UTC",
    "why": "URL only; a Go framework built on Uber fx"
+  }
+ ],
+ "python-inject": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "python-inject is a real Python dependency injection library."
+  }
+ ],
+ "sarulabs/di": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:21 UTC",
+   "why": "sarulabs/di is a real Go dependency injection container."
   }
  ]
 }

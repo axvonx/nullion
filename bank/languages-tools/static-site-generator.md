@@ -57,6 +57,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Ikiwiki (auto)
 - Farvardin (auto)
 - Apache Doxia | Doxia (auto)
+- Zine (auto)
 
 ## Heisenbug
 - 20ful (auto)

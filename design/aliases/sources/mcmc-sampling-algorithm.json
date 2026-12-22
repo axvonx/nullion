@@ -266,6 +266,16 @@
   }
  },
  "names": {
+  "ARMS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Arms"
+  },
   "Adler overrelaxation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -286,6 +296,29 @@
    "rcats": [],
    "redirect": true,
    "to": "Gibbs sampling"
+  },
+  "Differential Evolution Adaptive Metropolis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ECMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Erie County Medical Center"
+  },
+  "EMC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EMC"
   },
   "Gibbs point process": {
    "disambiguation": false,
@@ -308,6 +341,13 @@
    "redirect": true,
    "to": "Data augmentation"
   },
+  "KAMH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "LMC": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -328,6 +368,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "PGAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PGAS"
   },
   "PMCMC": {
    "disambiguation": false,
@@ -385,6 +432,13 @@
    "redirect": false,
    "to": null
   },
+  "SG-MCMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SGMCMC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -408,6 +462,13 @@
    ],
    "redirect": true,
    "to": "Ula"
+  },
+  "ULMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "adaptive HMC": {
    "disambiguation": false,

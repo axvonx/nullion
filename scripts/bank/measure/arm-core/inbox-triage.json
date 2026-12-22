@@ -11,6 +11,383 @@
    "why": "Series name for AMULET1/2/3 cores; family names without model number are out"
   }
  ],
+ "ARM10E": [
+  {
+   "first_why": "ARM10E is a core family label, not one specific core.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Family label covering ARM1020E, ARM1022E, ARM1026EJ-S; families are out"
+  }
+ ],
+ "ARM1156": [
+  {
+   "of": "ARM1156T2F-S",
+   "outcome": "left: alias of 'ARM1156T2F-S', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Short name for the ARM1156T2(F)-S core."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "ARM1156T2-S is a real named ARM11-family core with Thumb-2; model-number name."
+  }
+ ],
+ "ARM1156T2F-S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real ARM11-family core with Thumb-2, named in TRMs."
+  }
+ ],
+ "ARM11MPCore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real multiprocessor ARM11 core design."
+  }
+ ],
+ "ARM250": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real classic ARM core, ARM250."
+  }
+ ],
+ "ARM60": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real classic ARM core, ARM60."
+  }
+ ],
+ "ARM700": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real classic ARM7 core, ARM700."
+  }
+ ],
+ "ARM7DI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real ARM7DI core."
+  }
+ ],
+ "ARM7DMI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real, famous ARM7DMI core."
+  }
+ ],
+ "ARM7TDI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real ARM7TDI core."
+  }
+ ],
+ "ARM810": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real classic ARM core, ARM810."
+  }
+ ],
+ "ARM9E": [
+  {
+   "first_why": "ARM9E is a family-level label rather than a specific core.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Family label covering ARM926EJ-S, ARM946E-S, ARM966E-S; families are out"
+  }
+ ],
+ "ARM9E-S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real synthesizable ARM9E-S core."
+  }
+ ],
+ "ARM9EJ-S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real ARM9EJ-S core."
+  }
+ ],
+ "Apple Avalanche": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Avalanche, the A16 performance core."
+  }
+ ],
+ "Apple Everest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Everest, the A17 performance core."
+  }
+ ],
+ "Apple Mistral": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Mistral, the A12 efficiency core."
+  }
+ ],
+ "Apple Sawtooth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Sawtooth, the A17 efficiency core."
+  }
+ ],
+ "Apple Tempest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Tempest, the A12 efficiency core."
+  }
+ ],
+ "Apple Thunder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Thunder, the A13 efficiency core."
+  }
+ ],
+ "Apple Twister": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Twister, the A9 core."
+  }
+ ],
+ "Apple Typhoon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Typhoon, the A8 core."
+  }
+ ],
+ "Apple Vortex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Vortex, the A12 performance core."
+  }
+ ],
+ "Apple Zephyr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Apple Zephyr, the A11 efficiency core."
+  }
+ ],
+ "Applied Micro Helix": [
+  {
+   "first_why": "Applied Micro Helix is a vague codename; unclear if a core.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Helix: AppliedMicro's custom ARMv8 core for embedded X-Gene parts"
+  }
+ ],
+ "Cavium ThunderX": [
+  {
+   "first_why": "ThunderX is a chip line; the core name is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Cavium's custom ARMv8 core, named ThunderX in kernel MIDR tables"
+  }
+ ],
+ "Cavium ThunderX2": [
+  {
+   "first_why": "ThunderX2 is a chip line; the core name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Custom ARMv8.1 core (ex-Vulcan), named ThunderX2 in kernel sources"
+  }
+ ],
+ "Cortex-M42": [
+  {
+   "first_why": "Cortex-M42 announcement is unverifiable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Armv8.1-M core listed on Wikipedia's Cortex-M article; post-cutoff announcement"
+  },
+  {
+   "first_why": "Cortex-M42 announcement is unverifiable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Armv8.1-M core listed on Wikipedia's Cortex-M article; post-cutoff announcement"
+  }
+ ],
+ "Cortex-X1C": [
+  {
+   "first_why": "Cortex-X1C exists (Cortex-X1 variant for Windows laptops) but may be a variant of X1; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 05:08 UTC",
+   "why": "Distinct Arm core with its own TRM, used in Snapdragon 8cx Gen 3."
+  }
+ ],
+ "Kryo 200": [
+  {
+   "first_why": "Kryo 200 is branding for semi-custom cores; relation to Kryo is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kryo",
+   "outcome": "aliased to Kryo",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Generation branding of Qualcomm's Kryo cores"
+  }
+ ],
+ "Kryo 300": [
+  {
+   "first_why": "Kryo 300 is branding for semi-custom cores; relation to Kryo is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kryo",
+   "outcome": "aliased to Kryo",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Generation branding of Qualcomm's Kryo cores"
+  }
+ ],
+ "Kryo 400": [
+  {
+   "first_why": "Kryo 400 is branding for semi-custom cores; relation to Kryo is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kryo",
+   "outcome": "aliased to Kryo",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Generation branding of Qualcomm's Kryo cores"
+  }
+ ],
+ "Kryo 500": [
+  {
+   "first_why": "Kryo 500 is branding for semi-custom cores; relation to Kryo is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kryo",
+   "outcome": "aliased to Kryo",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Generation branding of Qualcomm's Kryo cores"
+  }
+ ],
+ "Kryo 600": [
+  {
+   "first_why": "Kryo 600 is branding for semi-custom cores; relation to Kryo is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kryo",
+   "outcome": "aliased to Kryo",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "alias",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Generation branding of Qualcomm's Kryo cores"
+  }
+ ],
+ "Marvell ThunderX3": [
+  {
+   "first_why": "ThunderX3 is a chip line; the core name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Marvell's custom ARMv8.3+ core (Triton), successor to ThunderX2"
+  }
+ ],
  "Mongoose": [
   {
    "outcome": "accepted",
@@ -20,6 +397,60 @@
    "why": "Samsung Mongoose (M1–M5) custom ARM core, named in kernel and papers."
   }
  ],
+ "Neoverse E2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Real Arm Neoverse E2 core."
+  }
+ ],
+ "Samsung M1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Samsung Exynos M1 custom core, also called Mongoose."
+  }
+ ],
+ "Samsung M2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Samsung Exynos M2 custom core."
+  }
+ ],
+ "Samsung M3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Samsung Exynos M3 custom core."
+  }
+ ],
+ "Samsung M4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Samsung Exynos M4 is a real custom ARMv8.2 core, distinct from Cortex-M4."
+  }
+ ],
+ "Samsung M5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "Samsung Exynos M5 is a real custom ARMv8.2 licensee core."
+  }
+ ],
  "X-Gene 2": [
   {
    "outcome": "left: the precision guard flagged it (Listed on Comparison of ARM processors, but X-Gene 2 is an Applied Micro SoC/chip (Potenza core generation), not a named core design; chips are out of scope.)",
@@ -27,6 +458,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:51 UTC",
    "why": "APM X-Gene 2 is a custom ARMv8 core generation by Applied Micro."
+  },
+  {
+   "first_why": "X-Gene 2 is an SoC generation; core identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "AppliedMicro SoC generation; its core is Shadowcat, not X-Gene 2"
   }
  ],
  "X-Gene 3": [
@@ -37,6 +478,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:51 UTC",
    "why": "Same as X-Gene 3; bracketed text is a citation marker."
+  },
+  {
+   "first_why": "X-Gene 3 is an SoC generation; core identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Cortex-M42 (Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 04:44 UTC",
+   "why": "AppliedMicro/Ampere SoC generation; its core is Skylark"
   }
  ]
 }

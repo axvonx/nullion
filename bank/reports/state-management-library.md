@@ -218,3 +218,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/state-management-library.md: 5.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:59 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): DeLorean.js, McFly, XState Store.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/state-management-library.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

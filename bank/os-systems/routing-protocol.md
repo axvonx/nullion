@@ -14,11 +14,12 @@ id: routing-protocol · domain: os-systems · status: approved
 - BGP | Border Gateway Protocol | BGP-4 (auto)
 - IS-IS | Intermediate System to Intermediate System | ISO 10589 | Intermediate System to Intermediate System Intra-domain Routing Protocol (auto)
 - EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP | EIGRP routing (auto)
-- OSPFv3 (auto)
+- OSPFv3 | OSPF for IPv6 | OSPF version 3 (auto)
 
 ## Memory leak
 - CTP (auto)
 - SCION | Scalability Control and Isolation On Next-Generation Networks (auto)
+- RIFT | Routing in Fat Trees (auto)
 
 ## Race condition
 - ADMR | Adaptive Demand-driven Multicast Routing (auto)
@@ -26,7 +27,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - ARA (auto)
 - CAMP | Core-Assisted Mesh Protocol (auto)
 - CEDAR | Core Extraction Distributed Ad hoc Routing (auto)
-- Hierarchical State Routing (auto)
+- Hierarchical State Routing | HSR (auto)
 - LANMAR | Landmark Ad Hoc Routing (auto)
 - PARO | Power-Aware Routing Optimization (auto)
 - RDMAR | Relative Distance Micro-discovery Ad hoc Routing (auto)
@@ -34,6 +35,9 @@ id: routing-protocol · domain: os-systems · status: approved
 - AMRoute (auto)
 - GeoGRID (auto)
 - LISP | Locator/Identifier Separation Protocol | Locator/ID Separation Protocol (auto)
+- HELLO (auto)
+- SPIN | Sensor Protocols for Information via Negotiation (auto)
+- VINES RTP | Banyan VINES RTP | VINES Routing Table Protocol (auto)
 
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
@@ -61,14 +65,14 @@ id: routing-protocol · domain: os-systems · status: approved
 - IPX RIP | NetWare RIP (auto)
 - HWMP | Hybrid Wireless Mesh Protocol (auto)
 - Etch | Etch (protocol) (auto)
-- XNS RIP (auto)
+- XNS RIP | XNS Routing Information Protocol (auto)
 - AOMDV | Ad hoc On-demand Multipath Distance Vector (auto)
 - AURP | AppleTalk Update-based Routing Protocol (auto)
 - ISO-IGRP (auto)
 - IDPR | Inter-Domain Policy Routing (auto)
 - CBT | Core Based Trees (auto)
 - BIDIR-PIM | Bidirectional PIM (auto)
-- AODVv2 (auto)
+- AODVv2 | AODV version 2 (auto)
 - LAR | Location-Aided Routing (auto)
 - CGSR | Clusterhead Gateway Switch Routing (auto)
 - MAODV | Multicast AODV (auto)
@@ -114,6 +118,9 @@ id: routing-protocol · domain: os-systems · status: approved
 - Netsukuku (auto)
 - PAROLI | parallel optical link (auto)
 - MeshCore (auto)
+- PEGASIS | Power-Efficient GAthering in Sensor Information Systems (auto)
+- Rumor Routing (auto)
+- TEEN | Threshold sensitive Energy Efficient sensor Network protocol (auto)
 
 ## Bit Flip
 - DCN Hello

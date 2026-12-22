@@ -203,3 +203,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/ode-solver.md: 17.
 - Left for you in the Inbox: 18 (9 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:45 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (31): ode23tb (TR-BDF2), ACDC, Blanes-Moan, DDRIV, DDVERK, DEABM, DEBDF, DKLAG6, DVERK, FATODE, Hamming's method, KenCarp4, LIMEX, MEBDFI, Mathcad odesolve, Merson's method, NDF, ODEX, Orthogonal collocation, PASVA3, PETSc TS, PSIDE, RKSUITE, Ralston's method, STRIDE, TR-BDF2, Wisdom-Holman, deSolve, diffrax, ode89, torchdiffeq.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/ode-solver.md: 0.
+- Left for you in the Inbox: 18 (9 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

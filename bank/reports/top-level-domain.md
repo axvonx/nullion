@@ -476,6 +476,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/top-level-domain.md: 4.
 - Left for you in the Inbox: 12 (7 unsure, 0 proposed aliases, 0 titles to name, 5 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 06:05 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/top-level-domain.md: 1.
+- Left for you in the Inbox: 12 (7 unsure, 0 proposed aliases, 0 titles to name, 5 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-07 12:41 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `approved`: approval is the owner's call.

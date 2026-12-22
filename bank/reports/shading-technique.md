@@ -72,3 +72,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/shading-technique.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:54 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Cascaded shadow maps, Inferred lighting, Irradiance caching, Percentage-closer filtering, Variance shadow maps, Percentage-closer soft shadows, Ray marching.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (2): Fast Phong shading -> Phong shading, Per-vertex lighting -> Gouraud shading.
+- Rejected to design/inbox-rejected/shading-technique.md: 0.
+- Left for you in the Inbox: 2 (0 unsure, 2 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

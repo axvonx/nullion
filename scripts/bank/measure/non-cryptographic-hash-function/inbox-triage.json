@@ -1,4 +1,13 @@
 {
+ "BKDR hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:43 UTC",
+   "why": "BKDR hash is a real, named string hash (Kernighan-Ritchie-derived) used for hash tables."
+  }
+ ],
  "BLAKE2": [
   {
    "outcome": "rejected",
@@ -6,6 +15,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "BLAKE2 is cryptographic, explicitly out of scope."
+  }
+ ],
+ "CRC-16-CCITT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:43 UTC",
+   "why": "CRC-16-CCITT is a named CRC variant widely used as a checksum."
+  }
+ ],
+ "CRC-64-ECMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:43 UTC",
+   "why": "CRC-64-ECMA is a named CRC variant used as a checksum."
   }
  ],
  "Chaskey": [
@@ -17,6 +44,16 @@
    "why": "Chaskey is a MAC, keyed, out of scope."
   }
  ],
+ "DJBX33A": [
+  {
+   "of": "djb2",
+   "outcome": "aliased to djb2",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-22 05:43 UTC",
+   "why": "DJBX33A is PHP's name for Bernstein's times-33 hash, i.e. djb2."
+  }
+ ],
  "Edon-R": [
   {
    "outcome": "rejected",
@@ -26,6 +63,15 @@
    "why": "Edon-R is a cryptographic hash (SHA-3 candidate), out of scope."
   }
  ],
+ "Fletcher-64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:43 UTC",
+   "why": "Fletcher-64 is a real member of the Fletcher checksum family."
+  }
+ ],
  "MD5": [
   {
    "outcome": "rejected",
@@ -33,6 +79,32 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "MD5 is a cryptographic hash, out of scope."
+  }
+ ],
+ "MurmurHash64A": [
+  {
+   "first_why": "Real MurmurHash2 64-bit variant; may be a variant of MurmurHash2, owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MurmurHash2",
+   "outcome": "aliased to MurmurHash",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-22 05:43 UTC",
+   "why": "Real 64-bit MurmurHash2 variant from Appleby's MurmurHash2_64 source, for 64-bit platforms."
+  }
+ ],
+ "MurmurHash64B": [
+  {
+   "first_why": "Real MurmurHash2 64-bit variant for 32-bit platforms; may be a variant of MurmurHash2.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MurmurHash2",
+   "outcome": "aliased to MurmurHash",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-22 05:43 UTC",
+   "why": "Real 64-bit MurmurHash2 variant from Appleby's MurmurHash2_64 source, for 32-bit platforms."
   }
  ],
  "RIPEMD": [
@@ -78,6 +150,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
+   "why": ""
   }
  ],
  "T1HA0 (32-bit little-endian)": [
@@ -86,6 +165,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
    "why": ""
   }
  ],
@@ -96,6 +182,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
+   "why": ""
   }
  ],
  "T1HA0 (AES AVX2)": [
@@ -104,6 +197,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
    "why": ""
   }
  ],
@@ -114,6 +214,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
+   "why": ""
   }
  ],
  "T1HA1 (64-bit big-endian)": [
@@ -122,6 +229,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
    "why": ""
   }
  ],
@@ -132,6 +246,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
+   "why": ""
   }
  ],
  "T1HA2 (atonce 128-bit)": [
@@ -140,6 +261,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
    "why": ""
   }
  ],
@@ -150,6 +278,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
+   "why": ""
   }
  ],
  "T1HA2 (stream)": [
@@ -158,6 +293,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:43 UTC",
    "why": ""
   }
  ],
@@ -192,6 +334,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "VMAC is a MAC, out of scope."
+  }
+ ],
+ "loselose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 05:43 UTC",
+   "why": "loselose is the real, named K&R-era simple additive hash, non-cryptographic."
   }
  ],
  "mirhashstrict32low": [

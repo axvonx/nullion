@@ -48,6 +48,17 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Eclipse Java development tools, a Java IDE in Eclipse; listed in IDE comparison."
+  },
+  {
+   "first_why": "Eclipse JDT is a Java tooling component of Eclipse, not a separate IDE; likely a component.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Eclipse",
+   "outcome": "aliased to Eclipse",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Eclipse's Java tooling; listed as Eclipse's Java IDE variant."
   }
  ],
  "GAMA Platform": [
@@ -131,6 +142,15 @@
    "why": "Educational pseudocode IDE with editor, step execution and flowcharts."
   }
  ],
+ "Positron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Positron is Posit's data science IDE, a VS Code-based successor to RStudio-style workflows."
+  }
+ ],
  "PythonAnywhere": [
   {
    "outcome": "accepted",
@@ -176,6 +196,15 @@
    "why": "Event-B formal modelling and proof tool, not a programming IDE."
   }
  ],
+ "SEGGER Embedded Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "SEGGER Embedded Studio is a real vendor IDE for embedded C/C++ development."
+  }
+ ],
  "SOFA": [
   {
    "first_why": "Simulation framework in IDE category; ambiguous name, not clearly an IDE.",
@@ -212,6 +241,18 @@
    "why": "Mac AppleScript programming environment with integrated script editor."
   }
  ],
+ "StackBlitz": [
+  {
+   "first_why": "StackBlitz is a browser-based web IDE/platform, but naming as product is ambiguous (WebContainers, Bolt).",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Named browser-based IDE product for web development."
+  }
+ ],
  "Stagecast Creator": [
   {
    "first_why": "Kids' visual programming tool; not clearly an IDE.",
@@ -234,6 +275,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:13 UTC",
    "why": "TeX editor for documents, not a programming IDE."
+  }
+ ],
+ "Think Pascal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:31 UTC",
+   "why": "Think Pascal was a Symantec Mac Pascal IDE, a historical product like Think C."
   }
  ],
  "Turtlestitch": [

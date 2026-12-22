@@ -11,6 +11,15 @@
    "why": "Eclipse-based IDE toolchain suite; IDEs as a whole are out."
   }
  ],
+ "Black Magic Probe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Black Magic Probe is a real JTAG/SWD debug probe with built-in GDB server."
+  }
+ ],
  "Bochs": [
   {
    "first_why": "Bochs is an emulator with built-in debugger; primarily an emulator.",
@@ -21,6 +30,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Described as a portable emulator and PC debugger; built-in debugger widely used."
+  },
+  {
+   "first_why": "Bochs is an emulator with built-in debugger; primarily an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Described as a portable emulator and PC debugger; built-in debugger widely used."
+  }
+ ],
+ "CDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "CDB is Microsoft's console debugger, part of Debugging Tools for Windows."
   }
  ],
  "Cheat Engine": [
@@ -33,6 +61,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Memory scanner and debugger with breakpoints and stepping."
+  },
+  {
+   "first_why": "Cheat Engine is a memory scanner with a debugger; borderline kind.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Memory scanner and debugger with breakpoints and stepping."
+  }
+ ],
+ "Chronon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Chronon was a real time-travel debugger for Java."
   }
  ],
  "IKARUS": [
@@ -44,6 +91,15 @@
    "why": "IKARUS is a real debugger listed in Wikipedia's Category:Debuggers."
   }
  ],
+ "Intel Distribution for GDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Intel Distribution for GDB is a named Intel debugger product."
+  }
+ ],
  "Java Platform Debugger Architecture": [
   {
    "outcome": "accepted",
@@ -51,6 +107,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "JPDA is the Java debugging architecture; commonly named, though it is a framework."
+  }
+ ],
+ "NTSD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "NTSD is Microsoft's NT Symbolic Debugger, a real debugger."
   }
  ],
  "Nexus": [
@@ -65,6 +130,15 @@
    "why": "Nexus is an embedded debug interface standard, not a program."
   }
  ],
+ "Node Inspector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Node Inspector was a real Node.js debugger using Chrome DevTools."
+  }
+ ],
  "OLIVER": [
   {
    "outcome": "accepted",
@@ -72,6 +146,57 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "OLIVER is a historical debugger listed on Wikipedia's memory debugger page."
+  }
+ ],
+ "PGDBG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "PGDBG is the PGI parallel graphical debugger."
+  }
+ ],
+ "Periscope": [
+  {
+   "first_why": "Periscope was a hardware-assisted debugger for PCs, but little evidence; could be namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Periscope: 1980s DOS debugger with optional hardware breakpoint board"
+  }
+ ],
+ "QIRA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "QIRA is a real timeless debugger by geohot."
+  }
+ ],
+ "Replay": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Generic term for record and replay debugging, not a named program."
+  }
+ ],
+ "SID": [
+  {
+   "first_why": "SID exists as a Sun/Digital-era debugger name? Ambiguous; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "SID: Digital Research's Symbolic Instruction Debugger for CP/M"
   }
  ],
  "Script Debugger": [
@@ -83,6 +208,16 @@
    "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
+   "why": "Late Night Software's AppleScript editor has breakpoints, stepping and variable inspection."
+  },
+  {
+   "first_why": "Script Debugger is a Mac AppleScript editor; Microsoft Script Debugger is a different real debugger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
    "why": "Late Night Software's AppleScript editor has breakpoints, stepping and variable inspection."
   }
  ],
@@ -96,6 +231,91 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Full-system simulator listed in Wikipedia Category:Debuggers; known for reverse debugging."
+  }
+ ],
+ "Syser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Syser is a real Windows kernel-mode debugger."
+  }
+ ],
+ "TMON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "TMON is a real classic Mac debugger, like MacsBug."
+  }
+ ],
+ "Time Travel Debugging": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Generic technique name; though WinDbg feature, not a distinct debugger."
+  }
+ ],
+ "Zend Debugger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "Zend Debugger is a real named PHP debugger."
+  }
+ ],
+ "debugpy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "debugpy is the Python debug adapter used by VS Code."
+  }
+ ],
+ "kmdb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "kmdb is the illumos/Solaris kernel modular debugger."
+  }
+ ],
+ "ndb": [
+  {
+   "first_why": "ndb could be Node debugger from Google or Plan 9; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "ndb: GoogleChromeLabs' Node.js debugger built on Chrome DevTools"
+  }
+ ],
+ "rdebug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "rdebug is the Ruby command-line debugger (ruby-debug)."
+  }
+ ],
+ "x32dbg": [
+  {
+   "of": "x64dbg",
+   "outcome": "aliased to x64dbg",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:20 UTC",
+   "why": "x32dbg is the 32-bit build of x64dbg."
   }
  ]
 }

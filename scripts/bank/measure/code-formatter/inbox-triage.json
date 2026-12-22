@@ -20,6 +20,15 @@
    "why": "Atom Beautify is a multi-language beautifier package for Atom."
   }
  ],
+ "BSD indent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "BSD indent is a real C formatter, a variant of GNU indent."
+  }
+ ],
  "CodeQL query format": [
   {
    "first_why": "CodeQL subcommand; scope excludes subcommands.",
@@ -69,6 +78,15 @@
    "why": "Clojure interpreter and linter; formatting is only a mode"
   }
  ],
+ "Lindent": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Lindent is a shell script wrapping indent with kernel options, not a separate formatter."
+  }
+ ],
  "Mago": [
   {
    "first_why": "Mago is a PHP toolchain with formatter and linter.",
@@ -114,6 +132,15 @@
    "why": "ReScript CLI subcommand; scope excludes subcommands"
   }
  ],
+ "Rome": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Rome was a JS/TS toolchain with a formatter; precursor to Biome."
+  }
+ ],
  "Terraform": [
   {
    "first_why": "Terraform is the whole product; only its fmt subcommand counts.",
@@ -147,6 +174,16 @@
    "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
    "verdict": "accept",
    "when": "2026-12-18 02:09 UTC",
+   "why": "xmlindent, a real XML stream reformatter written in C."
+  },
+  {
+   "first_why": "Generic XML indent listing; unclear if a named tool or just a function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
    "why": "xmlindent, a real XML stream reformatter written in C."
   }
  ],
@@ -184,6 +221,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:09 UTC",
    "why": "Caddy subcommand; scope excludes subcommands"
+  }
+ ],
+ "cb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "cb is the Unix C program beautifier."
   }
  ],
  "crystal tool format": [
@@ -229,6 +275,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:09 UTC",
    "why": "DCM (Dart Code Metrics) has a format command; dcm_format is a conform formatter."
+  },
+  {
+   "first_why": "DCM's format command is a subcommand of Dart Code Metrics; mdsf lists it as a tool.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "Subcommand of DCM (Dart Code Metrics), not a standalone formatter"
   }
  ],
  "dhall format": [
@@ -384,6 +440,15 @@
    "why": "Linter with autofix; scope counts these as linters"
   }
  ],
+ "pgindent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
+   "why": "pgindent is PostgreSQL's real C code formatting tool."
+  }
+ ],
  "pug-beautify": [
   {
    "outcome": "accepted",
@@ -438,6 +503,16 @@
    "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
    "verdict": "accept",
    "when": "2026-12-18 02:09 UTC",
+   "why": "Markdown linter and formatter; its project calls itself a formatter."
+  },
+  {
+   "first_why": "rumdl is a Markdown linter with formatting.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:13 UTC",
    "why": "Markdown linter and formatter; its project calls itself a formatter."
   }
  ],

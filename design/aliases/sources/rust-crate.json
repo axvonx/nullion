@@ -50,6 +50,27 @@
    "redirect": false,
    "to": null
   },
+  "libevdev": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Evdev"
+  },
+  "libsecp256k1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "libudev": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Udev"
+  },
   "rust-numpy": {
    "disambiguation": false,
    "fetched": "2026-12-21",

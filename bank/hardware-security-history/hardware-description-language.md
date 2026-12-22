@@ -31,6 +31,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Esterel | Esterel programming language (auto)
 - XLS (auto)
 - Spatial | https://github.com/stanford-ppl/spatial (auto)
+- SAFL (auto)
 
 ## Heisenbug
 - AHPL | A Hardware Programming Language (auto)
@@ -84,7 +85,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Hydra (auto)
 - ELLA (auto)
 - Confluence (auto)
-- DSLX (auto)
+- DSLX | XLS DSLX (auto)
 - Hdl21 (auto)
 - PipelineC (auto)
 - PyHDI (auto)
@@ -106,6 +107,11 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Calyx | https://calyxir.org (auto)
 - DFiant | https://github.com/DFiantHDL/DFiant (auto)
 - PHDL | https://github.com/wnew/phdl (auto)
+- CDL (auto)
+- DDL (auto)
+- HDCaml (auto)
+- Hawk (auto)
+- SFL (auto)
 
 ## Bit Flip
 - Lola
@@ -114,3 +120,4 @@ id: hardware-description-language · domain: hardware-security-history · status
 ## Inbox
 - ACT (suggested: heisenbug)
 - Julia-Verilog (suggested: heisenbug)
+- Lucid (suggested: race)

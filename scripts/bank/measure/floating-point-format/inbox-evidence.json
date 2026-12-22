@@ -1,4 +1,12 @@
 {
+ ".NET decimal": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Binary Integer Decimal": [
   {
    "source": "https://en.wikipedia.org/wiki/Binary_integer_decimal",
@@ -13,6 +21,14 @@
    "text": "double-extended format",
    "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "E8M0": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Extended precision (long double)": [
@@ -135,6 +151,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Flexpoint": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "IEEE 754 binary32 (single precision)": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_754",
@@ -165,6 +189,14 @@
    "text": "IEEE 754-2008 binary256",
    "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Java BigDecimal": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Largenum": [
@@ -209,6 +241,22 @@
    "text": "PMBus Linear-11",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Python decimal": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "RGB9E5": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "bfloat16 (HIP_R_16BF)": [
@@ -269,6 +317,22 @@
    "when": "2026-12-06"
   }
  ],
+ "binary80": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "decimal256": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "decimal32": [
   {
    "source": "https://mrob.com/pub/math/floatformats.html",
@@ -291,6 +355,14 @@
    "text": "s10e5 C++ class",
    "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "takum": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "x87 extended": [

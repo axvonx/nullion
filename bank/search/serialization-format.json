@@ -170,6 +170,7 @@
  "TermBase eXchange": "TermBase eXchange TBX terminology format",
  "Training Center XML": "Training Center XML TCX Garmin",
  "Translation Memory eXchange": "Translation Memory eXchange TMX localization format",
+ "BJSON": "BJSON binary JSON format",
  "UBJSON": "UBJSON Universal Binary JSON format",
  "Gob": "Go gob encoding serialization",
  "Smile": "Smile binary JSON format Jackson",
@@ -334,5 +335,12 @@
  "XML-binary Optimized Packaging (XOP)": "XOP XML-binary Optimized Packaging W3C",
  "XMLTV": "XMLTV TV listings XML format",
  "XOXO": "XOXO Extensible Open XHTML Outlines microformat",
+ "Linkset (JSON)": "Linkset JSON format RFC 9264",
+ "SensML (JSON)": "SensML JSON sensor data format",
+ "Colfer": "Colfer binary serialization format",
+ "MS-NRBF": "MS-NRBF Microsoft .NET Remoting Binary Format",
+ "NestedText": "NestedText data format",
+ "Transit": "Transit data format Cognitect",
+ "tnetstrings": "tnetstrings tagged netstrings serialization format",
  "Data Interchange Format": "Data Interchange Format DIF spreadsheet"
 }

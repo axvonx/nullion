@@ -1120,3 +1120,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - zsteg (suggested: heisenbug) — Steganography detection tool; forensics/CTF
 - Attack Surface Analyzer (suggested: heisenbug) — Microsoft defensive attack-surface diffing tool, not pentest
 - ShieldsUP! (suggested: heisenbug) — Consumer web service probing only the visitor's own connection, not a tester's tool
+
+## 2026-12-22
+
+- tcpreplay-edit (suggested: heisenbug) — tcpreplay-edit is a command within the tcpreplay suite, not a separate tool.

@@ -1,4 +1,12 @@
 {
+ "ACDC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Adams method": [
   {
    "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
@@ -113,6 +121,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Blanes-Moan": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Bogacki–Shampine method": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
@@ -213,6 +229,62 @@
    "text": "GICrouzeix",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DDRIV": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "DDVERK": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "DE/STEP/INTRP": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "DEABM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "DEBDF": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "DKLAG6": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "DVERK": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Dormand-Prince": [
@@ -407,6 +479,14 @@
    "when": "2026-12-07"
   }
  ],
+ "FATODE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Feagin10": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -517,6 +597,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Hamming's method": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Heun's method (second order)": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -587,6 +675,14 @@
    "when": "2026-12-07"
   }
  ],
+ "KenCarp4": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Kraaijevanger-Spijker": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -607,6 +703,14 @@
    "text": "GIKutta",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LIMEX": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LSODAR": [
@@ -725,6 +829,38 @@
    "when": "2026-12-06"
   }
  ],
+ "MEBDFI": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mathcad odesolve": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Merson's method": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "NDF": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Newmark-beta": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -783,6 +919,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ODEX": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Operator splitting": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -795,6 +939,22 @@
    "text": "OrdinaryDiffEqOperatorSplitting",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Orthogonal collocation": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "PASVA3": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "PDIRK": [
@@ -813,12 +973,28 @@
    "when": "2026-12-07"
   }
  ],
+ "PETSc TS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "PRK": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "OrdinaryDiffEqPRK",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PSIDE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Parallel DIRK": [
@@ -923,6 +1099,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RKSUITE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "ROS34PW1a": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -953,6 +1137,14 @@
    "text": "deSolveDiffEq.radau",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ralston's method": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Ralston's second-order method": [
@@ -1157,6 +1349,14 @@
    "when": "2026-12-06"
   }
  ],
+ "STRIDE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "SUNDIALS": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -1231,6 +1431,14 @@
    "text": "Symplectic integrator",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "TR-BDF2": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "TRBDF2_3_3_2": [
@@ -1347,6 +1555,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Wisdom-Holman": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Yoshida integrator": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
@@ -1373,6 +1589,22 @@
    "text": "ZONNEVELD_5_3_4",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "deSolve": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "diffrax": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "mstep": [
@@ -1441,9 +1673,7 @@
    "text": "MATLABDiffEq.ode23tb",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ode23tb (TR-BDF2)": [
+  },
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "ode23tb –> TRBDF2",
@@ -1493,6 +1723,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ode89": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "predictor–corrector method": [
   {
    "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
@@ -1523,6 +1761,14 @@
    "text": "rkMethod",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "torchdiffeq": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "trapezoidal method": [

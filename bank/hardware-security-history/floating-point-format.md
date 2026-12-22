@@ -26,6 +26,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - s10e5 | s10e5 C++ class (auto)
 - Binary Integer Decimal | BID (auto)
 - Minifloat | Floating point Reduced precision Minifloat | Float8 | 8-bit floating point (auto)
+- E8M0 (auto)
 
 ## Heisenbug
 - MXFP6 (auto)
@@ -82,6 +83,9 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - FP6 | float6 (auto)
 - IEEE 754-2008 binary256 (auto)
 - Largenum (auto)
+- Flexpoint (auto)
+- RGB9E5 | R9G9B9E5 (auto)
+- decimal256 (auto)
 
 ## Bit Flip
 - Microsoft Binary Format | MBF | MS Binary Format
@@ -103,3 +107,8 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - FP8 E4M3 FNUZ (HIP_R_8F_E4M3_FNUZ) | HIP_R_8F_E4M3_FNUZ (suggested: heisenbug)
 - FP8 E5M2 (HIP_R_8F_E5M2) | HIP_R_8F_E5M2 (suggested: leak)
 - FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ) | HIP_R_8F_E5M2_FNUZ (suggested: heisenbug)
+- .NET decimal (suggested: leak)
+- Java BigDecimal (suggested: leak)
+- Python decimal (suggested: leak)
+- binary80 (suggested: race)
+- takum (suggested: heisenbug)

@@ -103,6 +103,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Amazon Ion (text)": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Amazon KF8 (MOBI 8)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -199,6 +207,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Avro": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "BAG": [
   {
    "source": "https://en.wikipedia.org/wiki/Bathymetric_attributed_grid",
@@ -237,6 +253,14 @@
    "text": "File format used for genomes",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "BJSON": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "BUFR": [
@@ -351,6 +375,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Colfer": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Collection+JSON": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -405,6 +437,14 @@
    "text": "Datex II",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "DER": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "DGML": [
@@ -1284,6 +1324,14 @@
    "when": "2026-12-07"
   }
  ],
+ "MS-NRBF": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "MTOM": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
@@ -1346,6 +1394,14 @@
    "text": "application/metalink4+xml",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Microdata": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Microsoft Bond": [
@@ -1466,6 +1522,14 @@
    "text": "File format for phylogenetics data",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "NestedText": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Newick": [
@@ -1756,6 +1820,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Protocol Buffers": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Protocol Buffers (JSON mapping)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1834,6 +1906,14 @@
    "text": "application/rdf+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RESP (REdis Serialization Protocol)": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "RINEX": [
@@ -2236,6 +2316,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Transit": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Translation Memory eXchange": [
   {
    "source": "https://en.wikipedia.org/wiki/Translation_Memory_eXchange",
@@ -2555,6 +2643,14 @@
    "text": "vnd.tcpdump.pcap",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "tnetstrings": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "vCard": [

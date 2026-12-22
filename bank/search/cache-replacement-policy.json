@@ -10,8 +10,10 @@
  "LFRU": "LFRU least frequently recently used cache replacement policy",
  "Belady's MIN": "Belady's MIN optimal cache replacement algorithm",
  "LIFO": "LIFO last in first out cache replacement policy",
+ "Round-robin": "round-robin cache replacement policy",
  "Working Set": "Working Set page replacement algorithm",
  "LFU with dynamic aging": "LFU with dynamic aging cache replacement policy",
+ "WSClock": "WSClock page replacement algorithm",
  "GreedyDual": "GreedyDual cache replacement algorithm",
  "GreedyDual-Size": "GreedyDual-Size web cache replacement algorithm",
  "GDSF": "GDSF Greedy Dual Size Frequency cache replacement",
@@ -68,5 +70,8 @@
  "QD-LP": "QD-LP quick demotion lazy promotion cache eviction",
  "S4-FIFO": "S4-FIFO cache eviction algorithm",
  "3LCache": "3LCache cache replacement policy",
+ "EVA": "EVA cache replacement policy economic value added",
+ "LNC-R-W3": "LNC-R-W3 least normalized cost web cache replacement",
+ "Leeway": "Leeway cache replacement policy dead blocks",
  "2Q": "2Q two queue cache replacement algorithm"
 }

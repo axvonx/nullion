@@ -1170,6 +1170,13 @@
    "redirect": false,
    "to": null
   },
+  "INN": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "INN"
+  },
   "Industrial I/O daemon": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1327,6 +1334,13 @@
    "redirect": false,
    "to": "Moby"
   },
+  "MongoDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MongoDB"
+  },
   "Mqsql": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1376,6 +1390,13 @@
    "redirect": false,
    "to": null
   },
+  "Net-SNMP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Net-SNMP"
+  },
   "Ntpq": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1407,6 +1428,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "OpenLDAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "OpenLDAP"
   },
   "Oracle My Structured Query Language": {
    "disambiguation": false,
@@ -1514,6 +1542,13 @@
    "rcats": [],
    "redirect": true,
    "to": "PostgreSQL"
+  },
+  "PowerDNS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PowerDNS"
   },
   "Psql": {
    "disambiguation": true,
@@ -1669,6 +1704,13 @@
    "redirect": true,
    "to": "PostgreSQL"
   },
+  "Varnish": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Varnish"
+  },
   "Vsftp": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1684,6 +1726,13 @@
    ],
    "redirect": true,
    "to": "Apache HTTP Server"
+  },
+  "attrd": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "bind_exporter": {
    "disambiguation": false,
@@ -1709,6 +1758,27 @@
   "cdemu": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cib": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Cib"
+  },
+  "clamav": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "ClamAV"
+  },
+  "crmd": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1757,6 +1827,13 @@
    ],
    "redirect": true,
    "to": "GDM"
+  },
+  "gnome-remote-desktop": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "gobgp": {
    "disambiguation": false,
@@ -1932,6 +2009,13 @@
    "redirect": false,
    "to": "Pdns"
   },
+  "pengine": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "pmacct": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1958,6 +2042,13 @@
   "precision time protocol daemon": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "process-exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2018,6 +2109,13 @@
    "redirect": false,
    "to": null
   },
+  "stonithd": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "svscan": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2025,12 +2123,26 @@
    "redirect": true,
    "to": "Daemontools"
   },
+  "udisks": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Udev"
+  },
   "udisks2": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "valkey": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Valkey"
   },
   "very secure FTP daemon": {
    "disambiguation": false,

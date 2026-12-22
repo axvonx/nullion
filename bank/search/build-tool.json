@@ -38,6 +38,7 @@
  "Buildr": "Buildr Ruby build tool",
  "Phing": "Phing PHP build tool",
  "Buildroot": "Buildroot embedded Linux build system",
+ "Browserify": "Browserify JavaScript bundler",
  "Premake": "Premake build configuration generator",
  "Just": "just command runner justfile",
  "Dune": "Dune OCaml build system",
@@ -58,6 +59,8 @@
  "OpenEmbedded": "OpenEmbedded embedded Linux build framework",
  "melange": "melange Chainguard package build tool",
  "ASDF": "ASDF Common Lisp system definition facility",
+ "Cake": "Cake C# build automation tool",
+ "FAKE": "FAKE F# build automation tool",
  "remake": "remake GNU make debugger",
  "Bam": "Bam build system Lua",
  "Justbuild": "justbuild build system",
@@ -96,5 +99,6 @@
  "netsurf-buildsystem": "NetSurf buildsystem build tool",
  "Blade": "Blade build system Tencent",
  "LTIB": "LTIB Linux Target Image Builder",
+ "xmkmf": "xmkmf X Window System imake build",
  "redo": "redo recursive build system djb"
 }

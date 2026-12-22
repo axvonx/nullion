@@ -168,6 +168,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 34.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:31 UTC (Sonnet; its 10 unsure to Opus, which answered 9; precision check 9/10; flagged (stayed in the Inbox): José M. Hernández (José M. Hernández is a NASA astronaut and engineer, but he is not notable for computing; the evidence gives no computing work and the namesake is uncertain.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Alfredo Viola, Arturo Rosenblueth, Cecilia Berdichevsky, Claudio Gutiérrez, Fernando Flores, Gaston Gonnet, Guillermo Sapiro, Jorge Nocedal, Juan Garay, Marcelo Weinberger, Pablo Moscato, Patricio Poblete, Rebeca Guber, Sebastián Uchitel, Tomás Lozano-Pérez.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## hispanic-latino-computing-pioneer
 _Name a Hispanic or Latino computing pioneer_
 

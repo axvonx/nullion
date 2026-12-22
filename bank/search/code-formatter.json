@@ -41,6 +41,8 @@
  "buf": "buf protocol buffers formatter",
  "isort": "isort Python import sorting tool",
  "xmllint": "xmllint XML formatter libxml2",
+ "BSD indent": "BSD indent C source code formatter",
+ "Rome": "Rome JavaScript toolchain formatter",
  "pg_format": "pgFormatter pg_format PostgreSQL SQL formatter",
  "cmake-format": "cmake-format CMake file formatter",
  "verible": "Verible SystemVerilog formatter",
@@ -87,6 +89,7 @@
  "Mago": "Mago PHP formatter linter",
  "toml-sort": "toml-sort TOML formatter",
  "Pretty Diff": "Pretty Diff code beautifier",
+ "pgindent": "pgindent PostgreSQL C code formatter",
  "cabal-fmt": "cabal-fmt Haskell cabal file formatter",
  "hindent": "hindent Haskell code formatter",
  "gdformat": "gdformat GDScript formatter Godot",
@@ -230,5 +233,6 @@
  "usort": "usort Python import sorter",
  "md-padding": "md-padding Markdown table formatter",
  "shed": "shed shell script formatter",
+ "cb": "cb C program beautifier Unix",
  "fourmolu": "Fourmolu Haskell code formatter"
 }

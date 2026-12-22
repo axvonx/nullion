@@ -18,6 +18,16 @@
  "TomP2P": "TomP2P Java peer-to-peer library DHT",
  "Prefix hash tree": "Prefix hash tree PHT distributed hash table",
  "Elliptics": "Elliptics distributed hash table storage",
+ "Chord#": "Chord sharp distributed hash table",
+ "D1HT": "D1HT one-hop distributed hash table",
+ "DHash": "DHash distributed hash table MIT Chord",
+ "Distance Halving DHT": "Distance Halving distributed hash table",
+ "Dynomite": "Dynomite Netflix distributed Redis",
+ "GlusterFS elastic hash": "GlusterFS elastic hashing algorithm",
+ "HyperCup": "HyperCup hypercube peer-to-peer overlay",
+ "I2P NetDB": "I2P network database netDB",
+ "Meghdoot": "Meghdoot peer-to-peer publish subscribe CAN",
+ "ZHT": "ZHT zero-hop distributed hash table",
  "Symphony": "Symphony DHT small-world overlay",
  "Ethereum discv5": "Ethereum discv5 node discovery protocol",
  "Freenet key routing": "Freenet key routing peer-to-peer",
@@ -68,5 +78,6 @@
  "OpenStack Swift ring": "OpenStack Swift ring consistent hashing",
  "Simple Sloppy Semantic Database": "S3DB Simple Sloppy Semantic Database distributed hash table",
  "Vuze DHT": "Vuze DHT distributed hash table BitTorrent",
+ "Rainbow Skip Graph": "Rainbow Skip Graph distributed overlay",
  "Overnet": "Overnet peer-to-peer network Kademlia eDonkey"
 }

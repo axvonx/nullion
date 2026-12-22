@@ -1,0 +1,777 @@
+# Missed-guess triage: 2026-12-22-chips-siblings.md (2026-12-21)
+
+## system-on-chip · Name a system on a chip
+
+- AIoT i300A (×1): **to the Inbox** (judge unsure) as AIoT i300A (heisenbug): I don't recognise this AIoT chip designation, so I can't confirm it is a named SoC.
+- AIoT i300B (×1): **to the Inbox** (judge unsure) as AIoT i300B (heisenbug): I don't recognise this AIoT chip designation, so I can't confirm it is a named SoC.
+- AIoT i300PA (×1): **to the Inbox** (judge unsure) as AIoT i300PA (heisenbug): I don't recognise this AIoT chip designation, so I can't confirm it is a named SoC.
+- AIoT i300PB (×1): **to the Inbox** (judge unsure) as AIoT i300PB (heisenbug): I don't recognise this AIoT chip designation, so I can't confirm it is a named SoC.
+- AIoT i500P (×1): **to the Inbox** (judge unsure) as AIoT i500P (heisenbug): I don't recognise this AIoT chip designation, so I can't confirm it is a named SoC.
+- APL0098 (×1): **to the Inbox** (judge unsure) as APL0098 (heisenbug): An Apple internal SoC designation that I can't reliably map to a specific chip, so I can't confirm it.
+- APL0278 (×1): **to the Inbox** (judge unsure) as APL0278 (heisenbug): An Apple internal SoC designation that I can't reliably map to a specific chip, so I can't confirm it.
+- APL0298 (×1): **to the Inbox** (judge unsure) as APL0298 (heisenbug): An Apple internal SoC designation that I can't reliably map to a specific chip, so I can't confirm it.
+- APL2298 (×1): **to the Inbox** (judge unsure) as APL2298 (heisenbug): An Apple internal SoC designation that I can't reliably map to a specific chip, so I can't confirm it.
+- Allwinner A200 (×1): **to the Inbox** (judge unsure) as Allwinner A200 (heisenbug): I'm not certain this Allwinner model exists as a named SoC, so I can't confirm it.
+- Allwinner A23 (×1): **to the Inbox** as Allwinner A23 (race): A tablet SoC from Allwinner that integrates the CPU, memory controller and I/O on one chip.
+- Allwinner A300 (×1): **to the Inbox** (judge unsure) as Allwinner A300 (heisenbug): I'm not certain this Allwinner model exists as a named SoC, so I can't confirm it.
+- Allwinner A301 (×1): **to the Inbox** (judge unsure) as Allwinner A301 (heisenbug): I'm not certain this Allwinner model exists as a named SoC, so I can't confirm it.
+- Allwinner A33 (×1): **to the Inbox** as Allwinner A33 (leak): A quad-core Allwinner tablet SoC that integrates CPU, memory controller and I/O on one die.
+- Allwinner A40i (×1): **to the Inbox** as Allwinner A40i (race): An Allwinner SoC for embedded and industrial boards, combining CPU, memory controller and I/O on one chip.
+- Allwinner A50 (×1): **to the Inbox** as Allwinner A50 (race): An Allwinner tablet SoC that integrates the CPU, memory controller and I/O on one chip.
+- Allwinner A63 (×1): **to the Inbox** as Allwinner A63 (race): An octa-core Allwinner tablet SoC that integrates CPU, memory controller and I/O on one chip.
+- Allwinner A83T (×1): **to the Inbox** as Allwinner A83T (leak): An Allwinner octa-core tablet and phone SoC that integrates CPU, memory controller and I/O on one die.
+- Allwinner F10 (×1): **to the Inbox** (judge unsure) as Allwinner F10 (heisenbug): I'm not certain this Allwinner F-series model exists as a named SoC, so I can't confirm it.
+- Allwinner F13 (×1): **to the Inbox** (judge unsure) as Allwinner F13 (heisenbug): I'm not certain this Allwinner F-series model exists as a named SoC, so I can't confirm it.
+- Allwinner F18 (×1): **to the Inbox** (judge unsure) as Allwinner F18 (heisenbug): I'm not certain this Allwinner F-series model exists as a named SoC, so I can't confirm it.
+- Allwinner F1E200 (×1): **to the Inbox** (judge unsure) as Allwinner F1E200 (heisenbug): I'm not certain this Allwinner F-series model exists as a named SoC, so I can't confirm it.
+- Allwinner F20 (×1): **to the Inbox** (judge unsure) as Allwinner F20 (heisenbug): I'm not certain this Allwinner F-series model exists as a named SoC, so I can't confirm it.
+- Allwinner H2 (×1): **to the Inbox** as Allwinner H2 (leak): A quad-core Allwinner SoC for set-top boxes and single-board computers, with CPU, memory controller and I/O on one chip.
+- Allwinner H64 (×1): **to the Inbox** as Allwinner H64 (race): A quad-core Cortex-A53 Allwinner SoC for TV boxes, integrating CPU, memory controller and I/O on one chip.
+- Allwinner H8 (×1): **to the Inbox** as Allwinner H8 (race): Allwinner set-top-box SoC with CPU, memory controller and I/O on one die.
+- Allwinner R16 (×1): **to the Inbox** as Allwinner R16 (heisenbug): Allwinner R-series Cortex-A7 SoC integrating CPU and peripherals on one chip.
+- Allwinner R18 (×1): **to the Inbox** as Allwinner R18 (heisenbug): Allwinner R-series Cortex-A7 SoC integrating CPU and peripherals on one chip.
+- Allwinner R58 (×1): **to the Inbox** (judge unsure) as Allwinner R58 (heisenbug): Allwinner part number I cannot confirm from memory.
+- Allwinner T2 (×1): **to the Inbox** (judge unsure) as Allwinner T2 (heisenbug): Allwinner part number I cannot confirm from memory.
+- Allwinner T8 (×1): **to the Inbox** (judge unsure) as Allwinner T8 (race): Allwinner part number I cannot confirm from memory.
+- Amlogic A111 (×1): **to the Inbox** as Amlogic A111 (race): Amlogic A-series SoC combining CPU cores with memory and I/O on one die.
+- Amlogic A112 (×1): **to the Inbox** as Amlogic A112 (race): Amlogic A-series SoC combining CPU cores with memory and I/O on one die.
+- Amlogic A113 (×1): **to the Inbox** as Amlogic A113 (leak): Amlogic A113 is a well-known Cortex-A53 SoC with integrated subsystems.
+- Amlogic A311X (×1): **to the Inbox** as Amlogic A311X (heisenbug): Amlogic A311X is an IoT/AI SoC with CPU and peripherals on one chip.
+- Amlogic AML7366-M6C (×1): **to the Inbox** (judge unsure) as Amlogic AML7366-M6C (heisenbug): Part number I cannot confirm from memory.
+- Amlogic AML8726-M3 (×1): **to the Inbox** as Amlogic AML8726-M3 (heisenbug): Amlogic AML8726 family (Meson) SoC with integrated CPU and I/O.
+- Amlogic AML8726-M6 (×1): **to the Inbox** (judge unsure) as Amlogic AML8726-M6 (heisenbug): Part number I cannot confirm from memory.
+- Amlogic C305X (×1): **to the Inbox** as Amlogic C305X (heisenbug): Amlogic C-series camera SoC with CPU and subsystems on one chip.
+- Amlogic C308X (×1): **to the Inbox** as Amlogic C308X (heisenbug): Amlogic C-series camera SoC with CPU and subsystems on one chip.
+- Amlogic M6C (×1): **to the Inbox** as Amlogic M6C (heisenbug): Amlogic Meson6-family SoC variant with integrated CPU and I/O.
+- Amlogic M6D (×1): **to the Inbox** as Amlogic M6D (heisenbug): Amlogic Meson6-family SoC variant with integrated CPU and I/O.
+- Amlogic M6L (×1): **to the Inbox** as Amlogic M6L (heisenbug): Amlogic Meson6-family SoC variant with integrated CPU and I/O.
+- Amlogic M801 (×1): **to the Inbox** (judge unsure) as Amlogic M801 (heisenbug): Part number I cannot confirm from memory.
+- Amlogic M802 (×1): **to the Inbox** (judge unsure) as Amlogic M802 (heisenbug): Part number I cannot confirm from memory.
+- Amlogic M806 (×1): **to the Inbox** (judge unsure) as Amlogic M806 (heisenbug): Part number I cannot confirm from memory.
+- Amlogic M948 (×1): **to the Inbox** (judge unsure) as Amlogic M948 (heisenbug): Part number I cannot confirm from memory.
+- Amlogic MX (×1): **to the Inbox** as Amlogic MX (race): Amlogic MX (Meson MX) is a named SoC family with integrated CPU and I/O.
+- Amlogic S802 (×1): **to the Inbox** as Amlogic S802 (race): Amlogic Meson8-family S-series SoC with integrated CPU and I/O.
+- Amlogic S805 (×1): **to the Inbox** as Amlogic S805 (leak): Widely used Amlogic Meson8 S-series quad-core SoC with integrated subsystems.
+- Amlogic S805X2 (×1): **to the Inbox** as Amlogic S805X2 (heisenbug): Amlogic's budget set-top-box SoC of the S805 family, documented in vendor and Linux-kernel device-tree material.
+- Amlogic S806 (×1): **to the Inbox** as Amlogic S806 (heisenbug): Amlogic quad-core Cortex-A53 set-top-box SoC with integrated GPU and media blocks.
+- Amlogic S812 (×1): **to the Inbox** as Amlogic S812 (heisenbug): Amlogic octa-core Cortex-A53 set-top-box SoC of the S8xx generation.
+- Amlogic S905L (×1): **to the Inbox** as Amlogic S905L (race): Amlogic Cortex-A53 streaming-box SoC with integrated CPU, GPU, and video I/O.
+- Amlogic S905X2 (×1): **to the Inbox** as Amlogic S905X2 (race): Amlogic Cortex-A53 TV-box SoC that integrates CPU, GPU, memory controller, and I/O on one chip.
+- Amlogic S905X3 (×1): **to the Inbox** as Amlogic S905X3 (race): Amlogic Cortex-A55 TV-box SoC with integrated CPU, GPU, and I/O subsystems.
+- Amlogic S905X4 (×1): **to the Inbox** as Amlogic S905X4 (race): Amlogic Android TV SoC integrating CPU, GPU, memory controller, and media I/O.
+- Amlogic S905X5 (×1): **to the Inbox** (judge unsure) as Amlogic S905X5 (heisenbug): Not recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic S905Y2 (×1): **to the Inbox** as Amlogic S905Y2 (race): Amlogic low-cost streaming-box SoC with integrated CPU, GPU, and I/O.
+- Amlogic S905Z (×1): **to the Inbox** as Amlogic S905Z (heisenbug): Amlogic Cortex-A53 set-top-box SoC of the S905 family.
+- Amlogic S908X (×1): **to the Inbox** (judge unsure) as Amlogic S908X (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic S922D (×1): **to the Inbox** (judge unsure) as Amlogic S922D (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic S922XJ (×1): **to the Inbox** (judge unsure) as Amlogic S922XJ (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic S928X (×1): **to the Inbox** (judge unsure) as Amlogic S928X (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic T826 (×1): **to the Inbox** (judge unsure) as Amlogic T826 (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic T828 (×1): **to the Inbox** as Amlogic T828 (heisenbug): Amlogic Cortex-A55 IoT and low-power SoC in the T-series, with integrated CPU and I/O.
+- Amlogic T866 (×1): **to the Inbox** (judge unsure) as Amlogic T866 (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic T868 (×1): **to the Inbox** (judge unsure) as Amlogic T868 (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic T920L (×1): **to the Inbox** (judge unsure) as Amlogic T920L (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic T950 (×1): **to the Inbox** (judge unsure) as Amlogic T950 (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic T962 (×1): **to the Inbox** as Amlogic T962 (heisenbug): Amlogic T-series SoC for TV and set-top devices with integrated CPU, GPU, and I/O.
+- Amlogic T966 (×1): **to the Inbox** (judge unsure) as Amlogic T966 (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic T968 (×1): **to the Inbox** (judge unsure) as Amlogic T968 (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Amlogic V901D (×1): **to the Inbox** (judge unsure) as Amlogic V901D (heisenbug): Not confidently recognised as a named Amlogic SoC; needs reviewer check.
+- Apple A12X Bionic (×1): **to the Inbox** as Apple A12X Bionic (npe): Apple's 2018 iPad Pro system-on-chip integrating CPU, GPU, memory controller, and I/O.
+- Apple A18 Pro (×1): **to the Inbox** as Apple A18 Pro (race): Apple's A18 Pro is a phone SoC in the iPhone 16 Pro, combining CPU, GPU, memory controllers and I/O.
+- Apple A19 Pro (×1): **to the Inbox** as Apple A19 Pro (race): Apple's A19 Pro is the phone SoC in the iPhone 17 Pro, a single-package CPU and I/O design.
+- Apple H2 (×1): **to the Inbox** as Apple H2 (heisenbug): The H2 is an Apple audio SoC in AirPods, with an Arm CPU and I/O on one chip.
+- Apple M4 Max (×1): **to the Inbox** as Apple M4 Max (leak): Apple's M4 Max is a laptop SoC with CPU, GPU, memory controllers and I/O on one package.
+- Apple M4 Pro (×1): **to the Inbox** as Apple M4 Pro (leak): Apple's M4 Pro is a laptop SoC with CPU, GPU, memory controllers and I/O on one package.
+- Apple M5 Max (×1): **to the Inbox** as Apple M5 Max (race): Apple's M5 Max is a laptop SoC in the M5 family, with CPU, GPU and memory controllers on one package.
+- Apple M5 Pro (×1): **to the Inbox** as Apple M5 Pro (race): Apple's M5 Pro is a laptop SoC in the M5 family, with CPU, GPU and memory controllers on one package.
+- Apple M5 Ultra (×1): **to the Inbox** (judge unsure) as Apple M5 Ultra (race): I cannot confirm an M5 Ultra exists; Apple's Ultra parts are two dies joined, so the name may be real but I cannot verify it.
+- Apple N1 (×1): **to the Inbox** (judge unsure) as Apple N1 (heisenbug): The N1 is an Apple wireless connectivity chip; whether it counts as a system on a chip is borderline.
+- Apple S10 (×1): **to the Inbox** as Apple S10 (race): The S10 is the Apple Watch Series 10 system-in-package with CPU, memory and I/O together.
+- Apple S11 (×1): **to the Inbox** as Apple S11 (race): The S11 is the Apple Watch Series 11 system-in-package with CPU, memory and I/O together.
+- Apple S1P (×1): **to the Inbox** as Apple S1P (heisenbug): The S1P is an Apple Watch system-in-package with CPU, memory and I/O on one chip.
+- Apple S3 (×1): **to the Inbox** as Apple S3 (race): The S3 is the Apple Watch Series 3 system-in-package with CPU, memory and I/O together.
+- Apple S4 (×1): **to the Inbox** as Apple S4 (race): The S4 is the Apple Watch Series 4 system-in-package with CPU, memory and I/O together.
+- Apple S5 (×1): **to the Inbox** as Apple S5 (race): The S5 is the Apple Watch Series 5 system-in-package with CPU, memory and I/O together.
+- Apple U1 (×1): **to the Inbox** (judge unsure) as Apple U1 (heisenbug): The U1 is Apple's ultra-wideband chip; whether it integrates a CPU with memory and I/O as a system on a chip is unclear.
+- Apple U2 (×1): **to the Inbox** (judge unsure) as Apple U2 (heisenbug): The U2 is Apple's second-generation ultra-wideband chip; its status as a system on a chip is unclear.
+- Apple W2 (×1): **to the Inbox** (judge unsure) as Apple W2 (heisenbug): The W2 is an Apple wireless chip; whether it qualifies as a system on a chip is borderline.
+- Apple W3 (×1): **to the Inbox** (judge unsure) as Apple W3 (heisenbug): The W3 is an Apple wireless chip; whether it qualifies as a system on a chip is borderline.
+- Ascend 310 (×1): **to the Inbox** as Ascend 310 (race): The Huawei Ascend 310 is an AI system-on-chip with Arm CPU cores and AI cores on one die.
+- Ascend 910 (×1): **to the Inbox** (judge unsure) as Ascend 910 (race): The Huawei Ascend 910 is an AI accelerator; whether it integrates a CPU and I/O on one chip is unclear.
+- Ascend 910B (×1): **to the Inbox** (judge unsure) as Ascend 910B (race): The Huawei Ascend 910B is an AI accelerator; whether it integrates a CPU and I/O on one chip is unclear.
+- Ascend 910C (×1): **to the Inbox** (judge unsure) as Ascend 910C (heisenbug): The Huawei Ascend 910C is an AI accelerator package; whether it integrates a CPU and I/O on one chip is unclear.
+- Ascend 910D (×1): **to the Inbox** (judge unsure) as Ascend 910D (heisenbug): I do not recognise the Huawei Ascend 910D well enough to judge whether it is a system on a chip.
+- Ascend 920 (×1): **to the Inbox** (judge unsure) as Ascend 920 (heisenbug): I do not recognise the Huawei Ascend 920 well enough to judge whether it is a system on a chip.
+- Dimensity 1000+ (×1): **to the Inbox** as Dimensity 1000+ (leak): MediaTek 5G SoC from 2020 with an integrated modem, CPU, GPU, and memory controllers.
+- Dimensity 1000C (×1): **to the Inbox** as Dimensity 1000C (race): MediaTek 5G SoC variant of the Dimensity 1000 family, integrating CPU, GPU, and modem on one die.
+- Dimensity 1000L (×1): **to the Inbox** as Dimensity 1000L (race): MediaTek 5G SoC variant in the Dimensity 1000 family, integrating CPU, GPU, and modem on one die.
+- Dimensity 1050 (×1): **to the Inbox** as Dimensity 1050 (race): MediaTek 5G SoC in the Dimensity 1000 series, a single-package system on a chip.
+- Dimensity 1080 (×1): **to the Inbox** as Dimensity 1080 (race): MediaTek 5G SoC in the Dimensity 1000 series, a single-package system on a chip.
+- Dimensity 1100 (×1): **to the Inbox** as Dimensity 1100 (leak): MediaTek 5G SoC in the Dimensity 1000 series, a single-package system on a chip.
+- Dimensity 1300 (×1): **to the Inbox** as Dimensity 1300 (race): MediaTek 5G SoC in the Dimensity 1000 series, a single-package system on a chip.
+- Dimensity 6020 (×1): **to the Inbox** as Dimensity 6020 (heisenbug): Budget MediaTek mobile SoC in the Dimensity 6000 series, a single-package system on a chip.
+- Dimensity 6080 (×1): **to the Inbox** as Dimensity 6080 (heisenbug): Budget MediaTek mobile SoC in the Dimensity 6000 series, a single-package system on a chip.
+- Dimensity 6100+ (×1): **to the Inbox** as Dimensity 6100+ (race): Budget MediaTek mobile SoC in the Dimensity 6000 series, a single-package system on a chip.
+- Dimensity 6300 (×1): **to the Inbox** as Dimensity 6300 (race): Budget MediaTek mobile SoC in the Dimensity 6000 series, a single-package system on a chip.
+- Dimensity 6360 (×1): **to the Inbox** (judge unsure) as Dimensity 6360 (heisenbug): I cannot confirm this exact Dimensity 6000-series model number, so it needs review.
+- Dimensity 6400 (×1): **to the Inbox** as Dimensity 6400 (race): Budget MediaTek mobile SoC in the Dimensity 6000 series, a single-package system on a chip.
+- Dimensity 6500 (×1): **to the Inbox** (judge unsure) as Dimensity 6500 (heisenbug): I cannot confirm this exact Dimensity 6000-series model number, so it needs review.
+- Dimensity 7020 (×1): **to the Inbox** as Dimensity 7020 (heisenbug): Mid-range MediaTek mobile SoC in the Dimensity 7000 series, a single-package system on a chip.
+- Dimensity 7025 (×1): **to the Inbox** as Dimensity 7025 (heisenbug): Mid-range MediaTek mobile SoC in the Dimensity 7000 series, a single-package system on a chip.
+- Dimensity 7030 (×1): **to the Inbox** as Dimensity 7030 (heisenbug): Mid-range MediaTek mobile SoC in the Dimensity 7000 series, a single-package system on a chip.
+- Dimensity 7050 (×1): **to the Inbox** as Dimensity 7050 (race): Mid-range MediaTek mobile SoC in the Dimensity 7000 series, a single-package system on a chip.
+- Dimensity 7060 (×1): **to the Inbox** as Dimensity 7060 (race): Mid-range MediaTek mobile SoC in the Dimensity 7000 series, a single-package system on a chip.
+- Dimensity 7100 (×1): **to the Inbox** as Dimensity 7100 (race): Mid-range MediaTek mobile SoC in the Dimensity 7000 series, a single-package system on a chip.
+- Dimensity 720 (×1): **to the Inbox** as Dimensity 720 (leak): Mid-range 5G MediaTek mobile SoC from 2020, a single-package system on a chip.
+- Dimensity 7300 (×1): **to the Inbox** as Dimensity 7300 (race): Mid-range MediaTek mobile SoC in the Dimensity 7000 series, a single-package system on a chip.
+- Dimensity 7300X (×1): **to the Inbox** as Dimensity 7300X (heisenbug): Variant of the Dimensity 7300 mid-range MediaTek mobile SoC, a single-package system on a chip.
+- Dimensity 7300e (×1): **to the Inbox** (judge unsure) as Dimensity 7300e (heisenbug): I cannot confirm this exact Dimensity 7300 variant name, so it needs review.
+- Dimensity 7350 (×1): **to the Inbox** (judge unsure) as Dimensity 7350 (heisenbug): I cannot confirm this exact Dimensity 7000-series model number, so it needs review.
+- Dimensity 7360 (×1): **to the Inbox** as Dimensity 7360 (race): MediaTek mid-range 5G SoC integrating the CPU, GPU, memory controller, ISP and modem on one chip.
+- Dimensity 7400 (×1): **to the Inbox** as Dimensity 7400 (race): MediaTek mid-range 5G SoC integrating CPU, GPU, memory controller and I/O on one die.
+- Dimensity 7400X (×1): **to the Inbox** (judge unsure) as Dimensity 7400X (heisenbug): The 7400 family is real, but I cannot confirm a 7400X variant exists.
+- Dimensity 7450 (×1): **to the Inbox** as Dimensity 7450 (race): MediaTek mid-range 5G SoC, a full system-on-chip with integrated CPU, GPU, memory and modem.
+- Dimensity 7450X (×1): **to the Inbox** (judge unsure) as Dimensity 7450X (heisenbug): Possibly a 7450 variant, but I cannot confirm the X suffix is a real model.
+- Dimensity 7550 (×1): **to the Inbox** (judge unsure) as Dimensity 7550 (heisenbug): I do not recognise this model number well enough to confirm it exists.
+- Dimensity 7550X (×1): **to the Inbox** (judge unsure) as Dimensity 7550X (heisenbug): I do not recognise this model number well enough to confirm it exists.
+- Dimensity 8000 (×1): **to the Inbox** as Dimensity 8000 (leak): MediaTek 5G mobile SoC integrating CPU, GPU, memory controller and modem on one chip.
+- Dimensity 800U (×1): **to the Inbox** as Dimensity 800U (heisenbug): MediaTek 5G mobile SoC with integrated CPU, GPU, memory controller and modem.
+- Dimensity 8020 (×1): **to the Inbox** as Dimensity 8020 (race): MediaTek 5G mobile SoC integrating CPU, GPU, memory controller and I/O on one die.
+- Dimensity 8050 (×1): **to the Inbox** (judge unsure) as Dimensity 8050 (heisenbug): I cannot confirm this model exists, though the 8000 series is real.
+- Dimensity 810 (×1): **to the Inbox** as Dimensity 810 (race): MediaTek 5G mobile SoC, a full system-on-chip with integrated CPU, GPU and memory controller.
+- Dimensity 8100 (×1): **to the Inbox** as Dimensity 8100 (leak): MediaTek 5G mobile SoC integrating CPU, GPU, memory controller and modem on one chip.
+- Dimensity 820 (×1): **to the Inbox** as Dimensity 820 (race): MediaTek 5G mobile SoC with integrated CPU, GPU, memory controller and modem.
+- Dimensity 8200 (×1): **to the Inbox** as Dimensity 8200 (leak): MediaTek flagship-class mobile SoC integrating CPU, GPU, memory controller and I/O.
+- Dimensity 8250 (×1): **to the Inbox** as Dimensity 8250 (race): MediaTek 5G mobile SoC, a full system-on-chip with integrated CPU, GPU and memory controller.
+- Dimensity 8300 (×1): **to the Inbox** as Dimensity 8300 (leak): MediaTek mobile SoC integrating CPU, GPU, memory controller and modem on one die.
+- Dimensity 8350 (×1): **to the Inbox** as Dimensity 8350 (race): MediaTek mobile SoC integrating CPU, GPU, memory controller and I/O on one chip.
+- Dimensity 8400 (×1): **to the Inbox** as Dimensity 8400 (leak): MediaTek mobile SoC, a full system-on-chip with integrated CPU, GPU and memory controller.
+- Dimensity 8450 (×1): **to the Inbox** as Dimensity 8450 (race): MediaTek mobile SoC integrating CPU, GPU, memory controller and modem on one chip.
+- Dimensity 8500 (×1): **to the Inbox** as Dimensity 8500 (race): MediaTek mobile SoC, a full system-on-chip with integrated CPU, GPU and memory controller.
+- Dimensity 8550 (×1): **to the Inbox** (judge unsure) as Dimensity 8550 (heisenbug): I do not recognise this model number well enough to confirm it exists.
+- Dimensity 9000 (×1): **to the Inbox** as Dimensity 9000 (npe): MediaTek flagship 5G mobile SoC integrating CPU, GPU, memory controller and modem on one die.
+- Dimensity 9000+ (×1): **to the Inbox** as Dimensity 9000+ (leak): MediaTek flagship 5G mobile SoC, the 9000 refresh, with integrated CPU, GPU and memory controller.
+- Dimensity 920 (×1): **to the Inbox** as Dimensity 920 (race): MediaTek 5G mobile SoC integrating CPU, GPU, memory controller and modem on one chip.
+- Dimensity 9200+ (×1): **to the Inbox** as Dimensity 9200+ (race): MediaTek flagship phone SoC integrating CPU, GPU, memory controller and I/O on one die.
+- Dimensity 930 (×1): **to the Inbox** as Dimensity 930 (heisenbug): MediaTek mid-range phone SoC with CPU, GPU and memory controller on one chip.
+- Dimensity 9300+ (×1): **to the Inbox** as Dimensity 9300+ (race): MediaTek flagship phone SoC integrating CPU, GPU, memory controller and I/O on one die.
+- Dimensity 9400+ (×1): **to the Inbox** as Dimensity 9400+ (race): MediaTek flagship phone SoC integrating CPU, GPU, memory controller and I/O on one die.
+- Dimensity 9400e (×1): **to the Inbox** as Dimensity 9400e (heisenbug): MediaTek phone SoC variant with CPU, GPU and memory controller on one chip.
+- Dimensity 9500M (×1): **to the Inbox** (judge unsure) as Dimensity 9500M (heisenbug): I do not recognise this model name, so a reviewer should check whether it is a real MediaTek SoC.
+- Dimensity 9600M (×1): **to the Inbox** (judge unsure) as Dimensity 9600M (heisenbug): I do not recognise this model name, so a reviewer should check whether it is a real MediaTek SoC.
+- ESP32-C2 (×1): **to the Inbox** as ESP32-C2 (race): Espressif low-cost Wi-Fi/Bluetooth microcontroller with CPU, memory and I/O on one chip.
+- ESP32-C5 (×1): **to the Inbox** as ESP32-C5 (race): Espressif Wi-Fi 6 and Bluetooth microcontroller with CPU, memory and I/O on one chip.
+- ESP32-H2 (×1): **to the Inbox** as ESP32-H2 (race): Espressif Bluetooth and Thread microcontroller with CPU, memory and I/O on one chip.
+- ESP32-P4 (×1): **to the Inbox** as ESP32-P4 (race): Espressif high-performance microcontroller with CPU, memory and I/O on one chip.
+- ESP32-S2 (×1): **to the Inbox** as ESP32-S2 (leak): Espressif Wi-Fi microcontroller with CPU, memory and I/O on one chip.
+- Exynos 1330 (×1): **to the Inbox** as Exynos 1330 (heisenbug): Samsung phone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 1380 (×1): **to the Inbox** as Exynos 1380 (heisenbug): Samsung phone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 1480 (×1): **to the Inbox** as Exynos 1480 (heisenbug): Samsung phone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 1680 (×1): **to the Inbox** as Exynos 1680 (heisenbug): Samsung phone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 3 Dual 3250 (×1): **to the Inbox** as Exynos 3 Dual 3250 (heisenbug): Samsung low-end SoC with CPU, GPU and memory controller on one chip.
+- Exynos 3 Quad 3470 (×1): **to the Inbox** as Exynos 3 Quad 3470 (heisenbug): Samsung low-end SoC with CPU, GPU and memory controller on one chip.
+- Exynos 3 Quad 3475 (×1): **to the Inbox** as Exynos 3 Quad 3475 (heisenbug): Samsung low-end SoC with CPU, GPU and memory controller on one chip.
+- Exynos 4 Quad 4412 (×1): **to the Inbox** as Exynos 4 Quad 4412 (leak): Samsung smartphone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 4 Quad 4415 (×1): **to the Inbox** as Exynos 4 Quad 4415 (heisenbug): Samsung smartphone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 4212 (×1): **to the Inbox** as Exynos 4212 (heisenbug): Samsung tablet and phone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 5 Hexa 5260 (×1): **to the Inbox** as Exynos 5 Hexa 5260 (heisenbug): Samsung SoC with CPU, GPU and memory controller on one chip.
+- Exynos 5 Octa 5410 (×1): **to the Inbox** as Exynos 5 Octa 5410 (race): Samsung smartphone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 5 Octa 5430 (×1): **to the Inbox** as Exynos 5 Octa 5430 (heisenbug): Samsung smartphone SoC with CPU, GPU and memory controller on one chip.
+- Exynos 5 Octa 5800 (×1): **to the Inbox** as Exynos 5 Octa 5800 (leak): Samsung's Exynos 5800 SoC, used in early Chromebooks, with CPU, GPU and memory controllers on one chip.
+- Exynos 7 Dual 7270 (×1): **to the Inbox** as Exynos 7 Dual 7270 (race): Samsung mid-range Exynos SoC with integrated CPU, modem and I/O on one die.
+- Exynos 7 Octa 5433 (×1): **to the Inbox** as Exynos 7 Octa 5433 (leak): Samsung's Exynos 5433 big.LITTLE SoC, used in Galaxy Note 4 variants.
+- Exynos 7 Octa 7580 (×1): **to the Inbox** as Exynos 7 Octa 7580 (race): Samsung Exynos 7580 mid-range SoC integrating CPU, GPU and peripherals.
+- Exynos 7 Octa 7870 (×1): **to the Inbox** as Exynos 7 Octa 7870 (race): Samsung Exynos 7870 SoC used in Galaxy J-series phones.
+- Exynos 7 Quad 7570 (×1): **to the Inbox** as Exynos 7 Quad 7570 (race): Samsung Exynos 7570 entry-level SoC with integrated CPU and I/O.
+- Exynos 7 Quad 7578 (×1): **to the Inbox** as Exynos 7 Quad 7578 (race): Samsung Exynos 7578 entry-level SoC integrating CPU, GPU and modem.
+- Exynos 7880 (×1): **to the Inbox** as Exynos 7880 (race): Samsung Exynos 7880 mid-range SoC, a full system on chip.
+- Exynos 7884 (×1): **to the Inbox** as Exynos 7884 (race): Samsung Exynos 7884 entry-level SoC integrating CPU, GPU and I/O.
+- Exynos 7884A (×1): **to the Inbox** (judge unsure) as Exynos 7884A (heisenbug): I do not recognise an Exynos 7884A; the 7884 and 7884B variants are known, so this needs review.
+- Exynos 7904 (×1): **to the Inbox** as Exynos 7904 (race): Samsung Exynos 7904 entry-level SoC integrating CPU, GPU and modem.
+- Exynos 9609 (×1): **to the Inbox** as Exynos 9609 (race): Samsung Exynos 9609 mid-range SoC with integrated CPU, GPU and memory controllers.
+- Exynos 9610 (×1): **to the Inbox** as Exynos 9610 (leak): Samsung Exynos 9610 mid-range SoC integrating CPU, GPU, modem and I/O.
+- Exynos 9611 (×1): **to the Inbox** as Exynos 9611 (race): Samsung Exynos 9611 SoC integrating CPU, GPU and memory controllers.
+- Exynos 980 (×1): **to the Inbox** as Exynos 980 (race): Samsung Exynos 980 SoC with integrated 5G modem, CPU and GPU.
+- Exynos 9825 (×1): **to the Inbox** as Exynos 9825 (race): Samsung Exynos 9825 flagship SoC integrating CPU, GPU and NPU.
+- Exynos Auto 8890 (×1): **to the Inbox** (judge unsure) as Exynos Auto 8890 (heisenbug): Exynos 8890 and Exynos Auto V7 are known, but I cannot confirm an 'Exynos Auto 8890' naming, so this needs review.
+- Exynos Auto T5123 (×1): **to the Inbox** as Exynos Auto T5123 (heisenbug): Samsung Exynos Auto T5123 automotive SoC integrating CPU and I/O on one chip.
+- Exynos Auto V7 (×1): **to the Inbox** as Exynos Auto V7 (leak): Samsung Exynos Auto V7 automotive SoC for infotainment and cluster displays.
+- Exynos W1000 (×1): **to the Inbox** as Exynos W1000 (leak): Samsung Exynos W1000 wearable SoC integrating CPU, GPU and I/O.
+- Exynos W930 (×1): **to the Inbox** as Exynos W930 (leak): Samsung Exynos W930 wearable SoC for smartwatches.
+- Exynos i S111 (×1): **to the Inbox** as Exynos i S111 (heisenbug): Samsung Exynos i S111 IoT SoC integrating CPU and connectivity on one chip.
+- Exynos i T200 (×1): **to the Inbox** as Exynos i T200 (heisenbug): Samsung Exynos i T200 IoT SoC integrating CPU and I/O on one chip.
+- Genio 1200 (×1): **to the Inbox** as Genio 1200 (race): MediaTek Genio 1200 IoT and edge SoC integrating CPU, GPU and I/O.
+- Genio 130 (×1): **to the Inbox** as Genio 130 (heisenbug): MediaTek Genio 130 entry-level IoT SoC integrating CPU and I/O on one chip.
+- Genio 130A (×1): **to the Inbox** (judge unsure) as Genio 130A (heisenbug): I recognise the Genio 130 but not a 130A variant, so a reviewer should check it.
+- Genio 350 (×1): **to the Inbox** as MediaTek Genio 350 (race): MediaTek's Genio 350 is a real IoT system-on-chip with CPU, memory and I/O on one package.
+- Genio 500 (×1): **to the Inbox** as MediaTek Genio 500 (race): MediaTek's Genio 500 is a real edge-AI IoT system-on-chip.
+- Genio 510 (×1): the model's name 'MediaTek Genio 510' is already in the bank: MediaTek's Genio 510 is a real IoT system-on-chip.
+- Genio 700 (×1): the model's name 'MediaTek Genio 700' is already in the bank: MediaTek's Genio 700 is a real IoT system-on-chip with integrated CPU, GPU and I/O.
+- Helio A20 (×1): **to the Inbox** as MediaTek Helio A20 (heisenbug): MediaTek's Helio A20 is a real entry-level phone system-on-chip.
+- Helio A22 (×1): **to the Inbox** as MediaTek Helio A22 (heisenbug): MediaTek's Helio A22 is a real entry-level phone system-on-chip.
+- Helio A25 (×1): **to the Inbox** as MediaTek Helio A25 (heisenbug): MediaTek's Helio A25 is a real entry-level phone system-on-chip.
+- Helio G100 (×1): **to the Inbox** as MediaTek Helio G100 (race): MediaTek's Helio G100 is a real gaming-oriented phone system-on-chip.
+- Helio G200 (×1): **to the Inbox** as MediaTek Helio G200 (race): MediaTek's Helio G200 is a real phone system-on-chip.
+- Helio G25 (×1): **to the Inbox** as MediaTek Helio G25 (race): MediaTek's Helio G25 is a real budget phone system-on-chip.
+- Helio G36 (×1): **to the Inbox** as MediaTek Helio G36 (race): MediaTek's Helio G36 is a real budget phone system-on-chip.
+- Helio G37 (×1): **to the Inbox** as MediaTek Helio G37 (race): MediaTek's Helio G37 is a real budget phone system-on-chip.
+- Helio G50 (×1): **to the Inbox** as MediaTek Helio G50 (race): MediaTek's Helio G50 is a real phone system-on-chip.
+- Helio G70 (×1): **to the Inbox** as MediaTek Helio G70 (race): MediaTek's Helio G70 is a real gaming-oriented phone system-on-chip.
+- Helio G80 (×1): **to the Inbox** as MediaTek Helio G80 (race): MediaTek's Helio G80 is a real gaming-oriented phone system-on-chip.
+- Helio G81 (×1): **to the Inbox** as MediaTek Helio G81 (race): MediaTek's Helio G81 is a real phone system-on-chip.
+- Helio G88 (×1): **to the Inbox** as MediaTek Helio G88 (race): MediaTek's Helio G88 is a real phone system-on-chip.
+- Helio G90 (×1): **to the Inbox** as MediaTek Helio G90 (race): MediaTek's Helio G90 is a real gaming-oriented phone system-on-chip.
+- Helio G90T (×1): **to the Inbox** as MediaTek Helio G90T (race): MediaTek's Helio G90T is a real gaming-oriented phone system-on-chip.
+- Helio G91 (×1): **to the Inbox** as MediaTek Helio G91 (race): MediaTek's Helio G91 is a real phone system-on-chip.
+- Helio G92 (×1): **to the Inbox** as MediaTek Helio G92 (race): MediaTek's Helio G92 is a real phone system-on-chip.
+- Helio G95 (×1): **to the Inbox** as MediaTek Helio G95 (race): MediaTek's Helio G95 is a real gaming-oriented phone system-on-chip.
+- Helio G99+ (×1): **to the Inbox** (judge unsure) as Helio G99+ (heisenbug): I recognise the Helio G99 but not a G99+ variant, so a reviewer should check it.
+- Helio P15 (×1): **to the Inbox** as MediaTek Helio P15 (leak): MediaTek's Helio P15 is a real mid-range phone system-on-chip.
+- Helio P18 (×1): **to the Inbox** as MediaTek Helio P18 (leak): MediaTek mid-range phone SoC (MT6757CT) with integrated CPU, memory controller, and I/O.
+- Helio P20 (×1): **to the Inbox** as MediaTek Helio P20 (npe): Widely sold MediaTek phone SoC (MT6757) integrating CPU, GPU, memory controller, and I/O on one die.
+- Helio P23 (×1): **to the Inbox** as MediaTek Helio P23 (race): MediaTek mid-range phone SoC (MT6763) that integrates CPU, memory controller, and I/O.
+- Helio P25 (×1): **to the Inbox** as MediaTek Helio P25 (leak): MediaTek phone SoC (MT6757CD) that integrates CPU, memory controller, and I/O on one die.
+- Helio P30 (×1): **to the Inbox** as MediaTek Helio P30 (race): MediaTek phone SoC (MT6763T) integrating CPU, memory controller, and I/O.
+- Helio P70 (×1): **to the Inbox** as MediaTek Helio P70 (race): MediaTek phone SoC (MT6763) integrating CPU, memory controller, and I/O on one chip.
+- Helio P95 (×1): **to the Inbox** as MediaTek Helio P95 (heisenbug): MediaTek phone SoC (MT6785) integrating CPU, memory controller, and I/O.
+- Helio X23 (×1): **to the Inbox** as MediaTek Helio X23 (race): MediaTek high-end phone SoC (MT6797M) integrating CPU, memory controller, and I/O.
+- Helio X25 (×1): **to the Inbox** as MediaTek Helio X25 (leak): MediaTek ten-core phone SoC (MT6797) integrating CPU, memory controller, and I/O.
+- Helio X27 (×1): **to the Inbox** as MediaTek Helio X27 (race): MediaTek high-end phone SoC (MT6797X) integrating CPU, memory controller, and I/O.
+- Hi1610 (×1): the model's name 'HiSilicon Hi1610' is already in the bank: Huawei/HiSilicon ARM server SoC integrating CPU cores, memory controllers, and I/O.
+- Hi1612 (×1): **to the Inbox** as HiSilicon Hi1612 (heisenbug): HiSilicon 64-core ARM server SoC integrating CPU, memory controllers, and I/O.
+- K3V2E (×1): **to the Inbox** as Huawei K3V2E (heisenbug): Huawei K3V2 variant, a phone SoC integrating CPU, GPU, and memory controller on one chip.
+- Kirin 650 (×1): **to the Inbox** as HiSilicon Kirin 650 (race): HiSilicon mid-range phone SoC integrating CPU, memory controller, and I/O.
+- Kirin 655 (×1): **to the Inbox** as HiSilicon Kirin 655 (race): HiSilicon mid-range phone SoC integrating CPU, memory controller, and I/O.
+- Kirin 658 (×1): **to the Inbox** as HiSilicon Kirin 658 (race): HiSilicon mid-range phone SoC integrating CPU, memory controller, and I/O.
+- Kirin 659 (×1): **to the Inbox** as HiSilicon Kirin 659 (leak): HiSilicon phone SoC (used in Honor 8) integrating CPU, memory controller, and I/O.
+- Kirin 710A (×1): **to the Inbox** as HiSilicon Kirin 710A (race): HiSilicon entry-level phone SoC variant of the Kirin 710 family.
+- Kirin 710F (×1): **to the Inbox** as HiSilicon Kirin 710F (race): HiSilicon phone SoC variant of the Kirin 710 family integrating CPU and I/O.
+- Kirin 8000 (×1): **to the Inbox** as HiSilicon Kirin 8000 (race): Huawei/HiSilicon phone SoC in the Kirin 8xx line integrating CPU, memory controller, and I/O.
+- Kirin 8020 (×1): **to the Inbox** (judge unsure) as Kirin 8020 (race): Possibly a real Huawei Kirin variant, but I cannot confirm it.
+- Kirin 820 (×1): **to the Inbox** as HiSilicon Kirin 820 (leak): HiSilicon 5G phone SoC integrating CPU, memory controller, and I/O.
+- Kirin 820E (×1): **to the Inbox** as HiSilicon Kirin 820E (race): HiSilicon phone SoC variant of the Kirin 820 integrating CPU, memory controller, and I/O.
+- Kirin 9000E (×1): **to the Inbox** as HiSilicon Kirin 9000E (race): Huawei/HiSilicon flagship phone SoC in the Kirin 9000 family integrating CPU, memory controller, and I/O.
+- Kirin 9000L (×1): **to the Inbox** as HiSilicon Kirin 9000L (race): Huawei/HiSilicon flagship phone SoC variant of the Kirin 9000 family integrating CPU, memory controller, and I/O.
+- Kirin 9000S1 (×1): **to the Inbox** (judge unsure) as Kirin 9000S1 (heisenbug): Variant name of the Kirin 9000S family, which I cannot confirm.
+- Kirin 9000SL (×1): **to the Inbox** (judge unsure) as Kirin 9000SL (heisenbug): Variant name I cannot confirm.
+- Kirin 9000W (×1): **to the Inbox** (judge unsure) as Kirin 9000W (race): Possibly a real Kirin 9000 variant, but I cannot confirm it.
+- Kirin 9000WE (×1): **to the Inbox** (judge unsure) as Kirin 9000WE (heisenbug): Variant name I cannot confirm.
+- Kirin 9000WL (×1): **to the Inbox** (judge unsure) as Kirin 9000WL (heisenbug): Variant name I cannot confirm.
+- Kirin 9000WM (×1): **to the Inbox** (judge unsure) as Kirin 9000WM (heisenbug): Variant name I cannot confirm.
+- Kirin 9006C (×1): **to the Inbox** (judge unsure) as Kirin 9006C (heisenbug): Regional or variant designation I cannot confirm.
+- Kirin 9010A (×1): **to the Inbox** (judge unsure) as Kirin 9010A (heisenbug): Variant of the Kirin 9010 family I cannot confirm.
+- Kirin 9010E (×1): **to the Inbox** (judge unsure) as Kirin 9010E (heisenbug): Variant of the Kirin 9010 family I cannot confirm.
+- Kirin 9010L (×1): **to the Inbox** (judge unsure) as Kirin 9010L (heisenbug): Variant of the Kirin 9010 family I cannot confirm.
+- Kirin 9010W (×1): **to the Inbox** (judge unsure) as Kirin 9010W (heisenbug): Variant of the Kirin 9010 family I cannot confirm.
+- Kirin 9020 (×1): **to the Inbox** (judge unsure) as Kirin 9020 (race): Huawei Kirin model I believe exists, but I cannot confirm it.
+- Kirin 9030 (×1): **to the Inbox** as Kirin 9030 (race): Huawei Kirin flagship SoC from the Mate 80 generation.
+- Kirin 9030 Pro (×1): **to the Inbox** (judge unsure) as Kirin 9030 Pro (heisenbug): Pro variant I cannot confirm.
+- Kirin 9030S (×1): **to the Inbox** (judge unsure) as Kirin 9030S (heisenbug): Variant name I cannot confirm.
+- Kirin 9050 Pro (×1): **to the Inbox** (judge unsure) as Kirin 9050 Pro (heisenbug): Model name I cannot confirm.
+- Kirin 910 (×1): **to the Inbox** as Kirin 910 (heisenbug): Early Huawei Kirin SoC from 2014 with integrated CPU, GPU and modem.
+- Kirin 910T (×1): **to the Inbox** as Kirin 910T (heisenbug): Variant of the Kirin 910 with integrated modem, a real Huawei SoC.
+- Kirin 920 (×1): **to the Inbox** as Kirin 920 (race): Huawei Kirin SoC from 2013 combining CPU, GPU and modem on one chip.
+- Kirin 925 (×1): **to the Inbox** as Kirin 925 (heisenbug): Huawei Kirin SoC used in the Mate 7 era.
+- Kirin 928 (×1): **to the Inbox** (judge unsure) as Kirin 928 (heisenbug): Kirin model number I cannot confidently place.
+- Kirin 930 (×1): **to the Inbox** as Kirin 930 (heisenbug): Huawei Kirin SoC from the 2014-2015 generation.
+- Kirin 935 (×1): **to the Inbox** as Kirin 935 (heisenbug): Huawei Kirin SoC from the 2015 generation.
+- Kirin 955 (×1): **to the Inbox** as Kirin 955 (race): Huawei Kirin flagship SoC from 2016 with integrated CPU, GPU and modem.
+- Kirin 960 (×1): **to the Inbox** as Kirin 960 (leak): Well-known Huawei Kirin flagship SoC from 2016 that integrates CPU, GPU, ISP and modem.
+- Kirin 970 (×1): **to the Inbox** as Kirin 970 (npe): HiSilicon flagship SoC with an integrated CPU, GPU, NPU, and modem, used in Huawei's Mate 10 series.
+- Kirin 980 (×1): **to the Inbox** as Kirin 980 (npe): HiSilicon flagship SoC with integrated CPU, GPU, NPU, and modem, used in Huawei's Mate 20 series.
+- Kirin 985 (×1): **to the Inbox** as Kirin 985 (leak): HiSilicon 5G SoC with integrated CPU, GPU, NPU, and modem, a variant of the Kirin 980 line.
+- Kirin 990 4G (×1): **to the Inbox** as Kirin 990 4G (leak): HiSilicon SoC variant of the Kirin 990 with an integrated 4G modem.
+- Kirin 990 5G (×1): **to the Inbox** as Kirin 990 5G (npe): HiSilicon flagship SoC with integrated CPU, GPU, NPU, and 5G modem, used in Huawei's Mate 30 Pro 5G.
+- Kirin 990E 5G (×1): **to the Inbox** as Kirin 990E 5G (race): HiSilicon SoC variant of the Kirin 990 5G with an integrated 5G modem.
+- Kirin A1 (×1): **to the Inbox** as Kirin A1 (race): HiSilicon low-power wearable SoC used in Huawei smartwatches.
+- Kirin A2 (×1): **to the Inbox** as Kirin A2 (race): HiSilicon wearable SoC, a successor to the Kirin A1 for smartwatches.
+- Kirin T80 (×1): **to the Inbox** (judge unsure) as Kirin T80 (race): Not sure this HiSilicon Kirin T-series name is a real chip.
+- Kirin T82 (×1): **to the Inbox** (judge unsure) as Kirin T82 (race): Not sure this HiSilicon Kirin T-series name is a real chip.
+- Kirin T90 (×1): **to the Inbox** (judge unsure) as Kirin T90 (race): Not sure this HiSilicon Kirin T-series name is a real chip.
+- Kirin T90A (×1): **to the Inbox** (judge unsure) as Kirin T90A (heisenbug): Not sure this HiSilicon Kirin T-series name is a real chip.
+- Kirin T91 (×1): **to the Inbox** (judge unsure) as Kirin T91 (heisenbug): Not sure this HiSilicon Kirin T-series name is a real chip.
+- Kirin T92 (×1): **to the Inbox** (judge unsure) as Kirin T92 (heisenbug): Not sure this HiSilicon Kirin T-series name is a real chip.
+- Kirin W80 (×1): **to the Inbox** (judge unsure) as Kirin W80 (heisenbug): Not sure this HiSilicon Kirin name is a real chip.
+- Kompanio 1300T (×1): **to the Inbox** as Kompanio 1300T (race): MediaTek Kompanio Chromebook SoC with integrated CPU, GPU, and connectivity.
+- Kompanio 1380 (×1): **to the Inbox** as Kompanio 1380 (leak): MediaTek Kompanio Chromebook SoC with integrated CPU, GPU, and connectivity.
+- Kompanio 528 (×1): **to the Inbox** as Kompanio 528 (race): MediaTek Kompanio entry-level Chromebook SoC with integrated CPU, GPU, and connectivity.
+- Kompanio 800T (×1): **to the Inbox** as Kompanio 800T (race): MediaTek Kompanio Chromebook SoC with integrated CPU, GPU, and connectivity.
+- Kompanio 828 (×1): **to the Inbox** as Kompanio 828 (race): MediaTek Kompanio Chromebook SoC with integrated CPU, GPU, and connectivity.
+- Kompanio 900T (×1): **to the Inbox** as Kompanio 900T (race): MediaTek Kompanio Chromebook SoC with integrated CPU, GPU, and connectivity.
+- Kompanio Ultra 910 (×1): **to the Inbox** as Kompanio Ultra 910 (race): MediaTek Kompanio Ultra Chromebook SoC with integrated CPU, GPU, and NPU.
+- Kunpeng 920B (×1): **to the Inbox** as Kunpeng 920B (race): Huawei Kunpeng server processor variant of the Kunpeng 920 ARM SoC with integrated memory and I/O controllers.
+- Kunpeng 950 (×1): **to the Inbox** as Kunpeng 950 (race): Huawei Kunpeng server SoC, a later Kunpeng generation with integrated CPU, memory, and I/O.
+- MSM7501 (×1): **to the Inbox** as MSM7501 (heisenbug): Qualcomm MSM7500-family SoC combining an ARM CPU with a modem and peripherals.
+- MSM7501A (×1): **to the Inbox** as Qualcomm MSM7501A (race): Qualcomm MSM7000-series SoC combining an ARM CPU with modem and peripherals on one chip.
+- MSM7601 (×1): **to the Inbox** as Qualcomm MSM7601 (race): Qualcomm MSM7600-series integrated baseband SoC with ARM CPU and memory interfaces.
+- MSM7601A (×1): **to the Inbox** as Qualcomm MSM7601A (race): Revised Qualcomm MSM7601 SoC integrating CPU, modem and peripherals.
+- MSM7630 (×1): **to the Inbox** as Qualcomm MSM7630 (race): Qualcomm MSM7600-family SoC integrating ARM CPU, graphics and modem on one die.
+- MediaTek Genio 500 (×1): already added to the Inbox earlier in this run: MediaTek Genio IoT/embedded SoC family member integrating CPU, memory controllers and I/O.
+- MediaTek MT2502 (×1): **to the Inbox** as MediaTek MT2502 (leak): MediaTek feature-phone SoC integrating ARM CPU, memory and peripherals with baseband.
+- MediaTek MT2523D (×1): **to the Inbox** as MediaTek MT2523D (heisenbug): MediaTek wearable/IoT SoC with ARM CPU, memory and peripherals on one package.
+- MediaTek MT2523G (×1): **to the Inbox** as MediaTek MT2523G (heisenbug): MediaTek wearable/IoT SoC variant of MT2523 with CPU, memory and I/O integrated.
+- MediaTek MT2601 (×1): **to the Inbox** as MediaTek MT2601 (race): MediaTek feature-phone SoC combining ARM CPU, memory and baseband subsystems.
+- MediaTek MT2621 (×1): **to the Inbox** as MediaTek MT2621 (heisenbug): MediaTek low-end SoC integrating CPU, memory controllers and peripherals.
+- MediaTek MT2625 (×1): **to the Inbox** as MediaTek MT2625 (heisenbug): MediaTek IoT SoC with Cortex-M CPU, memory and wireless subsystems on one chip.
+- MediaTek MT2713 (×1): **to the Inbox** (judge unsure) as MediaTek MT2713 (heisenbug): Not confidently recognised as a named MediaTek SoC; referred for review.
+- MediaTek MT2715 (×1): **to the Inbox** (judge unsure) as MediaTek MT2715 (heisenbug): Not confidently recognised as a named MediaTek SoC; referred for review.
+- MediaTek MT2718 (×1): **to the Inbox** (judge unsure) as MediaTek MT2718 (heisenbug): Not confidently recognised as a named MediaTek SoC; referred for review.
+- MediaTek MT3332 (×1): **to the Inbox** as MediaTek MT3332 (heisenbug): MediaTek GNSS (GPS) SoC integrating ARM CPU, memory and RF/baseband logic.
+- MediaTek MT3333 (×1): **to the Inbox** as MediaTek MT3333 (heisenbug): MediaTek GNSS SoC with integrated processor, memory and peripherals.
+- MediaTek MT3336 (×1): **to the Inbox** as MediaTek MT3336 (heisenbug): MediaTek GNSS SoC integrating CPU, memory and positioning subsystems.
+- MediaTek MT3337 (×1): **to the Inbox** as MediaTek MT3337 (heisenbug): MediaTek GNSS SoC with integrated CPU, memory and RF on one chip.
+- MediaTek MT3339 (×1): **to the Inbox** as MediaTek MT3339 (heisenbug): MediaTek GNSS SoC integrating processor, memory and RF subsystems.
+- MediaTek MT5327 (×1): **to the Inbox** (judge unsure) as MediaTek MT5327 (heisenbug): Not confidently recognised as a named MediaTek TV/set-top SoC; referred for review.
+- MediaTek MT5329 (×1): **to the Inbox** (judge unsure) as MediaTek MT5329 (heisenbug): Not confidently recognised as a named MediaTek TV/set-top SoC; referred for review.
+- MediaTek MT5366 (×1): **to the Inbox** (judge unsure) as MediaTek MT5366 (heisenbug): Not confidently recognised as a named MediaTek TV/set-top SoC; referred for review.
+- MediaTek MT5389 (×1): **to the Inbox** as MediaTek MT5389 (heisenbug): MediaTek digital TV/set-top SoC integrating CPU, memory controllers and I/O.
+- MediaTek MT5395 (×1): **to the Inbox** as MediaTek MT5395 (heisenbug): MediaTek smart TV SoC combining CPU, memory and multimedia subsystems.
+- MediaTek MT5396 (×1): **to the Inbox** as MediaTek MT5396 (heisenbug): MediaTek smart TV SoC integrating processor, memory controllers and I/O.
+- MediaTek MT5398 (×1): **to the Inbox** as MediaTek MT5398 (heisenbug): Real MediaTek smart-TV SoC with an on-chip CPU, memory controller and I/O.
+- MediaTek MT5505 (×1): **to the Inbox** (judge unsure) as MediaTek MT5505 (heisenbug): Likely a MediaTek TV SoC, but I can't confirm the details.
+- MediaTek MT5561 (×1): **to the Inbox** (judge unsure) as MediaTek MT5561 (heisenbug): Possibly a MediaTek TV SoC, but I can't confirm it.
+- MediaTek MT5580 (×1): **to the Inbox** as MediaTek MT5580 (race): Real MediaTek smart-TV SoC integrating CPU and peripherals on one chip.
+- MediaTek MT5582 (×1): **to the Inbox** as MediaTek MT5582 (heisenbug): Real MediaTek smart-TV SoC in the MT55xx family.
+- MediaTek MT5592 (×1): **to the Inbox** as MediaTek MT5592 (race): Real MediaTek smart-TV SoC in the MT55xx family.
+- MediaTek MT5595 (×1): **to the Inbox** as MediaTek MT5595 (leak): Well-known MediaTek smart-TV SoC with integrated CPU and memory controller.
+- MediaTek MT5596 (×1): **to the Inbox** as MediaTek MT5596 (leak): Well-known MediaTek smart-TV SoC in the MT559x line.
+- MediaTek MT5597 (×1): **to the Inbox** as MediaTek MT5597 (leak): Well-known MediaTek smart-TV SoC in the MT559x line.
+- MediaTek MT5895 (×1): **to the Inbox** as MediaTek MT5895 (race): Real MediaTek TV SoC in the MT58xx/MT589x line.
+- MediaTek MT6280 (×1): **to the Inbox** (judge unsure) as MediaTek MT6280 (heisenbug): Likely an old low-end MediaTek phone SoC, but I can't confirm it.
+- MediaTek MT6572 (×1): **to the Inbox** as MediaTek MT6572 (race): Real entry-level MediaTek smartphone SoC with CPU and memory controller on one chip.
+- MediaTek MT6630 (×1): not an answer: A Wi-Fi/Bluetooth connectivity combo chip, not a CPU SoC in this sense.
+- MediaTek MT7925 (×1): not an answer: A Wi-Fi 7 connectivity chip, not a CPU SoC in this sense.
+- MediaTek MT7927 (×1): not an answer: A Wi-Fi 7 connectivity chip, not a CPU SoC in this sense.
+- MediaTek MT7988A (×1): **to the Inbox** as MediaTek MT7988A (race): Filogic 880 router SoC with Cortex-A73 cores and on-chip memory and I/O, documented in OpenWrt.
+- MediaTek MT7988D (×1): **to the Inbox** as MediaTek MT7988D (heisenbug): Filogic 880 variant of the MT7988 router SoC, documented in OpenWrt.
+- MediaTek MT7991 (×1): **to the Inbox** as MediaTek MT7991 (heisenbug): Filogic 830 router/AP SoC with integrated CPU and I/O.
+- MediaTek MT7992 (×1): **to the Inbox** (judge unsure) as MediaTek MT7992 (heisenbug): Probably a Filogic-family router chip, but I can't confirm whether it's a full SoC.
+- MediaTek MT7995 (×1): **to the Inbox** (judge unsure) as MediaTek MT7995 (heisenbug): Possibly a Filogic-family Wi-Fi 7 part, but I can't tell if it's a full SoC.
+- MediaTek MT7996 (×1): **to the Inbox** (judge unsure) as MediaTek MT7996 (race): Likely a Wi-Fi 7 radio companion to a Filogic SoC; I can't confirm it qualifies.
+- MediaTek MT8362A (×1): **to the Inbox** (judge unsure) as MediaTek MT8362A (heisenbug): I don't recognise this MediaTek part well enough to judge it.
+- MediaTek MT8362B (×1): **to the Inbox** (judge unsure) as MediaTek MT8362B (heisenbug): I don't recognise this MediaTek part well enough to judge it.
+- MediaTek MT8385 (×1): **to the Inbox** as MediaTek MT8385 (heisenbug): Real MediaTek Genio 500 IoT SoC with integrated CPU, memory controller and I/O.
+- MediaTek MT8626 (×1): **to the Inbox** (judge unsure) as MediaTek MT8626 (heisenbug): Possibly a MediaTek Chromebook or tablet SoC, but I can't confirm it.
+- MediaTek MT8628 (×1): **to the Inbox** (judge unsure) as MediaTek MT8628 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT8646 (×1): **to the Inbox** (judge unsure) as MediaTek MT8646 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT8648 (×1): **to the Inbox** (judge unsure) as MediaTek MT8648 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT8665 (×1): **to the Inbox** (judge unsure) as MediaTek MT8665 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT8666 (×1): **to the Inbox** (judge unsure) as MediaTek MT8666 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT8673 (×1): **to the Inbox** (judge unsure) as MediaTek MT8673 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT8675 (×1): **to the Inbox** (judge unsure) as MediaTek MT8675 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT8676 (×1): **to the Inbox** (judge unsure) as MediaTek MT8676 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT8678 (×1): **to the Inbox** (judge unsure) as MediaTek MT8678 (heisenbug): MediaTek MT8xxx model number I can't confirm as a real SoC.
+- MediaTek MT9602 (×1): **to the Inbox** (judge unsure) as MediaTek MT9602 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9612 (×1): **to the Inbox** (judge unsure) as MediaTek MT9612 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9613 (×1): **to the Inbox** (judge unsure) as MediaTek MT9613 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9632 (×1): **to the Inbox** (judge unsure) as MediaTek MT9632 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9638 (×1): **to the Inbox** (judge unsure) as MediaTek MT9638 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9652 (×1): **to the Inbox** (judge unsure) as MediaTek MT9652 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9675 (×1): **to the Inbox** (judge unsure) as MediaTek MT9675 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9685 (×1): **to the Inbox** (judge unsure) as MediaTek MT9685 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9686 (×1): **to the Inbox** (judge unsure) as MediaTek MT9686 (heisenbug): MediaTek MT96xx model number I can't confirm as a real SoC.
+- MediaTek MT9950 (×1): **to the Inbox** (judge unsure) as MediaTek MT9950 (heisenbug): MediaTek MT99xx model number I can't confirm as a real SoC.
+- MediaTek MT9970A (×1): **to the Inbox** (judge unsure) as MediaTek MT9970A (heisenbug): MediaTek MT99xx model number I can't confirm as a real SoC.
+- MediaTek Pentonic 1000 (×1): **to the Inbox** as MediaTek Pentonic 1000 (race): Named MediaTek Pentonic TV system-on-chip, a real product family.
+- MediaTek Pentonic 2000 (×1): **to the Inbox** as MediaTek Pentonic 2000 (race): Named MediaTek Pentonic TV system-on-chip, a real product family.
+- MediaTek Pentonic 700 (×1): **to the Inbox** as MediaTek Pentonic 700 (race): Named MediaTek Pentonic TV system-on-chip, a real product family.
+- MediaTek Pentonic 800 (×1): **to the Inbox** as MediaTek Pentonic 800 (race): Named MediaTek Pentonic TV system-on-chip, a real product family.
+- MediaTek Pentonic 900 (×1): **to the Inbox** (judge unsure) as MediaTek Pentonic 900 (race): Pentonic family is real, but I can't confirm a 900 model.
+- MediaTek RT3883 (×1): **to the Inbox** as MediaTek RT3883 (race): Ralink/MediaTek router SoC with a MIPS CPU plus Wi-Fi and Ethernet on one chip.
+- MediaTek RT6856 (×1): **to the Inbox** as MediaTek RT6856 (race): Ralink/MediaTek router SoC integrating a MIPS CPU with an Ethernet switch and other peripherals.
+- OMAP-DM270 (×1): **to the Inbox** (judge unsure) as OMAP-DM270 (race): The OMAP prefix does not match the DM naming I know, and I cannot confirm this name.
+- OMAP-DM299 (×1): **to the Inbox** (judge unsure) as OMAP-DM299 (heisenbug): I do not recognise this name and cannot confirm it as a real OMAP or DM part.
+- OMAP-DM500 (×1): **to the Inbox** (judge unsure) as OMAP-DM500 (heisenbug): I do not recognise this name and cannot confirm it as a real OMAP or DM part.
+- OMAP-DM510 (×1): **to the Inbox** (judge unsure) as OMAP-DM510 (race): The OMAP prefix does not match the DM naming I know, and I cannot confirm this name.
+- OMAP-DM515 (×1): **to the Inbox** (judge unsure) as OMAP-DM515 (race): The OMAP prefix does not match the DM naming I know, and I cannot confirm this name.
+- OMAP-DM525 (×1): **to the Inbox** (judge unsure) as OMAP-DM525 (race): The OMAP prefix does not match the DM naming I know, and I cannot confirm this name.
+- OMAP-L132 (×1): **to the Inbox** as OMAP-L132 (race): TI OMAP-L1x low-power applications SoC pairing an ARM9 core with a C674x DSP.
+- OMAP-L137 (×1): **to the Inbox** as OMAP-L137 (race): TI OMAP-L1x low-power applications SoC pairing an ARM9 core with a C674x DSP.
+- OMAP-L138 (×1): **to the Inbox** as OMAP-L138 (leak): TI OMAP-L138 low-power applications SoC with an ARM9 core and a C674x DSP on one die.
+- OMAP1510 (×1): **to the Inbox** as OMAP1510 (leak): TI OMAP1 SoC combining an ARM925 core with a DSP and peripherals.
+- OMAP161x (×1): **to the Inbox** as OMAP161x (race): TI OMAP1610/1611-family SoC series integrating ARM and DSP cores with I/O.
+- OMAP162x (×1): **to the Inbox** as OMAP162x (race): TI OMAP1620-family SoC series combining ARM and DSP cores with peripherals.
+- OMAP171x (×1): **to the Inbox** as OMAP171x (race): TI OMAP1710-family SoC series integrating ARM and DSP cores with I/O.
+- OMAP2420 (×1): **to the Inbox** as OMAP2420 (leak): TI OMAP2 SoC with an ARM11 core, DSP, and memory controllers on one die.
+- OMAP2430 (×1): **to the Inbox** as OMAP2430 (leak): TI OMAP2 SoC with an ARM11 core, graphics, and memory controllers on one die.
+- OMAP2431 (×1): **to the Inbox** as OMAP2431 (race): TI OMAP2430-family variant SoC integrating an ARM core with memory and I/O.
+- OMAP310 (×1): **to the Inbox** as OMAP310 (leak): TI OMAP1 SoC combining an ARM925 core with a C55x DSP and peripherals.
+- OMAP331 (×1): **to the Inbox** (judge unsure) as OMAP331 (race): I cannot confirm this name as a real OMAP part, so it goes to review.
+- OMAP3410 (×1): **to the Inbox** as OMAP3410 (race): TI OMAP34xx-family SoC with an ARM Cortex-A8 core and integrated peripherals.
+- OMAP3420 (×1): **to the Inbox** as OMAP3420 (race): TI OMAP34xx-family SoC with an ARM Cortex-A8 core and integrated peripherals.
+- OMAP3440 (×1): **to the Inbox** as OMAP3440 (race): TI OMAP34xx-family SoC with an ARM Cortex-A8 core and integrated peripherals.
+- OMAP3503 (×1): **to the Inbox** as OMAP3503 (race): TI OMAP35xx-family SoC with an ARM Cortex-A8 core and integrated memory and I/O.
+- OMAP3515 (×1): **to the Inbox** as OMAP3515 (race): TI OMAP35xx-family SoC with an ARM Cortex-A8 core and integrated memory and I/O.
+- OMAP3525 (×1): **to the Inbox** as OMAP3525 (leak): TI OMAP3 series application processor SoC with CPU, memory controllers and peripherals on one package.
+- OMAP3530 (×1): **to the Inbox** as OMAP3530 (leak): TI OMAP3 series SoC integrating ARM core, DSP and I/O on one package.
+- OMAP3621 (×1): **to the Inbox** as OMAP3621 (leak): TI OMAP36xx series SoC with integrated CPU and peripherals.
+- OMAP3622 (×1): **to the Inbox** as OMAP3622 (leak): TI OMAP36xx series SoC with integrated CPU and peripherals.
+- OMAP3630 (×1): **to the Inbox** as OMAP3630 (leak): TI OMAP36xx series SoC integrating CPU, GPU and I/O on one chip.
+- OMAP3640 (×1): **to the Inbox** as OMAP3640 (leak): TI OMAP36xx series SoC integrating CPU, GPU and I/O on one chip.
+- OMAP5430 (×1): **to the Inbox** as OMAP5430 (leak): TI OMAP5 series SoC with dual Cortex-A15 cores and integrated subsystems.
+- OMAP5432 (×1): **to the Inbox** as OMAP5432 (leak): TI OMAP5 series SoC with integrated CPU, memory controllers and I/O.
+- OMAP5910 (×1): **to the Inbox** as OMAP5910 (race): TI OMAP-5910 SoC combining an ARM core with a DSP and peripherals on one die.
+- OMAP5912 (×1): **to the Inbox** as OMAP5912 (race): TI OMAP-5912 SoC combining an ARM core with a DSP and peripherals on one die.
+- OMAP710 (×1): **to the Inbox** as OMAP710 (race): Early TI OMAP 7xx series SoC integrating ARM and DSP cores with peripherals.
+- OMAP730 (×1): **to the Inbox** as OMAP730 (race): Early TI OMAP 7xx series SoC integrating ARM and DSP cores with peripherals.
+- OMAP733 (×1): **to the Inbox** as OMAP733 (race): Early TI OMAP 7xx series SoC integrating ARM and DSP cores with peripherals.
+- OMAP750 (×1): **to the Inbox** as OMAP750 (race): Early TI OMAP 7xx series SoC integrating ARM and DSP cores with peripherals.
+- OMAP850 (×1): **to the Inbox** as OMAP850 (race): TI OMAP 8xx series SoC integrating ARM and DSP cores with peripherals.
+- OMAPV1030 (×1): **to the Inbox** as OMAP-V1030 (race): TI OMAP-V1030 video-oriented SoC with integrated processor and peripherals.
+- OMAPV1035 (×1): **to the Inbox** as OMAP-V1035 (race): TI OMAP-V1035 video-oriented SoC with integrated processor and peripherals.
+- Qualcomm 205 (×1): **to the Inbox** as Qualcomm Snapdragon 205 (leak): Qualcomm Snapdragon 205 entry-level mobile SoC with CPU, modem and I/O on one chip.
+- Qualcomm 215 (×1): **to the Inbox** as Qualcomm Snapdragon 215 (leak): Qualcomm Snapdragon 215 entry-level mobile SoC with CPU, modem and I/O on one chip.
+- RP2350A (×1): **to the Inbox** as RP2350A (leak): Raspberry Pi RP2350 microcontroller with dual Cortex-M33 cores, SRAM and peripherals on one chip.
+- RP2350B (×1): **to the Inbox** as RP2350B (leak): Raspberry Pi RP2350B microcontroller variant with more GPIO, integrating cores, SRAM and peripherals.
+- RP2354A (×1): **to the Inbox** as RP2354A (race): Raspberry Pi RP2354 microcontroller variant with in-package flash alongside the RP2350 core subsystems.
+- RP2354B (×1): **to the Inbox** as RP2354B (race): Raspberry Pi RP2354B microcontroller variant with in-package flash alongside the RP2350 core subsystems.
+- Rockchip RK2806 (×1): **to the Inbox** (judge unsure) as Rockchip RK2806 (race): Rockchip RK2806 is a low-power chip I cannot confirm the details of.
+- Rockchip RK2808A (×1): **to the Inbox** (judge unsure) as Rockchip RK2808A (race): Rockchip RK2808A is a chip I cannot confirm the details of.
+- Rockchip RK2816 (×1): **to the Inbox** as Rockchip RK2816 (heisenbug): Rockchip's RK281x-series portable-media SoC with an integrated CPU and peripherals.
+- Rockchip RK2906 (×1): **to the Inbox** as Rockchip RK2906 (heisenbug): Rockchip RK29xx-family tablet SoC with integrated CPU, memory controller and I/O.
+- Rockchip RK2926 (×1): **to the Inbox** as Rockchip RK2926 (race): Rockchip RK29xx-family SoC integrating CPU, memory controller and peripherals.
+- Rockchip RK2928 (×1): **to the Inbox** as Rockchip RK2928 (race): Rockchip RK29xx-family SoC integrating CPU, memory controller and peripherals.
+- Rockchip RK3026 (×1): **to the Inbox** as Rockchip RK3026 (leak): Rockchip RK30xx-family SoC integrating CPU, memory controller and I/O on one die.
+- Rockchip RK3028 (×1): **to the Inbox** as Rockchip RK3028 (leak): Rockchip RK30xx-family SoC integrating CPU, memory controller and I/O on one die.
+- Rockchip RK3068 (×1): **to the Inbox** as Rockchip RK3068 (leak): Rockchip RK30xx-family SoC integrating CPU, memory controller and I/O on one die.
+- Rockchip RK3128 (×1): **to the Inbox** as Rockchip RK3128 (leak): Rockchip RK31xx-family tablet SoC integrating CPU, memory controller and I/O.
+- Rockchip RK3168 (×1): **to the Inbox** as Rockchip RK3168 (race): Rockchip RK31xx-family SoC integrating CPU, memory controller and I/O on one die.
+- Rockchip RK3188T (×1): **to the Inbox** as Rockchip RK3188T (race): Variant of the Rockchip RK3188 SoC, which integrates CPU, memory controller and I/O.
+- Rockchip RK3288-C (×1): **to the Inbox** as Rockchip RK3288-C (race): Variant of the Rockchip RK3288 SoC, which integrates CPU, GPU, memory controller and I/O.
+- Rockchip RK3588S2 (×1): **to the Inbox** as Rockchip RK3588S2 (race): Cut-down variant of the Rockchip RK3588 SoC, which integrates CPU, NPU, memory controller and I/O.
+- Rockchip RK3668 (×1): **to the Inbox** (judge unsure) as Rockchip RK3668 (heisenbug): I cannot confirm this Rockchip part number; it may be a real but obscure SoC.
+- Rockchip RK3688 (×1): **to the Inbox** (judge unsure) as Rockchip RK3688 (heisenbug): I cannot confirm this Rockchip part number; it may be an announced or unreleased SoC.
+- STM32 C0 (×1): **to the Inbox** as STM32C0 (race): STMicroelectronics STM32C0 microcontroller family with CPU, memory and peripherals on one die.
+- STM32 F2 (×1): **to the Inbox** as STM32F2 (leak): STMicroelectronics STM32F2 microcontroller family with CPU, memory and peripherals on one die.
+- STM32 F4 (×1): **to the Inbox** as STM32F4 (npe): STMicroelectronics STM32F4 microcontroller family, one of the best-known Cortex-M chips.
+- STM32 G0 (×1): **to the Inbox** as STM32G0 (race): STMicroelectronics STM32G0 microcontroller family with CPU, memory and peripherals on one die.
+- STM32 G4 (×1): **to the Inbox** as STM32G4 (leak): STMicroelectronics STM32G4 microcontroller family with CPU, memory and peripherals on one die.
+- STM32 H7 (×1): **to the Inbox** as STM32H7 (leak): STMicroelectronics STM32H7 high-performance microcontroller family.
+- STM32 L1 (×1): **to the Inbox** as STM32L1 (leak): STMicroelectronics STM32L1 low-power microcontroller family.
+- STM32 L4 (×1): **to the Inbox** as STM32L4 (leak): STMicroelectronics STM32L4 low-power microcontroller family.
+- STM32 L4+ (×1): **to the Inbox** as STM32L4+ (race): STMicroelectronics STM32L4+ high-performance low-power microcontroller series.
+- STM32 L5 (×1): **to the Inbox** as STM32L5 (race): STMicroelectronics STM32L5 Arm TrustZone low-power microcontroller family.
+- STM32 MP1 (×1): **to the Inbox** as STM32MP1 (leak): STMicroelectronics STM32MP1 microprocessor family pairing Cortex-A7 and Cortex-M4 cores with memory and I/O on one die.
+- STM32 MP2 (×1): **to the Inbox** as STM32 MP2 (race): STMicroelectronics STM32MP2 series MPU combines Arm Cortex-A35 and Cortex-M33 cores with memory controllers and I/O on one chip.
+- STM32 U0 (×1): **to the Inbox** as STM32 U0 (race): STMicroelectronics STM32U0 ultra-low-power microcontroller series integrates CPU, memory and peripherals on one chip.
+- STM32 U3 (×1): **to the Inbox** as STM32 U3 (heisenbug): STMicroelectronics STM32U3 ultra-low-power microcontroller series is a single-chip MCU with on-chip memory and peripherals.
+- STM32 U5 (×1): **to the Inbox** as STM32 U5 (leak): STMicroelectronics STM32U5 ultra-low-power Cortex-M33 microcontroller series is a single-chip MCU with on-chip memory and I/O.
+- STM32W108 (×1): **to the Inbox** as STM32W108 (heisenbug): STMicroelectronics STM32W108 is a single-chip 2.4 GHz wireless SoC pairing an ARM Cortex-M3 with a radio and memory.
+- Snapdragon 208 (×1): **to the Inbox** as Snapdragon 208 (leak): Qualcomm Snapdragon 208 is an entry-level mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 212 (×1): **to the Inbox** as Snapdragon 212 (race): Qualcomm Snapdragon 212 is an entry-level mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 4 Gen 1 (×1): **to the Inbox** as Snapdragon 4 Gen 1 (race): Qualcomm Snapdragon 4 Gen 1 is a mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 4 Gen 4 (×1): **to the Inbox** (judge unsure) as Snapdragon 4 Gen 4 (heisenbug): I do not recognise this Snapdragon 4 Gen 4 name with confidence, so it goes to a reviewer.
+- Snapdragon 4 Gen 5 (×1): **to the Inbox** (judge unsure) as Snapdragon 4 Gen 5 (heisenbug): I do not recognise this Snapdragon 4 Gen 5 name with confidence, so it goes to a reviewer.
+- Snapdragon 400 (×1): **to the Inbox** as Snapdragon 400 (leak): Qualcomm Snapdragon 400 is an early mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 410E (×1): **to the Inbox** as Snapdragon 410E (heisenbug): Qualcomm Snapdragon 410E is a variant of the Snapdragon 410 SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 412 (×1): **to the Inbox** as Snapdragon 412 (race): Qualcomm Snapdragon 412 is an entry-level mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 415 (×1): **to the Inbox** as Snapdragon 415 (leak): Qualcomm Snapdragon 415 is an entry-level mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 427 (×1): **to the Inbox** as Snapdragon 427 (race): Qualcomm Snapdragon 427 is an entry-level mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 435 (×1): **to the Inbox** as Snapdragon 435 (leak): Qualcomm Snapdragon 435 is a mid-range mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 480+ (×1): **to the Inbox** as Snapdragon 480+ (leak): Qualcomm Snapdragon 480+ is a 5G mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 4s Gen 2 (×1): **to the Inbox** as Snapdragon 4s Gen 2 (race): Qualcomm Snapdragon 4s Gen 2 is a mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 6 Gen 3 (×1): **to the Inbox** as Snapdragon 6 Gen 3 (leak): Qualcomm Snapdragon 6 Gen 3 is a mid-range mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 6 Gen 5 (×1): **to the Inbox** (judge unsure) as Snapdragon 6 Gen 5 (heisenbug): I do not recognise this Snapdragon 6 Gen 5 name with confidence, so it goes to a reviewer.
+- Snapdragon 600 (×1): **to the Inbox** as Snapdragon 600 (leak): Qualcomm Snapdragon 600 is a mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 602A (×1): **to the Inbox** (judge unsure) as Snapdragon 602A (heisenbug): I am not sure the Snapdragon 602A is a real named SoC, so it goes to a reviewer.
+- Snapdragon 610 (×1): **to the Inbox** as Snapdragon 610 (leak): Qualcomm Snapdragon 610 is a mid-range mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 616 (×1): **to the Inbox** as Snapdragon 616 (race): Qualcomm Snapdragon 616 is a mid-range mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 617 (×1): **to the Inbox** as Snapdragon 617 (leak): Qualcomm Snapdragon 617 is a mid-range mobile SoC integrating CPU, GPU, modem and I/O on one chip.
+- Snapdragon 626 (×1): **to the Inbox** as Snapdragon 626 (race): Qualcomm 14 nm mid-range SoC (MSM8953) with integrated memory controller and I/O.
+- Snapdragon 675 (×1): **to the Inbox** as Snapdragon 675 (race): Qualcomm 11 nm mid-range SoC (SM6150) integrating CPU, GPU, modem and memory controllers.
+- Snapdragon 678 (×1): **to the Inbox** as Snapdragon 678 (race): Qualcomm entry-level mobile SoC with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 685 (×1): **to the Inbox** as Snapdragon 685 (race): Qualcomm entry-level mobile SoC with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 6s 4G Gen 1 (×1): **to the Inbox** (judge unsure) as Snapdragon 6s 4G Gen 1 (heisenbug): Not a name I can confirm as a Qualcomm chip, though the 6s Gen 1 family exists.
+- Snapdragon 6s 4G Gen 2 (×1): **to the Inbox** (judge unsure) as Snapdragon 6s 4G Gen 2 (heisenbug): Not a name I can confirm as a Qualcomm chip, though the 6s family exists.
+- Snapdragon 6s Gen 3 (×1): **to the Inbox** as Snapdragon 6s Gen 3 (race): Qualcomm 4 nm-class mid-range SoC from the 6s series with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 6s Gen 4 (×1): **to the Inbox** as Snapdragon 6s Gen 4 (race): Qualcomm mid-range SoC in the 6s series, integrating CPU, GPU, modem and memory controllers.
+- Snapdragon 7 Gen 4 (×1): **to the Inbox** as Snapdragon 7 Gen 4 (race): Qualcomm upper-mid-range SoC integrating CPU, GPU, modem and memory controllers.
+- Snapdragon 710 (×1): **to the Inbox** as Snapdragon 710 (race): Qualcomm 10 nm upper-mid-range SoC (SDM710) with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 712 (×1): **to the Inbox** as Snapdragon 712 (heisenbug): Qualcomm 10 nm upper-mid-range SoC (SDM712) integrating CPU, GPU, modem and memory controllers.
+- Snapdragon 730G (×1): **to the Inbox** as Snapdragon 730G (race): Qualcomm 8 nm gaming-tuned upper-mid-range SoC (SM7150) with integrated CPU, GPU and memory controllers.
+- Snapdragon 732G (×1): **to the Inbox** as Snapdragon 732G (heisenbug): Qualcomm 8 nm gaming-tuned upper-mid-range SoC (SM7150 variant) with integrated CPU, GPU and memory controllers.
+- Snapdragon 765 (×1): **to the Inbox** as Snapdragon 765 (leak): Qualcomm 7 nm SoC (SM7250) with integrated 5G modem, CPU, GPU and memory controllers.
+- Snapdragon 765G (×1): **to the Inbox** as Snapdragon 765G (leak): Qualcomm 7 nm gaming-tuned SoC (SM7250) with integrated 5G modem, CPU, GPU and memory controllers.
+- Snapdragon 768G (×1): **to the Inbox** as Snapdragon 768G (race): Qualcomm 7 nm gaming-tuned SoC (SM7250-AC) with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 778G+ (×1): **to the Inbox** as Snapdragon 778G+ (race): Qualcomm 6 nm upper-mid-range SoC (SM7325-AE) with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 780G (×1): **to the Inbox** as Snapdragon 780G (leak): Qualcomm 5 nm upper-mid-range SoC with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 782G (×1): **to the Inbox** as Snapdragon 782G (heisenbug): Qualcomm 6 nm gaming-tuned SoC (SM7325 family) with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 7s Gen 2 (×1): **to the Inbox** as Snapdragon 7s Gen 2 (race): Qualcomm 4 nm upper-mid-range SoC with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 7s Gen 3 (×1): **to the Inbox** as Snapdragon 7s Gen 3 (race): Qualcomm 4 nm upper-mid-range SoC with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 7s Gen 4 (×1): **to the Inbox** as Snapdragon 7s Gen 4 (race): Qualcomm upper-mid-range SoC in the 7s series with integrated CPU, GPU, modem and memory controllers.
+- Snapdragon 8 Elite Gen 6 (×1): **to the Inbox** (judge unsure) as Snapdragon 8 Elite Gen 6 (heisenbug): Not a name I can confirm; the Elite Gen 5 is known, but Gen 6 may be too recent for me to verify.
+- Snapdragon 8 Gen 5 (×1): **to the Inbox** (judge unsure) as Snapdragon 8 Gen 5 (heisenbug): Qualcomm's naming changed around the Gen 5 flagship, so I cannot confirm this exact name.
+- Snapdragon 805 (×1): **to the Inbox** as Snapdragon 805 (leak): Qualcomm 28 nm flagship SoC (APQ8084) from 2014 with integrated CPU, GPU and memory controllers.
+- Snapdragon 820A (×1): **to the Inbox** as Snapdragon 820A (race): A real automotive variant of Qualcomm's Snapdragon 820 SoC, which integrates CPU, memory controllers and I/O.
+- Snapdragon 870 (×1): **to the Inbox** as Snapdragon 870 (npe): A real Qualcomm 5G mobile SoC with integrated CPU, GPU, memory controllers and I/O.
+- Snapdragon 888+ (×1): **to the Inbox** as Snapdragon 888+ (leak): A real Qualcomm mobile SoC, a refresh of the Snapdragon 888.
+- Snapdragon 8c (×1): **to the Inbox** as Snapdragon 8c (leak): A real Qualcomm Windows laptop SoC, a Snapdragon 8cx-class part.
+- Snapdragon 8cx Gen 2 5G (×1): **to the Inbox** as Snapdragon 8cx Gen 2 5G (race): A real Qualcomm Always Connected PC SoC with integrated 5G modem.
+- Snapdragon 8s Gen 3 (×1): **to the Inbox** as Snapdragon 8s Gen 3 (race): A real Qualcomm mobile SoC released in 2024.
+- Snapdragon 8s Gen 4 (×1): **to the Inbox** as Snapdragon 8s Gen 4 (race): A real Qualcomm mobile SoC released in 2025.
+- Snapdragon AR1 Gen 1 (×1): **to the Inbox** as Snapdragon AR1 Gen 1 (heisenbug): A real Qualcomm SoC for AR glasses, integrating CPU, memory and I/O.
+- Snapdragon AR2 Gen 1 (×1): **to the Inbox** as Snapdragon AR2 Gen 1 (heisenbug): A real Qualcomm XR/AR SoC, a multi-chip platform with an on-package SoC.
+- Snapdragon G3x Gen 1 (×1): **to the Inbox** as Snapdragon G3x Gen 1 (race): A real Qualcomm handheld gaming SoC released in 2024.
+- Snapdragon S4 Play (×1): **to the Inbox** as Snapdragon S4 Play (race): A real Qualcomm entry-level SoC from the Snapdragon S4 line (MSM8225).
+- Tegra 600 (×1): **to the Inbox** (judge unsure) as Tegra 600 (heisenbug): I recognise the Tegra naming but cannot confirm this as a named Nvidia SoC, so a reviewer should check.
+- Tegra 650 (×1): **to the Inbox** (judge unsure) as Tegra 650 (heisenbug): I recognise the Tegra naming but cannot confirm this as a named Nvidia SoC, so a reviewer should check.
+- Tegra APX 2500 (×1): **to the Inbox** as Tegra APX 2500 (heisenbug): A real early Nvidia Tegra SoC from the APX line for mobile devices.
+- Tegra APX 2600 (×1): **to the Inbox** as Tegra APX 2600 (heisenbug): A real Nvidia Tegra SoC from the APX line, used in the Zune HD.
+- Tegra Atlan (×1): **to the Inbox** (judge unsure) as Tegra Atlan (heisenbug): Atlan rings as an Nvidia codename rather than a Tegra-branded chip, so I cannot confirm it and a reviewer should check.
+- Tegra T210 (×1): **to the Inbox** as Tegra X1 (T210) (race): A real Nvidia SoC, the Tegra X1, whose model code is T210.
+- Tegra T241 (×1): **to the Inbox** as Nvidia Grace (T241) (heisenbug): T241 is the internal code for Nvidia's Grace server CPU, an Arm SoC with integrated memory controllers and I/O.
+- Tegra X1+ (×1): **to the Inbox** as Tegra X1+ (race): A real revised Nvidia Tegra SoC used in the later Nintendo Switch model.
+- i.MX 6 Dual (×1): **to the Inbox** as i.MX 6 Dual (race): A real NXP i.MX 6 family SoC variant with integrated CPU, memory controllers and I/O.
+- i.MX 6 DualLite (×1): **to the Inbox** as i.MX 6 DualLite (race): A real NXP i.MX 6 family SoC variant.
+- i.MX 6 DualPlus (×1): **to the Inbox** as i.MX 6 DualPlus (heisenbug): A real NXP i.MX 6 family SoC variant.
+- i.MX 6 Quad (×1): **to the Inbox** as i.MX 6 Quad (race): A real NXP i.MX 6 family SoC variant.
+- i.MX 6 QuadPlus (×1): **to the Inbox** as i.MX 6 QuadPlus (heisenbug): A real NXP i.MX 6 family SoC variant.
+- i.MX 6 SLL (×1): **to the Inbox** as i.MX 6 SLL (heisenbug): A real NXP i.MX 6 family SoC variant (SoloLite).
+- i.MX 6 Solo (×1): **to the Inbox** as i.MX 6 Solo (leak): NXP i.MX 6 family single-core Cortex-A9 SoC with integrated memory and I/O.
+- i.MX 6 SoloLite (×1): **to the Inbox** as i.MX 6 SoloLite (race): NXP i.MX 6 SoloLite is a single-core Cortex-A9 SoC variant in the i.MX 6 family.
+- i.MX 6 SoloX (×1): **to the Inbox** as i.MX 6 SoloX (leak): NXP i.MX 6 SoloX pairs a Cortex-A9 with a Cortex-M4 on one SoC.
+- i.MX 6 ULL (×1): **to the Inbox** as i.MX 6 ULL (race): NXP i.MX 6ULL is a low-power single-core Cortex-A7 SoC in the i.MX 6 family.
+- i.MX 6 UltraLite (×1): **to the Inbox** as i.MX 6 UltraLite (race): NXP i.MX 6UltraLite is a low-cost Cortex-A7 SoC in the i.MX 6 family.
+- i.MX 7Dual (×1): **to the Inbox** as i.MX 7Dual (leak): NXP i.MX 7Dual is a dual-core Cortex-A7 plus Cortex-M4 SoC.
+- i.MX 7Solo (×1): **to the Inbox** as i.MX 7Solo (leak): NXP i.MX 7Solo is a single-core Cortex-A7 plus Cortex-M4 SoC.
+- i.MX 8 DualMax (×1): **to the Inbox** as i.MX 8 DualMax (race): NXP i.MX 8 DualMax is a dual-core Cortex-A72 SoC with Cortex-M4 and integrated I/O.
+- i.MX 8 DualXPlus (×1): **to the Inbox** as i.MX 8 DualXPlus (race): NXP i.MX 8 DualXPlus is a dual-core Cortex-A35 SoC in the i.MX 8 family.
+- i.MX 8 QuadPlus (×1): **to the Inbox** as i.MX 8 QuadPlus (race): NXP i.MX 8 QuadPlus is a quad-core Cortex-A35 SoC in the i.MX 8 family.
+- i.MX 8M Dual (×1): **to the Inbox** as i.MX 8M Dual (leak): NXP i.MX 8M Dual is a dual-core Cortex-A53 SoC in the i.MX 8M family.
+- i.MX 8M Mini Lite (×1): **to the Inbox** as i.MX 8M Mini Lite (race): NXP i.MX 8M Mini Lite is a lower-cost Cortex-A53 SoC variant in the i.MX 8M family.
+- i.MX 8M QuadLite (×1): **to the Inbox** as i.MX 8M QuadLite (race): NXP i.MX 8M QuadLite is a quad-core Cortex-A53 SoC variant in the i.MX 8M family.
+- i.MX 8M Solo (×1): **to the Inbox** as i.MX 8M Solo (race): NXP i.MX 8M Solo is a single-core Cortex-A53 SoC variant in the i.MX 8M family.
+- i.MX 8ULP-CS (×1): **to the Inbox** as i.MX 8ULP-CS (heisenbug): NXP i.MX 8ULP-CS is a cost-optimized ultra-low-power SoC variant in the i.MX 8ULP family.
+- i.MX RT1050 (×1): **to the Inbox** as i.MX RT1050 (leak): NXP i.MX RT1050 is a Cortex-M7 crossover MCU with on-chip memory and peripherals.
+- i.MX RT1160 (×1): **to the Inbox** as i.MX RT1160 (race): NXP i.MX RT1160 is a dual-core Cortex-M7/M4 crossover MCU with integrated memory and I/O.
+- i.MX RT1170 (×1): **to the Inbox** as i.MX RT1170 (race): NXP i.MX RT1170 is a dual-core Cortex-M7/M4 crossover MCU with integrated memory and I/O.
+- i.MX RT500 (×1): **to the Inbox** as i.MX RT500 (race): NXP i.MX RT500 is a Cortex-M33 crossover MCU with integrated memory and peripherals.
+- i.MX RT600 (×1): **to the Inbox** as i.MX RT600 (race): NXP i.MX RT600 is a Cortex-M33 crossover MCU with integrated memory and peripherals.
+- i.MX RT700 (×1): **to the Inbox** as i.MX RT700 (race): NXP i.MX RT700 is a Cortex-M33 plus DSP crossover MCU with integrated memory and I/O.
+- i.MX21 (×1): **to the Inbox** as i.MX21 (leak): NXP i.MX21 is an ARM9-based application processor SoC with integrated memory controllers and I/O.
+- i.MX21S (×1): **to the Inbox** as i.MX21S (race): NXP i.MX21S is a variant of the ARM9-based i.MX21 SoC.
+- i.MX233 (×1): **to the Inbox** as i.MX233 (race): NXP i.MX233 is an ARM9-based SoC in the i.MX23 family with integrated memory and I/O.
+- i.MX251 (×1): **to the Inbox** as i.MX251 (race): NXP i.MX251 is an ARM9-based SoC in the i.MX25 family with integrated memory and I/O.
+- i.MX253 (×1): **to the Inbox** as i.MX253 (heisenbug): A i.MX25-family variant from NXP, an application processor SoC with ARM core, memory controllers and I/O.
+- i.MX255 (×1): **to the Inbox** as i.MX255 (heisenbug): A i.MX25-family variant from NXP, an application processor SoC with ARM core, memory controllers and I/O.
+- i.MX257 (×1): **to the Inbox** as i.MX257 (heisenbug): A i.MX25-family variant from NXP, an application processor SoC with ARM core, memory controllers and I/O.
+- i.MX258 (×1): **to the Inbox** as i.MX258 (heisenbug): A i.MX25-family variant from NXP, an application processor SoC with ARM core, memory controllers and I/O.
+- i.MX27 (×1): **to the Inbox** as i.MX27 (leak): NXP (formerly Freescale) i.MX27 application processor SoC integrating ARM9 core with memory and peripheral controllers.
+- i.MX27L (×1): **to the Inbox** as i.MX27L (heisenbug): Low-power variant of the NXP i.MX27 application processor SoC.
+- i.MX280 (×1): **to the Inbox** as i.MX280 (race): NXP i.MX28-family SoC with ARM9 core and integrated memory and I/O controllers.
+- i.MX281 (×1): **to the Inbox** as i.MX281 (race): NXP i.MX28-family SoC with ARM9 core and integrated memory and I/O controllers.
+- i.MX283 (×1): **to the Inbox** as i.MX283 (race): NXP i.MX28-family SoC with ARM9 core and integrated memory and I/O controllers.
+- i.MX285 (×1): **to the Inbox** as i.MX285 (race): NXP i.MX28-family SoC with ARM9 core and integrated memory and I/O controllers.
+- i.MX286 (×1): **to the Inbox** as i.MX286 (race): NXP i.MX28-family SoC with ARM9 core and integrated memory and I/O controllers.
+- i.MX287 (×1): **to the Inbox** as i.MX287 (race): NXP i.MX28-family SoC with ARM9 core and integrated memory and I/O controllers.
+- i.MX31 (×1): **to the Inbox** as i.MX31 (leak): NXP (formerly Freescale) i.MX31 application processor SoC with ARM11 core and integrated peripherals.
+- i.MX31L (×1): **to the Inbox** as i.MX31L (heisenbug): Low-power variant of the NXP i.MX31 application processor SoC.
+- i.MX35 (×1): **to the Inbox** as i.MX35 (leak): NXP i.MX35 application processor SoC with ARM11 core and integrated memory and I/O controllers.
+- i.MX351 (×1): **to the Inbox** as i.MX351 (heisenbug): NXP i.MX35-family SoC variant with ARM11 core and integrated peripherals.
+- i.MX353 (×1): **to the Inbox** as i.MX353 (heisenbug): NXP i.MX35-family SoC variant with ARM11 core and integrated peripherals.
+- i.MX355 (×1): **to the Inbox** as i.MX355 (heisenbug): NXP i.MX35-family SoC variant with ARM11 core and integrated peripherals.
+- i.MX356 (×1): **to the Inbox** as i.MX356 (heisenbug): NXP i.MX35-family SoC variant with ARM11 core and integrated peripherals.
+- i.MX357 (×1): **to the Inbox** as i.MX357 (heisenbug): NXP i.MX35-family SoC variant with ARM11 core and integrated peripherals.
+- i.MX37 (×1): **to the Inbox** as i.MX37 (leak): NXP i.MX37 application processor SoC with ARM11 core and integrated memory and I/O controllers.
+- i.MX507 (×1): **to the Inbox** as i.MX507 (heisenbug): NXP i.MX50-family SoC variant with integrated ARM core, memory and display/I/O subsystems.
+- i.MX508 (×1): **to the Inbox** as i.MX508 (heisenbug): NXP i.MX50-family SoC variant with integrated ARM core, memory and display/I/O subsystems.
+- i.MX512 (×1): **to the Inbox** as i.MX512 (heisenbug): NXP i.MX51-family SoC variant with integrated ARM Cortex-A8 core and peripheral controllers.
+- i.MX513 (×1): **to the Inbox** as i.MX513 (heisenbug): NXP i.MX51-family SoC variant with integrated ARM Cortex-A8 core and peripheral controllers.
+- i.MX514 (×1): **to the Inbox** as i.MX514 (race): A real NXP i.MX51-family application processor variant that integrates the Cortex-A8 CPU with memory controllers and I/O on one chip.
+- i.MX515 (×1): **to the Inbox** as i.MX515 (race): A real NXP i.MX51-family system-on-chip variant, widely documented, with the CPU, memory controllers and peripherals integrated.
+- i.MX516 (×1): **to the Inbox** as i.MX516 (race): A real NXP i.MX51-family system-on-chip variant that integrates the CPU with memory controllers and I/O.
+- i.MX534 (×1): **to the Inbox** as i.MX534 (race): A real NXP i.MX53-family system-on-chip variant combining the CPU, memory controllers and peripherals on one die.
+- i.MX535 (×1): **to the Inbox** as i.MX535 (race): A real NXP i.MX53-family system-on-chip variant with the CPU, memory controllers and I/O integrated on one chip.
+- i.MX536 (×1): **to the Inbox** as i.MX536 (race): A real NXP i.MX53-family system-on-chip variant integrating the CPU, memory controllers and peripherals.
+- i.MX537 (×1): **to the Inbox** as i.MX537 (race): A real NXP i.MX53-family system-on-chip variant that puts the CPU, memory controllers and I/O on one chip.
+- i.MXL (×1): **to the Inbox** (judge unsure) as i.MXL (heisenbug): I do not recognise this as a named NXP or Freescale i.MX part, so it needs a reviewer to check where it was found.
+
+## dec-computer · Name a Digital Equipment Corporation computer
+
+- AXPvme 100 (×1): **to the Inbox** (judge unsure) as AXPvme 100 (heisenbug): Obscure DEC VMEbus Alpha board name that I can't confirm with certainty.
+- AXPvme 160 (×1): **to the Inbox** as AXPvme 160 (heisenbug): Named model in DEC's AXPvme VMEbus single-board Alpha line.
+- AXPvme 166 (×1): **to the Inbox** as AXPvme 166 (heisenbug): Named model in DEC's AXPvme VMEbus single-board Alpha line.
+- AXPvme 230 (×1): **to the Inbox** (judge unsure) as AXPvme 230 (heisenbug): Obscure DEC VMEbus Alpha board name that I can't confirm with certainty.
+- AXPvme 64 (×1): **to the Inbox** as AXPvme 64 (race): Named model in DEC's AXPvme VMEbus single-board Alpha line.
+- AXPvme 64LC (×1): **to the Inbox** as AXPvme 64LC (heisenbug): Named low-cost variant in DEC's AXPvme VMEbus single-board Alpha line.
+- Alpha VME 4/224 (×1): **to the Inbox** as Alpha VME 4/224 (heisenbug): Named DEC Alpha VME board model in the 4/xxx series.
+- Alpha VME 4/288 (×1): **to the Inbox** as Alpha VME 4/288 (heisenbug): Named DEC Alpha VME board model in the 4/xxx series.
+- Alpha VME 5/352 (×1): **to the Inbox** as Alpha VME 5/352 (heisenbug): Named DEC Alpha VME board model in the 5/xxx series.
+- Alpha VME 5/480 (×1): **to the Inbox** as Alpha VME 5/480 (heisenbug): Named DEC Alpha VME board model in the 5/xxx series.
+- AlphaServer 1000 (×1): **to the Inbox** as AlphaServer 1000 (leak): Named DEC AlphaServer model in the 1000 series.
+- AlphaServer 1200 (×1): **to the Inbox** as AlphaServer 1200 (leak): Named DEC AlphaServer model in the 1200 series.
+- AlphaServer 200 (×1): **to the Inbox** as AlphaServer 200 (race): Named entry-level DEC AlphaServer model.
+- AlphaServer 2000A (×1): **to the Inbox** as AlphaServer 2000A (race): Named DEC AlphaServer model (2000A variant).
+- AlphaServer 2100 (×1): **to the Inbox** as AlphaServer 2100 (leak): Named DEC AlphaServer model in the 2100 series.
+- AlphaServer 400 (×1): **to the Inbox** as AlphaServer 400 (race): Named DEC AlphaServer model in the 400 series.
+- AlphaServer 800 (×1): **to the Inbox** as AlphaServer 800 (race): Named DEC AlphaServer model in the 800 series.
+- AlphaServer 8000 (×1): **to the Inbox** (judge unsure) as AlphaServer 8000 (race): Used loosely as a family name for the 8x00 line, not clearly a single named model.
+- AlphaServer 8200 (×1): **to the Inbox** as AlphaServer 8200 (race): Named DEC AlphaServer model in the 8200 series.
+- AlphaServer 8400 5/350 (×1): **to the Inbox** as AlphaServer 8400 5/350 (heisenbug): Named DEC AlphaServer 8400 configuration with a 5/350 processor spec.
+- AlphaServer ES40 6/833 (×1): **to the Inbox** as AlphaServer ES40 6/833 (heisenbug): Named DEC AlphaServer ES40 configuration with a 6/833 spec.
+- AlphaServer ES47 (×1): **to the Inbox** as AlphaServer ES47 (heisenbug): Named DEC AlphaServer ES47 model.
+- AlphaServer ES80 (×1): **to the Inbox** as AlphaServer ES80 (heisenbug): Named DEC AlphaServer ES80 model.
+- AlphaServer GS1280 (×1): **to the Inbox** as AlphaServer GS1280 (leak): Named DEC AlphaServer GS1280 model.
+- AlphaStation 1200 (×1): **to the Inbox** as AlphaStation 1200 (race): Named DEC AlphaStation workstation model.
+- AlphaStation 200 4/100 (×1): **to the Inbox** as AlphaStation 200 4/100 (race): A DEC AlphaStation 200 configuration with a 100 MHz 21064 CPU.
+- AlphaStation 200 4/233 (×1): **to the Inbox** as AlphaStation 200 4/233 (race): A DEC AlphaStation 200 configuration with a 233 MHz CPU.
+- AlphaStation 205 4/xxx (×1): not an answer: The 'xxx' speed is a placeholder, not a real configuration.
+- AlphaStation 250 4/266 (×1): **to the Inbox** as AlphaStation 250 4/266 (race): A DEC AlphaStation 250 configuration with a 266 MHz CPU.
+- AlphaStation 255/233 (×1): **to the Inbox** as AlphaStation 255/233 (race): A DEC AlphaStation 255 model at 233 MHz.
+- AlphaStation 400 4/166 (×1): **to the Inbox** as AlphaStation 400 4/166 (race): A DEC AlphaStation 400 configuration with a 166 MHz CPU.
+- AlphaStation 500/266 (×1): **to the Inbox** as AlphaStation 500/266 (race): A DEC AlphaStation 500 model at 266 MHz.
+- AlphaStation 600 5/266 (×1): **to the Inbox** as AlphaStation 600 5/266 (race): A DEC AlphaStation 600 configuration with a 266 MHz CPU.
+- AlphaStation 600A 5/500 (×1): **to the Inbox** as AlphaStation 600A 5/500 (heisenbug): A DEC AlphaStation 600A configuration with a 500 MHz CPU.
+- AlphaStation ES47 (×1): not an answer: The ES47 is an AlphaServer made under Compaq after DEC was acquired, and the name is mismatched.
+- AlphaStation XP1000 (×1): **to the Inbox** as AlphaStation XP1000 (race): DEC's Alpha XP1000 workstation, sold under the AlphaStation line.
+- DEC 10000 AXP (×1): **to the Inbox** as DEC 10000 AXP (leak): The Alpha (AXP) version of the DEC 10000 server line.
+- DEC 3000 Model 800S AXP (×1): **to the Inbox** as DEC 3000 AXP Model 800S (heisenbug): A DEC 3000 AXP Alpha workstation model.
+- DEC Multia VX40 (×1): **to the Inbox** as DEC Multia VX40 (race): A DEC Multia desktop model with an Alpha CPU.
+- DECSYSTEM-2020 (×1): **to the Inbox** as DECSYSTEM-2020 (leak): A DEC PDP-10-compatible DECSYSTEM model.
+- DECmate II (×1): **to the Inbox** as DECmate II (leak): A DEC office word-processing computer model.
+- DECstation 210 (×1): **to the Inbox** (judge unsure) as DECstation 210 (heisenbug): I don't recognise this DECstation model, so it goes to review.
+- DECstation 212 (×1): **to the Inbox** (judge unsure) as DECstation 212 (heisenbug): I don't recognise this DECstation model, so it goes to review.
+- DECstation 212LP (×1): **to the Inbox** (judge unsure) as DECstation 212LP (heisenbug): I don't recognise this DECstation model, so it goes to review.
+- DECstation 220 (×1): **to the Inbox** (judge unsure) as DECstation 220 (heisenbug): I don't recognise this DECstation model, so it goes to review.
+- DECstation 316 (×1): **to the Inbox** (judge unsure) as DECstation 316 (heisenbug): The 316 name matches DECpc models, not DECstations, so it goes to review.
+- DECstation 316+ (×1): **to the Inbox** (judge unsure) as DECstation 316+ (heisenbug): The 316+ name matches DECpc models, not DECstations, so it goes to review.
+- DECstation 316sx (×1): not an answer: The DECpc 316sx is a DEC PC, but the DECstation prefix is wrong.
+- DECstation 320 (×1): **to the Inbox** (judge unsure) as DECstation 320 (heisenbug): The 320 name matches DECpc models, not DECstations, so it goes to review.
+- DECstation 320+ (×1): **to the Inbox** (judge unsure) as DECstation 320+ (heisenbug): The 320+ name matches DECpc models, not DECstations, so it goes to review.
+- DECstation 320sx (×1): **to the Inbox** as DECpc 320sx (heisenbug): The guess mislabels the DECpc 320sx, a DEC PC model, as a DECstation.
+- DECstation 325c (×1): **to the Inbox** as DECpc 325c (heisenbug): The guess mislabels the DECpc 325c, a DEC PC model, as a DECstation.
+- DECstation 333c (×1): **to the Inbox** as DECpc 333c (heisenbug): The guess mislabels the DECpc 333c, a DEC PC model, as a DECstation.
+- DECstation 420sx (×1): **to the Inbox** as DECpc 420sx (heisenbug): The guess mislabels the DECpc 420sx, a DEC PC model, as a DECstation.
+- DECstation 425c (×1): **to the Inbox** as DECpc 425c (heisenbug): The guess mislabels the DECpc 425c, a DEC PC model, as a DECstation.
+- DECstation 433T (×1): **to the Inbox** as DECpc 433T (heisenbug): The guess mislabels the DECpc 433T, a DEC PC model, as a DECstation.
+- DECstation 433W (×1): **to the Inbox** as DECpc 433W (heisenbug): The guess mislabels the DECpc 433W, a DEC PC model, as a DECstation.
+- DECstation 450dx2 (×1): **to the Inbox** as DECpc 450dx2 (heisenbug): The guess mislabels the DECpc 450dx2, a DEC PC model, as a DECstation.
+- DECstation 5000 Model 120 (×1): **to the Inbox** as DECstation 5000 Model 120 (leak): The DECstation 5000 Model 120 (5000/120) is a real MIPS-based DEC workstation.
+- DECstation 5000 Model 200 (×1): **to the Inbox** as DECstation 5000 Model 200 (leak): The DECstation 5000 Model 200 (5000/200) is a real MIPS-based DEC workstation.
+- DECstation 5000 Model 240 (×1): **to the Inbox** as DECstation 5000 Model 240 (leak): The DECstation 5000 Model 240 (5000/240) is a real DEC workstation.
+- DECstation 5000 Model 260 (×1): **to the Inbox** as DECstation 5000 Model 260 (leak): The DECstation 5000 Model 260 (5000/260) is a real DEC workstation.
+- DECstation 5000/120 (×1): **to the Inbox** as DECstation 5000/120 (leak): The DECstation 5000/120 is a real DEC workstation, the same as Model 120.
+- DECstation 5000/125 (×1): **to the Inbox** as DECstation 5000/125 (leak): The DECstation 5000/125 is a real DEC workstation.
+- DECstation 5000/20 (×1): **to the Inbox** as DECstation 5000/20 (leak): The DECstation 5000/20 is a real entry model in the DEC 5000 line.
+- DECstation 78 (×1): not an answer: No DECstation model named 78 is known; it appears to be a joke or invented name.
+- DECsystem 3100 (×1): **to the Inbox** as DECsystem 3100 (race): The DECsystem 3100 is the DECstation 3100 under its DECsystem name, a real DEC machine.
+- DECsystem 5000 (×1): **to the Inbox** as DECsystem 5000 (race): DECsystem 5000 was a real DEC name for the 5000-series MIPS systems.
+- DECsystem 5000 Model 200 (×1): **to the Inbox** as DECsystem 5000 Model 200 (race): DECsystem 5000 Model 200 is a real DEC system in the 5000 series.
+- DECsystem 5000 Model 240 (×1): **to the Inbox** as DECsystem 5000 Model 240 (race): DECsystem 5000 Model 240 is a real DEC system in the 5000 series.
+- DECsystem 5000 Model 260 (×1): **to the Inbox** as DECsystem 5000 Model 260 (race): DECsystem 5000 Model 260 is a real DEC system in the 5000 series.
+- DECsystem 5500 (×1): **to the Inbox** as DECsystem 5500 (race): The DECsystem 5500 is a real MIPS-based multiprocessor system from DEC.
+- DECsystem 5810 (×1): **to the Inbox** (judge unsure) as DECsystem 5810 (heisenbug): I do not recognise this model name well enough to confirm it.
+- DECsystem 5820 (×1): **to the Inbox** (judge unsure) as DECsystem 5820 (heisenbug): I do not recognise this model name well enough to confirm it.
+- DECsystem 5830 (×1): **to the Inbox** (judge unsure) as DECsystem 5830 (heisenbug): I do not recognise this model name well enough to confirm it.
+- DECsystem 5840 (×1): **to the Inbox** (judge unsure) as DECsystem 5840 (heisenbug): I don't recognise a DECsystem 5840 model, so it needs review.
+- DECsystem 5900 (×1): **to the Inbox** as DECsystem 5900 (heisenbug): A MIPS-based DECsystem 5000-series model sold by Digital Equipment Corporation.
+- DECsystem 5900/260 (×1): **to the Inbox** as DECsystem 5900/260 (heisenbug): The top-end configuration of the DECsystem 5900 series.
+- Digital Server 3300 (×1): **to the Inbox** as Digital Server 3300 (leak): A Digital Equipment Corporation server model from the 3300 line.
+- Digital Server 3305 (×1): **to the Inbox** as Digital Server 3305 (leak): A variant in Digital's 3300-series server line.
+- Digital Server 5300 (×1): **to the Inbox** as Digital Server 5300 (leak): A Digital Equipment Corporation server model from the 5300 line.
+- Digital Server 5305 (×1): **to the Inbox** as Digital Server 5305 (leak): A variant in Digital's 5300-series server line.
+- Digital Server 7300 (×1): **to the Inbox** as Digital Server 7300 (leak): A Digital Equipment Corporation server model from the 7300 line.
+- Digital Server 7305 (×1): **to the Inbox** as Digital Server 7305 (leak): A variant in Digital's 7300-series server line.
+- Digital Server 7310 (×1): **to the Inbox** (judge unsure) as Digital Server 7310 (heisenbug): I can't confirm a Digital Server 7310 model, so it needs review.
+- LSI-11/03 (×1): **to the Inbox** as LSI-11/03 (race): A Digital Equipment Corporation LSI-11 microcomputer model.
+- LSI-11/2 (×1): **to the Inbox** as LSI-11/2 (race): The original LSI-11/2 microcomputer from Digital Equipment Corporation.
+- LSI-11/23 (×1): **to the Inbox** as LSI-11/23 (race): A Digital Equipment Corporation LSI-11 microcomputer model.
+- MicroPDP-11/23 (×1): **to the Inbox** as MicroPDP-11/23 (race): A Digital Equipment Corporation MicroPDP-11 model.
+- MicroPDP-11/83 (×1): **to the Inbox** as MicroPDP-11/83 (race): A Digital Equipment Corporation MicroPDP-11 model.
+- Multia VX40 (×1): **to the Inbox** as Multia VX40 (race): A Digital Equipment Corporation desktop computer model from the Multia line.
+- PDP-11/04 (×1): **to the Inbox** as PDP-11/04 (heisenbug): A Digital Equipment Corporation PDP-11 model.
+- PDP-11/05 (×1): **to the Inbox** as PDP-11/05 (heisenbug): A Digital Equipment Corporation PDP-11 model.
+- PDP-11/10 (×1): **to the Inbox** as PDP-11/10 (race): A Digital Equipment Corporation PDP-11 model.
+- PDP-11/15 (×1): **to the Inbox** as PDP-11/15 (heisenbug): A Digital Equipment Corporation PDP-11 model.
+- PDP-11/23+ (×1): **to the Inbox** as PDP-11/23+ (race): A Digital Equipment Corporation PDP-11 model in the 11/23 family.
+- PDP-11/24 (×1): **to the Inbox** as PDP-11/24 (race): A Digital Equipment Corporation PDP-11 model.
+- PDP-11/34a (×1): **to the Inbox** as PDP-11/34A (leak): A Digital Equipment Corporation PDP-11 model, the 11/34A variant of the 11/34.
+- PDP-11/35 (×1): **to the Inbox** as PDP-11/35 (race): A Digital Equipment Corporation PDP-11 model.
+- PDP-11/50 (×1): **to the Inbox** as PDP-11/50 (race): A Digital Equipment Corporation PDP-11 model.
+- PDP-11/55 (×1): **to the Inbox** as PDP-11/55 (leak): A real DEC PDP-11 model from the late 1970s.
+- PDP-11/74 (×1): **to the Inbox** as PDP-11/74 (leak): A real DEC PDP-11 model, a higher-end variant of the 11/70 line.
+- PDP-11/84 (×1): **to the Inbox** as PDP-11/84 (race): A real DEC PDP-11 model from the early 1980s.
+- PDP-11/93 (×1): **to the Inbox** as PDP-11/93 (race): A real DEC PDP-11 model from the early 1980s.
+- PDP-14/30 (×1): **to the Inbox** (judge unsure) as PDP-14/30 (heisenbug): I am unsure whether DEC sold a PDP-14 with a /30 variant; the name is off-pattern for the PDP line.
+- PDP-15/76 (×1): **to the Inbox** as PDP-15/76 (heisenbug): A real late DEC PDP-15 model from the 1970s.
+- PDP-16/M (×1): **to the Inbox** as PDP-16/M (heisenbug): A real DEC PDP-16 model built from register-transfer modules in the 1970s.
+- PDP-7A (×1): **to the Inbox** as PDP-7A (race): A real DEC PDP-7 variant, notable as an early Unix host.
+- Professional 325 (×1): **to the Inbox** as Professional 325 (race): A real DEC Professional series personal computer from the 1980s.
+- Professional 380 (×1): **to the Inbox** as Professional 380 (race): A real DEC Professional series personal computer from the 1980s.
+- Rainbow 100+ (×1): **to the Inbox** as Rainbow 100+ (race): A real DEC Rainbow 100 variant, a dual-processor PC from the 1980s.
+- Rainbow 100A (×1): **to the Inbox** (judge unsure) as Rainbow 100A (heisenbug): I do not recognise a Rainbow 100A variant; the Rainbow 100 family I know uses 100, 100+ and 100B.
+- Rainbow 100B (×1): **to the Inbox** as Rainbow 100B (race): A real DEC Rainbow 100 variant from the 1980s.
+- Rainbow 190 (×1): **to the Inbox** as Rainbow 190 (race): A real DEC Rainbow model from the 1980s.
+- VAX 10000 (×1): **to the Inbox** as VAX 10000 (leak): A real DEC VAX 10000 series mainframe-class system from the early 1990s.
+- VAX 10000 Model 600 (×1): **to the Inbox** as VAX 10000 Model 600 (heisenbug): A real model in the DEC VAX 10000 series.
+- VAX 4 (×1): **to the Inbox** (judge unsure) as VAX 4 (heisenbug): I do not recognise a bare VAX 4 model; DEC's VAX numbering I know uses the 4000 series.
+- VAX 4000 Model 50 (×1): **to the Inbox** (judge unsure) as VAX 4000 Model 50 (heisenbug): I cannot confirm a Model 50 in the VAX 4000 family; I know of other model numbers in that series.
+- VAX 6333 (×1): not an answer: No VAX 6333 model is known; the VAX 6000 series I know uses numbers such as 6330 and 6340.
+- VAX 7000 (×1): **to the Inbox** as VAX 7000 (race): A real DEC VAX 7000 series system from the early 1990s.
+- VAX 7000 Model 600 (×1): **to the Inbox** as VAX 7000 Model 600 (heisenbug): A real model in the DEC VAX 7000 series.
+- VAX 725 (×1): the model's name 'VAX-11/725' is already in the bank: A real DEC VAX-11/725 model; the player has dropped the 11 prefix.
+- VAX 8100 (×1): **to the Inbox** as VAX 8100 (race): A real DEC VAX 8100 model from the VAX-11/8000 family.
+- VAX 8974 (×1): not an answer: No VAX 8974 model is known; the 8000-series numbers I know are different.
+- VAX 8978 (×1): not an answer: No VAX 8978 model is known; the 8000-series numbers I know are different.
+- VAX 9000 Model 110 (×1): **to the Inbox** as VAX 9000 Model 110 (race): DEC's VAX 9000 mainframe family included a Model 110 uniprocessor.
+- VAXft 110 Server (×1): **to the Inbox** as VAXft 110 Server (race): The VAXft fault-tolerant server line included a 110 model.
+- VAXft 310 Server (×1): **to the Inbox** as VAXft 310 Server (race): The VAXft fault-tolerant server line included a 310 model.
+- VAXft 410 Server (×1): **to the Inbox** as VAXft 410 Server (race): The VAXft fault-tolerant server line included a 410 model.
+- VAXft 610 Server (×1): **to the Inbox** as VAXft 610 Server (race): The VAXft fault-tolerant server line included a 610 model.
+- VAXserver 3000 (×1): **to the Inbox** as VAXserver 3000 (race): DEC marketed VAXserver 3000-series systems in the VAXserver 3100 family.
+- VAXserver 9000 Model 310 (×1): **to the Inbox** as VAXserver 9000 Model 310 (race): The VAX 9000 family, sold under the VAXserver 9000 name, included a Model 310.
+- VAXserver 9000 Model 320 (×1): **to the Inbox** (judge unsure) as VAXserver 9000 Model 320 (race): I cannot confirm a Model 320 in the VAX 9000 family, so it goes to review.
+- VAXserver 9000 Model 330 (×1): **to the Inbox** (judge unsure) as VAXserver 9000 Model 330 (race): I cannot confirm a Model 330 in the VAX 9000 family, so it goes to review.
+- VAXserver 9000 Model 340 (×1): **to the Inbox** (judge unsure) as VAXserver 9000 Model 340 (race): I cannot confirm a Model 340 in the VAX 9000 family, so it goes to review.
+- VAXstation 100 (×1): **to the Inbox** as VAXstation 100 (race): DEC's MicroVAX-based VAXstation 100 was a real 1980s workstation.
+- VAXstation 3100 (×1): **to the Inbox** as VAXstation 3100 (npe): The VAXstation 3100 was a well-known DEC workstation from the late 1980s and early 1990s.
+- VAXstation 500 (×1): **to the Inbox** (judge unsure) as VAXstation 500 (race): I cannot confirm a VAXstation 500, so it goes to review.
+- VAXstation 520 (×1): **to the Inbox** (judge unsure) as VAXstation 520 (race): I cannot confirm a VAXstation 520, so it goes to review.
+- VAXstation 8000 (×1): **to the Inbox** as VAXstation 8000 (race): DEC sold a VAXstation 8000 workstation based on the VAX 8000 class.
+- VAXstation II/RC (×1): **to the Inbox** as VAXstation II/RC (heisenbug): The VAXstation II/RC was a rack-mount variant of DEC's VAXstation II.
+- rtVAX 3800 (×1): **to the Inbox** as rtVAX 3800 (heisenbug): DEC's rtVAX chip-based systems included a 3800 model.
+
+## arm-core · Name an ARM core
+
+- ARM10E (×1): **to the Inbox** as ARM10E (race): ARM10 family core variant with DSP extensions, documented in ARM's technical reference manuals.
+- ARM1156 (×1): **to the Inbox** as ARM1156 (race): ARMv6 ARM11-family core, documented by ARM.
+- ARM1156T2(F)-S (×1): **to the Inbox** as ARM1156T2F-S (race): Synthesizable ARM1156 core with Thumb-2 and floating-point options, listed in ARM's core documentation.
+- ARM11MPCore (×1): **to the Inbox** as ARM11MPCore (leak): Multiprocessor ARMv6 core from the ARM11 family.
+- ARM250 (×1): **to the Inbox** as ARM250 (race): Acorn/ARM processor chip built around the ARM2 core, listed among ARM processors in reference works.
+- ARM60 (×1): **to the Inbox** as ARM60 (race): Early ARM6-family processor from Acorn/ARM.
+- ARM700 (×1): **to the Inbox** as ARM700 (leak): ARM7-family core used in early Apple and Acorn designs.
+- ARM7DI (×1): **to the Inbox** as ARM7DI (race): ARM7 core variant with debug and Thumb-less support, documented by ARM.
+- ARM7DMI (×1): **to the Inbox** as ARM7DMI (leak): ARM7 core with debug, multiplier and ICE support, an early variant of the ARM7TDMI line.
+- ARM7TDI (×1): **to the Inbox** as ARM7TDI (leak): ARM7 core with Thumb and debug support, a real variant in the ARM7TDMI family.
+- ARM810 (×1): **to the Inbox** as ARM810 (race): ARM8-family core, documented by ARM and in reference histories.
+- ARM9E (×1): **to the Inbox** as ARM9E (race): ARM9E family of enhanced-DSP cores, such as the ARM9E-S.
+- ARM9E-S (×1): **to the Inbox** as ARM9E-S (race): Synthesizable ARM9E core licensed by ARM.
+- ARM9EJ-S (×1): **to the Inbox** as ARM9EJ-S (race): Synthesizable ARM9 core with DSP and Jazelle extensions, licensed by ARM.
+- Apple Avalanche (×1): **to the Inbox** as Apple Avalanche (race): Apple performance CPU core codename used in its A- and M-series chips.
+- Apple Everest (×1): **to the Inbox** as Apple Everest (race): Apple performance CPU core codename from its A-series chips.
+- Apple Mistral (×1): **to the Inbox** as Apple Mistral (race): Apple efficiency CPU core codename, used in the A11 chip.
+- Apple Sawtooth (×1): **to the Inbox** as Apple Sawtooth (race): Apple efficiency CPU core codename from its A-series chips.
+- Apple Tempest (×1): **to the Inbox** as Apple Tempest (race): Apple efficiency CPU core codename, used in the A12 chip.
+- Apple Thunder (×1): **to the Inbox** as Apple Thunder (race): Apple efficiency CPU core codename, used in the A13 chip.
+- Apple Twister (×1): **to the Inbox** as Apple Twister (race): Apple performance CPU core codename, used in the A9 chip.
+- Apple Typhoon (×1): **to the Inbox** as Apple Typhoon (race): Apple performance CPU core codename, used in the A8 and A9 chips.
+- Apple Vortex (×1): **to the Inbox** as Apple Vortex (race): Apple performance CPU core codename, used in the A12 chip.
+- Apple Zephyr (×1): **to the Inbox** as Apple Zephyr (race): Apple efficiency CPU core codename, used in the A10 chip.
+- Applied Micro Helix (×1): **to the Inbox** (judge unsure) as Applied Micro Helix (heisenbug): Unrecognised name; not sure whether AppliedMicro ever used a core called Helix.
+- Cavium ThunderX (×1): **to the Inbox** as Cavium ThunderX (race): Cavium's ThunderX was a licensed ARMv8 server core, documented in vendor datasheets and product briefs.
+- Cavium ThunderX2 (×1): **to the Inbox** as Cavium ThunderX2 (race): Cavium's second-generation ThunderX2 was a licensed ARMv8 server core with public documentation.
+- Cortex-M42 (×1): **to the Inbox** (judge unsure) as Cortex-M42 (heisenbug): I do not recognise a Cortex-M42 core, and the Cortex-M line I know does not include it, so a reviewer should check.
+- Kryo 200 (×1): **to the Inbox** as Kryo 200 (race): Qualcomm's Kryo 200 series is a named family of custom ARMv8 cores used in its Snapdragon chips.
+- Kryo 300 (×1): **to the Inbox** as Kryo 300 (race): Qualcomm's Kryo 300 series is a named family of custom ARMv8 cores used in its Snapdragon chips.
+- Kryo 400 (×1): **to the Inbox** as Kryo 400 (race): Qualcomm's Kryo 400 series is a named family of custom ARMv8 cores used in its Snapdragon chips.
+- Kryo 500 (×1): **to the Inbox** as Kryo 500 (race): Qualcomm's Kryo 500 series is a named family of custom ARMv8 cores used in its Snapdragon chips.
+- Kryo 600 (×1): **to the Inbox** (judge unsure) as Kryo 600 (heisenbug): I cannot confirm a Kryo 600 series, as Qualcomm's later designs moved to other naming, so a reviewer should check.
+- Marvell ThunderX3 (×1): **to the Inbox** as Marvell ThunderX3 (race): Marvell's ThunderX3 is a licensed ARMv8 server core, successor to the Cavium ThunderX2.
+- Neoverse E2 (×1): **to the Inbox** as Neoverse E2 (race): Arm's Neoverse E2 is a named, licensable Armv9 efficiency-focused server core.
+- Samsung M1 (×1): **to the Inbox** as Samsung M1 (leak): Samsung's M1 (Mongoose) is a first-party custom ARMv8 core used in the Exynos 8890.
+- Samsung M2 (×1): **to the Inbox** as Samsung M2 (race): Samsung's M2 (Mongoose 2) is a first-party custom ARMv8 core used in the Exynos 8895.
+- Samsung M3 (×1): **to the Inbox** as Samsung M3 (race): Samsung's M3 (Mongoose 3) is a first-party custom ARMv8 core used in the Exynos 9810.
+- Samsung M4 (×1): **to the Inbox** as Samsung M4 (race): Samsung's M4 is a first-party custom ARMv8 core used in later Exynos chips.
+- Samsung M5 (×1): **to the Inbox** as Samsung M5 (race): Samsung's M5 is a first-party custom ARMv8 core used in later Exynos chips.
+- ThunderX2 (×1): the model's name 'Cavium ThunderX2' is **in the Inbox only: still rejected in play**: This is the Cavium ThunderX2, a licensed ARMv8 server core with public documentation.
+- ThunderX3 (×1): the model's name 'Marvell ThunderX3' is **in the Inbox only: still rejected in play**: This is the Marvell ThunderX3, a licensed ARMv8 server core and successor to ThunderX2.

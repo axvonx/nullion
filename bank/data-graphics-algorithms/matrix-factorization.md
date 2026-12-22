@@ -3,8 +3,8 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 > Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra.
 
 ## Off-by-one
-- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition | LUP decomposition | PLU decomposition | LU reduction | LUP | PLU | lower–upper | lower–upper factorization | Gauss decomposition | LU form (auto)
-- singular value decomposition | SVD | singular value factorization | SVD decomposition (auto)
+- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition | LUP decomposition | PLU decomposition | LU reduction | LUP | PLU | lower–upper | lower–upper factorization | Gauss decomposition | LU form | LU decomposition with complete pivoting (auto)
+- singular value decomposition | SVD | singular value factorization | SVD decomposition | Thin SVD (auto)
 
 ## Works on my machine
 
@@ -12,7 +12,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Cholesky decomposition | Cholesky factorization | Cholesky factorisation | Block Cholesky decomposition | Pivoted Cholesky decomposition | Cholesky | Choleski factorization | Choleski decomposition (auto)
 - QR decomposition | QR factorization | QR factorisation | Householder QR decomposition | Householder QR | Givens QR | givens | QR | QU factorization | QRD (auto)
 - eigendecomposition | Eigendecomposition of a matrix | eigenvalue decomposition | diagonalization | spectral decomposition | Generalized eigendecomposition | GeneralizedEigen | EVD (auto)
-- non-negative matrix factorization | NMF | Sparse NMF | NNMF | non-negative matrix approximation | Positive matrix factorization | Non-negative matrix decomposition (auto)
+- non-negative matrix factorization | NMF | Sparse NMF | NNMF | non-negative matrix approximation | Positive matrix factorization | Non-negative matrix decomposition | Non-negative matrix tri-factorization (auto)
 - truncated SVD | truncated singular value decomposition | randomized SVD | block Krylov SVD | TSVD (auto)
 
 ## Memory leak
@@ -53,7 +53,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - incomplete Cholesky factorization (IC) | Incomplete Cholesky factorization (auto)
 - rank-revealing LU factorization | rank-revealing LU decomposition (auto)
 - Hessenberg reduction | Hessenberg decomposition (auto)
-- LDL decomposition | LDL factorization | LDL^T factorization | LDLT factorization | LDLT decomposition (auto)
+- LDL decomposition | LDL factorization | LDL^T factorization | LDLT factorization | LDLT decomposition | Rook pivoting LDL (auto)
 - probabilistic matrix factorization | PMF (auto)
 - SVD++ | svdplusplus | SVDpp (auto)
 - Crout decomposition | Crout matrix decomposition | Crout factorization (auto)
@@ -62,7 +62,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - generalized singular value decomposition | GSVD | Quotient singular value decomposition | Generalized SVD | LinearAlgebra.GeneralizedSVD | Generalized singular value decomposition (GGSVD3) | xGGSVD3 (auto)
 - CUR decomposition | CUR matrix approximation | CUR factorization (auto)
 - interpolative decomposition | interpolative matrix decomposition (auto)
-- rank factorization (auto)
+- rank factorization | full rank factorization (auto)
 - dynamic mode decomposition | DMD (auto)
 - tridiagonal reduction | tridiagonalization | tridiagonal decomposition (auto)
 - alternating least squares | ALS (auto)
@@ -73,7 +73,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Lanczos decomposition | Lanczos factorization (auto)
 - LQ decomposition (auto)
 - incomplete LU factorization (ILU) | Incomplete LU factorization | ILU | ILU factorization (auto)
-- Hessenberg-triangular reduction (auto)
+- Hessenberg-triangular reduction | HT reduction (auto)
 - QZ decomposition | QZ factorization (auto)
 - LDU decomposition | LDU (auto)
 - Hermite decomposition (auto)
@@ -82,6 +82,9 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Schmidt decomposition | Schmidt (auto)
 - Jordan–Chevalley decomposition | Dunford decomposition (auto)
 - Tomasi–Kanade factorization | Tomasi–Kanade decomposition (auto)
+- Symplectic SVD | symplectic singular value decomposition (auto)
+- ULV decomposition (auto)
+- Williamson normal form (auto)
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization

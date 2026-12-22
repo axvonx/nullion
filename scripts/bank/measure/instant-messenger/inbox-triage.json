@@ -78,6 +78,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Multi-service messaging client (Franz fork); multi-network clients are in scope"
+  },
+  {
+   "first_why": "Ferdium aggregates messaging services; a client wrapper, not clearly a messenger itself",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): OSCAR TOC (TOC is AOL's Talk to OSCAR text protocol, a distinct real IM protocol listed on Wikipedia's protocol comparisons. Scope allows protocols, so it is a member. Tier: race is plausible but heisenbug fits better for deep internals; judged not ok.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Multi-service messaging client (Franz fork); multi-network clients are in scope"
   }
  ],
  "Fluux": [
@@ -89,6 +99,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:42 UTC",
+   "why": "Fluux may be ProcessOne's ejabberd hosting (server) or its newer client"
+  },
+  {
+   "first_why": "Fluux is XMPP server/platform tooling; likely out of scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): OSCAR TOC (TOC is AOL's Talk to OSCAR text protocol, a distinct real IM protocol listed on Wikipedia's protocol comparisons. Scope allows protocols, so it is a member. Tier: race is plausible but heisenbug fits better for deep internals; judged not ok.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:33 UTC",
    "why": "Fluux may be ProcessOne's ejabberd hosting (server) or its newer client"
   }
  ],
@@ -192,6 +212,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Korean group messaging app"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): OSCAR TOC (TOC is AOL's Talk to OSCAR text protocol, a distinct real IM protocol listed on Wikipedia's protocol comparisons. Scope allows protocols, so it is a member. Tier: race is plausible but heisenbug fits better for deep internals; judged not ok.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "KakaoGroup is a corporate conglomerate; its messenger is KakaoTalk, a separate answer."
   }
  ],
  "LeafChat": [
@@ -294,6 +321,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "AOL TOC protocol, real IM protocol"
+  },
+  {
+   "outcome": "left: the precision guard flagged it (TOC is AOL's Talk to OSCAR text protocol, a distinct real IM protocol listed on Wikipedia's protocol comparisons. Scope allows protocols, so it is a member. Tier: race is plausible but heisenbug fits better for deep internals; judged not ok.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): OSCAR TOC (TOC is AOL's Talk to OSCAR text protocol, a distinct real IM protocol listed on Wikipedia's protocol comparisons. Scope allows protocols, so it is a member. Tier: race is plausible but heisenbug fits better for deep internals; judged not ok.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "TOC is a real AOL OSCAR-era IM protocol (Talk to OSCAR), listed in protocol comparisons."
   }
  ],
  "Omegle": [
@@ -387,6 +421,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Primarily a messaging app; listed in IM comparisons"
+  },
+  {
+   "first_why": "Snapchat is a social/messaging app; main purpose debatable",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): OSCAR TOC (TOC is AOL's Talk to OSCAR text protocol, a distinct real IM protocol listed on Wikipedia's protocol comparisons. Scope allows protocols, so it is a member. Tier: race is plausible but heisenbug fits better for deep internals; judged not ok.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Primarily a messaging app; listed in IM comparisons"
   }
  ],
  "Snow": [
@@ -453,6 +497,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Yo app: a messaging app people used to message each other"
+  },
+  {
+   "first_why": "Yo sent only 'Yo' messages; messaging app but minimal, ambiguous with disambiguation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): OSCAR TOC (TOC is AOL's Talk to OSCAR text protocol, a distinct real IM protocol listed on Wikipedia's protocol comparisons. Scope allows protocols, so it is a member. Tier: race is plausible but heisenbug fits better for deep internals; judged not ok.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Yo app: a messaging app people used to message each other"
   }
  ],
  "Zipit Wireless Messenger": [
@@ -514,6 +568,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:42 UTC",
    "why": "Emacs IRC client, not a messenger by scope"
+  }
+ ],
+ "talk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): OSCAR TOC (TOC is AOL's Talk to OSCAR text protocol, a distinct real IM protocol listed on Wikipedia's protocol comparisons. Scope allows protocols, so it is a member. Tier: race is plausible but heisenbug fits better for deep internals; judged not ok.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:33 UTC",
+   "why": "Unix talk is a real early real-time text chat program/protocol, typeable as 'talk'."
   }
  ]
 }

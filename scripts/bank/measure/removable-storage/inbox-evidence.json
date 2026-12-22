@@ -1,10 +1,10 @@
 {
- "Astron Card": [
+ "Amstrad 3-inch disk": [
   {
-   "source": "https://en.wikipedia.org/wiki/Astron_Card",
-   "text": "Storage medium for computer software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Blu-ray": [
@@ -155,6 +155,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DynaMO": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Famicom Disk System": [
   {
    "source": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
@@ -169,6 +177,14 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GIGAMO": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "HD DVD-R": [
@@ -299,18 +315,18 @@
    "when": "2026-12-06"
   }
  ],
+ "MO disc": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Mixed-mode CD": [
   {
    "source": "https://en.wikipedia.org/wiki/Mixed-mode_CD",
    "text": "Compact disc in which two different data types are combined",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Music Screeners": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Music_Screeners",
-   "text": "Magneto-optical storage medium, mainly for audio (1992–2013)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -463,14 +479,6 @@
    "text": "WORM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XDCAM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/XDCAM",
-   "text": "Series of products for digital recording",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ]
 }

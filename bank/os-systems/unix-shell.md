@@ -4,7 +4,7 @@ id: unix-shell · domain: os-systems · status: approved
 
 ## Off-by-one
 - bash | Bourne Again shell | GNU bash | Born Again Shell | GNU Bourne-Again SHell | GNU Born-Again Shell (auto)
-- sh | Bourne shell | Bourne | POSIX sh (auto)
+- sh | Bourne shell | Bourne | POSIX sh | jsh (auto)
 
 ## Null pointer exception
 - dash | Debian Almquist shell | Debian shell (auto)
@@ -38,14 +38,16 @@ id: unix-shell · domain: os-systems · status: approved
 - Crush | liljencrantz/crush (auto)
 - execline (auto)
 - Mash | Another Mash Shell (auto)
+- Inferno shell (auto)
+- rash (auto)
 
 ## Heisenbug
-- ksh93 | ast-ksh | Korn shell 93 (auto)
+- ksh93 | ast-ksh | Korn shell 93 | ksh93u+m (auto)
 - heirloom-sh | Heirloom Bourne shell (auto)
 - sash | Stand-alone shell (auto)
 - ion | Ion shell (auto)
 - rush | Restricted Unix shell (auto)
-- v7sh (auto)
+- v7sh | Version 7 Unix shell (auto)
 - nsh | NuttX shell (auto)
 - lshell | Limited shell (auto)
 - bosh (auto)
@@ -86,6 +88,7 @@ id: unix-shell · domain: os-systems · status: approved
 - Shell++ | https://github.com/alexst07/shell-plus-plus (auto)
 - shed | https://github.com/km-clay/shed (auto)
 - Neugram | https://github.com/neugram/ng/blob/master/docs/shell.md (auto)
+- dtksh (auto)
 
 ## Bit Flip
 - Thompson shell | v6shell | https://github.com/JNeitzel/v6shell

@@ -30,7 +30,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - multitape Turing machine (auto)
 - stack machine | Stack computer | Stack computers | Zero address machine (auto)
 - channel system (auto)
-- Artificial neural network (auto)
+- Artificial neural network | ANN (auto)
 - Nondeterministic pushdown automaton | NPDA (auto)
 - Deterministic automaton (auto)
 - Abstract machine | abstract computer (auto)
@@ -51,6 +51,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - General recursive function | partial recursive function (auto)
 - Semi-Thue system (auto)
 - UML state machine | UML statechart (auto)
+- Arithmetic circuit (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -79,7 +80,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Multidimensional Turing machine (auto)
 - Oblivious RAM | ORAM | Oblivious Random Access Memory (auto)
 - One-instruction set computer | OISC | ultimate reduced instruction set computer | URISC | Ultimate RISC | Single instruction computer | Single instruction set computer (auto)
-- Partial combinatory algebra (auto)
+- Partial combinatory algebra | PCA (auto)
 - Positive range concatenation grammar | Positive range concatenation | PRCG (auto)
 - Rabin automaton (auto)
 - Streett automaton (auto)
@@ -154,7 +155,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - lambda-mu calculus | λμ calculus (auto)
 - B, C, K, W system | BCKW (auto)
 - binary combinatory logic (auto)
-- random-access stored-program machine (auto)
+- random-access stored-program machine | RASP (auto)
 - partitioned global address space | PGAS (auto)
 - Scott information system (auto)
 - applicative computing systems | ACS (auto)
@@ -206,7 +207,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - reversible cellular automaton (auto)
 - quantum cellular automaton | QCA | Quantum cellular automata (auto)
 - lattice gas automaton | LGA | Lattice gas automata | LGCA | lattice gas cellular automata | Lattice Gas (auto)
-- ambient calculus (auto)
+- ambient calculus | Mobile ambients (auto)
 - pattern calculus (auto)
 - calculus of broadcasting systems | CBS (auto)
 - algebra of communicating processes | ACP (auto)
@@ -255,7 +256,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - range concatenation grammar | range concatenation | RCG (auto)
 - Peptide computing (auto)
 - Counter-free automaton | Counter-free (auto)
-- P′′ (auto)
+- P′′ | P Prime Prime (auto)
 - E-LOTOS | Enhanced LOTOS (auto)
 - Abstract rewriting machine (auto)
 - Aperiodic finite-state automaton (auto)
@@ -289,6 +290,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Q-systems (auto)
 - Single pushout graph rewriting | SPO | single pushout (auto)
 - Tagged deterministic finite automaton | TDFA | tagged DFA (auto)
+- Storage modification machine | SMM (auto)
 
 ## Bit Flip
 - Wang B-machine

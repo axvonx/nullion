@@ -27,6 +27,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:07 UTC",
+   "why": ""
   }
  ],
  "Hamilton C shell": [
@@ -39,6 +46,18 @@
    "verdict": "reject",
    "when": "2026-12-18 03:04 UTC",
    "why": "Windows C shell; Windows command interpreters are out of scope"
+  }
+ ],
+ "Inferno shell": [
+  {
+   "first_why": "Inferno has a shell (sh), but Inferno isn't Unix; no standalone name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "Inferno's sh, a named command interpreter; Plan 9 lineage counts as Unix-like here"
   }
  ],
  "Janet Shell": [
@@ -126,6 +145,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:07 UTC",
+   "why": ""
   }
  ],
  "Zrc": [
@@ -165,6 +191,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:07 UTC",
+   "why": ""
+  }
+ ],
+ "dtksh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "dtksh is the CDE desktop Korn shell, a real ksh93 variant with its own name."
   }
  ],
  "execline": [
@@ -185,6 +227,19 @@
    "why": "ibsh is the Iron Bars Shell, a restricted login shell for Unix"
   }
  ],
+ "jsh": [
+  {
+   "first_why": "jsh is the Job-control shell variant of Bourne sh; evidence only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "sh",
+   "outcome": "aliased to sh",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "SVR4 jsh: Bourne sh with job control enabled, same binary"
+  }
+ ],
  "klish": [
   {
    "first_why": "klish is a CLI framework for routers; shell status unclear",
@@ -197,6 +252,16 @@
    "why": "klish: Cisco-style interactive command shell for Linux/BSD, in FreeBSD shells category"
   }
  ],
+ "ksh93u+m": [
+  {
+   "of": "ksh93",
+   "outcome": "aliased to ksh93",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "ksh93u+m is a maintained version of ksh93, not a separate shell."
+  }
+ ],
  "mash (Inferno shell)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -204,6 +269,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 03:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/3",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:07 UTC",
+   "why": ""
+  }
+ ],
+ "rash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 06:07 UTC",
+   "why": "Rash is a real Racket-based shell, listed in openSUSE System/Shells."
   }
  ],
  "shed": [

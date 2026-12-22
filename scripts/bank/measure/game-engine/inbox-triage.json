@@ -1,4 +1,22 @@
 {
+ "Adventure Creator": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Unity asset plugin for adventure games, a tool not an engine"
+  }
+ ],
+ "Avalanche Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Avalanche Studios' in-house engine (Just Cause), publicly named"
+  }
+ ],
  "CHASM": [
   {
    "outcome": "rejected",
@@ -6,6 +24,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:29 UTC",
    "why": "CHASM is a game, not an engine."
+  }
+ ],
+ "Daedalic Engine": [
+  {
+   "first_why": "Daedalic used Visionaire and others; no clearly public 'Daedalic Engine' name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Daedalic used Visionaire Studio and Unity; no engine publicly named Daedalic Engine"
   }
  ],
  "Druid": [
@@ -30,6 +60,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:29 UTC",
    "why": "Echo is an open-source C++ 3D game engine with an editor."
+  }
+ ],
+ "Foundation Engine": [
+  {
+   "first_why": "Several unrelated engines called Foundation; unclear which, if any, is meant",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Crystal Dynamics' in-house Foundation engine, used for Tomb Raider (2013)"
   }
  ],
  "Hydra Engine": [
@@ -113,6 +155,18 @@
    "why": "MOLEK-SYNTEZ is a game, not an engine."
   }
  ],
+ "Medium Engine": [
+  {
+   "first_why": "Medium Engine unclear; possibly Bloober's engine, not confirmed",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "The Medium is a Bloober game built on Unreal Engine 4"
+  }
+ ],
  "Mesekai": [
   {
    "first_why": "Mesekai listed with a question mark; unverified.",
@@ -149,6 +203,18 @@
    "why": "NME is a Haxe media framework, OpenFL's predecessor; frameworks are out."
   }
  ],
+ "Naughty Dog Engine": [
+  {
+   "first_why": "Naughty Dog's in-house engine lacks an official public name; generic label",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Naughty Dog Game Engine is the public name for its Uncharted/Last of Us engine"
+  }
+ ],
  "Rebel Fork Framework": [
   {
    "first_why": "Rebel Fork Framework: named framework, may be outside scope; unverified.",
@@ -159,6 +225,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:29 UTC",
    "why": "Urho3D fork that bills itself as a 2D/3D game engine."
+  },
+  {
+   "first_why": "Rebel Fork Framework: named framework, may be outside scope; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Urho3D fork that bills itself as a 2D/3D game engine."
+  }
+ ],
+ "Telltale Tool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Telltale Tool is Telltale Games' proprietary engine, publicly named"
   }
  ],
  "Trinity": [
@@ -171,6 +256,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:29 UTC",
    "why": "Generic name; this list also includes libraries, so I can't confirm an engine."
+  },
+  {
+   "first_why": "Trinity listed on awesome list; unverified, namesake ambiguity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Generic name; this list also includes libraries, so I can't confirm an engine."
+  }
+ ],
+ "TyranoScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "TyranoScript is a real visual novel engine, like Ren'Py"
   }
  ],
  "Vectarine": [
@@ -183,6 +287,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:29 UTC",
    "why": "Listed as a game engine on two curated engine lists."
+  }
+ ],
+ "Xash3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
+   "why": "Xash3D is a real GoldSrc-compatible engine reimplementation"
   }
  ],
  "Zero Engine": [
@@ -218,6 +331,16 @@
    "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
    "verdict": "accept",
    "when": "2026-12-18 01:29 UTC",
+   "why": "jle is an open-source C++ game engine on two engine lists."
+  },
+  {
+   "first_why": "jle (Jorge's Little Engine?) listed on two lists; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:27 UTC",
    "why": "jle is an open-source C++ game engine on two engine lists."
   }
  ]

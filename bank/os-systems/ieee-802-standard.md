@@ -20,7 +20,7 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - 802.1Q | VLAN | VLAN tagging | dot1q | IEEE 802.1Q-2005/Cor 1-2008 | 802.1Q-2005/Cor 1-2008 | IEEE 802.1Q-2011/Cor 2-2012 | 802.1Q-2011/Cor 2-2012 | IEEE 802.1Q-2014/Cor 1-2015 | 802.1Q-2014/Cor 1-2015 | 802.1Q-Rev | IEEE 802.1Q-1998 | 802.1Q-1998 | IEEE 802.1Q-2003 | 802.1Q-2003 | IEEE 802.1Q-2005 | 802.1Q-2005 | IEEE 802.1Q-2011 | 802.1Q-2011 | IEEE 802.1Q-2014 | 802.1Q-2014 | IEEE 802.1Q-2018 | 802.1Q-2018 | IEEE 802.1Q-2022 | 802.1Q-2022 | 802.1Q VLAN tagging | 802.1Q tagging (auto)
 - 802.11g | 802.11g-2003 | IEEE 802.11g | IEEE 802.11g-2003 (auto)
 - Bluetooth | 802.15.1 | IEEE 802.15.1 | Bluetooth Technology | Classic Bluetooth (auto)
-- Link Layer Discovery Protocol (auto)
+- Link Layer Discovery Protocol | Station and Media Access Control Connectivity Discovery (auto)
 - Fast Ethernet | 802.3u | 100BASE-FX | 100BASE-T4 | 100BASE-TX | 100BT | IEEE 802.3u (auto)
 - Gigabit Ethernet | GbE | GigE (auto)
 - 802.11i | 802.11i-2004 | WPA2 | IEEE 802.11i | RSN | Robust Security Network (auto)
@@ -171,7 +171,7 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - Inter-Access Point Protocol | IAPP | 802.11f (auto)
 - 802.1CB | FRER | 802.1CB-2017/Cor 1 (auto)
 - 802.1AR | IEEE 802.1AR-2009 | 802.1AR-2009 | IEEE 802.1AR-2018 | 802.1AR-2018 (auto)
-- 802.12 (auto)
+- 802.12 | 100VG-AnyLAN (auto)
 - 802.1Qbv | Time-Aware Shaper | TAS (auto)
 - 802.1Qbb | PFC | Priority-based Flow Control (auto)
 - 802.11ay (auto)
@@ -374,6 +374,7 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - 802.1m-1993 (auto)
 - IEEE 802.1t-2001 | 802.1t-2001 (auto)
 - 802.1u-2001 (auto)
+- 802.1Qav | Credit-Based Shaper (auto)
 
 ## Bit Flip
 - 10BASE5 | Thicknet

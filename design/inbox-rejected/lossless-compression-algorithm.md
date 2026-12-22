@@ -45,3 +45,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - AppleLink Package (suggested: heisenbug) — File format/archive container, not an algorithm
 - CWI-2 (suggested: heisenbug) — Character encoding, not compression
 - LZ77 and LZ78 (suggested: off-by-one) — Combined name of two answers, not a single algorithm
+
+## 2026-12-22
+
+- Greedy grammar compression (suggested: race) — Generic description of a grammar approach, not a specific named algorithm.
+- Schindler transform compression (suggested: heisenbug) — Not a standard named algorithm; Schindler transform is a pre-processing transform.

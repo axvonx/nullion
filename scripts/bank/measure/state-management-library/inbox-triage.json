@@ -1,4 +1,13 @@
 {
+ "DeLorean.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:59 UTC",
+   "why": "DeLorean.js is a real Flux-implementation library for JavaScript."
+  }
+ ],
  "Easy React State": [
   {
    "first_why": "Name looks like a description; unverified as a distinct library.",
@@ -9,6 +18,28 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:53 UTC",
    "why": "May be a garbled React Easy State; cannot confirm a distinct library"
+  },
+  {
+   "first_why": "Name looks like a description; unverified as a distinct library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:59 UTC",
+   "why": "May be a garbled React Easy State; cannot confirm a distinct library"
+  }
+ ],
+ "Elf": [
+  {
+   "first_why": "Elf is a Flux-like library by Blizzard? Not confident it exists; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:59 UTC",
+   "why": "Elf (@ngneat/elf) is Netanel Basal's RxJS reactive store, Akita's successor."
   }
  ],
  "Jumpsuit": [
@@ -18,6 +49,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:53 UTC",
    "why": "Jumpsuit is a real React state management framework built on Redux."
+  }
+ ],
+ "McFly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:59 UTC",
+   "why": "McFly is a real Flux implementation library for React."
+  }
+ ],
+ "NgRx SignalStore": [
+  {
+   "outcome": "left: the precision guard flagged it (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:59 UTC",
+   "why": "NgRx SignalStore is a real signal-based store in NgRx for Angular."
   }
  ],
  "Redux ORM": [
@@ -42,6 +91,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:53 UTC",
    "why": "Separate published package offering an alternative Vuex store API"
+  }
+ ],
+ "XState Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:59 UTC",
+   "why": "XState Store (@xstate/store) is a real published store library from Stately."
   }
  ],
  "alfa": [
@@ -126,6 +184,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:53 UTC",
    "why": "Unknown package; cannot tell whether it is a store library"
+  },
+  {
+   "first_why": "Context-based helper; unclear whether it is a store library.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:59 UTC",
+   "why": "Unknown package; cannot tell whether it is a store library"
   }
  ],
  "react-simplified": [
@@ -150,6 +218,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:53 UTC",
    "why": "Published library that shares a hook's state across components"
+  },
+  {
+   "first_why": "Singleton hook helper; borderline between a store library and a pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:59 UTC",
+   "why": "Published library that shares a hook's state across components"
   }
  ],
  "react-storage-context": [
@@ -161,6 +239,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
    "verdict": "unsure",
    "when": "2026-12-18 02:53 UTC",
+   "why": "Unknown package; may be persistence-only, which the scope excludes"
+  },
+  {
+   "first_why": "Storage-backed context; borderline on the persistence exclusion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): NgRx SignalStore (Part of the NgRx library (@ngrx/signals), not a separate library; an alias/variant of NgRx, which is already an entry.); Elf (No known state management library by this name; the Wikipedia article is the Elf file format/namesake, so it is not a verified answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:59 UTC",
    "why": "Unknown package; may be persistence-only, which the scope excludes"
   }
  ],

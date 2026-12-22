@@ -1,0 +1,290 @@
+{
+ "acpi_backlight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "acpi_backlight is documented in kernel-parameters.txt."
+  }
+ ],
+ "acpi_osi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "acpi_osi is documented in kernel-parameters.txt."
+  }
+ ],
+ "audit_backlog_limit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "audit_backlog_limit is a documented kernel parameter."
+  }
+ ],
+ "blkdevparts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "blkdevparts is documented in kernel-parameters.txt."
+  }
+ ],
+ "checkreqprot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "checkreqprot is a documented SELinux boot parameter."
+  }
+ ],
+ "cma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "cma is a documented kernel parameter."
+  }
+ ],
+ "default_hugepagesz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "default_hugepagesz is documented in kernel-parameters.txt."
+  }
+ ],
+ "dm-mod.create": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "dm-mod.create is a documented module parameter on the command line."
+  }
+ ],
+ "i8042.nopnp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "i8042.nopnp is a documented module parameter."
+  }
+ ],
+ "ima_hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "ima_hash is a documented kernel parameter."
+  }
+ ],
+ "initcall_blacklist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "initcall_blacklist is documented in kernel-parameters.txt."
+  }
+ ],
+ "initcall_debug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "initcall_debug is documented in kernel-parameters.txt."
+  }
+ ],
+ "intel_pstate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "intel_pstate is documented in kernel-parameters.txt."
+  }
+ ],
+ "irqaffinity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "irqaffinity is documented in kernel-parameters.txt."
+  }
+ ],
+ "log_buf_len": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "log_buf_len is documented in kernel-parameters.txt."
+  }
+ ],
+ "loop.max_loop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "loop.max_loop is a documented module parameter."
+  }
+ ],
+ "md": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "md is a documented kernel parameter for RAID autodetect/assembly."
+  }
+ ],
+ "memhp_default_state": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "memhp_default_state is documented in kernel-parameters.txt."
+  }
+ ],
+ "module_blacklist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "module_blacklist is documented in kernel-parameters.txt."
+  }
+ ],
+ "mtdparts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "mtdparts is documented in kernel-parameters.txt."
+  }
+ ],
+ "no_console_suspend": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "no_console_suspend is a documented kernel parameter."
+  }
+ ],
+ "noinitrd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "noinitrd is documented in kernel-parameters.txt."
+  }
+ ],
+ "nolapic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "nolapic is documented in kernel-parameters.txt."
+  }
+ ],
+ "nr_cpus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "nr_cpus is documented in kernel-parameters.txt."
+  }
+ ],
+ "nvme_core.default_ps_max_latency_us": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "nvme_core.default_ps_max_latency_us is a documented module parameter."
+  }
+ ],
+ "page_owner": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "page_owner is documented in kernel-parameters.txt."
+  }
+ ],
+ "printk.devkmsg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "printk.devkmsg is documented in kernel-parameters.txt."
+  }
+ ],
+ "resume_offset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "resume_offset is documented in kernel-parameters.txt."
+  }
+ ],
+ "skew_tick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "skew_tick is documented in kernel-parameters.txt."
+  }
+ ],
+ "spec_rstack_overflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "spec_rstack_overflow is a documented mitigation parameter."
+  }
+ ],
+ "ubi.mtd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "ubi.mtd is a documented module parameter."
+  }
+ ],
+ "zswap.enabled": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:36 UTC",
+   "why": "zswap.enabled is a documented module parameter."
+  }
+ ]
+}

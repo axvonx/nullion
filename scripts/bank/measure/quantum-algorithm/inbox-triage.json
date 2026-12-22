@@ -7,6 +7,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "Same entry as the problem name; capitalization variant."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Abelian hidden subgroup algorithm is a named quantum algorithm family listed in the Quantum Algorithm Zoo."
   }
  ],
  "Abelian hidden subgroup problem": [
@@ -16,6 +23,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Quantum algorithm zoo entry; Shor/Simon generalization solving it, named in literature."
+  }
+ ],
+ "Abelian stabilizer problem algorithm": [
+  {
+   "first_why": "Kitaev's abelian stabilizer problem is real, but 'algorithm' phrasing is not a standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Kitaev's quantum algorithm for the abelian stabilizer problem; real and named"
   }
  ],
  "Adiabatic Algorithms": [
@@ -34,6 +53,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Algorithmic cooling is a named quantum/NMR technique listed on Wikipedia's quantum algorithm page."
+  }
+ ],
+ "Approximate quantum Fourier transform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Approximate QFT (Coppersmith) is a named variant of the quantum Fourier transform."
   }
  ],
  "Class Group": [
@@ -67,6 +95,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Feynman's algorithm is a classical simulation of quantum circuits, in Wikipedia's quantum algorithms category."
+  },
+  {
+   "first_why": "Wikipedia's Feynman's algorithm is a classical path-sum simulation of quantum circuits, not a quantum algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Classical path-sum simulation of quantum circuits, not a quantum algorithm"
+  }
+ ],
+ "Forrelation algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Forrelation (Aaronson) is a named quantum query algorithm and problem."
   }
  ],
  "Gaussian Boson Sampling": [
@@ -77,6 +124,34 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "GBS prefix is just the abbreviation of the same name."
+  },
+  {
+   "first_why": "Boson sampling is a quantum-hardware sampling task; whether it counts as an algorithm is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Named photonic quantum sampling algorithm, also the basis of GBS graph algorithms"
+  }
+ ],
+ "Glued trees algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Glued trees quantum walk algorithm (Childs et al.) is a named exponential-speedup algorithm."
+  }
+ ],
+ "Grover–Rudolph state preparation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Grover–Rudolph state preparation is a well-known named quantum subroutine."
   }
  ],
  "Hidden Nonlinear Structures": [
@@ -91,6 +166,15 @@
    "why": "A problem family heading, not a named algorithm."
   }
  ],
+ "Kerenidis–Prakash recommendation algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Kerenidis–Prakash quantum recommendation systems algorithm is a named published algorithm."
+  }
+ ],
  "Lattice Problems by Filtering": [
   {
    "first_why": "Zoo entry on lattice problems; unclear if a named algorithm.",
@@ -101,6 +185,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "Descriptive zoo heading for a problem area, not an algorithm name."
+  }
+ ],
+ "MNRS quantum walk framework": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "MNRS (Magniez–Nayak–Roland–Santha) quantum walk search framework is a named method."
   }
  ],
  "Principal ideal problem": [
@@ -123,6 +216,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "QA is an abbreviation of the same name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Quantum adiabatic algorithm (Farhi et al.) is a named quantum optimization algorithm."
   }
  ],
  "Quantum annealing": [
@@ -134,6 +234,49 @@
    "why": "Quantum annealing is a named quantum optimization method, in Wikipedia's Quantum algorithms category."
   }
  ],
+ "Quantum eigenvalue estimation": [
+  {
+   "first_why": "Eigenvalue estimation is basically phase estimation; may be a variant alias or a descriptive generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "quantum phase estimation",
+   "outcome": "aliased to quantum phase estimation",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Another name for phase estimation applied to unitary eigenvalues"
+  }
+ ],
+ "Quantum natural gradient": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Quantum natural gradient (Stokes et al.) is a named variational optimization method."
+  }
+ ],
+ "Quantum phase estimation for chemistry": [
+  {
+   "first_why": "Application of phase estimation to chemistry; descriptive phrasing, probably not a separate named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Application description of phase estimation, not a separate named algorithm"
+  }
+ ],
+ "Quantum simulation by qubitization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Qubitization (Low–Chuang) is a named Hamiltonian simulation method."
+  }
+ ],
  "Qubitization / Quantum Signal Processing": [
   {
    "first_why": "Two names joined by slash; qubitization and QSP are separate named methods.",
@@ -143,6 +286,16 @@
    "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
+   "why": "Qubitization and quantum signal processing are both named Low–Chuang simulation methods."
+  },
+  {
+   "first_why": "Two names joined by slash; qubitization and QSP are separate named methods.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
    "why": "Qubitization and quantum signal processing are both named Low–Chuang simulation methods."
   }
  ],
@@ -156,6 +309,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "A sampling task and supremacy benchmark, not a named algorithm."
+  }
+ ],
+ "Recursive Fourier sampling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Recursive Fourier sampling (Bernstein–Vazirani) is a named quantum algorithm."
+  }
+ ],
+ "Semiclassical quantum Fourier transform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Semiclassical QFT (Griffiths–Niu) is a named variant with its own paper."
+  }
+ ],
+ "Taylor series Hamiltonian simulation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Abelian stabilizer problem algorithm (Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:50 UTC",
+   "why": "Taylor series Hamiltonian simulation (Berry et al.) is a named method, also called LCU."
   }
  ],
  "exponential sum": [

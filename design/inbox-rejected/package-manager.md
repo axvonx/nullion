@@ -41,3 +41,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - EDOS (suggested: heisenbug) — EDOS was a research project on dependency checking, not a package manager.
 - GNOME Software (suggested: race) — Graphical app-store front end; scope excludes app stores.
 - Software Updater (suggested: race) — Ubuntu's update GUI only applies updates; not a package manager.
+
+## 2026-12-22
+
+- #inqlude (suggested: heisenbug) — Inqlude is a Qt library archive, a registry; '#' is a markdown artifact

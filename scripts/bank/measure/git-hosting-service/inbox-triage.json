@@ -1,4 +1,22 @@
 {
+ "Alibaba Cloud Codeup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Alibaba Cloud Codeup is a real git hosting service for enterprises."
+  }
+ ],
+ "Bonobo Git Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Bonobo Git Server is real self-hosted git server software for IIS/ASP.NET."
+  }
+ ],
  "Codehaus": [
   {
    "first_why": "Codehaus hosted projects (SVN, some git); git hosting role uncertain.",
@@ -23,6 +41,33 @@
    "why": "Runs a public git hosting service, like Codeberg; Wikibooks lists it as a host."
   }
  ],
+ "Framagit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Framagit is a real GitLab-based forge hosted by Framasoft."
+  }
+ ],
+ "Gitano": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Gitano is a real git hosting daemon by Daniel Silverstone, Lua-based, like Gitolite."
+  }
+ ],
+ "KDE Invent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "KDE Invent is KDE's GitLab instance hosting git repositories."
+  }
+ ],
  "Mozdev.org": [
   {
    "first_why": "Mozdev hosted Mozilla projects, mainly CVS/SVN; git support unclear.",
@@ -33,6 +78,28 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Real defunct project host, but unclear whether it ever offered git."
+  },
+  {
+   "first_why": "Mozdev hosted Mozilla projects, mainly CVS/SVN; git support unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Real defunct project host, but unclear whether it ever offered git."
+  }
+ ],
+ "OpenDev": [
+  {
+   "first_why": "OpenDev hosts Gerrit and git for OpenStack; a collaboratory more than a named host.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "opendev.org hosts git repositories (Gitea plus Gerrit) for OpenStack and others, like Codeberg"
   }
  ],
  "SEUL": [
@@ -45,6 +112,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:13 UTC",
    "why": "Linux group project host, mainly CVS; no git role confirmed."
+  },
+  {
+   "first_why": "SEUL hosting listed in comparison; git role unclear and obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Linux group project host, mainly CVS; no git role confirmed."
+  }
+ ],
+ "Sourceware": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-22 05:28 UTC",
+   "why": "Sourceware hosts git repositories for GNU toolchain projects; a real community forge."
   }
  ],
  "Upsource": [

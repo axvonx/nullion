@@ -72,3 +72,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Closure Compiler | Google's Closure Compiler (suggested: leak) — JavaScript compiler/optimiser; compilers are out of scope
 - cpp-linter-action (suggested: race) — GitHub Action wrapping clang-tidy and clang-format; not an analyser
 - Binary Ninja (suggested: leak) — Disassembler and reverse-engineering platform, not a bug finder
+
+## 2026-12-22
+
+- Dafny (suggested: race) — Verification-aware programming language, not a tool that analyses existing code.

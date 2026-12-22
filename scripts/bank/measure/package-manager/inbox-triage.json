@@ -7,6 +7,34 @@
    "verdict": "alias",
    "when": "2026-12-18 02:17 UTC",
    "why": "Same project with a stray hash; Inqlude is a Qt library archive/manager."
+  },
+  {
+   "first_why": "Inqlude is a Qt library archive/manager; the '#' prefix is odd, unclear name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Inqlude is a Qt library archive, a registry; '#' is a markdown artifact"
+  }
+ ],
+ "AppMan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "AppMan manages AppImages, installing and updating them; a real package manager."
+  }
+ ],
+ "Buckaroo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Buckaroo is a real C++ dependency/package manager."
   }
  ],
  "CPM": [
@@ -16,6 +44,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:17 UTC",
    "why": "CPM is a C++ package manager (CMake Package Manager), listed in awesome-package-manager."
+  }
+ ],
+ "CPPAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "CPPAN is a real C++ package manager, now archived."
+  }
+ ],
+ "Conary": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Conary is rPath's real package manager for Foresight Linux."
   }
  ],
  "Cygwin Package Manager": [
@@ -39,6 +85,27 @@
    "why": "EDOS was a research project on dependency checking, not a package manager."
   }
  ],
+ "EasyBuild": [
+  {
+   "first_why": "EasyBuild is a build/install framework for HPC; borderline with build systems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "HPC software installation framework with dependency resolution, like Spack"
+  }
+ ],
+ "Enstaller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Enstaller is Enthought's real Python package installer."
+  }
+ ],
  "GNOME Software": [
   {
    "first_why": "GNOME Software is a graphical front end to package managers, like an app store.",
@@ -49,6 +116,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:17 UTC",
    "why": "Graphical app-store front end; scope excludes app stores."
+  }
+ ],
+ "Go modules": [
+  {
+   "first_why": "Go modules is a dependency system, not a program name; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Go's built-in dependency management system, commonly named this way"
   }
  ],
  "Leiningen": [
@@ -73,6 +152,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:17 UTC",
    "why": "Listed as an ecosyste.ms registry; registries are out of scope."
+  }
+ ],
+ "Paludis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Paludis is a real Gentoo-compatible package manager."
   }
  ],
  "PlatformIO": [
@@ -108,6 +196,15 @@
    "why": "Rpmdrake is the graphical front end of urpmi for installing packages."
   }
  ],
+ "Rudix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Rudix is a real macOS package system installing Unix software."
+  }
+ ],
  "Software Updater": [
   {
    "first_why": "Ubuntu Software Updater is a GUI front end to apt; borderline front end.",
@@ -127,6 +224,22 @@
    "verdict": "accept",
    "when": "2026-12-18 02:17 UTC",
    "why": "Pony-stable is the Pony language's dependency manager, a real package manager."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "pony-stable is the Pony language dependency manager; real."
+  }
+ ],
+ "Tigerbrew": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Tigerbrew is a real Homebrew fork for old macOS."
   }
  ],
  "Ubuntu Software Center": [
@@ -168,6 +281,82 @@
    "why": "xpm, the xPack Package Manager, installs binary dev-tool packages."
   }
  ],
+ "Zero Install": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Zero Install is a real cross-platform package manager."
+  }
+ ],
+ "dports": [
+  {
+   "first_why": "DragonFly dports is a ports tree; matches ports systems but not clearly a manager.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "DragonFly BSD ports system, like FreeBSD Ports in scope"
+  }
+ ],
+ "micromamba": [
+  {
+   "of": "mamba",
+   "outcome": "aliased to mamba",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "micromamba is a standalone C++ build of mamba."
+  }
+ ],
+ "opkg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "opkg is a real lightweight package manager for embedded Linux."
+  }
+ ],
+ "pixi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "pixi is a real conda-ecosystem package manager."
+  }
+ ],
+ "pkgcore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "pkgcore is a real Gentoo package manager."
+  }
+ ],
+ "portmaster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "portmaster is a real FreeBSD ports management tool."
+  }
+ ],
+ "portupgrade": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "portupgrade is a real FreeBSD ports upgrade tool."
+  }
+ ],
  "progsbase": [
   {
    "first_why": "progsbase is a code-generation platform; unclear whether it counts as a package manager.",
@@ -178,6 +367,43 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:17 UTC",
    "why": "Code-generation library platform; unclear whether it ships a package manager."
+  },
+  {
+   "first_why": "progsbase is a code-generation platform; unclear whether it counts as a package manager.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "Code-generation library platform; unclear whether it ships a package manager."
+  }
+ ],
+ "prt-get": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "prt-get is the real CRUX ports package manager front end."
+  }
+ ],
+ "sbopkg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "sbopkg is a real Slackware SlackBuilds package manager tool."
+  }
+ ],
+ "tdnf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:45 UTC",
+   "why": "tdnf is VMware Photon OS's real dnf-based package manager."
   }
  ]
 }

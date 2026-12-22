@@ -196,3 +196,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/dec-computer.md: 12.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 04:42 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (115): VAX 7000 Model 700, VAXserver 9000 Model 310/310VP, VAXserver 9000 Model 320/320VP, VAXserver 9000 Model 330/330VP, VAXserver 9000 Model 340/340VP, AXPvme 100, AXPvme 160, AXPvme 166, AXPvme 230, AXPvme 64, AXPvme 64LC, Alpha VME 4/224, Alpha VME 4/288, Alpha VME 5/352, Alpha VME 5/480, AlphaServer 1000, AlphaServer 1200, AlphaServer 200, AlphaServer 2000A, AlphaServer 2100, AlphaServer 400, AlphaServer 800, AlphaServer 8000, AlphaServer 8200, AlphaStation 1200, AlphaStation 600A 5/500, DEC 10000 AXP, DEC 3000 AXP Model 800S, DEC Multia VX40, DECSYSTEM-2020, DECmate II, DECstation 210, DECstation 212, DECstation 212LP, DECstation 220, DECstation 316, DECstation 316+, DECstation 320, DECstation 320+, DECpc 320sx, DECpc 325c, DECpc 333c, DECpc 420sx, DECpc 425c, DECpc 433T, DECpc 433W, DECpc 450dx2, DECstation 5000 Model 120, DECstation 5000 Model 200, DECstation 5000 Model 240, DECstation 5000 Model 260, DECstation 5000/125, DECstation 5000/20, DECsystem 3100, DECsystem 5000, DECsystem 5000 Model 200, DECsystem 5000 Model 240, DECsystem 5000 Model 260, DECsystem 5500, DECsystem 5810, DECsystem 5820, DECsystem 5830, DECsystem 5840, DECsystem 5900, DECsystem 5900/260, Digital Server 3300, Digital Server 3305, Digital Server 5300, Digital Server 5305, Digital Server 7300, Digital Server 7305, Digital Server 7310, LSI-11/23, MicroPDP-11/23, MicroPDP-11/83, Multia VX40, PDP-11/04, PDP-11/05, PDP-11/10, PDP-11/15, PDP-11/24, PDP-11/35, PDP-11/50, PDP-11/55, PDP-11/74, PDP-11/84, PDP-11/93, PDP-14/30, PDP-15/76, PDP-16/M, Professional 325, Professional 380, Rainbow 190, VAX 10000, VAX 4, VAX 4000 Model 50, VAX 7000, VAX 7000 Model 600, VAX 8100, VAX 9000 Model 110, VAXft 110 Server, VAXft 310 Server, VAXft 410 Server, VAXft 610 Server, VAXserver 3000, VAXserver 9000 Model 310, VAXserver 9000 Model 320, VAXserver 9000 Model 330, VAXserver 9000 Model 340, VAXstation 3100, VAXstation 500, VAXstation 520, VAXstation 8000, VAXstation II/RC, rtVAX 3800.
+- Folded into an existing answer as an alias (11): AlphaServer 8400 5/350 -> AlphaServer 8400, AlphaStation 250 4/266 -> AlphaStation 250, AlphaStation 400 4/166 -> AlphaStation 400, AlphaStation 600 5/266 -> AlphaStation 600, LSI-11/03 -> PDP-11/03, LSI-11/2 -> LSI-11, PDP-11/34A -> PDP-11/34, PDP-7A -> PDP-7, Rainbow 100+ -> Rainbow 100, Rainbow 100A -> Rainbow 100, Rainbow 100B -> Rainbow 100.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dec-computer.md: 6.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:08 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): AlphaStation 200 4/100, AlphaStation 200 4/233, AlphaStation 255/233, AlphaStation 500/266, DECstation 5000/120, PDP-11/23+, VAX 10000 Model 600, DECSYSTEM-2060, DECmate III.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dec-computer.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

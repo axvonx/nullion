@@ -1,4 +1,44 @@
 {
+ "Aether.Physics2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Aether.Physics2D is a real Box2D-derived .NET physics engine (formerly Farseer/VelcroPhysics)."
+  }
+ ],
+ "Avian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Avian is a real Rust/Bevy physics engine (formerly bevy_xpbd)."
+  }
+ ],
+ "Box2D.js": [
+  {
+   "of": "Box2D",
+   "outcome": "aliased to Box2D",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Emscripten port of Box2D to JavaScript; a variant of Box2D."
+  }
+ ],
+ "Drake": [
+  {
+   "first_why": "Drake is a robotics multibody dynamics toolbox; borderline between engine and robotics simulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Drake has its own multibody dynamics and contact solver, like MuJoCo or DART."
+  }
+ ],
  "MSC Adams": [
   {
    "first_why": "Multibody dynamics simulator; scope covers multibody engines but is commercial CAE software, borderline.",
@@ -9,6 +49,89 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Multibody dynamics program with its own solver; scope admits programs, not built on another engine"
+  }
+ ],
+ "Magica Cloth": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Magica Cloth is a Unity cloth asset, not a general physics engine."
+  }
+ ],
+ "MuJoCo MJX": [
+  {
+   "of": "MuJoCo",
+   "outcome": "aliased to MuJoCo",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "MJX is the JAX implementation within MuJoCo; a variant of MuJoCo."
+  }
+ ],
+ "NVIDIA Warp": [
+  {
+   "outcome": "left: the precision guard flagged it (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.)",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "NVIDIA Warp is a real differentiable simulation framework used for physics simulation."
+  }
+ ],
+ "Newton": [
+  {
+   "of": "Newton Game Dynamics",
+   "outcome": "aliased to Newton Game Dynamics",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Short form of Newton Game Dynamics; though NVIDIA's Newton exists, the ambiguity is resolved by the source."
+  }
+ ],
+ "Nimble Physics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Nimble Physics is a real differentiable physics engine built on DART."
+  }
+ ],
+ "NvCloth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "NvCloth is NVIDIA's real cloth simulation library; fits cloth in scope."
+  }
+ ],
+ "OpenTissue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "OpenTissue is a real open-source physics simulation library (rigid bodies, deformables)."
+  }
+ ],
+ "Physics Abstraction Layer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "PAL is an abstraction layer wrapping other engines, so a wrapper."
+  }
+ ],
+ "VPhysics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): NVIDIA Warp (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.); Drake (Drake is a robotics modeling and control toolbox from MIT/TRI with a multibody dynamics simulator, closer to a robot simulator than a standalone physics engine; unsure it fits the scope, and the evidence is only a disambiguation page.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "VPhysics is Valve's Source engine physics interface, built on Havok; historically named."
   }
  ]
 }

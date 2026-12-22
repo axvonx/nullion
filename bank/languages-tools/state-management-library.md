@@ -73,6 +73,8 @@ id: state-management-library · domain: languages-tools · status: approved
 - Redux ORM (auto)
 - Jumpsuit (auto)
 - vuex-redux | vuex-redux Make Redux as simple as Vuex (auto)
+- DeLorean.js (auto)
+- XState Store (auto)
 
 ## Heisenbug
 - Fulcro (auto)
@@ -162,6 +164,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - alfa | https://github.com/lsm/alfa (auto)
 - elfi | https://github.com/madx/elfi (auto)
 - react-simplified (auto)
+- McFly (auto)
 
 ## Bit Flip
 - Flummox
@@ -172,3 +175,5 @@ id: state-management-library · domain: languages-tools · status: approved
 - react-loadable-context (suggested: heisenbug)
 - react-singleton-hook (suggested: heisenbug)
 - react-storage-context (suggested: race)
+- Elf (suggested: race)
+- NgRx SignalStore (suggested: race)

@@ -15,7 +15,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - WiredTiger | WT engine (auto)
 - Berkeley DB | Berkeley Database | BDB | Sleepycat DB | Oracle Berkeley DB | BerkleyDB (auto)
 - MyISAM | MyISAM engine (auto)
-- LevelDB | Google LevelDB (auto)
+- LevelDB | Google LevelDB | eleveldb | LSM-tree store LevelDB fork Basho eleveldb (auto)
 - Pebble | CockroachDB Pebble (auto)
 - Aria | maria | Mysql maria (auto)
 - XtraDB | Percona XtraDB (auto)
@@ -38,6 +38,8 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - PalDB (auto)
 - FEDERATED | FEDERATED Storage Engine (auto)
 - Chronicle Map (auto)
+- Infobright (auto)
+- Prometheus TSDB (auto)
 
 ## Race condition
 - ForestDB (auto)
@@ -53,6 +55,14 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Hekaton | In-Memory OLTP (auto)
 - Sparkey (auto)
 - UnQLite (auto)
+- BlobDB (auto)
+- Couchstore (auto)
+- Magma (auto)
+- OrioleDB (auto)
+- MongoRocks | RocksDB MongoRocks (auto)
+- SDBM (auto)
+- Speedb (auto)
+- Whisper (auto)
 
 ## Heisenbug
 - TempTable (auto)
@@ -81,12 +91,12 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Sophia (auto)
 - MergeTree | ClickHouse MergeTree (auto)
 - Archive (auto)
-- TSM (auto)
+- TSM | Time-Structured Merge Tree (auto)
 - Neo4j native store (auto)
 - HaloDB (auto)
 - sled (auto)
 - Gorilla (auto)
-- TokuFT (auto)
+- TokuFT | PerconaFT | ft-index (auto)
 - QDBM | Quick Database Manager (auto)
 - Berkeley DB Java Edition | Berkeley DB JE (auto)
 - Falcon | Mysql falcon (auto)
@@ -122,6 +132,8 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Pogreb (auto)
 - InfinityDB (auto)
 - Perst (auto)
+- FlashStore (auto)
+- blackhole_am (auto)
 
 ## Bit Flip
 - OQGRAPH
@@ -129,3 +141,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - whippet-db (suggested: heisenbug)
+- Hydra | Hydra columnar (suggested: heisenbug)
+- InfluxDB IOx | IOx (suggested: race)
+- Nitro (suggested: race)
+- RRDtool (suggested: leak)

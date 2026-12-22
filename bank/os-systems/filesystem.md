@@ -62,6 +62,7 @@ id: filesystem · domain: os-systems · status: approved
 - DFS (auto)
 - Joliet (auto)
 - Extended file system (auto)
+- initramfs (auto)
 
 ## Race condition
 - GFS2 | Global File System 2 | Global File System | Global file system two (auto)
@@ -80,9 +81,12 @@ id: filesystem · domain: os-systems · status: approved
 - WBFS | Wii Backup File System (auto)
 - DECtape (auto)
 - Novell Storage Services | Novell NSS (auto)
-- Professional File System (auto)
+- Professional File System | pfs3 (auto)
 - ScoutFS (auto)
 - Linear Tape File System (auto)
+- SysV fs | System V file system (auto)
+- Xenix fs (auto)
+- devtmpfs (auto)
 
 ## Heisenbug
 - ntfs3 (auto)
@@ -212,6 +216,11 @@ id: filesystem · domain: os-systems · status: approved
 - QDOS (auto)
 - VaultFS (auto)
 - CrossDOS (auto)
+- binfmt_misc (auto)
+- bpffs (auto)
+- mqueue | POSIX message queue (auto)
+- securityfs (auto)
+- selinuxfs (auto)
 
 ## Bit Flip
 - spufs

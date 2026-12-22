@@ -485,6 +485,8 @@
  "RDMA": "RDMA Remote Direct Memory Access protocol",
  "SyncML": "SyncML data synchronization protocol",
  "XCP": "XCP Universal Calibration Protocol ECU",
+ "Non-access stratum": "Non-access stratum 3GPP protocol",
+ "TP4": "ISO transport protocol class 4 TP4",
  "ES-IS": "ES-IS End System to Intermediate System protocol",
  "RxRPC": "RxRPC remote procedure call protocol",
  "CLNP": "CLNP Connectionless Network Protocol OSI",
@@ -1297,5 +1299,7 @@
  "Web Map Service": "Web Map Service WMS OGC",
  "Web Map Tile Service": "Web Map Tile Service WMTS OGC",
  "X.445": "X.445 ITU messaging protocol",
+ "H.239": "H.239 ITU-T videoconferencing role management protocol",
+ "H.450": "H.450 ITU-T H.323 supplementary services",
  "Internet Stream Protocol": "Internet Stream Protocol ST-II"
 }

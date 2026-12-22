@@ -1,4 +1,49 @@
 {
+ "debug.kprobes-optimization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real /proc/sys/debug/kprobes-optimization, documented in kprobes docs."
+  }
+ ],
+ "dev.cdrom.autoclose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real dev.cdrom sysctl, documented in cdrom docs."
+  }
+ ],
+ "dev.cdrom.autoeject": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real dev.cdrom sysctl."
+  }
+ ],
+ "dev.hpet.max-user-freq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real HPET sysctl, documented in admin-guide."
+  }
+ ],
+ "dev.scsi.logging_level": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real SCSI sysctl under /proc/sys/dev/scsi."
+  }
+ ],
  "entropy_avail": [
   {
    "first_why": "Real as kernel.random.entropy_avail, but bare name is a fragment; owner decides on prefix.",
@@ -10,6 +55,74 @@
    "verdict": "alias",
    "when": "2026-12-18 02:59 UTC",
    "why": "Docs list this leaf name for the kernel.random.entropy_avail key; it is unambiguous."
+  },
+  {
+   "first_why": "Real as kernel.random.entropy_avail, but bare name is a fragment; owner decides on prefix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kernel.random.entropy_avail",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Docs list this leaf name for the kernel.random.entropy_avail key; it is unambiguous."
+  }
+ ],
+ "fs.file-nr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real read-only fs key, documented."
+  }
+ ],
+ "fs.inotify.max_user_instances": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real inotify limit, documented."
+  }
+ ],
+ "fs.mqueue.msg_max": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real mqueue limit, documented."
+  }
+ ],
+ "kernel.sched_autogroup_enabled": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented kernel autogroup sysctl."
+  }
+ ],
+ "kernel.sched_child_runs_first": [
+  {
+   "first_why": "Removed from sysctl in recent kernels (EEVDF); may no longer exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real kernel key; unsure whether current kernels still define it after EEVDF"
+  }
+ ],
+ "kernel.sched_rt_runtime_us": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented RT scheduling sysctl."
   }
  ],
  "max_rcu_stall_to_panic": [
@@ -37,6 +150,150 @@
    "verdict": "accept",
    "when": "2026-12-18 02:59 UTC",
    "why": "vm.movable_gigantic_pages, documented in vm.html."
+  }
+ ],
+ "net.core.busy_poll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real net.core key, documented."
+  }
+ ],
+ "net.core.netdev_budget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real net.core key, documented."
+  }
+ ],
+ "net.core.rmem_default": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real net.core key."
+  }
+ ],
+ "net.core.wmem_default": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real net.core key."
+  }
+ ],
+ "net.ipv4.icmp_echo_ignore_broadcasts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.ip_nonlocal_bind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.ip_unprivileged_port_start": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_congestion_control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_ecn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_max_syn_backlog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_max_tw_buckets": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_notsent_lowat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_rmem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_sack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_slow_start_after_idle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.tcp_wmem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented ipv4 key."
   }
  ],
  "nmi_wd_lpm_factor": [
@@ -67,6 +324,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-18 02:59 UTC",
+   "why": "Docs list this leaf name for the kernel.random.poolsize key; it is unambiguous."
+  },
+  {
+   "first_why": "Real as kernel.random.poolsize, but bare name is a fragment; owner decides on prefix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kernel.random.poolsize",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:37 UTC",
    "why": "Docs list this leaf name for the kernel.random.poolsize key; it is unambiguous."
   }
  ],
@@ -149,6 +417,60 @@
    "verdict": "accept",
    "when": "2026-12-18 02:59 UTC",
    "why": "kernel.unaligned-trap, arch-specific sysctl documented in kernel.html."
+  }
+ ],
+ "user.max_cgroup_namespaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real user namespace limit key."
+  }
+ ],
+ "user.max_mnt_namespaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real user namespace limit key."
+  }
+ ],
+ "user.max_net_namespaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real user namespace limit key."
+  }
+ ],
+ "user.max_pid_namespaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real user namespace limit key."
+  }
+ ],
+ "user.max_uts_namespaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real user namespace limit key."
+  }
+ ],
+ "vm.laptop_mode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:37 UTC",
+   "why": "Real, documented vm key."
   }
  ]
 }

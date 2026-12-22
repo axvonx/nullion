@@ -799,7 +799,105 @@
   }
  },
  "names": {
+  "AMD SSE4a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 BFloat16": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Bit Algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Byte and Word Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Conflict Detection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Doubleword and Quadword": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Exponential and Reciprocal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "AVX-512 Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Integer Fused Multiply-Add": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Vector Byte Manipulation Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Vector Byte Manipulation Instructions 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Vector Length": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Vector Neural Network Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Vector Pair Intersection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Vector Population Count Doubleword and Quadword": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -813,12 +911,33 @@
    "redirect": true,
    "to": "AVX-512"
   },
+  "AVX512 Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX512 Prefetch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Cat my new instructions": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Streaming SIMD Extensions"
+  },
+  "Fused Multiply-Add 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "GFNI": {
    "disambiguation": false,
@@ -837,6 +956,13 @@
    "to": "SSE4"
   },
   "HP MAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Half-precision conversion": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -866,7 +992,21 @@
    "redirect": true,
    "to": "Streaming SIMD Extensions"
   },
+  "LoongArch Advanced SIMD Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Loongson Advanced SIMD Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MIPS DSP": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -894,6 +1034,17 @@
    "redirect": true,
    "to": "MMX (instruction set)"
   },
+  "Media Extension Unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Ingenic Semiconductor"
+  },
   "MultiMedia Instructions": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -909,6 +1060,13 @@
    "to": null
   },
   "Penryn New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RISC-V Packed SIMD": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -949,6 +1107,13 @@
    "rcats": [],
    "redirect": true,
    "to": "SSE5"
+  },
+  "T-Head Vector Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Vector Multimedia Extension": {
    "disambiguation": false,

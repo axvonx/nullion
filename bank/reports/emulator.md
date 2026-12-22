@@ -273,3 +273,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/emulator.md: 11.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:24 UTC (Sonnet; its 3 unsure to Opus, which answered 1; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.))
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Amiberry, ColEm, Daphne, Demul, Flex-ES, Genesis Plus GX, GnGeo, Kawaks, Lime3DS, Model 2 Emulator, NO$GBA, Nintendulator, NullDC, ProSystem, Raine, Supermodel, jzIntv, puNES.
+- Folded into an existing answer as an alias (1): DOSBox Staging -> DOSBox.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/emulator.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

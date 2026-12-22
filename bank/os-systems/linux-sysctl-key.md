@@ -46,6 +46,7 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - printk (auto)
 - kernel.hostname (auto)
 - net.ipv4.tcp_fin_timeout | tcp_fin_timeout (auto)
+- net.ipv4.tcp_congestion_control (auto)
 
 ## Memory leak
 - kernel.acct | acct (auto)
@@ -83,6 +84,15 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - protected_hardlinks (auto)
 - protected_regular | fs.protected_regular (auto)
 - sched_energy_aware | kernel.sched_energy_aware (auto)
+- fs.inotify.max_user_instances (auto)
+- net.core.rmem_default (auto)
+- net.core.wmem_default (auto)
+- net.ipv4.icmp_echo_ignore_broadcasts (auto)
+- net.ipv4.ip_nonlocal_bind (auto)
+- net.ipv4.tcp_max_syn_backlog (auto)
+- net.ipv4.tcp_rmem (auto)
+- net.ipv4.tcp_wmem (auto)
+- vm.laptop_mode (auto)
 
 ## Race condition
 - kernel.bpf_stats_enabled | bpf_stats_enabled (auto)
@@ -114,6 +124,18 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - sched_schedstats | kernel.sched_schedstats (auto)
 - sched_util_clamp_min | kernel.sched_util_clamp_min (auto)
 - shm_rmid_forced | kernel.shm_rmid_forced (auto)
+- fs.file-nr (auto)
+- fs.mqueue.msg_max (auto)
+- kernel.sched_autogroup_enabled (auto)
+- kernel.sched_rt_runtime_us (auto)
+- net.core.busy_poll (auto)
+- net.core.netdev_budget (auto)
+- net.ipv4.ip_unprivileged_port_start (auto)
+- net.ipv4.tcp_ecn (auto)
+- net.ipv4.tcp_max_tw_buckets (auto)
+- net.ipv4.tcp_notsent_lowat (auto)
+- net.ipv4.tcp_sack (auto)
+- net.ipv4.tcp_slow_start_after_idle (auto)
 
 ## Heisenbug
 - kernel.hung_task_panic | /proc/sys/kernel/hung_task_panic | hung_task_panic (auto)
@@ -209,6 +231,16 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - nmi_wd_lpm_factor (auto)
 - nr_trim_pages | vm.nr_trim_pages (auto)
 - unaligned-trap (auto)
+- debug.kprobes-optimization (auto)
+- dev.cdrom.autoclose (auto)
+- dev.cdrom.autoeject (auto)
+- dev.hpet.max-user-freq (auto)
+- dev.scsi.logging_level (auto)
+- user.max_cgroup_namespaces (auto)
+- user.max_mnt_namespaces (auto)
+- user.max_net_namespaces (auto)
+- user.max_pid_namespaces (auto)
+- user.max_uts_namespaces (auto)
 
 ## Bit Flip
 - net.ipv4.tcp_challenge_ack_limit | /proc/sys/net/ipv4/tcp_challenge_ack_limit
@@ -217,3 +249,4 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 ## Inbox
 - entropy_avail (suggested: leak)
 - poolsize (suggested: race)
+- kernel.sched_child_runs_first (suggested: heisenbug)

@@ -1,4 +1,70 @@
 {
+ "Balanced Oil and Vinegar": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "reject",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Classical-style multivariate primitive name; UOV family is covered by Oil and Vinegar, not a PQ scheme answer."
+  }
+ ],
+ "Banquet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Banquet: MPC-in-the-head signature using AES, NIST alternate-style submission paper."
+  }
+ ],
+ "CFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "CFS code-based signature, listed in scope sub-kinds."
+  }
+ ],
+ "CSI-FiSh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "CSI-FiSh isogeny signature, listed in scope."
+  }
+ ],
+ "De Feo-Jao-Plût signature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "De Feo-Jao-Plût isogeny identification/signature scheme, real proposed 2011 scheme."
+  }
+ ],
+ "Durandal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Durandal: rank-metric code-based signature scheme (Aragon et al., 2019)."
+  }
+ ],
+ "FORS": [
+  {
+   "first_why": "FORS is a few-time signature component of SPHINCS+, not standalone scheme name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Forest of Random Subsets: named hash-based few-time signature scheme from the SPHINCS+ paper"
+  }
+ ],
  "HFE": [
   {
    "first_why": "HFE is a multivariate family for encryption and signatures; Quartz is the signature scheme.",
@@ -11,12 +77,37 @@
    "why": "Hidden Field Equations: Patarin's multivariate trapdoor, used as a named signature scheme."
   }
  ],
+ "HORS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "HORS is a named hash-based few-time signature scheme (Reyzin)."
+  }
+ ],
+ "HORST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "HORST is a named hash-based few-time signature scheme from SPHINCS."
+  }
+ ],
  "LMS (Leighton-Micali Signature)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 2/3; flagged (stayed in the Inbox): PRISM (No source; kept from model memory. I know no post-quantum signature scheme named PRISM (the Wikipedia PRISM is a surveillance program or model checker), so I can't confirm it exists.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:00 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 05:47 UTC",
    "why": ""
   }
  ],
@@ -39,6 +130,108 @@
    "verdict": "accept",
    "when": "2026-12-18 02:00 UTC",
    "why": "PRISM is a 2025 isogeny-based signature scheme, as I recall."
+  },
+  {
+   "first_why": "PRISM is a code-based signature proposal? Uncertain; not confidently recalled.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "PRISM: isogeny-based identification and signature scheme (Basso et al., PKC 2025); not NSA PRISM"
+  }
+ ],
+ "Peregrine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Peregrine is a lattice-based NTRU signature, NIST round 1 additional."
+  }
+ ],
+ "SFLASH": [
+  {
+   "first_why": "SFLASH is multivariate signature, broken; designed for classical-era, PQ intent debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Multivariate signature scheme (NESSIE); multivariate is a post-quantum family"
+  }
+ ],
+ "SOLMAE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "SOLMAE is a Korean lattice-based Falcon-like signature proposal."
+  }
+ ],
+ "SQIsign2D-East": [
+  {
+   "first_why": "SQIsign2D-East is a variant of SQIsign; separate name but variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SQIsign",
+   "outcome": "left: proposed as an alias of SQIsign (a confirmed line: the owner applies)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Two-dimensional isogeny variant of SQIsign"
+  }
+ ],
+ "SQIsign2D-West": [
+  {
+   "first_why": "SQIsign2D-West is a variant of SQIsign; separate name but variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SQIsign",
+   "outcome": "left: proposed as an alias of SQIsign (a confirmed line: the owner applies)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Two-dimensional isogeny variant of SQIsign"
+  }
+ ],
+ "SQIsignHD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "SQIsignHD is a named isogeny signature paper scheme."
+  }
+ ],
+ "SeaSign": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "SeaSign isogeny signature, listed in scope."
+  }
+ ],
+ "Stern signature scheme": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Stern's code-based identification/signature scheme is a real named scheme."
+  }
+ ],
+ "Véron signature scheme": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PRISM (No source; PRISM is a surveillance program/namesake. No known PQ signature scheme by that name that I'm sure of.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:47 UTC",
+   "why": "Véron's code-based signature scheme is a real named scheme."
   }
  ]
 }

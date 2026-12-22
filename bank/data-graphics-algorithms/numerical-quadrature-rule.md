@@ -21,6 +21,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 ## Memory leak
 - Adaptive Simpson's method | Adaptive Simpson quadrature (auto)
 - Romberg's method (auto)
+- Corrected trapezoidal rule (auto)
 
 ## Race condition
 - Sobol' sequence | LPτ sequence | Sobol (auto)
@@ -30,6 +31,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Patterson quadrature (auto)
 - Bayesian quadrature (auto)
 - Sparse grids (auto)
+- Levin method (auto)
 
 ## Heisenbug
 - sinh–sinh quadrature | sinh-sinh quadrature (auto)
@@ -54,7 +56,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Witherden–Vincent rules (auto)
 - Wandzura–Xiao rules (auto)
 - Stroud conical product rule (auto)
-- Genz–Malik rule (auto)
+- Genz–Malik rule | Genz–Malik cubature (auto)
 - Niederreiter–Xing sequence (auto)
 - Kronecker sequence (auto)
 - Filon–Clenshaw–Curtis quadrature (auto)
@@ -90,6 +92,10 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Chebyshev–Radau quadrature (auto)
 - Woolhouse's Formulas (auto)
 - Recursive Monotone Stable Quadrature (auto)
+- Cowper triangle rules (auto)
+- Gander–Gautschi adaptive Lobatto (auto)
+- Hardy's rule (auto)
+- Smolyak–Gauss–Patterson (auto)
 
 ## Bit Flip
 - Bode's rule
@@ -99,3 +105,5 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Gauss-Jacobi mechanical quadrature (suggested: heisenbug)
 - Chebyshev–Gauss (suggested: race)
 - T-Integration (suggested: heisenbug)
+- Ooura–Mori quadrature (suggested: heisenbug)
+- Stroud's cube rules (suggested: heisenbug)

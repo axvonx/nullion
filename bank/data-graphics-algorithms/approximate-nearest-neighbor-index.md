@@ -58,6 +58,8 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - Scalar Quantizer (auto)
 - pgvectorscale (auto)
 - Knowhere (auto)
+- Filtered-DiskANN (auto)
+- SOAR (auto)
 
 ## Heisenbug
 - spectral hashing (auto)
@@ -116,6 +118,9 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - PilotANN (auto)
 - Projective Clustering Product Quantization | PCPQ (auto)
 - VQLite (auto)
+- LOPQ (auto)
+- QALSH (auto)
+- SPFresh (auto)
 
 ## Bit Flip
 - balanced box-decomposition tree | BBD tree
@@ -123,3 +128,4 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 
 ## Inbox
 - RAFT (suggested: race)
+- randomized k-d trees (suggested: race)

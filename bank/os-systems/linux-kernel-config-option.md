@@ -62,7 +62,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - Linux kernel crypto API | crypto (auto)
 - Netfilter | netfilter framework | CONFIG_NETFILTER (auto)
 - Bluetooth | bluetooth stack | bluetooth support | Bluetooth Technology (auto)
-- TUN/TAP (auto)
+- TUN/TAP | TUN | TAP (auto)
 - SELinux | Security-Enhanced Linux | CONFIG_SECURITY_SELINUX | NSA linux (auto)
 - high memory | highmem (auto)
 - autofs (auto)
@@ -130,6 +130,9 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - Open vSwitch | OVS (auto)
 - SocketCAN (auto)
 - bcachefs (auto)
+- CONFIG_PREEMPT_VOLUNTARY | PREEMPT_VOLUNTARY (auto)
+- CONFIG_CGROUP_SCHED | cgroup CPU controller (auto)
+- CONFIG_MEMCG | memory cgroup (auto)
 
 ## Race condition
 - UDF | Universal Disk Format | ECMA 167 | IEC 13346 | ISO 13346 | ISO/IEC 13346 | Universal Disc Format (auto)
@@ -151,6 +154,10 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - CONFIG_KEY_DH_OPERATIONS (auto)
 - CONFIG_KMEMCHECK | kmemcheck (auto)
 - CONFIG_KMEMTRACE | kmemtrace (auto)
+- CONFIG_CFS_BANDWIDTH | CFS bandwidth control (auto)
+- CONFIG_NO_HZ | NO_HZ (auto)
+- CONFIG_SCHED_AUTOGROUP | autogroup (auto)
+- CONFIG_UPROBES | uprobes (auto)
 
 ## Heisenbug
 - kmemleak (auto)
@@ -255,6 +262,8 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - ADFS | Acorn Disc Filing System | Advanced Disc Filing System (auto)
 - KCOV | kernel code coverage | CONFIG_KCOV (auto)
 - CONFIG_KEXEC_JUMP | kexec jump (auto)
+- CONFIG_SCHED_CLASS_EXT | sched_ext (auto)
+- CONFIG_UCLAMP_TASK | utilization clamping (auto)
 
 ## Bit Flip
 - anticipatory scheduling

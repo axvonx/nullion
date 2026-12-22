@@ -15,6 +15,22 @@
    "when": "2026-12-06"
   }
  ],
+ "DynJS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ejscript": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Escargot": [
   {
    "source": "https://gist.github.com/guest271314/bd292fc33e1b30dede0643a283fadc6a",
@@ -37,6 +53,14 @@
    "text": "https://github.com/higgsjs/Higgs",
    "via": "authority-finds.py (javascript-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "IronJS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Jinter": [
@@ -117,6 +141,22 @@
    "text": "https://scriptc.dev",
    "via": "authority-finds.py (javascript-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ScriptEase": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "YantraJS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "YavaShark": [

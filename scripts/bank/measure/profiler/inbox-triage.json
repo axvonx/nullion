@@ -1,4 +1,13 @@
 {
+ "Arm Streamline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Arm Streamline is a real performance profiler"
+  }
+ ],
  "BitDive": [
   {
    "first_why": "BitDive is Java observability/tracing tool; unclear if profiler or APM.",
@@ -11,6 +20,24 @@
    "why": "BitDive is a Java method-level profiling and tracing tool"
   }
  ],
+ "BoundsChecker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "BoundsChecker is a real memory error checking tool, in scope under memory-error checking"
+  }
+ ],
+ "CUBE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "CUBE is the Score-P profile report browser, a visualization tool"
+  }
+ ],
  "Cpuusage": [
   {
    "first_why": "Cpuusage obscure; unclear what it measures or whether it profiles.",
@@ -21,6 +48,73 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "cpuusage is a named CPU usage profiler listed in awesome-profiling"
+  },
+  {
+   "first_why": "Cpuusage obscure; unclear what it measures or whether it profiles.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "cpuusage is a named CPU usage profiler listed in awesome-profiling"
+  }
+ ],
+ "Devel::NYTProf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Devel::NYTProf is a well-known Perl profiler"
+  }
+ ],
+ "Dr. Memory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Dr. Memory is a memory-error checker, in scope"
+  }
+ ],
+ "Dyninst": [
+  {
+   "first_why": "Dyninst is an instrumentation library, not primarily a profiler",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Binary instrumentation library for building tools; it does not itself profile"
+  }
+ ],
+ "Eclipse MAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Eclipse MAT analyzes Java heap dumps, a heap analysis tool"
+  }
+ ],
+ "Fil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Fil is a Python memory profiler"
+  }
+ ],
+ "FlameScope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "FlameScope is Netflix's subsecond-offset heat map profile visualizer"
   }
  ],
  "JConsole": [
@@ -45,6 +139,70 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:48 UTC",
    "why": "May be a builtin-benchmark collection rather than a profiler"
+  },
+  {
+   "first_why": "JS-Profiler is a generic-sounding name; unclear which tool is meant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "May be a builtin-benchmark collection rather than a profiler"
+  }
+ ],
+ "Jumpshot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Jumpshot is an MPI trace visualization tool for performance analysis"
+  }
+ ],
+ "KUtrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "KUtrace is a low-overhead Linux kernel and user tracing tool for performance"
+  }
+ ],
+ "NVIDIA Nsight Systems": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "NVIDIA Nsight Systems is a real system-wide performance profiler"
+  }
+ ],
+ "Optick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Optick is a real game frame profiler for C++ and Unity"
+  }
+ ],
+ "PerfView": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "PerfView is Microsoft's .NET CPU and memory profiler"
+  }
+ ],
+ "Perfetto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Perfetto is a real tracing and profiling platform"
   }
  ],
  "Performance Analyzer": [
@@ -59,6 +217,18 @@
    "why": "Sun/Oracle Studio Performance Analyzer; Wikipedia Category:Profilers"
   }
  ],
+ "Poor man's profiler": [
+  {
+   "first_why": "Poor man's profiler is a named technique using repeated gdb stack samples",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Named profiling technique: periodic gdb stack sampling, poormansprofiler.org"
+  }
+ ],
  "PyLiveUpdate": [
   {
    "first_why": "PyLiveUpdate obscure; likely live-code tool, profiling role unclear.",
@@ -69,6 +239,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Runtime code manipulation framework presented for Python profiling"
+  }
+ ],
+ "Remotery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Remotery is a real single-file C profiler with a web viewer"
   }
  ],
  "Roofline": [
@@ -83,6 +262,15 @@
    "why": "Roofline is a performance model, not a profiler"
   }
  ],
+ "SnakeViz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "SnakeViz is a cProfile output viewer, in scope as visualization"
+  }
+ ],
  "Test & Performance Tools Platform": [
   {
    "outcome": "accepted",
@@ -92,6 +280,51 @@
    "why": "Eclipse TPTP included profiling tools; real named historical project."
   }
  ],
+ "ThreadScope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "ThreadScope is a real Haskell parallel performance profiler"
+  }
+ ],
+ "Very Sleepy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Very Sleepy is a real Windows CPU profiler"
+  }
+ ],
+ "XHProf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "XHProf is a real PHP profiler from Facebook"
+  }
+ ],
+ "Xperf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Xperf is the Windows Performance Toolkit's ETW profiler"
+  }
+ ],
+ "dotnet-trace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "dotnet-trace is a real .NET performance tracing and profiling tool"
+  }
+ ],
  "echo-pprof": [
   {
    "outcome": "left: the precision guard flagged it (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
@@ -99,6 +332,125 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "echo-pprof wraps Go pprof for Echo framework; named profiling library."
+  },
+  {
+   "first_why": "Echo middleware wrapper for pprof; a library integration, not clearly its own profiler",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "pprof",
+   "outcome": "aliased to pprof",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Echo middleware that only exposes Go's pprof endpoints; not a separate profiler"
+  }
+ ],
+ "eprof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "eprof is Erlang's built-in time profiler"
+  }
+ ],
+ "fprof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "fprof is Erlang's built-in profiler"
+  }
+ ],
+ "lockstat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "lockstat is a Solaris and Linux lock contention profiler"
+  }
+ ],
+ "memory_profiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "memory_profiler is a real Python line-by-line memory profiler"
+  }
+ ],
+ "nvprof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "nvprof is NVIDIA's CUDA command-line profiler"
+  }
+ ],
+ "perfmon2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "perfmon2 is a hardware performance monitoring interface and tooling"
+  }
+ ],
+ "pmu-tools": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "pmu-tools is Andi Kleen's Intel PMU profiling toolkit"
+  }
+ ],
+ "ruby-prof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "ruby-prof is a real Ruby profiler"
+  }
+ ],
+ "stackprof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "stackprof is a real Ruby sampling profiler"
+  }
+ ],
+ "toplev": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "toplev is the pmu-tools top-down hardware counter profiler"
+  }
+ ],
+ "tracemalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "tracemalloc is Python's standard-library memory allocation tracer and profiler"
+  }
+ ],
+ "uftrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "uftrace is a real function graph tracer and profiler"
   }
  ]
 }

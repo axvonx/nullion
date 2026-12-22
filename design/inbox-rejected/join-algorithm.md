@@ -5,3 +5,7 @@ Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was u
 ## 2026-12-18
 
 - Worst-case optimal join | Worst-case Optimal Join Algorithms (suggested: race) — Names a class of algorithms, like the Hash family, not one algorithm
+
+## 2026-12-22
+
+- Partitioned hash join (suggested: npe) — Generic class covering Grace and radix joins; scope excludes it.

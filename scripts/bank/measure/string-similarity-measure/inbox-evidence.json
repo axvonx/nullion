@@ -1,10 +1,26 @@
 {
+ "ALINE": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Fuzzy score": [
   {
    "source": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
    "text": "Fuzzy Score",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Generalized Jaccard": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Information distance": [
@@ -29,6 +45,22 @@
    "text": "Jaro-Winkler Similarity",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kondrak N-gram distance": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lempel-Ziv distance": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Levenshtein distance": [
@@ -56,6 +88,12 @@
    "text": "adist",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Longest common subsequence distance": [
@@ -96,12 +134,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Sift3": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Smith-Waterman": [
   {
    "source": "https://en.wikipedia.org/wiki/String_metric",
    "text": "Smith–Waterman algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Smith-Waterman-Gotoh": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Sorensen-Dice coefficient": [
@@ -126,6 +180,14 @@
    "text": "Van der Loo",
    "via": "authority-finds.py (string-similarity-measure.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ziv-Merhav cross parsing": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ]
 }

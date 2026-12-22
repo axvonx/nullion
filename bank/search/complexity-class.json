@@ -30,6 +30,8 @@
  "PQP": "PQP postselected quantum polynomial time",
  "EXPH": "EXPH exponential hierarchy complexity class",
  "NP-intermediate": "NP-intermediate complexity class Ladner theorem",
+ "NP^A": "NP relative to oracle A complexity class",
+ "P^A": "P relative to oracle A complexity class",
  "RL": "RL complexity class randomized logspace",
  "AH": "AH complexity class Complexity Zoo",
  "BPP": "BPP complexity class bounded-error probabilistic polynomial time",
@@ -406,5 +408,7 @@
  "BP·PP": "BP·PP complexity class probabilistic",
  "coCSL": "coCSL complexity class complement of context-sensitive languages",
  "APP": "APP approximate polynomial time complexity class",
+ "BQP^A": "BQP relative to oracle A complexity class",
+ "PSPACE^PSPACE": "PSPACE with PSPACE oracle complexity class",
  "BQP_CTC": "BQP_CTC quantum closed timelike curves complexity class"
 }

@@ -12,15 +12,22 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - BC3 (auto)
 - BC7 | BPTC (auto)
 - ETC1 | Ericsson Texture Compression | ETC | iPACKMAN (auto)
-- ASTC | Adaptive scalable texture compression | ASTC HDR | ASTC 5x5 SFLOAT | VK_FORMAT_ASTC_5x5_SFLOAT_BLOCK | ASTC 5x5 SRGB | VK_FORMAT_ASTC_5x5_SRGB_BLOCK | ASTC 5x5 UNORM | VK_FORMAT_ASTC_5x5_UNORM_BLOCK | ASTC 5x5x4 SFLOAT | VK_FORMAT_ASTC_5x5x4_SFLOAT_BLOCK_EXT | ASTC 5x5x4 SRGB | VK_FORMAT_ASTC_5x5x4_SRGB_BLOCK_EXT | ASTC 5x5x4 UNORM | VK_FORMAT_ASTC_5x5x4_UNORM_BLOCK_EXT | ASTC 5x5x5 SFLOAT | VK_FORMAT_ASTC_5x5x5_SFLOAT_BLOCK_EXT | ASTC 5x5x5 SRGB | VK_FORMAT_ASTC_5x5x5_SRGB_BLOCK_EXT | ASTC 5x5x5 UNORM | VK_FORMAT_ASTC_5x5x5_UNORM_BLOCK_EXT | ASTC 6x5 SFLOAT | VK_FORMAT_ASTC_6x5_SFLOAT_BLOCK | ASTC 6x5 SRGB | VK_FORMAT_ASTC_6x5_SRGB_BLOCK | ASTC 6x5 UNORM | VK_FORMAT_ASTC_6x5_UNORM_BLOCK | ASTC 6x5x5 SFLOAT | VK_FORMAT_ASTC_6x5x5_SFLOAT_BLOCK_EXT | ASTC 6x5x5 SRGB | VK_FORMAT_ASTC_6x5x5_SRGB_BLOCK_EXT | ASTC 6x5x5 UNORM | VK_FORMAT_ASTC_6x5x5_UNORM_BLOCK_EXT | ASTC 6x6 SFLOAT | VK_FORMAT_ASTC_6x6_SFLOAT_BLOCK | ASTC 6x6 SRGB | VK_FORMAT_ASTC_6x6_SRGB_BLOCK | ASTC 6x6 UNORM | VK_FORMAT_ASTC_6x6_UNORM_BLOCK | ASTC 6x6x5 SFLOAT | VK_FORMAT_ASTC_6x6x5_SFLOAT_BLOCK_EXT | ASTC 6x6x5 SRGB | VK_FORMAT_ASTC_6x6x5_SRGB_BLOCK_EXT | ASTC 6x6x5 UNORM | VK_FORMAT_ASTC_6x6x5_UNORM_BLOCK_EXT | ASTC 6x6x6 SFLOAT | VK_FORMAT_ASTC_6x6x6_SFLOAT_BLOCK_EXT | ASTC 6x6x6 SRGB | VK_FORMAT_ASTC_6x6x6_SRGB_BLOCK_EXT | ASTC 6x6x6 UNORM | VK_FORMAT_ASTC_6x6x6_UNORM_BLOCK_EXT | ASTC 8x5 SFLOAT | VK_FORMAT_ASTC_8x5_SFLOAT_BLOCK | ASTC 4x4 (auto)
+- ASTC | Adaptive scalable texture compression | ASTC HDR | ASTC 5x5 SFLOAT | VK_FORMAT_ASTC_5x5_SFLOAT_BLOCK | ASTC 5x5 SRGB | VK_FORMAT_ASTC_5x5_SRGB_BLOCK | ASTC 5x5 UNORM | VK_FORMAT_ASTC_5x5_UNORM_BLOCK | ASTC 5x5x4 SFLOAT | VK_FORMAT_ASTC_5x5x4_SFLOAT_BLOCK_EXT | ASTC 5x5x4 SRGB | VK_FORMAT_ASTC_5x5x4_SRGB_BLOCK_EXT | ASTC 5x5x4 UNORM | VK_FORMAT_ASTC_5x5x4_UNORM_BLOCK_EXT | ASTC 5x5x5 SFLOAT | VK_FORMAT_ASTC_5x5x5_SFLOAT_BLOCK_EXT | ASTC 5x5x5 SRGB | VK_FORMAT_ASTC_5x5x5_SRGB_BLOCK_EXT | ASTC 5x5x5 UNORM | VK_FORMAT_ASTC_5x5x5_UNORM_BLOCK_EXT | ASTC 6x5 SFLOAT | VK_FORMAT_ASTC_6x5_SFLOAT_BLOCK | ASTC 6x5 SRGB | VK_FORMAT_ASTC_6x5_SRGB_BLOCK | ASTC 6x5 UNORM | VK_FORMAT_ASTC_6x5_UNORM_BLOCK | ASTC 6x5x5 SFLOAT | VK_FORMAT_ASTC_6x5x5_SFLOAT_BLOCK_EXT | ASTC 6x5x5 SRGB | VK_FORMAT_ASTC_6x5x5_SRGB_BLOCK_EXT | ASTC 6x5x5 UNORM | VK_FORMAT_ASTC_6x5x5_UNORM_BLOCK_EXT | ASTC 6x6 SFLOAT | VK_FORMAT_ASTC_6x6_SFLOAT_BLOCK | ASTC 6x6 SRGB | VK_FORMAT_ASTC_6x6_SRGB_BLOCK | ASTC 6x6 UNORM | VK_FORMAT_ASTC_6x6_UNORM_BLOCK | ASTC 6x6x5 SFLOAT | VK_FORMAT_ASTC_6x6x5_SFLOAT_BLOCK_EXT | ASTC 6x6x5 SRGB | VK_FORMAT_ASTC_6x6x5_SRGB_BLOCK_EXT | ASTC 6x6x5 UNORM | VK_FORMAT_ASTC_6x6x5_UNORM_BLOCK_EXT | ASTC 6x6x6 SFLOAT | VK_FORMAT_ASTC_6x6x6_SFLOAT_BLOCK_EXT | ASTC 6x6x6 SRGB | VK_FORMAT_ASTC_6x6x6_SRGB_BLOCK_EXT | ASTC 6x6x6 UNORM | VK_FORMAT_ASTC_6x6x6_UNORM_BLOCK_EXT | ASTC 8x5 SFLOAT | VK_FORMAT_ASTC_8x5_SFLOAT_BLOCK | ASTC 4x4 | ASTC 3D | ASTC LDR | Scalable Texture Compression (auto)
 - S3TC | S3 Texture Compression | DXTC | DXTn (auto)
 
 ## Memory leak
-- PVRTC | PowerVR Texture Compression | PVRTC2 (auto)
+- PVRTC | PowerVR Texture Compression | PVRTC2 | PVRTC 2bpp | PVRTC 4bpp | PVRTC1 (auto)
+- Arm Frame Buffer Compression (AFBC) | ARM Frame Buffer Compression | AFBC (auto)
+- Dreamcast VQ (auto)
 
 ## Race condition
 - Basis Universal | BasisU (auto)
 - DXT5 YCoCg | YCoCg DXT5 (auto)
+- Block Truncation Coding (auto)
+- Color Cell Compression | CCC (auto)
+- PACKMAN (auto)
+- UASTC HDR (auto)
+- Xbox 360 CTX1 (auto)
 
 ## Heisenbug
 - S2TC | Super Simple Texture Compression (auto)
@@ -30,13 +37,13 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - RGBM (auto)
 - ETC1S (auto)
 - Neural Texture Compression | NTC (auto)
-- ETC2 | RGB ETC2 | 22.1. Format RGB ETC2 | sRGB RGB ETC2 | 22.2. Format RGB ETC2 with sRGB encoding | RGBA ETC2 | 22.3. Format RGBA ETC2 | sRGB RGBA ETC2 | 22.4. Format RGBA ETC2 with sRGB encoding | RGB ETC2 with punchthrough alpha | 22.9. Format RGB ETC2 with punchthrough alpha | ETC2 RGBA8 | RGBA Compressed ETC2 (auto)
-- ATC | ATITC | Adreno Texture Compression | ATI Texture Compression (auto)
+- ETC2 | RGB ETC2 | 22.1. Format RGB ETC2 | sRGB RGB ETC2 | 22.2. Format RGB ETC2 with sRGB encoding | RGBA ETC2 | 22.3. Format RGBA ETC2 | sRGB RGBA ETC2 | 22.4. Format RGBA ETC2 with sRGB encoding | RGB ETC2 with punchthrough alpha | 22.9. Format RGB ETC2 with punchthrough alpha | ETC2 RGBA8 | RGBA Compressed ETC2 | ETC2 punchthrough alpha (auto)
+- ATC | ATITC | Adreno Texture Compression | ATI Texture Compression | ATC Explicit Alpha | Adreno ATC Explicit Alpha (auto)
 - DXT3 | BC2 (auto)
 - EAC | EAC RG11 | Unsigned R11 EAC | 22.5. Format Unsigned R11 EAC | Unsigned RG11 EAC | 22.6. Format Unsigned RG11 EAC | Signed R11 EAC | 22.7. Format Signed R11 EAC | Signed RG11 EAC | 22.8. Format Signed RG11 EAC | EAC R11 | R Compressed EAC 4 bit (auto)
-- BC4 | ATI1N | LATC1 | BC4 unsigned | 19.1. BC4 unsigned | BC4 signed | 19.2. BC4 signed | RGTC1 (auto)
+- BC4 | ATI1N | LATC1 | BC4 unsigned | 19.1. BC4 unsigned | BC4 signed | 19.2. BC4 signed | RGTC1 | DXT5A (auto)
 - BC5 | ATI2N | BC5 unsigned | 19.3. BC5 unsigned | BC5 signed | 19.4. BC5 signed | RGTC2 (auto)
-- BC6H | BPTC float (auto)
+- BC6H | BPTC float | BC6H SF16 | BC6H UF16 (auto)
 - QTC (auto)
 - UASTC (auto)
 - 3Dc | ATI2 | Block Compression 5 (auto)
@@ -48,8 +55,11 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - DXT2 (auto)
 - DXT4 (auto)
 - DXN (auto)
-- CMPR (auto)
+- CMPR | Wii CMPR (auto)
 - Morton-ordered block schemes (auto)
+- AFRC (auto)
+- XUASTC (auto)
+- Xbox 360 DXT3A (auto)
 
 ## Bit Flip
 - FXT1
@@ -58,3 +68,5 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 ## Inbox
 - VQ texture (suggested: race)
 - ETC2 RGB8A1 (punch-through alpha) | RGB + 1-bit Alpha Compressed ETC2 4 bits (suggested: race)
+- ETC1A4 | 3DS ETC1A4 (suggested: race)
+- ASTC HDR 6x6 Intermediate (suggested: heisenbug)

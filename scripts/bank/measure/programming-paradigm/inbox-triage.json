@@ -1,4 +1,13 @@
 {
+ "Context-oriented programming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Context-oriented programming is a recognised paradigm with literature (Hirschfeld et al.)."
+  }
+ ],
  "EUP": [
   {
    "first_why": "EUP likely Enterprise Unified Process or end-user programming; ambiguous, not clearly a paradigm.",
@@ -23,6 +32,25 @@
    "why": "Named paradigm in literature, variant style of language-oriented programming"
   }
  ],
+ "Join calculus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Join calculus is a process calculus and model of concurrent computation; scope includes process calculi."
+  }
+ ],
+ "Linda": [
+  {
+   "of": "Linda tuple spaces",
+   "outcome": "left: alias of 'Linda tuple spaces', which is no tiered answer",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Linda is the coordination language/model; scope lists Linda tuple spaces as the answer."
+  }
+ ],
  "Natural language programming": [
   {
    "first_why": "Natural language programming is a recognised idea, but its status as a paradigm is questionable.",
@@ -45,6 +73,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:49 UTC",
    "why": "Origami programming (Gibbons fold/unfold style) is named; FOSD origami categorised paradigm"
+  },
+  {
+   "first_why": "FOSD origami is a feature-oriented software development technique; paradigm status unclear, listed in the paradigm category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Origami programming (Gibbons fold/unfold style) is named; FOSD origami categorised paradigm"
   }
  ],
  "Petri net": [
@@ -58,6 +96,17 @@
    "verdict": "alias",
    "when": "2026-12-18 02:49 UTC",
    "why": "Petri net model of computation; scope example is Petri-net-based"
+  },
+  {
+   "first_why": "Petri-net-based is an example paradigm, but bare 'Petri net' is a model, not clearly a programming style.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Petri-net-based",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Petri net model of computation; scope example is Petri-net-based"
   }
  ],
  "Quantum computing": [
@@ -70,6 +119,17 @@
    "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
    "verdict": "alias",
    "when": "2026-12-18 02:49 UTC",
+   "why": "Listed on paradigm page; players mean quantum programming"
+  },
+  {
+   "first_why": "Quantum programming is in scope; 'Quantum computing' is the hardware/field, not the paradigm name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "quantum",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 05:48 UTC",
    "why": "Listed on paradigm page; players mean quantum programming"
   }
  ],
@@ -85,6 +145,18 @@
    "why": "ROOP is a language name, not a paradigm"
   }
  ],
+ "Self-adjusting computation": [
+  {
+   "first_why": "Self-adjusting computation is a recognised model (Acar) but is arguably a technique; owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Acar's named model of computation; languages like Delta ML and CEAL are built on it"
+  }
+ ],
  "Shared memory": [
   {
    "outcome": "rejected",
@@ -92,6 +164,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:49 UTC",
    "why": "Shared memory is a concurrency mechanism/model of communication, not a programming paradigm."
+  }
+ ],
+ "constraint imperative programming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 05:48 UTC",
+   "why": "Constraint imperative programming is a named paradigm (Freeman-Benson, Borning) in the literature."
   }
  ]
 }

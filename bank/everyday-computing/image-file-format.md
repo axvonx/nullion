@@ -45,10 +45,11 @@ id: image-file-format · domain: everyday-computing · status: approved
 - JPEG-LS (auto)
 - NEF | Nikon Electronic Format (auto)
 - ORF | Olympus Raw Format | Olympus ORF (auto)
-- PSP (auto)
+- PSP | Paint Shop Pro (auto)
 - RAF | Fuji RAW (auto)
 - Radiance HDR | Radiance (auto)
 - X3F (auto)
+- OpenDocument Graphics (ODG) | application/vnd.oasis.opendocument.graphics | ODG | OpenDocument Drawing | OpenDocument Graphics (auto)
 
 ## Race condition
 - FLIF | Free Lossless Image Format | Image/flif (auto)
@@ -72,7 +73,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - DICOM | DCM | Digital Imaging and Communications in Medicine (auto)
 - DjVu | DjView | Image/vnd.djvu (auto)
 - ECW | Enhanced Compression Wavelet (auto)
-- EPSI (auto)
+- EPSI | Encapsulated PostScript Interchange (auto)
 - ERF | Epson RAW Format (auto)
 - HP-GL (auto)
 - MPO | Multi Picture Object (auto)
@@ -104,6 +105,8 @@ id: image-file-format · domain: everyday-computing · status: approved
 - G3 fax | Group 3 fax (auto)
 - Karbon | vnd.kde.karbon (auto)
 - OpenDocument Image (ODI) | application/vnd.oasis.opendocument.image (auto)
+- GEM Metafile (auto)
+- PFM | Portable Float Map (auto)
 
 ## Heisenbug
 - PICT | PICtor PIC | PICtor PIC image format | .pct | Apple Macintosh QuickDraw/PICT file | QuickDraw/PICT | Macintosh PICT Image (auto)
@@ -125,7 +128,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - HRZ (auto)
 - XPM | X PixMap | X11 Pixel Map | X Pixelmap (auto)
 - ILBM | Interchange File Format | Interleaved Bitmap | .lbm | IFF-ILBM | IFF Interleaved Bitmap | Amiga ILBM (auto)
-- CGM | Computer Graphics Metafile | ISO/IEC 8632 | ISO 8632 (auto)
+- CGM | Computer Graphics Metafile | ISO/IEC 8632 | ISO 8632 | WebCGM (auto)
 - PCD | Photo CD (auto)
 - JPEG XT (auto)
 - DPX | Digital Picture Exchange | SMPTE DPX | Digital Moving-Picture Exchange (auto)
@@ -137,7 +140,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - Ultra HDR | Ultra HDR image format (auto)
 - Cineon | Kodak Cineon (auto)
 - JBIG | Joint Bi-level Image Experts Group | .jbg | .bie | T.82 | ISO/IEC 11544 | ITU T.82 (auto)
-- PlayStation TIM (auto)
+- PlayStation TIM | PSX TIM (auto)
 - SPIFF | Still Picture Interchange File Format (auto)
 - PAM | Portable Arbitrary Map (auto)
 - WPG | WordPerfect Graphics (auto)
@@ -183,7 +186,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 - MBM (auto)
 - OTA | OTA bitmap (auto)
 - Segmented Hyper Graphics | SHG (auto)
-- ODG (auto)
 - KDE Kontour | application/vnd.kde.kontour (auto)
 - DECE graphic | image/vnd.dece.graphic (auto)
 - EDMICS MMR | image/vnd.fujixerox.edmics-mmr (auto)
@@ -204,7 +206,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 
 ## Inbox
 - DICONDE (suggested: heisenbug)
-- OpenDocument Graphics (suggested: race)
 - WDP (Windows Media Photo) | WDP (suggested: race)
 - Drawoble (suggested: heisenbug)
 - 3GPP EMS black-and-white picture (large) | application/vnd.3gpp.pic-bw-large (suggested: heisenbug)
@@ -215,7 +216,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 - ImmerVision IVP | application/vnd.immervision-ivp (suggested: heisenbug)
 - ImmerVision IVU | application/vnd.immervision-ivu (suggested: heisenbug)
 - KDE Karbon | application/vnd.kde.karbon (suggested: heisenbug)
-- OpenDocument Graphics (ODG) | application/vnd.oasis.opendocument.graphics (suggested: leak)
 - RS-274X (Gerber) | application/vnd.rs-274x (suggested: race)
 - 3GPP EMS large black-and-white picture (vnd.3gpp.pic-bw-large) | vnd.3gpp.pic-bw-large (suggested: heisenbug)
 - 3GPP EMS small black-and-white picture (vnd.3gpp.pic-bw-small) | vnd.3gpp.pic-bw-small (suggested: heisenbug)
@@ -223,4 +223,3 @@ id: image-file-format · domain: everyday-computing · status: approved
 - vnd.drawoble.drawing+zip (suggested: heisenbug)
 - vnd.imgformats.ssimf (suggested: heisenbug)
 - OpenDocument Image | vnd.oasis.opendocument.image (suggested: race)
-- DRG | Digital raster graphic (suggested: heisenbug)

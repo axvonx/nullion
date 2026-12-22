@@ -45,6 +45,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Amiberry": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "AppleWin": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -260,6 +268,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ColEm": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Cxbx-Reloaded": [
   {
    "source": "model memory",
@@ -268,12 +284,36 @@
    "when": "2026-12-06"
   }
  ],
+ "DOSBox": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Daphne": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Delta": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_game_console_emulators",
    "text": "Delta",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Demul": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "DuckStation": [
@@ -385,6 +425,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Flex-ES": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "GNGB": [
   {
    "source": "https://blends.debian.org/games/tasks/emulator",
@@ -422,6 +470,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Genesis Plus GX": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "GnGeo": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "GoSpeccy": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -436,6 +500,14 @@
    "text": "Hoxs64",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hypseus Singe": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "JSSpeccy": [
@@ -468,6 +540,22 @@
    "text": "KLH10",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kawaks": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Lime3DS": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "LinApple": [
@@ -518,12 +606,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Model 2 Emulator": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "NO$GBA": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Nanowasp": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "Nanowasp",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Nebula": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Neko Project II": [
@@ -542,12 +654,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Nintendulator": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Nonpareil": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "Nonpareil",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "NullDC": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Ootake": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Oricutron": [
@@ -589,6 +725,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ProSystem": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Q": [
   {
    "source": "https://en.wikipedia.org/wiki/Q_%28emulator%29",
@@ -603,6 +747,14 @@
    "text": "QPC II",
    "via": "authority-finds.py (emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Raine": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "RealSpectrum": [
@@ -675,6 +827,14 @@
    "text": "Atari ST hardware/software package",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Supermodel": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "TiEmu": [
@@ -851,12 +1011,28 @@
    "when": "2026-12-06"
   }
  ],
+ "jzIntv": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "plus4emu": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "plus4emu",
    "via": "authority-finds.py (emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "puNES": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "uBee512": [

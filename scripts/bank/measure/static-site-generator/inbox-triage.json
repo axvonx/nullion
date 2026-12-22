@@ -18,6 +18,28 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "UmiJS React framework; exportStatic prerenders static HTML; jamstack.org lists it as generator"
+  },
+  {
+   "first_why": "Listed in jamstack generators, but Umi is a React app framework; static-site status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "UmiJS React framework; exportStatic prerenders static HTML; jamstack.org lists it as generator"
+  }
+ ],
+ "Zine": [
+  {
+   "first_why": "Zine exists as a Python-based static site generator? Unverified; no source, may be namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 06:00 UTC",
+   "why": "Zine is a real Zig static site generator by Loris Cro; Wikipedia hit is namesake."
   }
  ]
 }

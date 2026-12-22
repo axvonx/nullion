@@ -116,6 +116,15 @@
    "why": "Dapptools' dapp test runs and reports Solidity tests."
   }
  ],
+ "Detox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Detox is a real gray-box end-to-end test framework for mobile apps (Wix)."
+  }
+ ],
  "ECATT": [
   {
    "outcome": "accepted",
@@ -143,6 +152,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 02:55 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:03 UTC",
    "why": ""
   }
  ],
@@ -173,6 +189,15 @@
    "why": "FsUnit is an F# assertion/matcher syntax layer over NUnit/xUnit, not a runner."
   }
  ],
+ "Godog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Godog is the official Cucumber BDD framework for Go."
+  }
+ ],
  "Java Device Test Suite": [
   {
    "outcome": "accepted",
@@ -201,6 +226,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "LBRTW UT is a Wikipedia-listed unit testing framework."
+  }
+ ],
+ "LLVM lit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "LLVM lit is LLVM's test runner/harness, analogous to DejaGnu."
   }
  ],
  "Legland's MUnit": [
@@ -243,6 +277,24 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "A continuous integration service, which the scope excludes."
+  }
+ ],
+ "PropEr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "PropEr is an Erlang property-based testing framework, like QuickCheck."
+  }
+ ],
+ "Proptest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Proptest is a Rust property-based testing framework."
   }
  ],
  "Puppetry": [
@@ -315,6 +367,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:55 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 06:03 UTC",
+   "why": ""
   }
  ],
  "Sahi": [
@@ -351,6 +410,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "API testing tool that defines, runs and reports test suites."
+  }
+ ],
+ "Solaris Test Framework": [
+  {
+   "first_why": "Solaris Test Framework existed historically (STF) but name is uncertain; owner should check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "STF: OpenSolaris test harness that ran the Solaris Test Collection suites."
   }
  ],
  "Spec Explorer": [
@@ -396,6 +467,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "SureAssert is a Java unit testing tool listed on Wikipedia."
+  }
+ ],
+ "TAEF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "TAEF is Microsoft's Test Authoring and Execution Framework for Windows."
   }
  ],
  "TBrun": [
@@ -569,6 +649,24 @@
    "why": "Browser automation driver; tests run under RSpec and similar runners."
   }
  ],
+ "WebdriverIO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "WebdriverIO is a real end-to-end test runner framework, not just a driver."
+  }
+ ],
+ "blktests": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "blktests is the Linux block layer test framework."
+  }
+ ],
  "go test": [
   {
    "of": "Go's testing package",
@@ -577,6 +675,52 @@
    "verdict": "alias",
    "when": "2026-12-18 02:55 UTC",
    "why": "go test runs Go's testing package tests; same answer."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Go's testing runner, listed on Wikipedia's unit testing frameworks list; scope names Go's testing package."
+  }
+ ],
+ "jtreg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "jtreg is the OpenJDK regression test harness."
+  }
+ ],
+ "kvm-unit-tests": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "kvm-unit-tests is a real KVM test suite and framework for hypervisor testing."
+  }
+ ],
+ "pg_regress": [
+  {
+   "first_why": "pg_regress is PostgreSQL's regression test driver; borderline between harness and per-project suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "Named PostgreSQL regression harness, reused by extensions via PGXS; runs and reports tests."
+  }
+ ],
+ "xfstests": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
+   "verdict": "accept",
+   "when": "2026-12-22 06:03 UTC",
+   "why": "xfstests is the filesystem test suite and harness for Linux."
   }
  ]
 }

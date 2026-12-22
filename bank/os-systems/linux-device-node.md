@@ -43,9 +43,21 @@ id: linux-device-node · domain: os-systems · status: approved
 
 ## Memory leak
 - /dev/uinput | uinput | /dev/input/uinput (auto)
+- /dev/dri/renderD128 (auto)
+- /dev/snd/seq (auto)
+- /dev/vsock (auto)
 
 ## Race condition
 - /dev/i2o/ctl | /dev/i2o* (auto)
+- /dev/cpu_dma_latency (auto)
+- /dev/kfd | Kernel Fusion Driver (auto)
+- /dev/sev (auto)
+- /dev/sgx_enclave (auto)
+- /dev/snd/timer (auto)
+- /dev/ublk-control (auto)
+- /dev/udmabuf (auto)
+- /dev/vga_arbiter (auto)
+- /dev/vhci (auto)
 
 ## Heisenbug
 - /dev/crash (auto)
@@ -118,7 +130,7 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/spi0 | /dev/spi1 (auto)
 - /dev/perfctr (auto)
 - /dev/rfcomm0 | /dev/rfcomm1 (auto)
-- /dev/ptmx | ptmx (auto)
+- /dev/ptmx | ptmx | /dev/pts/ptmx (auto)
   note: The pseudo-terminal multiplexer: each open hands out a fresh pty pair.
 - /dev/kmem (auto)
   note: Kernel virtual memory as a file, finally removed from Linux in 5.13.
@@ -133,6 +145,12 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/agpgart (auto)
 - /dev/dri/card0 | /dev/dri/card1 | card0 (auto)
 - /dev/X0R (auto)
+- /dev/capi20 (auto)
+- /dev/infiniband/rdma_cm | RDMA communication manager (auto)
+- /dev/nvme-fabrics (auto)
+- /dev/rawctl (auto)
+- /dev/ubi_ctrl (auto)
+- /dev/vcsu (auto)
 
 ## Bit Flip
 - /dev/scanners/cuecat

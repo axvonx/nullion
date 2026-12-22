@@ -9,6 +9,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Goldmont-based low-power line codename; scope admits low-power line codenames like Coffee Lake"
+  },
+  {
+   "first_why": "Goldmont-based SoC codename; platform versus core unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Goldmont-based low-power line codename; scope admits low-power line codenames like Coffee Lake"
   }
  ],
  "Arrandale": [
@@ -20,6 +30,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Westmere mobile core codename Intel uses, like Dothan or Northwood"
+  },
+  {
+   "first_why": "Westmere-based mobile processor codename, not clearly a core design",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Westmere mobile core codename Intel uses, like Dothan or Northwood"
   }
  ],
@@ -55,6 +75,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Nehalem desktop core codename, analogous to listed Northwood or Coppermine"
+  },
+  {
+   "first_why": "Nehalem desktop processor codename; core versus product unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Nehalem desktop core codename, analogous to listed Northwood or Coppermine"
   }
  ],
  "Cedarview": [
@@ -66,6 +96,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Saltwell Atom core codename for a low-power line"
+  },
+  {
+   "first_why": "Saltwell-based Atom die codename; core versus product unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Saltwell Atom core codename for a low-power line"
   }
  ],
@@ -91,6 +131,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Westmere desktop core codename, analogous to listed per-line codenames"
+  },
+  {
+   "first_why": "Westmere desktop processor codename; core versus product unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Westmere desktop core codename, analogous to listed per-line codenames"
   }
  ],
  "Clarksfield": [
@@ -102,6 +152,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Nehalem mobile core codename"
+  },
+  {
+   "first_why": "Nehalem mobile processor codename; core versus product unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Nehalem mobile core codename"
   }
  ],
@@ -139,6 +199,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "NetBurst dual-core Xeon core codename, like Prescott or Northwood"
+  },
+  {
+   "first_why": "NetBurst Xeon dual-core codename; core versus product unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "NetBurst dual-core Xeon core codename, like Prescott or Northwood"
   }
  ],
  "Diamondville": [
@@ -150,6 +220,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Bonnell Atom core codename"
+  },
+  {
+   "first_why": "Bonnell-based Atom die codename; core versus product unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Bonnell Atom core codename"
   }
  ],
@@ -174,6 +254,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Tremont-based low-power line codename"
+  },
+  {
+   "first_why": "Tremont-based SoC codename; platform versus core unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Tremont-based low-power line codename"
   }
  ],
@@ -200,6 +290,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Nehalem-EP Xeon core codename"
+  },
+  {
+   "first_why": "Nehalem-EP Xeon codename; core versus product unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Nehalem-EP Xeon core codename"
+  }
+ ],
+ "Gallatin": [
+  {
+   "first_why": "Real Northwood-based P4 EE/Xeon MP core codename; unclear if a separate microarchitecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Intel core codename (Northwood-derived with L3), Xeon MP/P4 EE; distinct named core."
   }
  ],
  "Gemini Lake": [
@@ -224,6 +336,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Westmere six-core core codename; has its own Wikipedia article"
+  },
+  {
+   "first_why": "Westmere-EP six-core die codename; core versus product unclear",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Westmere six-core core codename; has its own Wikipedia article"
   }
  ],
  "Harpertown": [
@@ -235,6 +357,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Penryn-based Xeon core codename"
+  },
+  {
+   "first_why": "Penryn-based Xeon codename; core versus product unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Penryn-based Xeon core codename"
   }
  ],
@@ -260,6 +392,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Core-microarchitecture quad-core codename; has its own Wikipedia article"
+  },
+  {
+   "first_why": "Core-microarchitecture quad-core desktop codename; core versus product unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Core-microarchitecture quad-core codename; has its own Wikipedia article"
+  }
+ ],
+ "Knights Hill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Cancelled Xeon Phi generation Intel publicly named; fits Knights family."
   }
  ],
  "Lakefield": [
@@ -272,6 +423,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Hybrid Sunny Cove and Tremont generation codename, like Alder Lake"
+  },
+  {
+   "first_why": "Hybrid Sunny Cove plus Tremont chip codename; core versus product unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Hybrid Sunny Cove and Tremont generation codename, like Alder Lake"
+  }
+ ],
+ "Lakemont": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Intel Quark's P5-derived x86 core codename, documented by Intel."
   }
  ],
  "Lincroft": [
@@ -296,6 +466,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Nehalem desktop core codename"
+  },
+  {
+   "first_why": "Nehalem desktop processor codename; core versus product unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Nehalem desktop core codename"
+  }
+ ],
+ "Mendocino": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Intel's publicly named Celeron P6 core with on-die L2 cache."
   }
  ],
  "P54C": [
@@ -336,6 +525,18 @@
    "why": "i486-derived packaged product, not a distinct core design"
   }
  ],
+ "Tillamook": [
+  {
+   "first_why": "Real mobile Pentium MMX core codename; may be a die shrink, not a separate design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
+   "why": "Intel mobile Pentium MMX core codename; named shrinks like Deschutes count."
+  }
+ ],
  "Tulsa": [
   {
    "first_why": "NetBurst Xeon dual-core codename; core versus product unclear",
@@ -345,6 +546,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "NetBurst dual-core Xeon core codename"
+  },
+  {
+   "first_why": "NetBurst Xeon dual-core codename; core versus product unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "NetBurst dual-core Xeon core codename"
   }
  ],
@@ -369,6 +580,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Core-microarchitecture Xeon core codename, like Northwood or Deschutes in scope"
+  },
+  {
+   "first_why": "Core-microarchitecture Xeon codename; core versus product unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Core-microarchitecture Xeon core codename, like Northwood or Deschutes in scope"
   }
  ],
@@ -417,6 +638,16 @@
    "run": "precision check 2/10, second sample 0/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Clarkdale (Westmere-based desktop product/die codename, not its own core design.); Bloomfield (Die/product codename for Nehalem-based Core i7-900, not a separate core design; the core is Nehalem.); Lakefield (Hybrid SoC product codename combining Sunny Cove and Tremont cores; not a core design.); Harpertown (Xeon product codename on the Penryn/Core microarchitecture, not a core design itself.); Tulsa (Xeon 7100 die/product codename on NetBurst, not a distinct core design.); Dempsey (Xeon product/die codename on the NetBurst core, not a distinct microarchitecture.); Apollo Lake (SoC/platform codename built on Goldmont; the core design is Goldmont (the article redirects there), so it is an alias.); Elkhart Lake (Tremont-based Atom SoC platform codename; the core design is Tremont.); Lynnfield (Lynnfield is the Nehalem-based desktop Core i5/i7 product codename; the design is Nehalem.); Arrandale (Arrandale is a mobile processor (Westmere-based) product codename, not its own core design; the microarchitecture is Westmere. Listed on the Wikipedia microarchitecture list but as a die/product variant.); Woodcrest (Woodcrest is the Xeon 5100 server product codename using the Core microarchitecture, not a distinct core design.); i860 (The i860 is a RISC processor, not an x86 core design in the intended sense; it is a product line, not a named microarchitecture codename in the Intel CPU core lineage the category covers.); Kentsfield (Kentsfield is the quad-core Core 2 product (two Conroe dies); the microarchitecture is Core, so it is a product/die codename.); Clarksfield (Clarksfield is the mobile quad-core Nehalem product codename, not a distinct core design; microarchitecture is Nehalem.); Cedarview (Cedarview is the Atom platform/die (Saltwell core) for netbooks; the core design is Saltwell, so this is a product/platform variant.); Diamondville (Diamondville is an Atom die/product codename using the Bonnell core; the design is Bonnell, so out as a die variant.); Gainestown (Gainestown is the Nehalem-EP Xeon 5500 server product codename, not a separate core design.); Gulftown (Gulftown is the 6-core Westmere die/product codename (Core i7-980X); the microarchitecture is Westmere, so it is a die variant.)",
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Intel's own RISC core design, from the i486 era"
+  },
+  {
+   "first_why": "Intel RISC design, not x86; scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/5; flagged (stayed in the Inbox): Gallatin (Gallatin was a Pentium 4 Extreme Edition core variant (Northwood-derived, Xeon MP), a die/SKU variant rather than a distinct microarchitecture; not clearly a separate design. Unsure, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:34 UTC",
    "why": "Intel's own RISC core design, from the i486 era"
   }
  ],

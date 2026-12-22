@@ -1,4 +1,61 @@
 {
+ "A5/GMR-1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "GMR-1 satellite phone cipher, LFSR-based stream cipher."
+  }
+ ],
+ "A5/GMR-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "GMR-2 satellite phone cipher, byte-oriented stream cipher."
+  }
+ ],
+ "Geheimschreiber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Listed in scope; Siemens T52 teleprinter cipher machine."
+  }
+ ],
+ "Hagelin M-209": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Named in scope's examples and sub-kinds."
+  }
+ ],
+ "KW-26": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "NSA teleprinter cipher using shift-register keystream XORed with text."
+  }
+ ],
+ "Rockex": [
+  {
+   "first_why": "One-time tape machine; keystream is not generated from a key.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "One-time tape machine; keystream is the tape, not generated from a key."
+  }
+ ],
  "SAVILLE": [
   {
    "first_why": "NSA Type 1 algorithm; structure undisclosed, not confirmed as a stream cipher.",
@@ -9,6 +66,42 @@
    "verdict": "reject",
    "when": "2026-12-18 02:01 UTC",
    "why": "Classified Type 1 algorithm; Wikipedia files it under block ciphers, not stream."
+  }
+ ],
+ "SIGTOT": [
+  {
+   "first_why": "One-time tape teleprinter system; keystream is not generated from a key.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "One-time tape system; scope requires a keystream generated from a key."
+  }
+ ],
+ "Siemens T43": [
+  {
+   "first_why": "One-time tape teleprinter machine; fits the keystream-generated-from-key rule only loosely.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "One-time tape teleprinter; no keystream generator, so outside the scope definition."
+  }
+ ],
+ "TSC-4": [
+  {
+   "first_why": "Identity and cipher design unclear; no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-22 06:01 UTC",
+   "why": "Cannot identify the device or its cipher design; no source."
   }
  ],
  "self-shrinking generator": [

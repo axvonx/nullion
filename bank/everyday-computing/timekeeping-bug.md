@@ -4,7 +4,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - Year 2000 problem | Y2K | Millennium bug | Y2K bug | Y2K problem | Ytwok | Y2K computer bug | Millenium Bug | Y2K glitch | Y2K error | Century date change | Millennium computer bug (auto)
-- Year 2038 problem | Y2038 | Y2038 problem | 2038 problem | Y2K38 | Epochalypse | 2038 bug | 32-bit timestamp overflow | Unix epoch overflow | Unix 2038 problem | Y2.038k | Y2.038K bug | Y2K038 | Friday the 13th bug | Friday the thirteenth bug | Friday 13th bug | Friday 13 bug | Y2.038K problem | Unix 2038 | Unix Millennium Bug | 32-bit Unix time overflow | Unix Year 2038 problem | Y2K38 superbug (auto)
+- Year 2038 problem | Y2038 | Y2038 problem | 2038 problem | Y2K38 | Epochalypse | 2038 bug | 32-bit timestamp overflow | Unix epoch overflow | Unix 2038 problem | Y2.038k | Y2.038K bug | Y2K038 | Friday the 13th bug | Friday the thirteenth bug | Friday 13th bug | Friday 13 bug | Y2.038K problem | Unix 2038 | Unix Millennium Bug | 32-bit Unix time overflow | Unix Year 2038 problem | Y2K38 superbug | Cassandra TTL 2038 problem | MySQL TIMESTAMP 2038 limit (auto)
 - Patriot missile failure at Dhahran | Patriot missile Dhahran failure | Patriot missile bug (auto)
 
 ## Null pointer exception
@@ -15,6 +15,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Cloudflare 2017 leap second | Cloudflare leap second bug (auto)
 - Zune leap-year freeze | Zune bug | Zune 30 bug | Zune leap year bug | Zune freeze | Zune 30 leap-year freeze | Zune 30 (auto)
 - 2106 problem | Y2106 | Y2106 problem (auto)
+- Year 2000 leap year problem (auto)
 
 ## Memory leak
 - Year 0 problem (auto)
@@ -22,13 +23,19 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Year 1900 problem | Y1.9K (auto)
 - Year 2100 problem (auto)
 - PlayStation 3 leap year bug | PS3 leap year bug (auto)
+- 9/9/99 problem (auto)
+- Azure leap day outage | Azure leap day outage 2012 (auto)
+- ISO week-year bug (auto)
+- jiffies wraparound (auto)
 
 ## Race condition
 - Year 2010 problem (auto)
-- Year 1000 problem (auto)
+- Year 1000 problem | Y1K bug (auto)
 - 2015 leap second (auto)
 - Japanese calendar era bug (auto)
 - Year 2011 problem | Y1C problem (auto)
+- HFS 2040 problem (auto)
+- Qantas Amadeus leap second outage (auto)
 
 ## Heisenbug
 - Y2K22 bug | Y2K22 | Y22K | Y2K22 problem (auto)
@@ -38,6 +45,10 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - HFS+ 2040 date rollover | HFS+ (auto)
 - Years 32,768 and 65,536 problems (auto)
 - iOS 1970 brick bug | iOS 1970 bug | 1970 bug (auto)
+- 19100 bug (auto)
+- Airbus A350 149-hour bug (auto)
+- Honda clock 2022 bug (auto)
+- Year 2262 problem | Y2262 problem (auto)
 
 ## Bit Flip
 - Windows NT 49.7-day rollover

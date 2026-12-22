@@ -15,14 +15,16 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 
 ## Memory leak
 - Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm | Corasick (auto)
+- Sellers algorithm (auto)
 
 ## Race condition
 - Galil–Giancarlo algorithm (auto)
 - KMP Skip Search | KMP Skip Search algorithm (auto)
 - Maximal Shift algorithm (auto)
 - Tuned Boyer-Moore algorithm (auto)
-- Turbo-BM algorithm (auto)
+- Turbo-BM algorithm | Turbo Boyer-Moore algorithm (auto)
 - Fischer–Paterson | Fischer (auto)
+- Teddy (auto)
 
 ## Heisenbug
 - Apostolico-Giancarlo | Apostolico–Giancarlo algorithm | Apostolico-Giancarlo algorithm (auto)
@@ -33,7 +35,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Backward DAWG Matching | BDM (auto)
 - McCreight (auto)
 - failure function | prefix function (auto)
-- Turbo-BM (auto)
+- Turbo-BM | Turbo Boyer-Moore (auto)
 - Multiple Shift-And (auto)
 - Franek-Jennings-Smyth | FJS (auto)
 - Backward Oracle Matching (auto)
@@ -60,7 +62,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Raita | Raita algorithm (auto)
 - Levenshtein automaton | Levenshtein automata (auto)
 - Shift-Or | Shift-Or algorithm (auto)
-- Myers' bit-vector algorithm (auto)
+- Myers' bit-vector algorithm | Myers bit-parallel algorithm (auto)
 - Landau-Vishkin (auto)
 - Wu-Manber k-errors (auto)
 - Bitap with errors (auto)
@@ -91,6 +93,8 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - String Matching on Ordered Alphabets | String Matching on Ordered Alphabets algorithm | SMOA (auto)
 - Turbo Reverse Factor algorithm | TRF (auto)
 - Zhu-Takaoka algorithm (auto)
+- Baeza-Yates-Perleberg (auto)
+- r-index (auto)
 
 ## Bit Flip
 - Weiner's algorithm
@@ -98,3 +102,5 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 
 ## Inbox
 - Cole-Gottlieb-Lewenstein (suggested: heisenbug)
+- Karp-Miller-Rosenberg (suggested: race)
+- Ukkonen's cutoff (suggested: heisenbug)

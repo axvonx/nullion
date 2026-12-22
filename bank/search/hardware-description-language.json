@@ -19,6 +19,7 @@
  "Esterel": "Esterel synchronous language hardware",
  "XLS": "Google XLS Accelerated HW Synthesis",
  "Spatial": "Spatial DSL reconfigurable hardware accelerators",
+ "SAFL": "SAFL hardware description language",
  "AHPL": "AHPL A Hardware Programming Language",
  "VerilogCSP": "VerilogCSP hardware description language",
  "Ruby HDL": "Ruby HDL hardware description language",
@@ -92,5 +93,10 @@
  "Calyx": "Calyx compiler infrastructure hardware",
  "DFiant": "DFiant hardware description language Scala",
  "PHDL": "PHDL hardware description language",
+ "CDL": "CDL hardware description language",
+ "DDL": "DDL hardware description language digital design",
+ "HDCaml": "HDCaml OCaml hardware description language",
+ "Hawk": "Hawk hardware description language",
+ "SFL": "SFL hardware description language",
  "Lola": "Lola hardware description language"
 }

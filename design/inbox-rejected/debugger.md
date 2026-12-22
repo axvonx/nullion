@@ -39,3 +39,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - ARM Development Studio 5 (suggested: leak) — Eclipse-based IDE toolchain suite; IDEs as a whole are out.
 - Nexus (suggested: heisenbug) — Nexus is an embedded debug interface standard, not a program.
+
+## 2026-12-22
+
+- Replay (suggested: race) — Generic term for record and replay debugging, not a named program.
+- Time Travel Debugging (suggested: race) — Generic technique name; though WinDbg feature, not a distinct debugger.

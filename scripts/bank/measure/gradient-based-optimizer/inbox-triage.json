@@ -1,4 +1,22 @@
 {
+ "AMSBound": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "AdaBound variant AMSBound (Luo et al. 2019), a named optimizer"
+  }
+ ],
+ "AdamP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "AdamP (Heo et al. 2020), real named Adam variant"
+  }
+ ],
  "Dark": [
   {
    "first_why": "optax.contrib has DoWG and similar; 'Dark' is unclear, possibly a fragment or misparse.",
@@ -9,6 +27,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:29 UTC",
    "why": "Likely the docs theme toggle (Light/Dark), not an optimizer"
+  }
+ ],
+ "EKFAC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "EKFAC is a real named K-FAC variant (George et al. 2018)"
+  }
+ ],
+ "Full-matrix Adagrad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Full-matrix Adagrad is the preconditioned original Adagrad form, named in the paper"
+  }
+ ],
+ "GGT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "GGT (Agarwal et al. 2018) is a real preconditioned optimizer"
   }
  ],
  "Kron": [
@@ -23,6 +68,27 @@
    "why": "PSGD Kron, a named Kronecker-preconditioned gradient optimizer"
   }
  ],
+ "LARC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "LARC is the clipped LARS variant in NVIDIA Apex"
+  }
+ ],
+ "Nero": [
+  {
+   "first_why": "Nero (Liu et al. 2021) exists but name is ambiguous; owner check",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Nero optimizer (Liu et al. 2021), neuron-wise normalized gradient optimizer; real, named."
+  }
+ ],
  "Noisy SGD": [
   {
    "first_why": "Noisy SGD is a real optax transform; unclear if a named optimizer or just a variant.",
@@ -32,6 +98,16 @@
    "run": "precision check 1/3; flagged (stayed in the Inbox): Random coordinate descent (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.); Noisy SGD (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.)",
    "verdict": "accept",
    "when": "2026-12-18 01:29 UTC",
+   "why": "Named SGD variant adding gradient noise (Neelakantan et al.); its own name"
+  },
+  {
+   "first_why": "Noisy SGD is a real optax transform; unclear if a named optimizer or just a variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
    "why": "Named SGD variant adding gradient noise (Neelakantan et al.); its own name"
   }
  ],
@@ -43,6 +119,23 @@
    "verdict": "alias",
    "when": "2026-12-18 01:29 UTC",
    "why": "Version variant of optimistic Adam; scope counts variants under the base answer."
+  },
+  {
+   "of": "Adam",
+   "outcome": "aliased to Adam",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Optax function variant of optimistic Adam; framework symbol, not a distinct name"
+  }
+ ],
+ "Padam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Padam (partially adaptive momentum estimation, Chen & Gu) is a real optimizer"
   }
  ],
  "Polyak step size": [
@@ -67,6 +160,52 @@
    "verdict": "accept",
    "when": "2026-12-18 01:29 UTC",
    "why": "Named gradient method; Wikipedia lists it under Gradient methods"
+  },
+  {
+   "first_why": "Random coordinate descent is a first-order method, but it updates single coordinates and is not a typical named optimizer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "Named gradient method; Wikipedia lists it under Gradient methods"
+  }
+ ],
+ "SAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "SAG, stochastic average gradient, is a named first-order method"
+  }
+ ],
+ "SAGA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "SAGA is a named incremental gradient method (Defazio et al.)"
+  }
+ ],
+ "SVRG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "SVRG, stochastic variance reduced gradient, is a named first-order method"
+  }
+ ],
+ "iRprop+": [
+  {
+   "outcome": "left: the precision guard flagged it (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): iRprop+ (Improved Rprop with weight-backtracking (Igel & Hüsken), a named variant of Rprop; but the variant's own name and spelling make it a hair away from the Rprop entry. Keep as variant with its own name: counts under 'named variants', so member true is defensible. Judged as a distinct named variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 05:30 UTC",
+   "why": "iRprop+ is a named Rprop variant with its own name"
   }
  ]
 }

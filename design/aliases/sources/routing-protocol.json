@@ -1011,6 +1011,13 @@
    "redirect": true,
    "to": "Segment routing"
   },
+  "AODV version 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "AODV-bis": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1113,6 +1120,13 @@
    "redirect": true,
    "to": "Open Shortest Path First"
   },
+  "Banyan VINES RTP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Bgp injection": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1210,6 +1224,13 @@
    "rcats": [],
    "redirect": true,
    "to": "IS-IS"
+  },
+  "ISO Interior Gateway Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Ibgp": {
    "disambiguation": false,
@@ -1424,6 +1445,13 @@
    "redirect": true,
    "to": "Open Shortest Path First"
   },
+  "OSPF version 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "OSPF-TE": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1480,6 +1508,13 @@
    "redirect": true,
    "to": "Protocol-Independent Multicast"
   },
+  "Power-Efficient GAthering in Sensor Information Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Private Network-to-Network Interface over IP": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1522,7 +1557,21 @@
    "redirect": false,
    "to": "Routing"
   },
+  "Routing in Fat Trees": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Scalability Control and Isolation On Next-Generation Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sensor Protocols for Information via Negotiation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
@@ -1536,12 +1585,33 @@
    "redirect": true,
    "to": "Protocol-Independent Multicast"
   },
+  "Threshold sensitive Energy Efficient sensor Network protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VINES Routing Table Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "VRR": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "VRR"
+  },
+  "XNS Routing Information Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "implicit source routing": {
    "disambiguation": false,

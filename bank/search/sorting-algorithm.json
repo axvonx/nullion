@@ -19,6 +19,8 @@
  "cycle sort": "cycle sort sorting algorithm",
  "Powersort": "Powersort merge sorting algorithm",
  "pancake sorting": "pancake sorting algorithm",
+ "AKS sorting network": "AKS sorting network Ajtai Komlós Szemerédi",
+ "Driftsort": "Driftsort Rust sorting algorithm",
  "pdqsort": "pdqsort pattern-defeating quicksort",
  "smoothsort": "smoothsort sorting algorithm",
  "bitonic sort": "bitonic sort sorting network",
@@ -65,5 +67,10 @@
  "Weak-heap sort": "Weak heap sort sorting algorithm",
  "Cartesian tree sort": "Cartesian tree sort sorting algorithm",
  "J sort": "J sort sorting algorithm",
+ "Columnsort": "Columnsort sorting algorithm Leighton",
+ "Grailsort": "Grailsort in-place stable sorting algorithm",
+ "Ipnsort": "Ipnsort Rust unstable sorting algorithm",
+ "IPS4o": "IPS4o In-place Parallel Super Scalar Samplesort",
+ "Shearsort": "Shearsort parallel sorting algorithm mesh",
  "spaghetti sort": "spaghetti sort sorting algorithm"
 }

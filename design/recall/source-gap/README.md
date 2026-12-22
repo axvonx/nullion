@@ -51,7 +51,7 @@ function has no single page to open, so 115 judged `win32-api-function` members 
 ## Sources to add, in order
 
 1. **The authority's own list, where the plan reads something else.** No judging of what is real, only of tier.
-   - `win32-api-function`: MicrosoftDocs/sdk-api (one page per function). 115 of the 121 names the models gave are
+   - `win32-api-function` (**done 2026-12-21**, `scripts/bank/sdk-api.py`): MicrosoftDocs/sdk-api (one page per function). 115 of the 121 names the models gave are
      missing. The repo is 1.2 GB, so take a sparse checkout.
    - `linux-system-call`: the kernel's syscall tables. The plan reads a man-pages mirror last pushed in May 2024.
      23 of the 473 names in the x86 tables were rejected; the other architectures' tables aren't on disk.

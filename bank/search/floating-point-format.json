@@ -13,6 +13,7 @@
  "s10e5": "s10e5 half precision floating point format",
  "Binary Integer Decimal": "IEEE 754 Binary Integer Decimal BID encoding",
  "Minifloat": "minifloat small floating point format",
+ "E8M0": "E8M0 MX scale format floating point",
  "MXFP6": "MXFP6 OCP microscaling 6-bit floating point",
  "Type III unum": "Type III unum universal number format",
  "R11G11B10F": "R11G11B10F packed floating point graphics format",
@@ -67,5 +68,8 @@
  "FP6": "FP6 6-bit floating point format",
  "IEEE 754-2008 binary256": "IEEE 754 binary256 octuple precision floating point format",
  "Largenum": "Largenum floating point format",
+ "Flexpoint": "Flexpoint number format Intel Nervana",
+ "RGB9E5": "RGB9E5 shared exponent texture format",
+ "decimal256": "decimal256 IEEE 754 decimal floating point",
  "Microsoft Binary Format": "Microsoft Binary Format MBF floating point"
 }

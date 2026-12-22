@@ -304,3 +304,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/image-file-format.md: 13.
 - Left for you in the Inbox: 21 (12 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 05:33 UTC (Sonnet; its 3 unsure to Opus, which answered 2; precision check 3/4; flagged (stayed in the Inbox): KDE Karbon (Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): OpenDocument Graphics (ODG), GEM Metafile, PFM.
+- Folded into an existing answer as an alias (1): WebCGM -> CGM.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/image-file-format.md: 1.
+- Left for you in the Inbox: 19 (10 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

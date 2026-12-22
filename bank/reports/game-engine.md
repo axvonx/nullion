@@ -192,6 +192,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/game-engine.md: 7.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 05:27 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 5/6; flagged (stayed in the Inbox): Naughty Dog Engine (Generic studio-plus-engine description, not a public name; no official engine name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Avalanche Engine, Foundation Engine, Telltale Tool, TyranoScript, Xash3D.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/game-engine.md: 3.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `approved`: approval is the owner's call.
