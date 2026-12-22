@@ -36,7 +36,7 @@ function init() {
   const stoneTex = K.canvasTex(64, (x, y) => { const row = Math.floor(y / 8), xo = (x + (row % 2) * 8) % 16; return (y % 8 === 0 || xo === 0) ? 0.35 : 0.8 + 0.2 * h2((x + (row % 2) * 8) >> 4, row); });
   MT = {
     rock: M('rock', '#8a8a8a', { map: rockTex, side: THREE.DoubleSide }), shelf: M('rock', '#303030', { map: rockTex, side: THREE.DoubleSide }), tower: M('tower', Wt, { map: stoneTex }), dark: M('dark', B),
-    lamp: M('lamp', Wt, { emissive: Wt }), crystal: M('crystal', Wt, { emissive: Wt }), sea: M('sky', Wt, { map: seaTex, emissive: '#262626', side: THREE.DoubleSide }),
+    lamp: M('lamp', Wt, { emissive: Wt }), crystal: M('crystal', Wt, { emissive: Wt }), post: M('rock', '#5a5a5a'), sea: M('sky', Wt, { map: seaTex, emissive: '#262626', side: THREE.DoubleSide }),
   };
   MT.lamp.fog = false; MT.sea.fog = false;
   // Z6: the water ceiling is one smooth body of light seen from below: wide soft ripple cells (about 10 m) drifting on two
@@ -123,17 +123,19 @@ function surf(nu, nv, fn, m) {
   return mesh(g, m);
 }
 function buildCavern(G) {
+  const out = {};   // round 15: the sea and the left wall carry title lettering
   // roof
   { const sea = surf(60, 70, (u, v) => { const x = -75 + 190 * u, z = -15 + 215 * v; return [x, ROOF(x, z), z]; }, MT.sea);
     const n = sea.geometry.attributes.normal; for (let i = 0; i < n.count; i++) n.setXYZ(i, 0, -1, 0);   // Z6: one smooth surface, no facet creases
-    sea.castShadow = false; G.add(sea); }
+    sea.castShadow = false; G.add(sea); out.sea = sea; }
   // left wall (Z6: x ~ -68, further off, with a bay), right wall, far wall
   const wl = (y, z) => -68 - 8 * (vn(y * 0.08, z * 0.05) - 0.5) * 2 - 10 * Math.max(0, (z - 80) / 120) - 4 * vn(y * 0.3, z * 0.3);
-  G.add(surf(24, 50, (u, v) => { const y = WATER_Y + (ROOF(-68, -15 + 215 * v) + 2 - WATER_Y) * u, z = -15 + 215 * v; return [wl(y, z), y, z]; }, MT.rock));
+  out.left = surf(24, 50, (u, v) => { const y = WATER_Y + (ROOF(-68, -15 + 215 * v) + 2 - WATER_Y) * u, z = -15 + 215 * v; return [wl(y, z), y, z]; }, MT.rock); G.add(out.left);
   const wr = (y, z) => 78 + 14 * (vn(y * 0.07 + 5, z * 0.05) - 0.5) * 2 + 3 * vn(y * 0.3, z * 0.3);
   G.add(surf(24, 50, (u, v) => { const y = WATER_Y + (ROOF(78, -15 + 215 * v) + 2 - WATER_Y) * u, z = -15 + 215 * v; return [wr(y, z), y, z]; }, MT.rock));
   const wf = (x, y) => 192 + 10 * (vn(x * 0.06, y * 0.09) - 0.5) * 2 + 3 * vn(x * 0.3, y * 0.3);
   G.add(surf(48, 20, (u, v) => { const x = -75 + 190 * u, y = WATER_Y + (ROOF(x, 190) + 3 - WATER_Y) * v; return [x, y, wf(x, y)]; }, MT.rock));
+  return out;
 }
 function buildLanding(G) {
   // the shore we stand on: a shelf of rock at y 0 with a few stone steps down into the sea, rubble round its lip
@@ -184,11 +186,110 @@ function buildDepth(G) {
   for (let k = 0; k < 4; k++) { const m = mesh(new THREE.CylinderGeometry(0.5 - k * 0.1, 0.62 - k * 0.1, 0.5, 7), MT.tower); m.position.copy(V(I2.x, WATER_Y + 1.7 + k * 0.5, I2.z)); G.add(m); }
   const cp = new THREE.PointLight(0xffffff, 2, 10, 1.4); cp.position.copy(V(I2.x, WATER_Y + 4.2, I2.z - 1)); G.add(cp);
 }
+// ---- round 15, titles (two since round 17): the layer's name in the world, variants (descriptor `titles`), each in its own group, the
+// shown one picked every frame from window.SP_TITLE['ring-3'] and window.SP_TITLE_MODE (Daily "Ring −3", Endless
+// "Management Engine"). The lettering is laid out in game pixels of the picked shot (from the landing): one texel is one
+// pixel there, so the letters stay crisp at 300x170; in other shots they are seen in perspective, as they would be.
+const TITLE_NAMES = { daily: 'Ring \u22123', endless: 'Management Engine' };
+// Round 17: the letters are the game's own title face (window.TK; this file's own TK is the tower's size). Its hyphen is a
+// full-width bar on the middle row, as wide as a digit, so it reads as the minus of Ring −3 and '−' maps to it.
+const LK = window.TK, titleText = (mode) => LK.cased('ring-3', TITLE_NAMES[mode], 'upper').replace(/\u2212/g, '-');
+const asMask = (m) => ({ w: m.w, h: m.h, a: m.bits });   // the kit's { w, h, bits } as this file's { w, h, a }
+const PICK_CAM = { vx: 215, vy: 142, f: 96, eye: 1.6 };   // DEF + thumbs[0] (the owner's picked shot)
+// pad a mask by one pixel and mark (value 2) the pixels all round each letter
+function ringed(m) {
+  const w = m.w + 2, h = m.h + 2, a = new Uint8Array(w * h);
+  for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) a[(y + 1) * w + x + 1] = m.a[y * m.w + x];
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (a[y * w + x] === 1) for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { const i = (y + dy) * w + x + dx; if (x + dx >= 0 && x + dx < w && y + dy >= 0 && y + dy < h && a[i] === 0) a[i] = 2; }
+  return { w, h, a };
+}
+// a board face: the mask centred in a w x h panel with a one-pixel line inset `inset` from its edge (value 2)
+function panel(m, w, h, inset) {
+  const a = new Uint8Array(w * h), ox = Math.floor((w - m.w) / 2), oy = Math.floor((h - m.h) / 2);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if ((x === inset || x === w - 1 - inset) && y >= inset && y <= h - 1 - inset || (y === inset || y === h - 1 - inset) && x >= inset && x <= w - 1 - inset) a[y * w + x] = 2;
+  for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.a[y * m.w + x]) a[(y + oy) * w + x + ox] = 1;
+  return { w, h, a };
+}
+// lettering drawn on a surface: each fragment finds its pixel in the picked shot and reads the mask there.
+// lum: [letter, mark, rest] grey values; rest < 0 leaves the surface showing (discard).
+function letterMat(pv, m, x0, y0, lum) {
+  const data = new Uint8Array(m.w * m.h * 4); for (let i = 0; i < m.w * m.h; i++) { data[i * 4] = m.a[i] === 1 ? 255 : 0; data[i * 4 + 1] = m.a[i] === 2 ? 255 : 0; data[i * 4 + 3] = 255; }
+  const tex = new THREE.DataTexture(data, m.w, m.h, THREE.RGBAFormat); tex.magFilter = tex.minFilter = THREE.NearestFilter; tex.needsUpdate = true;
+  const mt = new THREE.ShaderMaterial({ side: THREE.DoubleSide, fog: false,
+    uniforms: { pv: { value: pv }, map: { value: tex }, rect: { value: new THREE.Vector4(x0, y0, m.w, m.h) }, lum: { value: new THREE.Vector3(...lum) } },
+    vertexShader: 'varying vec3 vW; void main() { vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
+    fragmentShader: `uniform mat4 pv; uniform sampler2D map; uniform vec4 rect; uniform vec3 lum; varying vec3 vW;
+      void main() {
+        vec4 c = pv * vec4(vW, 1.0); vec2 n = c.xy / c.w;
+        vec2 p = floor(vec2((n.x * 0.5 + 0.5) * ${K.W.toFixed(1)}, (0.5 - n.y * 0.5) * ${K.H.toFixed(1)})) - rect.xy;
+        vec2 tx = vec2(0.0);
+        if (p.x >= 0.0 && p.y >= 0.0 && p.x < rect.z && p.y < rect.w) tx = texture2D(map, (p + 0.5) / rect.zw).rg;
+        float v = tx.r > 0.5 ? lum.x : tx.g > 0.5 ? lum.y : lum.z;
+        if (v < 0.0) discard;
+        gl_FragColor = vec4(vec3(v), 1.0);
+      }` });
+  mt.userData.band = PAL.band('lamp'); mt.userData.onFlags = () => {};
+  return mt;
+}
+// a mesh carrying lettering: no shadows, and nothing in the kit's id pass (so no outline or crease of its own)
+function lettered(geo, mt) {
+  const o = new THREE.Mesh(geo, mt); o.frustumCulled = false; o.castShadow = o.receiveShadow = false; o.renderOrder = 1;
+  o.onBeforeRender = (rd, sc, cam, g, mtl) => g.setDrawRange(0, mtl === mt ? Infinity : 0);
+  return o;
+}
+function buildTitles(G, cav) {
+  const cam0 = K.pinhole(new THREE.PerspectiveCamera(), { ...PICK_CAM, near: 0.15, far: 400 });
+  const pv = new THREE.Matrix4().multiplyMatrices(cam0.projectionMatrix, cam0.matrixWorldInverse);
+  const { vx, vy, f, eye } = PICK_CAM, wx = (sx, z) => ((sx - vx) * z) / f, wy = (sy, z) => eye + ((vy - sy) * z) / f;
+  const groups = {};
+  const add = (id, mode, g) => { g.visible = false; G.add(g); (groups[id] ??= {})[mode] = g; };
+  for (const mode of ['daily', 'endless']) {
+    // T1 (round 17): a quay nameboard on two posts at the landing, left of the stair: an enamel pier sign, white letters
+    // and a white line fired on a black face inside a raised iron frame, a hooded lamp on a bracket over it. The face is a
+    // real lit surface whose texture is one texel per screen pixel in the picked shot (it faces the camera square on).
+    {
+      const g = new THREE.Group(), Z = 6.6, words = titleText(mode).split(' ');
+      const m = asMask(mode === 'daily' ? LK.scale(LK.mask(words.join(' '), { gap: 2 }), 2) : LK.lines(words, { gap: 2 }, 4));
+      const pw = m.w + 16, ph = m.h + 12, sx1 = 190, sy1 = 133, sx0 = sx1 - pw, sy0 = sy1 - ph;
+      const x0 = wx(sx0, Z), x1 = wx(sx1, Z), yt = wy(sy0, Z), yb = wy(sy1, Z), r = 0.07;
+      const pm = panel(m, pw, ph, 3), cv = document.createElement('canvas'); cv.width = pw; cv.height = ph;
+      const cg = cv.getContext('2d'); cg.fillStyle = '#161616'; cg.fillRect(0, 0, pw, ph); cg.fillStyle = '#f0f0f0';
+      for (let i = 0; i < pw * ph; i++) if (pm.a[i]) cg.fillRect(i % pw, (i / pw) | 0, 1, 1);
+      const tx = LK.texture(THREE, cv); tx.userData.colour = false;
+      const face = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, yt - yb), mat(PAL.band('tower'), '#ffffff', { map: tx }));
+      face.position.copy(V((x0 + x1) / 2, (yt + yb) / 2, Z - 0.005)); face.receiveShadow = true; g.add(face);
+      g.add(K.box(x0 - r, x1 + r, yb - r, yt + r, Z, Z + 0.12, MT.post));                                    // the iron back and frame
+      for (const [a0, a1, b0, b1] of [[x0 - r, x1 + r, yt, yt + r], [x0 - r, x1 + r, yb - r, yb], [x0 - r, x0, yb, yt], [x1, x1 + r, yb, yt]]) g.add(K.box(a0, a1, b0, b1, Z - 0.05, Z, MT.post));
+      for (const px of [x0 + 0.5, x1 - 0.5]) g.add(K.box(px - 0.09, px + 0.09, -1.6, yb - r, Z + 0.02, Z + 0.16, MT.post));
+      const bx = (x0 + x1) / 2;
+      g.add(K.box(bx - 0.04, bx + 0.04, yt + r, yt + 0.55, Z + 0.02, Z + 0.1, MT.post), K.box(bx - 0.04, bx + 0.04, yt + 0.47, yt + 0.55, Z - 0.5, Z + 0.02, MT.post));
+      g.add(K.box(bx - 0.2, bx + 0.2, yt + 0.36, yt + 0.5, Z - 0.62, Z - 0.34, MT.post));
+      const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.07, 8, 6), MT.lamp); bulb.position.copy(V(bx, yt + 0.33, Z - 0.48)); g.add(bulb);
+      const pl = new THREE.PointLight(0xffffff, 18, 6, 1.2); pl.castShadow = false; pl.position.copy(V(bx, yt + 0.1, Z - 1.6)); g.add(pl);
+      add('T1', mode, g);
+    }
+    // T2 (round 17: the game's title face, a glyph pixel two screen pixels): thrown onto the underside of the sea by a lantern projector on the landing beside us: letters of light in the
+    // water overhead, wide-spaced pixel capitals (a magic-lantern slide); a one-pixel dark ring keeps them off the bright cells
+    {
+      const g = new THREE.Group();
+      const words = titleText(mode).split(' '), m = ringed(asMask(LK.scale(mode === 'daily' ? LK.mask(words.join(' '), { gap: 2 }) : LK.lines(words, { gap: 2 }, 3), 2)));
+      const sx0 = Math.round(118 - m.w / 2), sy0 = Math.round(30 - m.h / 2);
+      g.add(lettered(cav.sea.geometry.clone().translate(0, -0.2, 0), letterMat(pv, m, sx0, sy0, [4.0, 0.1, -1])));
+      add('T2', mode, g);
+    }
+  }
+  return () => {
+    const cur = window.SP_TITLE?.['ring-3'] ?? 'T1', mode = window.SP_TITLE_MODE === 'endless' ? 'endless' : 'daily';
+    if (!groups[cur]) throw new Error(`ring-3 titles: no title ${cur}`);
+    for (const id in groups) for (const md in groups[id]) groups[id][md].visible = id === cur && md === mode;
+  };
+}
 const worlds = new Map();
+LK.onCase('ring-3', () => worlds.clear());
 function world(P) {
   init();
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
-  buildCavern(G); buildLanding(G); buildDepth(G);
+  const cav = buildCavern(G); buildLanding(G); buildDepth(G);
   const ly = buildIsland(G);
   // the sea: the kit's shared water (dark, glossy, rippled, glints from the lamps), a bright line where it meets the rock
   const ws = K.waterSurface(-48, 76, -6, 188, WATER_Y, MT.water, MT.edge, { edgeW: 0.5, edges: 'nsew' }); G.add(ws.group);
@@ -266,7 +367,8 @@ function world(P) {
   scene.add(new THREE.AmbientLight(0xffffff, 0.12));
   scene.fog = new THREE.Fog(0x131313, 24, 150);   // Z6: far things sink into the same dark grey as the far ceiling
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: P.ex ?? 0, ez: P.ez ?? 0, near: 0.15, far: 400 });
-  return { scene, cam, update: (t) => { for (const a of anim) a(t); } };
+  const tsel = buildTitles(G, cav);
+  return { scene, cam, update: (t) => { for (const a of anim) a(t); tsel(); } };
 }
 const DEF = { vx: 215, vy: 98, f: 105, eye: 1.6 };
 const shot = (P) => ({ ...DEF, ...P });
@@ -278,7 +380,7 @@ function paint(img, fl, P, t, mask) {
 SCENES['ring-3/z6-3t'] = {
   name: 'One body of water (Z6)',
   title: 'Ring −3: the sea overhead, faint god rays from its surface, one beacon under it (three.js)',
-  card: 'Z6 = Z5 with the owner\'s note ("there are now just odd holes on the ceiling that i can tell are boats but not immediately obvious as such. remove them, and remove that sun from the top, making the ripples/distortion wider. the god rays help a lot but the sea still looks funky"): the keel, mast, whale, fins and the anchor chain that hung from them are gone, and so are the sun disc, its halo and the glint net around it. The water ceiling is now one smooth unlit surface with ripple cells about three times wider and softer, drifting on two slow waves with a broad swell of brightness; it is brightest overhead and sinks with distance into the same dark grey as the fog. The rock fogs to that water too, its fog colour rising from dark grey at the sea to mid grey under the surface, so the far walls and pillars dissolve into one body of water; the left wall stands further off. The twelve thin god rays stay, now near-parallel and spread across the whole ceiling, as if from the bright surface rather than one point. Was: Z5 = Z4 with the owner\'s note ("the god rays have gotten out of hand, keep them less literal opaque beam of light and more like god rays, sparser"): the seven solid dithered wedges are gone. In their place twelve thin shafts hang from the water ceiling around the sun, each a faint additive veil (the rock, the hull and the tower show through), soft at both sides, brightest just under the surface and gone before the sea, every other pixel row left out as pixel-art shafts are. They lean away from the sun so they fan gently, their inner streaks drift and each one breathes on its own 7 to 13 s cycle with a slight sway. The sun disc, its halo and glints stay. Sound: wet rock, stone tower, water overhead and below · cavern · the beacon turns every 26 s, the god rays breathe on 7 to 13 s cycles, the sea ceiling\u2019s ripple cells drift and swell slowly (tens of seconds)',
+  card: 'Z6 = Z5 with the owner\'s note ("there are now just odd holes on the ceiling that i can tell are boats but not immediately obvious as such. remove them, and remove that sun from the top, making the ripples/distortion wider. the god rays help a lot but the sea still looks funky"): the keel, mast, whale, fins and the anchor chain that hung from them are gone, and so are the sun disc, its halo and the glint net around it. The water ceiling is now one smooth unlit surface with ripple cells about three times wider and softer, drifting on two slow waves with a broad swell of brightness; it is brightest overhead and sinks with distance into the same dark grey as the fog. The rock fogs to that water too, its fog colour rising from dark grey at the sea to mid grey under the surface, so the far walls and pillars dissolve into one body of water; the left wall stands further off. The twelve thin god rays stay, now near-parallel and spread across the whole ceiling, as if from the bright surface rather than one point. Was: Z5 = Z4 with the owner\'s note ("the god rays have gotten out of hand, keep them less literal opaque beam of light and more like god rays, sparser"): the seven solid dithered wedges are gone. In their place twelve thin shafts hang from the water ceiling around the sun, each a faint additive veil (the rock, the hull and the tower show through), soft at both sides, brightest just under the surface and gone before the sea, every other pixel row left out as pixel-art shafts are. They lean away from the sun so they fan gently, their inner streaks drift and each one breathes on its own 7 to 13 s cycle with a slight sway. The sun disc, its halo and glints stay. Sound: wet rock, stone tower, water overhead and below · cavern · the beacon turns every 26 s, the god rays breathe on 7 to 13 s cycles, the sea ceiling\u2019s ripple cells drift and swell slowly (tens of seconds). Round 15, titles: three title variants were added (a quay nameboard at the landing, the name projected onto the sea overhead, the name cut into the left wall); the recommended one, the quay nameboard, is shown by default. Round 17: both kept titles were redrawn in the game\u2019s title face; the nameboard is now a lit enamel face in an iron frame, and the name cut into the wall was dropped (its letters could only be painted flat on the rock).',
   layer: 'ring-3', mode: 'gray', customPal: null,
   s2: { default: 1 },
   ramps: { sky: [G0, G1, G2, G3, G4], rock: [G0, G1, G2, G3, G4], tower: [G0, G1, G2, G3, G4], water: [G0, G1, G2, G3, G4], lamp: [G0, G1, G2, G3, G4], crystal: [G0, G1, G2, G3, G4], dark: [G0, G1, G2, G3, G4] },
@@ -352,6 +454,11 @@ SCENES['ring-3/z6-3t'] = {
     { label: 'the far wall and the sea\'s edge', ex: -20, ez: 20, vx: 80, vy: 110, f: 110, eye: 2.4, fl: [145, 168, 150, 290], pp: 75 },
     { label: 'above the stair, down to the water', ex: 0, ez: 1, vx: 190, vy: 80, f: 110, eye: 3.2, fl: [140, 168, 20, 280], pp: 80 },
     { label: 'wide, the beacon small', f: 62, vy: 92, fl: [146, 168, 12, 122], pp: 50 },
+  ],
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Quay nameboard', how: 'Round 17: a black enamel pier sign on two posts at the landing, left of the stair, inside a raised iron frame, the name fired in white in the game’s title face inside a white line, lit by the hooded lamp on its bracket.', rec: true, why: 'It reads cleanest in both names, a nameboard is what a landing has, its own lamp lights it without brightening the cavern, and the lighthouse stays clear.' },
+    { id: 'T2', name: 'Letters of light overhead', how: 'Round 17: a lantern projector on the landing behind us throws the name onto the underside of the sea in the game’s title face, white with a thin dark edge among the ripples (a magic-lantern slide on a ceiling).' },
   ],
   pick: 0,
   pickWhy: 'It has the whole idea in one frame: a shelf we stand on, black water, one tower on its islet, and above them all one sea, its surface bright overhead and fading into the far water, whose light falls in faint shafts.',

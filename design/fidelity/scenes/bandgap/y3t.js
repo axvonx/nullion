@@ -41,6 +41,7 @@ function init() {
     dotA: M('dotA', '#000000', { emissive: K1, flat: K1 }), dotB: M('dotB', '#000000', { emissive: K2, flat: K2 }), dotC: M('dotC', '#000000', { emissive: K3, flat: K3 }),
     orb: M('orb', '#000000', { emissive: K3, flat: K3 }), ghost: M('ghost', '#000000', { emissive: K2, flat: K2 }),
     pool: M('pool', '#000000', { emissive: KM, flat: KM }), dust: M('dust', '#000000', { emissive: K2, flat: K2 }), dustB: M('dust', '#000000', { emissive: K1, flat: K1 }),
+    carve: M('stone', '#06080e', {}),
     halo: M('orb', '#000000', { emissive: K2, flat: K2 }), halo2: M('ghost', '#000000', { emissive: K1, flat: K1 }),
   };
 }
@@ -52,7 +53,28 @@ const rings = (x, z, t) => {
   const s = clamp((x + 4) / 8, 0, 1), w = s * s * (3 - 2 * s);
   return (a * (1 - w) + b * w) * 1.9;
 };
+
+// ---- titles (round 15, lettering round 17): the layer's name built into the place. Letters come from the shared lettering
+// kit (TK masks) and each ink pixel becomes a box, so the lettering is real geometry in the stone and lights the way the
+// place does. Round 17: the game's own title face for the lit letters, a dark channel round them.
+const cellsOf = (m) => { const out = []; for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) out.push([x, m.h - 1 - y]); return out; };
+const ringOf = (m) => { const on = (x, y) => x >= 0 && y >= 0 && x < m.w && y < m.h && m.bits[y * m.w + x] === 1, out = [];
+  for (let y = -1; y <= m.h; y++) for (let x = -1; x <= m.w; x++) if (!on(x, y) && (on(x - 1, y) || on(x + 1, y) || on(x, y - 1) || on(x, y + 1))) out.push([x, m.h - 1 - y]); return out; };
+const NAMED = (o) => TK.lines(TK.cased('bandgap', 'Band gap', 'upper').split(' '), o, o.font === 'nullion' ? 3 : 4);
+// lay a kit mask as boxes on a plane: o the centre (layout metres), u the reading direction, n the face's outward normal, cell the size
+// of one mask pixel in metres, depth how far each box stands out of the face; mRing (optional) a dark channel one pixel round the letters.
+const letterBoxes = (grp, mk, { o, u, n, cell, depth, m, mRing = null, ringDepth = depth * 0.4, fill = 0.92 }) => {
+  const U = new THREE.Vector3(u[0], 0, -u[2]).normalize(), N = new THREE.Vector3(n[0], n[1], -n[2]).normalize(), Up = new THREE.Vector3().crossVectors(N, U).normalize();
+  const basis = new THREE.Matrix4().makeBasis(U, Up, N), q = new THREE.Quaternion().setFromRotationMatrix(basis), c0 = V(o[0], o[1], o[2]);
+  const lay = (cells, mat, d, f) => { const im = new THREE.InstancedMesh(new THREE.BoxGeometry(cell * f, cell * f, d), mat, cells.length), ob = new THREE.Object3D();
+    cells.forEach(([x, y], i) => { ob.position.copy(c0).addScaledVector(U, (x - mk.w / 2 + 0.5) * cell).addScaledVector(Up, (y - mk.h / 2 + 0.5) * cell).addScaledVector(N, d / 2); ob.quaternion.copy(q); ob.updateMatrix(); im.setMatrixAt(i, ob.matrix); });
+    im.castShadow = true; grp.add(im); };
+  lay(cellsOf(mk), m, depth, fill);
+  if (mRing) lay(ringOf(mk), mRing, ringDepth, 1);
+  return { w: mk.w * cell, h: mk.h * cell, U, Up, N, c0, q };
+};
 const worlds = new Map();
+TK.onCase('bandgap', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
@@ -123,22 +145,47 @@ function world(P) {
     im.frustumCulled = im2.frustumCulled = false;
     for (let i = 0; i < n; i++) for (const [m, k] of [[im, 0], [im2, 1]]) { const h = (a) => hash2(i * 7 + a + k * 101, a * 3 + k); o2.position.copy(V(-60 + 120 * h(1), 4 + 22 * h(2), 8 + 80 * h(3))); o2.scale.setScalar(0.12 + 0.18 * h(4) + 0.1 * k); o2.updateMatrix(); m.setMatrixAt(i, o2.matrix); }
     scene.add(im, im2); }
+  // ---- titles: each variant its own group; paint() shows only the chosen one every frame
+  const titles = {}, mkT = (id) => { const g = new THREE.Group(); g.visible = false; scene.add(g); titles[id] = g; return g; };
+  // T1: letters of light inlaid in the barrier's long side, above the traces, like the band diagram on its near face
+  letterBoxes(mkT('T1'), NAMED({ font: 'nullion' }), { o: [SLAB.x0 - 0.2, 12.3, 27.5], u: [0, 0, -1], n: [-1, 0, 0], cell: 0.24, depth: 0.12, m: MT.dotC, mRing: MT.carve, fill: 1 });
+  // T2: a cut inscription: serif capitals cut into the same side, dark in the lit face, like a foundation stone
+  letterBoxes(mkT('T2'), NAMED({ font: 'TeX Gyre Termes', px: 22, weight: 700, threshold: 0.45 }), { o: [SLAB.x0 - 0.16, 11.3, 27.6], u: [0, 0, -1], n: [-1, 0, 0], cell: 0.15, depth: 0.05, m: MT.carve, fill: 1 });
+  // T3: a dot-matrix board on a low stone stele in the near foreground, its unlit dots dim, its lit dots bright
+  { const g = mkT('T3'), cx = -11.4, cz = 14.0, d = [0.78, 0.62], n = [-d[0], 0, -d[1]], u = [d[1], 0, -d[0]];
+    const face = [cx + n[0] * 0.31, 1.2, cz + n[2] * 0.31];
+    const r = letterBoxes(g, NAMED({ font: 'nullion' }), { o: face, u, n, cell: 0.105, depth: 0.05, m: MT.dotC, fill: 0.85 });
+    const st = new THREE.Mesh(new THREE.BoxGeometry(3.0, 2.2, 0.6), MT.slab); st.position.copy(V(cx, 1.1, cz)); st.quaternion.copy(r.q); st.castShadow = st.receiveShadow = true; g.add(st);
+    const back = new THREE.Mesh(new THREE.BoxGeometry(r.w + 0.5, r.h + 0.4, 0.04), MT.pool); back.position.copy(r.c0).addScaledVector(r.N, 0.01); back.quaternion.copy(r.q); g.add(back); }
+  // T4: the void's drifting bits gather into the name in the black beyond the barrier, each bit drifting a little round its seat
+  { const g = mkT('T4'), d = [0.78, 0.62], n = [-d[0], 0, -d[1]], u = [d[1], 0, -d[0]], cell = 0.48;
+    const mk = TK.mask(TK.cased('bandgap', 'Band gap', 'upper'), { font: 'nullion' }), L = { cells: cellsOf(mk), w: mk.w, h: mk.h }, o = [36.3, 17.1, 14.9];
+    const U = new THREE.Vector3(u[0], 0, -u[2]), Up = new THREE.Vector3(0, 1, 0), c0 = V(...o);
+    const seats = L.cells.map(([x, y]) => c0.clone().addScaledVector(U, (x - L.w / 2 + 0.5) * cell).addScaledVector(Up, (y - L.h / 2 + 0.5) * cell));
+    const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), MT.dotC, seats.length), ob = new THREE.Object3D(); im.frustumCulled = false; g.add(im);
+    anim.push((t) => { seats.forEach((p0, i) => { const a = hash2(i, 31) * 6.28, r = 0.08 + 0.06 * hash2(i, 7);
+      ob.position.copy(p0).add(new THREE.Vector3(Math.cos(t * 0.9 + a) * r, Math.sin(t * 1.1 + a * 1.3) * r, 0)); ob.rotation.set(t * 0.3 + a, a, 0); ob.scale.setScalar(cell * (0.66 + 0.1 * Math.sin(t * 1.7 + a))); ob.updateMatrix(); im.setMatrixAt(i, ob.matrix); });
+      im.instanceMatrix.needsUpdate = true; }); }
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: P.cx, ez: P.cz, near: 0.3, far: 400 });
   { const s = Math.sin(P.yaw), c = Math.cos(P.yaw); cam.lookAt(P.cx + 10 * s, P.eye, -(P.cz + 10 * c)); cam.updateMatrixWorld(); cam.updateProjectionMatrix(); }
-  const w = { scene, cam, update: (t) => { for (const a of anim) a(t); } };
+  const w = { scene, cam, titles, update: (t) => { for (const a of anim) a(t); } };
   worlds.set(key, w); return w;
 }
+const TITLE_REC = 'T1';
 const shot = (P) => ({ ...DEF, ...P });
 function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p);
   w.update(fl.motion === false ? 0 : t);
+  const cur = window.SP_TITLE?.['bandgap'] ?? TITLE_REC;
+  if (!w.titles[cur]) throw new Error('bandgap titles: no variant ' + cur);
+  for (const [id, g] of Object.entries(w.titles)) g.visible = id === cur;
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.01, edge: 0.3, crease: 0.12, ao: 0.3 });
 }
 SCENES['bandgap/y3t'] = {
   title: 'Band gap Y: through the stone, richer (three.js)',
   name: 'Through the stone, Y (three.js)',
-  card: 'Y adds to X: tiled plate top with engraved joints, strata with glinting seams, a key light that casts the stone\'s shadow across the lattice, light pools and rings under each particle, a glowing band diagram (valence and conduction bars, the gap between) inlaid in the monolith, drifting bits in the void, a rim edge on the plate. BAND 7, below matter. A cut plate of dark stone hangs in the void with nothing under it; its top is a lattice of small lights. A monolith of the same stone stands across it: the barrier. On one side a bright particle, and the lattice rises and falls in rings around it, spreading and fading; on the far side a dimmer particle with the same rings, much weaker: it got through the stone. The only lights are the two particles; the sides of the plate are raw bedded rock, the last rock there is. Cursor lane: the barrier, dark and still.',
-  layer: 'bandgap',
+  card: 'Y adds to X: tiled plate top with engraved joints, strata with glinting seams, a key light that casts the stone\'s shadow across the lattice, light pools and rings under each particle, a glowing band diagram (valence and conduction bars, the gap between) inlaid in the monolith, drifting bits in the void, a rim edge on the plate. BAND 7, below matter. A cut plate of dark stone hangs in the void with nothing under it; its top is a lattice of small lights. A monolith of the same stone stands across it: the barrier. On one side a bright particle, and the lattice rises and falls in rings around it, spreading and fading; on the far side a dimmer particle with the same rings, much weaker: it got through the stone. The only lights are the two particles; the sides of the plate are raw bedded rock, the last rock there is. Cursor lane: the barrier, dark and still. Round 15, titles: the layer\'s name was added in four ways built into the place; the recommended one, lit letters set into the barrier\'s long side, is shown by default.',
+  layer: 'bandgap', titleCase: true,
   mode: 'abyss',
   ramps: R,
   s2: { default: 0.85 },
@@ -158,6 +205,12 @@ SCENES['bandgap/y3t'] = {
     { label: 'long and low: the stone as a skyline over the lattice', cx: -26, cz: 10, yaw: 0.9, eye: 3.2, vy: 88, f: 150 },
   ],
   pick: 0,
+  titles: [
+    { id: 'T1', name: 'Lit letters in the barrier', how: 'Round 17: letters of light in the game\'s own title face, set into the long side of the stone barrier in a dark channel, like the glowing band diagram on its near face.', rec: true, why: 'It sits on the face that looks at the player, made of the same light as the band diagram, and the game\'s own letters are now finer and crisp in any case.' },
+    { id: 'T2', name: 'Cut inscription', how: 'Round 17: bold serif capitals, now properly drawn, cut dark into the barrier\'s long side in the lit stone, like the inscription on a foundation stone.' },
+    { id: 'T3', name: 'Dot-matrix stele', how: 'Round 17: the dots now spell the game\'s own title face. A low stone block in the near foreground with a dot-matrix board on its face, like a station departure board or the readout on the barrier.' },
+    { id: 'T4', name: 'Bits in the void', how: 'Round 17: the bits now hold the game\'s own title face. The bits that drift in the dark gather into the name in the black beyond the barrier, each one still drifting a little, like a murmuration holding a shape.' },
+  ],
   pickWhy: 'Agent’s pick: the three-quarter view shows the particle, the stone and the faint copy at once, with the stone’s dark face in the cursor lane.',
   landed: {
     T1: 'yes: a dark chipped block stands in the cursor lane, its near edge lit by the particle, the rest black against the void.',

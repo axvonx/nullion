@@ -370,12 +370,81 @@ function buildHeroes(G, anim) {
   // brass trim: a rail along the pit, brass sheave caps
   G.add(box(-6.8, -6.7, 1.0, 1.06, 0.8, 3.4, MT.brass));
 }
+
+// ---- round 15: titles (the layer's name in the hall, one variant shown at a time) ----------------------------------------
+// round 17: the letters are the game's own title face (TK, 7x9 cells with a lowercase), one texel per letter cell and each
+// cell a little over one screen pixel in the picked shot, so no stroke or gap drops out; the owner's letter case applies
+// (every variant was designed in capitals)
+// a grey texture of the size of a board (metres) with the text at cap height capM (nine cells); fg/bg are grey values
+function pixelSign(text, wm, hm, capM, { fg = 0.3, bg = 0.95, border = 0.4, bw = 1 } = {}) {
+  const m = TK.mask(text, { font: 'nullion', space: 4 }), tx = capM / 9, W = Math.round(wm / tx), H = Math.round(hm / tx);
+  if (m.w > W - 4 || H < m.h + 2 * bw + 2) throw new Error(`vfs titles: "${text}" (${m.w} texels) does not fit a ${W} x ${H}-texel board`);
+  const c = document.createElement('canvas'); c.width = W; c.height = H; const g_ = c.getContext('2d');
+  const gv = (v) => { const q = Math.round(v * 255); return `rgb(${q},${q},${q})`; };
+  g_.fillStyle = gv(border); g_.fillRect(0, 0, W, H); g_.fillStyle = gv(bg); g_.fillRect(bw, bw, W - 2 * bw, H - 2 * bw);
+  g_.fillStyle = gv(fg);
+  const x0 = Math.floor((W - m.w) / 2), y0 = Math.floor((H - m.h) / 2);
+  for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) g_.fillRect(x0 + x, y0 + y, 1, 1);
+  const t = new THREE.CanvasTexture(c); t.magFilter = t.minFilter = THREE.NearestFilter; t.generateMipmaps = false; t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+const TITLE_TEXT = 'Virtual file system';
+const titleText = () => TK.cased('kernel-vfs', TITLE_TEXT, 'upper');
+function faceBox(w_, h_, d_, front, side) { return new THREE.Mesh(new THREE.BoxGeometry(w_, h_, d_), [side, side, side, side, front, side]); }
+function buildTitles(G, anim) {
+  const T = {}, txt = titleText();
+  // T1: an enamel nameboard hung on the front of the switchboard's lower brass beam, across both posts, lit along its whole
+  // length by a strip lamp under a steel hood on its top edge (round 17: it was two lamps at the ends)
+  {
+    const g_ = new THREE.Group(); T.T1 = g_; G.add(g_);
+    const x0 = -3.9, x1 = 4.3, y0 = 2.22, y1 = 2.96, z = 3.1, tex = pixelSign(txt, x1 - x0, y1 - y0, 0.432, { fg: 0.2 });
+    const face = mat(B_('signW'), '#f0e0b8', { map: tex });
+    const b = faceBox(x1 - x0, y1 - y0, 0.04, face, MT.steel); b.position.copy(W3((x0 + x1) / 2, (y0 + y1) / 2, z)); add(g_, b);
+    g_.add(box(x0 - 0.04, x1 + 0.04, y0 - 0.04, y1 + 0.02, z + 0.02, z + 0.07, MT.steel)); // the steel backing frame
+    for (const x of [x0 + 0.8, (x0 + x1) / 2, x1 - 0.8]) g_.add(box(x - 0.05, x + 0.05, y1 - 0.06, 3.08, z + 0.07, z + 0.1, MT.steel)); // straps up onto the beam
+    // the strip lamp: a shallow steel hood along the top edge on three brackets, a row of small bulbs under it
+    g_.add(box(x0 + 0.1, x1 - 0.1, y1 + 0.1, y1 + 0.15, z - 0.42, z - 0.02, MT.steel));
+    g_.add(box(x0 + 0.1, x1 - 0.1, y1 + 0.02, y1 + 0.15, z - 0.45, z - 0.41, MT.steel));
+    for (const x of [x0 + 0.8, (x0 + x1) / 2, x1 - 0.8]) g_.add(box(x - 0.03, x + 0.03, y1 + 0.02, y1 + 0.1, z - 0.4, z - 0.02, MT.steel));
+    const n = 6;
+    for (let k = 0; k < n; k++) {
+      const x = x0 + 0.5 + (k + 0.5) * (x1 - x0 - 1.0) / n;
+      add(g_, new THREE.Mesh(new THREE.SphereGeometry(0.035, 6, 5), MT.bulb), false).position.copy(W3(x, y1 + 0.07, z - 0.3));
+      const l = new THREE.PointLight(0xffe0a8, 1.8, 1.9, 1.5); l.position.copy(W3(x, y1 + 0.02, z - 0.5)); g_.add(l);
+    }
+  }
+  // T2: a lamp box hung on chains from the ventilation duct over the trunk track: lit letters in a dark glass front
+  {
+    const g_ = new THREE.Group(); T.T2 = g_; G.add(g_);
+    const cx = 0.2, wm = 5.6, y0 = 2.0, y1 = 2.5, z = 1.4, tex = pixelSign(txt, wm, y1 - y0, 0.3, { fg: 1, bg: 0.12, border: 0.05 });
+    const face = mat(B_('signW'), '#2a2018', {}); face.map = null; face.emissive = new THREE.Color('#ffd890'); face.emissiveMap = tex; face.userData.flat = '#c8a060';
+    const b = faceBox(wm, y1 - y0, 0.22, face, MT.steel); b.position.copy(W3(cx, (y0 + y1) / 2, z)); add(g_, b, false);
+    g_.add(box(cx - wm / 2 - 0.04, cx + wm / 2 + 0.04, y1, y1 + 0.05, z - 0.13, z + 0.13, MT.steel)); g_.add(box(cx - wm / 2 - 0.04, cx + wm / 2 + 0.04, y0 - 0.05, y0, z - 0.13, z + 0.13, MT.steel));
+    for (const x of [-1.0, 1.4]) { g_.add(strut([x, y1 + 0.05, z], [x, CEILY - 0.95, z], 0.03, 0.03, MT.steel)); g_.add(box(x - 0.08, x + 0.08, CEILY - 0.99, CEILY - 0.95, z - 0.08, z + 0.08, MT.steelL)); }
+    const l = new THREE.PointLight(0xffc070, 2.2, 3.2, 1.8); l.position.copy(W3(cx, y0 + 0.1, z - 0.6)); g_.add(l);
+  }
+  // T3: a painted canvas banner on two battens, hung on long ropes from the near girder over the platform
+  {
+    const g_ = new THREE.Group(); T.T3 = g_; G.add(g_);
+    const x0 = -2.3, x1 = 2.7, y0 = 1.98, y1 = 2.42, z = 0.4, tex = pixelSign(txt, x1 - x0, y1 - y0, 0.23, { fg: 0.14, bg: 0.9, border: 0.9 });
+    const cloth = mat(B_('canvas'), '#e0cca0', { map: tex, side: THREE.DoubleSide });
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, y1 - y0, 16, 2), cloth); pl.position.copy(W3((x0 + x1) / 2, (y0 + y1) / 2, z)); add(g_, pl);
+    const pos = pl.geometry.attributes.position, base = Float32Array.from(pos.array);
+    for (const y of [y0 - 0.05, y1]) g_.add(box(x0 - 0.1, x1 + 0.1, y, y + 0.05, z - 0.03, z + 0.03, MT.oakD));
+    for (const x of [x0 + 0.15, x1 - 0.15]) g_.add(strut([x, y1 + 0.05, z], [x, CEILY - 0.5, z], 0.025, 0.025, MT.oakD));
+    anim.push((t) => { for (let k = 0; k < pos.count; k++) { const q = base[k * 3 + 1] / ((y1 - y0) / 2); pos.setZ(k, base[k * 3 + 2] + Math.sin(t * 0.8 + base[k * 3] * 1.3) * 0.03 * (1 - q * q)); } pos.needsUpdate = true; });
+  }
+  return T;
+}
+TK.onCase('kernel-vfs', () => worlds.clear());
+const TITLE_REC = 'T1';
 const worlds = new Map();
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = [], lights = []; scene.add(G);
   buildShell(G); for (const d of DRIFTS) buildDrift(G, d, lights); buildTrack(G); buildCage(G, anim); buildSigns(G); buildBulbs(G, anim); buildTraces(G, anim); buildPuddles(G, anim); buildClutter(G); buildHeroes(G, anim);
+  const TT = buildTitles(G, anim);
   // the key: one shadowed lamp high in the cage's end of the roof, throwing the columns' and girders' shadows across the plates
   const keyL = new THREE.SpotLight(0xffe2b0, 55, 22, 0.9, 0.6, 1.2); keyL.position.copy(W3(-5.2, CEILY - 0.8, -2.0)); keyL.target.position.copy(W3(1.5, 0, 3.5)); keyL.castShadow = true; keyL.shadow.mapSize.set(512, 512); keyL.shadow.bias = -0.0006; keyL.shadow.camera.near = 0.5; keyL.shadow.camera.far = 25; G.add(keyL, keyL.target);
   const rim = new THREE.PointLight(0x9ab8ff, 8, 14, 1.4); rim.position.copy(W3(5.5, 2.6, -1.5)); G.add(rim);
@@ -383,7 +452,7 @@ function world(P) {
   scene.fog = new THREE.Fog(0x1a1008, 10, 36);
   scene.traverse((o) => { if (o.isLight) o.intensity *= o.isHemisphereLight ? DIM * 0.8 : DIM; });
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx ?? 150, vy: P.vy ?? 88, f: P.f ?? FOC, eye: P.eye ?? 1.6, ex: P.ex ?? 0, ez: P.ez ?? -1, near: 0.1, far: 80 });
-  const wd = { scene, cam, update: (t) => { for (const a of anim) a(t); } };
+  const wd = { scene, cam, update: (t) => { const cur = window.SP_TITLE?.['kernel-vfs'] ?? TITLE_REC; if (!TT[cur]) throw new Error('vfs: no title ' + cur); for (const [k, g_] of Object.entries(TT)) g_.visible = k === cur; for (const a of anim) a(t); } };
   worlds.set(key, wd); return wd;
 }
 function paint(img, fl, P, t, mask) {
@@ -394,8 +463,14 @@ function paint(img, fl, P, t, mask) {
 SCENES['kernel-vfs/z4-3t'] = {
   name: 'Z4T Shaft station, rail fixed',
   title: 'Kernel, virtual file system: the shaft station (Z4T, rail run on to the points)',
-  card: 'Z4T = Z with the trunk rail made continuous (owner: railroad looks broken at the start): the rails and sleepers stopped 0.8 m before the points, so a bare gap sat between the near track and the fan; they now run on to the split, as do the glowing floor traces beside them. Nothing else changed. Z = Y with every light dimmed to 45% (owner: quite solid, just dim it a bit); nothing else changed. Y = X made richer, colour key umber with amber and the three drifts warm / green / blue (no red brick now): umber brick with soot and cracked courses, sandstone ashlar, studded plate floor with wet puddles that mirror the lamps, each drift lined and walled in its own tone (amber, green, blue), glowing floor traces with request tokens riding them into the drifts (the abstract blend), crates, barrels, tubs, pipe runs, duct and cables for depth, one shadowed key lamp and a cold rim light. X (three.js), band 3, pithead and upper levels. The shaft station where the cage stops: a brick-and-iron hall under riveted girders, the winding cage parked at the left on its rope, and from it one track that the points fan out into three drifts through dressed-stone arches. Each drift has its enamel sign (ext4 with its stacked blocks, proc with a dial, nfs with a wave between two nodes) and its own working light at the far end: warm sodium, cold green tube, a pale blue lamp string. One read() arrives on one track and is sent to the right working. Made of brick, dressed stone, riveted steel, steel plate and timber sets; lit only by caged electric bulbs and the shade lamps over the signs. Camera: standing on the platform, a wide view across the hall (the thumbs move round it). Sound: brick, sandstone, riveted steel, plate floor, wet puddles · hall · request tokens glide along the floor traces into the three drifts (20 s a run, staggered), the cage bobs (7 s), hanging lamps swing (5.7 s) and the puddles ripple.',
+  card: 'Z4T = Z with the trunk rail made continuous (owner: railroad looks broken at the start): the rails and sleepers stopped 0.8 m before the points, so a bare gap sat between the near track and the fan; they now run on to the split, as do the glowing floor traces beside them. Nothing else changed. Z = Y with every light dimmed to 45% (owner: quite solid, just dim it a bit); nothing else changed. Y = X made richer, colour key umber with amber and the three drifts warm / green / blue (no red brick now): umber brick with soot and cracked courses, sandstone ashlar, studded plate floor with wet puddles that mirror the lamps, each drift lined and walled in its own tone (amber, green, blue), glowing floor traces with request tokens riding them into the drifts (the abstract blend), crates, barrels, tubs, pipe runs, duct and cables for depth, one shadowed key lamp and a cold rim light. X (three.js), band 3, pithead and upper levels. The shaft station where the cage stops: a brick-and-iron hall under riveted girders, the winding cage parked at the left on its rope, and from it one track that the points fan out into three drifts through dressed-stone arches. Each drift has its enamel sign (ext4 with its stacked blocks, proc with a dial, nfs with a wave between two nodes) and its own working light at the far end: warm sodium, cold green tube, a pale blue lamp string. One read() arrives on one track and is sent to the right working. Made of brick, dressed stone, riveted steel, steel plate and timber sets; lit only by caged electric bulbs and the shade lamps over the signs. Camera: standing on the platform, a wide view across the hall (the thumbs move round it). Sound: brick, sandstone, riveted steel, plate floor, wet puddles · hall · request tokens glide along the floor traces into the three drifts (20 s a run, staggered), the cage bobs (7 s), hanging lamps swing (5.7 s) and the puddles ripple. Round 15 (titles): the layer\'s name was added in the hall in three variants (an enamel nameboard on the switchboard, a lamp box over the track, a painted banner); the recommended one is shown by default. Round 17 (titles): the letters are the game\'s title face and follow the chosen letter case, and the nameboard is lit by a strip lamp along its top edge.',
   layer: 'kernel-vfs',
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Enamel nameboard on the switchboard', how: 'Round 17: a cream enamel station nameboard with dark letters in the game\'s own title face, a little wider and taller, strapped to the front of the switchboard\'s lower brass beam and lit along its whole length by a strip lamp under a steel hood on its top edge, like the enamel plates already over the drifts.', rec: true, why: 'It is made the way this hall already makes its signs, sits on the hero structure in the middle of the frame, and now takes one even light from end to end.' },
+    { id: 'T2', name: 'Lamp box over the track', how: 'Round 17: in the game\'s own title face, the box a little wider. A steel lamp box with lit amber letters in a dark glass front, hung on two rods from the ventilation duct over the trunk track, nearer the camera, like an illuminated underground platform sign.' },
+    { id: 'T3', name: 'Painted canvas banner', how: 'Round 17: in the game\'s own title face, the letters no longer jostled. A canvas banner on two wooden battens with the name painted in dark letters, hung on long ropes from the near girder over the platform and stirring slightly, like a colliery or union banner.' },
+  ],
   mode: 'cga16-muted',
   ramps: R,
   s2: { default: 0.75 },

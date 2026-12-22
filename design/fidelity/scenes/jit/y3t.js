@@ -439,8 +439,96 @@ function buildY(G, anim) {
     const L = new THREE.PointLight(0xffb070, 9, 9, 1.6); L.position.copy(V(x, 5.1, z)); G.add(L);
   }
 }
+// ---- titles (round 15): the layer's name built into the hall, one group per variant; paint() shows only the chosen one --------
+const TITLE_REC = 'T4', NAME = 'JIT compiler';
+let TXT = NAME.toUpperCase(); // set per build from the owner's letter case (TK.cased)
+// lettering on a canvas, snapped to two colours (no grey fringes for the palette to pick odd colours from); returns the texture
+// and its size in texels. lines: [[text, font, dy]]; border: a rim line inset by `rim` texels
+function letterTex({ lines, w, h, fg, bg, rim = 0, rimW = 2, track = 0 }) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d');
+  g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.textBaseline = 'alphabetic'; g.textAlign = 'center';
+  if ('letterSpacing' in g) g.letterSpacing = track + 'px';
+  for (const [text, font, base] of lines) { g.font = font; if (!(g.measureText(text).width > 0)) throw new Error(`jit/y3t: font did not measure: ${font}`); g.fillText(text, w / 2 + track / 2, base); }
+  if (rim) { g.fillRect(rim, rim, w - 2 * rim, rimW); g.fillRect(rim, h - rim - rimW, w - 2 * rim, rimW); g.fillRect(rim, rim, rimW, h - 2 * rim); g.fillRect(w - rim - rimW, rim, rimW, h - 2 * rim); }
+  const img = g.getImageData(0, 0, w, h), F = new THREE.Color(fg), Bc = new THREE.Color(bg);
+  const fgc = [F.r, F.g, F.b].map((v) => Math.round(v * 255)), bgc = [Bc.r, Bc.g, Bc.b].map((v) => Math.round(v * 255));
+  for (let i = 0; i < img.data.length; i += 4) { const q = img.data[i] > 110 ? fgc : bgc; img.data[i] = q[0]; img.data[i + 1] = q[1]; img.data[i + 2] = q[2]; img.data[i + 3] = 255; }
+  g.putImageData(img, 0, 0);
+  const t = new THREE.CanvasTexture(c); t.magFilter = THREE.NearestFilter; t.minFilter = THREE.NearestFilter; t.generateMipmaps = false;
+  t.colorSpace = THREE.SRGBColorSpace; t.userData.colour = true; return t;
+}
+function textWidth(text, font, track = 0) { const g = document.createElement('canvas').getContext('2d'); g.font = font; if ('letterSpacing' in g) g.letterSpacing = track + 'px'; const w = g.measureText(text).width; if (!(w > 0)) throw new Error(`jit/y3t: font did not measure: ${font}`); return w; }
+// a lettered face: a plane of w x h metres facing the near end of the hall (the picked shot's camera)
+function face(G, m, cx, cy, cz, w, h, segs = 1) { const me = new THREE.Mesh(new THREE.PlaneGeometry(w, h, segs, 1), m); me.position.copy(V(cx, cy, cz)); me.receiveShadow = true; G.add(me); return me; }
+function caged(G, x, y, z, k = 4, range = 5) {                                                     // a caged lamp: bulb, wire guard and its light
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.09, 8, 6), MT.token); bulb.position.copy(V(x, y, z)); G.add(bulb);
+  for (const a of [0, Math.PI / 2]) { const r = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.012, 4, 10), MT.ironDark); r.position.copy(V(x, y, z)); r.rotation.y = a; G.add(r); }
+  const L = new THREE.PointLight(0xffc890, k, range, 1.6); L.position.copy(V(x, y - 0.05, z)); G.add(L); return L;
+}
+function buildTitles(scene, anim) {
+  const B = (n) => PAL.band(n), out = {};
+  TXT = TK.cased('jit', NAME, 'upper');
+  const group = (id, fn) => { const g = new THREE.Group(); fn(g); scene.add(g); out[id] = g; };
+  // T1: a works' enamel sign, white with a blue rim and blue letters, hung on two long chains from the nearest roof truss, a lamp over it
+  group('T1', (G) => {
+    const font = '400 16px "Silkscreen"', tw = textWidth(TXT, font, 1), PX = 40;                   // 40 texels a metre: a texel just under a screen pixel here
+    const w = Math.ceil(tw + 16), h = 18, wm = w / PX, hm = h / PX, cx = 1.2, yt = 4.0, z = -0.2;
+    const m = mat(B('enamel'), '#ffffff', { map: letterTex({ lines: [[TXT, font, 14]], w, h, fg: '#1c3c84', bg: '#eef6ff', rim: 2, rimW: 1, track: 1 }), flat: '#eef6ff' });
+    bx(G, cx - wm / 2 - 0.02, cx + wm / 2 + 0.02, yt - hm - 0.02, yt + 0.02, z, z + 0.03, MT.panel, 0.4);
+    face(G, m, cx, yt - hm / 2, z - 0.004, wm, hm);
+    for (const s of [-1, 1]) { const x = cx + s * (wm / 2 - 0.3); cyl(G, [x, yt, z + 0.015], [x, 5.66, z + 0.015], 0.012, MT.ironDark, 4); }
+    bx(G, cx - 0.02, cx + 0.02, yt, yt + 0.04, z - 0.5, z, MT.ironDark, 0.3);                       // the lamp's arm, out over the sign
+    caged(G, cx, yt + 0.0, z - 0.5, 2.6, 2.4);
+  });
+  // T2: a painted cloth banner, crimson with pale letters, tied by its corners to a rope strung between the two crane runways
+  group('T2', (G) => {
+    const font = '700 15px "Silkscreen"', tw = textWidth(TXT, font, 1), PX = 22;
+    const w = Math.ceil(tw + 24), h = 16, wm = w / PX, hm = h / PX, cx = 1.2, yt = 4.98, z = 1.5;
+    cyl(G, [-6.35, 5.06, z], [6.35, 5.06, z], 0.012, MT.ironDark, 4);
+    const m = mat(B('cloth'), '#ffffff', { map: letterTex({ lines: [[TXT, font, 13]], w, h, fg: '#fff0f4', bg: '#c02c5c', track: 1 }), flat: '#c02c5c', side: THREE.DoubleSide });
+    const P = new THREE.Group(); P.position.copy(V(cx, yt + 0.06, z)); G.add(P);
+    const cl = new THREE.Mesh(new THREE.PlaneGeometry(wm, hm, 12, 2), m); cl.position.y = -0.06 - hm / 2; cl.receiveShadow = true; P.add(cl);
+    const pos = cl.geometry.attributes.position, base = Float32Array.from(pos.array);
+    for (const s of [-1, 1]) cyl(G, [cx + s * wm / 2, yt, z], [cx + s * wm / 2, 5.06, z], 0.01, MT.ironDark, 4);
+    anim.push((t) => {                                                                               // a slow ripple in the cloth and a slight swing
+      for (let i = 0; i < pos.count; i++) { const x = base[i * 3], y = base[i * 3 + 1]; pos.array[i * 3 + 2] = 0.05 * Math.sin(x * 1.3 + t * 1.1) * (0.6 + 0.4 * (hm / 2 - y) / hm); }
+      pos.needsUpdate = true; cl.geometry.computeVertexNormals(); P.rotation.x = 0.04 * Math.sin(t * 0.7);
+    });
+  });
+  // T3: a bay sign: a yellow steel plate with black letters on two lines, hung on a bracket arm off the right crane runway
+  group('T3', (G) => {
+    const f1 = '700 16px "Silkscreen"', f2 = '400 16px "Silkscreen"', PX = 29;
+    const w = Math.ceil(Math.max(textWidth('COMPILER', f2), textWidth('JIT', f1)) + 16), h = 30, wm = w / PX, hm = h / PX;
+    const x1 = 6.1, cx = x1 - wm / 2, yt = 4.45, z = 0.3;
+    const m = mat(B('wall'), '#ffffff', { map: letterTex({ lines: [['JIT', f1, 13], ['COMPILER', f2, 26]], w, h, fg: '#1a1224', bg: '#ffd870', rim: 1, rimW: 1 }), flat: '#ffd870' });
+    bx(G, cx - wm / 2 - 0.03, cx + wm / 2 + 0.03, yt - hm - 0.03, yt + 0.03, z, z + 0.05, MT.ironDark, 0.4);
+    face(G, m, cx, yt - hm / 2, z - 0.005, wm, hm);
+    bx(G, cx - wm / 2 - 0.1, 6.65, 4.92, 5.0, z - 0.03, z + 0.08, MT.ironDark, 0.4);                // the arm, bolted under the runway
+    cyl(G, [5.2, 4.96, z + 0.02], [6.95, 4.5, z + 0.02], 0.025, MT.ironDark, 5);                      // its knee brace to the window lintel
+    for (const s of [-1, 1]) { const x = cx + s * (wm / 2 - 0.2); cyl(G, [x, yt, z + 0.02], [x, 4.92, z + 0.02], 0.012, MT.ironDark, 4); }
+    for (const s of [-1, 1]) { const X = cx + s * wm * 0.3; bx(G, X - 0.02, X + 0.02, 4.86, 4.92, z - 0.8, z, MT.ironDark, 0.3); cyl(G, [X, 4.89, z - 0.78], [X, 4.62, z - 0.78], 0.01, MT.ironDark, 4); caged(G, X, 4.5, z - 0.78, 4, 3); }   // two lamps on arms, out over the sign
+  });
+  // T4: the foundry's own cast letters: bronze block letters bolted along a plate fixed to the face of the crucible's rail
+  // girder, two lamps under it. Round 16 (owner: "make it a bit more contrasty for readability"): the plate is blackened
+  // iron, the letters polished bronze with a faint warm glow off the pour, standing further proud, and the lamps brighter.
+  // T5: the same casting in the game's title face (in its designed case, 'JIT compiler'), one block a font pixel.
+  const plateMat = mat(B('iron'), '#1c1626', { flat: '#1c1626' });
+  const bronze = mat(B('bronze'), '#ffe8a0', { map: MT.brass.map, flat: '#ffd070', phong: true, shininess: 120, specular: 0xfff0c0 });
+  bronze.emissive = new THREE.Color('#7a4410'); bronze.emissiveIntensity = 0.5;
+  const cast = (G, mask, PXM) => {
+    const tw = mask.w, rows = mask.h, on = (x, y) => mask.bits[y * tw + x] === 1;
+    const zr = FO.z + MOULD_X * FS, zf = zr - 0.12, cx = -0.6, x0 = cx - (tw * PXM) / 2, yTop = 5.5, pad = 0.12, yb = yTop - rows * PXM - pad;
+    bx(G, x0 - pad, x0 + tw * PXM + pad, yb, 5.62, zf - 0.03, zf, plateMat, 0.4);
+    for (let y = 0; y < rows; y++) for (let x = 0; x < tw; x++) if (on(x, y)) { const X = x0 + x * PXM, Y = yTop - y * PXM; bx(G, X, X + PXM, Y - PXM, Y, zf - 0.11, zf - 0.03, bronze, 0.3); }
+    for (const X of [x0 - 0.06, cx, x0 + tw * PXM + 0.06]) { bx(G, X - 0.02, X + 0.02, yb - 0.04, yb, zf - 0.5, zf, MT.ironDark, 0.3); cyl(G, [X, yb - 0.02, zf - 0.48], [X, yb - 0.45, zf - 0.48], 0.01, MT.ironDark, 4); caged(G, X, yb - 0.57, zf - 0.48, 4.2, 3.2); }
+  };
+  group('T4', (G) => cast(G, TK.mask(TXT, { font: 'Silkscreen', px: 8, weight: 400, threshold: 0.5 }), 0.1));
+  group('T5', (G) => cast(G, TK.mask(TK.cased('jit', NAME, 'as'), { font: 'nullion' }), 0.075));
+  return out;
+}
 // ---- the world: terrain and river, the works, the furnace set, light --------------------------------------------------------
 let W0 = null;
+TK.onCase('jit', () => { W0 = null; });
 function world() {
   init(); if (W0) return W0;
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
@@ -464,6 +552,7 @@ function world() {
   buildHall(G); buildThings(G, anim); buildY(G, anim); buildChimney(G); buildMonitor(G);
   const F = new THREE.Group(); F.scale.setScalar(FS); F.rotation.y = Math.PI / 2; F.position.copy(V(FO.x, 0, FO.z)); scene.add(F);
   buildFurnace(F, anim); buildPour(F, anim);
+  const TG = buildTitles(scene, anim);
   // the pour's rail hangs from a beam under the trusses
   { const zr = FO.z + MOULD_X * FS, y = (EH + CH - 0.2) * FS;
     bx(G, WX[0], FO.x - 0.3 * FS, y + 0.3, y + 0.55, zr - 0.1, zr + 0.1, MT.ironDark, 0.5);
@@ -473,7 +562,7 @@ function world() {
   { const rim = new THREE.DirectionalLight(0x9aa8ff, 0.7); rim.position.copy(V(6, 7, 14)); scene.add(rim); }
   scene.fog = new THREE.Fog(0xb8d0e4, 90, 520);
   const sky = K.skyDome(scene, { top: '#4a82c0', mid: '#8cbce4', horizon: '#dceaf4', cloud: '#ffffff', cloudShade: '#a8bacc', cover: 0.6 });
-  W0 = { scene, SUN, update: (t) => { sky.t = t; for (const a of anim) a(t); } };
+  W0 = { scene, SUN, TG, update: (t) => { sky.t = t; for (const a of anim) a(t); } };
   return W0;
 }
 function camFor(p) {
@@ -485,7 +574,9 @@ function camFor(p) {
 const DEG = Math.PI / 180;
 function setSun(L, toSun) { const d = new THREE.Vector3(toSun[0], toSun[1], -toSun[2]).normalize(), c = V(0, 3, 5); L.position.copy(c).addScaledVector(d, 45); L.updateMatrixWorld(); }
 function paint(img, fl, P, t, mask) {
-  const w = world(); w.update(fl.motion === false ? 14 : t); setSun(w.SUN, P.sun ?? [-0.3, 0.45, 0.85]);
+  const w = world();
+  { const cur = window.SP_TITLE?.['jit'] ?? TITLE_REC; if (!w.TG[cur]) throw new Error(`jit/y3t: no title ${cur}`); for (const k in w.TG) w.TG[k].visible = k === cur; }
+  w.update(fl.motion === false ? 14 : t); setSun(w.SUN, P.sun ?? [-0.3, 0.45, 0.85]);
   return K.frame(w.scene, camFor(P), img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
 }
 // the shots: a pinhole with a yaw, a sun for the time of day, and the floor the props stand on as screen rectangles
@@ -502,8 +593,9 @@ const THUMBS = [
 SCENES['jit/y3t'] = {
   name: 'The valley foundry: Y, violet hall with molten traces (three.js)',
   title: 'JIT: the bronze foundry at the valley floor, a furnace, a pour and the river through the great door (three.js)',
-  card: 'Y = X made richer: the hall turns violet (plum brick with soot and glazed headers, blue-violet iron and slate) so the molten orange is the only warm thing; checker-plate and flagged floors, wet puddles that catch the fire, crane runways, blast pipes, sand bins, shelves, caged lamps, and the abstract blend: glowing runner traces in the floor from furnace to each flask with tokens running along them. X text:  Band 2 of the mountain, the valley floor works: brick, cast iron, sand and slate, lit by daylight through a great door and roof lights and by the furnace itself. A foundry hall by the river: the cupola furnace stands against the long wall with its fire only in its mouth, the crucible runs along its rail over a row of sand flasks and pours into each in turn, trusses and roof lights above, and at the far end the great door stands open on the river valley, the far bank, spruce and snow peaks. Camera: seven views, inside, outside, close on the pour, high under the roof. Hot code becomes native code; here hot metal becomes the cast.',
+  card: 'Y = X made richer: the hall turns violet (plum brick with soot and glazed headers, blue-violet iron and slate) so the molten orange is the only warm thing; checker-plate and flagged floors, wet puddles that catch the fire, crane runways, blast pipes, sand bins, shelves, caged lamps, and the abstract blend: glowing runner traces in the floor from furnace to each flask with tokens running along them. X text:  Band 2 of the mountain, the valley floor works: brick, cast iron, sand and slate, lit by daylight through a great door and roof lights and by the furnace itself. A foundry hall by the river: the cupola furnace stands against the long wall with its fire only in its mouth, the crucible runs along its rail over a row of sand flasks and pours into each in turn, trusses and roof lights above, and at the far end the great door stands open on the river valley, the far bank, spruce and snow peaks. Camera: seven views, inside, outside, close on the pour, high under the roof. Hot code becomes native code; here hot metal becomes the cast. Titles were added in round 15 (titles): the name in four forms in the hall, and the recommended one, cast bronze letters on the rail girder, is shown by default.',
   layer: 'jit',
+  titleCase: true,
   mode: 'rgb6',
   ramps: R,
   s2: { default: 0.84 },
@@ -532,6 +624,14 @@ SCENES['jit/y3t'] = {
       seen: 'A foundry is seen from inside, from across the river, from a gallery.',
       rule: 'Thumbs differ in place and angle, not only lens.',
       apply: 'A camera with a yaw and a sun per shot; props stand on sand, bank or yard in each shot.' },
+  ],
+  titles: [
+    { id: 'T1', name: 'Enamel works sign', how: 'A white enamel sign with a blue rim and blue letters, like an old works or station sign, hung on two long chains from the nearest roof truss with a lamp over it.' },
+    { id: 'T2', name: 'Painted cloth banner', how: 'A crimson cloth banner with pale painted letters, like a works banner, tied to a rope strung across the hall between the two crane runways; it ripples and sways a little.' },
+    { id: 'T3', name: 'Bay sign on the runway', how: 'A yellow-painted steel bay sign with dark letters on two lines, like the bay signs that hang over factory floors, hung from an arm bolted under the right crane runway, two lamps over it.' },
+    { id: 'T4', name: 'Cast bronze letters on the rail girder', how: 'Round 16, more contrast: raised polished-bronze block letters, like the cast name letters on old ironworks, standing proud of a blackened iron plate on the face of the girder that carries the crucible\'s rail, three brighter caged lamps under it.', rec: true,
+      why: 'The foundry casts its own name in the metal it pours, on the girder the pour runs along, so the title is part of the building rather than a sign added to it, and it reads clearly above the ladle.' },
+    { id: 'T5', name: 'Cast letters in the title face', how: 'The same blackened plate and polished bronze, the name cast in the game\u2019s own title face, as it is written: JIT in capitals, compiler in small letters.' },
   ],
   thumbs: THUMBS,
   pick: 0,

@@ -43,6 +43,8 @@ function init() {
     ir: M('ir', '#4a80b4', { phong: true, shininess: 30, specular: 0x223a58 }),
     lamp: M('lamp', C3, { emissive: C3 }), foam: M('lamp', C3, { emissive: C3 }),
     ring: M('lamp', C3, { emissive: '#8cd0ff' }),
+    tablet: M('st', '#a0c8ec'), tCut: M('st', '#06142a'), tLip: M('st', '#d0ecff'), plate: M('ir', '#1e3a5e'), plateRim: M('ir', '#5a8cc0'), raised: M('ir', '#c4e4ff', { phong: true, shininess: 60, specular: 0x6a9acc }),
+    paint: M('st', '#e8f6ff', { emissive: '#2a5684' }), tQuartz: M('quartz', C3, { emissive: '#4a78c8' }),
     quartz: M('quartz', C3, { emissive: '#3f66b0', phong: true, shininess: 160, specular: 0xffffff }), quartzDim: M('quartz', C2, { emissive: '#3a6ee0' }),
   };
   MT.st.vertexColors = true; MT.top.vertexColors = true; MT.water.vertexColors = true; MT.pool.vertexColors = true;
@@ -105,8 +107,57 @@ function buildSurface(P) {
   const geo = (o, uv) => { const gm = new THREE.BufferGeometry(); gm.setAttribute('position', new THREE.Float32BufferAttribute(o.p, 3)); gm.setAttribute('color', new THREE.Float32BufferAttribute(o.c, 3)); if (uv) gm.setAttribute('uv', new THREE.Float32BufferAttribute(o.uv, 2)); gm.computeVertexNormals(); return gm; };
   return { stone: geo(stone), water: geo(water, true), pool: geo(pool) };
 }
+// ---- titles (round 15): the layer's name built into the floor, one group per variant, switched every frame ---------------------
+const TITLE_TEXT = 'Logic gates', TITLE_REC = 'T1';
+// round 17: the game's title face (TK.mask, 7 x 9 glyphs) at one font pixel per plan pixel (about one screen pixel in the
+// picked shot), in the owner's letter case; one line per word when `split`, centred
+function nameCells(designed, split) {
+  const t = TK.cased('rtl', TITLE_TEXT, designed), m = split ? TK.lines(t.split(' '), { font: 'nullion' }, 3) : TK.mask(t, { font: 'nullion' }), cells = [];
+  for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) cells.push([x, y]);
+  return { w: m.w, h: m.h, cells, has: new Set(cells.map(([x, y]) => y * 4096 + x)) };
+}
+// boxes for cells (merged into row runs): cell size s plan px, centred on plan (X, Y), from y0 to y1 m
+function cellBoxes(cells, has, w, h, s, X, Y, y0, y1, m, { inset = 0 } = {}) {
+  const runs = [], rows = new Map(); for (const [x, y] of cells) { if (!rows.has(y)) rows.set(y, []); rows.get(y).push(x); }
+  for (const [y, xs] of rows) { xs.sort((a, b) => a - b); let a = xs[0], b = xs[0]; for (let i = 1; i <= xs.length; i++) { if (i < xs.length && xs[i] === b + 1) { b = xs[i]; continue; } runs.push([a, b, y]); if (i < xs.length) a = b = xs[i]; } }
+  const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), m, runs.length), o = new THREE.Object3D(), [cx, cz] = P3(X - (w * s) / 2, Y - (h * s) / 2);
+  runs.forEach(([a, b, y], i) => { const sx = ((b - a + 1) * s - inset * 2) / UNIT, sz = (s - inset * 2) / UNIT; o.position.set(cx + ((a + b + 1) / 2) * s / UNIT, (y0 + y1) / 2, cz + (y + 0.5) * s / UNIT); o.scale.set(sx, y1 - y0, sz); o.updateMatrix(); im.setMatrixAt(i, o.matrix); });
+  im.castShadow = true; im.receiveShadow = true; return im;
+}
+// the title variants, each its own group; `qHide` lists the quartz-cluster rectangles (plan px) a variant needs clear
+function buildTitles(scene) {
+  const T = {}, mk = (id) => { const g = new THREE.Group(); g.name = 'title ' + id; scene.add(g); return (T[id] = g); };
+  // T1 carved (round 17): a pale dressed tablet set flush in the rock above the long channel's loop, the name cut into it
+  // in the title face, two lines: dark grooves with a lit lower-right lip, a cut joint round it; a small lamp on a post at each end
+  { const g = mk('T1'), L2 = nameCells('as', true), X = 143, Y = 21, s = 1, pw = L2.w + 12, ph = L2.h + 10, [cx, cz] = P3(X, Y);
+    const slab = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(pw / UNIT, 0.06, ph / UNIT), MT.tablet)); slab.position.set(cx, 0.0, cz); g.add(slab);
+    const rim = (dx, dz, w, d) => { const r = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(w / UNIT, 0.05, d / UNIT), MT.tCut)); r.position.set(cx + dx / UNIT, 0.012, cz + dz / UNIT); g.add(r); };
+    rim(0, -(ph / 2 + 0.5), pw + 2, 1); rim(0, ph / 2 + 0.5, pw + 2, 1); rim(-(pw / 2 + 0.5), 0, 1, ph); rim(pw / 2 + 0.5, 0, 1, ph);   // the cut joint round it
+    g.add(cellBoxes(L2.cells, L2.has, L2.w, L2.h, s, X + 1, Y + 1, 0, 0.033, MT.tLip));
+    g.add(cellBoxes(L2.cells, L2.has, L2.w, L2.h, s, X, Y, 0, 0.036, MT.tCut));
+    for (const sd of [-1, 1]) {   // two small lamps on posts, one at each end, so it is lit evenly
+      const [lx, lz] = P3(X + sd * (pw / 2 + 4), Y), cap = new THREE.Mesh(new THREE.SphereGeometry(0.11, 8, 6), MT.lamp); cap.position.set(lx, 1.2, lz); g.add(cap);
+      const pl = new THREE.PointLight(0xcfe8ff, 2.6, 4.2, 1.6); pl.position.set(lx - sd * 0.6, 1.1, lz); g.add(pl); }
+    g.userData.qHide = [[X - pw / 2 - 9, Y - ph / 2 - 9, X + pw / 2 + 7, Y + ph / 2 + 7]]; }
+  // T2 cast plate (round 17: the title face): an iron plate laid on the floor inside the long channel's loop, raised pale letters, a rim
+  { const g = mk('T2'), L2 = nameCells('as', true), X = 147, Y = 98, s = 1, pw = L2.w + 10, ph = L2.h + 10, [cx, cz] = P3(X, Y);
+    const slab = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(pw / UNIT, 0.1, ph / UNIT), MT.plate)); slab.position.set(cx, 0.05, cz); g.add(slab);
+    for (const [dx, dz, w, d] of [[0, -(ph / 2 - 1), pw, 2], [0, ph / 2 - 1, pw, 2], [-(pw / 2 - 1), 0, 2, ph], [pw / 2 - 1, 0, 2, ph]]) { const r = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(w / UNIT, 0.06, d / UNIT), MT.plateRim)); r.position.set(cx + dx / UNIT, 0.13, cz + dz / UNIT); g.add(r); }
+    g.add(cellBoxes(L2.cells, L2.has, L2.w, L2.h, s, X, Y, 0.1, 0.18, MT.raised));
+    g.userData.qHide = [[X - pw / 2 - 6, Y - ph / 2 - 6, X + pw / 2 + 6, Y + ph / 2 + 6]]; }
+  // T3 quartz letters (round 17: the title face): the name grown in quartz on the open floor inside the loop, with one cold light over it
+  { const g = mk('T3'), L2 = nameCells('as', true), X = 147, Y = 98, s = 1, [cx, cz] = P3(X, Y);
+    g.add(cellBoxes(L2.cells, L2.has, L2.w, L2.h, s, X, Y, 0, 0.22, MT.tQuartz));
+    const pl = new THREE.PointLight(0x7aa8ff, 1.6, 4, 1.6); pl.position.set(cx, 1.4, cz); g.add(pl);
+    g.userData.qHide = [[X - L2.w / 2 - 6, Y - L2.h / 2 - 6, X + L2.w / 2 + 6, Y + L2.h / 2 + 6]]; }
+  // T4 stencil (round 17: the title face): pale paint on the stone below the long channel, one line, the way a dock floor is marked
+  { const g = mk('T4'), L1 = nameCells('upper', false), X = 166, Y = 161, s = 1;
+    g.add(cellBoxes(L1.cells, L1.has, L1.w, L1.h, s, X, Y, -0.01, 0.006, MT.paint));
+    g.userData.qHide = [[X - L1.w / 2 - 6, Y - L1.h / 2 - 6, X + L1.w / 2 + 6, Y + L1.h / 2 + 6]]; }
+  return T;
+}
 // ---- one world per shot -----------------------------------------------------------------------------------------------------
-const worlds = new Map();
+const worlds = new Map(); TK.onCase('rtl', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
@@ -146,6 +197,7 @@ function world(P) {
   });
   // quartz growing from the rock: clusters on clear floor, one cold light on the larger ones. Sites sit on a plan grid (so each is the same
   // in every shot) and are kept only where the floor under them, and a ring round them, is open stone
+  const qs = [];
   { const B = build(P), CELL = 22, sx = (X, Y) => toS(P, X, Y);
     const open = (X, Y) => { const [a, b] = sx(X, Y); const x = Math.round(a), y = Math.round(b); if (x < 0 || y < 0 || x >= W || y >= H) return null; const i = y * W + x; return B.cl[i] === 0 && !heightAt(X, Y, 0)[1]; };
     const spike = (g, x, z, hgt, r, tx, tz) => { const sh = new THREE.Mesh(new THREE.CylinderGeometry(r * 0.7, r, hgt, 6), MT.quartz), tp = new THREE.Mesh(new THREE.ConeGeometry(r * 0.7, hgt * 0.32, 6), MT.quartz); sh.position.y = hgt / 2; tp.position.y = hgt * 1.16; const c = new THREE.Group(); c.add(sh, tp); for (const o of [sh, tp]) { o.castShadow = true; o.receiveShadow = true; } c.position.set(x, 0.02, z); c.rotation.set(tz, 0, tx); g.add(c); };
@@ -158,9 +210,18 @@ function world(P) {
       if (!ok) continue;
       const [cx, cz] = P3(X, Y), g = new THREE.Group(), n = 4 + Math.floor(K.hash2(gx, gy + 40) * 4);
       for (let k = 0; k < n; k++) { const a = K.hash2(k, gx * 3 + gy) * 6.28, d = k ? 0.4 + K.hash2(k + 3, gy) * 0.5 : 0, big = k === 0 ? 1.4 : 1; spike(g, Math.cos(a) * d, Math.sin(a) * d, (1.0 + K.hash2(k + 1, gx) * 0.9) * big, (0.24 + K.hash2(k, gy + 2) * 0.1) * big, Math.cos(a) * (0.12 + K.hash2(k, 8) * 0.22) * (k ? 1 : 0.3), Math.sin(a) * (0.12 + K.hash2(k, 9) * 0.22) * (k ? 1 : 0.3)); }
-      g.position.set(cx, 0, cz); scene.add(g);
-      if (n >= 5 && nl < 8) { const pl = new THREE.PointLight(0x7aa8ff, 2, 3, 1.6); pl.position.set(cx, 1.2, cz); scene.add(pl); nl++; }
+      g.position.set(cx, 0, cz); scene.add(g); const q = { X, Y, g, pl: null }; qs.push(q);
+      if (n >= 5 && nl < 8) { const pl = new THREE.PointLight(0x7aa8ff, 2, 3, 1.6); pl.position.set(cx, 1.2, cz); scene.add(pl); q.pl = pl; nl++; }
     } }
+  // the title: only the current variant shows; a variant that needs open floor hides the quartz clusters under it
+  const titles = buildTitles(scene);
+  anim.push(() => {
+    const cur = window.SP_TITLE?.['rtl'] ?? TITLE_REC;
+    if (!titles[cur]) throw new Error('rtl/z3t: no title variant ' + cur);
+    for (const [id, g] of Object.entries(titles)) g.visible = id === cur;
+    const hide = titles[cur].userData.qHide ?? [];
+    for (const q of qs) { const off = hide.some(([a, b, c, d]) => q.X > a && q.X < c && q.Y > b && q.Y < d); q.g.visible = !off; if (q.pl) q.pl.intensity = off ? 0 : 2; }
+  });
   // the key: faint, from the upper left, throwing the gate blocks' shadows toward the lower right
   K.sun(scene, { toSun: [-0.55, 0.62, 0.55], colour: 0xbcd8f4, intensity: 1.1, centre: [0, 0, 0], size: 17, depth: 40, mapSize: 2048, bias: -0.0006, normalBias: 0.01 });
   scene.add(new THREE.HemisphereLight(0x8cb4e0, 0x10264a, 0.55));
@@ -185,7 +246,14 @@ const ZT = [
 SCENES['rtl/z3t'] = {
   title: 'RTL Z: the gates on a rough rock face with quartz (three.js)',
   name: 'Gates on the rock face, Z (three.js)',
-  card: 'Z hybridises C3T and Y3T: C3T\u2019s sluice plan (stone AND, OR and NOT blocks, channels, bollard lamps, floats, the stepping clock wheel) lies on Y3T\u2019s kind of ground, a rough rock face seen head on: broad diagonal beds, a shadow lip under each, one crack, no flag joints, so the floor is sparser than C3T\u2019s; and faceted quartz clusters grow from the clear stone, the larger ones each a small cold light. The gate blocks, wheel and water are as in C3T.',
+  card: 'Z hybridises C3T and Y3T: C3T\u2019s sluice plan (stone AND, OR and NOT blocks, channels, bollard lamps, floats, the stepping clock wheel) lies on Y3T\u2019s kind of ground, a rough rock face seen head on: broad diagonal beds, a shadow lip under each, one crack, no flag joints, so the floor is sparser than C3T\u2019s; and faceted quartz clusters grow from the clear stone, the larger ones each a small cold light. The gate blocks, wheel and water are as in C3T. Titles were added in round 15 (titles); the recommended one is shown by default.',
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Carved in the rock', how: 'Round 17: the name cut in the game\'s own letters into a pale dressed tablet set in the rock above the top channel, two lines of dark grooves with a lit lower edge and a cut joint round the tablet, lit evenly by a small lamp on a post at each end, like an inscription cut into a dam wall.', rec: true, why: 'It is made of the place itself, sits in open stone away from the gates and the props, and the finer letters now read cleanly as a heading at the top of the plan.' },
+    { id: 'T2', name: 'Cast iron plate', how: 'Round 17: a cast iron nameplate laid on the floor inside the long channel\u2019s loop, raised pale letters in the game\u2019s own face in a rimmed frame, like a weir maker\u2019s plate.' },
+    { id: 'T3', name: 'Quartz letters', how: 'Round 17: the name grown in quartz in the game\u2019s own letters on the open floor inside the loop, with one cold light over it, like the crystal clusters around it.' },
+    { id: 'T4', name: 'Stencilled on the floor', how: 'Round 17: pale paint stencilled in capitals of the game\u2019s own face in one line on the stone below the long channel, the way a dock or a plant floor is marked.' },
+  ],
   layer: 'rtl', mode: 'blueprint', customPal: null,
   s2: base.s2,
   ramps: base.ramps,

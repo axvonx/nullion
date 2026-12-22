@@ -446,12 +446,67 @@ function buildHeroes(G, anim) {
   // red enamel stripe round the hopper's belly
   G.add(box(HOP.x - 1.6, HOP.x + 1.6, 4.2, 4.4, HOP.z - 1.68, HOP.z - 1.6, MT.enamelB));
 }
+// ---- titles (round 15, round 17): the layer's name built into the hall, three ways. Each is its own group; every frame shows only the selected one ----
+// round 17 (owner: font quality, not taped on, lit well): every variant now sets the game's own title face (TK.mask,
+// font 'nullion') one letter pixel to about one screen pixel, as raised cells on a real object, with its own lamp
+const TITLE_NAME = 'Block layer', TITLE_REC = 'T2';
+// the lit cells of a kit mask as boxes, centred on cx with the top row at yTop, on a plane facing the camera (-z), one cell p metres
+function maskBoxes(bx, m, cx, yTop, z0, z1, p, gap = 0) {
+  const x0 = cx - m.w * p / 2;
+  for (let r = 0; r < m.h; r++) for (let c = 0; c < m.w; c++) if (m.bits[r * m.w + c]) bx.add(x0 + c * p + gap, x0 + (c + 1) * p - gap, yTop - (r + 1) * p + gap, yTop - r * p - gap, z0, z1);
+}
+// a small warm lamp on an arm reaching out over a sign's top edge: shade, bulb and a short-range light in the sign's group
+function signLamp(g, x, yTop, z, reach, i = 2.2, dist = 4.5) {
+  g.add(box(x - 0.03, x + 0.03, yTop, yTop + 0.25, z - 0.03, z + 0.03, MT.steelD));
+  g.add(box(x - 0.03, x + 0.03, yTop + 0.22, yTop + 0.28, z - reach, z, MT.steelD));
+  g.add(box(x - 0.16, x + 0.16, yTop + 0.1, yTop + 0.26, z - reach - 0.12, z - reach + 0.12, MT.steelD));
+  g.add(box(x - 0.08, x + 0.08, yTop + 0.06, yTop + 0.1, z - reach - 0.06, z - reach + 0.06, TMT.bulb));
+  const l = new THREE.PointLight(0xffd4a0, i, dist, 2); l.position.copy(V(x, yTop - 0.1, z - reach)); g.add(l);
+}
+let TMT = null;
+function buildTitles(G) {
+  if (!TMT) { const B = (n) => PAL.band(n); TMT = {
+    cream: mat(B('tube'), '#f4ecdc', { phong: true, shininess: 90, specular: 0xfff0e0 }), field: mat(B('blue'), '#28386c'),
+    rim: mat(B('patina'), '#3e8c80', { phong: true, shininess: 60, specular: 0x99ccbb }), enamel: mat(B('blue'), '#2a3f8a', { phong: true, shininess: 70, specular: 0x8090c0 }),
+    bulb: mat(B('lamp'), '#ffe0a0', { emissive: '#ffc060' }), dark: mat(B('void'), '#000000'),
+  }; TMT.bulb.fog = false; }
+  const groups = {};
+  { // T1: a mosaic name tablet set into the back wall between the pilaster and the banner, cream tiles on blue with a teal border
+    const text = TK.cased('kernel-block', TITLE_NAME, 'upper'), m = TK.lines(text.split(' '), { font: 'nullion' }, 3);
+    const g = new THREE.Group(), p = 0.13, W = (m.w + 8) * p, H = (m.h + 8) * p, cx = -4.6, y0 = 1.45, z = 16.6;
+    g.add(box(cx - W / 2, cx + W / 2, y0, y0 + H, z - 0.12, z, TMT.rim)); // proud of the wall, so the verdigris streak above it stays behind
+    g.add(box(cx - W / 2 + p * 1.5, cx + W / 2 - p * 1.5, y0 + p * 1.5, y0 + H - p * 1.5, z - 0.14, z - 0.12, TMT.field));
+    const bx = K.boxes(TMT.cream); maskBoxes(bx, m, cx, y0 + H - 4 * p, z - 0.16, z - 0.14, p); g.add(bx.build());
+    // a picture lamp on the wall over the tablet
+    g.add(box(cx - 0.9, cx + 0.9, y0 + H + 0.3, y0 + H + 0.42, z - 0.5, z - 0.3, MT.steelD)); g.add(box(cx - 0.8, cx + 0.8, y0 + H + 0.26, y0 + H + 0.3, z - 0.46, z - 0.34, TMT.bulb));
+    for (const dx of [-0.6, 0.6]) g.add(box(cx + dx - 0.03, cx + dx + 0.03, y0 + H + 0.34, y0 + H + 0.4, z - 0.34, z, MT.steelD));
+    const l = new THREE.PointLight(0xffd4a0, 3.2, 5, 2); l.position.copy(V(cx, y0 + H + 0.1, z - 1.2)); g.add(l);
+    groups.T1 = g;
+  }
+  { // T2: an enamel platform sign hung on two chains from the roof beam over the bay, left of the chutes: cream letters and rim
+    // raised on a blue plate in an iron frame, with a lamp on an arm over it
+    const text = TK.cased('kernel-block', TITLE_NAME, 'as'), m = TK.lines(text.split(' '), { font: 'nullion' }, 3);
+    const g = new THREE.Group(), p = 0.068, W = (m.w + 12) * p, H = (m.h + 10) * p, cx = -7.7, y1 = 6.3, z = 10.4, y0 = y1 - H;
+    g.add(box(cx - W / 2 - 0.05, cx + W / 2 + 0.05, y0 - 0.05, y1 + 0.05, z, z + 0.06, MT.steelD)); // the iron frame behind and round it
+    g.add(box(cx - W / 2, cx + W / 2, y0, y1, z - 0.03, z, TMT.enamel));
+    const rim = K.boxes(TMT.cream), i0 = p * 2.5; // a cream rim line inset from the edge, as on an enamel sign
+    for (const [a, b, c, d] of [[cx - W / 2 + i0, cx + W / 2 - i0, y1 - i0 - p, y1 - i0], [cx - W / 2 + i0, cx + W / 2 - i0, y0 + i0, y0 + i0 + p], [cx - W / 2 + i0, cx - W / 2 + i0 + p, y0 + i0, y1 - i0], [cx + W / 2 - i0 - p, cx + W / 2 - i0, y0 + i0, y1 - i0]]) rim.add(a, b, c, d, z - 0.038, z - 0.03);
+    maskBoxes(rim, m, cx, y1 - 5 * p, z - 0.04, z - 0.03, p); g.add(rim.build());
+    for (const dx of [-W / 2 + 0.3, W / 2 - 0.3]) { g.add(rod([cx + dx, y1 + 0.05, z + 0.03], [cx + dx, 8.5, z + 0.03], 0.022, MT.steelD, 4)); g.add(box(cx + dx - 0.12, cx + dx + 0.12, 8.46, 8.5, z - 0.09, z + 0.15, MT.steelD)); }
+    signLamp(g, cx, y1 + 0.05, z, 0.75);
+    groups.T2 = g;
+  }
+  // T3 (the bulb marquee over the queue board) was dropped in round 17: it sits at the top edge of the shot behind the roof beam, so its letters were half hidden
+  for (const g of Object.values(groups)) G.add(g);
+  return (t) => { const cur = window.SP_TITLE?.['kernel-block'] ?? TITLE_REC; enforce2(groups[cur], `kernel-block/z4-3t: no title ${cur}`); for (const [id, g] of Object.entries(groups)) g.visible = id === cur; };
+}
 const worlds = new Map();
+TK.onCase('kernel-block', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
-  buildHall(G); buildGantry(G); buildPocket(G, anim); buildChutes(G, anim); buildSkip(G, anim); buildLights(G, anim); POOLS = []; buildDetail(G, anim); buildHeroes(G, anim);
+  buildHall(G); buildGantry(G); buildPocket(G, anim); buildChutes(G, anim); buildSkip(G, anim); buildLights(G, anim); POOLS = []; buildDetail(G, anim); buildHeroes(G, anim); anim.push(buildTitles(G));
   scene.add(new THREE.HemisphereLight(0x8a6048, 0x2c1c14, 2.3));
   scene.fog = new THREE.Fog(0x120a08, 20, 60);
   const w = { scene, cam: camOf(P), update: (t) => { for (const a of anim) a(t); } };
@@ -492,8 +547,9 @@ const LANDED = {
 SCENES['kernel-block/z4-3t'] = {
   name: "Z4T Loading pocket, rocks that stay in the skip",
   title: "Kernel, block layer: the loading pocket (Z4T, no floating or clipping rocks)",
-  card: "Z4T (round 11): Z with the rock paths and the fittings around them corrected. The owner saw weird rocks floating above the cart: the baked rocks from the right-hand lane left the chute with enough sideways speed to clear the hopper wall, passed through it and landed in mid-air beside the skip, and every rock that did land hung 0.2 m above the heap and shrank away. Now the three lanes end side by side 1.3 m apart over a wider hopper, each lump is a bounding sphere kept inside the funnel every substep, and the nine lumps fall into the skip, settle as a pile and ride up with it; the skip clears the raised spout; the bake throws if any lump is unsettled, and tools audit every lump against troughs, hopper, sleeve and skip. Z (round 10): Y with more colour than orange and the rocks moving from a baked simulation. COLOUR: each chute has its own colour (teal, amber, violet) on its throat plate, turn lamp, glowing seams in its rocks and bars on the queue board; the rocks are cool grey, blue-grey and copper stones; the ceiling ribs, left pilasters and the hopper band are dark blue; the tank gauge is teal, with one teal and one blue light beside the warm bulbs. MOTION: all rocks are baked once at 240 Hz and played back at 60 samples a second: each turn the gate lifts, three rocks slide off the chute end, tip, bounce in the funnel and drop through the hollow spout into the skip; the queue follows on a damped spring and three new rocks come out from under the feed hood; the 18 s loop is checked at bake time to close exactly. BAND 3 into 4: the upper levels of the mountain turning brutalist. The loading pocket: a poured-concrete hall under a ribbed roof, board-marked walls, steel chutes, one hopper, one skip on its incline. Three chutes fan down from a bunker on the back wall, each holding its queue of lumps; the hopper takes one batch at a time and drops it into the skip waiting on the rails; when the skip is full it climbs into the dark mouth on the right and comes back empty. Each chute's turn is marked by a red lamp at its gate. LIGHT: caged work bulbs on cables from the roof ribs, two cool fluorescent tubes over the incline, red signal lamps; no sky. CAMERA: a gantry at the front of the hall looking down the fan of chutes to the hopper (right of the cursor lane); the chutes cross the lane as quiet steel. IDEA: requests queue up in lanes and leave for the disk in batches. Sound: stone rock, steel, painted iron, concrete, copper, patina · hall · three chutes each drop three rocks into the skip on an 18 s loop (staggered 4 s apart), the skip waits 13 s, climbs 3 s and returns 2 s, and the tank gauge swells (18 s).",
+  card: "Z4T (round 11): Z with the rock paths and the fittings around them corrected. The owner saw weird rocks floating above the cart: the baked rocks from the right-hand lane left the chute with enough sideways speed to clear the hopper wall, passed through it and landed in mid-air beside the skip, and every rock that did land hung 0.2 m above the heap and shrank away. Now the three lanes end side by side 1.3 m apart over a wider hopper, each lump is a bounding sphere kept inside the funnel every substep, and the nine lumps fall into the skip, settle as a pile and ride up with it; the skip clears the raised spout; the bake throws if any lump is unsettled, and tools audit every lump against troughs, hopper, sleeve and skip. Z (round 10): Y with more colour than orange and the rocks moving from a baked simulation. COLOUR: each chute has its own colour (teal, amber, violet) on its throat plate, turn lamp, glowing seams in its rocks and bars on the queue board; the rocks are cool grey, blue-grey and copper stones; the ceiling ribs, left pilasters and the hopper band are dark blue; the tank gauge is teal, with one teal and one blue light beside the warm bulbs. MOTION: all rocks are baked once at 240 Hz and played back at 60 samples a second: each turn the gate lifts, three rocks slide off the chute end, tip, bounce in the funnel and drop through the hollow spout into the skip; the queue follows on a damped spring and three new rocks come out from under the feed hood; the 18 s loop is checked at bake time to close exactly. BAND 3 into 4: the upper levels of the mountain turning brutalist. The loading pocket: a poured-concrete hall under a ribbed roof, board-marked walls, steel chutes, one hopper, one skip on its incline. Three chutes fan down from a bunker on the back wall, each holding its queue of lumps; the hopper takes one batch at a time and drops it into the skip waiting on the rails; when the skip is full it climbs into the dark mouth on the right and comes back empty. Each chute's turn is marked by a red lamp at its gate. LIGHT: caged work bulbs on cables from the roof ribs, two cool fluorescent tubes over the incline, red signal lamps; no sky. CAMERA: a gantry at the front of the hall looking down the fan of chutes to the hopper (right of the cursor lane); the chutes cross the lane as quiet steel. IDEA: requests queue up in lanes and leave for the disk in batches. Sound: stone rock, steel, painted iron, concrete, copper, patina · hall · three chutes each drop three rocks into the skip on an 18 s loop (staggered 4 s apart), the skip waits 13 s, climbs 3 s and returns 2 s, and the tank gauge swells (18 s). Titles were added in round 15 (titles), revised in round 17 (finer lettering in the game's title face, a lamp per sign, the marquee dropped): ways of writing the layer's name into the hall, and the recommended one, the hung enamel sign, is shown by default.",
   layer: "kernel-block",
+  titleCase: true,
   mode: 'cga16-muted',
   ramps: R,
   s2: { default: 0.88, lamp: 1, tube: 1, signal: 1, void: 1, brass: 1 },
@@ -534,6 +590,10 @@ SCENES['kernel-block/z4-3t'] = {
       seen: "A skip leaves a loading point under the spout, not through it (r2, r5).",
       rule: "The skip's highest corner passes below the spout's lip as it starts to climb.",
       apply: "The hopper's outlet is 0.65 m higher, the skip waits 0.45 m up-slope of its axis, rails and sleepers start earlier and run into the mouth, and the climb is 3 s after a 13 s load." },
+  ],
+  titles: [
+    { id: 'T1', name: 'Mosaic name tablet', how: 'Round 17: cream tiles on a blue field with a teal border, set into the back wall left of the banner, now in the game’s own title face with finer tiles and a small picture lamp over it, after the tiled station names on old subway platforms.' },
+    { id: 'T2', name: 'Hung enamel sign', how: 'Round 17: a blue enamel sign with cream letters and rim in the game’s own title face, raised a little off the plate, in an iron frame hung on two chains from the roof beam over the bay left of the chutes, with a small lamp on an arm lighting it, after a railway platform nameboard.', rec: true, why: 'It hangs nearest the camera with the largest letters and the clearest contrast, now crisp at full size and lit by its own lamp, and it sits in empty air, so nothing the owner accepted is covered.' },
   ],
   thumbs: THUMBS,
   pick: 0,

@@ -114,6 +114,67 @@ function cluster(G, x, z, s, seed, lamp) {
 }
 const CLUSTERS = [[-9, 6, 1.3, true], [8.5, 9.5, 1.5, true], [-14, -3, 1.8, true], [13, -8, 1.2, false], [5, 17, 2.1, true], [-6, 18, 1.9, false], [-18, 12, 2.4, true], [19, 5, 2.4, true],
   [0, 22, 2.6, false], [-21, -2, 2.1, false], [17, -16, 1.9, false], [-12, -16, 1.5, false], [10, -3.2, 0.5, false], [-4.6, 7, 0.55, false], [-24, 5, 2.8, false], [23, 13, 2.5, false]];
+
+// ---- titles (round 15, lettering round 17): the layer's name in the place. Letters come from the shared lettering kit
+// (TK masks, on/off texels), used as a palette-coloured texture with nearest filtering or as geometry.
+const TITLE = 'Silicon lattice', TITLE_REC = 'T1';
+// a kit mask with an on(x, y) lookup (false outside)
+const tm = (m) => ({ ...m, on: (x, y) => x >= 0 && y >= 0 && x < m.w && y < m.h && m.bits[y * m.w + x] === 1 });
+// a colour texture of size (w, h) from fn(x, y) -> hex; crisp (nearest, no mipmaps)
+const ctex = (w, h, fn) => { const t = K.canvasTex(w, (x, y) => hx(fn(x, y)), { h, colour: true }); t.generateMipmaps = false; t.minFilter = THREE.NearestFilter; t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; return t; };
+// a hanging cable from a to b (world points)
+const cable = (G, a, b, r, m) => { const d = b.clone().sub(a), c = K.shadowed(new THREE.Mesh(new THREE.CylinderGeometry(r, r, d.length(), 5), m)); c.position.copy(a).addScaledVector(d, 0.5); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); G.add(c); return c; };
+function buildTitles(scene) {
+  const titles = {}, grp = (id) => { const g = new THREE.Group(); g.visible = false; scene.add(g); titles[id] = g; return g; };
+  const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  // T1: a photomask (the reticle the drill prints from) hung from the roof on two cables: a dark chrome face with the
+  // letters left clear, light passing through them, alignment marks in the corners, a brass frame behind
+  { const G = grp('T1'), mk = tm(TK.lines(TK.cased('litho', TITLE, 'upper').split(' '), { font: 'nullion' }, 3)), P = 5, w = mk.w + 2 * P, h = mk.h + 2 * P, ts = 0.1;
+    // round 17: the game's title face at one texel per screen pixel; each clear letter shows the chrome's cut edge as a
+    // dark line above and left of it (the chrome layer has a thickness), so the letters are openings, not paint
+    const face = ctex(w, h, (x, y) => {
+      if (x === 1 || y === 1 || x === w - 2 || y === h - 2) return C2;
+      const cx = Math.min(x, w - 1 - x), cy = Math.min(y, h - 1 - y);
+      if (cx >= 2 && cx <= 4 && cy >= 2 && cy <= 4 && (cx === 3 || cy === 3)) return C3;
+      if (mk.on(x - P, y - P)) return C3;
+      if (mk.on(x - P + 1, y - P + 1)) return C0;
+      return (x + y) % 11 === 0 ? mixc(C0, C1, 0.6) : C1; });
+    const fm = flatMat('quartz', C1, { map: face }), gl = MT.glass;
+    const W = w * ts, Hh = h * ts, pl = new THREE.Group(); pl.position.set(-4.9, 9.2, -4.5); pl.rotation.y = 0; G.add(pl);
+    const pb = new THREE.Mesh(new THREE.BoxGeometry(W, Hh, 0.12), [gl, gl, gl, gl, fm, gl]); pl.add(pb);
+    const fr = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(W + 0.36, Hh + 0.36, 0.1), MT.brass)); fr.position.z = -0.12; pl.add(fr);
+    // a lamp box behind the mask (the light the reticle is printed with), so the openings are lit from behind
+    const lb = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(W * 0.9, Hh * 0.8, 0.5), MT.brass)); lb.position.z = -0.42; pl.add(lb);
+    pl.updateMatrixWorld();
+    for (const sx of [-1, 1]) { const a = V3(sx * (W / 2 - 0.4), Hh / 2 + 0.18, -0.12).applyMatrix4(pl.matrixWorld), top = V3(a.x + sx * 0.6, ceilY(a.x, -a.z) + 0.6, a.z);
+      cable(G, a, top, 0.08, MT.brass); }
+    const glow = new THREE.PointLight(0xd8c0ff, 14, 7, 1.6); glow.position.set(-4.9, 9.7, -3.2); G.add(glow); }
+  // T2: a brass nameplate hung on two brass rods, nearer and to the left: raised letters polished bright on a dark enamel
+  // ground, lit by a lamp above it. Round 17: the serif at a size where its strokes hold at one texel per screen pixel
+  { const G = grp('T2'), mk = tm(TK.lines(TK.cased('litho', TITLE, 'upper').split(' '), { font: 'TeX Gyre Termes', px: 15, weight: 700, threshold: 0.42 }, 3)), P = 5, w = mk.w + 2 * P, h = mk.h + 2 * P, ts = 0.064;
+    const face = ctex(w, h, (x, y) => { const e = Math.min(x, y, w - 1 - x, h - 1 - y); if (e < 2) return C3; if (e === 2) return C0; return mk.on(x - P, y - P) ? C3 : mk.on(x - P - 1, y - P - 1) ? C0 : mixc(C0, C1, 0.5); });
+    const fm = mat(PAL.band('floor'), '#fff0d8', { map: face, flat: '#c8a8ff', phong: true, shininess: 20, specular: 0x4a3070, emissive: '#2a1458' });
+    const W = w * ts, Hh = h * ts, pl = new THREE.Group(); pl.position.set(-10.2, 7.4, 1.0); pl.rotation.y = 0; G.add(pl);
+    const pb = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(W, Hh, 0.14), [MT.brass, MT.brass, MT.brass, MT.brass, fm, MT.brass])); pl.add(pb);
+    pl.updateMatrixWorld();
+    for (const sx of [-1, 1]) { const a = V3(sx * (W / 2 - 0.3), Hh / 2, 0).applyMatrix4(pl.matrixWorld), top = V3(a.x, ceilY(a.x, -a.z) + 0.6, a.z);
+      cable(G, a, top, 0.07, MT.brass); }
+    const lamp = new THREE.PointLight(0xe8d4ff, 16, 7, 1.5); lamp.position.set(-10.2, 10.2, 2.6); G.add(lamp); }
+  // T3: the name runs through a dressed face of the far rock as a glowing ore vein, drawn like the wall's own trace veins, a dark
+  // seam around the bright strokes
+  { const G = grp('T3'), mk = tm(TK.mask(TK.cased('litho', TITLE, 'upper'), { font: 'VT323', px: 16 })), P = 3, w = mk.w + 2 * P, h = mk.h + 2 * P, ts = 0.185;
+    // letters as geometry (one flat quad per run of lit texels), a dark seam around them so the vein reads as cut into the rock
+    const runs = (test, z, m) => { const pos = [];
+      for (let y = 0; y < h; y++) for (let x = 0; x < w;) { if (!test(x, y)) { x++; continue; } let e = x; while (e < w && test(e, y)) e++;
+        const x0 = (x - w / 2) * ts, x1 = (e - w / 2) * ts, y0 = (h / 2 - y - 1) * ts, y1 = (h / 2 - y) * ts; pos.push(x0, y0, z, x1, y0, z, x1, y1, z, x0, y0, z, x1, y1, z, x0, y1, z); x = e; }
+      const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.computeVertexNormals(); return new THREE.Mesh(g, m); };
+    const on = (x, y) => mk.on(x - P, y - P), seam = (x, y) => !on(x, y) && [[-1, 0], [1, 0], [0, -1], [0, 1], [-1, -1], [1, 1], [1, -1], [-1, 1]].some(([dx, dy]) => on(x + dx, y + dy));
+    const seamM = flatMat('rock', C0), q = new THREE.Group(); q.position.set(-3.0, 11.6, -20); G.add(q);
+    // the dressed face it runs in: a buttress of the strata rock from the floor up into the roof, deep enough to meet the wall
+    { const bw = w * ts + 2.4, top = 11.6 + h * ts / 2 + 3.5, b = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(bw, top, 7), MT.rockD)); b.position.set(-3.0, top / 2, -23.52); b.receiveShadow = true; K.worldUV(b.geometry, 7, 7); G.add(b); }
+    q.add(runs(on, 0.08, flatMat('glow', C3)), runs(seam, 0.05, seamM)); }
+  return titles;
+}
 function build() {
   init();
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
@@ -218,21 +279,26 @@ function build() {
     lamps.forEach((l, k) => { l.intensity = (l.userData.i0 ??= l.intensity) * (1 + (m ? 0.12 * Math.sin(t * 0.9 + k * 1.7) : 0)); });
     for (const [mm, k] of motes) { const ph = ((m ? t * 0.07 : 0) + K.hash2(k, 3)) % 1; const a = K.hash2(k, 5) * 6.28, r = 0.4 + 1.6 * K.hash2(k, 7) * (1 - ph * 0.5); mm.position.set(Math.cos(a + (m ? t * 0.2 : 0)) * r, 0.6 + ph * 11, Math.sin(a + (m ? t * 0.2 : 0)) * r); mm.visible = ph > 0.02; }
   });
-  return { scene, anim, update: (t, m) => { for (const a of anim) a(t, m); } };
+  const titles = buildTitles(scene);
+  return { scene, anim, titles, update: (t, m) => { for (const a of anim) a(t, m); } };
 }
 let WORLD = null; const cams = new Map();
+TK.onCase('litho', () => { WORLD = null; });
 const world = () => (WORLD ??= build());
 const camOf = (P) => { const k = JSON.stringify([P.vx, P.vy, P.f, P.eye, P.ex, P.ez]); if (!cams.has(k)) cams.set(k, K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: P.ex, ez: P.ez, near: 0.15, far: 120 })); return cams.get(k); };
 function paint(img, fl, P, t, mask) {
   const w = world(), on = fl.motion !== false;
   w.update(on ? t : 0, on);
+  const cur = window.SP_TITLE?.['litho'] ?? TITLE_REC;
+  if (!w.titles[cur]) throw new Error('litho/z5-3t titles: no variant ' + cur);
+  for (const [id, g] of Object.entries(w.titles)) g.visible = id === cur;
   return K.frame(w.scene, camOf(P), img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.012, edge: 0.4, crease: 0.2, ao: 0.35 });
 }
 SCENES['litho/z5-3t'] = {
   title: 'Lithography: the laser drill, close on a normal lens (three.js, round 12)',
   name: 'Drill, close (Z5)',
-  card: "Z5 = Z4's shot 6 (the owner liked the idea: the drill and its strike seen across the cavern floor) without the wide-angle stretch. A normal lens (f 200, no sideways shift) and the camera 14 m from the strike, so the drill fills the right half: the finned head hangs lower (6 m, was 12) and smaller, slung from the roof on two cables, its beam striking the die floor with a white pool, shock ring and sparks thrown right, away from the cursor lane. To keep the cavern in view at that range, a causeway of hex basalt now stands about 10 m behind the strike, stepping up to the left, with crystal clusters and lamps on its tops; stalactites, hanging shards and the strata wall show above it. Darker than Z4: less ambient, a darker floor and rock, a rim light behind the head. Sound: quartz, wet stone and a humming laser · cavern · beam pulses every 1.5 s, sparks and a shock ring at the strike, a slit sweeping the die every 12 s, lamps breathing.",
-  layer: 'litho', mode: 'euv', customPal: null,
+  card: "Z5 = Z4's shot 6 (the owner liked the idea: the drill and its strike seen across the cavern floor) without the wide-angle stretch. A normal lens (f 200, no sideways shift) and the camera 14 m from the strike, so the drill fills the right half: the finned head hangs lower (6 m, was 12) and smaller, slung from the roof on two cables, its beam striking the die floor with a white pool, shock ring and sparks thrown right, away from the cursor lane. To keep the cavern in view at that range, a causeway of hex basalt now stands about 10 m behind the strike, stepping up to the left, with crystal clusters and lamps on its tops; stalactites, hanging shards and the strata wall show above it. Darker than Z4: less ambient, a darker floor and rock, a rim light behind the head. Sound: quartz, wet stone and a humming laser · cavern · beam pulses every 1.5 s, sparks and a shock ring at the strike, a slit sweeping the die every 12 s, lamps breathing. Round 15, titles: three ways to carry the name Silicon lattice in the cavern were added (a photomask hung on cables, a brass nameplate, an ore vein in the far rock); the recommended photomask is shown by default.",
+  layer: 'litho', mode: 'euv', customPal: null, titleCase: true,
   s2: { default: 0.8 },
   ramps: RAMPS,
   takes: [
@@ -252,6 +318,11 @@ SCENES['litho/z5-3t'] = {
     { label: 'a step higher, looking down a little', ex: -4, ez: -17, eye: 6, vx: 150, vy: 70, f: 210, pm: { floors: [{ sy: [128, 168], sx: [4, 120], n: 3 }] } },
     { label: 'tight on the strike', ex: -2.6, ez: -11, eye: 2.2, vx: 150, vy: 108, f: 240, pm: { floors: [{ sy: [138, 168], sx: [4, 118], n: 3 }] } },
     { label: 'the cavern, wider but straight', ex: -3, ez: -22, eye: 3, vx: 150, vy: 100, f: 160, pm: { floors: [{ sy: [128, 168], sx: [4, 120], n: 3 }] } },
+  ],
+  titles: [
+    { id: 'T1', name: 'Photomask on cables', how: 'Round 17: the name is now in the game\'s own title face, cut clear through a dark chrome photomask with a dark edge where the chrome is cut, a lamp box behind it; the mask hangs in a brass frame from the roof on two brass cables above the strike, like the reticle the drill prints from.', rec: true, why: 'It is the thing the place is about, the mask the drill prints from, hung in the dark open roof where nothing accepted is covered, and the game\'s own letters now read crisply and in any case.' },
+    { id: 'T2', name: 'Brass nameplate', how: 'Round 17: polished raised serif capitals, redrawn so their strokes hold, on dark enamel in a brass plate, like a foundry or ship\'s nameplate, hung on two brass rods at the upper left and lit by a lamp.' },
+    { id: 'T3', name: 'Ore vein in the far wall', how: 'Round 17: unchanged but for letter case. The name runs through the far rock face as a glowing vein of ore, like the pale trace veins already in the strata.' },
   ],
   pick: 0, pickWhy: 'The owner liked Z4 shot 6 but not its stretch: this is that view (the drill and its strike across the cavern floor) on a normal lens, near enough that the whole drill fills the right half, with the basalt causeway and crystals behind it and the lane left calm.',
   landed: {

@@ -97,6 +97,7 @@ function init() {
     sigOn: M('signal', '#e05040', { emissive: '#c03020' }), sigOff: M('signal', '#602822'),
     ore: M('ore', '#b4b4b0'), oreB: M('ore', '#8a8c90'), lamp: M('lamp', '#ffe8b0', { emissive: '#ffd890' }), tube: M('tube', '#e8f0ff', { emissive: '#c8dcff' }), void: M('void', '#000000'),
     lampOn: M('lamp', '#fff0c8', { emissive: '#ffe0a0' }),
+    cloth: M('blue', '#26386c'),
   };
   MT.task = TASK.map(([b, c]) => M(b, c)); MT.taskOn = TASK.map(([b, c]) => M(b, c, { emissive: c }));
   MT.lamp.fog = false; MT.tube.fog = false; MT.sigOn.fog = false; MT.lampOn.fog = false; MT.glow.fog = false; MT.glass.fog = false; MT.lampG.fog = false; MT.taskOn.forEach((m) => { m.fog = false; });
@@ -246,12 +247,80 @@ function buildLights(G, anim) {
   const sun = new THREE.DirectionalLight(0xbfe8d0, 0.55); sun.position.copy(V(-9, 20, -8)); sun.target.position.copy(V(0, 0, 9)); G.add(sun, sun.target); sun.castShadow = true; sun.shadow.mapSize.set(512, 512); Object.assign(sun.shadow.camera, { left: -20, right: 20, top: 20, bottom: -20, near: 1, far: 60 }); sun.shadow.bias = -0.003; sun.shadow.normalBias = 0.05;
   anim.push((t) => { key.pl.intensity = 46 * (1 + 0.025 * Math.sin(t * 1.7)); });
 }
+// ---- titles (round 15): the layer's name built into the hall, letters as geometry -----------------------------------------------------
+// a word rasterised from a page font at its pixel size (alpha >= half is ink), trimmed to its ink; the letters are then boxes, one per run of ink in a row
+function raster(text, font, size, weight = 400) {
+  const f = `${weight} ${size}px "${font}"`;
+  if (!window.SP_FONTS?.includes(font) || !document.fonts.check(f)) throw new Error(`kernel-sched titles: font ${f} is not loaded`);
+  const c = document.createElement('canvas'), g = c.getContext('2d'); g.font = f;
+  const W = Math.ceil(g.measureText(text).width) + 8, H = Math.ceil(size * 2);
+  c.width = W; c.height = H; g.font = f; g.fillStyle = '#fff'; g.textBaseline = 'alphabetic'; g.fillText(text, 4, Math.round(size * 1.4));
+  const d = g.getImageData(0, 0, W, H).data, on = (x, y) => d[(y * W + x) * 4 + 3] >= 128;
+  let x0 = W, x1 = -1, y0 = H, y1 = -1;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (on(x, y)) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  if (x1 < 0) throw new Error(`kernel-sched titles: "${text}" in ${f} drew no ink`);
+  const runs = [];
+  for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if (on(x, y)) { let e = x; while (e + 1 <= x1 && on(e + 1, y)) e++; runs.push([x - x0, e - x0 + 1, y - y0]); x = e; }
+  return { w: x1 - x0 + 1, h: y1 - y0 + 1, runs };
+}
+// letters facing the camera (scene -z), centred on (cx, cy), each ink cell sx by sy metres, from z0 (front) to z1
+function letters(G, Rr, cx, cy, z0, z1, sx, sy, m) {
+  const L = cx - (Rr.w * sx) / 2, Tp = cy + (Rr.h * sy) / 2;
+  for (const [a, b, r] of Rr.runs) G.add(box(L + a * sx, L + b * sx, Tp - (r + 1) * sy, Tp - r * sy, z0, z1, m));
+  return { w: Rr.w * sx, h: Rr.h * sy };
+}
+const TITLE_NAME = 'Scheduler';
+// round 17 (owner: font quality, not taped on, lit well): a kit mask (TK.mask) as runs of ink per row, for letters()
+function maskRuns(m) {
+  const runs = [];
+  for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) { let e = x; while (e + 1 < m.w && m.bits[y * m.w + e + 1]) e++; runs.push([x, e + 1, y]); x = e; }
+  return { w: m.w, h: m.h, runs };
+}
+const nameRuns = (designed, o = { font: 'nullion' }) => maskRuns(TK.mask(TK.cased('kernel-sched', TITLE_NAME, designed), o));
+function buildTitles(G, anim) {
+  const TG = {}, grp = (id) => { const g = new THREE.Group(); g.name = 'title-' + id; G.add(g); TG[id] = g; return g; };
+  { // T1: a black nameboard hung under the board of lamps, its letters painted signal-box yellow in the game's title face,
+    // one letter pixel to about one screen pixel, standing a little proud of the board, with a slim lamp under the lamp board's foot
+    const g = grp('T1'), Rr = nameRuns('upper'), x0 = 5.0, x1 = 10.2, y0 = 3.3, y1 = 4.05, s = Math.min(0.058, 4.8 / Rr.w);
+    g.add(box(x0, x1, y0, y1, 8.99, 9.11, MT.void), box(x0 - 0.06, x1 + 0.06, y1, y1 + 0.05, 8.97, 9.13, MT.steelD), box(x0 - 0.06, x1 + 0.06, y0 - 0.05, y0, 8.97, 9.13, MT.steelD));
+    for (const x of [x0 - 0.06, x1]) g.add(box(x, x + 0.06, y0, y1, 8.97, 9.13, MT.steelD)); // the frame's sides
+    for (const x of [5.6, 9.6]) g.add(box(x - 0.05, x + 0.05, y1 + 0.05, 4.22, 9.02, 9.08, MT.steelD)); // flat hangers up to the board's foot
+    letters(g, Rr, (x0 + x1) / 2, (y0 + y1) / 2, 8.955, 8.99, s, s, MT.paint);
+    g.add(box(x0 + 0.4, x1 - 0.4, 4.1, 4.18, 8.7, 8.82, MT.steelD)); // a strip lamp's hood, tucked under the lamp board's foot
+    const l = new THREE.PointLight(0xffe0b0, 2.6, 3.5, 2); l.position.copy(V((x0 + x1) / 2, 4.0, 8.3)); g.add(l);
+  }
+  { // T2: a cast-iron plate fixed to the portal's lintel over the wheel, raised brass letters and a brass rim
+    const g = grp('T2'), Rr = nameRuns('upper'), x0 = -4.7, x1 = 2.1, y0 = 7.02, y1 = 8.6, z0 = 7.86, z1 = 8.0, s = Math.min(0.062, 6.2 / Rr.w); // its foot reaches below the lintel's soffit, in front of the rim's top
+    g.add(box(x0, x1, y0, y1, z0, z1, MT.steelD), box(x0 - 0.06, x1 + 0.06, y0 - 0.06, y0, z0 - 0.02, z1, MT.brass), box(x0 - 0.06, x0, y0, y1, z0 - 0.02, z1, MT.brass), box(x1, x1 + 0.06, y0, y1, z0 - 0.02, z1, MT.brass));
+    letters(g, Rr, (x0 + x1) / 2, y0 + 0.36, z0 - 0.04, z0, s, s, MT.brass);
+    for (const x of [x0 + 0.5, x1 - 0.5]) { g.add(box(x - 0.04, x + 0.04, y0 - 0.3, y0 - 0.06, z0 - 0.04, z0, MT.steelD), box(x - 0.04, x + 0.04, y0 - 0.34, y0 - 0.26, z0 - 0.5, z0, MT.steelD), box(x - 0.12, x + 0.12, y0 - 0.38, y0 - 0.26, z0 - 0.62, z0 - 0.42, MT.steelD)); } // two small lamps on brackets under the plate, shining up at it
+    const l = new THREE.PointLight(0xffd8a0, 3, 4, 2); l.position.copy(V((x0 + x1) / 2, y0 - 0.4, z0 - 0.8)); g.add(l);
+  }
+  { // T3: green neon tube letters on standoffs in front of the back wall's ribs, between its two lit strips, in the game's title face
+    const g = grp('T3'), Rr = nameRuns('as'), s = Math.min(0.12, 8.0 / Rr.w), cx = 11.9, cy = 2.5;
+    const sz = letters(g, Rr, cx, cy, 14.32, 14.38, s, s, MT.lampG);
+    g.add(box(cx - sz.w / 2 - 0.2, cx + sz.w / 2 + 0.2, cy - 0.05, cy + 0.05, 14.38, 14.5, MT.steelD)); // the rail the tubes stand off from
+    const pl = new THREE.PointLight(0x70f090, 5, 4, 2); pl.position.copy(V(cx, cy, 13.6)); g.add(pl);
+  }
+  { // T4: a cloth banner hung on cords from the far ceiling beam, felt letters stitched on in the game's title face
+    const g = grp('T4'), Rr = nameRuns('upper'), x0 = 6.0, x1 = 15.0, y0 = 8.0, y1 = 9.25, z = 11.96, s = Math.min(0.085, 8.2 / Rr.w);
+    g.add(box(x0, x1, y0, y1, z, z + 0.04, MT.cloth), box(x0 - 0.1, x1 + 0.1, y1 - 0.06, y1 + 0.02, z - 0.02, z + 0.06, MT.steelD));
+    for (const x of [x0 + 0.3, x1 - 0.3]) g.add(rod([x, y1 + 0.02, z + 0.02], [x, 9.4, z + 0.02], 0.015, MT.steelD, 4)); // cords up to the beam's soffit
+    letters(g, Rr, (x0 + x1) / 2, (y0 + y1) / 2 - 0.03, z - 0.02, z, s, s, MT.paint);
+  }
+  anim.push(() => {
+    const cur = window.SP_TITLE?.['kernel-sched'] ?? 'T1';
+    if (!TG[cur]) throw new Error(`kernel-sched titles: no title ${cur}`);
+    for (const [id, g] of Object.entries(TG)) g.visible = id === cur;
+  });
+}
 const worlds = new Map();
+TK.onCase('kernel-sched', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
-  buildHall(G); buildRich(G, anim, P); buildWheel(G, anim); buildWorks(G, anim); buildLights(G, anim);
+  buildHall(G); buildRich(G, anim, P); buildWheel(G, anim); buildWorks(G, anim); buildLights(G, anim); buildTitles(G, anim);
   scene.add(new THREE.HemisphereLight(0x4a6a60, 0x101614, 1.7));
   scene.fog = new THREE.Fog(0x050a08, 18, 56);
   const w = { scene, cam: camOf(P), update: (t) => { for (const a of anim) a(t); } };
@@ -286,8 +355,9 @@ const LANDED = {
 SCENES['kernel-sched/z3t'] = {
   name: "Rotary tipple, no clipping (three.js)",
   title: "Kernel, scheduler: the rotary tipple, Z (three.js)",
-  card: "Round 11, in place (owner: the random little things in the lower left, remove them): the picked shot now leaves out the coloured tokens that ride the floor lanes and the queue-bar screen whose brown sliver and coloured bars showed at its left edge; the other shots keep both. Z of the rotary tipple: Y with every place geometry passed through other geometry fixed (owner: \"solid, nice, just some clipping issues\"): the rim and the cars' pivots no longer cut the lintel (raised), the cars hang on a yoke inboard of the rings and turn on trunnions, so they clear the rings, the piers' bearing blocks and the pit grating through the whole turn, the belt starts past the cars' swing and leaves through an arch in the right pier, the axle, hubs, caps and gear are separate slices, the chute, board posts, lamp cables and wall strips stop at what they meet. Same look as Y. Y: charcoal hall with GREEN lamps, six car colours; diamond-plate floor lanes with glowing green token traces running to the pit (run queue), wall ribs and trace lines, a wet puddle that mirrors the lamps, a shadow-casting key and a directional fill, brighter and more readable than X.",
+  card: "Round 11, in place (owner: the random little things in the lower left, remove them): the picked shot now leaves out the coloured tokens that ride the floor lanes and the queue-bar screen whose brown sliver and coloured bars showed at its left edge; the other shots keep both. Z of the rotary tipple: Y with every place geometry passed through other geometry fixed (owner: \"solid, nice, just some clipping issues\"): the rim and the cars' pivots no longer cut the lintel (raised), the cars hang on a yoke inboard of the rings and turn on trunnions, so they clear the rings, the piers' bearing blocks and the pit grating through the whole turn, the belt starts past the cars' swing and leaves through an arch in the right pier, the axle, hubs, caps and gear are separate slices, the chute, board posts, lamp cables and wall strips stop at what they meet. Same look as Y. Y: charcoal hall with GREEN lamps, six car colours; diamond-plate floor lanes with glowing green token traces running to the pit (run queue), wall ribs and trace lines, a wet puddle that mirrors the lamps, a shadow-casting key and a directional fill, brighter and more readable than X. Round 15, titles: the layer's name is built into the hall in four variants (a nameboard under the lamp board, a cast plate on the portal, green neon on the back wall, a banner from the far beam); the recommended nameboard is shown by default. Titles revised in round 17: every variant in the game's title face, finer, with lamps on the nameboard and the plate.",
   layer: "kernel-sched",
+  titleCase: true,
   mode: 'cga16-muted',
   ramps: R,
   s2: { default: 0.88, lamp: 1, tube: 1, signal: 1, void: 1, brass: 1 },
@@ -320,6 +390,12 @@ SCENES['kernel-sched/z3t'] = {
       seen: "A wheel turns in steps under load.",
       rule: "4 s per slice: the car tips for 3 s, then a one-second sixth of a turn.",
       apply: "The car at the bottom swings to tip, lumps fall into the pit, the belt carries them away, the wheel steps, the lamp on the board changes colour." },
+  ],
+  titles: [
+    { id: 'T1', name: 'Nameboard under the lamp board', how: 'Round 17: yellow letters in the game’s own title face, painted standing a little proud of a black board in an iron frame hung under the board of lamps, with a strip lamp tucked over it, like a signal box nameboard.', rec: true, why: 'It names the board that calls each turn, sits on dark wall right of the lane with nothing passing in front, and the letters are now fine and crisp at full size.' },
+    { id: 'T2', name: 'Cast plate on the portal', how: 'Round 17: raised brass letters in the game’s own title face on a cast-iron plate fixed to the lintel over the wheel, lit from two small lamps under it, like a winding engine maker’s plate.' },
+    { id: 'T3', name: 'Green neon on the back wall', how: 'Round 17: green neon tube letters in the game’s own title face on a rail in front of the back wall, low between its two lit strips, like a works sign.' },
+    { id: 'T4', name: 'Banner from the far beam', how: 'Round 17: felt letters in the game’s own title face stitched on a dark blue cloth banner hung on cords from the far ceiling beam, like a union or works banner.' },
   ],
   thumbs: THUMBS,
   pick: 0,

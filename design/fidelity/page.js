@@ -3,6 +3,19 @@
 // compositions, shown in colour) and a pass (the game today, forms, light, texture and motion, in the game). An
 // annotation layer marks where each take landed in the picture. A version that throws shows its error in its layer's
 // section and in window.SP_ERRORS; tools/check.mjs fails on any.
+// Titles mode (round 15, build.py --titles): each layer's accepted version at its accepted shot, in the game, with
+// its title variants (scene.titles) as thumbnails; the owner picks one per layer. window.SP_TITLE[layer] is the variant
+// the scene shows, window.SP_TITLE_MODE 'endless' shows the Endless name on layers with two names.
+// the props page (round 18) is the titles page's layout (accepted versions only) with props in place of title variants
+const PROPS = window.SP_MODE === 'props';
+const TITLES = window.SP_MODE === 'titles' || PROPS;
+window.SP_PROP = {}; window.SP_PROP_DAY = {};
+const PFB_KEY = 'nullion.fidelity.pfeedback.1', PROP_THUMB_T = 1.5;
+const PFB = JSON.parse((() => { try { return localStorage.getItem(PFB_KEY); } catch { return null; } })() ?? '{}'); // layer -> prop id -> { mark, text }
+const TITLE_KEY = 'nullion.fidelity.titles.1', TITLE_MODE_KEY = 'nullion.fidelity.titlemode', CASE_KEY = 'nullion.fidelity.titlecase';
+// the letter case per layer (round 16): scenes that declare titleCase read window.SP_TITLE_CASE through TK.cased
+const CASE_NAMES = { as: 'As designed', upper: 'UPPERCASE', title: 'Title Case', lower: 'lowercase' };
+const TITLE_THUMB_T = 1.5; // the moment of the loop the title thumbnails show
 const STAGES = [
   { key: 'today', name: 'The game today' },
   { key: 'v1', name: 'Forms', flags: { light: false, tex: false, motion: false } },
@@ -11,9 +24,10 @@ const STAGES = [
   { key: 'props', name: 'In the game', flags: { light: true, tex: true, motion: true, s2: true } },
   { key: 'props3d', name: 'In the game, new props (picked shot)', flags: { light: true, tex: true, motion: true, s2: true } },
   { key: 'v3g', name: 'Texture and motion, graded', flags: { light: true, tex: true, motion: true } },
+  { key: 'p3', name: 'In the game, props in place', flags: { light: true, tex: true, motion: true, s2: true } }, // the props page: the props are in the scene itself
 ];
 // the passes the layer's grade (grade.js) applies to; a grade other than Game today draws them without the in-game dim
-const GRADED = new Set(['props', 'props3d', 'v3g']);
+const GRADED = new Set(['props', 'props3d', 'v3g', 'p3']);
 const NO_DIM = { light: true, tex: true, motion: true, s2: false };
 const STAGE = Object.fromEntries(STAGES.map((s) => [s.key, s]));
 const LAYER_NAMES = { internet: 'Internet', browser: 'Browser', application: 'Application', bytecode: 'Bytecode', jit: 'JIT compiler',
@@ -29,6 +43,99 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const KIND = { real: 'the real thing', master: 'master work', cg: 'CG and games', material: 'material' };
 
 // a 3t version (three/kit.js) writes its material ids into F.ramp while the page's target is set
+// ---- visibility (round 18, owner 2026-12-22: "the current outstanding issue is differentiating props and critters from
+// setpieces and environments. present a section of the page at the top to deliberate on that with options for improving
+// visibility ... ideally this control panel should propagate to the whole page, but each layer has its own for small
+// tweaks"). The page's settings apply to every layer; a layer with its own settings uses them instead.
+// [label, min, max, step, default]; oc is the outline's colour
+const VIS = {
+  dim: ['Set piece light', 0.4, 1, 0.01, 0.74], mute: ['Set piece colour, muted', 0, 1, 0.01, 0],
+  lift: ['Props and critters, brighter', 0, 0.8, 0.01, 0.1], pop: ['Props and critters, more colourful', 0, 1, 0.01, 0],
+  bloom: ['Bloom strength', 0, 2.5, 0.01, 0.95], radius: ['Bloom size (pixels)', 1, 6, 0.1, 2.6],
+  critter: ['Critters’ bloom, as a share of the props’', 0, 1, 0.01, 0.3], outline: ['Outline', 0, 1, 0.01, 0.55],
+};
+const VIS_OC = { dark: 'dark', light: 'light', own: 'its own colour, bright' };
+const VIS_DEF = () => ({ ...Object.fromEntries(Object.entries(VIS).map(([k, d]) => [k, d[4]])), oc: 'dark' });
+// settled (owner, 2026-12-22: "outlining works, just with the thinner outline"): the defaults are the Outlined look with
+// the outline at 0.55 (a lighter ring reads thinner at one pixel); the presets stay as starting points for a layer's own
+const VIS_PRESETS = {
+  now: ['Settled: thin outline', 'A one-pixel dark outline at about half strength, props a little brighter, the soft bloom.', {}],
+  bloomonly: ['Bloom only', 'The dim, then a soft bloom from each prop and a lighter one from each critter; no outline.', { outline: 0, lift: 0 }],
+  step: ['Set piece steps back', 'The room darker and its colour muted; props and critters as they are.', { dim: 0.6, mute: 0.45 }],
+  glow: ['Stronger glow', 'A brighter, wider bloom, critters glowing nearly as much as props.', { bloom: 1.8, radius: 3.6, critter: 0.6 }],
+  outline: ['Strong outline', 'The dark one-pixel outline at full strength.', { outline: 0.9 }],
+  spot: ['Spotlit', 'Props and critters brighter and more colourful, the room a little darker and muted.', { lift: 0.3, pop: 0.5, dim: 0.64, mute: 0.3, bloom: 0.7 }],
+};
+const FXPICK_KEY = 'nullion.fidelity.fxpick';
+const fxPicks = () => ({ ...P3FX.RECOMMENDED, ...JSON.parse(lsGet(FXPICK_KEY) ?? '{}') }); // the recommendation until picked
+const VIS_KEY = 'nullion.fidelity.vis', VIS_LAYER_KEY = (l) => 'nullion.fidelity.vis.' + l;
+function checkVis(v, where) {
+  for (const [k, d] of Object.entries(VIS)) if (!(typeof v[k] === 'number' && v[k] >= d[1] - 1e-9 && v[k] <= d[2] + 1e-9)) throw new Error(`${where}: visibility ${k} = ${v[k]}, want ${d[1]}..${d[2]}`);
+  if (!VIS_OC[v.oc]) throw new Error(`${where}: outline colour ${v.oc}`);
+  for (const k of Object.keys(v)) if (k !== 'oc' && !VIS[k]) throw new Error(`${where}: unknown visibility field ${k}`);
+  return v;
+}
+const visPage = () => { const j = lsGet(VIS_KEY); return checkVis(j ? { ...VIS_DEF(), ...JSON.parse(j) } : VIS_DEF(), 'the page'); };
+const visOwn = (l) => { const j = lsGet(VIS_LAYER_KEY(l)); return j ? checkVis({ ...VIS_DEF(), ...JSON.parse(j) }, l) : null; };
+const visFor = (l) => visOwn(l) ?? visPage();
+const visText = (v) => { const d = VIS_DEF(), ch = Object.keys(VIS).filter((k) => Math.abs(v[k] - d[k]) > 1e-9).map((k) => `${VIS[k][0].toLowerCase()} ${+v[k].toFixed(2)}`); if (v.outline > 0) ch.push(`outline colour ${VIS_OC[v.oc]}`); return ch.length ? ch.join(', ') : 'as now'; };
+const lum3 = (r, g, b) => 0.3 * r + 0.59 * g + 0.11 * b;
+/** Before the grade: the set piece's colour muted; props and critters brighter and more colourful (mask 1 prop, 2 critter). */
+function visPre(canvas, mask, v) {
+  if (!mask && !v.mute) return;
+  if (!v.mute && !v.lift && !v.pop) return;
+  const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, W, H), d = img.data;
+  for (let i = 0; i < W * H; i++) {
+    const p = i * 4, r = d[p], gg = d[p + 1], b = d[p + 2], L = lum3(r, gg, b);
+    if (!mask?.[i]) { if (v.mute) { d[p] = r + (L - r) * v.mute; d[p + 1] = gg + (L - gg) * v.mute; d[p + 2] = b + (L - b) * v.mute; } continue; }
+    const k = 1 + v.pop, m = 1 + v.lift;
+    d[p] = Math.min(255, (L + (r - L) * k) * m); d[p + 1] = Math.min(255, (L + (gg - L) * k) * m); d[p + 2] = Math.min(255, (L + (b - L) * k) * m);
+  }
+  g.putImageData(img, 0, 0);
+}
+const BKS = new Map();
+const bkernel = (sigma) => { const q = Math.round(sigma * 10); if (!BKS.has(q)) { const r = Math.ceil(sigma * 3), k = []; let s = 0; for (let i = -r; i <= r; i++) { const x = Math.exp(-(i * i) / (2 * sigma * sigma)); k.push(x); s += x; } BKS.set(q, { r, k: k.map((x) => x / s) }); } return BKS.get(q); };
+/** After the grade: the bloom (owner: "give them more bloom when rendered. i quite liked that effect"), every prop pixel
+ * giving off its own colour blurred (a gaussian), added over the palette like the grade's bloom, stronger around a prop
+ * than on it; critters a share of it (the game's critters do not glow); then the outline. */
+function visPost(canvas, mask, v) {
+  if (!mask) return; // this frame showed no prop
+  if (canvas.width !== W || canvas.height !== H) throw new Error(`props visibility wants a ${W}x${H} frame, got ${canvas.width}x${canvas.height}`);
+  const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, W, H), d = img.data;
+  if (v.bloom > 0) {
+    const BK = bkernel(v.radius), a = new Float32Array(W * H * 3), b = new Float32Array(W * H * 3);
+    for (let i = 0; i < W * H; i++) if (mask[i]) { const s = mask[i] === 2 ? v.critter : 1; for (let c = 0; c < 3; c++) a[i * 3 + c] = (d[i * 4 + c] / 255) * s; }
+    const pass = (src, dst, dx, dy) => { for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { let r0 = 0, g0 = 0, b0 = 0;
+      for (let k = -BK.r; k <= BK.r; k++) { const xx = x + k * dx, yy = y + k * dy; if (xx < 0 || yy < 0 || xx >= W || yy >= H) continue; const j = (yy * W + xx) * 3, w = BK.k[k + BK.r]; r0 += src[j] * w; g0 += src[j + 1] * w; b0 += src[j + 2] * w; }
+      const i = (y * W + x) * 3; dst[i] = r0; dst[i + 1] = g0; dst[i + 2] = b0; } };
+    pass(a, b, 1, 0); pass(b, a, 0, 1);
+    for (let i = 0; i < W * H; i++) { const k = (mask[i] ? 0.37 : 1) * v.bloom * 255; for (let c = 0; c < 3; c++) d[i * 4 + c] = Math.min(255, d[i * 4 + c] + a[i * 3 + c] * k); }
+  }
+  if (v.outline > 0) { // a 1 px ring just outside each prop and critter
+    const src = d.slice();
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const i = y * W + x; if (mask[i]) continue;
+      let n = -1; for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const xx = x + dx, yy = y + dy; if (xx >= 0 && yy >= 0 && xx < W && yy < H && mask[yy * W + xx]) { n = yy * W + xx; break; } }
+      if (n < 0) continue;
+      const col = v.oc === 'dark' ? [10, 12, 18] : v.oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
+      for (let c = 0; c < 3; c++) d[i * 4 + c] = d[i * 4 + c] + (col[c] - d[i * 4 + c]) * v.outline;
+    }
+  }
+  g.putImageData(img, 0, 0);
+}
+/** The controls: presets and sliders for one visibility (the page's or a layer's); onChange(v) after every change. */
+function visControls(el, get, onChange) {
+  const render = () => {
+    const v = get();
+    el.innerHTML = `<div class="vis-presets">${Object.entries(VIS_PRESETS).map(([k, [n, h]]) => `<button type="button" data-preset="${k}" title="${esc(h)}">${esc(n)}</button>`).join('')}</div>
+      <div class="vis-sliders">${Object.entries(VIS).map(([k, [n, lo, hi, st]]) => `<label>${esc(n)} <input type="range" data-k="${k}" min="${lo}" max="${hi}" step="${st}" value="${v[k]}"><output>${+v[k].toFixed(2)}</output></label>`).join('')}
+      <label>Outline colour <select data-oc>${Object.entries(VIS_OC).map(([k, n]) => `<option value="${k}"${k === v.oc ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label></div>`;
+  };
+  el.addEventListener('click', (e) => { const k = e.target.dataset?.preset; if (!k) return; onChange(checkVis({ ...VIS_DEF(), ...VIS_PRESETS[k][2] }, 'preset ' + k)); render(); });
+  el.addEventListener('input', (e) => { const k = e.target.dataset?.k; if (!k) return; e.target.nextElementSibling.textContent = +Number(e.target.value).toFixed(2); onChange(checkVis({ ...get(), [k]: Number(e.target.value) }, 'slider')); });
+  el.addEventListener('change', (e) => { if (e.target.dataset?.oc === undefined) return; onChange(checkVis({ ...get(), oc: e.target.value }, 'outline colour')); });
+  render(); return { render };
+}
 function kitTarget(F, ids, ramps, shadows) { if (typeof T3 !== 'undefined') T3.target(F, ids, ramps, shadows); }
 function makeCanvas(w, h, scale) { const c = document.createElement('canvas'); c.width = w; c.height = h; c.style.width = w * scale + 'px'; c.style.height = h * scale + 'px'; return c; }
 
@@ -79,7 +186,7 @@ function makeRenderer(id) {
       return gradeCache.get(k);
     },
     draw(stageKey, P, t, flOverride) {
-      PAGE.cur = layer; if (typeof T3 !== 'undefined') T3.setDepth(DEPTH()); // the textured versions' palette follows Colours too
+      PAGE.cur = layer; if (typeof T3 !== 'undefined') { T3.setDepth(DEPTH()); T3.setS2Style(PROPS ? 'rich' : 'grey'); T3.setRichDim(PROPS ? visFor(layer).dim : 0.74); } // the props page dims without the grey (round 18) // the textured versions' palette follows Colours too
       const fl = flOverride ?? STAGE[stageKey].flags;
       RID = RC.ids; F.clear();
       const ex = sc.render(F, fl, P, t); lightPass(F, fl, ex.L); sc.post?.call(sc, F, fl, P, t, ex);
@@ -102,11 +209,15 @@ function layerSection(host, layer, ids) {
   const sec = document.createElement('section'); sec.className = 'sp'; sec.id = 'sp-' + layer; host.append(sec);
   // version tabs, then the shots (owner, 2026-12-21: "add a selection at the top so i can pick a shot"); what is selected
   // here is what Queue picks sends (no separate pick row)
-  sec.insertAdjacentHTML('beforeend', `<h3>${esc(LAYER_NAMES[layer] ?? layer)}</h3><div class="versions"></div><div class="shots"></div>
-    <div class="feedback"><textarea rows="2" placeholder="Feedback on what this card shows (queued with Queue picks)"></textarea><div class="marks"><button type="button" data-mark="accept">Accept this</button><button type="button" data-mark="changes">Request changes</button></div></div>
+  if (TITLES) sec.classList.add('titles');
+  if (PROPS) sec.classList.add('props');
+  sec.insertAdjacentHTML('beforeend', `<h3>${esc(LAYER_NAMES[layer] ?? layer)}</h3>${TITLES ? '<div class="tvars"></div><p class="tdesc"></p>' : ''}<div class="versions"></div><div class="shots"></div>
+    <div class="feedback"><textarea rows="2" placeholder="${PROPS ? 'A note on this layer’s props as a whole (queued with Queue props)' : 'Feedback on what this card shows (queued with Queue picks)'}"></textarea><div class="marks"><button type="button" data-mark="accept">Accept this</button><button type="button" data-mark="changes">Request changes</button></div></div>
+    ${PROPS ? `<details class="vis vis-layer fx-layer"><summary>In-world indicators on this layer</summary><div class="fx-lrow">${Object.entries(P3FX.TRIGGERS).map(([k, tr]) => `<button type="button" data-t="${k}">${esc(tr.name)}</button>`).join('')}<button type="button" class="fx-stop">Stop</button></div><span class="fx-msg"></span><p class="vis-note">Plays the animation picked at the top, on this layer alone.</p></details>` : ''}
+    ${PROPS ? '<details class="vis vis-layer"><summary>Visibility for this layer <span class="vis-state"></span></summary><div class="vis-body"></div><button type="button" class="vis-reset">Use the page’s settings</button></details>' : ''}
     <div class="viewer-wrap"><div class="viewer"><img class="today" loading="lazy" src="${A.now}" alt="the game today"><div class="notes"></div><p class="hand-note" hidden>The new props are placed by hand for this version's ★ shot only: this shot shows today's props.</p></div>
     <div class="controls"><div class="stages">${STAGES.map((s) => `<button data-stage="${s.key}">${s.name}</button>`).join('')}</div>
-</div><div class="grade"></div></div>
+</div><div class="grade"></div>${PROPS ? '<div class="insp" title="Drag to turn, scroll to zoom, double-click to reset"></div>' : ''}</div>
     <div class="about"></div>`);
   { // feedback: a text and a marker (accept, request changes, or none), kept for the page's life, sent with Queue picks
     const fb = sec.querySelector('.feedback'), ta = fb.querySelector('textarea'), f = feedbackOf(layer);
@@ -116,6 +227,8 @@ function layerSection(host, layer, ids) {
     for (const b of fb.querySelectorAll('[data-mark]')) b.onclick = () => { const g = feedbackOf(layer); setFeedback(layer, { ...g, mark: g.mark === b.dataset.mark ? null : b.dataset.mark }); marks(); };
     marks();
   }
+  let insp = null, inspId = null; // the props inspector (inspect(), below)
+  let visRender = () => {}; // re-reads this layer's visibility panel (the page's settings changed)
   const viewer = sec.querySelector('.viewer'), notesEl = sec.querySelector('.notes'), handNote = sec.querySelector('.hand-note'), todayImg = sec.querySelector('.today');
   const cv = makeCanvas(W, H, S), fxv = makeCanvas(W * 2, H * 2, S / 2); cv.className = 'main'; fxv.className = 'fx';
   viewer.prepend(cv, fxv);
@@ -127,7 +240,7 @@ function layerSection(host, layer, ids) {
   // starred shot, in the game with the new props, under the layer's recommended grade. "Your pick" is untouched.
   // What opens: what the owner last selected here (PICKS); else their choice (SETTLED), unless they asked for changes;
   // else the newest textured take at its starred shot.
-  const CH = SETTLED[layer], mine = PICKS[layer] && ok.includes(PICKS[layer].id) ? PICKS[layer] : null;
+  const CH = SETTLED[layer], mine = !TITLES && PICKS[layer] && ok.includes(PICKS[layer].id) ? PICKS[layer] : null;
   const chosen = CH && CH.mark !== 'changes' && ok.includes(CH.version) ? CH.version : null;
   // an accepted layer opens on what the owner accepted; else the round's newest version: Z (round 10), the T1-T9
   // sketches, Y (round 9: X made richer), X (the descent round)
@@ -136,9 +249,9 @@ function layerSection(host, layer, ids) {
   const first = mine?.id ?? accepted ?? newest ?? chosen ?? ok.filter((id) => id.endsWith('3t')).at(-1) ?? ok.filter((id) => id.endsWith('3d')).at(-1) ?? ok[0];
   const shotOf = (id) => (mine?.id === id && mine.shot !== null ? mine.shot : CH?.version === id && CH.shot !== null ? CH.shot : R[id].sc.pick);
   const choiceShot = CH && R[CH.version] ? (CH.shot ?? R[CH.version].sc.pick) : null;
-  const st = { id: first, shot: first ? shotOf(first) : 0, stage: first && PL.maps[first] ? 'props3d' : 'props', notes: false, t: null };
+  const st = { id: first, shot: first ? shotOf(first) : 0, stage: PROPS ? 'p3' : first && PL.maps[first] ? 'props3d' : 'props', notes: false, t: null };
   if (first && st.shot >= R[first].sc.thumbs.length) throw new Error(`${layer}: shot ${st.shot} is past ${first}'s ${R[first].sc.thumbs.length} shots`);
-  if (first && !PL.maps[first]) window.SP_NO_PROPS3D.push(first); // no props map: shown in the game with today's props
+  if (first && !PROPS && !PL.maps[first]) window.SP_NO_PROPS3D.push(first); // no props map: shown in the game with today's props
   // version tabs
   const vbar = sec.querySelector('.versions');
   for (const id of ids) {
@@ -172,12 +285,12 @@ function layerSection(host, layer, ids) {
     gradeRow.style.display = GRADED.has(st.stage) ? '' : 'none';
     if (st.stage === 'today') { todayImg.style.display = 'block'; cv.style.visibility = fxv.style.visibility = 'hidden'; notesEl.innerHTML = ''; return; }
     todayImg.style.display = 'none'; cv.style.visibility = fxv.style.visibility = 'visible';
-    const G = GRADED.has(st.stage) ? gradeFor(layer, st.id) : null, live = G && !gradePlain(G), undim = live && G.preset !== 'game';
+    const G0 = GRADED.has(st.stage) ? gradeFor(layer, st.id) : null, G = G0 && st.stage === 'p3' ? { ...G0, adj: { ...G0.adj, dim: 0 } } : G0, live = G && !gradePlain(G), undim = live && G.preset !== 'game';
     // pixel size (the in-game passes): coarser than the game for every version; finer only for a 3T version, which
     // renders its set piece at that size (three/kit.js setScale); a canvas version stays at the game's size
     const want = G ? pxOf(layer) : W, is3t = st.id.endsWith('3t'), finer = want > W && is3t, pw = want > W ? (is3t ? want : W) : want;
     pxNote(want > W && !is3t);
-    let src, mask = null, palette = null, ownMat, fxc, ex;
+    let src, mask = null, palette = null, ownMat, fxc, ex, pmask = null;
     if (finer) T3.setScale(want / W);
     try {
       // a hand-placed props map fits one shot: any other shot shows in the game with today's props, and says so
@@ -191,13 +304,21 @@ function layerSection(host, layer, ids) {
       } else {
         const stg = st.stage === 'props3d' ? 'props' : st.stage;
         ex = r.draw(stg, r.sc.thumbs[st.shot], t, undim && stg === 'props' ? NO_DIM : undefined);
-        if (G) { const gi = r.gradeInfo(stg, r.sc.thumbs[st.shot]); mask = gi.mask; palette = gi.palette; }
+        if (stg === 'p3') { pmask = T3.lastPropMask(); visPre(r.main, pmask, visFor(layer)); }
+        if (G && stg === 'p3') { // the props page (round 18, owner: "don't wash everything out during color grading"): the kit
+          // already dimmed the set piece without its props, so the grade adds no darkening of its own, and it re-snaps to the
+          // colours the kit drew (the scene's source ramps hold only the grey dim, which shifted hues)
+          const d = r.main.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, W, H).data, set = new Set();
+          for (let i = 0; i < W * H; i++) set.add((d[i * 4] << 16) | (d[i * 4 + 1] << 8) | d[i * 4 + 2]);
+          palette = [...set].map((v) => [(v >> 16) & 255, (v >> 8) & 255, v & 255]);
+        } else if (G) { const gi = r.gradeInfo(stg, r.sc.thumbs[st.shot]); mask = gi.mask; palette = gi.palette; }
         src = r.main; fxc = r.fx; ownMat = { ramp: r.F.ramp, names: r.names };
       }
     } finally { if (finer) T3.setScale(1); }
     const mat = G ? (lastMat = matFor(st.shot, ownMat)) : null;
     let gr = null, out = src;
     if (finer) {
+      if (st.stage === 'p3') throw new Error(`${st.id}: the props page has no finer pixel size (its bloom is drawn at the game's size)`);
       const hi = T3.lastHi();
       if (!hi || hi.w !== want || hi.h !== pxHeight(want)) throw new Error(`${st.id}: asked the kit for a ${want}-wide frame, got ${hi ? hi.w + 'x' + hi.h : 'none'}`);
       const hc = (r.hiCv ??= document.createElement('canvas')); hc.width = hi.w; hc.height = hi.h;
@@ -220,6 +341,7 @@ function layerSection(host, layer, ids) {
       out = hc;
     } else {
       if (live) gr = applyGrade(src, G, { t, mask, palette, mat });
+      if (st.stage === 'p3') { visPost(src, pmask, visFor(layer)); P3FX.post(layer, src, T3.lastFxMask()); }
       if (pw < W) { // coarser: the scene's own effects layer joins the frame, then the frame is averaged down and re-snapped
         const g2 = src.getContext('2d', { willReadFrequently: true }); g2.imageSmoothingEnabled = true; g2.drawImage(fxc, 0, 0, W, H);
         const lo = coarsen(g2.getImageData(0, 0, W, H).data, pw, pxHeight(pw), palette, G.keep);
@@ -408,12 +530,142 @@ function layerSection(host, layer, ids) {
     // a version whose new props can't draw opens in the game with today's props; the list is reported (SP_NO_PROPS3D),
     // and tools/check.mjs still fails on its props3d pass
     try { show({}); } catch (e) { if (st.stage !== 'props3d') throw e; console.warn(e); window.SP_NO_PROPS3D.push(`${st.id}: ${e.message}`); show({ stage: 'props' }); }
+    if (PROPS) renderProps(); else if (TITLES) renderTitles();
+  }
+  if (PROPS) { // this layer's indicator buttons
+    const fx = sec.querySelector('.fx-layer'), msg = fx.querySelector('.fx-msg');
+    fx.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return;
+      if (b.classList.contains('fx-stop')) { P3FX.stop(layer); paint(st.t ?? 0); msg.textContent = ''; return; }
+      msg.textContent = fxPlay([layer], b.dataset.t, fxPicks()[b.dataset.t]).join(''); });
+  }
+  if (PROPS) { // this layer's visibility: follows the page until a slider here moves (then it is the layer's own)
+    const det = sec.querySelector('.vis-layer:not(.fx-layer)'), state = det.querySelector('.vis-state'), reset = det.querySelector('.vis-reset');
+    const mark = () => { const own = !!visOwn(layer); state.textContent = own ? '(its own)' : '(follows the page)'; reset.disabled = !own; };
+    const vc = visControls(det.querySelector('.vis-body'), () => visFor(layer), (v) => { lsSet(VIS_LAYER_KEY(layer), JSON.stringify(v)); mark(); visChanged([layer]); });
+    reset.onclick = () => { lsSet(VIS_LAYER_KEY(layer), null); mark(); vc.render(); visChanged([layer]); };
+    mark(); visRender = () => { mark(); vc.render(); };
+  }
+  // the props (round 18): the day's mix first, then each prop alone at its seat, cropped close; each has its own marks
+  // and note (owner, 2026-12-22: "bring in prop work so we can settle and tweak things there")
+  function renderProps() {
+    const defs = P3.of(layer), box = sec.querySelector('.tvars'), desc = sec.querySelector('.tdesc');
+    if (!defs.length) throw new Error(`${layer}: no props (props3t/${layer}.js)`);
+    window.SP_PROP_DAY[layer] ??= 1;
+    const cur = () => window.SP_PROP[layer] ?? '*', pf = (id) => PFB[layer]?.[id] ?? { mark: null, text: '' };
+    const setPf = (id, f) => { PFB[layer] ??= {}; if (!f.mark && !f.text.trim()) delete PFB[layer][id]; else PFB[layer][id] = f; lsSet(PFB_KEY, JSON.stringify(PFB)); renderPickBar(); };
+    box.innerHTML = '';
+    const tiles = [{ id: '*', name: 'A day’s mix', how: 'What one day could show: each seat of this view takes one of the layer’s props, picked by the day. Another day shuffles them.' }, ...defs];
+    const figs = tiles.map((v) => {
+      const c = makeCanvas(W, H, 0.74), f = document.createElement('figure'); f.className = 'shot tvar' + (v.id === '*' ? ' mixfig' : ''); f.dataset.id = v.id;
+      f.append(c); f.insertAdjacentHTML('beforeend', `<figcaption>${v.mount === 'roam' ? '<span class="ptag">Critter</span> ' : ''}${esc(v.name)}${v.game ? ` <i>${esc(v.game)}</i>` : ''}</figcaption>`);
+      if (v.id !== '*') {
+        const mk = document.createElement('div'); mk.className = 'pmarks';
+        mk.innerHTML = '<button type="button" data-m="accept">Accept</button><button type="button" data-m="changes">Change</button>';
+        mk.onclick = (e) => { const m = e.target.dataset?.m; if (!m) return; e.stopPropagation(); const g = pf(v.id); setPf(v.id, { ...g, mark: g.mark === m ? null : m }); marks(); };
+        f.append(mk);
+      }
+      f.onclick = () => { window.SP_PROP[layer] = v.id; sel(); paint(st.t ?? 0); };
+      queueJob(() => {
+        if (!c.isConnected) return;
+        const prev = window.SP_PROP[layer]; window.SP_PROP[layer] = v.id; window.SP_FX_OFF = true; // thumbnails show no indicator
+        try {
+          paint(PROP_THUMB_T);
+          if (cv.width !== W || cv.height !== H) throw new Error(`${layer}: the props page draws at ${W}x${H}, got ${cv.width}x${cv.height}`);
+          const g = c.getContext('2d'); g.imageSmoothingEnabled = false;
+          if (v.id === '*') { g.drawImage(cv, 0, 0, W, H); laneCheck(); }
+          else {
+            const b = P3.boxes[layer]?.[v.id]; if (!b) throw new Error(`${layer}: ${v.id} drew no box`);
+            const [x0, y0, x1, y1] = b.box, bw = x1 - x0 + 16, bh = y1 - y0 + 12;
+            const k = [3, 2, 1].find((q) => bw <= W / q && bh <= H / q) ?? 1, cw = W / k, ch = H / k;
+            const cx = Math.max(0, Math.min(W - cw, (x0 + x1) / 2 - cw / 2)), cy = Math.max(0, Math.min(H - ch, (y0 + y1) / 2 - ch / 2));
+            g.drawImage(cv, Math.round(cx), Math.round(cy), Math.round(cw), Math.round(ch), 0, 0, W, H);
+          }
+        } finally { window.SP_FX_OFF = false; if (prev === undefined) delete window.SP_PROP[layer]; else window.SP_PROP[layer] = prev; }
+        paint(st.t ?? 0);
+      }, () => jobDistance(sec), `prop ${st.id} ${v.id}`);
+      box.append(f); return f;
+    });
+    // the mix keeps the cursor's lane clear in the accepted shot: a prop in it fails loudly (the page's error list)
+    function laneCheck() {
+      for (const [pid, b] of Object.entries(P3.boxes[layer] ?? {})) {
+        const [x0, , x1] = b.box;
+        if (!b.critter && x0 < P3.LANE[1] && P3.LANE[0] < x1 && !b.behind) window.SP_ERRORS.push(`props: ${layer} ${pid} (seat ${b.seat}) stands in the cursor lane at x ${Math.round(x0)}-${Math.round(x1)}`);
+      }
+    }
+    function marks() { for (const f of figs) { const m = pf(f.dataset.id).mark; f.classList.toggle('pacc', m === 'accept'); f.classList.toggle('pchg', m === 'changes'); for (const b of f.querySelectorAll('[data-m]')) b.classList.toggle('on', b.dataset.m === m); } }
+    function sel() {
+      const id = cur(), v = tiles.find((x) => x.id === id);
+      for (const f of figs) f.classList.toggle('on', f.dataset.id === id);
+      inspect(id);
+      if (id === '*') {
+        desc.innerHTML = `<b>${esc(v.name)}</b>, day ${window.SP_PROP_DAY[layer]}: ${esc(v.how)} <button type="button" class="pday">Another day</button>`;
+        desc.querySelector('.pday').onclick = () => { window.SP_PROP_DAY[layer]++; const f0 = figs[0], c0 = f0.querySelector('canvas'); paint(st.t ?? 0); c0.getContext('2d').drawImage(cv, 0, 0, W, H); laneCheck(); sel(); renderPickBar(); };
+      } else {
+        const s = P3.soloSeat(st.id, v);
+        desc.innerHTML = `<b>${esc(v.name)}</b> <i>${esc(v.game)}</i> · ${esc(s.label ?? s.mount)}: ${esc(v.how)}<br><textarea rows="2" class="pnote" placeholder="A note on this prop (queued with Queue props)"></textarea>`;
+        const ta = desc.querySelector('.pnote'); ta.value = pf(id).text;
+        ta.oninput = () => setPf(id, { ...pf(id), text: ta.value });
+      }
+    }
+    marks(); sel();
+  }
+  // the inspector beside the viewer: the picked prop alone, spinning, lit plainly (the mix keeps the last prop shown)
+  function inspect(id) {
+    if (!PROPS) return;
+    insp ??= P3.inspector(sec.querySelector('.insp'), layer);
+    (window.SP_INSP ??= {})[layer] = insp; // for the model check (contact sheets)
+    if (id !== '*') inspId = id; inspId ??= P3.of(layer)[0].id;
+    insp.show(inspId);
+  }
+  // the title variants: one thumbnail each (drawn as a job, in the game at the accepted shot), the picked one outlined
+  function renderTitles() {
+    const T = R[st.id].sc.titles, box = sec.querySelector('.tvars'), desc = sec.querySelector('.tdesc');
+    if (!Array.isArray(T) || !T.length) { window.SP_ERRORS.push(`${st.id}: no title variants (scene.titles)`); desc.textContent = 'No title variants yet.'; return; }
+    const rec = T.filter((x) => x.rec);
+    if (rec.length !== 1) throw new Error(`${st.id}: ${rec.length} recommended titles, want exactly 1`);
+    for (const v of T) if (!v.id || !v.name || !v.how) throw new Error(`${st.id}: title ${JSON.stringify(v)} needs id, name and how`);
+    if (TPICKS[layer] && !T.some((x) => x.id === TPICKS[layer])) throw new Error(`${layer}: the picked title ${TPICKS[layer]} is not one of ${T.map((x) => x.id).join(' ')}`);
+    const cur = () => TPICKS[layer] ?? rec[0].id;
+    window.SP_TITLE[layer] = cur();
+    box.innerHTML = '';
+    if (R[st.id].sc.titleCase) {
+      const lab = document.createElement('label'); lab.className = 'tcase'; lab.textContent = 'Letter case ';
+      const sel = document.createElement('select');
+      for (const [k, n] of Object.entries(CASE_NAMES)) sel.add(new Option(n, k));
+      sel.value = window.SP_TITLE_CASE[layer] ?? 'as';
+      sel.onchange = () => {
+        if (sel.value === 'as') delete window.SP_TITLE_CASE[layer]; else window.SP_TITLE_CASE[layer] = sel.value;
+        lsSet(CASE_KEY, JSON.stringify(window.SP_TITLE_CASE));
+        window.dispatchEvent(new CustomEvent('sp-titlecase', { detail: layer })); // the scene drops its built worlds
+        rebuildLayer(layer); renderPickBar();
+      };
+      lab.append(sel); box.before(lab);
+    }
+    const figs = T.map((v) => {
+      const c = makeCanvas(W, H, 0.74), f = document.createElement('figure'); f.className = 'shot tvar'; f.dataset.id = v.id;
+      f.append(c); f.insertAdjacentHTML('beforeend', `<figcaption>${esc(v.id)} · ${esc(v.name)}${v.rec ? ' <span class="star" title="recommended">★</span>' : ''}</figcaption>`);
+      f.onclick = () => { TPICKS[layer] = v.id; lsSet(TITLE_KEY, JSON.stringify(TPICKS)); window.SP_TITLE[layer] = v.id; mark(); paint(st.t ?? 0); renderPickBar(); };
+      queueJob(() => {
+        if (!c.isConnected) return;
+        window.SP_TITLE[layer] = v.id;
+        try { paint(TITLE_THUMB_T); c.getContext('2d').drawImage(cv, 0, 0, W, H); } finally { window.SP_TITLE[layer] = cur(); }
+        paint(st.t ?? 0);
+      }, () => jobDistance(sec), `title ${st.id} ${v.id}`);
+      box.append(f); return f;
+    });
+    function mark() {
+      const v = T.find((x) => x.id === cur()), r = rec[0];
+      for (const f of figs) f.classList.toggle('on', f.dataset.id === v.id);
+      desc.innerHTML = `<b>${esc(v.id)} ${esc(v.name)}</b>: ${esc(v.how)}` + (v.rec ? `<br><span class="star">★</span> Recommended: ${esc(r.why ?? '')}` : `<br><span class="star">★</span> Recommended is ${esc(r.id)} ${esc(r.name)}: ${esc(r.why ?? '')}`);
+    }
+    mark();
   }
   let visible = false;
   new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe(viewer);
   const animating = () => visible && st.t === null && st.stage !== 'today' && STAGE[st.stage].flags.motion;
   return {
     R, st, show, renderGrade, repaint: () => paint(st.t ?? 0),
+    refreshProps: () => { if (PROPS) { renderProps(); visRender(); } }, // the thumbnails again (visibility changed)
     /** for the checker: the last grade's regions and notes, and the material map the scoped effects used */
     gradeDebug: () => ({ grade: lastGrade, mat: lastMat && { ramp: lastMat.ramp.slice(), names: lastMat.names } }),
     /** on screen and animating (off-screen cards never repaint) */
@@ -431,11 +683,41 @@ const host = document.getElementById('sp-host');
 // choices (SETTLED), and the page opens on those.
 const PICK_KEY = 'nullion.fidelity.selected.6'; // per round: a new round opens on its new versions
 const PICKS = JSON.parse(lsGet(PICK_KEY) ?? '{}');
+const TPICKS = JSON.parse(lsGet(TITLE_KEY) ?? '{}'); // titles mode: layer -> the title variant the owner picked
+window.SP_TITLE = window.SP_TITLE || {};
+window.SP_TITLE_CASE = JSON.parse(lsGet(CASE_KEY) ?? '{}');
+if (TITLES) window.SP_TITLE_MODE = lsGet(TITLE_MODE_KEY) ?? 'daily';
 let queuedSig = null;
 function savePicks() { lsSet(PICK_KEY, Object.keys(PICKS).length ? JSON.stringify(PICKS) : null); renderPickBar(); }
 const pickBar = document.createElement('div'); pickBar.id = 'pickbar';
 pickBar.innerHTML = `<label class="depth" title="Richer: solid in-between shades of each layer's own colours; most: twice as many. As the game: today's palettes.">Colours <select><option value="3">most (twice the in-between shades)</option><option value="2">richer</option><option value="0">as the game</option></select></label><label class="depth" title="How much the set piece dims behind the props in the two In the game passes. As the game: rule S2, mid and dark tones only.">In-game dim <select><option value="game">as the game</option><option value="half">half</option><option value="off">off</option></select></label><label class="depth" title="The grade of the In the game passes for every layer that has no grade of its own.">Grade for all layers <select class="grade-all"><option value="">each layer's recommended</option>${Object.entries(GRADES).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select></label><label class="depth" title="The pixel size of the In the game passes for every layer without its own.">Pixel size for all layers <select class="px-all">${PX_SIZES.map((w) => `<option value="${w}">${w}×${pxHeight(w)}${w === W ? ' (the game)' : ''}</option>`).join('')}</select></label><span class="count"></span><button type="button" data-lavish-action>Queue picks</button><span class="queued"></span>`;
 document.body.append(pickBar);
+if (TITLES) { // titles: no grades or pixel sizes here; a Names switch for the layers with a Daily and an Endless name
+  for (const k of ['.grade-all', '.px-all']) pickBar.querySelector(k).closest('label').hidden = true;
+  pickBar.querySelector('.count').insertAdjacentHTML('beforebegin', `<label class="depth" title="Layers shared by both modes have two names (Ring −3 is the Management Engine in Endless): which one the titles show.">Names <select class="tmode"><option value="daily">Daily</option><option value="endless">Endless</option></select></label>`);
+  const sel = pickBar.querySelector('.tmode'); sel.value = window.SP_TITLE_MODE;
+  sel.onchange = () => { window.SP_TITLE_MODE = sel.value; lsSet(TITLE_MODE_KEY, sel.value === 'daily' ? null : sel.value); rebuildLayers(); renderPickBar(); };
+  const h2 = [...document.querySelectorAll('h2')].find((e) => e.textContent.startsWith('Set pieces, through'));
+  if (!h2) throw new Error('titles mode: the page heading moved');
+  h2.textContent = PROPS ? 'Props' : 'Titles';
+  if (PROPS) { // the bar plays the picked indicator of each moment on every layer (owner, 2026-12-22: always visible)
+    for (const k of ['.grade-all', '.px-all']) pickBar.querySelector(k).closest('label').hidden = true;
+    pickBar.querySelector('.count').insertAdjacentHTML('beforebegin', `<span class="fx-bar"><span>Play</span>${Object.entries(P3FX.TRIGGERS).sort(([, a], [, b]) => ((a.on === 'critter') - (b.on === 'critter'))).map(([k, tr], i, all) => (i && all[i - 1][1].on !== 'critter' && tr.on === 'critter' ? '<span class="fx-sep">critters</span>' : '') + `<button type="button" class="fx-play" data-t="${k}" title="${esc(tr.name)}: the animation picked at the top">${esc(tr.name)}</button>`).join('')}<button type="button" class="fx-play fx-stop">Stop</button><span class="fx-msg"></span></span>`);
+    const fb = pickBar.querySelector('.fx-bar'), fmsg = fb.querySelector('.fx-msg');
+    fb.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return;
+      if (b.classList.contains('fx-stop')) { for (const l of Object.keys(window.SP_LAYERS)) { P3FX.stop(l); window.SP_LAYERS[l].repaint(); } fmsg.textContent = ''; return; }
+      const miss = fxPlay(Object.keys(window.SP_LAYERS), b.dataset.t, fxPicks()[b.dataset.t]); fmsg.textContent = miss.length ? `none in ${miss.length} layer${miss.length > 1 ? 's' : ''}` : ''; });
+  }
+  if (PROPS) { // the page's visibility, above every layer
+    const box = document.createElement('section'); box.className = 'vis vis-page';
+    box.innerHTML = `<details><summary><b>Visibility</b>: settled on the thin outline (open to adjust every layer at once)</summary><p>These settings apply to every layer; a layer’s own panel (under its notes) overrides them for that layer alone. They go with Queue props.</p><div class="vis-body"></div><button type="button" class="vis-reset">Back to the settled look</button></details>`;
+    h2.nextElementSibling.after(box);
+    box.after(fxPanel());
+    const vc = visControls(box.querySelector('.vis-body'), visPage, (v) => { lsSet(VIS_KEY, JSON.stringify(v)); visChanged(null); });
+    box.querySelector('.vis-reset').onclick = () => { lsSet(VIS_KEY, null); vc.render(); visChanged(null); };
+  }
+  h2.nextElementSibling.innerHTML = PROPS ? 'Each layer as you accepted it, title included, now with its props standing in the place itself: lit by the scene, casting its shadows, behind what is in front of them. The first thumbnail is one day’s mix; the others show each prop alone where it best sits, cropped close. Mark each prop, add a note to any, then Queue props.' : 'Every layer, as you accepted it, with its name built into the place. Under each layer: its title variants (★ is the recommended one). Click one to see it move in the big view, mark the layer accepted or ask for changes with a note, then <b>Queue picks</b> at the bottom. <b>Names</b> at the bottom switches the layers that have two names between their Daily and Endless names.';
+}
 { const sel = pickBar.querySelector('.depth select'); sel.value = String(DEPTH());
   sel.onchange = () => { PAGE.depth = Number(sel.value); lsSet('nullion.fidelity.depth', sel.value); rebuildLayers(); }; }
 { const sel = pickBar.querySelectorAll('.depth select')[1]; sel.value = DIM();
@@ -470,14 +752,14 @@ function pickList() {
 }
 // per-layer feedback: { mark: 'accept' | 'changes' | null, text }; in memory (Lavish's sandbox has no storage), mirrored
 // to localStorage when the page has it
-const FEEDBACK_KEY = 'nullion.fidelity.feedback';
+const FEEDBACK_KEY = PROPS ? 'nullion.fidelity.pfeedback-layer.1' : TITLES ? 'nullion.fidelity.tfeedback.3' : 'nullion.fidelity.feedback';
 // Feedback from a round the owner already sent, and that was acted on, is dropped at load: each note carries the round
 // it was written in, and ROUND goes up when a round is answered (so old notes stop being queued again).
 const ROUND = 6; // 4: the descent round (version X), 2026-12-21; 5: version Y, X made richer; 6: Z and the T sketches
 const currentRound = (o) => Object.fromEntries(Object.entries(o).filter(([, f]) => f.round === ROUND));
 const FEEDBACK = currentRound(JSON.parse(lsGet(FEEDBACK_KEY) ?? '{}'));
 // an accepted layer starts on "Accept this", so Queue picks sends it accepted unless the owner changes it
-for (const [l, c] of Object.entries(SETTLED)) if (c.mark === 'accept' && !FEEDBACK[l]) FEEDBACK[l] = { mark: 'accept', text: '', round: ROUND };
+if (!TITLES) for (const [l, c] of Object.entries(SETTLED)) if (c.mark === 'accept' && !FEEDBACK[l]) FEEDBACK[l] = { mark: 'accept', text: '', round: ROUND };
 function feedbackOf(layer) { return FEEDBACK[layer] ?? { mark: null, text: '' }; }
 function setFeedback(layer, f) {
   if (![null, 'accept', 'changes'].includes(f.mark) || typeof f.text !== 'string') throw new Error(`feedback for ${layer}: ${JSON.stringify(f)}`);
@@ -494,15 +776,116 @@ function feedbackList() {
       shot: st ? st.shot + 1 : ch ? ch.shot + 1 : null, stage: st ? STAGE[st.stage].name : null, grade: gradeText(gradeFor(l, id)) };
   }).sort((a, b) => FB_ORDER[a.mark] - FB_ORDER[b.mark]);
 }
+/** Titles mode: each layer's title as it stands (picked here, else the recommended one). */
+function titleList() {
+  return Object.keys(window.SP_ORDER).filter((l) => window.SP_ORDER[l].length).map((l) => {
+    const T = SCENES[window.SP_ORDER[l][0]]?.titles;
+    if (!Array.isArray(T) || !T.length) return { layer: l, name: LAYER_NAMES[l] ?? l, missing: true };
+    const rec = T.find((x) => x.rec), v = T.find((x) => x.id === (TPICKS[l] ?? rec.id));
+    return { layer: l, name: LAYER_NAMES[l] ?? l, title: v.id, titleName: v.name, rec: v === rec, recId: rec.id, recName: rec.name, touched: !!TPICKS[l], case: window.SP_TITLE_CASE[l] };
+  });
+}
+/** Props mode: every built layer's props, with the owner's marks and notes, and the day the mix showed. */
+function propList() {
+  return Object.keys(window.SP_ORDER).filter((l) => window.SP_ORDER[l].length).map((l) => ({ layer: l, name: LAYER_NAMES[l] ?? l, day: window.SP_PROP_DAY[l] ?? 1,
+    props: P3.of(l).map((d) => ({ id: d.id, name: d.name, game: d.game, mark: PFB[l]?.[d.id]?.mark ?? null, text: (PFB[l]?.[d.id]?.text ?? '').trim() })) }));
+}
+/** Repaint after a visibility change (layers: those whose own changed; null: the page's, so every layer following it):
+ * the big views at once, the thumbnails after the sliders rest. */
+let visTimer = null, visPend = new Set();
+function visChanged(layers) {
+  const ls = layers ?? Object.keys(window.SP_LAYERS).filter((l) => !visOwn(l));
+  for (const l of ls) { window.SP_LAYERS[l]?.repaint(); visPend.add(l); }
+  clearTimeout(visTimer); visTimer = setTimeout(() => { for (const l of visPend) window.SP_LAYERS[l]?.refreshProps(); visPend.clear(); }, 600);
+  renderPickBar();
+}
+const visSig = () => [visPage(), Object.keys(window.SP_LAYERS).map((l) => visOwn(l)), lsGet(FXPICK_KEY)];
+// ---- in-world indicators (props3t-fx.js): the options for each trigger, played on the layers; the picks are queued
+/** What a trigger plays on in a layer: the prop or critter shown alone, else from the day's mix the biggest prop (or the
+ * first critter) in view; null when the view has none of that kind. */
+let fxTurn = 0; // 'both' moments alternate: a prop, then a critter, on each press
+function fxTarget(layer, on, prefer) {
+  const sel = window.SP_PROP[layer], d = sel && sel !== '*' ? P3.defs[sel] : null;
+  if (d && (on !== 'critter' || d.mount === 'roam')) return d.id;
+  const kind = on === 'both' ? (fxTurn % 2 ? 'critter' : 'prop') : on;
+  const bx = Object.entries(P3.boxes[layer] ?? {}).filter(([, b]) => !b.behind && b.critter === (kind === 'critter'));
+  if (!bx.length) return on === 'both' && kind === 'critter' ? fxTarget(layer, 'prop', prefer) : null;
+  const area = ([, b]) => Math.max(0, Math.min(b.box[2], 300) - Math.max(b.box[0], 0)) * Math.max(0, Math.min(b.box[3], 170) - Math.max(b.box[1], 0)), pref = ([id]) => (prefer?.(id) ? 1 : 0);
+  return (kind === 'critter' ? bx[0] : bx.sort((a, b) => pref(b) - pref(a) || area(b) - area(a))[0])[0];
+}
+function fxPlay(layers, trig, opt) {
+  const out = []; fxTurn++;
+  for (const l of layers) {
+    const tr = P3FX.TRIGGERS[trig], on = tr.on, pid = fxTarget(l, on, tr.prefer);
+    if (!pid) { out.push(`${LAYER_NAMES[l] ?? l}: no ${on} in its view`); continue; }
+    P3FX.play(l, trig, opt, pid); window.SP_LAYERS[l].repaint();
+  }
+  return out;
+}
+function fxPanel() {
+  const box = document.createElement('section'); box.className = 'vis vis-page fx-page';
+  const pk = fxPicks();
+  box.innerHTML = `<h3>In-world indicators</h3><p>What the game draws over the frame for props and critters, done in the 3D space instead. Pick one animation per moment here (my recommendation is picked to start, marked); the buttons in the bar at the bottom play the picked one on every layer, on the prop or critter shown alone, else on the biggest prop or a critter in the day’s mix. The picks go with Queue props.</p>` +
+    Object.entries(P3FX.TRIGGERS).map(([k, tr]) => `<div class="fx-row"><div class="fx-head"><b>${esc(tr.name)}</b>${P3FX.NEW.includes(k) ? ' <i class="fx-new">New options</i>' : ''}${P3FX.SETTLED.includes(k) ? ' <i class="fx-rec">Settled</i>' : ''} <span>${esc(tr.game)}</span>${k === 'rarity' ? ` <label class="fx-rar">Preview as <select>${Object.keys(P3FX.RARITY).map((r) => `<option${r === P3FX.rarity ? ' selected' : ''}>${r}</option>`).join('')}</select></label>` : ''}</div><div class="fx-opts">${Object.entries(tr.options).filter(([o]) => !P3FX.SETTLED.includes(k) || pk[k] === o).map(([o, op]) => `<div class="fx-opt"><label><input type="radio" name="fx-${k}" value="${o}"${pk[k] === o ? ' checked' : ''}> <b>${esc(op.name)}</b></label>${P3FX.RECOMMENDED[k] === o ? '<i class="fx-rec">Recommended</i>' : ''}<span>${esc(op.how)}</span></div>`).join('')}</div></div>`).join('');
+  box.querySelector('.fx-rar select').onchange = (e) => { P3FX.rarity = e.target.value; };
+  box.addEventListener('change', (e) => { const r = e.target; if (r.type !== 'radio') return; lsSet(FXPICK_KEY, JSON.stringify({ ...JSON.parse(lsGet(FXPICK_KEY) ?? '{}'), [r.name.slice(3)]: r.value })); renderPickBar();
+    const k = r.name.slice(3); for (const l of Object.keys(window.SP_LAYERS)) if (P3FX.active[l]?.trigger === k) { P3FX.stop(l); window.SP_LAYERS[l].repaint(); } }); // a playing one of that moment ends: play the new pick from the bar
+  return box;
+}
+function queueProps() {
+  const pl = propList(), fl = feedbackList();
+  let text = `Props (${pl.reduce((n, l) => n + l.props.length, 0)} in ${pl.length} layers)`;
+  const own = Object.keys(window.SP_LAYERS).filter((l) => visOwn(l));
+  const fp = fxPicks(); text += `\nIn-world indicators: ` + Object.entries(P3FX.TRIGGERS).map(([k, tr]) => `${tr.name.toLowerCase()}: ${fp[k] ? tr.options[fp[k]].name.toLowerCase() : 'not picked'}`).join('; ');
+  text += `\nVisibility, the page: ${visText(visPage())}` + own.map((l) => `\n- ${LAYER_NAMES[l] ?? l}, its own: ${visText(visOwn(l))}`).join('');
+  for (const l of pl) {
+    text += `\n${l.name} (the mix seen on day ${l.day}):`;
+    for (const [m, nm] of [['changes', 'Change'], ['accept', 'Accepted'], [null, 'Not marked']]) {
+      const ps = l.props.filter((p) => p.mark === m); if (!ps.length) continue;
+      text += `\n- ${nm}: ` + ps.map((p) => `${p.name} (${p.game})${p.text ? ': ' + p.text : ''}`).join('; ');
+    }
+    const f = fl.find((x) => x.layer === l.layer); if (f) text += `\n- The layer${f.mark !== 'note' ? ` (${FB_NAME[f.mark].toLowerCase()})` : ''}${f.text ? ': ' + f.text : ''}`;
+  }
+  if (!window.lavish?.queuePrompt) { pickBar.querySelector('.queued').textContent = 'Lavish is not connected: open this page in the Lavish session'; return; }
+  window.lavish.queuePrompt(text, { tag: 'props', text, queueKey: 'picks', element: pickBar, data: { indicators: fxPicks(), visibility: { page: visPage(), layers: Object.fromEntries(own.map((l) => [l, visOwn(l)])) }, props: pl, feedback: fl.map((f) => ({ layer: f.layer, mark: f.mark, text: f.text })) } });
+  queuedSig = JSON.stringify([pl, fl, visSig()]); renderPickBar();
+}
+function queueTitles() {
+  const tl = titleList(), fl = feedbackList(), mode = window.SP_TITLE_MODE;
+  let text = `Titles (${tl.length}), names shown: ${mode === 'endless' ? 'Endless' : 'Daily'}`;
+  text += tl.map((t) => `\n- ${t.name}: ` + (t.missing ? 'no variants yet' : `${t.title} ${t.titleName}${t.rec ? ' (the recommended one)' : ` (recommended was ${t.recId} ${t.recName})`}${t.case ? `, letter case ${CASE_NAMES[t.case]}` : ''}`)).join('');
+  for (const m of ['changes', 'accept', 'note']) {
+    const fs = fl.filter((f) => f.mark === m); if (!fs.length) continue;
+    text += `\n${FB_NAME[m]} (${fs.length}):` + fs.map((f) => { const t = tl.find((x) => x.layer === f.layer); return `\n- ${f.name}${t && !t.missing ? ` (${t.title} ${t.titleName})` : ''}${f.text ? ': ' + f.text : ''}`; }).join('');
+  }
+  if (!window.lavish?.queuePrompt) { pickBar.querySelector('.queued').textContent = 'Lavish is not connected: open this page in the Lavish session'; return; }
+  window.lavish.queuePrompt(text, { tag: 'titles', text, queueKey: 'picks', element: pickBar, data: { mode, titles: tl, feedback: fl.map((f) => ({ layer: f.layer, mark: f.mark, text: f.text })) } });
+  queuedSig = JSON.stringify([tl, fl, mode]); renderPickBar();
+}
 function renderPickBar() {
+  if (PROPS) {
+    const pl = propList(), all = pl.flatMap((l) => l.props), nOf = (m) => all.filter((p) => p.mark === m).length;
+    pickBar.querySelector('.count').innerHTML = `<b>${nOf('accept')}</b> accepted, <b>${nOf('changes')}</b> to change, of ${all.length} props`;
+    pickBar.querySelector('button[data-lavish-action]').textContent = 'Queue props';
+    pickBar.querySelector('.queued').textContent = queuedSig === null ? '' : JSON.stringify([pl, feedbackList(), visSig()]) === queuedSig ? 'Queued: press Send in Lavish' : 'Changed since queued: queue again';
+    return;
+  }
+  if (TITLES) {
+    const tl = titleList(), fl = feedbackList(), nOf = (m) => fl.filter((f) => f.mark === m).length;
+    pickBar.querySelector('.count').innerHTML = `<b>${tl.filter((t) => t.touched).length}</b> of ${tl.length} titles picked here` + (fl.length ? ` · ${nOf('accept')} accepted, ${nOf('changes')} to change` : '');
+    pickBar.querySelector('.queued').textContent = queuedSig === null ? '' : JSON.stringify([tl, fl, window.SP_TITLE_MODE]) === queuedSig ? 'Queued: press Send in Lavish' : 'Changed since queued: queue again';
+    return;
+  }
   const list = pickList(), total = Object.values(window.SP_ORDER).filter((ids) => ids.length).length, sig = JSON.stringify(list);
   const fl = feedbackList(), nOf = (m) => fl.filter((f) => f.mark === m).length;
   pickBar.querySelector('.count').innerHTML = `<b>${list.filter((p) => p.touched).length}</b> of ${total} layers changed here` + (fl.length ? ` · ${[['changes', 'to change'], ['accept', 'accepted'], ['note', fl.filter((f) => f.mark === 'note').length === 1 ? 'note' : 'notes']].filter(([m]) => nOf(m)).map(([m, w]) => `<b>${nOf(m)}</b> ${w}`).join(', ')}` : '');
   const gsig = JSON.stringify([gradeAll(), gradeList()]) + JSON.stringify(fl) + JSON.stringify([pxAll(), pxList()]);
-  pickBar.querySelector('button').disabled = !list.length && !gradeAll() && !gradeList().length && !fl.length && pxAll() === W && !pxList().length;
+  pickBar.querySelector('button[data-lavish-action]').disabled = !list.length && !gradeAll() && !gradeList().length && !fl.length && pxAll() === W && !pxList().length;
   pickBar.querySelector('.queued').textContent = queuedSig === null ? '' : sig + gsig === queuedSig ? 'Queued: press Send in Lavish' : 'Changed since queued: queue again';
 }
-pickBar.querySelector('button').onclick = () => {
+pickBar.querySelector('button[data-lavish-action]').onclick = () => {
+  if (PROPS) return queueProps();
+  if (TITLES) return queueTitles();
   const list = pickList(), grades = gradeList(), all = gradeAll(), fl = feedbackList(), pxs = pxList(), pxa = pxAll();
   if (!list.length && !grades.length && !all && !fl.length && !pxs.length && pxa === W) return;
   // each pick carries everything that draws it: the grade and effects in force (its own, the page-wide preset over the
@@ -565,7 +948,7 @@ for (const [layer, ids] of Object.entries(window.SP_ORDER)) {
   const slot = document.createElement('div'); slot.className = 'sp-slot'; slot.style.minHeight = '1780px'; SP_SLOTS[layer] = slot;
   // an accepted layer folds away, closed, and builds only when opened (owner, round 9: "make the layers collapsible in
   // lavish and collapse settled/accepted ones by default with them being on 'accept this' when expanded")
-  const fold = SETTLED[layer]?.mark === 'accept' ? document.createElement('details') : null;
+  const fold = !TITLES && SETTLED[layer]?.mark === 'accept' ? document.createElement('details') : null;
   if (fold) {
     fold.className = 'settled-fold';
     fold.innerHTML = `<summary><b>${esc(LAYER_NAMES[layer] ?? layer)}</b> <i class="settled">accepted</i> ${esc(SETTLED[layer].version.split('/')[1].replace(/-?3t$/, '').toUpperCase())}, shot ${SETTLED[layer].shot + 1}</summary>`;

@@ -171,6 +171,29 @@ function crowd(pts, mats, coats) {
   });
   body.instanceColor.needsUpdate = true; g.add(body, head, legs); return g;
 }
+// ---- titles (round 15): the layer's name in the world, one group per variant -------------------------------------------------
+// a word as a grid of on/off cells, read off a canvas drawn at the font's own pixel size (pixel faces land on whole pixels)
+function inkBitmap(text, font, size, weight = 400) {
+  const spec = `${weight} ${size}px "${font}"`;
+  if (!document.fonts.check(spec)) throw new Error(`browser/y3t titles: font not loaded: ${spec}`);
+  const c = document.createElement('canvas'); c.width = size * text.length * 2 + 16; c.height = size * 3;
+  const g = c.getContext('2d'); g.font = spec; g.textBaseline = 'top'; g.fillStyle = '#fff'; g.fillText(text, 4, 4);
+  const d = g.getImageData(0, 0, c.width, c.height).data; let x0 = 1e9, x1 = -1, y0 = 1e9, y1 = -1;
+  const on = (x, y) => d[(y * c.width + x) * 4 + 3] >= 128;
+  for (let y = 0; y < c.height; y++) for (let x = 0; x < c.width; x++) if (on(x, y)) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  if (x1 < 0) throw new Error(`browser/y3t titles: "${text}" drew no ink in ${spec}`);
+  return { w: x1 - x0 + 1, h: y1 - y0 + 1, on: (x, y) => on(x + x0, y + y0) };
+}
+// a sign face: the bitmap at k texels per cell inside a padded field, an optional border; colours are [r, g, b]
+function signTex(bm, { k = 2, pad = 2, border = 0, bg, fg, bd = fg }) {
+  const w = (bm.w + pad * 2) * k, h = (bm.h + pad * 2) * k;
+  return K.canvasTex(w, (x, y) => {
+    if (border && (x < border || y < border || x >= w - border || y >= h - border)) return bd;
+    const cx = Math.floor(x / k) - pad, cy = Math.floor(y / k) - pad;
+    return cx >= 0 && cy >= 0 && cx < bm.w && cy < bm.h && bm.on(cx, cy) ? fg : bg;
+  }, { h, colour: true });
+}
+const TITLE_TEXT = 'Browser', TITLE_REC = 'T2';
 // ---- the scene wrapper: one world per shot, painted through the kit's frame ---------------------------------------------------
 function defineScene(id, def) {
   const worlds = new Map(); let ST = null;
@@ -183,7 +206,7 @@ function defineScene(id, def) {
   }
   SCENES[id] = {
     name: def.name, title: def.title, card: def.card, layer: def.layer, mode: 'full', ramps: def.R, s2: { default: 0.84 },
-    takes: def.takes, thumbs: def.thumbs, pick: def.pick, pickWhy: def.pickWhy, landed: def.landed,
+    takes: def.takes, titles: def.titles, thumbs: def.thumbs, pick: def.pick, pickWhy: def.pickWhy, landed: def.landed,
     render() { return { L: { amb: 0.4, key: { dir: [-0.5, -0.5, -0.6], i: 0.8 }, points: [], haze: { pos: 0.72, amt: 0.4 } }, notes: [], keepOut: def.keepOut ?? [{ x: 0, y: 0, w: 300, h: 30 }] }; },
     postSnap(img, fl, P, t, ex) { paint(img, fl, P, t, ex?.propMask); },
     paint,
@@ -399,9 +422,78 @@ const back = (x, z, z0) => 46 * ss(z0 + 10, z0 + 70, z) + 10 * ss(60, 120, Math.
 const market = (ctx, z, xs, k0 = 0) => { const { C, M } = ctx; xs.forEach((x, i) => stall(C, M, x, 0, z + (i % 2) * 0.4, i + k0)); };
 const crateStack = (C, M, x, z, k = 0) => { C.box(M.crate, x, x + 0.9, 0, 0.55, z, z + 0.7, { uv: [0.6, 0.6] }); C.box(M.produce, x + 0.05, x + 0.85, 0.55, 0.6, z + 0.05, z + 0.65, { uv: [0.6, 0.6] }); C.box(M.crate, x + 0.1, x + 0.75, 0.6, 1.1, z + 0.1, z + 0.6, { uv: [0.6, 0.6] }); C.box(M.fruit[k % 4], x + 0.15, x + 0.7, 1.1, 1.2, z + 0.15, z + 0.55); C.box(M.sack, x + 1.0, x + 1.6, 0, 0.6, z + 0.1, z + 0.7, { uv: [0.6, 0.6] }); };
 const extras = (ctx, xs, z) => { const { C, M } = ctx; xs.forEach((x, i) => crateStack(C, M, x, z + (i % 2) * 0.6, i)); };
+// the four title variants in the picked shot (terraces); each in its own group, switched in update()
+function titlesTerraces(ctx) {
+  const { M, H, B, anim } = ctx, out = {};
+  const face = (band, tex, flat, o = {}) => mat(B(band), '#ffffff', { map: tex, flat, side: THREE.DoubleSide, ...o });
+  const plane = (m, w, h, x, y, z) => { const g = new THREE.PlaneGeometry(w, h); const me = new THREE.Mesh(g, m); me.position.copy(V(x, y, z)); me.castShadow = true; me.receiveShadow = true; me.frustumCulled = false; return me; };
+  const CREAM = [244, 238, 220], RED = [168, 40, 34], GREEN = [26, 74, 44], CHALK = [232, 240, 244], SLATE = [30, 30, 36];
+  // Silkscreen at its own 8 px size: one-cell strokes (the bold cut fills the W in at this size)
+  const bold = inkBitmap(TITLE_TEXT.toUpperCase(), 'Silkscreen', 8, 400);
+  // T1: a cloth banner across the square, tied between two timber masts in front of the fountain
+  {
+    const g = new THREE.Group(), C = Coll(), z = -7.2, cell = 0.19, pad = [2, 1], bw = (bold.w + pad[0] * 2) * cell, bh = (bold.h + pad[1] * 2) * cell, top = 4.7, px = bw / 2 + 0.5;
+    // signTex pads equally; build the padded field here so the cloth has a wider margin left and right than top and bottom
+    const field = { w: bold.w + pad[0] * 2, h: bold.h + pad[1] * 2, on: (x, y) => x >= pad[0] && y >= pad[1] && x < pad[0] + bold.w && y < pad[1] + bold.h && bold.on(x - pad[0], y - pad[1]) };
+    const t2 = signTex(field, { k: 2, pad: 0, border: 1, bg: CREAM, fg: RED, bd: RED });
+    for (const sx of [-1, 1]) { C.rod(M.wood, [sx * px, -0.3, z], [sx * px, top + 0.5, z], 0.09, 6); const kg = new THREE.SphereGeometry(0.14, 6, 4); kg.translate(sx * px, top + 0.55, -z); C.geo(M.gold, kg); }
+    C.geo(M.iron, cableTube([-px, top + 0.05, z], [px, top + 0.05, z], 0.06, 0.025, 0.025, 20));
+    C.flush(g);
+    const cloth = new THREE.Group(); cloth.position.copy(V(0, top, z)); g.add(cloth);
+    const m = face('paint', t2, '#f4eedc'), sheet = plane(m, bw, bh, 0, -bh / 2, 0); sheet.position.set(0, -bh / 2, 0); cloth.add(sheet);
+    anim.push((t) => { cloth.rotation.x = 0.05 * Math.sin(t * 1.3) + 0.02 * Math.sin(t * 3.1); });
+    out.T1 = g;
+  }
+  // T2: a painted nameboard on posts along the lip of the first terrace, dark green with cream letters
+  {
+    const g = new THREE.Group(), C = Coll(), z = 10.85, cell = 0.56, y0 = 7.0;
+    const tex = signTex(bold, { k: 2, pad: 1, border: 1, bg: GREEN, fg: CREAM, bd: CREAM }), bw = (bold.w + 2) * cell, bh = (bold.h + 2) * cell;
+    for (const x of [-bw * 0.36, 0, bw * 0.36]) C.box(M.woodD, x - 0.18, x + 0.18, 5.8, y0 + bh - 0.2, z + 0.15, z + 0.45, { uv: [1, 1] });
+    C.box(M.woodD, -bw / 2 - 0.1, bw / 2 + 0.1, y0 - 0.12, y0, z + 0.02, z + 0.2); C.box(M.woodD, -bw / 2 - 0.1, bw / 2 + 0.1, y0 + bh, y0 + bh + 0.14, z - 0.06, z + 0.2);
+    C.flush(g);
+    g.add(plane(face('paint', tex, MID.green), bw, bh, 0, y0 + bh / 2, z));
+    out.T2 = g;
+  }
+  // T3: big red block letters standing on the slope above the town (white was lost against the grey rock)
+  {
+    const g = new THREE.Group(), C = Coll(), z = 122, cw = 2.6, ch = 3.3, bury = 1.6, d = 0.8;
+    // split the word into letters at empty columns, so each letter stands on its own ground
+    const cols = [...Array(bold.w).keys()], used = cols.map((x) => [...Array(bold.h).keys()].some((y) => bold.on(x, y)));
+    let x = 0; const letters = [];
+    while (x < bold.w) { if (!used[x]) { x++; continue; } const a = x; while (x < bold.w && used[x]) x++; letters.push([a, x]); }
+    if (letters.length !== TITLE_TEXT.length) throw new Error(`browser/y3t T3: split ${letters.length} letters from "${TITLE_TEXT}"`);
+    const X = (cx) => (cx - bold.w / 2) * cw;
+    for (const [a, b] of letters) {
+      let base = 1e9; for (let cx = a; cx <= b; cx++) base = Math.min(base, H(X(cx), z), H(X(cx), z + d));
+      for (let cy = 0; cy < bold.h; cy++) for (let cx = a; cx < b; cx++) if (bold.on(cx, cy)) {
+        const yb = base + (bold.h - 1 - cy) * ch, lo = cy === bold.h - 1 ? base - bury : yb;
+        C.box(M.red, X(cx), X(cx) + cw, lo, yb + ch, z, z + d, { uv: [2, 2] });
+      }
+      C.box(M.iron, X(a) + 0.4, X(b) - 0.4, base - bury, base + bold.h * ch * 0.7, z + d, z + d + 0.3); // the bracing behind
+    }
+    C.flush(g, { cast: false });
+    out.T3 = g;
+  }
+  // T4: a market chalkboard on an A-frame in the near right corner of the square
+  {
+    const g = new THREE.Group(), C = Coll(), z = -14.4, cx = 2.95, bw = 2.15, y0 = 1.0;
+    const tex = signTex(bold, { k: 2, pad: 2, bg: SLATE, fg: CHALK }), bh = bw * (bold.h + 4) / (bold.w + 4);
+    const fr = new THREE.Group(); fr.position.copy(V(cx, 0, z)); fr.rotation.x = -0.12; g.add(fr);
+    const Cf = Coll();
+    for (const sx of [-1, 1]) Cf.box(M.wood, sx * (bw / 2 + 0.06) - 0.06, sx * (bw / 2 + 0.06) + 0.06, 0, y0 + bh + 0.1, -0.02, 0.06);
+    Cf.box(M.wood, -bw / 2 - 0.1, bw / 2 + 0.1, y0 - 0.08, y0, -0.02, 0.06); Cf.box(M.wood, -bw / 2 - 0.1, bw / 2 + 0.1, y0 + bh, y0 + bh + 0.08, -0.02, 0.06);
+    Cf.flush(fr);
+    fr.add(plane(face('glass', tex, '#1c1a20'), bw, bh, 0, y0 + bh / 2, -0.07));
+    // the back leg of the A-frame
+    for (const sx of [-1, 1]) C.rod(M.wood, [cx + sx * (bw / 2 + 0.06), 0, z + 0.7], [cx + sx * (bw / 2 + 0.06), y0 + bh + 0.05, z + 0.08], 0.05, 4);
+    C.flush(g);
+    out.T4 = g;
+  }
+  return out;
+}
 const SHOTS = {
   terraces: {
-    eye: 1.7, vx: 150, vy: 90, f: 92, ez: -17, E: E5, rise: TR, dir: 1, extra: (x, z) => back(x, z, 58), cob: COB(10),
+    eye: 1.7, vx: 150, vy: 90, f: 92, ez: -17, E: E5, rise: TR, dir: 1, extra: (x, z) => back(x, z, 58), cob: COB(10), titles: titlesTerraces,
     build(ctx) {
       const { C, M, scene, anim } = ctx;
       for (let k = 1; k < 5; k++) row(ctx, E5[k - 1] + 3.4, k * TR - TR + TR, -46 + k * 3, 46, 11 + k * 7, { smokeMax: 8 });
@@ -504,8 +596,18 @@ function build(P, { PAL, MT, T }) {
   const by = S.E ? benchY(S.E, S.rise, S.dir) : null;
   const H = S.H ?? ((x, z) => by(z) + S.extra(x, z));
   const toWorld = (p) => p;
-  const ctx = { scene, C, anim, M: MT, H, E: S.E, smokes: [], toWorld };
+  const ctx = { scene, C, anim, M: MT, H, E: S.E, smokes: [], toWorld, B: (n) => PAL.band(n) };
   S.build(ctx);
+  // titles (round 15): every variant built up front, only the chosen one shown; read the page's choice at render time
+  const titles = S.titles ? S.titles(ctx) : null;
+  if (titles) {
+    for (const g of Object.values(titles)) scene.add(g);
+    anim.push(() => {
+      const cur = window.SP_TITLE?.['browser'] ?? TITLE_REC;
+      if (!titles[cur]) throw new Error(`browser/y3t: no title variant ${cur}`);
+      for (const [id, g] of Object.entries(titles)) g.visible = id === cur;
+    });
+  }
   // the lane group is rotated: its chimney smoke positions are in local frame, so skip them there (taken from world in chalet)
   const G = new THREE.Group(); C.flush(G); scene.add(G);
   const ez = S.ez ?? 0, zs = S.E ? rowsFor(S.E, ez) : geom(0.3, 420, 1.07).map((v) => v + ez);
@@ -524,7 +626,13 @@ defineScene('browser/y3t', {
   name: 'The mountain town on market day (three.js, Y)',
   title: 'Browser: terraces of a mountain town on the upper slope (three.js)',
   layer: 'browser', R, init, build,
-  card: 'Y (round 9): X made richer and merged with the b3t market street: painted pastel façades (pink, pale blue, mint, peach, ochre), terracotta and slate roofs, quoins, lintels and flower boxes; the lowest terrace is a cobbled market square with wet puddles, striped stalls with scalloped valances, crates of fruit, sacks and barrels, banner poles, more bunting; a fountain with a glossy basin; the stacked terraces still read as composited layers. NEW (three.js), band 1 (summit and slopes), a mountain town on the upper slope: benches cut into the hillside, each a layer of its own, stacked one above the next and joined by stairs. Chalets with slate roofs under snow, plaster and timber walls, painted shutters and balconies; a market of striped stalls on the lowest terrace, a fountain, a clock tower. Made of snow, grey stone retaining walls, timber, slate and painted wood in full daylight with open sky. Idea: the browser lays a page out in stacked boxes, paints each one and composites them; the town is that, built of terraces.',
+  titles: [
+    { id: 'T1', name: 'Banner across the square', how: 'A cloth banner tied between two timber masts over the market square, red letters on cream, like a street banner hung for market day.' },
+    { id: 'T2', name: 'Nameboard on the terrace', how: 'A long painted board on posts along the lip of the first terrace, cream letters on dark green, like a station nameboard.', rec: true, why: 'It names the terrace itself, the layer the town is built of, reads clearly and leaves the market and the foreground as they were.' },
+    { id: 'T3', name: 'Letters on the hillside', how: 'Big red block letters standing on the slope above the town, like the Hollywood sign.' },
+    { id: 'T4', name: 'Chalkboard on the square', how: 'A market chalkboard on an A-frame at the near corner of the square, the name chalked in block letters.' },
+  ],
+  card: 'Y (round 9): X made richer and merged with the b3t market street: painted pastel façades (pink, pale blue, mint, peach, ochre), terracotta and slate roofs, quoins, lintels and flower boxes; the lowest terrace is a cobbled market square with wet puddles, striped stalls with scalloped valances, crates of fruit, sacks and barrels, banner poles, more bunting; a fountain with a glossy basin; the stacked terraces still read as composited layers. NEW (three.js), band 1 (summit and slopes), a mountain town on the upper slope: benches cut into the hillside, each a layer of its own, stacked one above the next and joined by stairs. Chalets with slate roofs under snow, plaster and timber walls, painted shutters and balconies; a market of striped stalls on the lowest terrace, a fountain, a clock tower. Made of snow, grey stone retaining walls, timber, slate and painted wood in full daylight with open sky. Idea: the browser lays a page out in stacked boxes, paints each one and composites them; the town is that, built of terraces. Round 15, titles: four title variants were added to the terraces shot, and the recommended one, the nameboard on the terrace, is shown by default.',
   takes: [
     { id: 'XB1', name: 'Terraces as stacked layers', area: 'form', refs: ['r2', 'r3', 'r5'], seen: 'A town on rising ground in snow, each row of roofs above the last (r2, r5); rows of houses stepped on a hillside (r3).', rule: 'Four benches each 4 m higher than the last, a stone wall below each and a row of chalets on top; seen from the lowest you read them as layers.', apply: 'A heightfield with stepped benches (dense rows at each wall), chalets as merged boxes and gables.' },
     { id: 'XB2', name: 'Market on the lowest terrace', area: 'form', refs: ['r4', 'r6', 'r1'], seen: 'Striped stalls and awnings in a market (r4, r6); small figures at the stalls (r1).', rule: 'A row of striped stalls with crates and produce, a fountain, bunting lines across, a few people.', apply: 'Stall builder with awning textures per colour, instanced figures, animated bunting.' },

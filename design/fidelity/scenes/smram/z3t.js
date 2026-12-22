@@ -48,6 +48,7 @@ function init() {
     lamp: M('lamp', '#f0e6d2', { emissive: '#f0e6d2' }), marble: M('marble', '#e6dccb', { map: K.canvasTex(128, (x, y) => 0.86 + (tn(x / 30, y / 30, 4) - 0.5) * 0.2 + (Math.abs(Math.sin(x * 0.07 + y * 0.03 + tn(x / 20, y / 20, 9) * 5)) < 0.06 ? -0.2 : 0)), phong: true, shininess: 70, specular: 0x605040 }),
     glass: M('glass', '#d8cdb0', { phong: true, shininess: 150, specular: 0xffffff, emissive: '#2a2216' }), cloth: M('cloth', '#8a6a4a', { map: K.canvasTex(32, (x, y) => 0.8 + (((x + y) % 4) < 2 ? 0.1 : -0.05) + (h2(x, y) - 0.5) * 0.08) }), crystal: M('lamp', '#f4dca0', { emissive: '#e8b868', phong: true, shininess: 150, specular: 0xffffff }),
     paper: M('lock', '#e8dcc0'), vein: M('lamp', '#e8a850', { emissive: '#e8a850' }), brassP: M('lock', '#f0dcb0', { phong: true, shininess: 120, specular: 0x806040 }), plaque: M('lock', '#d8c4a0', { map: plaqueT }), seal: M('lock', '#7a5e46'),
+    ttOak: M('wood', '#5c4a36', { map: oakT() }), ttGilt: M('lock', '#f0dcb0', { phong: true, shininess: 90, specular: 0x806040 }), ttInk: M('dark', '#1a140c'), ttBoard: M('wood', '#4a3c2c', { map: plankT }), ttPaint: M('lamp', '#e8dcc4'),
   };
 }
 const add = (G, m) => { G.add(m); return m; };
@@ -191,12 +192,68 @@ function ship(G) {
     const cl = new THREE.Mesh(new THREE.SphereGeometry(0.035, 6, 4), MT.ironHi); cl.position.copy(V(1.0, 1.52, 3.7)); G.add(cl);
   }
 }
+// ---- the titles (round 15, revised round 17): the layer's name in the room, one group per variant -----------------------
+// Round 17: the letters are the game's own title face (TK.mask, nullion), one box per glyph pixel, sized so a glyph pixel
+// is one screen pixel in the picked shot and laid on the screen's pixel grid; each sign is lit by a lamp of its own.
+// The name is an acronym, so every letter case keeps it in capitals.
+const TITLE_TEXT = () => TK.cased('smram', 'SMRAM', 'as');
+const PICK = { f: 140, eye: 1.15, ex: 0 };                          // the picked shot (DEF below): cells are sized for it
+// the mask's ink as relief: centred near (cx, cy) on the plane z (its front face), standing proud toward the eye by depth;
+// cell = z / f, so one glyph pixel is one screen pixel, and the corner snaps to the pixel grid. Returns the laid extent.
+function pixMask(G, m, cx, cy, z, depth, mt) {
+  const c = z / PICK.f, x0 = PICK.ex + Math.round((cx - PICK.ex) / c - m.w / 2) * c, yt = PICK.eye - Math.round((PICK.eye - cy) / c - m.h / 2) * c, b = K.boxes(mt);
+  for (let r = 0; r < m.h; r++) for (let q = 0; q < m.w; q++) {
+    if (!m.bits[r * m.w + q]) continue; let e = q; while (e + 1 < m.w && m.bits[r * m.w + e + 1]) e++;
+    b.add(x0 + q * c, x0 + (e + 1) * c, yt - (r + 1) * c, yt - r * c, z, z + depth); q = e;
+  }
+  G.add(b.build()); return { x0, x1: x0 + m.w * c, y0: yt - m.h * c, y1: yt, c };
+}
+// a small brass bulkhead lamp: a cage on a bracket with a lit glass, and its light (the sign's own)
+function signLamp(G, x, y, z, i = 1.6, dist = 1.6, at = [x, y - 0.06, z - 0.6]) {
+  bx(G, x - 0.02, x + 0.02, y + 0.06, y + 0.16, z - 0.02, z + 0.12, MT.ironP, 0.3);
+  bx(G, x - 0.07, x + 0.07, y + 0.06, y + 0.09, z - 0.12, z, MT.brassP, 0.3);
+  const glow = box(x - 0.05, x + 0.05, y - 0.02, y + 0.06, z - 0.1, z - 0.02, MT.lamp); glow.castShadow = false; G.add(glow);
+  const l = new THREE.PointLight(0xffe0b0, i, dist, 1); l.position.copy(V(...at)); G.add(l);
+}
+const TITLES = [
+  { id: 'T1', name: 'The ship\u2019s nameboard', how: 'Round 17: a dark oak nameboard like the one off a ship\u2019s stern, gilt-edged, fixed across the hull\u2019s frames above the tide-mark; raised gilt letters in the game\u2019s title face, lit by a small brass bulkhead lamp over the board.', rec: true,
+    why: 'It makes the name the buried ship\u2019s own, sits at eye level in the calm middle of the shot, nothing passes in front of it, and its own lamp lights the gilt without brightening the room.',
+    build: (G) => {
+      const z = HZ - 0.12, m = TK.mask(TITLE_TEXT(), { gap: 2 });
+      const e = pixMask(G, m, 0.8, 1.24, z - 0.085, 0.025, MT.ttGilt), p = 4 * e.c, cx = (e.x0 + e.x1) / 2;
+      const L = e.x0 - p, R = e.x1 + p, B = e.y0 - p, T = e.y1 + p;
+      const gilt = MT.ttGiltM ??= mat(PAL.band('lock'), '#e8d4a8', { emissive: '#2a2216' }), oak = MT.ttOakD ??= mat(PAL.band('wood'), '#3e3226'), q = 0.1;   // matte gilt, so the rim reads all round
+      bx(G, L - q, R + q, B - q, T + q, z - 0.07, z, gilt, 0.3);                                                // the board, gilt at the edge
+      bx(G, L, R, B, T, z - 0.0705, z - 0.05, oak, 0.4);                                                           // its dark face, flush with the gilt
+      signLamp(G, L + 0.18, T + 0.14, z - 0.02, 8, 1.8, [cx - 0.15, (B + T) / 2 + 0.1, z - 0.32]);   // at the left end: the bell hangs in front of the board's middle
+    } },
+  { id: 'T2', name: 'Brass plate on the lintel', how: 'Round 17: a cast brass plate like a bank vault\u2019s maker\u2019s plate, bolted across the head of the iron door and its stone lintel like a seal, the letters in the game\u2019s title face sunk dark into it and lit by the door lamp.',
+    build: (G) => {
+      const z = ZD - 0.16, m = TK.mask(TITLE_TEXT(), { gap: 2 });
+      const e = pixMask(G, m, DX, DH - 0.03, z - 0.012, 0.012, MT.ttInk), p = 5 * e.c, L = e.x0 - p, R = e.x1 + p, B = e.y0 - 3 * e.c, T = e.y1 + 3 * e.c;
+      bx(G, L, R, B, T, z, ZD - 0.03, MT.brassP, 0.3);
+      for (const sx of [L + 2 * e.c, R - 2 * e.c]) for (const sy of [B + 2 * e.c, T - 2 * e.c]) { const r = add(G, new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.02, 6), MT.ironP)); r.rotation.x = Math.PI / 2; r.position.copy(V(sx, sy, z - 0.01)); }
+    } },
+  { id: 'T3', name: 'Painted board on chains', how: 'Round 17: a miner\u2019s level board with a dark frame, hung on two chains from the deck beam over the boxes, the name painted pale on dark planks in the game\u2019s title face.',
+    build: (G) => {
+      const z = 3.66, yb = Y1 - 0.34, m = TK.mask(TITLE_TEXT(), { gap: 2 });
+      const e = pixMask(G, m, -0.2, 2.33, z - 0.004, 0.004, MT.ttPaint), p = 4 * e.c, L = e.x0 - p, R = e.x1 + p, B = e.y0 - 3 * e.c, T = e.y1 + 3 * e.c, cx = (L + R) / 2;
+      bx(G, L, R, B, T, z, z + 0.05, MT.ttBoard, 0.4);
+      bx(G, L - 0.025, R + 0.025, T, T + 0.025, z - 0.01, z + 0.06, MT.ironP, 0.3); bx(G, L - 0.025, R + 0.025, B - 0.025, B, z - 0.01, z + 0.06, MT.ironP, 0.3);
+      for (const sx of [L + 0.1, R - 0.1]) { const ch = add(G, new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, yb - T, 4), MT.chain)); ch.position.copy(V(sx, (yb + T) / 2, z + 0.025)); }
+    } },
+];
+const TITLE_REC = TITLES.find((v) => v.rec).id;
+function buildTitles(G) {
+  return TITLES.map((v) => { const g = new THREE.Group(); g.visible = false; G.add(g); v.build(g); return [v.id, g]; });
+}
 const worlds = new Map();
+TK.onCase('smram', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), G = new THREE.Group(); scene.add(G);
-  build(G); ship(G); const a = lampA(G), b = lampB(G), vs = veins(G);
+  build(G); ship(G); const a = lampA(G), b = lampB(G), vs = veins(G), titleGroups = buildTitles(G);
   // extra: pale polished brass bar on the floor, a dust-drift of fallen rock, more chests and a sack pile
   chest(G, -2.9, 2.6, 0.8, 0.5, 0.5, 0.3); chest(G, 1.2, 1.9, 0.7, 0.45, 0.4, -0.4); chest(G, -0.2, 3.9, 0.9, 0.55, 0.45, 0.2);
   for (let i = 0; i < 14; i++) { const r = K.shadowed(new THREE.Mesh(new THREE.DodecahedronGeometry(0.05 + h2(i, 4) * 0.1, 0), MT.rock)); r.position.copy(V(-2.8 + h2(i, 5) * 1.6, 0.04, 0.5 + h2(i, 6) * 3)); r.scale.y = 0.6; G.add(r); }
@@ -217,7 +274,7 @@ function world(P) {
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: P.ex, ez: P.ez, near: 0.08, far: 60 });
   const pr = ((P.pitch ?? 0) * Math.PI) / 180, yw = ((P.yaw ?? 0) * Math.PI) / 180;
   cam.lookAt(P.ex + Math.sin(yw) * Math.cos(pr) * 10, P.eye + Math.sin(pr) * 10, -P.ez - Math.cos(yw) * Math.cos(pr) * 10); cam.updateMatrixWorld(); cam.updateProjectionMatrix();
-  const w = { scene, cam, update: (t) => {
+  const w = { scene, cam, titleGroups, update: (t) => {
     a.l.intensity = 16 * (1 + 0.05 * Math.sin(t * 9.1) * Math.sin(t * 2.3)); b.l.intensity = 8 * (1 + 0.06 * Math.sin(t * 7.3 + 1)); vs[0].intensity = 3.2 * (1 + 0.08 * Math.sin(t * 1.7)); vs[1].intensity = 2.4 * (1 + 0.08 * Math.sin(t * 1.3 + 2));
     a.g.rotation.z = 0.04 * Math.sin(t * 0.9); a.g.rotation.x = 0.03 * Math.sin(t * 0.7 + 1);
   } };
@@ -227,14 +284,17 @@ const DEF = { vx: 150, vy: 85, f: 140, eye: 1.15, ex: 0, ez: 0, pitch: 0, yaw: 0
 const shot = (P) => ({ ...DEF, ...P });
 function paint(img, fl, P, t, mask) {
   const w = world(shot(P));
+  const cur = window.SP_TITLE?.['smram'] ?? TITLE_REC;
+  if (!TITLES.some((v) => v.id === cur)) throw new Error(`smram/z3t: no title variant ${cur}`);
+  for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(fl.motion !== false ? t : 0);
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.13, grain: 0.012, edge: 0.4, crease: 0.2, ao: 0.4 });
 }
 SCENES['smram/z3t'] = {
   title: 'SMRAM: the buried ship, Z (three.js)',
   name: 'The buried ship: Z (three.js)',
-  card: 'NEW (three.js): Y3T and C3T combined (owner: maritime and mining together). Y3T\u2019s strongroom cut into pick-marked rock, with its chained iron door at the left, glowing ore veins and the glass case of kept crystal, now has a ship in it: the back wall right of the door is the planked hull of a vessel the mountain closed over, with oak frames, two brass-ringed portholes onto black water, a weedy tide-mark with barnacles under it. Deck beams shore the roof like pit timbers on props, and a ship\u2019s bell hangs from one over the strongboxes. Meaning: SMRAM is memory only System Management Mode can open; a hold buried and shut inside the mountain, kept and hidden from everything above. Motion: the lamp sways and breathes, the veins pulse.',
-  layer: 'smram', mode: 'sepia', customPal: null,
+  card: 'NEW (three.js): Y3T and C3T combined (owner: maritime and mining together). Y3T\u2019s strongroom cut into pick-marked rock, with its chained iron door at the left, glowing ore veins and the glass case of kept crystal, now has a ship in it: the back wall right of the door is the planked hull of a vessel the mountain closed over, with oak frames, two brass-ringed portholes onto black water, a weedy tide-mark with barnacles under it. Deck beams shore the roof like pit timbers on props, and a ship\u2019s bell hangs from one over the strongboxes. Meaning: SMRAM is memory only System Management Mode can open; a hold buried and shut inside the mountain, kept and hidden from everything above. Motion: the lamp sways and breathes, the veins pulse. Round 15, titles: the layer\u2019s name was added in the room in several variants; the recommended one is shown by default. Round 17: the letters were redrawn in the game\u2019s title face, finer, and the nameboard has its own lamp.',
+  layer: 'smram', titleCase: true, mode: 'sepia', customPal: null,
   s2: { default: 0.78, lamp: 0.95, iron: 0.85, brass: 0.97 },
   ramps: RM,
   takes: [
@@ -259,5 +319,6 @@ SCENES['smram/z3t'] = {
   render() { return { L: { amb: 0.1, key: { dir: [0, -1, 0.2], i: 0 }, points: [], haze: null }, keepOut: [], notes: [] }; },
   postSnap(img, fl, P, t, ex) { paint(img, fl, P, t, ex?.propMask); },
   paint,
+  titles: TITLES.map(({ build, ...v }) => v),
 };
 }

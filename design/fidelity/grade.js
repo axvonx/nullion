@@ -66,7 +66,7 @@ const GRADE_REC = {
 // opens on its choice, a layer with changes asked opens on its newest take, and the choice is highlighted either way. A settled grade stands in for the recommended one and for the grade for all layers; the owner's
 // own choice on the card still overrides it, and Reset this layer returns to it.
 const Z = { bright: 0, contrast: 0, sat: 0, temp: 0, tint: 0, dim: 1 };
-const SETTLED = { // round 12 queue (2026-12-22): the owner's picks; accept where they accepted; own grades where set on the layer
+const SETTLED = { // round 14 queue (2026-12-22): all 34 accepted: the owner's picks; accept where they accepted; own grades where set on the layer
   "internet": { version: "internet/y3t", shot: 0, mark: "accept", grade: null },
   "browser": { version: "browser/y3t", shot: 0, mark: "accept", grade: null },
   "application": { version: "application/z4-3t", shot: 0, mark: "accept", grade: null },
@@ -74,9 +74,9 @@ const SETTLED = { // round 12 queue (2026-12-22): the owner's picks; accept wher
   "jit": { version: "jit/y3t", shot: 0, mark: "accept", grade: null },
   "runtime": { version: "runtime/z4-3t", shot: 0, mark: "accept", grade: null },
   "libraries": { version: "libraries/y", shot: 0, mark: "accept", grade: null },
-  "linker": { version: "linker/z5-3t", shot: 0, mark: null, grade: null },
+  "linker": { version: "linker/z6-3t", shot: 0, mark: "accept", grade: null },
   "userspace": { version: "userspace/a3t", shot: 0, mark: "accept", grade: null },
-  "kernel": { version: "kernel/z5-3t", shot: 0, mark: null, grade: null },
+  "kernel": { version: "kernel/z6-3t", shot: 0, mark: "accept", grade: null },
   "kernel-entry": { version: "kernel-entry/z3t", shot: 0, mark: "accept", grade: null },
   "kernel-vfs": { version: "kernel-vfs/z4-3t", shot: 0, mark: "accept", grade: null },
   "kernel-mm": { version: "kernel-mm/z3t", shot: 0, mark: "accept", grade: null },
@@ -91,11 +91,11 @@ const SETTLED = { // round 12 queue (2026-12-22): the owner's picks; accept wher
   "ept": { version: "ept/z5-3t", shot: 0, mark: "accept", grade: null },
   "ring-2": { version: "ring-2/a3t", shot: 1, mark: "accept", grade: null },
   "smram": { version: "smram/z3t", shot: 0, mark: "accept", grade: null },
-  "ring-3": { version: "ring-3/z5-3t", shot: 0, mark: null, grade: null },
+  "ring-3": { version: "ring-3/z6-3t", shot: 0, mark: "accept", grade: null },
   "me-minix-user": { version: "me-minix-user/z5-3t", shot: 0, mark: "accept", grade: null },
-  "me-minix-kern": { version: "me-minix-kern/z5-3t", shot: 0, mark: null, grade: null },
+  "me-minix-kern": { version: "me-minix-kern/z6-3t", shot: 0, mark: "accept", grade: null },
   "microcode": { version: "microcode/z4-3t", shot: 0, mark: "accept", grade: null },
-  "uarch": { version: "uarch/z4-3t", shot: 4, mark: null, grade: null },
+  "uarch": { version: "uarch/z6-3t", shot: 4, mark: "accept", grade: null },
   "rtl": { version: "rtl/z3t", shot: 0, mark: "accept", grade: null },
   "cmos": { version: "cmos/z3t", shot: 1, mark: "accept", grade: null },
   "litho": { version: "litho/z5-3t", shot: 0, mark: "accept", grade: null },

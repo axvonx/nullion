@@ -54,6 +54,25 @@ function init() {
     gateN: M('copper', '#9a5a30', { map: copper, emissive: '#000000' }), gateP: M('copper', '#9a5a30', { map: copper, emissive: '#000000' }),
   };
   MT.glint.fog = false;
+  // title lettering (round 15): a dressed stone tablet and its cut letters, enamel, cast copper, quartz light
+  MT.tDressed = M('cream', '#f6eef8', { emissive: '#3a3248' }); MT.tCut = M('deep', '#2a1e44');   // round 17: smooth dressed stone (no grain) and deeper cuts, so the finer letters stay clean
+  MT.tEnamel = M('cream', '#fbf4fc', { emissive: '#8a8098' }); MT.tEnInk = M('deep', '#3a2c58'); MT.tIron = M('floor', '#5a4a70');
+  MT.tCast = M('copper', '#f8c080', { emissive: '#7a4418' });
+  MT.tQuartz = M('quartz', '#bff0e6', { emissive: '#5ab8a8' }); MT.tQuartz.fog = false;
+}
+// round 17: the game's title face (TK.mask, 7 x 9 glyphs) as the same { w, h, on } grid, in the owner's letter case
+function nameGrid(designed) {
+  const m = TK.mask(TK.cased('cmos', 'Transistors', designed), { font: 'nullion' });
+  return { w: m.w, h: m.h, on: (x, y) => x >= 0 && y >= 0 && x < m.w && y < m.h && m.bits[y * m.w + x] === 1 };
+}
+const enforce = (ok, msg) => { if (!ok) throw new Error('cmos/z3t titles: ' + msg); };
+// lay a raster into boxes: one box per horizontal run of cells where pick(x, y) holds; cell (0,0) is top-left at (ox, oy)
+function runs(B, gw, gh, pick, ox, oy, c, z0, z1) {
+  for (let y = 0; y < gh; y++) for (let x = 0; x < gw;) {
+    if (!pick(x, y)) { x++; continue; }
+    let e = x; while (e < gw && pick(e, y)) e++;
+    B.add(ox + x * c, ox + e * c, oy - (y + 1) * c, oy - y * c, z0, z1); x = e;
+  }
 }
 const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
 // 1 while the side is conducting: n-side first half of the cycle, p-side the second half (a complementary pair)
@@ -148,6 +167,57 @@ function build(P) {
     G.add(box(lx - 0.35, lx + 0.35, 2.2, 2.7, lz - 0.35, lz + 0.35, MT.lampM, { uv: [1, 1] }));
     const pl = new THREE.PointLight(0xffb868, 20, 11, 1.5); pl.position.copy(V(lx, 2.6, lz - 0.8)); G.add(pl);
   }
+  // ---- titles (round 15): every variant built up front in its own group; update() shows only the picked one ----
+  // round 17: all four in the game's title face at about one letter pixel per screen pixel in the picked shot (the face
+  // straight on: the face is about 15 m away, so a tenth of a metre is a pixel there), designed in capitals
+  const titles = {}, NAME = nameGrid('upper');
+  const tgroup = (id) => { const g = new THREE.Group(); g.visible = false; G.add(g); titles[id] = g; return g; };
+  {
+    // T1: a dressed tablet let into the top of the face, the word cut into it (cells of the letters sit back, dark), a
+    // moulded rim round it and a hooded lamp on a bracket over it
+    const g = tgroup('T1'), gl = NAME, c = 0.1, m = 5, gw = gl.w + 2 * m, gh = gl.h + 2 * m;
+    const ox = -gw * c / 2, oy = 9.3, zf = ZF - 0.95, cut = 0.12, S = K.boxes(MT.tDressed), C = K.boxes(MT.tCut);
+    runs(S, gw, gh, (x, y) => !gl.on(x - m, y - m), ox, oy, c, zf, ZF);
+    runs(C, gw, gh, (x, y) => gl.on(x - m, y - m), ox, oy, c, zf + cut, ZF);
+    // the rim: a raised dark moulding one cell wide round the tablet, standing a little proud of it
+    const R = K.boxes(MT.tCut), x0 = ox - c, x1 = ox + gw * c + c, y0 = oy - gh * c - c, y1 = oy + c;
+    R.add(x0, x1, y1 - c, y1, zf - 0.08, ZF); R.add(x0, x1, y0, y0 + c, zf - 0.08, ZF); R.add(x0, x0 + c, y0, y1, zf - 0.08, ZF); R.add(x1 - c, x1, y0, y1, zf - 0.08, ZF);
+    g.add(S.build(), C.build(), R.build());
+    // the lamp: an iron bracket out of the rock above, a long hood, a pale tube under it; light falls evenly down the tablet
+    const ly = y1 + 0.12, lz = zf - 0.7;
+    g.add(box(-0.05, 0.05, ly + 0.02, ly + 0.1, lz, ZF, MT.tIron), box(-gw * c * 0.32, gw * c * 0.32, ly - 0.02, ly + 0.14, lz - 0.2, lz + 0.25, MT.tIron), box(-gw * c * 0.3, gw * c * 0.3, ly - 0.08, ly - 0.02, lz - 0.1, lz + 0.15, MT.glint));
+    for (const u of [-0.25, 0.25]) { const pl = new THREE.PointLight(0xe8e0f8, 5, 5, 1.6); pl.position.copy(V(gw * c * u, ly - 0.3, lz - 0.4)); g.add(pl); }
+  }
+  {
+    // T2: an enamel level sign hung on two iron rods from the roof, in front of the face
+    const g = tgroup('T2'), gl = NAME, c = 0.085, m = 4, gw = gl.w + 2 * m, gh = gl.h + 2 * m;
+    const z0 = ZF - 3.6, ox = -gw * c / 2, oy = 9.5, P = K.boxes(MT.tEnamel), I = K.boxes(MT.tEnInk);
+    P.add(ox, ox + gw * c, oy - gh * c, oy, z0, z0 + 0.08);
+    runs(I, gw, gh, (x, y) => gl.on(x - m, y - m), ox, oy, c, z0 - 0.02, z0);
+    // a dark rim on the enamel, as on a real plate
+    I.add(ox, ox + gw * c, oy - c, oy, z0 - 0.02, z0); I.add(ox, ox + gw * c, oy - gh * c, oy - gh * c + c, z0 - 0.02, z0);
+    I.add(ox, ox + c, oy - gh * c, oy, z0 - 0.02, z0); I.add(ox + gw * c - c, ox + gw * c, oy - gh * c, oy, z0 - 0.02, z0);
+    g.add(P.build(), I.build());
+    for (const x of [ox + 0.6, ox + gw * c - 0.6]) g.add(box(x - 0.04, x + 0.04, oy, 10.45, z0 + 0.0, z0 + 0.08, MT.tIron));
+  }
+  {
+    // T3: cast copper letters bolted to the dark top bed of the face, standing proud so they throw a shadow
+    const g = tgroup('T3'), gl = NAME, c = 0.1, ox = -gl.w * c / 2, oy = 9.3, zf = ZF - 0.6, L = K.boxes(MT.tCast);
+    runs(L, gl.w, gl.h, gl.on, ox, oy, c, zf, zf + 0.6);
+    g.add(L.build());
+  }
+  {
+    // T4: the word as a seam of lit quartz in the top bed, the same teal light the open channel gives off
+    const g = tgroup('T4'), gl = NAME, c = 0.1, ox = -gl.w * c / 2, oy = 9.3, zf = ZF - 0.6, L = K.boxes(MT.tQuartz);
+    runs(L, gl.w, gl.h, gl.on, ox, oy, c, zf, zf + 0.5);
+    g.add(L.build());
+    const pl = new THREE.PointLight(0x9ad8cc, 6, 6, 1.6); pl.position.copy(V(0, 8.9, ZF - 2.2)); g.add(pl);
+  }
+  anim.push(() => {
+    const cur = window.SP_TITLE?.['cmos'] ?? 'T1';
+    enforce(titles[cur], 'no title variant ' + cur);
+    for (const [id, g] of Object.entries(titles)) g.visible = id === cur;
+  });
   // animation: gate glow, channel glow, glints, lights
   anim.push((t, motion) => {
     sides.forEach((s, si) => {
@@ -169,7 +239,7 @@ function build(P) {
   return { scene, cam, update: (t, m) => { for (const a of anim) a(t, m); } };
 }
 const shot = (P) => ({ yaw: 0, cx: 0, cz: -9, e: 1.7, vx: 150, vy: 114, f: 150, ...P });
-const worlds = new Map();
+const worlds = new Map(); TK.onCase('cmos', () => worlds.clear());
 function world(P) { init(); const key = JSON.stringify(P); if (!worlds.has(key)) worlds.set(key, build(P)); return worlds.get(key); }
 function paint(img, fl, P, t, mask) {
   const w = world(shot(P)), on = fl.motion !== false;
@@ -179,7 +249,7 @@ function paint(img, fl, P, t, mask) {
 SCENES['cmos/z3t'] = {
   title: 'Transistors: the cut face, softer light (Z)',
   name: 'The cut face, softer light (Z)',
-  card: 'Z = Y with the lighting toned down (owner: a tad overblown): about a third less on every light, the flood, ambient, emissives and specular glare; geometry, shots and motion unchanged. Y text: Y = X made richer: a wet ledge puddle reflecting the face, glowing copper traces in the fill (ore veins as wiring), crystalline fracture texture and cross-bedding on every stratum, two amber work lamps with warm pools, brighter wafer-violet fill and teal rim light, and haze. Same face and shots. X text: version X, band 6 (mineral and crystal). A quarry bench deep in the mountain with one great saw-cut face whose strata are a CMOS inverter in section: violet substrate and a teal n-well at the foot, teal and violet wells cut into them, a pale oxide skin, an orange copper gate, copper vias rising through pale fill to metal bars. The input flips every four seconds: one gate charges and glows, its channel (a thin trench between the wells) fills with teal quartz-light and glints run source to drain, while the other side goes dark. Light comes from inside the stone (a charged channel, a few wall crystals) and a faint work flood. Camera: side elevation from the ledge. Different from the layer above (microcode, a pinned drum) and the one below (bandgap).',
+  card: 'Z = Y with the lighting toned down (owner: a tad overblown): about a third less on every light, the flood, ambient, emissives and specular glare; geometry, shots and motion unchanged. Y text: Y = X made richer: a wet ledge puddle reflecting the face, glowing copper traces in the fill (ore veins as wiring), crystalline fracture texture and cross-bedding on every stratum, two amber work lamps with warm pools, brighter wafer-violet fill and teal rim light, and haze. Same face and shots. X text: version X, band 6 (mineral and crystal). A quarry bench deep in the mountain with one great saw-cut face whose strata are a CMOS inverter in section: violet substrate and a teal n-well at the foot, teal and violet wells cut into them, a pale oxide skin, an orange copper gate, copper vias rising through pale fill to metal bars. The input flips every four seconds: one gate charges and glows, its channel (a thin trench between the wells) fills with teal quartz-light and glints run source to drain, while the other side goes dark. Light comes from inside the stone (a charged channel, a few wall crystals) and a faint work flood. Camera: side elevation from the ledge. Different from the layer above (microcode, a pinned drum) and the one below (bandgap). Round 15, titles: four title variants were added (the word cut into a tablet, an enamel level sign, cast copper letters, a seam of quartz light); the recommended one, the cut tablet, is shown by default.',
   layer: 'cmos', mode: 'wafer-muted', customPal: null,
   s2: { default: 0.8 }, ramps: R,
   takes: [
@@ -198,6 +268,13 @@ SCENES['cmos/z3t'] = {
     { label: 'low, rubble in front', yaw: 14, cx: -2, cz: -3, e: 0.9, vx: 120, vy: 112, f: 150, fl: { sy: [136, 166], sx: [10, 290] } },
   ],
   pick: 0,
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Cut into a dressed tablet', how: 'Round 17: the word cut in the game\'s own letters into a smooth pale stone tablet let into the top of the face, with a dark moulded rim and a hooded lamp on an iron bracket over it, like the carved inscription over a quarry or a mine entrance.', rec: true, why: 'Dark cut letters on pale dressed stone give the strongest contrast in the shot, the lamp lights it evenly, and it is made the way a quarry would make it.' },
+    { id: 'T2', name: 'Enamel level sign', how: 'Round 17: a pale enamel plate with dark lettering in the game\'s own face hung on two iron rods from the roof in front of the face, like the level signs in a mine shaft.' },
+    { id: 'T3', name: 'Cast copper letters', how: 'Round 17: raised copper letters in the game\'s own face bolted to the dark top bed of the face, like the cast metal lettering on an old works building, in the gate and via copper.' },
+    { id: 'T4', name: 'A seam of quartz light', how: 'Round 17: the word in the game\'s own face as a seam of glowing teal quartz in the top bed of the face, lit the way the open channel is, like letters of a tube sign.' },
+  ],
   pickWhy: 'The wide side elevation shows every stratum of both devices at once and the glowing channel, with the calm bar of copper in the cursor lane.',
   landed: {
     XT1: 'partly: substrate, teal n-well, wells, pale oxide, orange gate, vias and bars read as distinct bands, but the bands are broad and the vias look like wiring more than rock',

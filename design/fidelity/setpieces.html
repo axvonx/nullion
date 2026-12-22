@@ -35,6 +35,41 @@
   .versions button, .stages button { background: #161b27; color: #a9b2c4; border: 1px solid #2a3245; border-radius: 4px; padding: 6px 10px; font: inherit; font-size: 13px; cursor: pointer; }
   .versions button.on, .stages button.on { background: #22304a; color: #e6ebf5; border-color: #6fd08c; }
   .versions button:disabled { color: #e07a6f; cursor: default; }
+  .sp.props .viewer-wrap { display: grid; grid-template-columns: minmax(0, 900px) minmax(240px, 420px); column-gap: 16px; align-items: start; }
+  .sp.props .viewer-wrap > :not(.insp) { grid-column: 1; }
+  .vis-page { max-width: 1180px; margin: 10px 0 26px; padding: 14px 16px; border: 1px solid #2c3446; border-radius: 8px; background: #121722; }
+  .vis-page h3 { margin: 0 0 4px; font-size: 17px; } .vis-page p { color: #a9b2c4; font-size: 13px; margin: 0 0 10px; max-width: 900px; }
+  .vis-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin: 0 0 10px; }
+  .vis-card { font-size: 12px; color: #a9b2c4; } .vis-card b { display: block; color: #dde3ee; font-size: 13px; }
+  .vis-presets { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+  .vis-sliders { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px 18px; font-size: 13px; color: #c9d1de; }
+  .vis-sliders label { display: grid; grid-template-columns: minmax(0, 1fr) 110px 36px; align-items: center; gap: 6px; min-width: 0; }
+  .vis-sliders input[type=range] { width: 100%; } .vis-sliders output { color: #8d97a8; font-variant-numeric: tabular-nums; }
+  .vis-sliders select { grid-column: 2 / span 2; }
+  .vis-layer { max-width: 900px; margin: 0 0 10px; font-size: 13px; color: #c9d1de; } .vis-layer summary { cursor: pointer; color: #7c9cc9; }
+  .vis-layer .vis-state { color: #8d97a8; } .vis-layer .vis-body { margin: 6px 0; } .vis-reset { margin-top: 6px; }
+  .fx-page p { max-width: 1000px; } .fx-msg { color: #e6b450; font-size: 12px; min-height: 0; }
+  .fx-row { border-top: 1px solid #263044; padding: 8px 0; } .fx-head span { color: #8d97a8; font-size: 12px; margin-left: 6px; }
+  .fx-opts { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; margin-top: 6px; }
+  .fx-opt { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: #a9b2c4; min-width: 0; } .fx-opt b { color: #dde3ee; font-size: 13px; }
+  .fx-opt button { align-self: flex-start; }
+  .fx-lrow { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 4px 0; } .fx-lrow span { min-width: 130px; color: #a9b2c4; }
+  #pickbar .fx-bar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-right: 14px; }
+  #pickbar .fx-bar button { background: #1d2433; color: #dde3ee; border: 1px solid #34405a; font-weight: 500; padding: 5px 9px; font-size: 13px; }
+  #pickbar .fx-bar button:hover { border-color: #6fd08c; }
+  #pickbar .fx-bar .fx-msg { font-size: 12px; }
+  .fx-new { font-style: normal; font-size: 11px; color: #e6b450; border: 1px solid #e6b450; border-radius: 3px; padding: 0 4px; }
+  .fx-rar { font-size: 12px; color: #a9b2c4; margin-left: 8px; } .fx-rar select { background: #161b27; color: #e6ebf5; border: 1px solid #2a3245; border-radius: 4px; }
+  #pickbar .fx-sep { font-size: 12px; color: #8d97a8; margin-left: 6px; }
+  #pickbar .fx-bar { max-width: 760px; }
+  .fx-rec { font-style: normal; font-size: 11px; color: #6fd08c; }
+  .vis-page details summary { cursor: pointer; color: #c9d1de; }
+  .ptag { font-size: 11px; color: #9fe0a8; border: 1px solid #3d6a48; border-radius: 3px; padding: 0 4px; margin-right: 2px; }
+  .insp { grid-column: 2; grid-row: 1 / span 3; position: sticky; top: 8px; }
+  .insp .insp-cv { display: block; width: 100%; aspect-ratio: 1; border-radius: 6px; cursor: grab; touch-action: none; background: #1a1e27; }
+  .insp .insp-cv:active { cursor: grabbing; }
+  .insp .insp-cap { color: #c9d1de; font-size: 13px; margin-top: 6px; } .insp .insp-cap i { color: #8d97a8; }
+  @media (max-width: 1100px) { .sp.props .viewer-wrap { grid-template-columns: minmax(0, 1fr); } .insp { grid-column: 1; grid-row: auto; position: static; max-width: 420px; } }
   .viewer { position: relative; width: min(900px, 100%); aspect-ratio: 900 / 510; background: #000; }
   .viewer canvas { position: absolute; left: 0; top: 0; width: 100% !important; height: 100% !important; image-rendering: pixelated; }
   .viewer img.today { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; display: none; }
@@ -50,6 +85,16 @@
   .stages { display: flex; gap: 4px; flex-wrap: wrap; }
   .annot { font-size: 13px; color: #a9b2c4; cursor: pointer; }
   .shots { display: flex; gap: 10px; flex-wrap: wrap; max-width: 1180px; margin: 8px 0 4px; }
+  /* titles mode (build.py --titles): the title variants replace versions, shots, passes, grade and the card */
+  .sp.titles .tcase { display: block; font-size: 13px; margin: 4px 0 6px; color: #b9b3a6; } .sp.titles .tcase select { margin-left: 6px; }
+.sp.titles .versions, .sp.titles .shots, .sp.titles .controls, .sp.titles .grade, .sp.titles .about, .sp.titles .hand-note, .sp.titles .today { display: none; }
+  .tvars { display: flex; gap: 10px; flex-wrap: wrap; max-width: 1180px; margin: 8px 0 4px; }
+  .tvar { max-width: 222px; } .tvar figcaption { line-height: 1.3; }
+  .tvar .pmarks { display: flex; gap: 4px; margin-top: 3px; } .tvar .pmarks button { font-size: 12px; padding: 1px 7px; }
+  .tvar .pmarks button.on[data-m=accept], .tvar.pacc figcaption { color: #8fe39a; } .tvar .pmarks button.on[data-m=changes], .tvar.pchg figcaption { color: #f0b35a; }
+  .tvar .pmarks button.on { border-color: currentColor; }
+  .tdesc .pnote { display: block; width: min(640px, 100%); margin-top: 6px; } .tdesc .pday { margin-left: 8px; font-size: 12px; }
+  .tdesc { color: #c9d1de; font-size: 14px; max-width: 900px; margin: 6px 0 10px; line-height: 1.45; }
   .shot { margin: 0; cursor: pointer; opacity: 0.8; }
   .shot canvas { display: block; image-rendering: pixelated; outline: 2px solid transparent; }
   .shot.on { opacity: 1; } .shot.on canvas { outline-color: #6fd08c; }

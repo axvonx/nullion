@@ -199,7 +199,88 @@ function buildFigure(G, anim) {
   });
   anim.push((t) => toks.forEach(([tk, x0, z0, x1, z1, i, k]) => { const ph = (t / (9 + (i % 3) * 2) + k * 0.5 + i * 0.17) % 1; tk.position.copy(V(x0 + (x1 - x0) * ph, y + 0.045, z0 + (z1 - z0) * ph)); }));
 }
+// ---- the titles (round 15): the layer's name in the room, one group per variant ----------------------------------------
+const TITLE_TEXT = 'MINIX 3 userspace';
+function canvasGrey(w, h, fn) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const g = c.getContext('2d'), img = g.createImageData(w, h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const q = Math.max(0, Math.min(255, Math.round(fn(x, y) * 255))), p = (y * w + x) * 4; img.data[p] = img.data[p + 1] = img.data[p + 2] = q; img.data[p + 3] = 255; }
+  g.putImageData(img, 0, 0);
+  const tx = new THREE.CanvasTexture(c); tx.magFilter = tx.minFilter = THREE.NearestFilter; tx.generateMipmaps = false; tx.colorSpace = THREE.SRGBColorSpace;
+  return tx;
+}
+// a plane facing the camera (-z), its texture across it
+const facePlane = (x0, x1, y0, y1, z, m) => { const p = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, y1 - y0), m); p.position.copy(V((x0 + x1) / 2, (y0 + y1) / 2, z)); p.receiveShadow = true; return p; };
+// round 17: a sign face from a lettering-kit mask, one texel per font pixel (about one screen pixel in the picked shot),
+// centred on a w x h ground: pale letters with the signwriter's dark drop shade below and right of each stroke. Grey,
+// multiplied by the material colour. Throws if the name does not fit the board.
+function maskTex(m, w, h, { bg = 0.2, ink = 1, shade = 0.06, grain = 0.05, weave = false } = {}) {
+  if (m.w + 4 > w || m.h + 3 > h) throw new Error(`me-minix-user/z5-3t: a ${m.w}x${m.h} name does not fit a ${w}x${h} board`);
+  const x0 = Math.floor((w - m.w) / 2), y0 = Math.floor((h - m.h) / 2);
+  const on = (x, y) => { x -= x0; y -= y0; return x >= 0 && y >= 0 && x < m.w && y < m.h && m.bits[y * m.w + x] === 1; };
+  return canvasGrey(w, h, (x, y) => {
+    if (on(x, y)) return ink;
+    if (on(x - 1, y - 1) || on(x, y - 1)) return shade;
+    const base = weave ? bg * (((x + y) & 1) ? 0.9 : 1.08) : bg;
+    return base * (1 + (h2(x >> 2, y) - 0.5) * grain * 2);
+  });
+}
+// a moulded frame round a board face: four battens standing proud of it
+function frame(g, x0, x1, y0, y1, z, t, m) {
+  g.add(box(x0 - t, x1 + t, y1, y1 + t, z - 0.04, z + 0.01, m)); g.add(box(x0 - t, x1 + t, y0 - t, y0, z - 0.04, z + 0.01, m));
+  g.add(box(x0 - t, x0, y0, y1, z - 0.04, z + 0.01, m)); g.add(box(x1, x1 + t, y0, y1, z - 0.04, z + 0.01, m));
+}
+// a small shaded sign lamp: a brass hood on an arm out from the sign, a warm light just under it (no shadows)
+function signLamp(g, x, y, z, zArm, I, D) {
+  g.add(box(x - 0.015, x + 0.015, y + 0.02, y + 0.05, zArm, z, MT.lampMetal));
+  g.add(box(x - 0.11, x + 0.11, y - 0.02, y + 0.05, z - 0.06, z + 0.06, MT.lampMetal));
+  g.add(box(x - 0.09, x + 0.09, y - 0.035, y - 0.02, z - 0.04, z + 0.04, MT.lamp));
+  const L = new THREE.PointLight(0xffd8a0, I, D, 2); L.position.copy(V(x, y - 0.08, z)); g.add(L);
+}
+// the name split for two-line signs: the system's name on top, the rest below (cased text in, MINIX stays in capitals)
+const twoLines = (text) => { const w = text.split(' '); return [w.slice(0, 2).join(' '), w.slice(2).join(' ')]; };
+const TITLES = [
+  { id: 'T1', name: 'Layout nameboard on the table front', rec: true, designed: 'as',
+    how: 'Round 17: a dark fascia board in a moulded frame along the front edge of the table, the name signwritten in pale paint in the game\u2019s title face with a dark drop shade, lit by two little brass sign lamps on arms, the way exhibition model railways carry their name.',
+    why: 'It belongs to the miniature town itself, sits square to the camera at the nearest point of the room, so its letters are the biggest and clearest of all, its own lamps keep them even and readable in the dark room, and it leaves the door and the town untouched.',
+    build: (g, text) => {
+      const x0 = -2.7, x1 = 2.7, y0 = 0.5, y1 = 0.93, z = TB.z0 - 0.17;
+      const m = mat(PAL.band('wood'), '#f0c070', { map: maskTex(TK.mask(text, { font: 'nullion' }), 192, 15, { bg: 0.18 }) });
+      g.add(box(x0 - 0.05, x1 + 0.05, y0 - 0.03, y1, z + 0.005, z + 0.06, MT.beam));        // the board's backing, screwed to the table edge
+      g.add(facePlane(x0, x1, y0, y1, z, m)); frame(g, x0, x1, y0, y1, z, 0.045, MT.brass);
+      for (const x of [-2.4, 2.4]) signLamp(g, x, y1 + 0.12, z - 0.2, z, 1.8, 2.6);
+    } },
+  { id: 'T2', name: 'Painted banner from the ceiling', designed: 'upper',
+    how: 'Round 17: a painted cloth banner in two lines of the game\u2019s title face, on a wooden batten hung on two cords from a ceiling joist above the far end of the table, lit from the front by a lamp on the joist, like a village fete banner.',
+    build: (g, text) => {
+      const lines = twoLines(text), mk = TK.lines(lines, { font: 'nullion', gap: 1 }, 3);
+      const PX = 14, w = mk.w + 12, h = mk.h + 6, cx = 0, x0 = cx - w / PX / 2, x1 = cx + w / PX / 2, y1 = 4.3, y0 = y1 - h / PX, z = 9.75;
+      const m = mat(PAL.band('wood'), '#e8b868', { map: maskTex(mk, w, h, { bg: 0.22, weave: true }) });
+      g.add(facePlane(x0, x1, y0, y1, z, m));
+      g.add(box(x0 - 0.15, x1 + 0.15, y1, y1 + 0.08, z - 0.02, z + 0.06, MT.beam)); g.add(box(x0 - 0.05, x1 + 0.05, y0 - 0.06, y0, z - 0.02, z + 0.04, MT.beam));
+      for (const x of [x0 + 0.3, x1 - 0.3]) g.add(box(x - 0.012, x + 0.012, y1 + 0.08, CEIL - 0.3, z + 0.01, z + 0.03, MT.iron));
+      g.add(box(-0.02, 0.02, y1 + 0.5, CEIL - 0.3, z - 1.2, z - 1.16, MT.iron));                      // the banner lamp's drop from the joist
+      signLamp(g, 0, y1 + 0.45, z - 1.18, z - 1.18, 6, 4);
+    } },
+  { id: 'T4', name: 'Hanging sign on a wall bracket', designed: 'upper',
+    how: 'Round 17: a wooden shop sign in a moulded frame, two lines of the game\u2019s title face in pale paint, hung from an iron bracket that sticks out of the left wall over the far end of the table, with a small lamp on the bracket arm, like an inn sign.',
+    build: (g, text) => {
+      const mk = TK.lines(twoLines(text), { font: 'nullion', gap: 1 }, 3);
+      const PX = 17.7, w = mk.w + 8, h = mk.h + 6, x0 = -6.9, x1 = x0 + w / PX, y1 = 3.9, y0 = y1 - h / PX, z = 7.6, xb = -7.0;
+      const m = mat(PAL.band('wood'), '#f0c070', { map: maskTex(mk, w, h, { bg: 0.2 }) });
+      g.add(box(x0 - 0.05, x1 + 0.05, y0 - 0.05, y1 + 0.05, z + 0.005, z + 0.09, MT.beam));
+      g.add(facePlane(x0, x1, y0, y1, z, m)); frame(g, x0, x1, y0, y1, z, 0.06, MT.beam);
+      g.add(box(xb, x1 + 0.25, y1 + 0.3, y1 + 0.4, z, z + 0.08, MT.iron));                     // the bracket arm
+      g.add(box(xb, xb + 0.08, y1 - 0.3, y1 + 0.4, z, z + 0.08, MT.iron));                        // its foot on the wall
+      { const n = 8, pts = []; for (let k = 0; k <= n; k++) { const u = k / n; pts.push(V(xb + 0.04 + u * 0.9, y1 - 0.3 + u * 0.62, z + 0.04)); } g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 8, 0.02, 4, false), MT.iron)); }
+      for (const x of [x0 + 0.35, x1 - 0.35]) g.add(box(x - 0.03, x + 0.03, y1 + 0.05, y1 + 0.3, z + 0.02, z + 0.06, MT.iron));   // the two hangers
+      signLamp(g, (x0 + x1) / 2, y1 + 0.32, z - 0.55, z, 3, 3);                                     // a lamp on the arm, out over the sign
+    } },
+];
+const TITLE_REC = TITLES.find((v) => v.rec).id;
+function buildTitles(G) { return TITLES.map((v) => { const g = new THREE.Group(); g.visible = false; G.add(g); v.build(g, TK.cased('me-minix-user', TITLE_TEXT, v.designed)); return [v.id, g]; }); }
 const worlds = new Map();
+TK.onCase('me-minix-user', () => worlds.clear());   // round 17: the owner's letter case rebuilds the worlds
 function world(P) {
   init();
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
@@ -212,20 +293,25 @@ function world(P) {
   scene.add(new THREE.HemisphereLight(0xffd8a0, 0x3a1c04, 0.1));
   scene.add(new THREE.AmbientLight(0xffffff, 0.06));
   scene.fog = new THREE.Fog(0x1a0c02, 18, 40);
+  const titleGroups = buildTitles(G);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: P.ex ?? 0, ez: P.ez ?? 0, near: 0.1, far: 60 });
-  return { scene, cam, update: (t) => { for (const a of anim) a(t); } };
+  return { scene, cam, titleGroups, update: (t) => { for (const a of anim) a(t); } };
 }
 const DEF = { vx: 150, vy: 64, f: 128, eye: 1.5, ex: 0, ez: -1.5 };
 const shot = (P) => ({ ...DEF, ...P });
 function paint(img, fl, P, t, mask) {
   const p = shot(P), key = JSON.stringify(p); let w = worlds.get(key); if (!w) { w = world(p); worlds.set(key, w); }
+  const cur = window.SP_TITLE?.['me-minix-user'] ?? TITLE_REC;
+  if (!TITLES.some((v) => v.id === cur)) throw new Error(`me-minix-user/z5-3t: no title variant ${cur}`);
+  for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(fl.motion !== false ? t : 0);
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.13, grain: 0.012, edge: 0.45, crease: 0.2, ao: 0.4 });
 }
 SCENES['me-minix-user/z5-3t'] = {
   name: 'Table town, lamp-lit (Z5)',
   title: 'MINIX user: a whole small town on a table, seen from high up, in a lit wooden room (three.js)',
-  card: 'Z5 (round 12; owner: "great, solid, just make it less overexposed and more properly lit"): Z4 with the same framing and town, relit: the hemisphere fill, ambient light and the six soft wall fills are cut to about a fifth, the clock\u2019s own light is a small short glow, the clock face is a darker enamel, and the two lamps over the table fall off steeply (decay 2) and both cast shadows, so roofs facing them are lit, house sides and lanes fall into shadow and the walls step back into dark amber; a low warm light by the floor keeps the props readable. Z4 = Z with the table made 22% narrower (owner: "make the table a bit less wide so the camera can get closer up and visual fidelity thus improves of the town"): table, board, houses, hill, rail loop, bell jar and runner share one narrower frame, the lamps follow, and the camera sits nearer so the town fills more of the picture. Z = Y with the rock gone and the camera lifted. The room is timber: plank walls with posts and a rail, joists and a ridge beam overhead, a boarded floor, a plank-lined passage behind the back door; no rock, no glow-veins in the walls, no seep puddle. The camera looks down on the miniature from about three times the table height, so the whole board (two districts, the hill, the railway loop, the church, the mill, tokens on the traces) lies open like a map and the room around it (a stool, a crate, the door, the clock on the wall) tells you how small it is. Same town, trains, tokens and lamps as Y; the lamps now hang from the high ceiling. Sound: wood, brass, glass, tiny iron rails \u00b7 small \u00b7 the toy trains circle the loop continuously, tokens run along the traces (9 to 13 s each), windows go dark and light again every 4 to 8 s, the clock\u2019s minute hand sweeps (about 18 s a turn), the lamps flicker faintly.',
+  card: 'Z5 (round 12; owner: "great, solid, just make it less overexposed and more properly lit"): Z4 with the same framing and town, relit: the hemisphere fill, ambient light and the six soft wall fills are cut to about a fifth, the clock\u2019s own light is a small short glow, the clock face is a darker enamel, and the two lamps over the table fall off steeply (decay 2) and both cast shadows, so roofs facing them are lit, house sides and lanes fall into shadow and the walls step back into dark amber; a low warm light by the floor keeps the props readable. Z4 = Z with the table made 22% narrower (owner: "make the table a bit less wide so the camera can get closer up and visual fidelity thus improves of the town"): table, board, houses, hill, rail loop, bell jar and runner share one narrower frame, the lamps follow, and the camera sits nearer so the town fills more of the picture. Z = Y with the rock gone and the camera lifted. The room is timber: plank walls with posts and a rail, joists and a ridge beam overhead, a boarded floor, a plank-lined passage behind the back door; no rock, no glow-veins in the walls, no seep puddle. The camera looks down on the miniature from about three times the table height, so the whole board (two districts, the hill, the railway loop, the church, the mill, tokens on the traces) lies open like a map and the room around it (a stool, a crate, the door, the clock on the wall) tells you how small it is. Same town, trains, tokens and lamps as Y; the lamps now hang from the high ceiling. Sound: wood, brass, glass, tiny iron rails \u00b7 small \u00b7 the toy trains circle the loop continuously, tokens run along the traces (9 to 13 s each), windows go dark and light again every 4 to 8 s, the clock\u2019s minute hand sweeps (about 18 s a turn), the lamps flicker faintly. Round 15, titles: the layer\u2019s name was added in four variants (a nameboard on the table front, a banner from the ceiling, a stitched cloth on the board, a hanging sign on a wall bracket); the recommended nameboard is shown by default. Round 17, titles: the letters are now in the game\u2019s title face with a drop shade, the boards have frames and their own small lamps, the stitched runner was dropped, and the letter case can be changed.',
+  titles: TITLES.map(({ build, designed, ...v }) => v), titleCase: true,
   layer: 'me-minix-user', mode: 'amber', customPal: null,
   s2: { default: 0.88, lamp: 0.97 },
   ramps: R,

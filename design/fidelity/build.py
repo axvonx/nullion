@@ -12,12 +12,17 @@ ORDER = ['internet', 'browser', 'application', 'bytecode', 'jit', 'runtime', 'li
          'uarch', 'rtl', 'cmos', 'litho', 'bandgap', 'landauer']  # the Endless stack, with Daily's kernel before its six parts
 ap = argparse.ArgumentParser(); ap.add_argument('--only'); ap.add_argument('--out'); ap.add_argument('--props', action='store_true')
 ap.add_argument('--skip', help='comma list of versions to leave out, globs allowed (e.g. kernel-*/c3*): drafts still being written')
+ap.add_argument('--titles', action='store_true', help='the titles page (round 15): each layer\'s accepted version only (SETTLED in grade.js), with its title variants')
+ap.add_argument('--props3t', action='store_true', help='the props page (round 18): the layers with props3t/<layer>.js, each at its accepted version and title, with its props as three.js objects on seats')
 ap.add_argument('--index', action='store_true', help='with --only: write index.html anyway (a preliminary owner page); layers left out show as being drafted')
 a = ap.parse_args()
 OUT_DIR = (pathlib.Path(a.out).resolve().parent if a.out and not a.index else d)
 strays = sorted(p.name for p in (d / 'scenes').iterdir() if p.is_dir() and p.name not in ORDER)
 if strays: raise SystemExit(f'scenes/ has layers not in ORDER: {strays}')
 order = a.only.split(',') if a.only else ORDER
+if a.props3t:
+    a.titles = True  # accepted versions only, as on the titles page
+    if not a.only: order = [l for l in ORDER if (d / 'props3t' / f'{l}.js').exists()]
 if a.only and not a.out and not a.index: raise SystemExit('--only needs --out, or --index for a preliminary owner page')
 KINDS = {'real', 'master', 'cg', 'material'}
 
@@ -47,6 +52,13 @@ for item in order:
     if a.skip: vs = [x for x in vs if not any(fnmatch.fnmatch(f'{layer}/{x}', pat) for pat in a.skip.split(','))]
     if not vs and v: raise SystemExit(f'no version {item}')
     wanted.setdefault(layer, []).extend(vs)  # a layer with no versions yet shows today's shot as "being drafted"; the checker fails on it
+if a.titles:  # the titles page: only what the owner accepted, one version per layer
+    _g = (d / 'grade.js').read_text(); _blk = _g[_g.index('const SETTLED'):_g.index('\n};', _g.index('const SETTLED'))]
+    _acc = dict(re.findall(r'"([a-z0-9-]+)": \{ version: "[a-z0-9-]+/([^"]+)", shot: \d+, mark: "accept"', _blk))
+    for _l in list(wanted):
+        if _l not in _acc: raise SystemExit(f'--titles: {_l} has no accepted version in SETTLED')
+        if _acc[_l] not in wanted[_l]: raise SystemExit(f'--titles: {_l}/{_acc[_l]} is accepted but not built')
+    # every version's code stays in (some borrow a sibling's: jit/y3t reads jit/a3d), but only the accepted one is shown
 assets, js = {}, [(d / 'palettes.js').read_text(), (d / 'engine.js').read_text(), (d / 'grade.js').read_text()]  # palettes.js: the muted layer palettes; grade.js: the in-game grade and effects
 # Textured versions (<v>3t.js, see THREE-PORT.md) render with three.js through three/kit.js. Both are inlined as
 # blob modules: Lavish serves the page sandboxed (opaque origin), where importing a sibling file is a CORS request
@@ -62,8 +74,23 @@ if any(v.endswith('3t') for vs in wanted.values() for v in vs):
               f'  const kit = {json.dumps(kit_src)}.replace({json.dumps(spec)}, JSON.stringify(u3));\n'
               '  return import(URL.createObjectURL(new Blob([kit], { type: "text/javascript" })));\n'
               '})();')
+# Title lettering fonts (fonts/: the game's own Silkscreen and VT323, plus Courier Prime, Caveat, TeX Gyre Termes; all
+# OFL or GUST, from node_modules/@fontsource and src/assets/fonts), inlined and loaded before any scene builds so a
+# canvas can draw with them. A family that fails to load throws: a title silently drawn in a fallback font is a lie.
+import base64
+FONTS = [('Silkscreen', '400', 'silkscreen-latin-400-normal.woff2'), ('Silkscreen', '700', 'silkscreen-latin-700-normal.woff2'),
+         ('VT323', '400', 'vt323-latin-400-normal.woff2'), ('Courier Prime', '400', 'courier-prime-latin-400-normal.woff2'),
+         ('Courier Prime', '700', 'courier-prime-latin-700-normal.woff2'), ('Caveat', '400', 'caveat-latin-400-normal.woff2'),
+         ('Caveat', '700', 'caveat-latin-700-normal.woff2'), ('TeX Gyre Termes', '400', 'texgyretermes-regular.woff'),
+         ('TeX Gyre Termes', '700', 'texgyretermes-bold.woff')]
+font_js = ',\n'.join(f"  [{json.dumps(fam)}, {json.dumps(w)}, 'data:font/{f.rsplit('.', 1)[1]};base64,{base64.b64encode((d / 'fonts' / f).read_bytes()).decode()}']" for fam, w, f in FONTS)
+js.append('await Promise.all([\n' + font_js + '\n].map(async ([fam, w, url]) => { const ff = new FontFace(fam, `url(${url})`, { weight: w }); await ff.load(); document.fonts.add(ff); }));\n'
+          f'window.SP_FONTS = {json.dumps(sorted({fam for fam, _, _ in FONTS}))};')
+js.append((d / 'titles-kit.js').read_text())  # the title lettering kit (window.TK), after the fonts, before the scenes
+js.append((d / 'props3t-kit.js').read_text())  # props as three.js objects on seats (window.P3); a scene's paint calls P3.furnish in props mode
+js.append((d / 'props3t-fx.js').read_text())  # the in-world indicators for props and critters (window.P3FX), after the kit
 for layer, vs in wanted.items():
-    assets[layer] = {'now': uri(d / 'scenes' / layer / 'now.jpg', 900), 'versions': {}}
+    assets[layer] ={'now': uri(d / 'scenes' / layer / 'now.jpg', 900), 'versions': {}}
     for v in vs:
         sid, sd, src = f'{layer}/{v}', d / 'scenes' / layer / v, d / 'scenes' / layer / f'{v}.js'
         if not src.exists(): raise SystemExit(f'missing {src}')
@@ -73,9 +100,20 @@ for layer, vs in wanted.items():
             for k in ('id', 'file', 'title', 'author', 'licence', 'url', 'kind'):
                 if not r.get(k): raise SystemExit(f'{sid}: ref {r.get("id")} has no {k}')
             if r['kind'] not in KINDS: raise SystemExit(f'{sid}: ref {r["id"]} kind {r["kind"]!r} not in {sorted(KINDS)}')
+            if a.titles and _acc[layer] != v: continue  # the titles page shows no reference boards; only the accepted version's are kept
             out.append({**{k: r[k] for k in ('id', 'title', 'author', 'licence', 'url', 'kind')}, 'src': uri(sd / 'refs' / r['file'], 420)})
         assets[layer]['versions'][v] = {'refs': out}
         js.append(f'// ==== scenes/{sid}.js ====\n' + src.read_text())
+if a.props3t:
+    for layer in wanted:
+        pf = d / 'props3t' / f'{layer}.js'
+        if not pf.exists(): raise SystemExit(f'--props3t: no {pf}')
+        js.append(f'// ==== props3t/{layer}.js ====\n' + pf.read_text())
+        cf = d / 'props3t' / f'{layer}.critters.js'  # the layer's critters (mount roam), when it has them
+        if cf.exists(): js.append(f'// ==== props3t/{layer}.critters.js ====\n' + cf.read_text())
+    _ts = json.loads((d / 'titles-settled.json').read_text())['titles']
+    js.append('window.SP_MODE = "props"; window.SP_TITLE = ' + json.dumps({k: v for k, v in _ts.items() if v}) + ';')
+elif a.titles: js.append('window.SP_MODE = "titles";')
 js.append((d / 'page.js').read_text())
 # the props section (props/*.js, owned by the props work): only with --props (settled, off the owner page since 2026-12-21)
 # The props kit (props/0*-3*.js) is always in, since every version's "In the game, new props" pass uses it; each built
@@ -93,6 +131,7 @@ frag = (d / 'setpieces.html').read_text()
 sp_order = {l: [f'{l}/{v}' for v in vs] for l, vs in wanted.items()}
 if a.index: sp_order = {l: sp_order.get(l, []) for l in ORDER}
 else: sp_order = {l: vs for l, vs in sp_order.items() if vs or not a.only}  # empty = being drafted (the checker fails on it)
+if a.titles: sp_order = {l: [f'{l}/{_acc[l]}'] for l in sp_order}
 frag = frag.replace('__ASSETS__', json.dumps({'layers': assets})).replace('__ORDER__', json.dumps(sp_order)).replace('__JS__', js)
 base = (d / 'base.html').read_text()
 if base.count('<!--SETPIECES-->') != 1: raise SystemExit('base.html needs exactly one <!--SETPIECES--> marker')

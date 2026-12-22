@@ -443,8 +443,108 @@ function buildLamps(G, anim, lamps) {
   for (const l of lamps) l[0].position.copy(l[1]);
   return hang;
 }
+// ---- titles (round 15): the layer's name in the bay, several variants; only the chosen one shows, in the mode's name ------
+const TITLE_REC = 'T1', TITLE_TEXT = { daily: 'Drivers', endless: 'Device drivers' };
+const enforce = (ok, msg) => { if (!ok) throw new Error('drivers/z5-3t: ' + msg); };
+// round 17: a grey board texture of a kit mask, one texel per mask pixel (values multiply the material colour): `ink` the
+// letters, `ground` the field, `rim` a one-texel border, `shadow` a one-texel shadow line under and right of each letter
+function kitTex(m, { ink = 1, ground = 0.2, rim = null, shadow = null, pad = 4 }) {
+  const grey = (v) => `rgb(${Math.round(v * 255)},${Math.round(v * 255)},${Math.round(v * 255)})`;
+  const c = TK.canvasOf(m, { ink: grey(ink), ground: grey(ground), border: rim === null ? null : grey(rim), shadow: shadow === null ? null : grey(shadow), pad });
+  const t = TK.texture(THREE, c); t.userData.colour = false; return { tex: t, w: c.width, h: c.height };
+}
+// a binary mask of text set in Silkscreen at its own pixel size (8 px), one cell per font pixel: for letters built of lamps
+function textCells(lines, gapRows = 2) {
+  const c = document.createElement('canvas'), g = c.getContext('2d'), F = '400 8px "Silkscreen"';
+  g.font = F; const cap = Math.round(g.measureText('H').actualBoundingBoxAscent); enforce(cap > 0, 'Silkscreen did not load');
+  const W = Math.ceil(Math.max(...lines.map((l) => g.measureText(l).width))) + 4, H = lines.length * cap + (lines.length - 1) * gapRows + 4;
+  c.width = W; c.height = H; g.font = F; g.textBaseline = 'alphabetic'; g.fillStyle = '#fff';
+  lines.forEach((l, i) => { const lw = g.measureText(l).width; g.fillText(l, Math.round((W - lw) / 2), 2 + cap + i * (cap + gapRows)); });
+  const d = g.getImageData(0, 0, W, H).data, M = [];
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (d[(y * W + x) * 4 + 3] >= 128) M.push([x, y]);
+  enforce(M.length > 0, 'empty lamp mask');
+  const xs = M.map((q) => q[0]), ys = M.map((q) => q[1]), x0 = Math.min(...xs), y0 = Math.min(...ys);
+  return { cells: M.map(([x, y]) => [x - x0, y - y0]), w: Math.max(...xs) - x0 + 1, h: Math.max(...ys) - y0 + 1 };
+}
+// a chain of steel links from (x, y0) down to (x, y1) at depth z
+function chain(g, x, y0, y1, z, m) { for (let y = y0; y > y1 + 0.02; y -= 0.09) g.add(box(x - 0.012, x + 0.012, Math.max(y1, y - 0.08), y, z - 0.012, z + 0.012, m)); }
+// a face plane carrying a text texture, its front at scene depth z (facing the camera), centred on (cx, cy)
+function face(cx, cy, z, w, h, m) { const pl = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); pl.position.copy(V(cx, cy, z)); pl.receiveShadow = true; return pl; }
+function buildTitles(G, anim, lights) {
+  const M = (band, colour, o) => mat(PAL.band(band), colour, o), groups = {};
+  const variant = (id, designed, fn) => {
+    const g = new THREE.Group(); g.name = 'title-' + id; G.add(g); groups[id] = g;
+    for (const mode of ['daily', 'endless']) { const s = new THREE.Group(); s.name = mode; g.add(s); fn(s, TK.cased('drivers', TITLE_TEXT[mode], designed), mode); }
+  };
+  const light = (g, c, i, r, p) => { const pl = new THREE.PointLight(c, i, r, 1.5); pl.position.copy(V(...p)); g.add(pl); lights.push([pl, i]); };
+  // a small sodium sign lamp: a shade on an arm out from (x, y, z) toward the camera by `out`, its spot aimed at (tx, ty, tz)
+  const signLamp = (g, x, y, z, out, tx, ty, tz, i = 7, ang = 0.75) => {
+    g.add(box(x - 0.015, x + 0.015, y, y + 0.03, z - out, z, MT.steelDark));
+    g.add(box(x - 0.07, x + 0.07, y - 0.06, y + 0.03, z - out - 0.07, z - out + 0.05, MT.steelDark));
+    g.add(box(x - 0.05, x + 0.05, y - 0.075, y - 0.06, z - out - 0.05, z - out + 0.03, MT.sod));
+    const sp = new THREE.SpotLight(0xffc070, i, 3, ang, 0.6, 1.2); sp.position.copy(V(x, y - 0.08, z - out)); sp.target.position.copy(V(tx, ty, tz));
+    g.add(sp); g.add(sp.target); lights.push([sp, i]);
+  };
+  const lines = (txt, mode) => (mode === 'endless' ? txt.split(' ') : [txt]);
+  // T1: an enamel nameboard hung on chains from the front ceiling beam, over the belt wheel, upper left; round 17: the
+  // game's title face at about one texel a screen pixel, a raised steel frame, two sign lamps on arms over it
+  variant('T1', 'upper', (g, txt, mode) => {
+    const m = TK.lines(lines(txt, mode), { font: 'nullion' }, 2), { tex, w, h } = kitTex(m, { ink: 0.95, ground: 0.17, rim: 0.5, pad: 4 });
+    const px = 0.034, bw = w * px, bh = h * px, cx = -4.5, y1 = 3.92, y0 = y1 - bh, x0 = cx - bw / 2, x1 = cx + bw / 2, z = 5.2;
+    g.add(box(x0 - 0.05, x1 + 0.05, y0 - 0.05, y1 + 0.05, z - 0.02, z + 0.04, MT.steelDark));                  // the backing plate
+    for (const [a, b, c, d] of [[x0 - 0.05, x1 + 0.05, y1, y1 + 0.05], [x0 - 0.05, x1 + 0.05, y0 - 0.05, y0], [x0 - 0.05, x0, y0, y1], [x1, x1 + 0.05, y0, y1]])
+      g.add(box(a, b, c, d, z - 0.06, z - 0.02, MT.steel));                                                      // the raised frame
+    g.add(face(cx, (y0 + y1) / 2, z - 0.021, bw, bh, M('sign', '#d8ceb0', { map: tex })));
+    for (const x of [x0 + 0.3, x1 - 0.3]) { chain(g, x, YC - 0.45, y1 + 0.05, z, MT.steelDark); g.add(box(x - 0.04, x + 0.04, y1 + 0.05, y1 + 0.1, z - 0.04, z + 0.04, MT.steel)); }
+    for (const x of [cx - bw * 0.27, cx + bw * 0.27]) signLamp(g, x, y1 + 0.05, z - 0.06, 0.42, x, (y0 + y1) / 2 - 0.05, z, 6, 0.85);
+  });
+  // T2: a cast builder's plate bolted to the front of the gear frame's base; round 17: raised brass letters in the title
+  // face, one block per letter pixel standing proud of a black ground, so the frame's lamp catches their tops
+  variant('T2', 'upper', (g, txt) => {
+    const m = TK.mask(txt, { font: 'nullion' }), px = 0.036, cx = 0.15, cy = 0.365, z0 = 6.33, z1 = 6.45;
+    const lw = m.w * px, lh = m.h * px, x0 = cx - lw / 2 - 0.22, x1 = cx + lw / 2 + 0.22, y0 = cy - lh / 2 - 0.09, y1 = cy + lh / 2 + 0.09;
+    g.add(box(x0, x1, y0, y1, z0, z1, M('steel', '#2a2620')));
+    for (const [a, b, c, d] of [[x0, x1, y1 - 0.03, y1], [x0, x1, y0, y0 + 0.03], [x0, x0 + 0.03, y0, y1], [x1 - 0.03, x1, y0, y1]]) g.add(box(a, b, c, d, z0 - 0.03, z0, MT.brass));
+    const bl = K.boxes(MT.brass), lx = cx - lw / 2, ly = cy + lh / 2;
+    for (let j = 0; j < m.h; j++) for (let i = 0; i < m.w; i++) if (m.bits[j * m.w + i]) bl.add(lx + i * px, lx + (i + 1) * px, ly - (j + 1) * px, ly - j * px, z0 - 0.035, z0);
+    g.add(bl.build());
+    for (const x of [x0 + 0.1, x1 - 0.1]) for (const y of [y0 + 0.1, y1 - 0.1]) g.add(box(x - 0.025, x + 0.025, y - 0.025, y + 0.025, z0 - 0.04, z0, MT.brass));
+  });
+  // T3: a museum label on a small lectern beside the stone, tilted back to the visitor; round 17: a book serif from the
+  // kit at about one texel a screen pixel, dark on cream, a thin rule round it
+  variant('T3', 'as', (g, txt, mode) => {
+    const m = TK.lines(lines(txt, mode), { font: 'TeX Gyre Termes', weight: 700, px: mode === "endless" ? 12 : 14, threshold: 0.45 }, 2);
+    const { tex, w: tw, h: th } = kitTex(m, { ink: 0.1, ground: 1, rim: 0.35, pad: 4 }), px = 0.026, w = tw * px, h = th * px;
+    const cx = -1.3, cy = 1.15, z = 4.05, tilt = 0.28;
+    const p = new THREE.Group(); p.position.copy(V(cx, cy, z)); p.rotation.x = -tilt; g.add(p);
+    const body = new THREE.Mesh(new THREE.BoxGeometry(w + 0.08, h + 0.08, 0.05), MT.steelDark); body.position.z = -0.03; K.shadowed(body); p.add(body);
+    const f = new THREE.Mesh(new THREE.PlaneGeometry(w, h), M('sign', '#d8ceb0', { map: tex })); f.receiveShadow = true; p.add(f);
+    for (const x of [cx - w / 2 + 0.12, cx + w / 2 - 0.12]) g.add(box(x - 0.03, x + 0.03, 0, cy - 0.05, z + 0.06, z + 0.12, MT.steelDark));
+    g.add(box(cx - w / 2 + 0.02, cx + w / 2 - 0.02, 0, 0.03, z - 0.05, z + 0.25, MT.steelDark));
+  });
+  // T4: a lamp board, letters of small sodium lamps on a dark steel board, hung on chains from the front beam, upper right
+  // (Silkscreen at its own pixel size: one lamp per font pixel)
+  variant('T4', 'upper', (g, txt, mode) => {
+    const T = textCells(lines(txt, mode)), c = mode === 'endless' ? 0.046 : 0.05;
+    const cx = 2.05, cy = 3.85, z = 5.2, bw = T.w * c + 0.24, bh = Math.max(0.62, T.h * c + 0.22);
+    const x0 = cx - bw / 2, x1 = cx + bw / 2, y0 = cy - bh / 2, y1 = cy + bh / 2;
+    g.add(box(x0, x1, y0, y1, z - 0.03, z + 0.03, MT.steelDark));
+    g.add(box(x0, x1, y1 - 0.03, y1, z - 0.06, z + 0.03, MT.steel)); g.add(box(x0, x1, y0, y0 + 0.03, z - 0.06, z + 0.03, MT.steel));
+    const lamps = K.boxes(MT.sod), lx = cx - (T.w * c) / 2, ly = cy + (T.h * c) / 2;
+    for (const [i, j] of T.cells) { const x = lx + i * c, y = ly - j * c; lamps.add(x + c * 0.12, x + c * 0.88, y - c * 0.88, y - c * 0.12, z - 0.07, z - 0.03); }
+    const lm = lamps.build(); lm.castShadow = false; g.add(lm);
+    for (const x of [x0 + 0.3, x1 - 0.3]) chain(g, x, YC - 0.45, y1, z, MT.steelDark);
+    light(g, 0xffb050, 2.5, 3.0, [cx, cy - 0.2, 4.6]);
+  });
+  anim.push(() => {
+    const cur = window.SP_TITLE?.drivers ?? TITLE_REC, mode = window.SP_TITLE_MODE === 'endless' ? 'endless' : 'daily';
+    enforce(groups[cur], 'unknown title ' + cur);
+    for (const [id, g] of Object.entries(groups)) { g.visible = id === cur; for (const s of g.children) s.visible = s.name === mode; }
+  });
+}
 // ---- one world per shot ----------------------------------------------------------------------------------------------------
 const worlds = new Map(), lampLights = [];
+TK.onCase('drivers', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
@@ -452,6 +552,7 @@ function world(P) {
   const fixed = [];
   buildRoom(G); buildServices(G, fixed); buildGearbox(G, anim); buildStone(G);
   const hang = buildLamps(G, anim, []);
+  buildTitles(G, anim, lights);
   const spot = new THREE.SpotLight(0xffb458, 130, 16, 0.8, 0.8, 1.2); spot.castShadow = true; spot.shadow.mapSize.set(512, 512); spot.shadow.bias = -0.0015; spot.shadow.normalBias = 0.02; spot.shadow.camera.near = 0.5;
   hang(-0.9, ZA - 0.5, 1.3, 0, spot); G.add(spot.target); spot.target.position.copy(V(-0.9, 2.3, ZB2 + 0.2));
   lights.push([spot, spot.intensity]);
@@ -491,7 +592,7 @@ function proj(p, x, y, z) { const d = z - p.ez; return [p.vx + ((x - p.ex) * p.f
 SCENES['drivers/z5-3t'] = {
   title: 'Drivers: the reduction bay, tokens round the belt (Z5, three.js)',
   name: 'Reduction bay, tokens round the belt',
-  card: 'Z5 = Z4 with one fix (owner, round 12: "the stones seem to teleport at the top of the chain, fix that"): in Z4 the glowing tokens slid up the upper belt run from the motor to the great wheel and, at the wheel, jumped back to the motor. Now they ride the whole closed belt: along the lower run from the motor pulley to the wheel, round the far side of the wheel\u2019s drum, back along the upper run, round the motor pulley, sixteen of them evenly spaced, at the belt\u2019s own speed (the wheel\u2019s rim speed) and in the drums\u2019 own turning sense, so nothing pops; the motor pulley now turns at the belt ratio so the tokens do not slide on it. Nothing else changed. Z4 = Z with (owner, round 11: "still some clipping/connection issues at the top of the chain, move the stone to the left somewhat"): the belt drive is rebuilt so it visibly connects: the belt wheel and motor pulley are gold drums with flanges, the belt is a flat strip lying exactly on both drums along the true tangent lines (no gap, no pass-through), the glowing tokens ride that strip, and the Rosetta stone stands further left (x -2.8, was -2.0). Z = Y with the Rosetta-style stone in front of the gears, and its clipping fixed. NEW (three.js), after Y (owner, 2026-12-21: "Put the rosetta stone in front of this, in that dead space between the large cogs and the small little wheel, and fix clipping issues"). The tablet from drivers/a3t (one text in three invented scripts: square pictographs with a cartouche, looped cursive, stem-and-tick runes; its upper right corner broken away) stands at 0.95 scale on a low plinth on the slab floor, in the aisle between the belt wheel and the great gears where the oil puddle was, lit by a hung sodium lamp of its own so its face is the brightest thing in the frame. The notice plate on the bulkhead stays, so the same message reads twice: the old stone up front, the shop sign behind. Clipping fixed: the great gear no longer sinks into the frame base (ratio train tilted 10 degrees, still at true mesh phase, frame widened), the pipe run stands off the wall clear of the pilasters, the cable trays hang below the ceiling beams, the screens sit between pilasters and on the wall, rock bolts and glowing veins sit on the rock facets, and the dial, coupling flange and wall lamp sit on flattened patches of the back wall; ceiling lamps now have stems. Everything else is Y: sodium key lamp, board-marked concrete and cut rock, hazard stripes, oil puddles, tokens on the belt, ratios turning. Sound: bronze gears, leather belt on steel drums, an electric motor, concrete and rock · hall · the belt and its tokens loop round the drums (about 46 s a lap), the input wheel turns at 0.3 rad/s with the gears at their ratios, two lamps sway on 6 and 8 s.',
+  card: 'Z5 = Z4 with one fix (owner, round 12: "the stones seem to teleport at the top of the chain, fix that"): in Z4 the glowing tokens slid up the upper belt run from the motor to the great wheel and, at the wheel, jumped back to the motor. Now they ride the whole closed belt: along the lower run from the motor pulley to the wheel, round the far side of the wheel\u2019s drum, back along the upper run, round the motor pulley, sixteen of them evenly spaced, at the belt\u2019s own speed (the wheel\u2019s rim speed) and in the drums\u2019 own turning sense, so nothing pops; the motor pulley now turns at the belt ratio so the tokens do not slide on it. Nothing else changed. Z4 = Z with (owner, round 11: "still some clipping/connection issues at the top of the chain, move the stone to the left somewhat"): the belt drive is rebuilt so it visibly connects: the belt wheel and motor pulley are gold drums with flanges, the belt is a flat strip lying exactly on both drums along the true tangent lines (no gap, no pass-through), the glowing tokens ride that strip, and the Rosetta stone stands further left (x -2.8, was -2.0). Z = Y with the Rosetta-style stone in front of the gears, and its clipping fixed. NEW (three.js), after Y (owner, 2026-12-21: "Put the rosetta stone in front of this, in that dead space between the large cogs and the small little wheel, and fix clipping issues"). The tablet from drivers/a3t (one text in three invented scripts: square pictographs with a cartouche, looped cursive, stem-and-tick runes; its upper right corner broken away) stands at 0.95 scale on a low plinth on the slab floor, in the aisle between the belt wheel and the great gears where the oil puddle was, lit by a hung sodium lamp of its own so its face is the brightest thing in the frame. The notice plate on the bulkhead stays, so the same message reads twice: the old stone up front, the shop sign behind. Clipping fixed: the great gear no longer sinks into the frame base (ratio train tilted 10 degrees, still at true mesh phase, frame widened), the pipe run stands off the wall clear of the pilasters, the cable trays hang below the ceiling beams, the screens sit between pilasters and on the wall, rock bolts and glowing veins sit on the rock facets, and the dial, coupling flange and wall lamp sit on flattened patches of the back wall; ceiling lamps now have stems. Everything else is Y: sodium key lamp, board-marked concrete and cut rock, hazard stripes, oil puddles, tokens on the belt, ratios turning. Sound: bronze gears, leather belt on steel drums, an electric motor, concrete and rock · hall · the belt and its tokens loop round the drums (about 46 s a lap), the input wheel turns at 0.3 rad/s with the gears at their ratios, two lamps sway on 6 and 8 s. Round 15, titles: the layer\u2019s name was added in four variants (a hung nameboard, a builder\u2019s plate, a museum label, a lamp board); the recommended one is shown by default.',
   layer: 'drivers',
   mode: 'drv-museum',
   customPal: null,
@@ -522,6 +623,13 @@ SCENES['drivers/z5-3t'] = {
     { label: 'beside the frame: the great shaft into the rock', ex: 4.6, ez: 8.2, eye: 1.5, f: 190, vy: 95, vx: 285 },
   ],
   pick: 0,
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Hung nameboard', how: 'Round 17: cream letters in the game\u2019s own title face on a dark enamel board in a raised steel frame, hung on two chains from the front ceiling beam over the belt wheel and lit by two small sodium lamps on arms above it, after an enamel platform sign.', rec: true, why: 'It reads at a glance in the empty upper left: the letters are drawn about as fine as the screen shows, the frame and its own lamps make it a fitting of the bay rather than a label, and it covers nothing the shot is about.' },
+    { id: 'T2', name: 'Builder\u2019s plate', how: 'Round 17: raised brass block letters in the title face standing proud of a black cast plate with a brass rim, bolted to the front of the gear frame\u2019s base, after a locomotive builder\u2019s plate.' },
+    { id: 'T3', name: 'Museum label', how: 'Round 17: dark serif letters, finer, on a cream panel with a thin rule, on a small lectern beside the stone, tilted back to the visitor, after a museum exhibit label.' },
+    { id: 'T4', name: 'Lamp board', how: 'Letters made of small sodium lamps on a dark steel board hung on chains from the front beam at the upper right, after a lamp-bulb station indicator.' },
+  ],
   pickWhy: 'The owner asked for the stone in front of the gears: square to the eye, its three registers legible, lit by its own lamp, with the great gear, small gear, belt and rock all still visible round it. (Y\u2019s pick: the whole idea in one frame: the fast small gear at the left, the great slow one at the right, the shaft into the rock, the three-script plate above, and both wall materials.)',
   landed: { Z7: 'yes: in a strip of frames at 0.5 s steps across the wheel end of the upper run (r12/drivers-wrap.png) every token keeps its place in the line: they come down the upper run from the wheel, go round the far side of the wheel drum and along the lower run, passing behind the stone; none vanishes or reappears. Weak: the lower run is dark on the dark motor, so its tokens read more than its strip.', Z5: 'yes: the belt wheel and pulley now read as gold drums with flanges; the strip meets both rims with no gap or overlap (checked in the pick and the motor shot).', Z6: 'yes: the stone moved 0.8 m left, clear of the belt run.', X1: 'yes: four bronze gears at true mesh phase', X2: 'yes: concrete left, rock right', X3: 'yes: one lamp, a real shadow', X4: 'yes: boards, plates, rock', X5: 'yes: slate, dark, gold', X6: 'yes: the plate', X7: 'yes: ratios turn',
     Z1: 'yes: the tablet stands frontal on its plinth in the aisle under the gears, clear of the belt wheel and frame; gears, belt and rock still read round it.', Z2: 'yes: its own sodium spot makes the face and the plinth cap the brightest area; the gear key lamp is second.', Z3: 'partly: the three registers read in the close shot; in the pick (about 0.7 px per texel) they read as three bands of marks.', Z4: 'partly: every clip I found is fixed (great gear and base, pipes and pilasters, trays and beams, screens, dial, flange, lamp, bolts, veins, lamp stems); checked by eye in six shots, not by an automatic intersection test.' },

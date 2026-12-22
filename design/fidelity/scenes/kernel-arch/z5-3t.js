@@ -275,12 +275,52 @@ function buildLights(G, anim) {
   const I0 = L.map((l) => l.pl.intensity * 0.9);
   anim.push((t) => { L.forEach((l, i) => { if (i === 3) { l.pl.intensity = I0[i]; return; } const f = flick(t, 10 + i * 1.7, 0.9); l.pl.intensity = I0[i] * f; }); });
 }
+// ---- titles (round 15): the layer's name in the room, one group per variant; paint() shows the picked one ---------------------------
+const TITLES = [
+  { id: 'T1', name: 'Painted board on the gantry', how: 'Round 17: a signal gantry nameboard: cream capitals in the game’s own title face, raised a little off a dark iron board in a frame bolted across the front of the gantry beam over the three lenses, lit by two small lamps on its top edge.', rec: true, why: 'It sits on the hero object across the top of the frame with nothing in front of it, the signal it names hangs right under it, and the letters are now crisp at full size and lit by the board’s own lamps rather than glowing.' },
+  { id: 'T2', name: 'Signal box nameboard', how: 'Round 17: a railway signal-box nameboard: white capitals in the game’s own title face standing a little proud of a black board fixed on brackets along the front of the cabin roof, under the tube lamp.' },
+  { id: 'T3', name: 'Glowing traces on the gantry', how: 'Round 17: the wall’s glowing circuit traces climb onto the gantry beam and run into capitals in the game’s own title face across it, like a lit route on a signal model board.' },
+];
+// T4 (the enamel plate down the left post) was dropped in round 17: the post is too narrow for stacked letters to be fine and crisp at full size
+const TITLE_REC = TITLES.find((v) => v.rec).id, TITLE_NAME = 'Interrupts';
+const titleText = (designed) => TK.cased('kernel-arch', TITLE_NAME, designed);
+// round 17 (owner: font quality, not taped on, lit well): a kit mask (TK.mask) as raised boxes, one run of ink per box, centred on x with
+// its top row at yTop, on a plane facing the camera (-z) from z - depth to z, one letter pixel `cell` metres
+function maskLetters(G, m, { cell, x, yTop, z, depth = 0.03, mt }) {
+  const L = x - m.w * cell / 2;
+  for (let j = 0; j < m.h; j++) for (let i = 0; i < m.w; i++) { if (!m.bits[j * m.w + i]) continue; let k = i; while (k + 1 < m.w && m.bits[j * m.w + k + 1]) k++;
+    G.add(box(L + i * cell, L + (k + 1) * cell, yTop - (j + 1) * cell, yTop - j * cell, z - depth, z, mt)); i = k; }
+  return { w: m.w * cell, h: m.h * cell };
+}
+let TMT = null;
+function buildTitles(G, anim) {
+  if (!TMT) TMT = { cream: mat(PAL.band('paint'), '#f4e4c0', { phong: true, shininess: 60, specular: 0x605040 }), white: mat(PAL.band('paint'), '#fbf4e6'), board: mat(PAL.band('steel'), '#2c2e34') };
+  const groups = {}; for (const v of TITLES) { groups[v.id] = new THREE.Group(); G.add(groups[v.id]); }
+  // T1: a nameboard bolted across the gantry beam's front (the beam: x -9.6..5.0, y 8.6..9.5, front face z 4.25); two small lamps on its top edge light it
+  { const g = groups.T1, m = TK.mask(titleText('upper'), { font: 'nullion' }), cell = Math.min(0.088, 8.6 / m.w), xc = -2.3, x0 = -7.0, x1 = 2.4, y0 = 8.55, y1 = 9.55;
+    g.add(box(x0, x1, y0, y1, 4.14, 4.22, TMT.board));
+    g.add(box(x0 - 0.06, x1 + 0.06, y1, y1 + 0.06, 4.1, 4.22, MT.iron), box(x0 - 0.06, x1 + 0.06, y0 - 0.06, y0, 4.1, 4.22, MT.iron), box(x0 - 0.06, x0, y0, y1, 4.1, 4.22, MT.iron), box(x1, x1 + 0.06, y0, y1, 4.1, 4.22, MT.iron));
+    maskLetters(g, m, { cell, x: xc, yTop: (y0 + y1) / 2 + m.h * cell / 2, z: 4.14, depth: 0.03, mt: TMT.cream });
+    for (const x of [x0 + 2.0, x1 - 2.0]) { g.add(box(x - 0.03, x + 0.03, y1 + 0.06, y1 + 0.3, 4.15, 4.2, MT.iron), box(x - 0.03, x + 0.03, y1 + 0.26, y1 + 0.32, 3.6, 4.2, MT.iron), box(x - 0.14, x + 0.14, y1 + 0.16, y1 + 0.3, 3.45, 3.7, MT.iron));
+      const l = new THREE.PointLight(0xffd0a0, 2.4, 4, 2); l.position.copy(V(x, y1 + 0.05, 3.4)); g.add(l); } }
+  // T2: a signal-box nameboard on brackets in front of the cabin roof (the fascia: x -10.2..-5.2, y 3.4..4.1, front z 4.7), the tube lamp just over it
+  { const g = groups.T2, m = TK.mask(titleText('upper'), { font: 'nullion', gap: 1 }), cell = Math.min(0.08, 6.0 / m.w);
+    g.add(box(-11.0, -4.7, 3.3, 4.3, 4.18, 4.26, TMT.board));
+    maskLetters(g, m, { cell, x: -7.85, yTop: 3.8 + m.h * cell / 2, z: 4.18, depth: 0.03, mt: TMT.white });
+    for (const x of [-8.4, -5.6]) g.add(box(x - 0.05, x + 0.05, 3.6, 3.95, 4.26, 4.7, MT.steelD));
+    const l = new THREE.PointLight(0xe8f0ff, 2.2, 3.5, 2); l.position.copy(V(-7.85, 4.5, 3.5)); g.add(l); } // the tube lamp's spill on the board
+  // T3: capitals of lit trace on the bare gantry beam, fed by a trace climbing the left post
+  { const g = groups.T3, m = TK.mask(titleText('upper'), { font: 'nullion' }), L = maskLetters(g, m, { cell: Math.min(0.088, 8.6 / m.w), x: -2.3, yTop: 8.66 + 9 * Math.min(0.088, 8.6 / m.w), z: 4.25, depth: 0.04, mt: MT.vein });
+    const xl = -2.3 - L.w / 2; g.add(box(-9.0, xl + 0.2, 8.66, 8.72, 4.2, 4.25, MT.vein)); g.add(box(-9.06, -9.0, 0.3, 8.72, 4.25, 4.3, MT.vein)); }
+  anim.push(() => { const cur = window.SP_TITLE?.['kernel-arch'] ?? TITLE_REC; if (!groups[cur]) throw new Error('kernel-arch/z5-3t: no title variant ' + cur); for (const [id, gg] of Object.entries(groups)) gg.visible = id === cur; });
+}
 const worlds = new Map();
+TK.onCase('kernel-arch', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
-  buildCavern(G); buildBelt(G, anim); buildStation(G, anim); buildLights(G, anim); buildTraces(G, anim); buildHero(G, anim); buildDetail(G, anim);
+  buildCavern(G); buildBelt(G, anim); buildStation(G, anim); buildLights(G, anim); buildTraces(G, anim); buildHero(G, anim); buildDetail(G, anim); buildTitles(G, anim);
   scene.add(new THREE.HemisphereLight(0x4a4a60, 0x1c0e0c, 1.0));
   scene.fog = new THREE.Fog(0x120808, 12, 44);
   scene.add(new THREE.AmbientLight(0x4a2a28, 0.3));
@@ -319,8 +359,9 @@ const LANDED = {
 SCENES['kernel-arch/z5-3t'] = {
   name: "Signal station, lens glow only",
   title: "Kernel, interrupts: the shaft signal station, Z (three.js)",
-  card: "Z5 (round 12, from Z4; owner: the lights were overexposing the scene, bright just up close, a big bloom): the room is back near Z's moody level (the work bulbs back near Z's strength, the sky fill, ambient and key cut by a fifth to two fifths, the bulb beside the right gantry post moved off it); the lit lens's two coloured lights now reach about 4 m with a steep fall-off, so its colour lights only the hood and the gantry round it; every ramp of the room stops below the page's bloom threshold (greys at the fifth step, warm at the fourth) and the three lenses get their own bands topped by a light tint of red, amber or green, so the lit lens is the brightest thing in the frame and the only thing that blooms (the page's Bloom grade draws the glow; no rings or halo meshes). Everything else as Z4. Z4 (from Z; owner: make the light itself brighter, no funky circles, flicker much rarer): the halo rings, bezel ring, glare cross and floor pool are gone; the lit lens is a solid lens at the palette's brightest step of its colour, the lamps around it are brighter, and the flicker is a brief dip every 8 to 15 s, otherwise steady. Everything else as Z. Z (from Y; owner note: vivid lights, one aspect at a time, only the big gantry, alive): the little mast signal is removed; the three-lens gantry is the only signal and shows exactly one aspect at a time (green running, amber warning before the stop and before running, red stopped); lit lens is much brighter with its own long-range coloured point light, and the lamps around it flicker with it. Y adds: oxide-red and black key; rust-streaked board concrete, brick plinth and piers, grating, riveted girder; a shadow-mapped key plus a cold rim; a wet patch that mirrors the lamps; glowing circuit traces running through the wall (the abstract blend). BAND 3 into 4: where the poured concrete gives way to raw rock. The shaft signal station: a concrete wall with the signalman's cabin, a lamp mast and a cast-iron bell on a bracket, a bell wire running up the wall through pulleys, and a belt of ore along its foot that runs into a dark adit in the rock at the right. Every sixteen seconds the signalman pulls a lever, the wire jerks, the bell rings, the mast turns red and the belt stops dead until the bell is done; then green, and the ore runs again. LIGHT: caged work bulbs, one cool tube, the cabin's warm lamp, the red lens of the mast; no sky. CAMERA: a wide frontal view of the wall from across the floor; the mast and bell stand left of the cursor lane, the rock right of it. IDEA: an interrupt: a signal arrives and stops everything until it is handled. Sound: concrete, steel, rock, glass, iron bell · hall · the lens changes aspect on a 16 s cycle (green 8.4 s, amber 0.6 s, red 4.8 s, amber 0.6 s), the lever and bell ring at 9 s, the ore belt stops 9.4 to 13.6 s, the bulbs dip briefly every 8 to 15 s.",
+  card: "Z5 (round 12, from Z4; owner: the lights were overexposing the scene, bright just up close, a big bloom): the room is back near Z's moody level (the work bulbs back near Z's strength, the sky fill, ambient and key cut by a fifth to two fifths, the bulb beside the right gantry post moved off it); the lit lens's two coloured lights now reach about 4 m with a steep fall-off, so its colour lights only the hood and the gantry round it; every ramp of the room stops below the page's bloom threshold (greys at the fifth step, warm at the fourth) and the three lenses get their own bands topped by a light tint of red, amber or green, so the lit lens is the brightest thing in the frame and the only thing that blooms (the page's Bloom grade draws the glow; no rings or halo meshes). Everything else as Z4. Z4 (from Z; owner: make the light itself brighter, no funky circles, flicker much rarer): the halo rings, bezel ring, glare cross and floor pool are gone; the lit lens is a solid lens at the palette's brightest step of its colour, the lamps around it are brighter, and the flicker is a brief dip every 8 to 15 s, otherwise steady. Everything else as Z. Z (from Y; owner note: vivid lights, one aspect at a time, only the big gantry, alive): the little mast signal is removed; the three-lens gantry is the only signal and shows exactly one aspect at a time (green running, amber warning before the stop and before running, red stopped); lit lens is much brighter with its own long-range coloured point light, and the lamps around it flicker with it. Y adds: oxide-red and black key; rust-streaked board concrete, brick plinth and piers, grating, riveted girder; a shadow-mapped key plus a cold rim; a wet patch that mirrors the lamps; glowing circuit traces running through the wall (the abstract blend). BAND 3 into 4: where the poured concrete gives way to raw rock. The shaft signal station: a concrete wall with the signalman's cabin, a lamp mast and a cast-iron bell on a bracket, a bell wire running up the wall through pulleys, and a belt of ore along its foot that runs into a dark adit in the rock at the right. Every sixteen seconds the signalman pulls a lever, the wire jerks, the bell rings, the mast turns red and the belt stops dead until the bell is done; then green, and the ore runs again. LIGHT: caged work bulbs, one cool tube, the cabin's warm lamp, the red lens of the mast; no sky. CAMERA: a wide frontal view of the wall from across the floor; the mast and bell stand left of the cursor lane, the rock right of it. IDEA: an interrupt: a signal arrives and stops everything until it is handled. Sound: concrete, steel, rock, glass, iron bell · hall · the lens changes aspect on a 16 s cycle (green 8.4 s, amber 0.6 s, red 4.8 s, amber 0.6 s), the lever and bell ring at 9 s, the ore belt stops 9.4 to 13.6 s, the bulbs dip briefly every 8 to 15 s. Titles added (round 15, titles): four ways to carry the layer’s name in the room; the recommended one, the painted board on the gantry, is shown by default. Titles revised in round 17: the game's title face, finer, raised off the boards, the gantry board lit by its own lamps; the post plate dropped.",
   layer: "kernel-arch",
+  titleCase: true,
   mode: 'cga16-muted',
   ramps: R,
   s2: { default: 0.88, lamp: 1, tube: 1, signal: 1, void: 1, brass: 1, lensR: 1, lensA: 1, lensG: 1 },
@@ -359,6 +400,7 @@ SCENES['kernel-arch/z5-3t'] = {
       apply: "The lever swings, the bell and clapper swing and decay, the lens goes red, the belt slows to a halt for 4 s and starts again." },
   ],
   thumbs: THUMBS,
+  titles: TITLES,
   pick: 0,
   pickWhy: "The cabin, bell and lamp mast stand left of the lane, the wall runs out into raw rock on the right, and the belt along the foot is the thing that stops; the floor in front is clear for props.",
   landed: LANDED,

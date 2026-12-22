@@ -77,7 +77,8 @@ let PAL0 = null;
 const S2TO = { water: { s2To: '#12333a', s2k: 0.25, s2s: 0.9 }, foam: { s2To: '#1f565e', s2k: 0.3, s2s: 0.9 }, hull: { s2To: '#0f1836', s2k: 0.35 },
   timber: { s2To: '#4c2817', s2k: 0.35 }, rust: { s2To: '#451816', s2k: 0.3 }, slime: { s2To: '#15301b', s2k: 0.3 }, lamp: { s2To: '#79421e', s2k: 0.2, s2s: 0.95 }, brass: { s2To: '#4c2817', s2k: 0.3 } };
 const palAt = () => (PAL0 ??= K.palette([...BANDS.map((names) => ({ name: names[0], ramp: names[0], ramps: names.map((n) => R[n]), cool: false, ...S2TO[names[0]] })),
-  { name: 'gauge', ramp: 'paint', ramps: [R.paint, R.water, ['#08090c']], cool: false }], { mode: 'cga16-muted' })); // the level board: its plate, glass and water
+  { name: 'gauge', ramp: 'paint', ramps: [R.paint, R.water, ['#08090c']], cool: false },
+  { name: 'nameboard', ramp: 'rib', ramps: [R.rib, R.brass], cool: false }, { name: 'batten', ramp: 'timber', ramps: [R.timber, R.paint], cool: false }], { mode: 'cga16-muted' })); // the level board: its plate, glass and water
 // ---- textures: one step of contrast at low frequency ---------------------------------------------------------------------
 const TEX = {
   // hull plates, one per 1.3 m frame space and 0.9 m strake: seam, double rivet rows, patched panels, rust streaks and blotches, pitting
@@ -323,8 +324,99 @@ function buildLights(scene, anim, cookie) {
   for (const [x, y, z, hood] of LAMPS) { const l = new THREE.PointLight(0xffb060, hood ? 9 : 7, 4.2, 2); l.position.copy(V(x, y - (hood ? 0.12 : 0), z)); scene.add(l); }
   scene.fog = new THREE.Fog(0x000000, 12, 32);
 }
+// ---- titles (round 15): the layer's name in the hold, one variant shown at a time -----------------------------------------
+const TITLE = 'Memory management', TREC = 'T1';
+const titleNow = () => window.SP_TITLE?.['kernel-mm'] ?? TREC;
+// the name as a crisp mask: drawn 4x larger with `fn(g, [line1, line2], k)` (k = 4) then thresholded down to w x h texels,
+// so the texture holds hard-edged letters at about a texel per screen pixel (no mipmaps: they smear steep letters)
+function titleMask(w, h, fn) {
+  const k = 4, c = document.createElement('canvas'); c.width = w * k; c.height = h * k;
+  const g = c.getContext('2d'), [a, ...rest] = TITLE.toUpperCase().split(' ');
+  g.fillStyle = '#fff'; fn(g, [a, rest.join(' ')], k);
+  const d = g.getImageData(0, 0, w * k, h * k).data, m = new Uint8Array(w * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    let s = 0; for (let j = 0; j < k; j++) for (let i = 0; i < k; i++) s += d[((y * k + j) * w * k + x * k + i) * 4 + 3];
+    m[y * w + x] = s / (k * k) > 100 ? 1 : 0;
+  }
+  return (x, y) => { x = Math.floor(x); y = Math.floor(y); return x >= 0 && x < w && y >= 0 && y < h && m[y * w + x] === 1; };
+}
+// a colour texture from fn(x, y) -> [r, g, b], nearest both ways
+function crispTex(w, h, fn) { const t = canvasTex(w, fn, { h, colour: true }); t.minFilter = THREE.NearestFilter; t.generateMipmaps = false; t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; return t; }
+// a line of text centred on (x, y baseline), squeezed horizontally to fit `w` if it is wider
+function fitLine(g, s, font, px, x, y, w) {
+  g.font = font.replace('#', px); const m = g.measureText(s).width, q = Math.min(1, w / m);
+  g.save(); g.translate(x, y); g.scale(q, 1); g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.fillText(s, 0, 0); g.restore();
+}
+// the picked shot's camera (thumbs[0]): what the anamorphic tank-floor letters are drawn for
+const PICK = { vx: 228, vy: 28, f: 116, ex: 2.9, ey: 2.7 };
+// hand-set pixel capitals (5 rows; M and N wider) for the tank-floor letters, two screen pixels to a cell
+const PIXCAP = { M: ['10001', '11011', '10101', '10001', '10001'], A: ['010', '101', '111', '101', '101'], N: ['1001', '1101', '1011', '1001', '1001'],
+  G: ['011', '100', '101', '101', '011'], E: ['111', '100', '110', '100', '111'], T: ['111', '010', '010', '010', '010'],
+  O: ['010', '101', '101', '101', '010'], R: ['110', '101', '110', '101', '101'], Y: ['101', '101', '010', '010', '010'] };
+// a 300 x 170 screen mask of lines [[text, left, top]], each glyph cell `k` px square, a 1 px gap between glyphs
+function pixMask(lines, k = 2) {
+  const m = new Uint8Array(300 * 170);
+  for (const [str, x0, y0] of lines) {
+    let x = x0;
+    for (const ch of str) {
+      const g = PIXCAP[ch]; if (!g) throw new Error(`kernel-mm/z3t: no pixel capital for ${ch}`);
+      g.forEach((row, r) => [...row].forEach((on, c) => { if (on === '1') for (let j = 0; j < k; j++) for (let i = 0; i < k; i++) m[(y0 + r * k + j) * 300 + x + c * k + i] = 1; }));
+      x += g[0].length * k + 1;
+    }
+  }
+  return (x, y) => { x = Math.floor(x); y = Math.floor(y); return x >= 0 && x < 300 && y >= 0 && y < 170 && m[y * 300 + x] === 1; };
+}
+const pixWidth = (str, k = 2) => [...str].reduce((w, ch) => w + PIXCAP[ch][0].length * k + 1, -1);
+let DECK = null; // in the picked shot's screen space (300 x 170): true where the letters painted on the tank top are
+const deckMask = () => { const [l1, l2] = TITLE.toUpperCase().split(' '); return (DECK ??= pixMask([[l1, Math.round(141 - pixWidth(l1) / 2), 112], [l2, Math.round(119 - pixWidth(l2) / 2), 135]])); };
+function buildTitles(G) {
+  const P0 = palAt(), out = {};
+  // T1: a ship's nameboard, black with raised gilt letters, hung on two chains from the deck beam over tank 1. Round 17: the
+  // letters are the game's own title face (TK, 7x9 cells, so the owner's letter case applies; designed in capitals), each
+  // cell a little over one screen pixel, built as gilt relief standing proud of the board with a cut shadow painted under
+  // each stroke; the board's texture is laid on the same cell grid; three sign lamps on goosenecks light it evenly
+  { const T = new THREE.Group(), c = 0.0385, x1 = 0.4, z = 3.66, y1 = 3.5;
+    const [l1, ...rest] = TK.cased('kernel-mm', TITLE, 'upper').split(' '), m = TK.lines([l1, rest.join(' ')], { font: 'nullion' }, 3);
+    const TW = m.w + 10, TH = m.h + 6, x0 = x1 - TW * c, y0 = y1 - TH * c, ox = 5, oy = 3;
+    const on = (x, y) => x >= 0 && y >= 0 && x < m.w && y < m.h && m.bits[y * m.w + x] === 1;
+    const tex = crispTex(TW, TH, (x, y) => {
+      if (x < 1 || y < 1 || x >= TW - 1 || y >= TH - 1) return [28, 29, 32];
+      if (x < 2 || y < 2 || x >= TW - 2 || y >= TH - 2) return [154, 106, 44]; // the gilt bead
+      if (on(x - ox - 1, y - oy - 1) && !on(x - ox, y - oy)) return [6, 7, 8]; // the cut shadow under each stroke
+      return [28, 29, 32].map((q) => q * (0.92 + hash2(x >> 3, y) * 0.16));
+    });
+    const bm = mat(P0.band('nameboard'), '#ffffff', { map: tex, flat: '#1f2227' }), gilt = mat(P0.band('nameboard'), '#e9c86a', {});
+    T.add(box(x0, x1, y0, y1, z + 0.005, z + 0.06, MT.ribDark));
+    T.add(poly([[x0, y0, z], [x1, y0, z], [x1, y1, z], [x0, y1, z]], bm, { uvFn: (p) => [(p[0] - x0) / (x1 - x0), (p[1] - y0) / (y1 - y0)], face: [0, 0, -1] }));
+    for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) { // the gilt letters, one box per run of cells in a row
+      if (!on(x, y) || on(x - 1, y)) continue;
+      let e = x; while (on(e + 1, y)) e++;
+      T.add(box(x0 + (ox + x) * c, x0 + (ox + e + 1) * c, y1 - (oy + y + 1) * c, y1 - (oy + y) * c, z - 0.018, z, gilt));
+    }
+    for (const x of [x0 + 0.3, x1 - 0.3]) { T.add(box(x - 0.014, x + 0.014, y1, HT - BD, z + 0.035, z + 0.06, MT.ribDark)); T.add(box(x - 0.04, x + 0.04, y1 - 0.03, y1 + 0.03, z - 0.02, z + 0.06, MT.brass)); }
+    // three sign lamps on goosenecks over the board's top edge, reaching out so the light falls evenly down its face
+    for (const x of [x0 + 0.55, (x0 + x1) / 2, x1 - 0.55]) {
+      T.add(box(x - 0.015, x + 0.015, y1, y1 + 0.16, z + 0.02, z + 0.05, MT.ribDark)); T.add(box(x - 0.015, x + 0.015, y1 + 0.13, y1 + 0.16, z - 0.45, z + 0.02, MT.ribDark));
+      const sh = K.shadowed(new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.08, 8, 1, true), MT.ribDark)); sh.position.copy(V(x, y1 + 0.1, z - 0.47)); T.add(sh);
+      const l = new THREE.PointLight(0xffc070, 2.6, 2.2, 2); l.position.copy(V(x, y1 + 0.02, z - 0.5)); T.add(l);
+    }
+    G.add(T); out.T1 = T; }
+  // (T2, the signboard on the frames, dropped in round 17: its letters broke up across the frames)
+  // T3: painted in white on the tank top between the open tank and the pump, stretched toward the grating like a road
+  // marking so it reads from there: cells of paint 1.5 cm square on the tread plate
+  // (its letters are the hand-set capitals PIXCAP, which only exist as capitals, so it keeps its case)
+  { const T = new THREE.Group(), L = deckMask(), cells = [], st = 0.015;
+    for (let x = -0.75; x < 1.35; x += st) for (let z = 2.45; z < 4.4; z += st) {
+      const cx = x + st / 2, cz = z + st / 2;
+      if (L(PICK.vx + (PICK.f * (cx - PICK.ex)) / cz, PICK.vy + (PICK.f * PICK.ey) / cz)) cells.push([[x, 0.004, z], [x + st, 0.004, z], [x + st, 0.004, z + st], [x, 0.004, z + st]]);
+    }
+    const m = quads(cells.map((q) => facing(q, [0, 1, 0])), mat(P0.band('paint'), '#e1ded5', { emissive: '#6a6860' })); m.castShadow = false; T.add(m);
+    G.add(T); out.T3 = T; }
+  return out;
+}
 // ---- one world per shot ------------------------------------------------------------------------------------------------
 const worlds = new Map();
+TK.onCase('kernel-mm', () => worlds.clear());
 const shotOf = (P) => ({ vx: 222, vy: 34, f: 92, ex: 2.6, ey: 2.9, ...P });
 function world(P) {
   init();
@@ -332,8 +424,12 @@ function world(P) {
   const p = shotOf(P), scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
   const water = waterTex(), cookie = cookieTex(), board = boardTex();
   buildHold(G); buildTanks(G, anim, water); buildPlant(G, anim, board); buildLights(scene, anim, cookie);
+  const titles = buildTitles(G);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: p.vx, vy: p.vy, f: p.f, eye: p.ey, ex: p.ex, near: 0.1, far: 60 });
   const w = { scene, cam, last: null, update: (t, tex) => {
+    const cur = titleNow();
+    if (!(cur in titles)) throw new Error(`kernel-mm/z3t: no title ${cur}`);
+    for (const [id, g] of Object.entries(titles)) if (g) g.visible = id === cur; // every frame: the page switches titles without rebuilding
     const k = t + '|' + tex; if (w.last === k) return; w.last = k;
     for (const a of anim) a(t); drawWater(water, t, tex); drawCookie(cookie, t, tex); drawBoard(board, t);
   } };
@@ -357,8 +453,9 @@ const base = SCENES['kernel-mm/c3d'];
 SCENES['kernel-mm/z3t'] = {
   name: 'Ballast tanks, closer and more textured',
   title: 'Kernel, memory management: the ballast tanks, closer and more textured',
-  card: 'TWEAK of C3T (owner: \'more texturing, camera more upfront\'): richer plate, tread, plank, grain and iron textures (rivet rows, patched panels, rust blotches, pitting, knots, weld seams) and the picked camera moved in so the open tank, lamp and pump fill the frame. Otherwise the same hold as C3D built as real 3D: the bottom of the ship, a long dark hold over a row of numbered ballast tanks. Tank 1 stands open near the left with a cargo lamp lowered into it, so the water glows from inside and its light, cut to a rectangle by the tank top, ripples on the beams and frames above. A red pump rocks its beam on the right, tanks 2 to 6 wait under bolted red lids, a valve chest with red handwheels runs along the right hull, two lanterns hang from the beams, a board of six numbered gauge glasses shows tank 1 filling while tank 2 is pumped down into it through a hose, a ladder climbs to a shut hatch and the far bulkhead holds a watertight door. Plate, tread and plank textures in muted CGA; the colours widen with the page\'s Colours setting. Slow motion: light rippling on the water and the beams, the pump beam rocking, water pouring in. No people.',
+  card: 'TWEAK of C3T (owner: \'more texturing, camera more upfront\'): richer plate, tread, plank, grain and iron textures (rivet rows, patched panels, rust blotches, pitting, knots, weld seams) and the picked camera moved in so the open tank, lamp and pump fill the frame. Otherwise the same hold as C3D built as real 3D: the bottom of the ship, a long dark hold over a row of numbered ballast tanks. Tank 1 stands open near the left with a cargo lamp lowered into it, so the water glows from inside and its light, cut to a rectangle by the tank top, ripples on the beams and frames above. A red pump rocks its beam on the right, tanks 2 to 6 wait under bolted red lids, a valve chest with red handwheels runs along the right hull, two lanterns hang from the beams, a board of six numbered gauge glasses shows tank 1 filling while tank 2 is pumped down into it through a hose, a ladder climbs to a shut hatch and the far bulkhead holds a watertight door. Plate, tread and plank textures in muted CGA; the colours widen with the page\'s Colours setting. Slow motion: light rippling on the water and the beams, the pump beam rocking, water pouring in. No people. Round 15, titles: the layer\'s name was added in the hold in three ways (a nameboard, a signboard on the frames, letters painted on the tank top); the recommended one, the nameboard, is shown by default. Round 17 (titles): the nameboard\'s letters are raised gilt in the game\'s title face and follow the chosen letter case, lit by three lamps; the signboard on the frames is gone.',
   layer: 'kernel-mm',
+  titleCase: true,
   mode: 'cga16-muted',
   ramps: R,
   s2: { default: 0.8, water: 0.88, foam: 0.9, lamp: 0.95 },
@@ -375,6 +472,10 @@ SCENES['kernel-mm/z3t'] = {
     { label: 'looking down into the tank from the grating', vx: 224, vy: 20, f: 112, ex: 2.7, ey: 3.3 },
   ],
   pick: 0,
+  titles: [
+    { id: 'T1', name: 'Ship\'s nameboard', how: 'Round 17: a black nameboard with raised gilt letters in the game\'s own title face, each with a cut shadow under it, like a ship\'s nameboard, hung on two chains from the deck beam over the open tank and lit evenly by three small lamps on goosenecks.', rec: true, why: 'It is the biggest and steadiest of the titles, faces the grating square on, its letters are now crisp and well lit, and a ship\'s nameboard is what a hold like this would carry.' },
+    { id: 'T3', name: 'Painted on the tank top', how: 'Round 17: the paint is a little brighter. White capitals painted on the tread plate between the open tank and the pump, stretched toward the grating like a road marking so they read from there.' },
+  ],
   pickWhy: 'The owner asked for the camera more upfront: this keeps the old view\'s layout (hold running away right of the lane) but at f 116 the tank, lamp, pump and gauge board are about a quarter larger and the textures show.',
   landed: {
     BZ1: 'yes: beams on every frame and the cargo lamp on its cable into tank 1.',

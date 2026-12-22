@@ -116,6 +116,9 @@ function init() {
     beacon: glow('beacon', '#d6917a', 1.0),
     far: M('far', '#ffffff', { map: T.far, flat: '#1e2f60', emissive: '#ffffff' }), tank: M('tank', '#9a5a2a', { map: T.staves }), cone: M('roof', '#2a2a2a', {}),
     star: glow('sky', '#e1ded5', 1.0),
+    // titles: gilt letters, window paint, street-sign enamel and its white, neon
+    tGilt: glow('lamp', '#f0d890', 0.75), tPaint: M('sign', '#120c0a', {}),
+    tEnamel: M('awnG', '#0c6a20', {}), tEnamelW: glow('stone', '#ffffff', 1.0), tEnamelL: glow('stone', '#ffffff', 2.5), tNeon: glow('neonC', '#a8f0ee', 1.0),
   };
   MT.spire.emissiveMap = T.piersGlow; MT.far.emissiveMap = T.far; MT.far.emissiveIntensity = 0.8;
   MT.star.fog = false;
@@ -263,8 +266,100 @@ function buildStars(G, P) {
   }
   const m = S.build(); m.castShadow = m.receiveShadow = false; G.add(m);
 }
-// one world per shot
+// ---- titles (round 15): the layer's name built into the corner building, each variant its own group ----------------------
+// Letters are hand-drawn 5 × 7 pixel glyphs laid as small boxes, one box per glyph pixel, sized so a glyph pixel is one game
+// pixel in the picked shot (shot 0's numbers, so the letters stay put in the other shots). The corner building's front (z 7)
+// faces the camera; everything sits on it or in front of it, left of the cursor lane.
+const GLYPHS = {
+  O: ['.###.', '#...#', '#...#', '#...#', '#...#', '#...#', '.###.'],
+  S: ['.####', '#....', '#....', '.###.', '....#', '....#', '####.'],
+  U: ['#...#', '#...#', '#...#', '#...#', '#...#', '#...#', '.###.'],
+  E: ['#####', '#....', '#....', '####.', '#....', '#....', '#####'],
+  R: ['####.', '#...#', '#...#', '####.', '#.#..', '#..#.', '#...#'],
+  P: ['####.', '#...#', '#...#', '####.', '#....', '#....', '#....'],
+  A: ['.###.', '#...#', '#...#', '#####', '#...#', '#...#', '#...#'],
+  C: ['.###.', '#...#', '#....', '#....', '#....', '#...#', '.###.'],
+  // round 17, letter case: a lowercase drawn to match, x-height five rows from the third (p folds its tail into the cell,
+  // as small pixel faces do), so every case of the name sets in the same hand-drawn letters
+  o: ['.....', '.....', '.###.', '#...#', '#...#', '#...#', '.###.'],
+  s: ['.....', '.....', '.####', '#....', '.###.', '....#', '####.'],
+  u: ['.....', '.....', '#...#', '#...#', '#...#', '#..##', '.##.#'],
+  e: ['.....', '.....', '.###.', '#...#', '#####', '#....', '.###.'],
+  r: ['.....', '.....', '#.##.', '##..#', '#....', '#....', '#....'],
+  p: ['.....', '.....', '####.', '#...#', '####.', '#....', '#....'],
+  a: ['.....', '.....', '.###.', '....#', '.####', '#...#', '.####'],
+  c: ['.....', '.....', '.###.', '#....', '#....', '#....', '.###.'],
+};
+// the name in the owner's chosen case; the variants were designed in capitals (round 15)
+const NAME = 'OS userspace';
+const T0 = { vx: 215, vy: 98, f: 130 };
+// screen column / row of the picked shot → scene x / y on a plane facing the camera at depth Z
+const pxX = (c, Z) => CAMX + ((c - T0.vx) * Z) / T0.f, pxY = (r, Z) => EYE - ((r - T0.vy) * Z) / T0.f;
+// bold (round 17): every glyph pixel also inks the one to its right, so stems are two pixels like the doubled rows and
+// the letters read as even strokes rather than thin, tall ones
+function textWidth(text, { gap = 1, sp = 3, bold = false } = {}) {
+  let w = 0; [...text].forEach((ch, i) => { w += (i ? gap : 0) + (ch === ' ' ? sp : bold ? 6 : 5); }); return w;
+}
+// lay text as boxes: top-left at screen (c0, r0), h rows tall (7 glyph rows stretched), front face at depth Z, d deep
+function stamp(B, text, c0, r0, h, Z, d, { gap = 1, sp = 3, bold = false } = {}) {
+  let c = c0;
+  for (const ch of text) {
+    if (ch === ' ') { c += sp + gap; continue; }
+    const g = GLYPHS[ch]; if (!g) throw new Error(`userspace titles: no glyph for ${ch}`);
+    for (let r = 0; r < h; r++) {
+      const row = g[Math.floor((r * 7) / h)];
+      for (let x = 0; x < (bold ? 6 : 5); x++) if (row[x] === '#' || (bold && row[x - 1] === '#')) B.add(pxX(c + x, Z), pxX(c + x + 1, Z), pxY(r0 + r + 1, Z), pxY(r0 + r, Z), Z, Z + d);
+    }
+    c += (bold ? 6 : 5) + gap;
+  }
+  return c - gap - c0;
+}
+function buildTitles(G) {
+  const groups = {}, TITLE = TK.cased('userspace', NAME, 'upper'), sp = TITLE.indexOf(' '), w = textWidth(TITLE);
+  const grp = (id) => { const g = new THREE.Group(); G.add(g); groups[id] = g; return g; };
+  const lay = (g, m, ...a) => { const B = boxes(m); stamp(B, ...a); g.add(B.build()); };
+  // T1: gilt letters on a black fascia board over the corner shop, two gooseneck lamps above it
+  {
+    const g = grp('T1'), Zb = 6.84, c0 = Math.round(41 - w / 2);
+    g.add(box(-14.3, -9.62, 3.6, 4.5, Zb, 6.9, MT.sign));
+    lay(g, MT.tGilt, TITLE, c0, 47, 14, Zb - 0.03, 0.03);
+    for (const x of [-12.9, -10.6]) {
+      g.add(box(x - 0.03, x + 0.03, 4.5, 4.95, 6.92, 6.98, MT.steel));
+      g.add(box(x - 0.03, x + 0.03, 4.89, 4.95, 6.55, 6.92, MT.steel));
+      g.add(box(x - 0.12, x + 0.12, 4.78, 4.9, 6.45, 6.62, MT.head));
+    }
+  }
+  // T2: dark letters painted on the corner shop's lit window, "OS" small over the rest
+  {
+    const g = grp('T2'), Z = 6.95, small = TITLE.slice(0, sp), big = TITLE.slice(sp + 1), wb = textWidth(big, { gap: 2 }), ws = textWidth(small, { gap: 2 });
+    lay(g, MT.tPaint, small, Math.round(40 - ws / 2), 72, 7, Z, 0.02, { gap: 2 });
+    lay(g, MT.tPaint, big, Math.round(40 - wb / 2), 83, 14, Z, 0.02, { gap: 2 });
+    const B = boxes(MT.tPaint); B.add(pxX(Math.round(40 - wb / 2), Z), pxX(Math.round(40 + wb / 2), Z), pxY(100, Z), pxY(99, Z), Z, Z + 0.02); g.add(B.build());
+  }
+  // T3: an enamel street sign, white on green, on a post at the near kerb
+  {
+    const g = grp('T3'), Z = 3.73, xp = -8.6, zp = 3.82, c0 = Math.ceil(T0.vx + (T0.f * (xp + 0.05 - CAMX)) / zp) + 4;
+    const wb = textWidth(TITLE, { bold: true });
+    g.add(box(xp - 0.05, xp + 0.05, 0.15, 3.35, zp - 0.05, zp + 0.05, MT.steel));
+    g.add(box(xp - 0.08, xp + 0.08, 3.35, 3.45, zp - 0.08, zp + 0.08, MT.steel));
+    const x1 = pxX(c0 + wb + 4, Z);
+    g.add(box(xp + 0.05, x1, pxY(67, Z + 0.02), pxY(48, Z + 0.02), Z + 0.02, Z + 0.06, MT.tEnamel));
+    g.add(box(xp + 0.05, x1, pxY(68, Z + 0.06), pxY(47, Z + 0.06), Z + 0.06, Z + 0.07, MT.tEnamelW)); // the enamel's white rim, seen as a 1 px border
+    lay(g, MT.tEnamelL, TITLE, c0, 50, 14, Z, 0.02, { bold: true }); // round 17: bold, lit harder, on the brightest white
+  }
+  // T4: neon tubes on a dark raceway on the wall above the shop sign
+  {
+    // (out on brackets in front of the sill course, which would hide the tubes' feet from the low eye)
+    const g = grp('T4'), Z = 6.6, c0 = Math.round(41 - w / 2), y = pxY(24, 6.65);
+    g.add(box(pxX(c0 - 1, 6.63), pxX(c0 + w + 1, 6.63), y - 0.05, y + 0.05, 6.63, 6.7, MT.sign));
+    for (const k of [0.15, 0.5, 0.85]) { const x = pxX(c0 + w * k, 6.7); g.add(box(x - 0.04, x + 0.04, y - 0.04, y + 0.04, 6.7, 7.0, MT.steel)); }
+    lay(g, MT.tNeon, TITLE, c0, 17, 13, Z, 0.03);
+  }
+  return groups;
+}
+// one world per shot; a change of letter case rebuilds them
 const worlds = new Map();
+TK.onCase('userspace', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
@@ -280,6 +375,12 @@ function world(P) {
   for (const L of LOTS) buildLot(G, I, L, P);
   buildEl(G, I); buildTrain(G, anim); buildSpire(G);
   buildLamps(G); buildStars(G, P);
+  const titles = buildTitles(G);
+  anim.push(() => { // the page switches the title without a rebuild: read it every frame
+    const cur = window.SP_TITLE?.['userspace'] ?? 'T3';
+    if (!(cur in titles)) throw new Error(`userspace titles: no variant ${cur}`);
+    for (const [k, g] of Object.entries(titles)) g.visible = k === cur;
+  });
   for (const b of Object.values(I).flat()) G.add(b.build());
   // nightfall: a deep blue sky going violet at the horizon, a few dark clouds
   const sky = K.skyDome(scene, { top: '#0f1836', mid: '#1e2f60', horizon: '#3c2a5a', cloud: '#2a3466', cloudShade: '#161c3c', cover: 0.7 });
@@ -306,9 +407,17 @@ function paint(img, fl, P, t, mask) {
 SCENES['userspace/a3t'] = {
   name: 'The city: textured (three.js)',
   title: 'Userspace: the city, in depth (three.js)',
-  card: 'NEW (three.js): the same avenue as A3D, rebuilt as real 3D in three.js: two rows of brick and stone fronts with real windows, sills, lintels, cornices, shopfront piers and a few awnings, the El on its iron bents with an open deck of ties, a red train rolling along it, and the PID 1 spire at the end. Nightfall (relit 2026-12-21: lights in the windows, the sky kept dark): a deep blue sky with a few stars, and the city lit from within: about two windows in three glow (lamplight, amber, a television; a few fade slowly in and out), the shops are open and lit, some fascias glow in neon, street lamps on both kerbs pool warm light on the street, the train’s windows are lit and the spire’s strips glow under a blinking aircraft light. A weak moon keeps the forms. The cursor lane stays calm: its windows and shops take a dimmer amber and nothing there flickers. Calm brick, stone and asphalt textures dither in muted CGA. The train crawls away and clouds drift.',
+  card: 'NEW (three.js): the same avenue as A3D, rebuilt as real 3D in three.js: two rows of brick and stone fronts with real windows, sills, lintels, cornices, shopfront piers and a few awnings, the El on its iron bents with an open deck of ties, a red train rolling along it, and the PID 1 spire at the end. Nightfall (relit 2026-12-21: lights in the windows, the sky kept dark): a deep blue sky with a few stars, and the city lit from within: about two windows in three glow (lamplight, amber, a television; a few fade slowly in and out), the shops are open and lit, some fascias glow in neon, street lamps on both kerbs pool warm light on the street, the train’s windows are lit and the spire’s strips glow under a blinking aircraft light. A weak moon keeps the forms. The cursor lane stays calm: its windows and shops take a dimmer amber and nothing there flickers. Calm brick, stone and asphalt textures dither in muted CGA. The train crawls away and clouds drift. Titles added (round 15, titles): the layer’s name on the corner building or in front of it, in four variants; the recommended one is shown by default. Round 17, titles: the street sign\u2019s letters are bolder and brighter, and the name follows the chosen letter case (a lowercase was drawn to match the sign\u2019s letters).',
   layer: 'userspace',
+  titleCase: true,
   mode: 'cga16-muted',
+  titles: [
+    { id: 'T1', name: 'The corner shop’s sign', how: 'Gilt letters on a black fascia board over the corner shop, lit by two gooseneck lamps, like an old shopfront nameboard; it covers that shop’s pink neon fascia.' },
+    { id: 'T2', name: 'Painted on the shop window', how: 'Dark sign-writer’s letters on the corner shop’s lit window, a small OS over the rest and a rule under it, like lettering painted on plate glass.' },
+    { id: 'T3', name: 'Street sign at the corner', how: 'Round 17: a green enamel street sign on a post at the near kerb, like a New York street-name blade, hung in front of the corner shop; its white letters are now bolder and lit brighter so they read more easily, with a white rim.', rec: true,
+      why: 'It names the avenue itself, so the layer reads as the place you are standing in, and white on green is the clearest contrast in the scene.' },
+    { id: 'T4', name: 'Neon over the shop', how: 'Cyan neon tubes on a dark raceway, on brackets out from the brick above the corner shop’s sign, like a bar’s neon on a wall.' },
+  ],
   ramps: R,
   s2: { default: S2_DIM },
   takes: [

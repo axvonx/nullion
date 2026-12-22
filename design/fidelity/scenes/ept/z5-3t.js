@@ -223,13 +223,59 @@ function build(G, anim, L, scene) {
   for (const x of [-5.4, 5.4]) { lampb(G, x, OUT.y1 - 0.45, 6.6, 0.28); ptl(G, L, x, OUT.y1 - 0.9, 6.6, 2.2, 7); }
 }
 
+// ---- titles (round 15): the layer's name in the hall, four ways; one group each, only the picked one visible ---------------
+// round 17: the game's own title face (TK, the titles kit), one box per face pixel, each box about a screen pixel or more
+const TITLE_NAME = 'Extended page tables', TITLE_REC = 'T1', DESIGNED = { T1: 'as', T2: 'upper', T3: 'upper', T4: 'as' };
+function glyphBits(text) {
+  const m = TK.mask(text, { font: 'nullion' }), on = [];
+  for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) on.push([x, y]);
+  if (!on.length) throw new Error('ept/z5-3t: title raster is empty');
+  return { on, w: m.w, h: m.h };
+}
+// letters built from boxes, standing in a vertical plane facing the viewer (-z): one box per font pixel, cell metres square,
+// centred on cx, the cap line's bottom at y, the front face at z, depth d (metres back from the front)
+function letters(G, text, m, cx, y, z, cell, d, { cast = true } = {}) {
+  const b = glyphBits(text), I = K.boxes(m), x0 = cx - (b.w * cell) / 2, top = y + b.h * cell;
+  for (const [x, yy] of b.on) I.add(x0 + x * cell, x0 + (x + 1) * cell, top - (yy + 1) * cell, top - yy * cell, z, z + d);
+  const o = I.build(); o.castShadow = cast; G.add(o); return { w: b.w * cell, h: b.h * cell };
+}
+function titles(G, anim, L) {
+  const M3 = (b, c, o) => mat(PAL.band(b), c, o), T = (id) => TK.cased('ept', TITLE_NAME, DESIGNED[id]);
+  const TG = {}, mk = (id) => { const g = new THREE.Group(); g.userData.lights = []; G.add(g); TG[id] = g; return g; };
+  // T1: a header plate across the front of the outer vitrine, under the lit line below its top rail (so the rail and the
+  // line stay in view), strapped to the rail: dark steel in a rail-steel frame, the name in raised letters lit from within
+  { const g = mk('T1'), cell = 0.065, b = glyphBits(T('T1')), hw = (b.w * cell) / 2 + 0.35, y1 = OUT.y1 - 0.56, y0 = y1 - b.h * cell - 0.24, z = OUT.z0 - 0.22; // clear in front of the door frame and its hinges
+    bx(g, MT.steelD, -hw, hw, y0, y1, z, OUT.z0 - 0.03, 1.0);
+    for (const [ya, yb] of [[y1 - 0.04, y1], [y0, y0 + 0.04]]) bx(g, MT.rail, -hw - 0.04, hw + 0.04, ya, yb, z - 0.03, OUT.z0 - 0.03, 1.0).castShadow = false;
+    for (const x of [-hw, hw - 0.04]) bx(g, MT.rail, x, x + 0.04, y0, y1, z - 0.03, OUT.z0 - 0.03, 1.0).castShadow = false;
+    for (const x of [-hw + 0.3, hw - 0.3]) bx(g, MT.rail, x - 0.03, x + 0.03, y1, OUT.y1 - 0.34, z + 0.01, OUT.z0 - 0.03, 1.0).castShadow = false; // straps up to the rail
+    letters(g, T('T1'), MT.lamp, 0, y0 + 0.12, z - 0.03, cell, 0.03, { cast: false }); }
+  // T2: gilt letters on the outer vitrine's front glass, in two lines low on the pane (a signwriter's gold leaf on a shop window)
+  { const g = mk('T2'), z = OUT.z0 - 0.03, cell = 0.07, t = T('T2'), sp = t.indexOf(' ');
+    letters(g, t.slice(0, sp), MT.glint, 0, OUT.y0 + 1.15, z, cell, 0.02, { cast: false });
+    letters(g, t.slice(sp + 1), MT.glint, 0, OUT.y0 + 0.4, z, cell, 0.02, { cast: false }); }
+  // T3: cut brass letters standing on the plinth's top tread in front of the vitrine, like a gallery's name on a ledge
+  { const g = mk('T3');
+    const lit = M3('lamp', '#a0fcec', { phong: true, shininess: 90, specular: 0xffffff, emissive: '#1c9c8e' });
+    letters(g, T('T3'), lit, 0, OUT.y0 + 0.02, OUT.z0 - 0.45, 0.062, 0.04); }
+  // T4: a lit hanging sign on two rods from the ceiling track, in front of the vitrine's top; as wide as the name needs
+  { const g = mk('T4'), z = 1.0, y0 = 7.65, y1 = 8.45, cell = 0.06, hw = Math.max(4.6, (glyphBits(T('T4')).w * cell) / 2 + 0.3);
+    bx(g, MT.steelD, -hw, hw, y0, y1, z, z + 0.16, 1.0);
+    bx(g, MT.rail, -hw - 0.06, hw + 0.06, y1, y1 + 0.06, z - 0.03, z + 0.19, 1.0); bx(g, MT.rail, -hw - 0.06, hw + 0.06, y0 - 0.06, y0, z - 0.03, z + 0.19, 1.0);
+    for (const x of [-hw + 0.5, hw - 0.5]) bx(g, MT.steelD, x - 0.04, x + 0.04, y1 + 0.06, 12.5, z + 0.04, z + 0.12, 1.0).castShadow = false;
+    letters(g, T('T4'), MT.lamp, 0, (y0 + y1) / 2 - 0.27, z - 0.02, cell, 0.02, { cast: false }); }
+  anim.push(() => { const cur = window.SP_TITLE?.ept ?? TITLE_REC; if (!TG[cur]) throw new Error('ept/z5-3t: no title variant ' + cur); for (const [id, g] of Object.entries(TG)) g.visible = id === cur; });
+}
+
 const worlds = new Map();
+TK.onCase('ept', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = [], L = []; scene.add(G);
   build(G, anim, L, scene);
   spots(G, scene, L);
+  titles(G, anim, L);
   anim.push((t) => { for (const [pl, i0, k] of L) if (pl.isLight) pl.intensity = i0 * (0.95 + 0.05 * Math.sin(t * 0.8 + k * 2.1)); });
   scene.add(new THREE.AmbientLight(0xa0fff0, 0.045));
   const sun = K.sun(scene, { toSun: [0.2, 1, 0.22], colour: 0xe0fff8, intensity: 0.34, centre: [0, 0, 6], size: 15, depth: 40, mapSize: 1024, bias: -0.0004, normalBias: 0.03 });
@@ -249,7 +295,7 @@ const RF = ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8', 'r9', 'r10'];
 SCENES['ept/z5-3t'] = {
   title: 'Extended page tables: Case inside a case, centred and deepened (three.js, round 12)',
   name: 'Case in a case: centred',
-  card: "Z4's picked shot, kept (owner: \"i like this shot but it looks washed out with the colorscheme, so give it more detail/dimension and center the box in the box\"). A dark museum hall; a steel vitrine on a three-step marble plinth, and in it, now centred on the same axis, a brass case on its own two-step riser holding a big CPU on an easel. The chip is a real package: a ball grid under a dark substrate, edge pads and capacitors, a die of bright cores, banded cache and dark logic, and the lid cut away over the front half (a museum cutaway) with its engraved back half still on. Treads are lit and risers shadowed, the plinths carry panel mouldings and a plaque, the glass has slanted glints and a lit line under the top rail. Washed-out fixed by darkening the floor, walls and ceiling, a lower ambient, and light only in pools: a spot on the chip, on each side object, on the side cases and one on the floor in front. Sound: marble, brass and glass in a quiet hall · hall · a signal chasing round the die edge (8 steps, 2 s loop), a tape reel and a gear turning slowly in the side cases, lamps breathing.",
+  card: "Z4's picked shot, kept (owner: \"i like this shot but it looks washed out with the colorscheme, so give it more detail/dimension and center the box in the box\"). A dark museum hall; a steel vitrine on a three-step marble plinth, and in it, now centred on the same axis, a brass case on its own two-step riser holding a big CPU on an easel. The chip is a real package: a ball grid under a dark substrate, edge pads and capacitors, a die of bright cores, banded cache and dark logic, and the lid cut away over the front half (a museum cutaway) with its engraved back half still on. Treads are lit and risers shadowed, the plinths carry panel mouldings and a plaque, the glass has slanted glints and a lit line under the top rail. Washed-out fixed by darkening the floor, walls and ceiling, a lower ambient, and light only in pools: a spot on the chip, on each side object, on the side cases and one on the floor in front. Sound: marble, brass and glass in a quiet hall · hall · a signal chasing round the die edge (8 steps, 2 s loop), a tape reel and a gear turning slowly in the side cases, lamps breathing. Round 15, titles: the layer's name was added to the hall in four variants (a lit header on the vitrine, gilt on its glass, brass letters on the plinth ledge, a hanging sign); the recommended one, the lit header, is shown by default. Round 17, titles: the letters are now in the game\u2019s own title face at full detail, the header sits under the top rail instead of over it, and the name can be shown in any letter case.",
   layer: 'ept', mode: 'teal', customPal: null,
   s2: { default: 0.62 }, ramps: R,
   takes: [
@@ -269,6 +315,13 @@ SCENES['ept/z5-3t'] = {
     { label: 'from the right', ex: 9, ey: 9, ez: -6, yaw: -26, pitch: 24, f: 190 },
     { label: 'low, at eye level', ex: 0, ey: 3.4, ez: -10, pitch: 4, f: 190 },
     { label: 'high, looking down', ex: 0, ey: 13, ez: -9, pitch: 36, f: 190 },
+  ],
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Lit header on the vitrine', how: 'Round 17: a dark steel header plate in a rail-steel frame across the front of the big glass case, strapped to its top rail just under the lit line, with the name in raised letters lit from within in the game\u2019s own title face, as museum cases carry their title.', rec: true, why: 'It reads clearly at game size, belongs to the case itself, now leaves the top rail and its lit line in view, and its letters are lit from within so they read evenly against the dark plate without lighting up the hall.' },
+    { id: 'T2', name: 'Gilt on the glass', how: 'Round 17: gold-leaf capitals in the game\u2019s title face on the big case\'s front pane, in two lines low on the glass between the door and the right post, like a signwriter\'s shop window.' },
+    { id: 'T3', name: 'Brass letters on the ledge', how: 'Round 17: cut brass capitals in the game\u2019s title face standing on the plinth\'s top step in front of the case, like a gallery\'s name on a ledge.' },
+    { id: 'T4', name: 'Hanging gallery sign', how: 'Round 17: a dark sign with lit letters in the game\u2019s title face, hung on two rods from the ceiling track in front of the top of the case.' },
   ],
   pick: 0, pickWhy: 'The owner liked this shot (Z4 shot 1) and asked to keep it: the same high framing, now on the cases\' common axis so the centred inner case reads as centred, a touch further back so the taller outer case fits.',
   landed: {

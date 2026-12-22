@@ -68,7 +68,7 @@ function init() {
     roof: M('timber', '#7a4a26', { map: planks }), plate: M('steel', '#96806c', { map: plate, phong: true, shininess: 30, specular: 0x554a40 }), steel: M('steel', '#8a7664', { map: rustier }), iron: M('iron', '#5e4c40', { map: rustier }),
     redlead: M('redlead', '#d8783c', { map: rustier }), timber: M('timber', '#8a5a30', { map: planks }), lining: M('rock', '#5a4638', { map: lining }),
     rock: M('rock', '#1a1512'), puddle: K.water(PAL.band('wet'), '#6a86a0', { shine: 120, dark: 0.55 }), foam: M('wet', '#b8cad8'), lamp: M('lamp', '#f0d070', { emissive: '#e0a040' }), lampG: M('lampG', '#80d080', { emissive: '#60c060' }), lampR: M('lampR', '#e06050', { emissive: '#c04030' }),
-    brass: M('lamp', '#c89040', {}), glass: M('glass', '#3c5866', { phong: true, shininess: 110, specular: 0xffffff, emissive: '#10202a' }), brassP: M('brasz', '#d8b050', { phong: true, shininess: 90, specular: 0xffeeaa }), marble: M('stone', '#d8d0c0', { map: marbleT, phong: true, shininess: 80, specular: 0x998877 }), cloth: M('cloth', '#7a9a58', { map: clothT }), screen: M('screen', '#9ae8c0', { emissive: '#40b080' }), enamel: M('stone', '#e8e0d0', { phong: true, shininess: 100, specular: 0xffffff }), dark: M('rock', '#0c0908'),
+    brass: M('lamp', '#c89040', {}), glass: M('glass', '#3c5866', { phong: true, shininess: 110, specular: 0xffffff, emissive: '#10202a' }), brassP: M('brasz', '#d8b050', { phong: true, shininess: 90, specular: 0xffeeaa }), marble: M('stone', '#d8d0c0', { map: marbleT, phong: true, shininess: 80, specular: 0x998877 }), cloth: M('cloth', '#7a9a58', { map: clothT }), screen: M('screen', '#9ae8c0', { emissive: '#40b080' }), signB: M('glass', '#2c4a5c'), gilt: M('brasz', '#e8c460', { phong: true, shininess: 90, specular: 0xffeeaa, emissive: '#3a2a0c' }), tube: M('trace', '#d4f4fc', { emissive: '#a8e4f2' }), enamel: M('stone', '#e8e0d0', { phong: true, shininess: 100, specular: 0xffffff }), cream: M('stone', '#e8e0d0'), dark: M('rock', '#0c0908'),
   };
 }
 const bx = (G, x0, x1, y0, y1, z0, z1, m, uv = 1) => G.add(box(x0, x1, y0, y1, z0, z1, m, { uv: [uv, uv] }));
@@ -294,6 +294,14 @@ function buildFittings(G, anim) {
     const b = new THREE.Mesh(new THREE.SphereGeometry(0.15, 8, 6), MT.lamp); b.position.copy(V(px, py, pz)); G.add(b);
     const l = new THREE.PointLight(0xffb868, 17, 7.5, 1.6); l.position.copy(V(px, py - 0.3, pz)); G.add(l); lights.push(l);
   }
+  // round 17: a floodlamp hung under the headframe's first beam, behind the nameboard, aimed down into the cage at the bank,
+  // so the cage and its gate read (the cage's own lamp only lights its roof)
+  { const fz = LEG.zf + 0.25;
+    bx(G, -0.03, 0.03, 4.75, 5.0, fz - 0.03, fz + 0.03, MT.iron);
+    const hood = K.shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.2, 0.22, 8, 1, true), MT.iron)); hood.castShadow = false;
+    hood.position.copy(V(0, 4.68, fz + 0.06)); hood.rotation.x = 0.7; G.add(hood);
+    const fl = new THREE.SpotLight(0xffc888, 22, 8, 0.6, 0.6, 1.6); fl.position.copy(V(0, 4.62, fz + 0.1));
+    fl.target.position.copy(V(0, 1.1, S.z - 0.2)); G.add(fl); G.add(fl.target); }
   // two work lamps high on the headframe, aimed at nothing: small cold points so the sheave is not lost in the black
   for (const [lx, lz] of [[-3.0, 5.0], [3.0, 5.0]]) { const l = new THREE.PointLight(0xa8c8e0, 6, 6, 1.6); l.position.copy(V(lx * 0.6, 10.6, lz)); G.add(l); }
   anim.push((t) => { lights.forEach((l, k) => { l.intensity = l.userData.i0 ??= l.intensity; l.intensity = l.userData.i0 * (0.97 + 0.03 * Math.sin(t * (1.3 + k * 0.17) + k)); }); });
@@ -309,6 +317,65 @@ function buildFittings(G, anim) {
   for (let y = -6; y > -38; y -= 7) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.1, 6, 5), MT.lamp); b.position.copy(V(S.x - S.hx + 0.1, y, S.z - 0.9)); G.add(b); }
   for (const y of [-7, -15, -26]) { const l = new THREE.PointLight(0xffa850, 5, 10, 1.6); l.position.copy(V(S.x - S.hx + 0.6, y, S.z - 0.8)); G.add(l); }
 }
+// ---- titles (round 15): the layer's name built into the place, one group per variant, switched every frame ------------------
+const TITLE = 'System call entry', TITLE_REC = 'T1';
+// round 17: the letters are the game's own title face (TK, 7x9 cells with a lowercase), so the owner's letter case applies;
+// each variant was designed in capitals ('upper')
+let MIRRORED = false;   // set while a mirrored world builds: its letters are laid in reverse so they read after the flip
+const nameText = () => TK.cased('kernel-entry', TITLE, 'upper');
+function glyphGrid(text) {
+  const m = TK.mask(text, { font: 'nullion' });
+  return { w: m.w, h: m.h, on: (x, y) => x >= 0 && y >= 0 && x < m.w && y < m.h && m.bits[y * m.w + x] === 1 };
+}
+// letters as boxes, one per run of inked cells in a row, on the plane z = zf (faces the eye), centred on cx, top at ytop;
+// cell is the size of one glyph pixel in metres (a little over one screen pixel, so no stroke or gap drops out),
+// depth how proud of the plane they stand
+function letters(G, text, { cell, cx, ytop, zf, depth, m, cellH = cell }) {
+  const g0 = glyphGrid(text), gr = MIRRORED ? { ...g0, on: (x, y) => g0.on(g0.w - 1 - x, y) } : g0, b = K.boxes(m), x0 = cx - gr.w * cell / 2;
+  for (let y = 0; y < gr.h; y++) for (let x = 0; x < gr.w; x++) {
+    if (!gr.on(x, y) || (x > 0 && gr.on(x - 1, y))) continue;
+    let e = x; while (e + 1 < gr.w && gr.on(e + 1, y)) e++;
+    b.add(x0 + x * cell, x0 + (e + 1) * cell, ytop - (y + 1) * cellH, ytop - y * cellH, zf - depth, zf);
+  }
+  G.add(b.build()); return { w: gr.w * cell, h: gr.h * cellH };
+}
+// a gooseneck sign lamp: an arm out from a beam face at z0 to z1, a hooded shade, a soft warm point under it
+function signLamp(G, x, y, z0, z1, i, d) {
+  rod(G, [x, y, z0], [x, y, z1], 0.03, MT.iron);
+  const sh = K.shadowed(new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.14, 8, 1, true), MT.iron)); sh.position.copy(V(x, y - 0.05, z1)); sh.castShadow = false; G.add(sh);
+  const l = new THREE.PointLight(0xffc888, i, d, 1.6); l.position.copy(V(x, y - 0.15, z1 - 0.05)); G.add(l);
+}
+function buildTitles(root) {
+  const T = {}, txt = nameText();
+  const grp = (id) => { const g = new THREE.Group(); g.name = 'title ' + id; root.add(g); T[id] = g; return g; };
+  // T1: a nameboard bolted across the headframe's front legs under the first beam, cream relief letters on a black plate
+  // framed in steel, four gooseneck lamps reaching well out from the beam so the whole board takes the same light
+  { const G = grp('T1'), zf = LEG.zf - 0.14, y0 = 3.75, y1 = 4.55;
+    bx(G, -LEG.x - 0.2, LEG.x + 0.2, y0, y1, zf - 0.06, zf, MT.dark);
+    bx(G, -LEG.x - 0.2, LEG.x + 0.2, y1 - 0.06, y1, zf - 0.09, zf, MT.plate); bx(G, -LEG.x - 0.2, LEG.x + 0.2, y0, y0 + 0.06, zf - 0.09, zf, MT.plate);
+    for (const sx of [-1, 1]) bx(G, sx * LEG.x - 0.05, sx * LEG.x + 0.05, y1, 5.0, zf - 0.03, zf, MT.iron);   // hanger straps from the beam at the legs
+    letters(G, txt, { cell: 0.041, cx: -0.46, ytop: (y0 + y1) / 2 + 0.185, zf: zf - 0.06, depth: 0.035, m: MT.cream });
+    // the cabin's screens and the left wall lamps already light the left end, so the lamps get stronger to the right
+    for (const [lx, li] of [[-2.7, 1.6], [-1.0, 2.8], [0.7, 3.6], [2.3, 4.2]]) signLamp(G, lx, 5.0, LEG.zf - 0.14, LEG.zf - 1.15, li, 3.6); }
+  // T2: an enamel station sign hung on rods from the nearest roof truss over the bank floor, cream letters on a dark blue field,
+  // two hooded lamps on its top bar
+  { const G = grp('T2'), zf = 0.62, x0 = -3.3, x1 = -0.3, y0 = 2.72, y1 = 3.26, cx = (x0 + x1) / 2;
+    bx(G, x0, x1, y0, y1, zf - 0.04, zf, MT.enamel);
+    bx(G, x0 + 0.06, x1 - 0.06, y0 + 0.06, y1 - 0.06, zf - 0.05, zf - 0.04, MT.signB);
+    letters(G, txt, { cell: 0.0195, cx, ytop: (y0 + y1) / 2 + 0.088, zf: zf - 0.05, depth: 0.006, m: MT.cream });
+    for (const rx of [x0 + 0.3, x1 - 0.3]) rod(G, [rx, y1 + 0.05, zf + 0.15], [rx, HALL.roof - 0.55, zf + 0.15], 0.025, MT.iron);
+    bx(G, x0 + 0.2, x1 - 0.2, y1, y1 + 0.05, zf - 0.02, zf + 0.3, MT.iron);
+    for (const lx of [cx - 0.75, cx + 0.75]) signLamp(G, lx, y1 + 0.2, zf, zf - 0.55, 2.4, 2.4); }
+  // (T3, gilt letters on the cabin glass, dropped in round 17: at that distance the letters could not be drawn crisply)
+  // T4: lit tube letters in the trace lines' cold blue, on a rail under the headframe's first beam, no board behind them
+  { const G = grp('T4'), zf = LEG.zf - 0.2, yt = 4.4;
+    bx(G, -LEG.x, LEG.x, yt + 0.16, yt + 0.24, zf + 0.02, LEG.zf - 0.14, MT.iron);
+    letters(G, txt, { cell: 0.041, cx: -0.46, ytop: yt, zf, depth: 0.04, m: MT.tube });
+    for (let x = -3.0; x <= 2.5; x += 0.9) bx(G, x - 0.02, x + 0.02, yt, yt + 0.16, zf - 0.02, zf + 0.02, MT.iron);
+    const l = new THREE.PointLight(0x8fd8ea, 2.5, 2.4, 1.6); l.position.copy(V(-0.35, 4.2, zf - 0.6)); G.add(l); }
+  return () => { const cur = window.SP_TITLE?.['kernel-entry'] ?? TITLE_REC; for (const id in T) T[id].visible = id === cur; };
+}
+TK.onCase('kernel-entry', () => worlds.clear());
 const worlds = new Map();
 const shot = (P) => ({ vx: 215, vy: 92, f: 185, eye: 1.7, ex: 0, ez: -2.8, ...P });
 const sm = (a, b, t) => { const k = Math.min(1, Math.max(0, (t - a) / (b - a))); return k * k * (3 - 2 * k); };
@@ -330,12 +397,13 @@ function world(P) {
   if (P.mirror) G.scale.x = -1;
   buildHall(G); buildHeadframe(G, anim); buildFittings(G, anim); buildRunAndBarrier(G, P, anim);
   G.add(buildCage(P, anim));
+  MIRRORED = !!P.mirror; const showTitle = buildTitles(G); MIRRORED = false;
   // a dim fill only: no sky, no sun. The lamps do the work; emissive accents catch the grade's bloom.
   scene.add(new THREE.HemisphereLight(0x5a6a80, 0x3a2418, 0.55));
   scene.fog = new THREE.Fog(0x0e0a08, 8, 28);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: (P.mirror ? -1 : 1) * P.ex, ez: P.ez, near: 0.1, far: 80 });
   const st = (t) => P.cage === undefined ? cycle(t) : { cage: P.cage, gate: P.gate ?? 1, bar: P.cage > -0.3 ? 1 : 0, moving: false };
-  const w = { scene, cam, update: (t) => { const c = st(t); for (const a of anim) a(t, c); for (const q of PUD) q.tick(t); } };
+  const w = { scene, cam, update: (t) => { showTitle(); const c = st(t); for (const a of anim) a(t, c); for (const q of PUD) q.tick(t); } };
   worlds.set(key, w); return w;
 }
 function paint(img, fl, P, t, mask) {
@@ -346,8 +414,9 @@ function paint(img, fl, P, t, mask) {
 SCENES['kernel-entry/z3t'] = {
   name: 'Shaft collar, in the dark (Z, three.js)',
   title: 'Kernel entry: the shaft collar and the cage, in the dark (Z)',
-  card: 'Z (round 10): Y moved into the dark. The roof is closed (a tall headframe house, no sky slot, no sun), light is a few pendant and wall lamps with short ranges over a dim cold fill, and the bright things are the cage lamp, signal lamps, cabin screens and trace lines (for bloom). The cage now drops down the shaft and rises again on a 6 s loop, its gate and the barrier shutting before the drop and opening after. The camera stands back so the floor in front of the collar is clear for the props, each patch under a pendant lamp; chains, brackets, bulbs, the signal board and the sheave rope are fixed to real surfaces. Meaning: the one way down, a syscall; the entry into the kernel is a closed room with one shaft and one gate.',
+  card: 'Z (round 10): Y moved into the dark. The roof is closed (a tall headframe house, no sky slot, no sun), light is a few pendant and wall lamps with short ranges over a dim cold fill, and the bright things are the cage lamp, signal lamps, cabin screens and trace lines (for bloom). The cage now drops down the shaft and rises again on a 6 s loop, its gate and the barrier shutting before the drop and opening after. The camera stands back so the floor in front of the collar is clear for the props, each patch under a pendant lamp; chains, brackets, bulbs, the signal board and the sheave rope are fixed to real surfaces. Meaning: the one way down, a syscall; the entry into the kernel is a closed room with one shaft and one gate. Round 15 (titles): the layer\u2019s name was added in the place in four variants (nameboard, enamel sign, cabin glass, tube letters); the recommended one, the headframe nameboard, is shown by default. Round 17 (titles): the letters are the game\u2019s title face and follow the chosen letter case, the nameboard is lit evenly, a floodlamp under the first beam lights the cage, and the cabin glass variant is gone.',
   layer: 'kernel-entry',
+  titleCase: true,
   mode: 'cga16-muted',
   ramps: R,
   s2: { default: 0.8, lamp: 0.85, lampG: 0.85, lampR: 0.85 },
@@ -385,6 +454,11 @@ SCENES['kernel-entry/z3t'] = {
     { label: 'the cage sinking below the kerb, barrier shut', id: 'kerb', cage: -2.2, f: 105, vx: 205, eye: 1.5, ex: 2.2, ez: 0.4, vy: 104 },
     { label: 'mirrored: from the right, the rope runs to the wall', id: 'mirror', mirror: true, cage: 0, eye: 1.6, f: 108, vy: 92, ex: -5.0, ez: -2.0, vx: 150 },
     { label: 'the open mouth from the apron: guides and bulbs going down', id: 'deep', cage: -24, eye: 3.0, vy: 70, f: 118, ex: 0.5, ez: 1.0, vx: 150 },
+  ],
+  titles: [
+    { id: 'T1', name: 'Headframe nameboard', how: 'Round 17: cream steel letters in the game\u2019s own title face, standing proud of a black plate framed in steel across the headframe\u2019s front legs, lit evenly by four gooseneck lamps reaching out from the beam, like the name board on a pit headframe; a floodlamp under the same beam now lights the cage.', rec: true, why: 'It sits on the one structure everything else hangs from, right over the cage, and the whole name now takes the same light against its black plate.' },
+    { id: 'T2', name: 'Hanging enamel sign', how: 'Round 17: in the game\u2019s own title face, lit by two hooded lamps on its top bar. A cream and dark blue enamel sign, like a railway platform sign, hung on two rods from the nearest roof truss over the left of the bank floor.' },
+    { id: 'T4', name: 'Lit tube letters', how: 'Round 17: in the game\u2019s own title face. Letters of glowing tube in the cold blue of the trace lines, fixed to a rail under the headframe\u2019s first beam with no board behind them.' },
   ],
   pick: 0,
   pickWhy: 'The cage at the bank under its pendant lamps with clear lit floor in front for the props; it is the shot that shows the loop.',

@@ -139,8 +139,83 @@ function trenchLip(MT, L) {
   const G = new THREE.Group(); G.add(K.shadowed(new THREE.Mesh(g, MT.silt)));
   return G;
 }
+// ---- titles (round 15): the layer's name in the scene, each variant its own group, the current one shown per frame ------
+const TITLE = 'Landauer limit', TREC = 'T1';
+// the text as a 1-bit pixel grid: drawn with a page font, thresholded (one cell = one glyph pixel)
+function glyphGrid(text, font, size) {
+  const c = document.createElement('canvas'), g = c.getContext('2d'); g.font = `${size}px ${font}`;
+  const w = Math.ceil(g.measureText(text).width) + 4, h = Math.ceil(size * 1.6); c.width = w; c.height = h;
+  g.font = `${size}px ${font}`; g.textBaseline = 'top'; g.fillStyle = '#fff'; g.fillText(text, 2, 2);
+  const d = g.getImageData(0, 0, w, h).data, cells = [];
+  let x0 = w, x1 = -1, y0 = h, y1 = -1;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] > 127) { cells.push([x, y]); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  if (!cells.length) throw new Error(`landauer titles: font ${font} drew nothing for "${text}"`);
+  return { cells: cells.map(([x, y]) => [x - x0, y - y0]), w: x1 - x0 + 1, h: y1 - y0 + 1 };
+}
+// a 5x7 dot-matrix face (an instrument display's, or a lamp board's): one cell per lamp or segment
+const DOT5 = { L: '10000100001000010000100001000011111', A: '01110100011000111111100011000110001', N: '10001110011010110011100011000110001', D: '11110100011000110001100011000111110',
+  U: '10001100011000110001100011000101110', E: '11111100001000011110100001000011111', R: '11110100011000111110101001001010001', I: '01110001000010000100001000010001110',
+  M: '10001110111010110101100011000110001', T: '11111001000010000100001000010000100', ' ': '0'.repeat(35) };
+function dotGrid(text) {
+  const cells = []; let x = 0;
+  for (const ch of text) { const g = DOT5[ch]; if (!g) throw new Error(`landauer titles: no dot-matrix glyph for "${ch}"`); for (let i = 0; i < 35; i++) if (g[i] === '1') cells.push([x + (i % 5), Math.floor(i / 5)]); x += ch === ' ' ? 4 : 6; }
+  return { cells, w: x - 1, h: 7 };
+}
+// letters as boxes, snapped to the screen: each glyph cell is `k` screen pixels, the block centred on screen x `sx`
+// with its top at screen y `sy`, front face at depth z0, `d` deep (so the letters stay crisp after the pixel snap)
+// a kit mask (TK) as a grid; and the ring of cells round a grid's letters (a cut channel)
+const kitGrid = (m) => { const cells = []; for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) cells.push([x, y]); return { cells, w: m.w, h: m.h }; };
+function ringGrid(gr) {
+  const on = new Set(gr.cells.map(([x, y]) => x + ',' + y)), out = [];
+  for (let y = -1; y <= gr.h; y++) for (let x = -1; x <= gr.w; x++) if (!on.has(x + ',' + y) && [[1, 0], [-1, 0], [0, 1], [0, -1]].some(([a, b]) => on.has(x + a + ',' + (y + b)))) out.push([x, y]);
+  return { cells: out, w: gr.w, h: gr.h };
+}
+function letterBoxes(G, grid, mt, sx, sy, z0, k, d) {
+  const b = K.boxes(mt), u = z0 / G.f, l = Math.round(sx - (grid.w * k) / 2), t = Math.round(sy);
+  for (const [x, y] of grid.cells) { const x0 = (l + x * k - G.cx) * u, y0 = (G.cy - (t + y * k)) * u; b.add(x0, x0 + k * u, y0 - k * u, y0, z0, z0 + d); }
+  const m = b.build(); m.castShadow = false; return m;
+}
+function titleGroups(G, L, MT) {
+  const out = {}, fz = G.f, HS = L.HS, onePx = (z) => z / fz, wAt = (sx, sy, z) => [((sx - G.cx) * z) / fz, ((G.cy - sy) * z) / fz];
+  // T1: a long dressed kerbstone set on the trench lip below the hole, the name cut into it and glowing with the disk's heat.
+  // Round 17: the game's own title face at one screen pixel per glyph pixel, each letter in a dark cut channel, and the
+  // glow strong enough to light the stone's face round the letters, so they sit in the stone
+  { const T = new THREE.Group(), z = 17.4, p = onePx(z), gr = kitGrid(TK.mask(TK.cased('landauer', TITLE, 'upper'), { font: 'nullion' })), s = p;
+    const [, top] = wAt(150, 149, z), W = gr.w * s + 16 * p, bot = -HS - 0.4;
+    const st = new THREE.Mesh(new THREE.BoxGeometry(W, top - bot, 0.9), MT.stone); st.position.copy(V(0, (top + bot) / 2, z + 0.45)); K.shadowed(st); T.add(st);
+    const cap = new THREE.Mesh(new THREE.BoxGeometry(W - 2 * p, 2 * p, 0.86), MT.stone); cap.position.copy(V(0, top + p, z + 0.45)); K.shadowed(cap); T.add(cap);
+    T.add(letterBoxes(G, ringGrid(gr), MT.cut, 150, 153, z - 0.005, 1, 0.01));
+    T.add(letterBoxes(G, gr, MT.ember, 150, 153, z - 0.02, 1, 0.03));
+    { const gl = new THREE.PointLight(0xff7a30, 2.6, 5, 1.4); gl.position.copy(V(0, top - 7 * p, z - 0.6)); T.add(gl); } // the letters' own glow on the stone
+    out.T1 = T; }
+  // T2 and T3 spell the name in DOT5, a hand-made dot-matrix face that has only capitals: they keep capitals in any case
+  // T2: an iron board lowered from the ship on two cables, hanging in the water above the hole, its name in work lamps
+  { const T = new THREE.Group(), z = 30, p = onePx(z), gr = dotGrid(TITLE.toUpperCase()), s = p;
+    const [, top] = wAt(150, 2, z), Wb = gr.w * s + 8 * p, Hb = gr.h * s + 6 * p;
+    const bd = new THREE.Mesh(new THREE.BoxGeometry(Wb, Hb, 0.08), MT.iron); bd.position.copy(V(0, top - Hb / 2, z + 0.05)); T.add(bd);
+    for (const sx of [-1, 1]) { const cb = new THREE.Mesh(new THREE.BoxGeometry(1.1 * p, 12, 1.1 * p), MT.cable); cb.position.copy(V(sx * (Wb / 2 - 3 * p), top + 6, z + 0.05)); T.add(cb); }
+    T.add(letterBoxes(G, gr, MT.lamp, 150, 5, z - 0.02, 1, 0.04));
+    { const gl = new THREE.PointLight(0xffb060, 1.2, 4, 1.5); gl.position.copy(V(0, top - Hb / 2, z - 0.7)); T.add(gl); } // the lamps light their board
+    out.T2 = T; }
+  // T3: a deep-sea lander set down on the lip at the right, its instrument readout showing the name in the bit's blue
+  { const T = new THREE.Group(), z = 18.6, p = onePx(z), gr = dotGrid(TITLE.toUpperCase()), s = p;
+    const sxc = 248, [cx, top] = wAt(sxc, 141, z), Wp = gr.w * s + 6 * p, Hp = gr.h * s + 5 * p, ground = -HS + L.siltH(cx, z);
+    const pnl = new THREE.Mesh(new THREE.BoxGeometry(Wp, Hp, 0.12), MT.screen); pnl.position.copy(V(cx, top - Hp / 2, z + 0.06)); T.add(pnl);
+    const rim = new THREE.Mesh(new THREE.BoxGeometry(Wp + 2 * p, Hp + 2 * p, 0.3), MT.iron); rim.position.copy(V(cx, top - Hp / 2, z + 0.2)); K.shadowed(rim); T.add(rim);
+    const legTop = top - Hp - p;
+    for (const [dx, dz] of [[-0.42, 0.1], [0.42, 0.1], [0, 0.9]]) {
+      const a = V(cx + dx * Wp * 0.5, legTop, z + 0.3), b = V(cx + dx * Wp * 0.85, ground, z + 0.3 + dz), len = a.distanceTo(b);
+      const lg = new THREE.Mesh(new THREE.BoxGeometry(0.05, len, 0.05), MT.iron); lg.position.copy(a.clone().add(b).multiplyScalar(0.5)); lg.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), a.clone().sub(b).normalize()); K.shadowed(lg); T.add(lg);
+    }
+    const fl = new THREE.Mesh(new THREE.SphereGeometry(0.16, 10, 8), MT.brass); fl.position.copy(V(cx + Wp * 0.36, top + 0.14, z + 0.3)); K.shadowed(fl); T.add(fl);
+    T.add(letterBoxes(G, gr, MT.glyph, sxc, 144, z - 0.02, 1, 0.03));
+    { const gl = new THREE.PointLight(0x60b0e0, 1.4, 3.5, 1.4); gl.position.copy(V(cx, top - Hp - 0.25, z - 0.5)); T.add(gl); } // the readout's light on the legs and silt
+    out.T3 = T; }
+  return out;
+}
 // ---- one world per shot ----------------------------------------------------------------------------------------------
 const worlds = new Map();
+TK.onCase('landauer', () => worlds.clear());
 function world(P) {
   const L = lib();
   PAL ??= K.palette(BANDS, { mode: 'abyss-hot' });
@@ -154,6 +229,7 @@ function world(P) {
     wall: M('rock', '#c8c0b8', { map: strata(3), side: THREE.DoubleSide }), black: M('void', '#000000'), lamp: M('lamp', '#000000', { emissive: H1, flat: H1 }),
     crys: M('bit', '#8fb8d8', { emissive: K2 }), crysIn: M('bit', '#000000', { emissive: K3 }), brass: M('lamp', '#d8a860'),
     pool: M('lamp', '#000000', { emissive: H3, flat: H3 }), splash: M('lamp', '#000000', { emissive: H3, flat: H3 }), kt: M('kt', '#000000', { emissive: K2 }), kt2: M('kt', '#000000', { emissive: K2 }),
+    ember: M('lamp', '#000000', { emissive: H2, flat: H2 }), cut: M('void', '#000000', { emissive: K0, flat: K0 }), screen: M('kt', '#000000', { emissive: K1, flat: K1 }), glyph: M('bit', '#000000', { emissive: K3, flat: K3 }), cable: M('iron', '#000000', { emissive: H5, flat: H5 }),
   };
   MT.wall.vertexColors = true; { const v = MT.wall.clone(); v.map = null; v.userData = { band: MT.wall.userData.band }; MT.wall.userData.variants = { untex: v }; }
   const sheet = holeSheet(G, c, L); scene.add(sheet.mesh);
@@ -214,6 +290,8 @@ function world(P) {
       r.material.emissive.set(H2).lerp(new THREE.Color(H0), (1 - qq) * 0.6).multiplyScalar(2.2 * (1 - qq) ** 1.2 * (1 - 0.18 * k) + 0.12);
     });
   });
+  { const TG = titleGroups(G, L, MT); for (const g of Object.values(TG)) scene.add(g);
+    anim.push(() => { const cur = window.SP_TITLE?.landauer ?? TREC; if (!TG[cur]) throw new Error('landauer: no title ' + cur); for (const [id, g] of Object.entries(TG)) g.visible = id === cur; }); }
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: G.cx, vy: G.cy, f: G.f, eye: 0, ex: 0, near: 0.5, far: 400 });
   const w = { scene, cam, c, update: (t, m, fl) => { for (const a of anim) a(t, m, fl); } };
   worlds.set(key, w); return w;
@@ -229,8 +307,8 @@ const keepOut = (P) => { const L = lib(), G = L.frameOf(P), f = L.chainLinks(G, 
 SCENES['landauer/z4-3t'] = {
   title: 'Landauer limit: the hole at the bottom (Z4: the bit lands on the disk)',
   name: 'The black hole: lands on the disk (Z4)',
-  card: 'Z4 = Z with the landing moved (owner: the digit should splash in the rings, not in the hole; the splash a lot smaller): the falling digit now drops onto the bright accretion disk, on its near side between the inner and outer edge, and its orange-red ripple is a few small rings flattened in the disk\u2019s plane. Z was: Z = Y without the quartz and the stones (owner: remove the little rock and the others): the silt lip is bare, and the lone bit now falls into the event horizon, stretching as it goes, and its splash is orange-red rings spreading from the horizon. Otherwise the same black hole as X/Y: the same black hole as C3D: its lens map (bent rays through the hole’s gravity) drawn on the GPU, the disk turning slowly with its far side arched over and under the shadow; in front, real 3D lit only by the disk: the stud-link anchor chain from the ship far above, its last links stretched; the trench lip in the near corners with stones throwing shadows away from the hole; debris falling in; the lone bit and its rings of heat. Sound: iron chain, silt, dark water, glowing plasma disk, a small digit · none · the disk turns (about 18 s a turn at its inner edge, slower outside), the chain pays out link by link, and every 3.6 s the digit falls and small rings spread on the disk.',
-  layer: 'landauer',
+  card: 'Z4 = Z with the landing moved (owner: the digit should splash in the rings, not in the hole; the splash a lot smaller): the falling digit now drops onto the bright accretion disk, on its near side between the inner and outer edge, and its orange-red ripple is a few small rings flattened in the disk\u2019s plane. Z was: Z = Y without the quartz and the stones (owner: remove the little rock and the others): the silt lip is bare, and the lone bit now falls into the event horizon, stretching as it goes, and its splash is orange-red rings spreading from the horizon. Otherwise the same black hole as X/Y: the same black hole as C3D: its lens map (bent rays through the hole’s gravity) drawn on the GPU, the disk turning slowly with its far side arched over and under the shadow; in front, real 3D lit only by the disk: the stud-link anchor chain from the ship far above, its last links stretched; the trench lip in the near corners with stones throwing shadows away from the hole; debris falling in; the lone bit and its rings of heat. Sound: iron chain, silt, dark water, glowing plasma disk, a small digit · none · the disk turns (about 18 s a turn at its inner edge, slower outside), the chain pays out link by link, and every 3.6 s the digit falls and small rings spread on the disk. Round 15, titles: three ways to carry the layer\u2019s name in the scene were added (a boundary stone, a lamp board from the ship, a lander\u2019s readout); the recommended boundary stone is shown by default.',
+  layer: 'landauer', titleCase: true,
   mode: 'abyss-hot',
   ramps: R,
   s2: { default: 0.8 },
@@ -238,6 +316,11 @@ SCENES['landauer/z4-3t'] = {
     { id: 'Z1', name: 'Bare lip', area: 'form', refs: ['r5', 'r6'], seen: 'NOAA’s dead vents (r5) leave a flat silt floor in black water; Piranesi’s plate (r6) keeps a few strong shapes and leaves the rest dark.', rule: 'The only things near the hole are the chain and the bit; no props compete with the horizon.', apply: 'The crystal cluster and all stones are removed; the silt is bare.' },
     { id: 'Z4', name: 'Splash on the rings', area: 'motion', refs: ['r1', 'r2'], seen: 'In r1 the bright disk is the only surface in the frame, so anything that lands lands on it.', rule: 'Matter that falls toward the hole splashes in the disk (the rings), never in the shadow; the ripple is small and lies in the disk plane.', apply: 'The digit\u2019s end point is a spot on the disk found from the disk frame; two or three small rings, scaled to the disk\u2019s flattening and turned to its axis.' },
     { id: 'Z2', name: 'A drop in a pool', area: 'motion', refs: ['r1', 'r2'], seen: 'In r2 everything bends toward one black disc; a drop into a still pool spreads concentric rings.', rule: 'The erased bit falls into the shadow, and the heat it releases is a warm ring pattern from where it went in.', apply: 'The digit eases toward the shadow centre, stretching and shrinking; three orange-red rings then spread from the horizon, flattened by the disk tilt.' }],
+  titles: [
+    { id: 'T1', name: 'Boundary stone', how: 'Round 17: the name is now in the game\'s own title face, cut into the face of a long dressed stone on the trench lip below the hole, like a parish boundary stone, each letter in a dark cut and glowing with the disk\u2019s heat, the glow warming the stone round it.', rec: true, why: 'It sits on the ground under the hole where nothing accepted is covered, the stone itself now shows in its own glow, and the game\'s own letters read crisply in any case.' },
+    { id: 'T2', name: 'Board from the ship', how: 'Round 17: unchanged; its lamp letters stay capitals in any case. An iron board lowered from the ship on two cables like the anchor chain, hanging in the water above the hole, the name spelled in warm work lamps like the shaft\u2019s levels.' },
+    { id: 'T3', name: 'Lander readout', how: 'Round 17: unchanged; its readout letters stay capitals in any case. A small deep-sea lander set down on the lip at the right, a tripod with a float, its instrument panel showing the name in the lone bit\u2019s blue.' },
+  ],
   thumbs: B.thumbs,
   pick: B.pick,
   pickWhy: 'Same camera as X and Y so the three compare shot for shot; the fall and splash show in every shot with the bit on.',

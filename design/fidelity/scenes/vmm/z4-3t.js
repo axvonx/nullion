@@ -311,30 +311,118 @@ function puppet(G, kind, x0, anim, idx) {
     pts(wp) { return { top: wp(pg, V(0, Htop, 0)), handL: wp(arms[0].el, new THREE.Vector3(0, -0.5, 0)), handR: wp(arms[1].el, new THREE.Vector3(0, -0.5, 0)), kneeL: wp(legs[0].kn, new THREE.Vector3(0, 0, 0)), kneeR: wp(legs[1].kn, new THREE.Vector3(0, 0, 0)) }; },
   };
 }
+// ---- titles (round 15; round 17: the game's title face at about one texel a screen pixel, lamps of their own)
+const TITLE_NAME = 'Virtual devices', TITLE_REC = 'T1';
+const TITLE_DESIGNED = { T1: 'as', T2: 'upper', T3: 'upper' };
+// a mask from the titles kit, centred in a W x H texture; L(x, y) is true on ink
+function maskIn(m, W, H, what) {
+  if (m.w > W || m.h > H) throw new Error(`vmm/z4-3t: ${what} ${m.w}x${m.h} does not fit ${W}x${H}`);
+  const x0 = Math.floor((W - m.w) / 2), y0 = Math.floor((H - m.h) / 2);
+  return (x, y) => { const u = x - x0, v = y - y0; return u >= 0 && v >= 0 && u < m.w && v < m.h && m.bits[v * m.w + u] === 1; };
+}
+function plane(G, w, h, m, x, y, z) { const me = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); me.position.copy(V(x, y, z)); G.add(me); return me; }
+// a crisp texture (one texel is drawn as one, no mip blur) in one palette band
+function texMat(band, colour, glow, W, H, f) {
+  const t = K.canvasTex(W, f, { h: H }); t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; t.minFilter = THREE.NearestFilter; t.generateMipmaps = false;
+  const m = mat(PAL.band(band), colour, { map: t, flat: colour }); m.userData.bandName = band;
+  if (glow) { m.emissive = new THREE.Color(glow); m.emissiveMap = t; }
+  return m;
+}
+// a small hooded lamp on a brass arm, out from (x, y, z) toward the audience by `out`, lighting what is behind it
+function signLamp(G, x, y, z, out, I, range) {
+  G.add(box(x - 0.015, x + 0.015, y, y + 0.16, z - 0.015, z + 0.015, MT.brass));
+  G.add(box(x - 0.015, x + 0.015, y + 0.13, y + 0.16, z - out, z, MT.brass));
+  G.add(box(x - 0.08, x + 0.08, y + 0.06, y + 0.17, z - out - 0.08, z - out + 0.08, MT.iron));
+  const b = new THREE.Mesh(new THREE.SphereGeometry(0.035, 8, 6), MT.lamp); b.position.copy(V(x, y + 0.05, z - out)); G.add(b);
+  const pl = new THREE.PointLight(0xffd070, I, range, 2); pl.position.copy(V(x, y + 0.02, z - out + 0.05)); G.add(pl);
+}
+// T1: a painted nameboard hung on two chains from a deck beam in front of the stage, gilt letters on black, a moulded
+// rim, and two hooded show lamps on brass arms over it (like a travelling puppet show's name board)
+function titleBoard(G, text) {
+  const W = 150, H = 20, L = maskIn(TK.mask(text, { font: 'nullion' }), W - 8, H, 'title'); // the board is ~150 px wide in the pick
+  const Lc = (x, y) => L(x - 4, y);
+  const m = texMat('paint', '#e8c850', null, W, H, (x, y) => {
+    const e = Math.min(x, y, W - 1 - x, H - 1 - y);
+    if (e === 0) return 0.3; if (e === 2) return 0.5;                     // the rim's edge and a gilt pinstripe
+    if (Lc(x, y)) return Lc(x, y + 1) ? 0.98 : 0.72;                      // gilt, its lower edge shaded as a signwriter would
+    if (Lc(x - 1, y - 1)) return 0.02;                                    // the painted drop shadow
+    return 0.1 + (h2(x >> 3, y) - 0.5) * 0.03;
+  });
+  const z = 8.6, y0 = 4.42, y1 = 4.88, hw = 1.78;
+  G.add(box(-hw - 0.05, hw + 0.05, y0 - 0.05, y1 + 0.05, z - 0.04, z + 0.06, MT.postT));
+  plane(G, hw * 2, y1 - y0, m, 0, (y0 + y1) / 2, z - 0.045);
+  // the moulded rim, proud of the face
+  G.add(box(-hw - 0.05, hw + 0.05, y1, y1 + 0.05, z - 0.09, z - 0.04, MT.postT)); G.add(box(-hw - 0.05, hw + 0.05, y0 - 0.05, y0, z - 0.09, z - 0.04, MT.postT));
+  for (const s of [-1, 1]) G.add(box(s * hw - 0.05, s * hw + 0.05, y0 - 0.05, y1 + 0.05, z - 0.09, z - 0.04, MT.postT));
+  for (const s of [-1, 1]) { // chains to the underside of the deck beam (z 8.55..8.79, y 5.98)
+    G.add(box(s * 1.4 - 0.05, s * 1.4 + 0.05, y1 + 0.05, y1 + 0.12, z - 0.03, z + 0.03, MT.brass));
+    for (let y = y1 + 0.12; y < 5.98; y += 0.12) G.add(box(s * 1.4 - 0.025, s * 1.4 + 0.025, y, y + 0.1, z - 0.03, z + 0.03, MT.iron));
+    signLamp(G, s * 0.8, y1 + 0.05, z - 0.06, 0.62, 2.6, 2.6);
+  }
+}
+// T2: lamp-box letters standing on the fly rail, split either side of the keel beam; the boxes are as wide as their word
+function titleRail(G, text) {
+  const words = text.split(' '), z = 12.3, y0 = 5.7, tx = 0.045; // just in front of the rail's flange // a texel is about a screen pixel at the rail
+  const sized = words.map((wd) => { const mk = TK.mask(wd, { font: 'nullion' }); return { mk, W: mk.w + 8, H: 13 }; });
+  sized.forEach(({ mk, W, H }, i) => {
+    const L = maskIn(mk, W, H, 'title word'), hw = (W * tx) / 2, ht = H * tx;
+    const m = texMat('paint', '#fff096', '#8a7a40', W, H, (x, y) => (L(x, y) ? 1 : Math.min(x, y, W - 1 - x, H - 1 - y) < 1 ? 0.22 : 0.03));
+    const cx = (i === 0 ? -1 : 1) * (hw + 0.3), yt = y0 + 0.28, yb = yt - ht; // hung on the rail's front, its top a little above it
+    G.add(box(cx - hw - 0.04, cx + hw + 0.04, yb - 0.04, yt + 0.04, z, z + 0.07, MT.iron));
+    plane(G, hw * 2, ht, m, cx, (yb + yt) / 2, z - 0.005);
+    for (const s of [-1, 1]) G.add(box(cx + s * (hw - 0.2) - 0.05, cx + s * (hw - 0.2) + 0.05, y0, y0 + 0.04, z + 0.07, 12.62, MT.brass)); // brackets resting on the rail
+  });
+}
+// T3: cloth flags, one letter each, on a line slung under a deck beam above the stage; they sway a little; a work lamp
+// hangs from the beam in front of them
+function titleBunting(G, text, anim) {
+  const chars = [...text], n = chars.length, z = 11.8, xa = -4.2, xb = 4.2, ytie = 5.98, sag = 0.36, step = 0.52;
+  const yAt = (x) => ytie - sag * (1 - (x / xb) ** 2);
+  const pts = []; for (let k = 0; k <= 24; k++) { const x = xa + ((xb - xa) * k) / 24; pts.push(V(x, yAt(x), z)); }
+  const line = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 48, 0.018, 4, false), MT.cord); G.add(line);
+  const flags = [];
+  chars.forEach((ch, k) => {
+    const x = (k - (n - 1) / 2) * step; if (ch === ' ') return;
+    const W = 11, H = 13, L = maskIn(TK.mask(ch, { font: 'nullion' }), W, H - 2, 'flag letter'); // about a texel a screen pixel
+    const m = texMat('canvas', '#f0dc80', '#3a2e0c', W, H, (u, v) => (v < 2 ? 0.55 : L(u, v - 2) ? 0.08 : 0.92 + (h2(u, v + k) - 0.5) * 0.04));
+    m.side = THREE.DoubleSide;
+    const pv = new THREE.Group(); pv.position.copy(V(x, yAt(x) - 0.01, z)); G.add(pv);
+    const f = new THREE.Mesh(new THREE.PlaneGeometry(0.42, 0.52), m); f.position.y = -0.26; pv.add(f);
+    flags.push({ pv, k });
+  });
+  const pl = new THREE.PointLight(0xffd070, 2.2, 5, 2); pl.position.copy(V(0, 5.2, z - 1.2)); G.add(pl);
+  anim.push((t) => { for (const f of flags) f.pv.rotation.x = 0.12 * Math.sin(W0 * t * 2 + f.k * 0.7); });
+}
 const worlds = new Map();
+TK.onCase('vmm', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = [], lights = []; scene.add(G);
   hold(G); theatre(G, anim, lights);
+  const titleGroups = [];
+  for (const [id, build] of [['T1', titleBoard], ['T2', titleRail], ['T3', titleBunting]]) { const g = new THREE.Group(); G.add(g); build(g, TK.cased('vmm', TITLE_NAME, TITLE_DESIGNED[id]), anim); titleGroups.push([id, g]); }
   scene.add(new THREE.AmbientLight(0xffd070, 0.1));
   scene.fog = new THREE.Fog(0x0c0900, 15, 34);
   const cm = new THREE.Matrix4().compose(V(P.cx, P.eye, P.cz), new THREE.Quaternion().setFromAxisAngle(UP, P.yaw), new THREE.Vector3(1, 1, 1));
   G.matrixAutoUpdate = false; G.matrix.copy(new THREE.Matrix4().makeTranslation(0, P.eye, 0).multiply(cm.clone().invert())); G.matrixWorldNeedsUpdate = true;
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, near: 0.1, far: 80 });
-  const w = { scene, cam, update: (t) => { for (const a of anim) a(t); } };
+  const w = { scene, cam, titleGroups, update: (t) => { for (const a of anim) a(t); } };
   worlds.set(key, w); return w;
 }
 const DEF = { cx: 0, cz: 2, yaw: 0, eye: 1.3, vx: 180, vy: 85, f: 190 };
 function paint(img, fl, P, t, mask) {
   const p = { ...DEF, ...P }, w = world(p), on = fl.motion !== false;
+  const cur = window.SP_TITLE?.['vmm'] ?? TITLE_REC;
+  if (!w.titleGroups.some(([id]) => id === cur)) throw new Error(`vmm/z4-3t: no title variant ${cur}`);
+  for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(on ? t : 0);
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.08, grain: 0.012, edge: 0.45, crease: 0.2, ao: 0.4 });
 }
 SCENES['vmm/z4-3t'] = {
   title: 'VMM: the puppet theatre, jointed marionettes (Z4, three.js)',
   name: 'Puppet theatre, close and front on',
-  card: 'Z4 = Z with (owner, round 11: "iterate/try different physics of the puppet theater, put it closer up like shot 8 but front on, and make the puppets more animated/properly rigged with physics and far smaller props that aren\u2019t just strewn about"): the camera is close and square to the stage, a little above the footlights; each marionette is jointed (body hung from its head string, two-part arms, two-part legs with knees that bend one way) and moves by a baked pendulum and spring simulation driven by its control bar (the trolley slides in four smooth moves, the bar rolls and pitches), so a move makes the body swing and the arms and legs trail, overshoot and settle; the game props sit small and in a row on the stage apron in front of the puppets. Z: a small marionette stage set up in a ship\u2019s hold, below the mine: a disk, a screen and a network card, each a real device made into a puppet (a platter that spins, a stencilled label, a cable tail), hang by strings from three control bars on a rail overhead. No hands work them: a camshaft with cranks, a flywheel and a motor drive the bars, so the fake devices dance by themselves. Sodium footlights along the stage lip light them from below and throw their shadows on a painted night-sea backdrop; steel ribs, plank deck and a swagged valance close the hold. Loops every 12 s. Sound: plank deck, steel, brass, iron, painted wood and cloth puppets, painted backdrop · small (a ship\'s hold) · the marionettes swing on their strings and the trolleys slide in four 1.1 s moves, the bars roll and nod (6 s), the flywheel, cranks and disk platter turn (6 s a turn), all looping every 12 s.',
+  card: 'Z4 = Z with (owner, round 11: "iterate/try different physics of the puppet theater, put it closer up like shot 8 but front on, and make the puppets more animated/properly rigged with physics and far smaller props that aren\u2019t just strewn about"): the camera is close and square to the stage, a little above the footlights; each marionette is jointed (body hung from its head string, two-part arms, two-part legs with knees that bend one way) and moves by a baked pendulum and spring simulation driven by its control bar (the trolley slides in four smooth moves, the bar rolls and pitches), so a move makes the body swing and the arms and legs trail, overshoot and settle; the game props sit small and in a row on the stage apron in front of the puppets. Z: a small marionette stage set up in a ship\u2019s hold, below the mine: a disk, a screen and a network card, each a real device made into a puppet (a platter that spins, a stencilled label, a cable tail), hang by strings from three control bars on a rail overhead. No hands work them: a camshaft with cranks, a flywheel and a motor drive the bars, so the fake devices dance by themselves. Sodium footlights along the stage lip light them from below and throw their shadows on a painted night-sea backdrop; steel ribs, plank deck and a swagged valance close the hold. Loops every 12 s. Sound: plank deck, steel, brass, iron, painted wood and cloth puppets, painted backdrop · small (a ship\'s hold) · the marionettes swing on their strings and the trolleys slide in four 1.1 s moves, the bars roll and nod (6 s), the flywheel, cranks and disk platter turn (6 s a turn), all looping every 12 s. Round 15, titles: the layer\u2019s name was added in three variants built into the hold; the recommended one, the painted nameboard over the stage, is shown by default. Round 17, titles: the letters are now in the game\u2019s own title face at full detail, each title has its own light, and the name can be shown in any letter case.',
   layer: 'vmm', mode: 'sodium', customPal: null,
   s2: { default: 0.85, lamp: 0.98 },
   ramps: R,
@@ -383,6 +471,12 @@ SCENES['vmm/z4-3t'] = {
     { label: 'the disk and the screen up close, square to them', cx: -1.5, cz: 6.8, yaw: 0, eye: 2.0, vx: 170, vy: 85, f: 280, floor: [0, 300, 150, 166] },
     { label: 'low from the audience floor', cx: 0, cz: 2.0, yaw: 0, eye: 1.5, vx: 170, vy: 88, f: 190, floor: [0, 300, 143, 160] },
     { label: 'from the right of the stage, a quarter view', cx: 4.0, cz: 4.0, yaw: 0.5, eye: 2.8, vx: 170, vy: 78, f: 190, floor: [0, 300, 143, 160] },
+  ],
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Painted nameboard over the stage', how: 'Round 17: a black board with gilt letters in the game\u2019s own title face, shaded and with a painted shadow as a signwriter would do it, like a travelling puppet show\u2019s name board, in a raised moulded rim, hung on two chains from a deck beam just in front of the stage and lit by two small hooded show lamps on brass arms over it.', rec: true, why: 'It is the largest and plainest of the three, hangs where a show\u2019s name board would, covers nothing but the dark deck above the rig, and its own lamps light the gilt evenly so the fine letters read crisply against the black.' },
+    { id: 'T2', name: 'Lit letters on the fly rail', how: 'Round 17: lamp-box capitals in the game\u2019s title face, like the lit name over a fairground ride, set on brackets resting on the rail that carries the puppets\u2019 trolleys, one word either side of the keel beam, each box as wide as its word.' },
+    { id: 'T3', name: 'Letter flags on a line', how: 'Round 17: cloth flags with one letter each in the game\u2019s title face, like a fete\u2019s bunting, slung on a line under a deck beam above the stage, swaying a little, lit by a work lamp hung in front of them.' },
   ],
   pick: 0, pickWhy: 'The owner picked the high close view of the stage (shot 8) and asked for it front on: from a little above the footlights, square to the stage, the three marionettes fill the middle, the rig and the sea backdrop frame them, and the apron in front is clear floor for the props.',
   landed: {

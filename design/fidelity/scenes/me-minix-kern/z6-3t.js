@@ -1,4 +1,4 @@
-// me-minix-kern/z6-3t (Z6 = Z5 with the governor back over the turntable's centre, carried on a four-legged iron gantry above the cars and tracks). Was: me-minix-kern/z5-3t (Z5 = Z4 with train cars for the messages: a lit van and open wagons with a glowing crate, on heavier rails; the van drives in, is turned and drives out forward; the governor stands beside the pit). Was: me-minix-kern/z4-3t (Z4 = Z with the room built larger: floor 14.5, wall 15.5, walls 21 high, tunnels 2.8 wide, so a camera on the ledge can sit back and the turntable no longer fills the frame). Was: me-minix-kern/z3t (Y = X richer: warmer and darker oxide-amber, brick-lined tunnels, strata rock, riveted turntable, wet flags with puddles, glowing circuit traces in wall and floor with tokens running on them): the hub. Band 5, raw geology: a round cavern cut in the rock like a roundhouse, with a rail turntable in its
+// me-minix-kern/z6-3t (Z6 = Z5 with the governor back over the turntable's centre; round 14, in place: it stands on three wires that rise from the floor, through a ring, and climb its column, a little lower than before, in place of the round 13 four-legged iron gantry). Was: me-minix-kern/z5-3t (Z5 = Z4 with train cars for the messages: a lit van and open wagons with a glowing crate, on heavier rails; the van drives in, is turned and drives out forward; the governor stands beside the pit). Was: me-minix-kern/z4-3t (Z4 = Z with the room built larger: floor 14.5, wall 15.5, walls 21 high, tunnels 2.8 wide, so a camera on the ledge can sit back and the turntable no longer fills the frame). Was: me-minix-kern/z3t (Y = X richer: warmer and darker oxide-amber, brick-lined tunnels, strata rock, riveted turntable, wet flags with puddles, glowing circuit traces in wall and floor with tokens running on them): the hub. Band 5, raw geology: a round cavern cut in the rock like a roundhouse, with a rail turntable in its
 // stone floor and five tunnel mouths round the rim, each leading on a rail to a small lit chamber of its own (a ledger, a furnace,
 // pigeonholes, lit slits, a lantern). A message is a glowing capsule on a flat car: it rolls in along one rail, the turntable
 // swings it round, it rolls out along another. A pendant lamp over the hub and a lamp in each chamber are the only light. Seen from a
@@ -42,9 +42,12 @@ function init() {
   MT.enamel = M('brass', '#fff0c0', { phong: true, shininess: 100, specular: 0xffffff });
   MT.screen = M('lamp', A3, { emissive: A3, map: K.canvasTex(64, (x, y) => { const row = y >> 3, on = h2(x >> 2, row + 40) > 0.45 && (y & 7) < 5 && ((x >> 2) & 7) < 6 + (row & 1); return on ? 1 : 0.38; }) }); MT.screen.fog = false;
   MT.tile = M('floor', '#d89a50', { map: K.canvasTex(32, (x, y) => ((x & 7) === 0 || (y & 7) === 0 ? 0.5 : (((x >> 3) + (y >> 3)) & 1 ? 0.95 : 0.72))), phong: true, shininess: 40, specular: 0x402808 });
-  MT.rail = M('brass', '#c8803a', { phong: true, shininess: 60, specular: 0x805020 });   // Z5: worn rail heads catch the lamp
+  MT.rail = M('brass', '#c8803a', { phong: true, shininess: 60, specular: 0x805020 });   // Z6 round 14: worn rail heads catch the lamp
+  MT.wire = M('brass', '#e0a050', { phong: true, shininess: 60, specular: 0x805020, emissive: '#3a1804' });   // round 14: the governor's wires and ring, a step above the floor even in shade
   MT.paint = M('brick', '#a84a18', { map: K.canvasTex(32, (x, y) => ((x & 7) === 0 ? 0.6 : 0.9 + (h2(x >> 3, 7) - 0.5) * 0.1)) });   // Z5: a car's planked sides
   MT.crystal = M('flame', '#ffb048', { emissive: '#ff9a30', phong: true, shininess: 120 }); MT.crystal.fog = false;
+  MT.tboard = M('wood', '#3a1a06', { map: plank });   // round 15: the nameboard, dark planks
+  MT.inlay = M('lamp', '#c86418', { emissive: '#6a2a06' }); MT.inlay.fog = false;   // round 15: brass letters in the ledge, catching the hall's glow
   MT.rock.flatShading = true; MT.water = K.water(PAL.band('floor'), '#c87020', { shine: 120, dark: 0.35 }); MT.trace = M('lamp', A3, { emissive: A3 }); MT.trace.fog = false; MT.lamp.fog = false; MT.flame.fog = false;
 }
 const mesh = (g, m, cast = true) => { const o = K.shadowed(new THREE.Mesh(g, m)); o.castShadow = cast; return o; };
@@ -139,10 +142,11 @@ function buildHub(G, anim) {
   const bell = mesh(new THREE.SphereGeometry(0.38, 10, 8, 0, TAU, 0, Math.PI / 2), MT.brass); bell.position.set(0, 2.6, 1.5); tt.add(bell);
   anim.tt = tt; anim.wheel = wheel;
   // the pendant lamp, hanging from the roof on a chain
-  // Z6: hung 1.4 higher (shade 10.8), clear over the governor's dome (top 9.04) now that it stands at the centre
-  const chain = mesh(new THREE.CylinderGeometry(0.04, 0.04, HUB.hw + 4 - 10.8, 4), MT.iron); chain.position.copy(V(HUB.x, 10.8 + (HUB.hw + 4 - 10.8) / 2, HUB.z)); G.add(chain);
-  const shade = mesh(new THREE.ConeGeometry(0.9, 0.7, 12, 1, true), MT.iron); shade.material = MT.iron; shade.position.copy(V(HUB.x, 10.8, HUB.z)); G.add(shade);
-  const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.32, 10, 8), MT.lamp); bulb.position.copy(V(HUB.x, 10.5, HUB.z)); G.add(bulb);
+  // Z6: hung over the governor's dome now that it stands at the centre; round 14: down with the governor (shade 10.0, dome top 8.2)
+  const LY = 10.0;
+  const chain = mesh(new THREE.CylinderGeometry(0.04, 0.04, HUB.hw + 4 - LY, 4), MT.iron); chain.position.copy(V(HUB.x, LY + (HUB.hw + 4 - LY) / 2, HUB.z)); G.add(chain);
+  const shade = mesh(new THREE.ConeGeometry(0.9, 0.7, 12, 1, true), MT.iron); shade.material = MT.iron; shade.position.copy(V(HUB.x, LY, HUB.z)); G.add(shade);
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.32, 10, 8), MT.lamp); bulb.position.copy(V(HUB.x, LY - 0.3, HUB.z)); G.add(bulb);
 }
 // one spoke: rails, a tunnel and its chamber, in a group turned to the spoke's angle (local: scene z outward from the hub centre)
 function buildSpoke(G, k, anim, lights) {
@@ -229,34 +233,46 @@ function world(P) {
   // Z: no stray crates
   // Y heroes and materials: the governor over the turntable (brass, glass), the marble portal with its lit screen on the back mouth
   // Z6 (owner, round 13: "move that big spinny thing back to the middle, you can make it stand on multiple legs and
-  // thus be able to be above the trains and tracks"): the governor is back over the turntable's centre, carried on an
-  // iron gantry of four splayed legs whose feet stand on the floor between the tracks, outside the pit. Each leg rises
-  // to a knee on a ring at GAN.y, and four girders run from the knees to a hub plate over the centre, so the van and
-  // the table's post and handwheel pass beneath (clearances in the card).
-  { const GAN = { y: 3.75, t: 0.32, rk: 4.3, rf: 6.6, ang: [24.5, -24.5, 142, -142].map((a) => a * DEG) };
+  // thus be able to be above the trains and tracks"): the governor is back over the turntable's centre.
+  // Round 14 (owner: "looks like just a hovering apparatus right now, connect it ... bring it a bit closer to the ground.
+  // you can make the base actually a wireframe so it's the same as the circle (just 3 wires is enough) and then sprouting
+  // off into the top part and orbiting spheres"): the iron gantry is gone. Three wires in a worn brass (MT.wire, a little
+  // emissive so they hold a step above the floor in shade), as thick as the ring, stand on feet on clear floor (5.3 out: one behind the column at 24.5 degrees off the back spoke, between its floor
+  // traces, and two flanking the front at 140 degrees either side, so none stands in the cursor lane; all outside the pit), rise and sweep in through the ring, pass over the table's handwheel and climb the
+  // column to a clamp: floor, wires, column, flyballs read as one thing. The governor sits about a metre lower; the arms
+  // now hang the balls from a pivot collar. Clearances (surface to surface, computed from these
+  // coordinates over the van's whole cycle): wires 1.26 over the van on the table, 0.28 over the handwheel, 0.34 under the
+  // balls' sweep; where a wire is lower than the van it is 0.58 or more beside its path; the ring 0.76 over the van.
+  { const WIRE = { r: 0.19, ang: [24.5, 140, -140].map((a) => a * DEG), ring: { r: 3.6, y: 3.0 },
+      pro: [[5.3, 0], [5.2, 1.0], [4.8, 2.1], [3.6, 3.0], [2.3, 3.62], [1.3, 3.9], [0.75, 4.05], [0.48, 4.4], [0.44, 5.0]],   // (r, y) profile, foot to clamp
+      tw: [0, 0, 0, 0, 0.25, 0.55, 0.8, 0.95, 1].map((f) => f * 25 * DEG) };   // above the ring each wire turns a little round the column, the front two away from the camera's line
     const gt = new THREE.Group(); gt.position.copy(V(HUB.x, 0, HUB.z)); G.add(gt);
-    const beam = (a, b, w, cast = true, m = MT.iron) => { const d = new THREE.Vector3().subVectors(b, a), o = mesh(new THREE.BoxGeometry(w, w, d.length()), m, cast); o.position.copy(a).addScaledVector(d, 0.5); o.lookAt(b.clone().add(gt.position)); gt.add(o); return o; };
     const at = (ang, r, y) => new THREE.Vector3(r * Math.sin(ang), y, -r * Math.cos(ang));
-    for (const ang of GAN.ang) {
-      const foot = at(ang, GAN.rf, 0), knee = at(ang, GAN.rk, GAN.y + GAN.t / 2);
-      beam(foot, knee, 0.36);                                                                                  // the splayed leg
-      const pad = mesh(new THREE.BoxGeometry(0.7, 0.18, 0.7), MT.iron); pad.position.copy(foot).setY(0.09); pad.rotation.y = -ang; gt.add(pad);   // its foot plate
-      beam(at(ang, GAN.rk + 0.1, GAN.y + GAN.t / 2), at(ang, 0.45, GAN.y + GAN.t / 2), GAN.t, false);   // (no shadow: under the pendant lamp it would bar the table)              // the girder to the hub
-      beam(at(ang, (GAN.rf + GAN.rk) / 2, GAN.y * 0.5), at(ang, GAN.rk - 0.9, GAN.y), 0.14, false);                   // a knee brace
+    for (const ang of WIRE.ang) {
+      const cv = new THREE.CatmullRomCurve3(WIRE.pro.map(([r, y], i) => at(ang - Math.sign(Math.sin(ang)) * WIRE.tw[i], r, y)), false, 'centripetal');
+      gt.add(mesh(new THREE.TubeGeometry(cv, 64, WIRE.r, 6, false), MT.wire, false));                       // the wire (no shadow: it would bar the table)
+      const foot = at(ang, WIRE.pro[0][0], 0);
+      const pad = mesh(new THREE.CylinderGeometry(0.26, 0.32, 0.16, 8), MT.iron); pad.position.copy(foot).setY(0.08); gt.add(pad);   // its foot
+      const fer = mesh(new THREE.CylinderGeometry(0.2, 0.24, 0.3, 8), MT.brass); fer.position.copy(foot).setY(0.3); gt.add(fer);     // a ferrule gripping it
     }
-    { const ring = mesh(new THREE.TorusGeometry(GAN.rk, 0.11, 5, 48), MT.iron, false); ring.rotation.x = Math.PI / 2; ring.position.y = GAN.y + GAN.t / 2; gt.add(ring); }
-    const plate = mesh(new THREE.CylinderGeometry(0.85, 0.85, 0.22, 16), MT.iron); plate.position.y = GAN.y + GAN.t + 0.11; gt.add(plate);
-    // the governor stands on the hub plate: a short column, two enamel collars, the flyballs, the glass dome and its crystal
-    const gv = new THREE.Group(); gv.position.copy(V(HUB.x, GAN.y + GAN.t + 0.22, HUB.z)); G.add(gv);
-    const col = mesh(new THREE.CylinderGeometry(0.3, 0.45, 3.0, 10), MT.brass); col.position.y = 1.5; gv.add(col);
-    for (const y of [0.35, 2.3]) { const r = mesh(new THREE.TorusGeometry(0.55, 0.09, 6, 14), MT.enamel); r.rotation.x = Math.PI / 2; r.position.y = y; gv.add(r); }
-    const spin = new THREE.Group(); spin.position.y = 1.9; gv.add(spin);
-    for (const sg of [-1, 1]) { const arm = mesh(new THREE.BoxGeometry(2.7, 0.12, 0.12), MT.iron); arm.position.x = sg * 1.3; arm.rotation.z = sg * 0.28; spin.add(arm); const b = mesh(new THREE.SphereGeometry(0.62, 12, 10), MT.brass); b.position.set(sg * 2.7, -0.55, 0); spin.add(b); }
+    { const ring = mesh(new THREE.TorusGeometry(WIRE.ring.r, WIRE.r, 6, 48), MT.wire, false); ring.rotation.x = Math.PI / 2; ring.position.y = WIRE.ring.y; gt.add(ring); }
+    // the governor: the wires climb its column to a clamp; a pivot collar hangs the flyballs; the glass dome and its crystal on top
+    const gv = new THREE.Group(); gv.position.copy(V(HUB.x, 3.6, HUB.z)); G.add(gv);
+    const col = mesh(new THREE.CylinderGeometry(0.3, 0.45, 2.6, 10), MT.brass); col.position.y = 1.3; gv.add(col);
+    const band = mesh(new THREE.CylinderGeometry(0.43, 0.45, 0.55, 10), MT.enamel); band.position.y = 1.3; gv.add(band);   // a light brass band where the wires clamp, so the column reads
+    const fin = mesh(new THREE.ConeGeometry(0.3, 0.45, 10), MT.brass); fin.rotation.x = Math.PI; fin.position.y = -0.22; gv.add(fin);   // a finial under the column
+    for (const [y, r] of [[0.12, 0.55], [1.45, 0.54], [2.4, 0.42]]) { const c = mesh(new THREE.TorusGeometry(r, 0.09, 6, 14), MT.enamel); c.rotation.x = Math.PI / 2; c.position.y = y; gv.add(c); }   // base collar, the wires' clamp, the pivot
+    const spin = new THREE.Group(); spin.position.y = 2.4; gv.add(spin);
+    for (const sg of [-1, 1]) {
+      const a = new THREE.Vector3(sg * 0.3, 0, 0), b = new THREE.Vector3(sg * 2.7, -1.3, 0), d = b.clone().sub(a);
+      const arm = mesh(new THREE.BoxGeometry(d.length(), 0.12, 0.12), MT.iron); arm.position.copy(a).addScaledVector(d, 0.5); arm.rotation.z = Math.atan2(d.y, d.x) + (sg < 0 ? Math.PI : 0); spin.add(arm);
+      const ball = mesh(new THREE.SphereGeometry(0.62, 12, 10), MT.brass); ball.position.copy(b); spin.add(ball);
+    }
     anim.cars.push((t) => { spin.rotation.y = t * 1.1; });
-    const dome = new THREE.Mesh(new THREE.SphereGeometry(1.0, 14, 10), MT.glass); dome.position.y = 3.75; dome.castShadow = false; gv.add(dome);
-    const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.45, 0), MT.crystal); core.position.y = 3.75; core.castShadow = false; gv.add(core); anim.cars.push((t) => { core.rotation.y = t * 0.7; });
-    const gl = new THREE.PointLight(0xffa850, 20, 12, 1.5); gl.position.y = 3.75; gv.add(gl);
-    GOV = { y0: gv.position.y, spinY: gv.position.y + 1.9, domeTop: gv.position.y + 4.75, ballLow: gv.position.y + 1.9 - 0.55 - 0.62, girderLow: GAN.y, GAN }; }
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(1.0, 14, 10), MT.glass); dome.position.y = 3.6; dome.castShadow = false; gv.add(dome);
+    const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.45, 0), MT.crystal); core.position.y = 3.6; core.castShadow = false; gv.add(core); anim.cars.push((t) => { core.rotation.y = t * 0.7; });
+    const gl = new THREE.PointLight(0xffa850, 20, 12, 1.5); gl.position.y = 3.6; gv.add(gl);
+    GOV = { y0: gv.position.y, spinY: gv.position.y + 2.4, domeTop: gv.position.y + 4.6, ballLow: gv.position.y + 2.4 - 1.3 - 0.62, finLow: gv.position.y - 0.45, WIRE }; }
   { const p = new THREE.Group(); p.position.copy(V(HUB.x, 0, HUB.z + HUB.rw - 0.9)); G.add(p);
     for (const sg of [-1, 1]) { const c = mesh(new THREE.CylinderGeometry(0.55, 0.65, 6.2, 12), MT.marble); c.position.set(sg * 3.9, 3.1, 0); p.add(c); const cap = mesh(new THREE.BoxGeometry(1.6, 0.5, 1.6), MT.marble); cap.position.set(sg * 3.9, 6.4, 0); p.add(cap); }
     const arch = mesh(new THREE.BoxGeometry(9.8, 0.9, 1.5), MT.marble); arch.position.set(0, 6.9, 0); p.add(arch);
@@ -289,41 +305,99 @@ function world(P) {
   };
   const upd = (t) => { anim.tick(t); for (const c of anim.cars) c(t); lights.forEach((l, i) => { l.intensity = [26, 40, 22, 30, 18][i] * (1 + 0.06 * Math.sin(t * (2 + i * 0.7) + i)); }); };
   // the pendant lamp lights the hub and throws shadows of the post, the rails and the cars
-  const pl = new THREE.PointLight(0xffc078, 80, 46, 1.5); pl.position.copy(V(HUB.x, 10.4, HUB.z)); pl.castShadow = true; pl.shadow.mapSize.set(512, 512); pl.shadow.bias = -0.003; pl.shadow.normalBias = 0.1; pl.shadow.camera.near = 0.6; pl.shadow.camera.far = 40; G.add(pl);
+  const pl = new THREE.PointLight(0xffc078, 72, 46, 1.5); pl.position.copy(V(HUB.x, 9.6, HUB.z)); pl.castShadow = true; pl.shadow.mapSize.set(512, 512); pl.shadow.bias = -0.003; pl.shadow.normalBias = 0.1; pl.shadow.camera.near = 0.6; pl.shadow.camera.far = 40; G.add(pl);
   scene.add(new THREE.AmbientLight(0xffffff, CUT ? 0.22 : 0.07));
   if (CUT) { const top = new THREE.PointLight(0xffb060, 150, 80, 1.2); top.position.copy(V(HUB.x, 24, HUB.z - 4)); scene.add(top); }
   scene.fog = CUT ? new THREE.Fog(0x120400, 60, 140) : new THREE.Fog(0x120400, 26, 85);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: P.ex ?? 0, ez: P.ez ?? 0, near: 0.2, far: 200 });
-  return { scene, cam, update: upd };
+  const titles = buildTitles(G);
+  return { scene, cam, titles, update: upd };
 }
+// ---- titles (round 15): the layer's name built into the place, one group per variant, switched every frame in paint() -----
+// Round 17: the boards hang square to the picked shot's camera (its lens looks straight down +z, so a board in a z plane
+// shows as a true rectangle, not skewed), and the letters are the game's title face at one font pixel per screen pixel.
+const TITLE_REC = 'T1', NAME = 'MINIX 3 microkernel', TCAM = { x: 0, y: 12.5, z: 10.5, vx: 150, vy: -5, f: 155 };
+// a grey map (multiplies the material colour) of a lettering-kit mask centred on a w x h ground, one texel per font pixel:
+// ink letters, a dark drop shade below and right of each stroke (painted), faint plank lines on the ground
+function signTex(m, w, h, { bg = 0.2, ink = 1, shade = 0.05, planks = 0 } = {}) {
+  if (m.w + 4 > w || m.h + 4 > h) throw new Error(`me-minix-kern titles: a ${m.w}x${m.h} name does not fit a ${w}x${h} board`);
+  const x0 = Math.floor((w - m.w) / 2), y0 = Math.floor((h - m.h) / 2);
+  const on = (x, y) => { x -= x0; y -= y0; return x >= 0 && y >= 0 && x < m.w && y < m.h && m.bits[y * m.w + x] === 1; };
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'), img = g.createImageData(w, h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    let v = on(x, y) ? ink : (shade !== null && (on(x - 1, y - 1) || on(x, y - 1))) ? shade : bg * (planks && y % planks === 0 ? 0.6 : 1) * (1 + (h2(x >> 3, y >> 2) - 0.5) * 0.1);
+    const q = Math.round(Math.max(0, Math.min(1, v)) * 255), p = (y * w + x) * 4; img.data[p] = img.data[p + 1] = img.data[p + 2] = q; img.data[p + 3] = 255;
+  }
+  g.putImageData(img, 0, 0);
+  const t = new THREE.CanvasTexture(c); t.magFilter = t.minFilter = THREE.NearestFilter; t.generateMipmaps = false; t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+// a hung board square to the camera at scene (x, y, z): the board, a frame, the lettered face, two chains up to the roof
+function hungBoard(G, { x, y, z, text, face, frameM, lamp }) {
+  const words = text.split(' '), mk = TK.lines([words.slice(0, 2).join(' '), words.slice(2).join(' ')], { font: 'nullion', gap: 1 }, 3);
+  const cell = (z - TCAM.z) / TCAM.f, w = mk.w + 12, h = mk.h + 8, bw = w * cell, bh = h * cell;   // one texel = one screen pixel
+  const B = (x0, x1, y0, y1, z0, z1, m) => { const o = K.box(x0, x1, y0, y1, z0, z1, m); o.castShadow = false; G.add(o); return o; };
+  B(x - bw / 2, x + bw / 2, y - bh / 2, y + bh / 2, z, z + 0.14, frameM);                     // the board's body
+  for (const [x0, x1, y0, y1] of [[-bw / 2 - 0.1, bw / 2 + 0.1, bh / 2, bh / 2 + 0.1], [-bw / 2 - 0.1, bw / 2 + 0.1, -bh / 2 - 0.1, -bh / 2], [-bw / 2 - 0.1, -bw / 2, -bh / 2, bh / 2], [bw / 2, bw / 2 + 0.1, -bh / 2, bh / 2]]) B(x + x0, x + x1, y + y0, y + y1, z - 0.06, z + 0.14, frameM);
+  const pl = new THREE.Mesh(new THREE.PlaneGeometry(bw, bh), face(mk, w, h)); pl.position.copy(V(x, y, z - 0.005)); pl.receiveShadow = true; G.add(pl);
+  for (const sx of [-1, 1]) { const c = mesh(new THREE.CylinderGeometry(0.035, 0.035, 14, 4), MT.iron, false); c.position.copy(V(x + sx * (bw / 2 - 0.5), y + bh / 2 + 7, z + 0.06)); G.add(c); }
+  if (lamp) lamp(bw, bh);
+}
+function buildTitles(G) {
+  const T = {}, grp = (id) => { const g = new THREE.Group(); g.name = 'title ' + id; g.visible = false; G.add(g); T[id] = g; return g; };
+  // T1: a station nameboard hung on two chains over the left of the hub: cream painted letters with a drop shade on a dark
+  // plank board in a brass frame, two hooded lamps on rods out over it
+  { const G1 = grp('T1'), x = -6.9, y = 10.15, z = 24;
+    hungBoard(G1, { x, y, z, text: TK.cased('me-minix-kern', NAME, 'upper'), frameM: MT.brass,
+      face: (mk, w, h) => mat(PAL.band('brass'), '#ffffff', { map: signTex(mk, w, h, { bg: 0.08, planks: 6 }) }),
+      lamp: (bw, bh) => {
+        for (const sx of [-1, 1]) {
+          const lx = x + sx * bw * 0.3, ly = y + bh / 2 + 0.25;
+          const rod = mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.9, 4), MT.iron, false); rod.rotation.x = Math.PI / 2; rod.position.copy(V(lx, ly, z - 0.45)); G1.add(rod);
+          const sh = mesh(new THREE.ConeGeometry(0.22, 0.2, 8, 1, true), MT.iron, false); sh.position.copy(V(lx, ly - 0.05, z - 0.9)); G1.add(sh);
+          const l = new THREE.PointLight(0xffc888, 9, 4.5, 1.5); l.position.copy(V(lx, ly - 0.35, z - 1.1)); G1.add(l);
+        } } }); }
+  // T2: a lantern sign hung over the right: an iron box whose face is pierced with the letters, glowing from the lamp inside
+  { const G2 = grp('T2'), x = 6.5, y = 10.15, z = 24;
+    hungBoard(G2, { x, y, z, text: TK.cased('me-minix-kern', NAME, 'upper'), frameM: MT.iron,
+      face: (mk, w, h) => { const t = signTex(mk, w, h, { bg: 0.3, ink: 1, shade: null }), m = mat(PAL.band('brass'), '#6a3410', { map: t }); m.emissive = new THREE.Color('#ffd070'); m.emissiveMap = signTex(mk, w, h, { bg: 0, ink: 1, shade: null }); m.emissiveIntensity = 1.2; m.fog = false; return m; },
+      lamp: (bw, bh) => {
+        const b = mesh(new THREE.BoxGeometry(bw, bh, 0.5), MT.dark, false); b.position.copy(V(x, y, z + 0.4)); G2.add(b);   // the box behind the face
+        const l = new THREE.PointLight(0xffa850, 4, 5, 1.5); l.position.copy(V(x, y - bh / 2 - 0.3, z - 0.8)); G2.add(l);       // its spill on the air below
+      } }); }
+  return T;
+}
+TK.onCase('me-minix-kern', () => worlds.clear());   // round 17: the owner's letter case rebuilds the worlds
 const worlds = new Map();
 const DEF = { vx: 150, vy: 36, f: 125, eye: 10.5, ex: -4, ez: HUB.z - HUB.rw + 0.95 };
 const shot = (P) => ({ ...DEF, ...P });
 function paint(img, fl, P, t, mask) {
   const p = shot(P), key = JSON.stringify(p); let w = worlds.get(key); if (!w) { w = world(p); worlds.set(key, w); }
+  const cur = window.SP_TITLE?.['me-minix-kern'] ?? TITLE_REC;
+  if (!w.titles[cur]) throw new Error(`me-minix-kern/z6-3t: no title variant ${cur}`);
+  for (const id in w.titles) w.titles[id].visible = id === cur;
   w.update(fl.motion !== false ? t : 0);
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.08, grain: 0, edge: 0.45, crease: 0.25, ao: 0.4 });
 }
 SCENES['me-minix-kern/z6-3t'] = {
   name: 'Governor on legs (Z6)',
   title: 'ME / MINIX microkernel: the roundhouse hub, messages on rails (three.js)',
-  card: 'Z6 = Z5 with the governor back in the middle (owner, round 13: "woah, move that big spinny thing back to the middle, you can make it stand on multiple legs and thus be able to be above the trains and tracks"): it now stands on a hub plate over the turntable\u2019s centre, carried by an iron gantry of four splayed legs. The legs\u2019 feet stand on plates on the floor between the tracks, 6.6 m out from the centre (at 24.5 degrees either side of the back spoke and at 142 degrees, the side with no tracks), rise to knees on a ring 4.3 m across at 3.9 m, and four girders run in to the plate. The van, the table\u2019s post and handwheel pass under the girders (gaps: 1.7 m over the van, 0.5 m over the handwheel), the legs stay at least 1.3 m clear of every track\u2019s centre line, and the flyballs spin above it all at 5 m and up. The pendant lamp is hung 1.4 m higher so the governor\u2019s dome clears it, and the gantry\u2019s ring and girders throw no shadows from it (they barred the table). Everything else is Z5. Z5 was Z4 with the owner\u2019s note ("that\u2019s fantastic, just make sure the little things coming in and going out are understandable ... perhaps simple traincars rather than the abstract cylinders"): the messages are now train cars. The main one is a closed van (planked red-brown body, iron roof with a ridge, three lit windows a side, a headlamp, buffers and couplers, two four-wheel bogies whose wheels turn as it rolls); it drives in on one rail, the turntable turns it the short way and it drives out forward on another. Smaller messages are open wagons carrying a glowing crate: one comes out of the back tunnel into the hub and goes back, two shunt in their chambers. The rails are heavier, with a bright worn head on a dark foot, so they read from the tunnel mouths to the table, whose own rails now lie along the car. The governor moved off the turntable onto the floor beside the pit, so the van on the table is seen and nothing sweeps through it; dithering is a little calmer for the finer pixel size. Room, light and camera as Z4. Sound: rock, brick, flagstones, timber, iron wheels on rail, an iron gantry overhead \u00b7 hall \u00b7 the van rolls in under the gantry, turns and rolls out on a 13 s cycle; wagons shunt on 16 and 22 s cycles; the governor spins over the turntable at about one turn in 6 s',
+  card: 'Z6 = Z5 with the governor back in the middle (owner, round 13: "woah, move that big spinny thing back to the middle, you can make it stand on multiple legs and thus be able to be above the trains and tracks"), then changed in place for the owner\u2019s round 14 note ("looks like just a hovering apparatus right now, connect it and make sure no clipping issues are present and bring it a bit closer to the ground ... make the base actually a wireframe so it\u2019s the same as the circle (just 3 wires is enough) and then sprouting off into the top part and orbiting spheres"). The iron gantry is gone. Three wires in a worn brass, as thick as the ring, stand on small iron feet on clear floor between the tracks and outside the pit (one behind the column, two flanking the front, so nothing stands down the middle of the view), rise and sweep in through the ring, which ties them, pass over the table\u2019s handwheel and turn a little as they climb the column to a light brass clamp band. So the eye runs floor, wires, ring, column, then the flyballs, which now hang from a pivot collar on arms and orbit just above the wires. The governor sits lower, with a small finial under its column, and the pendant lamp came down with it. The van and the table\u2019s post and handwheel still pass under everything with a clear gap, checked by coordinates over the whole cycle. Everything else is Z5. Z5 was Z4 with the owner\u2019s note ("that\u2019s fantastic, just make sure the little things coming in and going out are understandable ... perhaps simple traincars rather than the abstract cylinders"): the messages are now train cars. The main one is a closed van (planked red-brown body, iron roof with a ridge, three lit windows a side, a headlamp, buffers and couplers, two four-wheel bogies whose wheels turn as it rolls); it drives in on one rail, the turntable turns it the short way and it drives out forward on another. Smaller messages are open wagons carrying a glowing crate: one comes out of the back tunnel into the hub and goes back, two shunt in their chambers. The rails are heavier, with a bright worn head on a dark foot, so they read from the tunnel mouths to the table, whose own rails now lie along the car. The governor moved off the turntable onto the floor beside the pit, so the van on the table is seen and nothing sweeps through it; dithering is a little calmer for the finer pixel size. Room, light and camera as Z4. Sound: rock, brick, flagstones, timber, iron wheels on rail, brass wires and a ring overhead \u00b7 hall \u00b7 the van rolls in under the ring, turns and rolls out on a 13 s cycle; wagons shunt on 16 and 22 s cycles; the governor spins over the turntable at about one turn in 6 s Round 15, titles: the layer\u2019s name was added in the place in three variants, and the recommended one is shown by default. Round 17, titles: the boards hang square to the view, the letters are the game\u2019s title face at full sharpness, the threshold inlay was dropped, and the letter case can be changed.',
   layer: 'me-minix-kern', mode: 'amber', customPal: null,
   s2: { default: 1 },
   ramps: { void: [A0, A1], rock: [A0, A1, A2], floor: [A0, A1, A2, A3], wood: [A0, A1, A2], iron: [A0, A1, A2], brass: [A1, A2, A3], lamp: [A2, A3], flame: [A2, A3] },
   takes: [
-    { id: 'G1', name: 'The governor back at the centre', area: 'form', refs: ['r1', 'r5', 'r2'],
+    { id: 'G1', name: 'The governor at the centre, lower', area: 'form', refs: ['r1', 'r5', 'r2'],
       seen: 'A roundhouse is drawn round its turntable (r1, r2); Piranesi (r5) puts the great machine in the middle of the hall, with the space round it.',
-      rule: 'The governor is the hub\u2019s crown: it stands on the turntable\u2019s axis, above the table, not off to one side.',
-      apply: 'The governor (column, collars, flyballs, glass dome and crystal) on a hub plate over the turntable\u2019s centre at 4.3 m; the pendant lamp hung 1.4 m higher to clear its dome.' },
-    { id: 'G2', name: 'A gantry on splayed legs', area: 'form', refs: ['r2', 'r3', 'r1'],
-      seen: 'Yards and pitheads carry machines on iron trestles and headframes whose legs splay out to stand clear of the tracks (r2, r3).',
-      rule: 'Four iron legs, splayed, their feet on the floor between the tracks; girders from their knees to the centre; nothing on a car\u2019s path.',
-      apply: 'Legs at 24.5 and 142 degrees either side of the back spoke, feet at 6.6 m from the centre on plates, knees on a ring of 4.3 m at 3.9 m high, four girders to a hub plate and a knee brace each.' },
-    { id: 'G3', name: 'Cars pass under', area: 'motion', refs: ['r1', 'r12'],
-      seen: 'A car runs on under a gantry or a bridge, and that passing is what shows it is high.',
-      rule: 'The van and the table\u2019s post and handwheel pass under the gantry with a clear gap; the flyballs spin above it.',
-      apply: 'Girders at 3.75 to 4.07 m over a van 2.05 m high and a handwheel 3.25 m high; flyballs lowest at 5.0 m; legs at least 1.3 m from any track centreline (the van is 0.84 m half-wide).' },
+      rule: 'The governor is the hub\u2019s crown: it stands on the turntable\u2019s axis, above the table, and near enough the floor to belong to it (round 14: "bring it a bit closer to the ground").',
+      apply: 'The governor (column with a finial, collars, flyballs on hanging arms, glass dome and crystal) over the turntable\u2019s centre, about a metre lower than in round 13; the pendant lamp lowered with it and still clear of the dome.' },
+    { id: 'G2', name: 'Three wires, like the ring', area: 'form', refs: ['r2', 'r3', 'r1'],
+      seen: 'Pitheads and yards carry machines on thin iron frames you can see through (r2, r3); the round 13 ring already read as a drawn line.',
+      rule: 'The base is a wireframe in the ring\u2019s own metal and thickness (round 14: "just 3 wires is enough"): three wires from the floor, tied by the ring, sprouting into the column.',
+      apply: 'Three brass wires, each on an iron foot with a ferrule, on clear floor between the tracks: one behind the column, two flanking the front, none in the middle of the view; they bow in through the ring, cross over the handwheel, turn a little round the column and end in a light clamp band.' },
+    { id: 'G3', name: 'Cars pass under, nothing touches', area: 'motion', refs: ['r1', 'r12'],
+      seen: 'A car runs on under a bridge or a frame, and that passing is what shows the frame stands clear.',
+      rule: 'The van and the table\u2019s post and handwheel pass under the wires and the ring with a clear gap; the flyballs orbit above the wires; nothing passes through anything (round 14: "make sure no clipping issues are present").',
+      apply: 'Every gap computed over the whole cycle from the scene\u2019s coordinates: wires over the van and the handwheel, flyballs over the wires, the ring over the van, feet away from every track and the pit.' },
     { id: 'T1', name: 'A car, not a capsule', area: 'form', refs: ['r11', 'r12', 'r13'],
       seen: 'The pixel train scene draws a coach as a box, a row of lit windows, a roof line and small wheels; Monet\u2019s cars are dark boxes on rails; the choo-choo says train with wheels and a headlamp alone.',
       rule: 'Every moving message is a train car: a boxy body, a roof, wheels on bogies, couplers; nothing abstract on the rails.',
@@ -385,16 +459,21 @@ SCENES['me-minix-kern/z6-3t'] = {
     { label: 'cutaway from high and back (Z\u2019s pick)', cut: 1, ex: 0, ez: HUB.z - 28, eye: 24, vx: 150, vy: -5, f: 130, fl: [105, 160, 90, 210], pp: 40 },
   ],
   pick: 0,
-  pickWhy: 'Kept from Z5 so the change is comparable: the governor now rises behind the turntable\u2019s centre on its gantry, its legs straddling the tracks, while the van rolls in on the left rail; in the nearer motion shots the van visibly passes under the girders. (Z5: kept from Z4 (the owner: \u201cthat\u2019s fantastic\u201d): the van rolling in on the left rail and the turntable are both in view. The owner picked Z\u2019s shot 4 (low, from the ledge) but wanted the turntable not to fill the height: the room is now larger, so the camera sits back and the turntable, with tunnel mouths, walls and the pendant lamp, has space above and below it.',
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Hung nameboard', how: 'Round 17: cream capitals in the game\u2019s title face, painted with a dark drop shade on a dark plank board in a brass frame, hung square to the view on two chains from the roof over the left of the hub and lit by two hooded lamps on rods, like a railway station nameboard.', rec: true, why: 'It reads clearly in the upper left for the whole loop without covering the turntable, the governor or the van; its own lamps keep the letters even and crisp, and a hung, lit board belongs to a railway roundhouse.' },
+    { id: 'T2', name: 'Lantern sign', how: 'Round 17: an iron lantern box hung square to the view on chains over the right of the hub, the name in the game\u2019s title face cut through its face and glowing from the lamp inside, like a pierced tin lantern sign.' },
+  ],
+  pickWhy: 'The owner\u2019s pick (round 14 note on shot 1): the governor rises behind the turntable\u2019s centre on its three wires and ring, while the van rolls in on the left rail; in the nearer motion shots the van visibly passes under the ring. (Z5: kept from Z4 (the owner: \u201cthat\u2019s fantastic\u201d): the van rolling in on the left rail and the turntable are both in view. The owner picked Z\u2019s shot 4 (low, from the ledge) but wanted the turntable not to fill the height: the room is now larger, so the camera sits back and the turntable, with tunnel mouths, walls and the pendant lamp, has space above and below it.',
   landed: {
-    G1: 'yes: the governor stands on the gantry\u2019s hub plate over the table\u2019s centre; in the pick, seen from high on the ledge, it shows above and behind the table (perspective of a raised object), its dome against the portal; in the nearer motion shots it plainly sits over the table',
-    G2: 'partly: the four legs, ring and girders read clearly in the motion shots, feet on the floor between the rails; in the pick they are thin iron lines of the floor\u2019s own amber and read only as a frame round the governor',
-    G3: 'yes: in motion shots 3 and 4 the van rolls onto the table between the two front legs and under the ring, and turns beneath the governor with a clear gap; checked by coordinates too (girders 3.75 m over a 2.05 m van and a 3.25 m handwheel, legs 1.3 m or more from every track centre line)',
+    G1: 'yes: the governor stands over the table\u2019s centre, lower than before; in the pick its dome is against the portal and its flyballs just above the ring',
+    G2: 'partly: the two front wires sweep up from the floor through the ring and into the column, framing the turntable with the middle of the view clear; their feet sit just below the bottom of the picked frame, and the back wire is hidden behind the column',
+    G3: 'yes: in the motion shots the van rolls in under the ring and turns beneath the governor with a clear gap; checked by coordinates over the whole cycle too',
     T1: 'yes: the van reads as a railway van (box, roof, wheels, lit windows) about 35 px long in the pick; the wagons are smaller and read best at 450',
     T2: 'yes: the van\u2019s window row and headlamp are the brightest small marks on the floor',
     T3: 'partly: the rails show as bright lines from the left and back tunnels to the table; the right-hand rails are lost in the governor\u2019s shade',
     T4: 'yes: the van comes in lamp first, turns on the table and leaves forward; wheel spin is too small to see at 300',
-    T5: 'partly: nothing stands on the table or sweeps through the van, but the governor now rises over it on the gantry (Z6), so the table is seen through the legs and under the ring',
+    T5: 'partly: nothing stands on the table or sweeps through the van, but the governor rises over it, so the table is seen inside the ring, between the two front wires',
     N1: 'yes: floor 14.5 (was 11.5), wall 15.5, height 21, mouths 5.6 by 5.6; the turntable keeps its size, so it is a smaller part of the frame',
     N2: 'yes: the picked camera sits 5 units further from the turntable, low on the ledge, and wall, tunnel mouths and floor show above and below it',
     Z1: 'yes: the turntable is centred with the rails running to the tunnels; the cutaway shot is kept as the last thumb',

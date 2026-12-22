@@ -35,6 +35,14 @@ export function ramp(sh, mid, hi, n = 7) {
 export const coolOf = (r, to = '#3c5090', k = 0.34, sc = 0.9) => r.map((h) => toHex(mix3(hx(h), hx(to), k).map((v) => v * sc)));
 // the in-game dim (rule S2): quieter, same hue family (the 3d takes' `~s2` ramps)
 export const quietOf = (r, to = '#4d4844', k = 0.4, sc = 0.84) => r.map((h) => toHex(mix3(hx(h), hx(to), k).map((v) => v * sc)));
+// setS2Style('grey' | 'rich'): the in-game dim's style. grey (as the game): the S2 rows, each colour mixed toward grey.
+// rich (owner, 2026-12-22, round 18: "don't wash everything out"): the pixel's light is lowered and matched in its band's
+// own colours, so the set piece steps back darker with its hues, saturation and shading kept. The page sets rich on the
+// props page (the start of the grading pass).
+let S2STYLE = 'grey', RICHDIM = 0.74;
+// setRichDim(v): the rich dim's light, 0.3..1 (1 = no dim); the props page's visibility panel sets it per layer
+export function setRichDim(v) { if (!(v >= 0.3 && v <= 1)) throw new Error(`three kit: rich dim ${v}, want 0.3..1`); RICHDIM = v; }
+export function setS2Style(s) { if (s !== 'grey' && s !== 'rich') throw new Error(`three kit: S2 style ${s}, want grey or rich`); S2STYLE = s; }
 
 // ---- palette: bands of colours the post pass may use -------------------------------------------------------------------
 // bands: [{ name, ramps: [[hex…], …], cool = true, s2To = '#4d4844' }]. Band 0 is the background (sky): no edges, no AO.
@@ -306,7 +314,7 @@ function variant(m, fl) {
     const colour = m.map ? m.userData.flat : m.color.getHex();
     const v = key === 'flat' ? new THREE.MeshBasicMaterial({ color: colour, side: m.side }) : m.clone();
     if (key === 'untex') { v.map = null; v.color = new THREE.Color(colour); }
-    v.userData = { band: m.userData.band };
+    v.userData = { band: m.userData.band, prop: m.userData.prop, critter: m.userData.critter };
     vs[key] = v;
   }
   return vs[key];
@@ -328,12 +336,16 @@ void main() { vec3 n = normalize(vN); if (!gl_FrontFacing) n = -n; gl_FragColor 
 const POST_FS = `
 uniform sampler2D tColor, tId, tDepth, tPal;
 uniform mat4 invProj; uniform vec2 res;
-uniform float spread, grain, edge, crease, ao, s2, lit;
+uniform float spread, grain, edge, crease, ao, s2, lit, s2map, richDim;
 varying vec2 vUv;
 vec3 vpos(vec2 p) { vec2 uv = (p + 0.5) / res; float d = texture2D(tDepth, uv).x; vec4 v = invProj * vec4(uv * 2.0 - 1.0, d * 2.0 - 1.0, 1.0); return v.xyz / v.w; }
 float iz(vec2 p) { return 1.0 / max(1e-4, -vpos(p).z); }
 vec4 idAt(vec2 p) { return texture2D(tId, (p + 0.5) / res); }
-float band(vec2 p) { return floor(idAt(p).a * 255.0 + 0.5); }
+float rawBand(vec2 p) { return floor(idAt(p).a * 255.0 + 0.5); }
+// a prop's pixels carry band + 64 (mat userData.prop): they never take the in-game dim (their bloom is the page's, lastPropMask)
+float isProp(vec2 p) { return step(63.5, rawBand(p)); }
+float band(vec2 p) { return mod(rawBand(p), 32.0); } // + 32 an in-world indicator (mesh userData.fx), + 64 a prop, + 128 a critter
+float isFx(vec2 p) { return step(0.5, mod(floor(rawBand(p) / 32.0), 2.0)); }
 vec3 nrm(vec2 p) { return idAt(p).rgb * 2.0 - 1.0; }
 float bayer2(vec2 a) { a = floor(a); return fract(dot(a, vec2(0.5, a.y * 0.75))); }
 float bayer4(vec2 a) { return bayer2(0.5 * a) * 0.25 + bayer2(a); }
@@ -342,7 +354,7 @@ vec3 toSRGB(vec3 c) { c = max(c, 0.0); return mix(c * 12.92, 1.055 * pow(c, vec3
 void main() {
   vec2 p = floor(gl_FragCoord.xy);
   vec3 c = toSRGB(texture2D(tColor, vUv).rgb);
-  float b = band(p);
+  float b = band(p), prop = isProp(p);
   if (b > 0.5) {
     // silhouettes: this pixel is the near side of a depth jump (inverse depth is planar in screen space, so planes give 0)
     float z0 = iz(p), lx = 2.0 * z0 - iz(p - vec2(1, 0)) - iz(p + vec2(1, 0)), ly = 2.0 * z0 - iz(p - vec2(0, 1)) - iz(p + vec2(0, 1));
@@ -363,7 +375,10 @@ void main() {
   // the background (band 0) gets no grain and a gentler dither: a sky should stay quiet
   c += (h21(p) - 0.5) * grain * step(0.5, b);
   vec3 q = c + (bayer4(p) - 0.5) * spread * (b > 0.5 ? 1.0 : 0.6);
-  float row = b + (s2 > 0.5 ? 32.0 : 0.0), best = 1e9; vec3 outc = vec3(1.0, 0.0, 1.0);
+  // dimmed: the grey style matches the S2 row (as the game); the rich style lowers the light and matches the base row
+  bool dimmed = s2 > 0.5 && prop < 0.5 && isFx(p) < 0.5 && (s2map < 0.5 || b > 0.5); // rich: the sky keeps its colours (a ramp step turns its orange blue)
+  if (dimmed && s2map > 0.5) q *= richDim;
+  float row = b + (dimmed && s2map < 0.5 ? 32.0 : 0.0), best = 1e9; vec3 outc = vec3(1.0, 0.0, 1.0);
   for (int i = 0; i < 128; i++) {
     vec4 e = texture2D(tPal, vec2((float(i) + 0.5) / 128.0, (row + 0.5) / 64.0));
     if (e.a < 0.5) continue;
@@ -390,7 +405,7 @@ function stage(scale = 1) {
   const post = new THREE.ShaderMaterial({
     uniforms: { tColor: { value: rtColor.texture }, tId: { value: rtId.texture }, tDepth: { value: rtColor.depthTexture }, tPal: { value: null },
       invProj: { value: new THREE.Matrix4() }, res: { value: new THREE.Vector2(W, H) },
-      spread: { value: 0.07 }, grain: { value: 0.03 }, edge: { value: 0.45 }, crease: { value: 0.18 }, ao: { value: 0.35 }, s2: { value: 0 }, lit: { value: 1 } },
+      spread: { value: 0.07 }, grain: { value: 0.03 }, edge: { value: 0.45 }, crease: { value: 0.18 }, ao: { value: 0.35 }, s2: { value: 0 }, lit: { value: 1 }, s2map: { value: 0 }, richDim: { value: 0.74 } },
     vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
     fragmentShader: POST_FS, depthTest: false, depthWrite: false,
   });
@@ -434,6 +449,11 @@ function scaledStage(scale) {
 let SCALE = 1, HI = null;
 export function setScale(s) { if (!(s >= 1 && s <= 4)) throw new Error(`three kit: scale ${s}, want 1..4`); SCALE = s; }
 export const lastHi = () => HI;
+// lastPropMask(): the last frame's prop pixels (Uint8Array W*H, 1 = a prop, 2 = a critter), or null when it showed none
+let PROPMASK = null, FXMASK = null;
+export const lastPropMask = () => PROPMASK;
+// lastFxMask(): the in-world indicators' pixels (1 a prop an indicator marks, 2 the indicator's own shapes), or null
+export const lastFxMask = () => FXMASK;
 export const renderer = () => stage().r;
 
 // ---- material ids for the page (grade.js scopes ripple and haze by the engine's ramp ids) ----------------------------
@@ -481,23 +501,31 @@ export function frame(scene, camera, img, o) {
   }
   r.shadowMap.needsUpdate = true;
   r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); r.render(scene, camera);
-  const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b; };
-  for (const m of meshes) m.material = Array.isArray(m.material) ? m.material.map((x) => S.idMat(bandOf(x), x.side)) : S.idMat(bandOf(m.material), m.material.side);
+  const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b + (x.userData.prop ? (x.userData.critter ? 128 : 64) : 0); };
+  const fxb = (m) => (m.userData.fx ? 32 : 0); // an in-world indicator's mesh, or the prop it marks (props3t-fx.js)
+  for (const m of meshes) m.material = Array.isArray(m.material) ? m.material.map((x) => S.idMat(bandOf(x) + fxb(m), x.side)) : S.idMat(bandOf(m.material) + fxb(m), m.material.side);
   const fog = scene.fog; scene.fog = null;
   r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); r.render(scene, camera);
   scene.fog = fog;
   for (const m of meshes) m.material = m.userData.mat;
+  // the props' pixels (game size), for the page's bloom: read from the id pass when the scene holds any prop
+  PROPMASK = null; FXMASK = null;
+  if (meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop))) {
+    const ib = (S.ibuf ??= new Uint8Array(sw * sh * 4)); r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ib);
+    PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const a = ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3]; const i = y * W + x; PROPMASK[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; FXMASK[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; } // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
+  }
   const U = post.uniforms;
   U.tPal.value = o.pal.tex; U.invProj.value.copy(camera.projectionMatrixInverse);
   for (const k of ['spread', 'grain', 'edge', 'crease', 'ao']) if (o[k] !== undefined) U[k].value = o[k];
   const dim = typeof DIM === 'function' ? DIM() : 'game';
-  U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0;
+  U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0; U.s2map.value = S2STYLE === 'rich' ? 1 : 0; U.richDim.value = RICHDIM;
   if (TARGET) { // the band of every pixel, as the engine's ramp id
     const map = idsFor(o.pal, TARGET), ramp = TARGET.F.ramp, mask = o.mask, ib = (S.ibuf ??= new Uint8Array(sw * sh * 4));
     r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ib);
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
       const i = y * W + x; if (mask?.[i]) continue;
-      const id = map[ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3]]; if (id < 0) throw new Error('three kit: a pixel with an unknown band'); ramp[i] = id;
+      const id = map[ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3] & 31]; if (id < 0) throw new Error('three kit: a pixel with an unknown band'); ramp[i] = id;
     }
     ramp.kitIds = true;
   }
@@ -524,7 +552,7 @@ export function frame(scene, camera, img, o) {
     const pd = o.pal.tex.image.data, rowOff = U.s2.value ? 32 : 0, ib = S.ibuf, lum = (r, g, b) => 0.3 * r + 0.59 * g + 0.11 * b;
     for (const [i, dt] of shade) {
       if (mask?.[i]) continue;
-      const x = i % W, y = (i / W) | 0, band = ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3], p = i * 4, k = Math.max(0.35, 1 + dt * 1.1);
+      const x = i % W, y = (i / W) | 0, band = ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3] & 31, p = i * 4, k = Math.max(0.35, 1 + dt * 1.1);
       const r0 = d[p], g0 = d[p + 1], b0 = d[p + 2], l0 = lum(r0, g0, b0), tr = r0 * k, tg = g0 * k, tb = b0 * k;
       let best = -1, bd = 1e9;
       const pick = (row) => { for (let c = 0; c < PCOLS; c++) {

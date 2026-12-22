@@ -351,20 +351,95 @@ function buildThings(G) {
   crate(-4.6, -3.7, -3.2, -2.4, 0.55, MT.timber); crate(-4.4, -3.65, -2.8, -2.1, 0.9, MT.plank); crate(-10.2, -9.4, -4.6, -3.7, 0.7, MT.timber);
   crate(3.4, 4.3, -5.6, -4.8, 0.6, MT.plank);
 }
+// ---- titles (round 15): the layer's name made by the mill itself; every variant in its own group, one shown per frame --------
+const TITLE_TEXT = 'Bytecode', TITLE_REC = 'T2';
+const F35 = { B: ['110', '101', '110', '101', '110'], Y: ['101', '101', '010', '010', '010'], T: ['111', '010', '010', '010', '010'], E: ['111', '100', '110', '100', '111'], C: ['111', '100', '100', '100', '111'], O: ['111', '101', '101', '101', '111'], D: ['110', '101', '101', '101', '110'] };
+function grid35(lines) { // a 3x5 pixel face (drawn here: woven picks, punched holes); lines of capitals, one column and one row between
+  const rows = [];
+  lines.forEach((ln, li) => { if (li) rows.push(''); for (let r = 0; r < 5; r++) rows.push([...ln.toUpperCase()].map((ch) => { const g = F35[ch]; if (!g) throw new Error('bytecode title: no 3x5 glyph for ' + ch); return g[r]; }).join('0')); });
+  const w = Math.max(...rows.map((r) => r.length)), h = rows.length;
+  return { w, h, on: (x, y) => { const r = rows[y]; if (!r) return false; const o = (w - r.length) >> 1; return r[x - o] === '1'; } };
+}
+function gridFont(text, font) { // a canvas font, thresholded to its own pixel grid (fonts are loaded before scenes build)
+  const fam = font.match(/px\s+(.+)$/)[1];
+  if (!document.fonts.check(font)) throw new Error('bytecode title: font not loaded: ' + fam);
+  const c = document.createElement('canvas'); c.width = 400; c.height = 80; const g = c.getContext('2d');
+  g.font = font; g.textBaseline = 'alphabetic'; g.fillStyle = '#fff'; g.fillText(text, 4, 60);
+  const d = g.getImageData(0, 0, 400, 80).data; let x0 = 400, x1 = -1, y0 = 80, y1 = -1;
+  for (let y = 0; y < 80; y++) for (let x = 0; x < 400; x++) if (d[(y * 400 + x) * 4 + 3] > 127) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  if (x1 < 0) throw new Error('bytecode title: nothing drawn for ' + text);
+  return { w: x1 - x0 + 1, h: y1 - y0 + 1, on: (x, y) => x >= 0 && y >= 0 && x <= x1 - x0 && y <= y1 - y0 && d[((y + y0) * 400 + x + x0) * 4 + 3] > 127 };
+}
+function gridStack(gs, gap) { // grids one above the other, centred
+  const w = Math.max(...gs.map((q) => q.w)), h = gs.reduce((a, q) => a + q.h, 0) + gap * (gs.length - 1);
+  return { w, h, on: (x, y) => { let top = 0; for (const q of gs) { if (y < top + q.h) return q.on(x - ((w - q.w) >> 1), y - top); top += q.h + gap; } return false; } };
+}
+// a label texture: the grid at s texels a cell, padded; ground(x, y, W, H) and ink colours; mark(g, cx, cy, s) draws one lit cell
+function labelTex(gr, { s = 4, px = 2, py = 2, ground, ink, mark = null }) {
+  const W = (gr.w + px * 2) * s, H = (gr.h + py * 2) * s, c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+  const img = g.createImageData(W, H);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const v = ground(x, y, W, H), p = (y * W + x) * 4; img.data[p] = v[0]; img.data[p + 1] = v[1]; img.data[p + 2] = v[2]; img.data[p + 3] = 255; }
+  g.putImageData(img, 0, 0); g.fillStyle = ink;
+  for (let y = 0; y < gr.h; y++) for (let x = 0; x < gr.w; x++) if (gr.on(x, y)) { const cx = (x + px) * s, cy = (y + py) * s; if (mark) mark(g, cx, cy, s); else g.fillRect(cx, cy, s, s); }
+  const t = new THREE.CanvasTexture(c); t.magFilter = THREE.NearestFilter; t.minFilter = THREE.NearestFilter; t.generateMipmaps = false; t.colorSpace = THREE.SRGBColorSpace; t.userData.colour = true;
+  return { t, aspect: H / W };
+}
+const face = (G, x0, x1, y0, y1, z, m) => G.add(poly([[x0, y0, z], [x1, y0, z], [x1, y1, z], [x0, y1, z]], m, { uvFn: (q) => [(q[0] - x0) / (x1 - x0), (q[1] - y0) / (y1 - y0)], face: [0, 0, -1] }));
+function buildTitles(G, anim) {
+  const B = (n) => PAL.band(n), groups = {};
+  const grp = (id) => { const g = new THREE.Group(); G.add(g); groups[id] = g; return g; };
+  const TXT = TK.cased('bytecode', TITLE_TEXT, 'upper'), stamps = {};
+  // round 16 (owner: "make it a bit more readable from this angle, the distortion is quite noticeable"): T2 weaves the
+  // name in the game's title face (a screen-true stamp was tried and dropped: at this distance it overran the cloth)
+  const NAME = TK.cased('bytecode', TITLE_TEXT, 'as'), NM = TK.mask(NAME, { font: 'nullion' });
+  const clothGround = (x, y, W, H) => { const b = y < 4 || y >= H - 4; const k = 0.95 + ((x + y) % 4 < 2 ? 0.04 : -0.02); return (b ? hx('#cc3333') : hx('#ffeecc')).map((c) => c * k); };
+  const cloth = (g, L) => {
+    const x0 = -9.6, x1 = -5.6, zf = 6.2 - 0.17, top = 1.33, y0 = top - 1.03;
+    const m = mat(B('damask'), '#ffffff', { map: L.t, flat: '#ffcc99', side: THREE.DoubleSide });
+    g.add(poly([[x0, top, zf], [x1, top, zf], [x1, y0, zf - 0.02], [x0, y0, zf - 0.02]], m, { uvFn: (q) => [(q[0] - x0) / (x1 - x0), (q[1] - y0) / (top - y0)], face: [0, 0, -1] }));
+    g.add(poly([[x0, top, zf], [x1, top, zf], [x1, top + 0.02, 6.2 + 0.1], [x0, top + 0.02, 6.2 + 0.1]], m, { uvFn: () => [0.5, 0.995], face: [0, 1, 0] }));
+    return { x0, x1, zf, yc: (top + y0) / 2 };
+  };
+  const nmGrid = { w: NM.w, h: NM.h, on: (x, y) => x >= 0 && y >= 0 && x < NM.w && y < NM.h && NM.bits[y * NM.w + x] === 1 };
+  // T1: a signwriter's board, gilt letters on black, hung on two chains from the iron beam over the aisle
+  { const g = grp('T1'), L = labelTex(gridFont(TXT, '16px Silkscreen'), { s: 2, px: 3, py: 3, ground: (x, y, W, H) => ((x === 2 || x === W - 3 || y === 2 || y === H - 3) && x >= 2 && x <= W - 3 && y >= 2 && y <= H - 3 ? hx('#e0b030') : hx('#2c1a08').map((c) => c * (0.94 + (h2(x >> 3, y) - 0.5) * 0.1))), ink: '#f8d860' });
+    const x0 = -4.6, x1 = -1.0, y1 = 3.62, y0 = y1 - (x1 - x0) * L.aspect, z = 5.4;
+    bx(g, x0 - 0.04, x1 + 0.04, y0 - 0.04, y1 + 0.04, z - 0.03, z + 0.03, MT.timber, 0.5);
+    face(g, x0, x1, y0, y1, z - 0.035, mat(B('brass'), '#ffffff', { map: L.t, flat: '#2c1a08', side: THREE.DoubleSide }));
+    for (const x of [x0 + 0.3, x1 - 0.3]) { cyl(g, [x, y1 + 0.04, z], [x, CEIL - 0.45, z], 0.018, MT.ironDark, 4); bx(g, x - 0.05, x + 0.05, y1 + 0.04, y1 + 0.1, z - 0.04, z + 0.04, MT.ironDark, 0.2); } }
+  // T2: a finished length of cloth hung over the loom's front beam (the woven-silk picture of the Jacquard looms), the
+  // name woven into it in the title face, two threads a font pixel (round 16: was a 3x5 face that skewed into blocks)
+  { const g = grp('T2'), L = labelTex(nmGrid, { s: 4, px: 3, py: 2, ground: clothGround, ink: '#b02828' });
+    cloth(g, L); }
+  // T3: a blue enamel sign, the name in two lines, screwed to the brick pier between the big window and the wheel opening
+  { const g = grp('T3'), gr = grid35([TXT.slice(0, 4), TXT.slice(4)]);
+    const L = labelTex(gr, { s: 6, px: 2, py: 2, ground: (x, y, W, H) => (x < 3 || y < 3 || x >= W - 3 || y >= H - 3 ? hx('#88c0e0') : hx('#2c6890')), ink: '#e8f4fc' });
+    const x0 = -1.1, x1 = 2.1, y0 = 0.45, y1 = y0 + (x1 - x0) * L.aspect, z = 12.26;
+    bx(g, x0, x1, y0, y1, z, 12.3, MT.shutter, 0.5);
+    face(g, x0, x1, y0, y1, z - 0.005, mat(B('shutter'), '#ffffff', { map: L.t, flat: '#2c6890' }));
+    bx(g, 0.0, 2.1, y0 + 0.2, y1 - 0.2, 12.3, 12.5, MT.ironDark, 0.3); }
+  anim.push(() => {
+    const cur = window.SP_TITLE?.['bytecode'] ?? TITLE_REC;
+    if (!groups[cur]) throw new Error('bytecode title: no variant ' + cur);
+    for (const [id, g] of Object.entries(groups)) g.visible = id === cur;
+  });
+  return stamps;
+}
 // ---- the world, once; the sun is moved per shot --------------------------------------------------------------------------------
 let W0 = null;
+TK.onCase('bytecode', () => { W0 = null; });
 function world() {
   init(); if (W0) return W0;
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
   buildTerrain(G); buildMill(G); buildWheel(G, anim);
-  hero(G, anim, -10.0, 6.2); buildThings(G); buildExtras(G, anim);
+  hero(G, anim, -10.0, 6.2); buildThings(G); buildExtras(G, anim); const stamps = buildTitles(G, anim);
   for (let k = 0; k < 3; k++) loom(G, 4.8, 8.0, 0.4 + k * 3.6, 2.6, 3.6);
     for (let k = 0; k < 2; k++) loom(G, -10.4, -7.8, -2.6 + k * 2.6, 2.1, 3.6);
     const SUN = K.sun(scene, { toSun: [0.22, 0.55, 0.8], colour: 0xe4eeff, intensity: 3.4, centre: [0, 3, 6], size: 30, depth: 90, mapSize: 512, bias: -0.0006, normalBias: 0.04 });
   scene.add(new THREE.HemisphereLight(0xc4d8f8, 0xa87c50, 2.6));
   scene.fog = new THREE.Fog(0xb8d0e4, 90, 520);
   const sky = K.skyDome(scene, { top: '#4a82c0', mid: '#8cbce4', horizon: '#dceaf4', cloud: '#ffffff', cloudShade: '#a8bacc', cover: 0.6 });
-  W0 = { scene, SUN, update: (t) => { sky.t = t; for (const a of anim) a(t); } };
+  W0 = { scene, SUN, stamps, update: (t) => { sky.t = t; for (const a of anim) a(t); } };
   return W0;
 }
 function camFor(p) {
@@ -377,7 +452,9 @@ const DEG = Math.PI / 180;
 function setSun(L, toSun) { const d = new THREE.Vector3(toSun[0], toSun[1], -toSun[2]).normalize(), c = V(0, 3, 6); L.position.copy(c).addScaledVector(d, 45); L.updateMatrixWorld(); }
 function paint(img, fl, P, t, mask) {
   const w = world(); w.update(fl.motion === false ? 0 : t); setSun(w.SUN, P.sun ?? [0.22, 0.55, 0.8]);
-  return K.frame(w.scene, camFor(P), img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
+  const cam = camFor(P), ms = K.frame(w.scene, cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
+  w.stamps[window.SP_TITLE?.['bytecode'] ?? TITLE_REC]?.(img, cam);
+  return ms;
 }
 // the shots: a pinhole with a yaw, a sun for the time of day, and the floor the props stand on as screen rectangles
 const IN = [-0.3, 0.36, -0.85], OUT = [0.25, 0.5, 0.8], BACK = [0.6, 0.45, -0.5];
@@ -393,7 +470,7 @@ const THUMBS = [
 SCENES['bytecode/y3t'] = {
   name: 'The water mill, Y: richer (three.js)',
   title: 'Bytecode: the water mill at the valley floor, a Jacquard weaving floor driven by the river (three.js)',
-  card: 'Version Y (X made richer, round 9): same mill, same descent. Adds mixed materials (marble tile inlay, woven rug, leaded glass transom in a very big window, brass lamps, cloth bolts, cobbles, puddles that reflect the sky), seated trees with oaks, maples, rocks and meadow patches, shutters and brick arches, warm lamp pools against cool window light, and a glowing ribbon of punched cards strung across the hall. The Jacquard loom is the hero, framed low against the big window (the picked shot). X:  Band 2 of the mountain, the valley floor works: brick, cast iron, timber and water, lit by daylight through big openings, the slopes and the sky framed above. A brick mill beside the river: its weaving floor holds the tall Jacquard loom with the chain of punched cards turning one card a pick, rows of looms behind it, a line shaft and belts under the iron-beamed ceiling; through the river-side openings an iron overshot wheel turns on its axle, fed from a timber launder, and its gear drives the shaft. The cards are the instructions, the water is the power: bytecode, fed to a machine that weaves. Camera across the floor to the openings (A3T looked down a hall); other shots go outside to the bank, the wheel and the chimney end.',
+  card: 'Version Y (X made richer, round 9): same mill, same descent. Adds mixed materials (marble tile inlay, woven rug, leaded glass transom in a very big window, brass lamps, cloth bolts, cobbles, puddles that reflect the sky), seated trees with oaks, maples, rocks and meadow patches, shutters and brick arches, warm lamp pools against cool window light, and a glowing ribbon of punched cards strung across the hall. The Jacquard loom is the hero, framed low against the big window (the picked shot). X:  Band 2 of the mountain, the valley floor works: brick, cast iron, timber and water, lit by daylight through big openings, the slopes and the sky framed above. A brick mill beside the river: its weaving floor holds the tall Jacquard loom with the chain of punched cards turning one card a pick, rows of looms behind it, a line shaft and belts under the iron-beamed ceiling; through the river-side openings an iron overshot wheel turns on its axle, fed from a timber launder, and its gear drives the shaft. The cards are the instructions, the water is the power: bytecode, fed to a machine that weaves. Camera across the floor to the openings (A3T looked down a hall); other shots go outside to the bank, the wheel and the chimney end. Round 15, titles: the layer\'s name added in three variants (a gilt signboard on chains, woven into a cloth on the loom, an enamel sign on the pier); the recommended one, woven into the cloth, is shown by default.',
   layer: 'bytecode',
   mode: 'rgb6',
   ramps: R,
@@ -427,6 +504,12 @@ SCENES['bytecode/y3t'] = {
       seen: 'A mill is seen from inside, from the bank, from the yard.',
       rule: 'Thumbs differ in place and angle, not only lens: inside across, outside front, close on the loom, wheel face-on, gallery above, low, the gable end.',
       apply: 'A camera with a yaw about the vertical and a sun per shot; props stand on boards, bank or yard in each shot.' },
+  ],
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Gilt signboard on chains', how: 'A black signwriter\'s board with gilt letters, hung on two chains from the iron beam over the aisle.' },
+    { id: 'T2', name: 'Woven into the cloth', how: 'Round 16: the name woven in red into a length of cream cloth hung over the loom\u2019s front beam, after the silk pictures Jacquard looms wove from cards, now in the game\u2019s own title face, two threads a font pixel, so it no longer smears into skewed blocks.', rec: true, why: 'Your pick, readable from this angle: the cloth is still the mill\u2019s own, and the name reads as one word.' },
+    { id: 'T3', name: 'Enamel sign on the pier', how: 'A blue enamel sign with the name in two lines, screwed to the brick pier between the big window and the wheel opening, like a station sign.' },
   ],
   thumbs: THUMBS,
   pick: 5,

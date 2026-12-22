@@ -199,18 +199,112 @@ function buildLamps(G, anim) {
   const sh2 = K.shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.11, 0.07, 12, 1, true), MT.lampMetal)); sh2.position.set(0.1, 0.01, 0); L2.add(sh2);
   const P2 = new THREE.PointLight(0xffffff, 4.2, 8, 1.4); P2.castShadow = true; P2.shadow.mapSize.set(512, 512); P2.shadow.bias = -0.002; P2.shadow.normalBias = 0.03; P2.shadow.camera.near = 0.06; P2.position.set(0.12, -0.08, 0); L2.add(P2);
 }
+// ---- titles (round 15): the layer's name in the room, one group per variant and per name --------------------------------
+const TITLE_TEXT = { daily: 'Firmware', endless: 'UEFI' };
+// hand-made 5 x 7 dot-matrix capitals (the POST screen's face)
+const DOTS = {
+  F: ['11111', '10000', '10000', '11110', '10000', '10000', '10000'], I: ['01110', '00100', '00100', '00100', '00100', '00100', '01110'],
+  R: ['11110', '10001', '10001', '11110', '10100', '10010', '10001'], M: ['10001', '11011', '10101', '10101', '10001', '10001', '10001'],
+  W: ['10001', '10001', '10001', '10101', '10101', '10101', '01010'], A: ['01110', '10001', '10001', '11111', '10001', '10001', '10001'],
+  E: ['11111', '10000', '10000', '11110', '10000', '10000', '11111'], U: ['10001', '10001', '10001', '10001', '10001', '10001', '01110'],
+};
+// round 17: the dot capitals as a kit mask (5 x 7 a glyph, one column apart), for a texture at one texel a dot
+function dotMask(text) {
+  const n = [...text].length, w = n * 6 - 1, bits = new Uint8Array(w * 7);
+  [...text].forEach((ch, k) => { const rows = DOTS[ch]; if (!rows) throw new Error(`firmware/a3t titles: no dot glyph for ${ch}`); rows.forEach((r, j) => { for (let i = 0; i < 5; i++) if (r[i] === '1') bits[j * w + k * 6 + i] = 1; }); });
+  return { w, h: 7, bits };
+}
+// a face-on plane (normal -z in scene coords, toward the camera) from x0..x1, y0..y1 at depth z
+function facePlane(x0, x1, y0, y1, z, m) {
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, y1 - y0), m);
+  p.position.copy(V((x0 + x1) / 2, (y0 + y1) / 2, z)); p.receiveShadow = true; return p;
+}
+const TITLES = [
+  { id: 'T1', name: 'Enamel blade sign off the box wall', designed: 'upper',
+    how: 'Round 17: a bigger dark enamel plate in a raised steel frame with pale letters in the game\u2019s own title face, drawn about as fine as the screen shows, hung on two hooks from an arm bolted to the deposit-box wall near the camera and lit by its own hooded lamp, like a blade sign on a station platform.',
+    build(G, text) {
+      // round 17 (round 15 noted this was small, at the edge of readable): the letters are a kit face at about one texel a
+      // screen pixel, taller than before, on a plate sized from them; the lamp, not a glow, lights them
+      const m = TK.mask(text, T1FACE), t = 0.0131, pad = 5, z = 1.9, X0 = HWL + 0.04, X1 = X0 + (m.w + pad * 2) * t, Y1 = 1.85, Y0 = Y1 - (m.h + pad * 2) * t;
+      G.add(box(HWL, HWL + 0.02, Y1 - 0.02, 2.22, z - 0.06, z + 0.06, MT.kick));
+      G.add(box(HWL, X1 + 0.03, 2.11, 2.15, z - 0.018, z + 0.018, MT.lampMetal));
+      G.add(rod([HWL + 0.01, 2.0, z], [HWL + 0.3, 2.125, z], 0.012, MT.lampMetal, 4));
+      for (const x of [X0 + 0.07, X1 - 0.07]) G.add(rod([x, 2.11, z], [x, Y1 + 0.01, z], 0.008, MT.lampMetal, 4));
+      // the plate: a steel back, a raised frame round the enamel face
+      G.add(K.shadowed(box(X0 - 0.02, X1 + 0.02, Y0 - 0.02, Y1 + 0.02, z, z + 0.02, MT.kick)));
+      for (const [a, b, c, d] of [[X0 - 0.02, X1 + 0.02, Y1, Y1 + 0.02], [X0 - 0.02, X1 + 0.02, Y0 - 0.02, Y0], [X0 - 0.02, X0, Y0, Y1], [X1, X1 + 0.02, Y0, Y1]])
+        G.add(box(a, b, c, d, z - 0.014, z, MT.lampMetal));
+      const c = TK.canvasOf(m, { ink: '#ffffff', ground: '#262626', pad }), tx = TK.texture(THREE, c); tx.userData.colour = false;
+      G.add(facePlane(X0, X1, Y0, Y1, z - 0.002, mat(PAL.band('wheel'), '#86f4a6', { map: tx })));
+      // the sign's own lamp: a hooded bulb on a bent arm out in front of the plate's middle, a point light without shadows
+      const lx = (X0 + X1) / 2, ly = Y1 + 0.1, lz = z - 0.26;
+      G.add(rod([lx, 2.13, z], [lx, 2.13, lz + 0.02], 0.009, MT.lampMetal, 4), rod([lx, 2.13, lz + 0.02], [lx, ly + 0.04, lz], 0.009, MT.lampMetal, 4));
+      const hood = K.shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.06, 0.05, 10, 1, true), MT.lampMetal)); hood.position.copy(V(lx, ly + 0.02, lz)); G.add(hood);
+      const bb = new THREE.Mesh(new THREE.SphereGeometry(0.025, 8, 6), MT.bulb); bb.position.copy(V(lx, ly - 0.005, lz)); G.add(bb);
+      const pl = new THREE.PointLight(0xffffff, T1LAMP, 1.6, 1.4); pl.position.copy(V(lx, ly - 0.04, lz - 0.04)); G.add(pl);
+    } },
+  // T2's dot-matrix glyphs are hand-made capitals only: it keeps its case whatever the owner picks
+  { id: 'T2', name: 'Nameboard hung from a ceiling rib', designed: 'upper', fixedCase: true,
+    how: 'Round 17: a long steel nameboard with painted dot-matrix letters, now drawn a dot to a screen pixel, hung on two chains from a ceiling rib down the aisle and lit by the bracket lamp, like an aisle sign in a vault or a warehouse.',
+    build(G, text) {
+      const z = 7.2, wide = text.length > 5, X0 = wide ? -0.92 : -0.42, X1 = wide ? 1.52 : 1.02, Y0 = 1.86, Y1 = 2.42;
+      for (const x of [X0 + 0.12, X1 - 0.12]) for (let y = Y1; y < YC - 0.12; y += 0.06) G.add(box(x - 0.008, x + 0.008, y, y + 0.045, z + 0.1, z + 0.116, MT.lampMetal));
+      G.add(K.shadowed(box(X0, X1, Y0, Y1, z, z + 0.04, MT.kick)));
+      // round 17: the dot-matrix capitals at one texel a dot, about a screen pixel each from the camera, centred on the board
+      const dm = dotMask(text), c = TK.canvasOf(dm, { ink: '#ffffff', ground: '#242424', pad: 0 }), tex = TK.texture(THREE, c); tex.userData.colour = false;
+      const t = 0.05, cx = (X0 + X1) / 2, cy = (Y0 + Y1) / 2;
+      G.add(facePlane(X0, X1, Y0, Y1, z - 0.002, MT.lampMetal));
+      G.add(facePlane(cx - (dm.w * t) / 2, cx + (dm.w * t) / 2, cy - (dm.h * t) / 2, cy + (dm.h * t) / 2, z - 0.004, mat(PAL.band('wheel'), '#78f09c', { map: tex })));
+      // a 1 px-ish rim: top and bottom battens
+      G.add(box(X0 - 0.02, X1 + 0.02, Y1, Y1 + 0.03, z - 0.01, z + 0.05, MT.lampMetal), box(X0 - 0.02, X1 + 0.02, Y0 - 0.03, Y0, z - 0.01, z + 0.05, MT.lampMetal));
+    } },
+  { id: 'T3', name: 'Brass sign on a stand in the aisle', designed: 'upper',
+    how: 'Round 17: a cast plate with raised letters in the game\u2019s own title face, one block per letter pixel, on a two-legged floor stand beside the walkway, like the easel sign at the door of a bank vault.',
+    build(G, text) {
+      const z = 2.45, wide = text.length > 5, X0 = wide ? 0.12 : 0.5, X1 = wide ? 1.32 : 1.16, Y0 = 0.5, Y1 = 0.78;
+      // two legs on round feet, a crossbar
+      for (const x of [X0 + 0.1, X1 - 0.1]) {
+        G.add(rod([x, 0, z + 0.03], [x, Y1 - 0.02, z + 0.03], 0.014, MT.pipe, 6));
+        const foot = K.shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.07, 0.02, 12), MT.rim)); foot.position.copy(V(x, 0.01, z + 0.03)); G.add(foot);
+      }
+      G.add(rod([X0 + 0.1, 0.24, z + 0.03], [X1 - 0.1, 0.24, z + 0.03], 0.01, MT.pipe, 6));
+      G.add(K.shadowed(box(X0, X1, Y0, Y1, z, z + 0.025, MT.rim)));
+      // round 17: raised letters in the game's title face, one block per letter pixel (about a screen pixel each) standing
+      // proud of a dark ground inside the rim, catching the pendant lamp on their tops
+      const m = TK.mask(text, { font: 'nullion' }), t = 0.0168, cx = (X0 + X1) / 2, cy = (Y0 + Y1) / 2, lx = cx - (m.w * t) / 2, ly = cy + (m.h * t) / 2;
+      G.add(box(X0 + 0.03, X1 - 0.03, Y0 + 0.03, Y1 - 0.03, z - 0.003, z, MT.lampMetal));
+      const bl = K.boxes(MT.wheel);
+      for (let j = 0; j < m.h; j++) for (let i = 0; i < m.w; i++) if (m.bits[j * m.w + i]) bl.add(lx + i * t, lx + (i + 1) * t, ly - (j + 1) * t, ly - j * t, z - 0.012, z - 0.003);
+      G.add(bl.build());
+    } },
+];
+const TITLE_REC = 'T1';
+const T1FACE = { font: 'nullion' }, T1LAMP = 3.0;
+function buildTitles(G) {
+  const groups = {};
+  for (const v of TITLES) for (const mode of ['daily', 'endless']) {
+    const g = new THREE.Group(); g.name = `title ${v.id} ${mode}`; v.build(g, v.fixedCase ? TITLE_TEXT[mode].toUpperCase() : TK.cased('firmware', TITLE_TEXT[mode], v.designed)); G.add(g); (groups[v.id] ??= {})[mode] = g;
+  }
+  return () => {
+    const cur = window.SP_TITLE?.firmware ?? TITLE_REC, mode = window.SP_TITLE_MODE === 'endless' ? 'endless' : 'daily';
+    if (!groups[cur]) throw new Error(`firmware/a3t: no title variant ${cur}`);
+    for (const [id, gm] of Object.entries(groups)) for (const [md, g] of Object.entries(gm)) g.visible = id === cur && md === mode;
+  };
+}
 // one world per shot
 const worlds = new Map();
+TK.onCase('firmware', () => worlds.clear());
 function world(P) {
   init();
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
   if (P.mirror) G.scale.x = -1;                                               // the mirrored thumb: the whole room flips
   buildRoom(G); buildDoor(G, P.zc, anim); buildLamps(G, anim);
+  const showTitle = buildTitles(G);
   scene.add(new THREE.AmbientLight(0xffffff, 0.55));
   scene.fog = new THREE.Fog(0x020e06, 5, 19);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.mirror ? W - P.vx : P.vx, vy: P.vy, f: P.f, eye: EYE, near: 0.1, far: 60 });
-  const w = { scene, cam, update: (t, m) => { for (const a of anim) a(t, m); } };
+  const w = { scene, cam, update: (t, m) => { showTitle(); for (const a of anim) a(t, m); } };
   worlds.set(key, w); return w;
 }
 const shot = (P) => ({ vx: 100, vy: 80, f: 160, zc: 2.3, ...P });
@@ -223,7 +317,7 @@ function paint(img, fl, P, t, mask) {
 SCENES['firmware/a3t'] = {
   title: 'Firmware: inside the vault, in depth (three.js)',
   name: 'The vault door: textured (three.js)',
-  card: 'NEW (three.js): the same vault aisle as A3D, rebuilt as real 3D in three.js: the caged lamp and the bracket lamp are point lights with cube shadow maps, so the cage bars, the ceiling ribs, the conduit, the box doors and the door\u2019s tiers, bolts and spinner throw real shadows; brushed-steel, plate and box-door textures carry light noise, with screen AO, a 1 px edge, grain and a Bayer dither onto the four greens. The handwheel turns a third of a turn and the lamp swings. Round 12 (owner, via the audio session): the 24 bolts slide out into the rim a beat behind the wheel and back (16 s loop: out from 1.3 s, seated 5.8 s; back from 9.3 s, home 13.8 s), as base A\u2019s motion has them.',
+  card: 'NEW (three.js): the same vault aisle as A3D, rebuilt as real 3D in three.js: the caged lamp and the bracket lamp are point lights with cube shadow maps, so the cage bars, the ceiling ribs, the conduit, the box doors and the door\u2019s tiers, bolts and spinner throw real shadows; brushed-steel, plate and box-door textures carry light noise, with screen AO, a 1 px edge, grain and a Bayer dither onto the four greens. The handwheel turns a third of a turn and the lamp swings. Round 12 (owner, via the audio session): the 24 bolts slide out into the rim a beat behind the wheel and back (16 s loop: out from 1.3 s, seated 5.8 s; back from 9.3 s, home 13.8 s), as base A\u2019s motion has them. Round 15 (titles): the layer\u2019s name was added to the room in three variants (an enamel blade sign, a hung nameboard, a brass floor sign); the recommended one is shown by default.',
   layer: 'firmware', mode: 'green', customPal: null,
   s2: base.s2,
   ramps: SCENES['firmware/a3d'].ramps,
@@ -259,6 +353,8 @@ SCENES['firmware/a3t'] = {
   ],
   thumbs: SCENES['firmware/a3d'].thumbs,
   pick: 0, pickWhy: 'Same as A3D, so the two renderers can be compared shot for shot.',
+  titleCase: true,
+  titles: TITLES.map(({ build, designed, fixedCase, ...v }) => (v.id === TITLE_REC ? { ...v, rec: true, why: 'It hangs near and square to the camera in the dark upper left, clear of the door and the props; it is now bigger, its letters crisp and pale on dark enamel and lit by its own hooded lamp, so the name reads plainly the whole loop.' } : v)),
   landed: {
     DT1: 'yes: rim, 24 round bolts with dark gaps, studs, hub and the spinner read as a wheel foreshortened in the wall; the spinner is less crisp than A3D\u2019s, as its own shadow falls on the hub',
     DT2: 'yes: the deeper tiers show their sides and the lamp\u2019s shadow steps across them',

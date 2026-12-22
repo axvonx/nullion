@@ -131,7 +131,7 @@ function cableTube0(a, b, sag, r0, r1, seg = 40) {
   for (let i = 0; i < seg; i++) for (let k = 0; k < S; k++) { const a0 = i * S + k, a1 = i * S + ((k + 1) % S), b0 = a0 + S, b1 = a1 + S; idx.push(a0, b0, a1, a1, b0, b1); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); K.worldUV(g, 1, 1); return g;
 }
-let CAB = [], LIGHTS = [];
+let CAB = [], LIGHTS = [], HERO_DISH = null;
 function cableTube(a, b, sag, r0, r1, seg = 40) { CAB.push({ a, b, sag, r0, r1 }); return cableTube0(a, b, sag, r0, r1, seg); }
 // the cloud sea: a lumpy sheet whose tops catch the sun; x, z extent, base y
 function cloudSea(m, { x = 500, z0 = 1, z1 = 900, y = -30, amp = 3.2, seed = 1 } = {}) {
@@ -170,15 +170,17 @@ function crowd(pts, mats, coats) {
 // ---- the scene wrapper: one world per shot, painted through the kit's frame ---------------------------------------------------
 function defineScene(id, def) {
   const worlds = new Map(); let ST = null;
+  if (def.titleCase) TK.onCase(def.layer, () => worlds.clear());
   const state = () => ST ??= def.init();
   const world = (P) => { const key = JSON.stringify(P); if (!worlds.has(key)) worlds.set(key, def.build(P, state())); return worlds.get(key); };
   function paint(img, fl, P, t, mask) {
     const w = world(P);
+    { const ids = Object.keys(w.titles); if (ids.length) { const cur = window.SP_TITLE?.[def.layer] ?? def.titleRec; if (!w.titles[cur]) throw new Error(`${id}: no title ${cur}`); for (const k of ids) w.titles[k].visible = k === cur; } }
     w.update(fl.motion === false ? 0 : t);
     return K.frame(w.scene, w.cam, img, { fl, pal: state().PAL, mask, spread: 0.08, grain: 0.03, edge: 0.45, crease: 0.18, ao: 0.4, ...(def.post ?? {}) });
   }
   SCENES[id] = {
-    name: def.name, title: def.title, card: def.card, layer: def.layer, mode: 'full', ramps: def.R, s2: { default: 0.84 },
+    name: def.name, title: def.title, card: def.card, titles: def.titles, titleCase: def.titleCase, layer: def.layer, mode: 'full', ramps: def.R, s2: { default: 0.84 },
     takes: def.takes, thumbs: def.thumbs, pick: def.pick, pickWhy: def.pickWhy, landed: def.landed,
     render() { return { L: { amb: 0.4, key: { dir: [-0.5, -0.5, -0.6], i: 0.8 }, points: [], haze: { pos: 0.72, amt: 0.4 } }, notes: [], keepOut: def.keepOut ?? [{ x: 0, y: 0, w: 300, h: 30 }] }; },
     postSnap(img, fl, P, t, ex) { paint(img, fl, P, t, ex?.propMask); },
@@ -364,8 +366,10 @@ const SHOTS = {
       // the line down from the mast to the station roof, a guyed brace, and cable along the ground to the door
       C.rod(M.iron, [SX - 4.5, gy(SX - 4.5, ZS + 3) + 11.8, ZS + 3], [SX + 2, gy(SX + 4, ZS) + 5, ZS + 1], 0.04, 4);
       C.rod(M.iron, [SX - 4.5, gy(SX - 4.5, ZS + 3) + 11.8, ZS + 3], [SX - 11, gy(SX - 11, ZS - 2) + 0.3, ZS - 3], 0.04, 4);
-      const w = weather(scene, anim, M, SX + 11, gy(SX + 11, ZS + 5), ZS + 5, 4.2);
-      flagOn(scene, anim, M, SX + 11.05, gy(SX + 11, ZS + 5) + 3.3, ZS + 5, 1.5, 0.9, 1);
+      // round 16 (owner: "the hut seems to be slightly obscured by that flag in front, just give it a nudge"): the weather
+      // mast and its flag stand 3.5 m further right, clear of the hut's end
+      const w = weather(scene, anim, M, SX + 14.5, gy(SX + 14.5, ZS + 5), ZS + 5, 4.2);
+      flagOn(scene, anim, M, SX + 14.55, gy(SX + 14.5, ZS + 5) + 3.3, ZS + 5, 1.5, 0.9, 1);
       for (const [x, z, r] of [[-3.5, 9.5, 0.9], [3.6, 12, 1.0], [-6.5, 10, 0.7], [1.5, 26, 1.6], [-26, 16, 1.8], [-2, 40, 2.4]]) boulder(C, M.rock, x, gy(x, z) - 0.15, z, r * 1.2, r * 0.8, r, x + z);
       ctx.smoke = st.smoke;
       plumes(scene, anim, M, { x0: 4, x1: 9, y0: 0.1, y1: 0.7, z0: 6, z1: 30 }, 14, 4, [1, 0.1, 0.4]);
@@ -528,7 +532,7 @@ function extras(ctx, S, cfg) {
     for (let k = 1; k < n; k++) { const u = k / n, px = mixn(a[0], b[0], u), py = mixn(a[1], b[1], u) - 0.5 * 4 * u * (1 - u), pz = mixn(a[2], b[2], u); const g = new THREE.ConeGeometry(0.16, 0.4, 3); g.rotateX(Math.PI); g.translate(px, py - 0.2, -pz); C.geo(cols[k % 4], g, { uv: [1, 1] }); }
   }
   if (cfg.s === 'ridge' || cfg.s === 'door') { crystals(C, M, 4.2, H(4.2, 5.0), 5.0, 8, 3); crystals(C, M, -2.6, H(-2.6, 3.4), 3.4, 5, 8); }
-  if (cfg.s === 'ridge') hero(C, M, scene, 5.8, H(5.8, 18) + 0.1, 18, 5.2);
+  if (cfg.s === 'ridge') { hero(C, M, scene, 5.8, H(5.8, 18) + 0.1, 18, 5.2); ctx.heroDish = HERO_DISH; }
   // drift ridges across the near ledge
   for (const [x, z, r, h] of [[-2.5, 2.2, 1.1, 0.22], [2, 3.6, 0.9, 0.2], [0.5, 5.4, 1.3, 0.24], [-6.5, 7.6, 1.0, 0.26]]) { const g = new THREE.SphereGeometry(1, 10, 6); g.scale(r, h, r * 0.4); g.translate(x, H(x, z), -z); C.geo(M.snowR, g, { uv: [3, 3] }); }
 }
@@ -544,7 +548,7 @@ function hero(C, M, scene, x, y, z, r = 4.3) {
   for (const s of [-1, 1]) C.rod(M.iron, [s * 0.9, r * 0.92, 0], [s * 1.2, r * 1.35, 0.4], 0.14, 5);
   C.pop();
   const p = [x, y + r * 1.4, z + 0.3], aim = [-0.28, 0.42, -0.86];
-  dish(C, M, p, r, aim);
+  dish(C, M, p, r, aim); HERO_DISH = { p, aim, r };
   const a = new THREE.Vector3(aim[0], aim[1], -aim[2]).normalize(), R = r * 1.45, ang = Math.asin(r / R), depth = R * (1 - Math.cos(ang)), c = V(...p).addScaledVector(a, R - depth * 0.5);
   const rimC = V(...p).addScaledVector(a, R - depth * 0.5 + (R * Math.cos(ang) - (R - depth * 0.5)) * 0 );
   // rings on the bowl (rib bands) and the neon rim
@@ -562,11 +566,104 @@ function crystals(C, M, x, y, z, n = 7, seed = 3) {
   const R0 = rng(seed);
   for (let i = 0; i < n; i++) { const L = 0.5 + R0() * 1.1, w = 0.1 + R0() * 0.12, g = new THREE.ConeGeometry(w, L, 5); g.translate(0, L / 2, 0); g.rotateZ((R0() - 0.5) * 0.9); g.rotateX((R0() - 0.5) * 0.9); g.translate(x + (R0() - 0.5) * 1.1, y - 0.1, -(z + (R0() - 0.5) * 0.7)); C.geo(M.crystal, g, { uv: [1, 1] }); }
 }
+
+// ---- titles (round 15): the layer's name built into the ridge shot, one group per variant; paint() shows only the chosen one
+const TITLE_REC = 'T1';
+// lettering on a canvas, snapped to two colours (no grey fringes for the palette to pick odd colours from); w x h texels
+function letterTex(text, { w, h, family, weight = 700, fg, bg, fill = 0.7, fitW = 0.92, track = 0.12, cx = 0.5, cy = 0.5, bandH = h }) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d');
+  g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff';
+  // fit: the cap height fills `fill` of the band, then squeeze sideways if the word is wider than `fitW` of the width
+  g.font = `${weight} 100px ${family}`; const cap = g.measureText('E').actualBoundingBoxAscent; if (!(cap > 0)) throw new Error(`internet/y3t: font did not measure: ${family}`);
+  const size = (100 * fill * bandH) / cap; g.font = `${weight} ${size}px ${family}`;
+  const adv = [...text].map((ch) => g.measureText(ch).width), gap = track * size, tw = adv.reduce((a, b) => a + b, 0) + gap * (text.length - 1);
+  const sx = Math.min(1, (fitW * w) / tw), capH = g.measureText('E').actualBoundingBoxAscent;
+  g.save(); g.translate(w * cx - (tw * sx) / 2, h * cy + capH / 2); g.scale(sx, 1); g.textBaseline = 'alphabetic';
+  let x = 0; [...text].forEach((ch, i) => { g.fillText(ch, x, 0); x += adv[i] + gap; }); g.restore();
+  const img = g.getImageData(0, 0, w, h), F = new THREE.Color(fg), Bc = new THREE.Color(bg);
+  const fgc = [F.r, F.g, F.b].map((v) => Math.round(v * 255)), bgc = [Bc.r, Bc.g, Bc.b].map((v) => Math.round(v * 255));
+  for (let i = 0; i < img.data.length; i += 4) { const on = img.data[i] > 110, q = on ? fgc : bgc; img.data[i] = q[0]; img.data[i + 1] = q[1]; img.data[i + 2] = q[2]; img.data[i + 3] = 255; }
+  g.putImageData(img, 0, 0);
+  const t = new THREE.CanvasTexture(c); t.magFilter = THREE.NearestFilter; t.minFilter = THREE.NearestFilter; t.generateMipmaps = false;
+  t.colorSpace = THREE.SRGBColorSpace; t.userData.colour = true; return t;
+}
+const letterMat = (band, text, o) => mat(band, '#ffffff', { map: letterTex(text, o), flat: o.bg, side: THREE.DoubleSide });
+// a flat quad with the lettering, its front facing the camera side (scene -z); corners in scene coords: centre, width, height, yaw
+function signFace(C, m, cx, cy, cz, w, h, yaw = 0) {
+  C.push(cx, cy, cz, yaw);
+  const g = new THREE.PlaneGeometry(w, h); C.geo(m, g); // PlaneGeometry faces three +z, i.e. toward the camera
+  C.pop();
+}
+function buildTitles(ctx, PAL) {
+  const { scene, M, H } = ctx, out = {};
+  const B = (n) => PAL.band(n);
+  const group = (id, fn) => { const g = new THREE.Group(), C = Coll(); fn(C, g); C.flush(g); scene.add(g); out[id] = g; };
+  if (ctx.shot !== 'ridge') return out;
+  const TXT = TK.cased('internet', 'Internet', 'upper');
+  // round 16 (owner: "the text font ... can be more readable"): T1's plank carries the name in the game's title face
+  const nameMask = TK.mask(TK.cased('internet', 'Internet', 'as'), { font: 'nullion' });
+  // T1: a rifugio's nameboard: a long dark plank with cream painted letters, stood on the front slope of the hut roof on two iron posts
+  group('T1', (C) => {
+    const SX = -15, ZS = 14, y0 = H(SX + 4, ZS) + 0.15; C.push(SX, y0, ZS);
+    const x0 = 0.3, x1 = 8.2, yb = 3.62, yt = 5.2, zb = 0.42;
+    C.box(M.woodD, x0, x1, yb, yt, zb, zb + 0.09, { uv: [1, 1] });
+    C.box(M.wood, x0 - 0.06, x1 + 0.06, yt, yt + 0.08, zb - 0.03, zb + 0.12, { uv: [1, 1] });
+    for (const px of [1.4, 7.1]) { C.rod(M.iron, [px, yb - 0.35, zb + 0.15], [px, yt - 0.1, zb + 0.15], 0.05, 5); C.rod(M.iron, [px, yt - 0.3, zb + 0.15], [px, 3.95, 1.4], 0.035, 4); }
+    const c0 = TK.canvasOf(nameMask, { ink: '#ecd3a0', shadow: '#1a100a', pad: 0 }), bw = Math.max(c0.width + 6, Math.round((c0.height + 4) * (x1 - x0) / (yt - yb))), bh = Math.round(bw * (yt - yb) / (x1 - x0));
+    const cv = document.createElement('canvas'); cv.width = bw; cv.height = bh; const cg = cv.getContext('2d'); cg.fillStyle = '#3a2616'; cg.fillRect(0, 0, bw, bh); cg.drawImage(c0, Math.floor((bw - c0.width) / 2), Math.floor((bh - c0.height) / 2));
+    const m = mat(B('wood'), '#ffffff', { map: TK.texture(THREE, cv), flat: '#3a2616', side: THREE.DoubleSide });
+    signFace(C, m, (x0 + x1) / 2, (yb + yt) / 2, zb - 0.002, x1 - x0 - 0.08, yt - yb - 0.08);
+    C.pop();
+  });
+  // T2: a yellow alpine waymark (the Swiss hiking signpost): an arrow-shaped arm on a grey pole on the ledge, pointing out to the line
+  group('T2', (C) => {
+    const x = -0.6, z = 5.6, y = H(x, z), top = y + 2.45;
+    C.rod(M.iron, [x, y - 0.2, z], [x, top + 0.12, z], 0.06, 6); C.box(M.iron, x - 0.08, x + 0.08, top + 0.12, top + 0.16, z - 0.08, z + 0.08);
+    const w = 3.3, h = 0.7, tip = 0.36, yc = top - 0.45, xl = x - 0.12, z0 = z - 0.07;
+    const pts = [[xl, yc - h / 2, z0], [xl + w - tip, yc - h / 2, z0], [xl + w, yc, z0], [xl + w - tip, yc + h / 2, z0], [xl, yc + h / 2, z0]];
+    const m = letterMat(B('paint'), TXT, { w: 300, h: 64, family: '"Silkscreen"', fg: '#14120e', bg: '#e8bc28', fill: 0.7, fitW: 0.86, cx: 0.45, track: 0.1 });
+    const uvFn = (p) => [(p[0] - xl) / w, (p[1] - (yc - h / 2)) / h];
+    C.geo(m, K.poly(pts, m, { face: [0, 0, -1], uvFn }).geometry);
+    C.geo(M.yellow, K.poly(pts.map(([a, b, c]) => [a, b, c + 0.06]), M.yellow, { face: [0, 0, 1], uv: [1, 1] }).geometry);
+    for (let k = 0; k < pts.length; k++) { const a = pts[k], b = pts[(k + 1) % pts.length]; C.geo(M.yellow, K.poly([a, b, [b[0], b[1], b[2] + 0.06], [a[0], a[1], a[2] + 0.06]], M.yellow, { uv: [1, 1] }).geometry); }
+    C.box(M.iron, x - 0.09, x + 0.09, yc - 0.2, yc + 0.2, z - 0.01, z + 0.05); // the clamp
+  });
+  // T3: the great dish's name painted across its face in red, as the big Earth-station dishes carry theirs; same bowl, lettered
+  group('T3', (C, grp) => {
+    const { p, aim, r } = ctx.heroDish, R = r * 1.45, ang = Math.asin(r / R), a = new THREE.Vector3(aim[0], aim[1], -aim[2]).normalize();
+    const g = dishGeo(R, ang); g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, -1, 0), a));
+    const depth = R * (1 - Math.cos(ang)), c = V(...p).addScaledVector(a, R - depth * 0.5 + 0.05); g.translate(c.x, c.y, c.z);
+    const rt = new THREE.Vector3(0, 1, 0).cross(a).normalize(), up = a.clone().cross(rt), o = V(...p), P = g.attributes.position, uv = new Float32Array(P.count * 2);
+    for (let i = 0; i < P.count; i++) { const d = new THREE.Vector3(P.getX(i), P.getY(i), P.getZ(i)).sub(o); uv[i * 2] = d.dot(rt) / (2 * r) + 0.5; uv[i * 2 + 1] = d.dot(up) / (2 * r) + 0.5; }
+    g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+    const m = letterMat(B('paint'), TXT, { w: 320, h: 320, family: '"Silkscreen"', fg: '#a82a24', bg: '#f2efe6', fill: 0.85, bandH: 50, fitW: 0.9, cy: 0.66, track: 0.1 });
+    const mesh = new THREE.Mesh(g, m); mesh.castShadow = true; mesh.receiveShadow = true; grp.add(mesh);
+  });
+  // T4: hillside letters (the Hollywood sign, the painted letters on Western hills): red-painted panel letters, each built from
+  // blocks, sunk into and stood on the snow face of the far peak at right, where the cables go
+  group('T4', (C) => {
+    const GL = { I: ['.###.', '..#..', '..#..', '..#..', '..#..', '..#..', '.###.'], N: ['#...#', '##..#', '#.#.#', '#..##', '#...#', '#...#', '#...#'],
+      T: ['#####', '..#..', '..#..', '..#..', '..#..', '..#..', '..#..'], E: ['#####', '#....', '#....', '####.', '#....', '#....', '#####'],
+      R: ['####.', '#...#', '#...#', '####.', '#.#..', '#..#.', '#...#'] };
+    const cw = 1.6, ch = 1.85, f = 124, vy = 86, eye = 1.7;
+    [...'INTERNET'].forEach((L, i) => { // hand-built capitals only: this variant keeps its case
+      const sx = 235 + i * 8.2, k = (sx - 150) / f; let z = 0;
+      for (let zz = 40; zz < 400; zz += 1) { const x = k * zz, sy = vy - ((H(x, zz) - eye) / zz) * f; if (sy <= 76) { z = zz; break; } }
+      if (!z) throw new Error('internet/y3t: no slope for the hillside letters');
+      const x = k * z, y = H(x, z) - 0.6, yaw = Math.atan2(x, z) / DEG;
+      C.push(x, y, z, yaw);
+      GL[L].forEach((row, r) => [...row].forEach((on, q) => { if (on === '#') C.box(M.red, (q - 2.5) * cw, (q - 1.5) * cw, (6 - r) * ch, (7 - r) * ch, 0, 0.8, { uv: [1, 1] }); }));
+      C.pop();
+    });
+  });
+  return out;
+}
 function build(P, { PAL, MT, T }) {
   const S = SHOTS[P.s]; if (!S) throw new Error(`internet/y3t: no shot ${P.s}`);
   const cfg = { ...S, ...P }, scene = new THREE.Scene(), C = Coll(), anim = [], ctx = { scene, C, anim, M: MT, H: S.H };
   CAB = []; LIGHTS = []; ctx.shot = P.s;
   S.build(ctx); extras(ctx, S, cfg);
+  const titles = buildTitles(ctx, PAL);
   const G = new THREE.Group(); C.flush(G); scene.add(G);
   { // packets of data crossing the cables: glowing beads that ride the same catenaries
     const beads = []; CAB.forEach((c, ci) => { const n = Math.max(2, Math.min(5, Math.round(Math.hypot(c.b[0] - c.a[0], c.b[2] - c.a[2]) / 40))); for (let k = 0; k < n; k++) beads.push([c, (k + ci * 0.37) / n]); });
@@ -587,13 +684,19 @@ function build(P, { PAL, MT, T }) {
   scene.fog = new THREE.Fog(0xb4d2ec, 55, 780);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: cfg.vx, vy: cfg.vy, f: cfg.f, eye: cfg.eye, far: 3000 });
   if (ctx.smoke) smokeAt(scene, anim, MT, ctx.smoke, 7);
-  return { scene, cam, update: (t) => { for (const a of anim) a(t); } };
+  return { scene, cam, titles, update: (t) => { for (const a of anim) a(t); } };
 }
 defineScene('internet/y3t', {
   name: 'The summit relay Y: richer (three.js)',
   title: 'Internet: the ridge-top relay above the clouds (three.js)',
-  layer: 'internet', R, init, build,
-  card: 'Y = X made richer: the same ridge-top relay above the clouds, now with wind-rippled snow tinted blue in the hollows and warm in the sun, a quoined stone hut with icicles, lit windows that pool amber on the snow, frozen pools that mirror the sky, striped marker poles and a pennant line on the ledge, a cool rim light, deeper blue haze between peaks, and glowing packets riding the cables (the blend: the line really carries data). Was: NEW (three.js), band 1 (summit and slopes), the top of the mountain: a relay station on a snow ridge above a sea of cloud. A stone hut under a snow-loaded slate roof, a red-and-white lattice mast with dishes and panel antennas, and cables strung from pylon to pylon across the gaps to far peaks that stand out of the cloud. Made of snow, grey rock, timber and painted iron under full open daylight and sky; the camera stands on the ridge with the outside world below and ahead. Idea: the internet is the outside, reached by lines that cross empty air from peak to peak.',
+  layer: 'internet', R, init, build, titleRec: TITLE_REC, titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Nameboard on the hut roof', how: 'Round 16: a long dark plank stood on two iron posts on the front of the hut roof, like the name across a mountain refuge, the name painted cream in the game\u2019s own title face; the weather mast and its flag moved right, clear of the hut.', rec: true, why: 'It names the one building on the summit the way a mountain hut is named, sits large and square to us against the snowy roof, and nothing crosses it.' },
+    { id: 'T2', name: 'Yellow waymark on the ledge', how: 'A yellow arrow-shaped hiking sign with black letters on a grey pole in the snow in front of us, pointing out toward the line, like an alpine trail signpost.' },
+    { id: 'T3', name: 'Painted on the great dish', how: 'The name painted in red across the face of the big white dish, as the large earth-station dishes carry their names.' },
+    { id: 'T4', name: 'Hillside letters on the far peak', how: 'Big red panel letters standing on the snow face of the far peak where the cables go, like the Hollywood sign on its hill.' },
+  ],
+  card: 'Y = X made richer: the same ridge-top relay above the clouds, now with wind-rippled snow tinted blue in the hollows and warm in the sun, a quoined stone hut with icicles, lit windows that pool amber on the snow, frozen pools that mirror the sky, striped marker poles and a pennant line on the ledge, a cool rim light, deeper blue haze between peaks, and glowing packets riding the cables (the blend: the line really carries data). Was: NEW (three.js), band 1 (summit and slopes), the top of the mountain: a relay station on a snow ridge above a sea of cloud. A stone hut under a snow-loaded slate roof, a red-and-white lattice mast with dishes and panel antennas, and cables strung from pylon to pylon across the gaps to far peaks that stand out of the cloud. Made of snow, grey rock, timber and painted iron under full open daylight and sky; the camera stands on the ridge with the outside world below and ahead. Idea: the internet is the outside, reached by lines that cross empty air from peak to peak. Round 15, titles: the layer\'s name is built into the ridge shot in four variants (a nameboard on the hut roof, a yellow waymark, the name painted on the great dish, hillside letters on the far peak); the recommended nameboard is shown by default.',
   takes: [
     { id: 'XI1', name: 'A hut under snow, a mast beside it', area: 'form', refs: ['r1', 'r6'], seen: 'A small stone-built building at the end of a cable run (r6) and a lone building under snow on a high ridge (r1).', rule: 'One low stone hut with a snow-loaded slate roof, a chimney, door and windows; a red-and-white lattice mast with dishes next to it.', apply: 'Merged boxes and rods; the roof is a slate gable under a slightly smaller snow gable.' },
     { id: 'XI2', name: 'Cables peak to peak', area: 'form', refs: ['r1', 'r5', 'r6'], seen: 'Lines drawn across empty space between high points (r1, r5); the cable station at its far end (r6).', rule: 'Pylons stand on far peaks; two or three cables sag between them and the mast, fatter with distance so they stay a pixel wide.', apply: 'Tapered tube geometry along catenaries from the mast top to pylons placed on the peaks.' },

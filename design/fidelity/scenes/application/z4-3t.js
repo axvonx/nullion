@@ -176,6 +176,7 @@ function crowd(pts, mats, coats) {
 function defineScene(id, def) {
   const worlds = new Map(); let ST = null;
   const state = () => ST ??= def.init();
+  if (def.titleCase) TK.onCase(def.layer, () => worlds.clear());
   const world = (P) => { const key = JSON.stringify(P); if (!worlds.has(key)) worlds.set(key, def.build(P, state())); return worlds.get(key); };
   function paint(img, fl, P, t, mask) {
     const w = world(P);
@@ -184,7 +185,7 @@ function defineScene(id, def) {
   }
   SCENES[id] = {
     name: def.name, title: def.title, card: def.card, layer: def.layer, mode: 'full', ramps: def.R, s2: { default: 0.84 },
-    takes: def.takes, thumbs: def.thumbs, pick: def.pick, pickWhy: def.pickWhy, landed: def.landed,
+    titles: def.titles, titleCase: def.titleCase, takes: def.takes, thumbs: def.thumbs, pick: def.pick, pickWhy: def.pickWhy, landed: def.landed,
     render() { return { L: { amb: 0.4, key: { dir: [-0.5, -0.5, -0.6], i: 0.8 }, points: [], haze: { pos: 0.72, amt: 0.4 } }, notes: [], keepOut: def.keepOut ?? [{ x: 0, y: 0, w: 300, h: 30 }] }; },
     postSnap(img, fl, P, t, ex) { paint(img, fl, P, t, ex?.propMask); },
     paint,
@@ -522,10 +523,86 @@ const SHOTS = {
     },
   },
 };
+// ---- titles (round 15): the layer's name built into the station shot, several variants; only the chosen one shows ----------
+const TITLE_REC = 'T4';
+const enforce = (ok, msg) => { if (!ok) throw new Error(msg); };
+// hand-made 4x5 capitals (I and T narrower) for letters built from boxes
+const GLYPH = {
+  A: ['.##.', '#..#', '####', '#..#', '#..#'], P: ['###.', '#..#', '###.', '#...', '#...'], L: ['#...', '#...', '#...', '#...', '####'],
+  I: ['#', '#', '#', '#', '#'], C: ['.###', '#...', '#...', '#...', '.###'], T: ['###', '.#.', '.#.', '.#.', '.#.'],
+  O: ['.##.', '#..#', '#..#', '#..#', '.##.'], N: ['#..#', '##.#', '#.##', '#..#', '#..#'],
+};
+// the cells of a word in GLYPH capitals: [[col, row]] with row 0 at the top, and the word's width in cells (gap 1)
+function glyphCells(word) {
+  const cells = []; let x = 0;
+  for (const ch of word) { const g = GLYPH[ch]; enforce(g, 'application titles: no glyph for ' + ch);
+    g.forEach((r, row) => [...r].forEach((c, col) => { if (c === '#') cells.push([x + col, row]); })); x += g[0].length + 1; }
+  return { cells, w: x - 1 };
+}
+// a colour canvas texture with text, nearest-filtered; draw(g, w, h) paints it. The flat colour stands in when textures are off.
+function canvasColourTex(w, h, draw) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); g.imageSmoothingEnabled = false; draw(g, w, h);
+  const t = new THREE.CanvasTexture(c); t.magFilter = THREE.NearestFilter; t.minFilter = THREE.LinearFilter; t.generateMipmaps = false; t.colorSpace = THREE.SRGBColorSpace; t.userData.colour = true;
+  return t;
+}
+function fontOk(font) { enforce(document.fonts.check(font), 'application titles: font not loaded: ' + font); return font; }
+// centred text fitted to the box: largest size up to maxPx whose width fits w - 2 * padX
+function fitText(g, text, family, weight, w, h, maxPx, padX) {
+  let px = maxPx; for (; px > 6; px--) { g.font = `${weight} ${px}px ${family}`; if (g.measureText(text).width <= w - 2 * padX) break; }
+  fontOk(`${weight} ${px}px ${family}`); g.font = `${weight} ${px}px ${family}`; g.textAlign = 'center'; g.textBaseline = 'middle'; return px;
+}
+function buildTitles(ctx) {
+  const { scene, anim, M } = ctx, groups = {};
+  const grp = (id) => { const g = new THREE.Group(); g.name = 'title-' + id; scene.add(g); groups[id] = g; return g; };
+  const B = (n) => ctx.PAL.band(n);
+  if (ctx.shot === 'station') {
+    // T1: rooftop letters: red-painted iron capitals standing on a frame on the hall's front roof slope
+    { const g = grp('T1'), C = Coll(), { cells, w } = glyphCells('APPLICATION'), cs = 0.385, x0 = -21.3, yb = 10.05, z = 31.0, th = 0.3;
+      enforce(x0 + w * cs < -2.4, 'application T1: the letters run behind the dock cabin');
+      for (const [cx, cy] of cells) C.box(M.red, x0 + cx * cs, x0 + (cx + 1) * cs, yb + (4 - cy) * cs, yb + (5 - cy) * cs, z, z + th);
+      // the frame: two rails behind the letters, legs down to the roof (roof surface at z: eave 8.4 at 28.8, ridge 11.4 at 34.5)
+      const roofY = (zz) => 8.4 + (zz - 28.8) / 5.7 * 3 + 0.15;
+      for (const yy of [yb + 0.35, yb + 1.45]) C.box(M.iron, x0 - 0.2, x0 + w * cs + 0.2, yy, yy + 0.12, z + th, z + th + 0.12);
+      C.box(M.iron, x0 - 0.2, x0 + w * cs + 0.2, roofY(z + 0.4) - 0.05, yb, z + 0.25, z + 0.45);
+      for (let k = 0; k <= 5; k++) { const xx = x0 + (w * cs) * k / 5; C.box(M.iron, xx - 0.07, xx + 0.07, roofY(z + 0.5), yb + 1.6, z + th + 0.12, z + th + 0.26); }
+      C.flush(g); }
+    // T2: an enamel station nameboard (blue, white capitals, white rim) on two iron posts at the left of the plaza
+    { const g = grp('T2'), C = Coll(), x0 = -17.6, x1 = -8.4, y0 = 2.35, y1 = 3.6, z = 14.5;
+      const tx = canvasColourTex(256, 36, (q, W, Hh) => { q.fillStyle = '#2c64b0'; q.fillRect(0, 0, W, Hh); q.fillStyle = '#f4f0e6'; q.fillRect(0, 0, W, 2); q.fillRect(0, Hh - 2, W, 2); q.fillRect(0, 0, 2, Hh); q.fillRect(W - 2, 0, 2, Hh);
+        fitText(q, 'APPLICATION', 'Silkscreen', 700, W, Hh, 28, 8); q.fillStyle = '#f4f0e6'; q.fillText('APPLICATION', W / 2, Hh / 2 + 1); });
+      const mE = mat(B('paint'), '#ffffff', { map: tx, flat: MID.blue, phong: true, shininess: 50, specular: 0x404040 });
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, y1 - y0), mE); pl.position.copy(V((x0 + x1) / 2, (y0 + y1) / 2, z - 0.06)); g.add(pl);
+      C.box(M.blue, x0, x1, y0, y1, z - 0.04, z + 0.06); C.box(M.iron, x0 - 0.05, x1 + 0.05, y1, y1 + 0.08, z - 0.08, z + 0.1);
+      for (const px of [x0 + 0.6, x1 - 0.6]) { C.rod(M.iron, [px, 0, z + 0.2], [px, y1 + 0.1, z + 0.2], 0.09, 6); C.box(M.stone, px - 0.3, px + 0.3, 0, 0.3, z - 0.1, z + 0.5); }
+      C.flush(g); g.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }); }
+    // T3: a lit box sign standing on the hall's ridge: a dark box with letters of lamps, on iron legs over the snow.
+    // Round 16 (owner: "make it a bit larger"): the box is 1.4 times as tall and runs 4 m further along the ridge.
+    // T4: the same box, its lamps laid out in the game's title face (TK 'nullion'), in title case unless the owner picks one.
+    // lampSign(id, cells, w, h): cells [[col,row]] row 0 at top, w x h the grid
+    const lampSign = (id, cells, w, h, inset = 1) => {
+      const g = grp(id), C = Coll(), x0 = -28.0, x1 = -4.2, y0 = 12.0, y1 = 15.2, z = 34.3, cp = 8, padX = 2, padY = 1.5;
+      const tx = canvasColourTex((w + padX * 2) * cp, (h + padY * 2) * cp, (q) => { q.fillStyle = '#000000'; q.fillRect(0, 0, 9999, 9999); q.fillStyle = '#ffffff';
+        for (const [cx, cy] of cells) q.fillRect((cx + padX) * cp + inset, (cy + padY) * cp + inset, cp - 2 * inset, cp - 2 * inset); });
+      const mL = mat(B('glass'), '#1c1a20', { map: tx, flat: '#1c1a20' }); mL.emissive = new THREE.Color(0xfff0c0); mL.emissiveMap = tx;
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, y1 - y0), mL); pl.position.copy(V((x0 + x1) / 2, (y0 + y1) / 2, z - 0.01)); g.add(pl);
+      C.box(M.dark, x0 - 0.15, x1 + 0.15, y0 - 0.15, y1 + 0.15, z, z + 0.4);
+      for (let k = 0; k <= 5; k++) { const xx = x0 + 0.4 + (x1 - x0 - 0.8) * k / 5; C.box(M.iron, xx - 0.08, xx + 0.08, 11.2, y0, z + 0.1, z + 0.26); }
+      C.box(M.iron, x0, x1, 11.2, 11.35, z + 0.05, z + 0.3);
+      C.flush(g);
+    };
+    const maskCells = (m) => { const cells = []; for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) cells.push([x, y]); return { cells, w: m.w, h: m.h }; };
+    { const t3 = TK.cased('application', 'Application', 'upper');
+      const c = t3 === 'APPLICATION' ? { ...glyphCells('APPLICATION'), h: 5 } : maskCells(TK.mask(t3, { font: 'nullion' }));
+      lampSign('T3', c.cells, c.w, c.h); }
+    { const c = maskCells(TK.mask(TK.cased('application', 'Application', 'title'), { font: 'nullion' })); lampSign('T4', c.cells, c.w, c.h, 0); }
+  }
+  // the titles live in the station shot only (the picked one); the other shots carry none
+  anim.push(() => { const cur = window.SP_TITLE?.['application'] ?? TITLE_REC; if (!Object.keys(groups).length) return; enforce(groups[cur], 'application: unknown title ' + cur); for (const [id, g] of Object.entries(groups)) g.visible = id === cur; });
+}
 function build(P, { PAL, MT, T }) {
   const S = SHOTS[P.s]; if (!S) throw new Error(`application/z4-3t: no shot ${P.s}`);
-  const scene = new THREE.Scene(), C = Coll(), anim = [], ctx = { scene, C, anim, M: MT, H: S.H };
-  S.build(ctx); const G = new THREE.Group(); C.flush(G); scene.add(G);
+  const scene = new THREE.Scene(), C = Coll(), anim = [], ctx = { scene, C, anim, M: MT, H: S.H, shot: P.s, PAL };
+  S.build(ctx); buildTitles(ctx); const G = new THREE.Group(); C.flush(G); scene.add(G);
   scene.add(terrain(sym(330, 1.1, 0.8), geom(0.3, 700, 1.06), S.H, MT.ground, { col: groundCol, uv: [3.2, 3.2] }));
   const sky = K.skyDome(scene, { top: '#2e6cb8', mid: '#7cbcec', horizon: '#dcf0fa', cloud: '#ffffff', cloudShade: '#b2c8de', cover: 0.62 });
   anim.push((t) => { sky.t = t; });
@@ -539,8 +616,14 @@ function build(P, { PAL, MT, T }) {
 defineScene('application/z4-3t', {
   name: 'The alpine station, Z4: cabins go the whole line (three.js)',
   title: 'Application: the cable-car station and high street on the slope (three.js)',
-  layer: 'application', R, init, build,
-  card: 'Z4 (round 11): Z with the cabins travelling the whole cable. Every line now runs terminal to terminal with a two-lane cable and a bullwheel at each end: a cabin rides out on one lane, swings half a circle round the wheel (turning with it) and rides back on the other; none fades out in mid-air (a line that ends off the frame edge ends there, not in the sky). The drive tower and its far pylon, and two side lines, each carry the wheels on a mast with an arm. Z (round 10): Y with the cabins animated (they ride the cable out of the tower top and fade in and out at the ends, and the big dock cabin sways on its hanger), each its own colour (red, yellow, green, cream, and a blue dock cabin), and turned about 30 degrees so a corner and a side show instead of one flat face; the cabin gets a door and mullions so the angle reads. Y (round 9): X made richer and turned summer: the cable-car plaza and high street among rolling green hills, hay fields and wildflower meadows, no people. Adds marble, brass, enamel, glass, striped cloth awnings, lit app tiles, cobbles, flower boxes, bunting, hedges, a still pond, and a big enamel hero cabin on a marble dock beside the terminal. X was: NEW (three.js), band 1 (summit and slopes), daylight on the upper slope: the busy top of the mountain where people arrive and go about their errands. A cable-car terminal with a cabin docked, a rack railway at its platform, a high street of timber shopfronts and kiosks each with its own awning and sign (each one an app), cabins riding the cable up the hill and people strolling between. Made of painted timber, slate, flagstone and snow under open sun, with pines and peaks behind. Idea: an application is somewhere you go to do one thing, and everything here is a destination with a door and a sign. Sound: timber, enamel, brass, marble, iron cable, cloth awnings, grass · open air · cabins ride the cables and swing round the bullwheels (a lap of about 27 s on the main line, 21 to 23 s on the side lines), flags ripple (about 1 s), the dock cabin sways (5 to 7 s), the train rocks (25 s) and the pond water moves.',
+  layer: 'application', R, init, build, titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Letters on the station roof', how: 'Red iron capitals stand on a frame along the front of the station hall roof, like the name letters on a mountain station or hotel roof.' },
+    { id: 'T2', name: 'Enamel station sign', how: 'A blue enamel nameboard with white capitals on two iron posts at the left of the square, like a railway platform sign.' },
+    { id: 'T3', name: 'Lamp sign on the station roof', how: 'Round 16, larger: a dark sign box on iron legs along the ridge of the station hall, 1.4 times as tall and longer (leftward, clear of the hall), its capitals made of lamps, like the lit name signs on hotel and station roofs.' },
+    { id: 'T4', name: 'Lamp sign in the title face', how: 'T3\u2019s larger box, its lamps laid out in the game\u2019s own title face, in title case: more lamps per letter, so the letters are rounder and finer.', rec: true, why: 'The same larger lit box you chose, with lamps set solid in the game\u2019s own face: it reads as a word at a glance, where the four-lamp capitals read letter by letter.' },
+  ],
+  card: 'Z4 (round 11): Z with the cabins travelling the whole cable. Every line now runs terminal to terminal with a two-lane cable and a bullwheel at each end: a cabin rides out on one lane, swings half a circle round the wheel (turning with it) and rides back on the other; none fades out in mid-air (a line that ends off the frame edge ends there, not in the sky). The drive tower and its far pylon, and two side lines, each carry the wheels on a mast with an arm. Z (round 10): Y with the cabins animated (they ride the cable out of the tower top and fade in and out at the ends, and the big dock cabin sways on its hanger), each its own colour (red, yellow, green, cream, and a blue dock cabin), and turned about 30 degrees so a corner and a side show instead of one flat face; the cabin gets a door and mullions so the angle reads. Y (round 9): X made richer and turned summer: the cable-car plaza and high street among rolling green hills, hay fields and wildflower meadows, no people. Adds marble, brass, enamel, glass, striped cloth awnings, lit app tiles, cobbles, flower boxes, bunting, hedges, a still pond, and a big enamel hero cabin on a marble dock beside the terminal. X was: NEW (three.js), band 1 (summit and slopes), daylight on the upper slope: the busy top of the mountain where people arrive and go about their errands. A cable-car terminal with a cabin docked, a rack railway at its platform, a high street of timber shopfronts and kiosks each with its own awning and sign (each one an app), cabins riding the cable up the hill and people strolling between. Made of painted timber, slate, flagstone and snow under open sun, with pines and peaks behind. Idea: an application is somewhere you go to do one thing, and everything here is a destination with a door and a sign. Sound: timber, enamel, brass, marble, iron cable, cloth awnings, grass · open air · cabins ride the cables and swing round the bullwheels (a lap of about 27 s on the main line, 21 to 23 s on the side lines), flags ripple (about 1 s), the dock cabin sways (5 to 7 s), the train rocks (25 s) and the pond water moves. Titles added (round 15, titles): three ways to carry the name of the layer in the station shot, and the recommended one, the lamp sign on the roof, is shown by default.',
   takes: [
     { id: 'ZA1', name: 'Cabins ride the whole line and turn round', area: 'motion', refs: ['r1', 'r5'], seen: 'Traffic along lines (r1, r5); a gondola swings round its terminal wheel (r1).', rule: 'Cabins never fade: they ride out on one lane, go round a bullwheel at the terminal and back on the other, each its own colour.', apply: 'shuttle(): two lane cables, a wheel disc at each end, cabins on a stadium path with the turn built in; masts carry the wheels.' },
     { id: 'ZA2', name: 'Cabins seen at a slight angle', area: 'form', refs: ['r1', 'r6'], seen: 'A cabin seen at a corner shows two faces (r1, r6).', rule: 'Every cabin is yawed about 30 degrees on its hanger; a door and mullions give each face something to read.', apply: 'cabinGroup yaw on an inner group; the hero cabin built as its own hung group.' },

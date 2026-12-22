@@ -408,13 +408,100 @@ function buildExtras(G, tr) {
   for (const x of [-34, 6, 40]) { bx(G, x - 0.15, x + 0.15, RIVER_Y, RIVER_Y + 2.2, 26.9, 27.2, MT.ironDark, 0.3); lampBall(G, x, RIVER_Y + 2.4, 27.05, 0.28); }
   redLight(G, 6, RIVER_Y + 3, 26.5, 50, 24);
 }
+// ---- the titles (round 15): the layer's name in the house, one group per variant and per name ------------------------------------
+const TITLE_TEXT = { daily: 'Runtime', endless: 'Garbage collector' };
+// the text as a bitmap of glyph pixels (Silkscreen is drawn on its own pixel grid, thresholded so no edge pixel is half on)
+function glyphs(lines, font = '700 8px Silkscreen', lh = 8) {
+  const c = document.createElement('canvas'), g = c.getContext('2d'); g.font = font;
+  const ws = lines.map((l) => Math.round(g.measureText(l).width)), W = Math.max(...ws) + 8, H = lh * lines.length + 12;
+  c.width = W; c.height = H; g.font = font; g.fillStyle = '#fff'; g.textBaseline = 'top';
+  lines.forEach((l, i) => g.fillText(l, 4 + Math.floor((W - 8 - ws[i]) / 2), 4 + i * lh));
+  const d = g.getImageData(0, 0, W, H).data; let x0 = W, x1 = -1, y0 = H, y1 = -1;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (d[(y * W + x) * 4 + 3] > 127) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  if (x1 < 0) throw new Error('runtime/z4-3t: title font drew nothing (fonts not loaded?)');
+  const w = x1 - x0 + 1, h = y1 - y0 + 1, on = new Uint8Array(w * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) on[y * w + x] = d[((y + y0) * W + x + x0) * 4 + 3] > 127 ? 1 : 0;
+  return { w, h, on };
+}
+const splitName = (text) => text.split(' '); // the text arrives cased (TK.cased in buildTitles)
+// round 16 (owner: "less blocky, more readable"): a face from the titles kit at about one texel a screen pixel
+const kitGlyphs = (lines, o) => { const m = TK.lines(lines, o, 2); return { w: m.w, h: m.h, on: m.bits }; };
+// T1 and T4's enamel board: lettering gl on white with a dark rule, sized so the board stays about 5.4 m long
+function enamelBoard(G, gl) {
+  const pad = 3, px = Math.min(0.1, 5.4 / (gl.w + pad * 2));
+  const { tex, w, h } = boardTex(gl, pad, { ink: 0.12, ground: 1, rule: 0.12 }), wM = w * px, hM = h * px;
+  const m = mat(PAL.band('enamel'), '#f4f6fa', { map: tex });
+  const X = 0.5, yTop = 9.05, zc = 6.4;
+  faceX(G, m, X + 0.03, yTop - hM / 2, zc, wM, hM);
+  bx(G, X - 0.03, X + 0.02, yTop - hM - 0.03, yTop + 0.03, zc - wM / 2 - 0.03, zc + wM / 2 + 0.03, MT.ironDark, 0.5);
+  for (const z of [zc - wM / 2 + 0.3, zc + wM / 2 - 0.3]) bx(G, X - 0.02, X + 0.02, yTop + 0.03, 9.4, z - 0.02, z + 0.02, MT.ironDark, 0.3);
+}
+// a board face: the glyphs on a ground, one texel per glyph pixel, a pad and a thin border line; values are brightness in one band
+function boardTex(gl, pad, { ink, ground, rule = null, padY = pad }) {
+  const w = gl.w + pad * 2, h = gl.h + padY * 2, c = document.createElement('canvas'); c.width = w; c.height = h;
+  const g = c.getContext('2d'), img = g.createImageData(w, h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const gx = x - pad, gy = y - padY, isInk = gx >= 0 && gy >= 0 && gx < gl.w && gy < gl.h && gl.on[gy * gl.w + gx];
+    const onRule = rule !== null && (x === 0 || y === 0 || x === w - 1 || y === h - 1);
+    const v = Math.round(255 * (isInk ? ink : onRule ? rule : ground)), p = (y * w + x) * 4;
+    img.data[p] = img.data[p + 1] = img.data[p + 2] = v; img.data[p + 3] = 255;
+  }
+  g.putImageData(img, 0, 0);
+  const t = new THREE.CanvasTexture(c); t.magFilter = THREE.NearestFilter; t.minFilter = THREE.NearestFilter; t.generateMipmaps = false; t.colorSpace = THREE.SRGBColorSpace;
+  return { tex: t, w, h };
+}
+// a flat textured face toward +x (the camera of the picked shot looks down -x), centred at (x, yc, zc), width along +z
+function faceX(G, m, x, yc, zc, wM, hM) { const me = new THREE.Mesh(new THREE.PlaneGeometry(wM, hM), m); me.rotation.y = Math.PI / 2; me.position.copy(V(x, yc, zc)); G.add(me); return me; }
+const TITLES = [
+  { id: 'T1', name: 'Enamel nameboard over the belt', designed: 'as', how: 'Round 16, finer: a white enamel board with dark letters in the game\u2019s own title face, like a railway platform nameboard, hung on two short chains from the nearest roof truss over the picking belt.', rec: true,
+    why: 'It is the biggest and plainest, dark on white in the lamplight right over the belt, and it leaves the bright doorway and the hole in view; the title face is drawn about a texel a screen pixel, so the letters are round rather than blocks.',
+    build(G, text) { enamelBoard(G, kitGlyphs(splitName(text), { font: 'nullion' })); } },
+  { id: 'T4', name: 'Enamel nameboard, serif', designed: 'title', how: 'The same enamel board with the name in a bold book serif at full detail, as a painted signwriter would set it.',
+    build(G, text) { enamelBoard(G, kitGlyphs(splitName(text), { font: 'TeX Gyre Termes', weight: 700, px: 18, threshold: 0.45 })); } },
+  { id: 'T2', name: 'Gilt letters on the truss', designed: 'upper', how: 'Gilded letters on a dark timber board fixed along the middle roof truss across the whole hall, like a ship\'s carved nameboard, with two small lamps over it.',
+    build(G, text) {
+      const lines = splitName(text), gl = glyphs(lines, '8px Silkscreen', 7), cap = lines.length > 1 ? 0.6 : 0.72, px = cap / 5;
+      const { tex, w, h } = boardTex(gl, 2, { ink: 1, ground: 0.2, rule: 0.55, padY: lines.length > 1 ? 1 : 2 }), wM = w * px, hM = h * px;
+      const m = mat(PAL.band('brass'), '#f0c050', { map: tex });
+      const X = -3.06, yTop = 9.6, zc = 4.0, [ZB, ZF] = HZ;
+      bx(G, X - 0.06, X, yTop - hM - 0.04, yTop, ZB - 0.3, ZF - 0.3, MT.timberD, 0.6);
+      faceX(G, m, X + 0.01, yTop - hM / 2 - 0.02, zc, wM, hM);
+      for (const z of [zc - 2.6, zc + 2.6]) { bar(G, [X, yTop + 0.1, z], [X + 0.7, yTop + 0.35, z], 0.05, 0.05, MT.ironDark); lampBall(G, X + 0.7, yTop + 0.25, z, 0.1, MT.glowWin); warmLight(G, X + 0.9, yTop + 0.1, z, 16, 5); }
+    } },
+  { id: 'T3', name: 'Painted on the gallery floor', designed: 'upper', how: 'Long white letters painted on the gallery boards just ahead, stretched like a road marking so they read from where you stand.',
+    build(G, text) {
+      const lines = splitName(text), gl = glyphs(lines, lines.length > 1 ? '8px Silkscreen' : '700 8px Silkscreen'), z0 = 7.8, z1 = 9.75, cw = (z1 - z0) / gl.w;
+      const dFar = lines.length > 1 ? 4.9 : 4.6, dNear = 3.5, iF = 1 / dFar, iN = 1 / dNear, xAt = (k) => 6 - 1 / (iF + (iN - iF) * k / gl.h);
+      const m = mat(PAL.band('enamel'), '#d8dce4');
+      const n = gl.on.reduce((a, b) => a + b, 0), me = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), m, n), o = new THREE.Object3D(); me.receiveShadow = true;
+      let k = 0;
+      for (let j = 0; j < gl.h; j++) for (let i = 0; i < gl.w; i++) if (gl.on[j * gl.w + i]) {
+        const xa = xAt(j), xb = xAt(j + 1), z = z0 + (i + 0.5) * cw;
+        o.position.copy(V((xa + xb) / 2, GY + 0.006, z)); o.scale.set(xb - xa, 0.012, cw); o.updateMatrix(); me.setMatrixAt(k++, o.matrix);
+      }
+      G.add(me);
+    } },
+];
+const TITLE_REC = TITLES.find((v) => v.rec).id;
+function buildTitles(G) {
+  const out = [];
+  for (const v of TITLES) for (const mode of ['daily', 'endless']) { const g = new THREE.Group(); g.visible = false; G.add(g); v.build(g, TK.cased('runtime', TITLE_TEXT[mode], v.designed)); out.push([v.id, mode, g]); }
+  return out;
+}
+function showTitle(groups) { // read at render time: the page switches these without rebuilding
+  const cur = window.SP_TITLE?.['runtime'] ?? TITLE_REC, mode = window.SP_TITLE_MODE === 'endless' ? 'endless' : 'daily';
+  if (!TITLES.some((v) => v.id === cur)) throw new Error('runtime/z4-3t: no title variant ' + cur);
+  for (const [id, md, g] of groups) g.visible = id === cur && md === mode;
+}
 // ---- the world, once; the sun is moved per shot -----------------------------------------------------------------------------------
 let W0 = null;
+TK.onCase('runtime', () => { W0 = null; });
 function world() {
   init(); if (W0) return W0;
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
   buildTerrain(G); buildHouse(G, anim); buildBins(G); buildStack(G);
   const tr = buildTrestle(G); buildLumps(G, anim, tr); buildExtras(G, tr);
+  const titles = buildTitles(G);
   // the river and its quay, as at bytecode
   bx(G, -60, 60, RIVER_Y - 0.4, 0, QZ, QZ + 0.7, MT.stone, 1.2); bx(G, -60, 60, -0.1, 0.35, QZ - 0.05, QZ + 0.35, MT.stoneTop, 1.2);
   RIVER = K.waterSurface(-400, 400, QZ + 0.7, RIVER_Z1 + 2, RIVER_Y, MT.water, MT.foam, { edges: 's', edgeW: 0.25 }); G.add(RIVER.group);
@@ -423,7 +510,7 @@ function world() {
   scene.add(new THREE.HemisphereLight(0x6a84c8, 0x2a2438, 2.2));
   scene.fog = new THREE.Fog(0x4a5c98, 70, 440);
   const sky = K.skyDome(scene, { top: '#10205a', mid: '#3a5698', horizon: '#e0907c', cloud: '#a0a8d8', cloudShade: '#4a5898', cover: 0.55 });
-  W0 = { scene, SUN, update: (t) => { sky.t = t; RIVER.tick(t); for (const a of anim) a(t); } };
+  W0 = { scene, SUN, titles, update: (t) => { sky.t = t; RIVER.tick(t); for (const a of anim) a(t); } };
   return W0;
 }
 function camFor(p) {
@@ -436,8 +523,10 @@ function camFor(p) {
 const DEG = Math.PI / 180;
 function setSun(L, toSun) { const d = new THREE.Vector3(toSun[0], toSun[1], -toSun[2]).normalize(), c = V(0, 4, 6); L.position.copy(c).addScaledVector(d, 55); L.updateMatrixWorld(); }
 function paint(img, fl, P, t, mask) {
-  const w = world(); w.update(fl.motion === false ? 0 : t); setSun(w.SUN, P.sun ?? [0.22, 0.55, 0.8]);
-  return K.frame(w.scene, camFor(P), img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
+  const w = world(); showTitle(w.titles); w.update(fl.motion === false ? 0 : t); setSun(w.SUN, P.sun ?? [0.22, 0.55, 0.8]);
+  const cam = camFor(P);
+  if (window.SP_MODE === 'props') P3.furnish('runtime/z4-3t', w.scene, cam, fl.motion === false ? 0 : t, { K, PAL, R }); // the props page: props on seats (props3t/runtime.js)
+  return K.frame(w.scene, cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
 }
 const FRONT = [0.3, 0.34, 0.8], SIDE = [-0.7, 0.5, 0.35], BACK = [0.6, 0.45, -0.5], AFT = [0.45, 0.6, -0.2];
 const THUMBS = [
@@ -451,7 +540,7 @@ const THUMBS = [
 SCENES['runtime/z4-3t'] = {
   name: 'Down the belt to the glowing hole, Z4 (three.js)',
   title: 'Runtime: the sorting house on the valley floor, a picking belt that keeps the ore and sends the waste up a trestle to the tailings heap (three.js)',
-  card: 'Version Z4 (round 11): Y\'s gallery shot (the owner\'s pick: the indoor view down the picking belt, same camera) first and the aerial and far-hillside shots dropped. The diverter now throws the grey waste off the belt toward the gallery side, into a bright glowing hole cut in the gallery floor (its walls and floor are light), and the belt\'s far doorway in the end wall is a bright opening, so the view down the belt ends in light. No mound, no mast, no long lens. Version Y (round 9): X made richer, same place and shots. Blue dusk with red signal lamps (trestle bents, stack, mast, river buoys, head beacon) that light the yard and puddles; amber clerestory and hanging lamps in the house; riveted iron, hazard stripes, gravel yard, strata slopes; the ore glows like tokens and the belt carries amber inlay strips. Wet puddles and the river mirror the lamps. Was: version X. Band 2 of the mountain, the valley floor works, under open sky. A tall timber-clad, zinc-roofed sorting house stands beside the river with its long front open to the daylight; in the gallery a picking belt carries mixed rock past a red-lamped diverter. Copper-bright ore rides on to timber bins at the belt\'s end (a wagon waits under the first), while grey waste is thrown off at the diverter, runs back under the floor on a return belt and out of the house, and climbs an iron trestle up the slope to tip over the crest of the tailings heap that already fills the hillside. Garbage collection as a works: keep what is still wanted, carry off and drop what is not. The same valley as bytecode and jit (river, far bank, spruce, snow peaks). Camera from the far bank across the water to the whole works; other shots go up the gallery, under the trestle, to the crest, to the bins and up on the slope. Sound: timber, zinc, riveted iron, rock and ore, gravel, river water · hall (the open-fronted sorting house) · rocks ride the belts at 1.5 m/s, one every 0.75 s, the belt surface scrolls (2 s a tile), grey waste falls into the glowing hole one lump every 1.1 s, the river flows.',
+  card: 'Version Z4 (round 11): Y\'s gallery shot (the owner\'s pick: the indoor view down the picking belt, same camera) first and the aerial and far-hillside shots dropped. The diverter now throws the grey waste off the belt toward the gallery side, into a bright glowing hole cut in the gallery floor (its walls and floor are light), and the belt\'s far doorway in the end wall is a bright opening, so the view down the belt ends in light. No mound, no mast, no long lens. Version Y (round 9): X made richer, same place and shots. Blue dusk with red signal lamps (trestle bents, stack, mast, river buoys, head beacon) that light the yard and puddles; amber clerestory and hanging lamps in the house; riveted iron, hazard stripes, gravel yard, strata slopes; the ore glows like tokens and the belt carries amber inlay strips. Wet puddles and the river mirror the lamps. Was: version X. Band 2 of the mountain, the valley floor works, under open sky. A tall timber-clad, zinc-roofed sorting house stands beside the river with its long front open to the daylight; in the gallery a picking belt carries mixed rock past a red-lamped diverter. Copper-bright ore rides on to timber bins at the belt\'s end (a wagon waits under the first), while grey waste is thrown off at the diverter, runs back under the floor on a return belt and out of the house, and climbs an iron trestle up the slope to tip over the crest of the tailings heap that already fills the hillside. Garbage collection as a works: keep what is still wanted, carry off and drop what is not. The same valley as bytecode and jit (river, far bank, spruce, snow peaks). Camera from the far bank across the water to the whole works; other shots go up the gallery, under the trestle, to the crest, to the bins and up on the slope. Sound: timber, zinc, riveted iron, rock and ore, gravel, river water · hall (the open-fronted sorting house) · rocks ride the belts at 1.5 m/s, one every 0.75 s, the belt surface scrolls (2 s a tile), grey waste falls into the glowing hole one lump every 1.1 s, the river flows. Round 15, titles: the layer\'s name was added in the house in three variants (an enamel nameboard hung over the belt, gilt letters on the middle truss, letters painted on the gallery floor), each carrying Runtime or, in Endless, Garbage collector; the recommended one, the enamel nameboard, is shown by default.',
   layer: 'runtime',
   mode: 'rgb6',
   ramps: R,
@@ -498,6 +587,8 @@ SCENES['runtime/z4-3t'] = {
       rule: 'Thumbs differ in place and angle: across the water, down the belt, under the trestle, at the crest, at the bins, from above, under the floor.',
       apply: 'A camera with yaw and pitch and a sun per shot; props stand on the bank, gallery boards or yard in each shot.' },
   ],
+  titleCase: true,
+  titles: TITLES.map(({ build, designed, ...v }) => v),
   thumbs: THUMBS,
   pick: 0,
   pickWhy: 'Owner pick (gallery down the belt), with the waste now falling into a bright hole in the gallery floor and a bright doorway at the belt\'s far end. Was: dusk: the whole idea at once: the open gallery with its belt, the bins and wagon, and the trestle climbing to a heap on the slope, under sky.',

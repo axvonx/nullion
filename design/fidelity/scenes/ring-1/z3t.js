@@ -132,7 +132,7 @@ function chamber(G, anim) {
   const cab = new THREE.Group(); crane.add(cab); bx(cab, -3.0, -0.6, 10.6, 12.6, -1.1, 1.1, MT.dark, 0);
   win(cab, 's', -1.8, 11.7, -1.1, 1.6, 0.8, MT.winDim);
   anim.push((t) => {
-    crane.position.z = 22 + 7 * Math.sin(t * 0.18);
+    crane.position.z = -(42 + 4 * Math.sin(t * 0.18)); // box() flips z: hall z 38 to 46, the far end (owner, 2026-12-22: in frame but far from the camera, clear of the set pieces)
     tro.position.x = 6 * Math.sin(t * 0.13 + 1.2);
     hoist.position.y = 0.6 * Math.sin(t * 0.3);
   });
@@ -399,15 +399,117 @@ function drone(G, anim, k) {
 }
 function critters(G, anim) {
   checkPaths();
-  wisp(G, anim, 1); wisp(G, anim, -1);
-  for (const b of BEETLES) beetle(G, anim, b);
-  drone(G, anim, 0); drone(G, anim, 1);
+  if (window.SP_MODE !== 'props') { // on the props page the critters are the props kit's (props3t/ring-1.critters.js), reviewed like props
+    wisp(G, anim, 1); wisp(G, anim, -1);
+    for (const b of BEETLES) beetle(G, anim, b);
+    drone(G, anim, 0); drone(G, anim, 1);
+  }
 }
 const GUESTS = [[-12, 22, 10], [8, 17, 11], [16, 33, 8], [-8, 37, 8], [-17, 44, 7]];
 // open floor, for the props: x, z in the hall
 const SLOTS = [[-17, 29.5], [16, 23], [3.8, 36], [9.5, 41.5], [-3.4, 44.5], [-17.5, 36], [21, 22], [16.5, 42.5], [22, 41], [-20, 30], [-8.5, 45], [6.5, 41]];
+// ---- the titles (round 15): the layer's name in the hall, one group per variant and per name ----------------------------
+const TITLE_TEXT = { daily: 'Ring \u22121', endless: 'Hypervisor' };
+// lettering (round 17): the game's own title face from the titles kit (TK), drawn texel-exact. The minus sign of
+// "Ring −1" is drawn by hand: the face's hyphen is one row thin, so the minus is a bar two rows thick (as thick as the
+// face's strokes), as wide as a capital, at the middle of the capitals.
+const MINUS = { w: 7, h: 9, bits: Uint8Array.from({ length: 63 }, (_, i) => ((i / 7) | 0) === 3 || ((i / 7) | 0) === 4 ? 1 : 0) };
+function nameMask(text, gap = 2) {
+  const parts = []; text.split('\u2212').forEach((t, i) => { if (i) parts.push(MINUS); if (t) parts.push(TK.mask(t, { font: 'nullion', gap })); });
+  const w = parts.reduce((a, m) => a + m.w, 0) + gap * (parts.length - 1), bits = new Uint8Array(w * 9); let x0 = 0;
+  for (const m of parts) { if (m.h !== 9) throw new Error('ring-1/z3t: a title glyph run is not 9 rows'); for (let y = 0; y < 9; y++) for (let x = 0; x < m.w; x++) bits[y * w + x0 + x] = m.bits[y * m.w + x]; x0 += m.w + gap; }
+  return { w, h: 9, bits };
+}
+const fillMask = (g, m, x0, y0) => { for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) g.fillRect(x0 + x, y0 + y, 1, 1); };
+// a texture: fn(g, W, H) paints in white on black; the result is thresholded to 0/1 and mapped to [bg, fg] grey values
+function letterTex(W, Hh, fn, bg, fg) {
+  const c = document.createElement('canvas'); c.width = W; c.height = Hh; const g = c.getContext('2d');
+  g.fillStyle = '#000'; g.fillRect(0, 0, W, Hh); g.fillStyle = '#fff'; g.textBaseline = 'alphabetic'; fn(g, W, Hh);
+  const im = g.getImageData(0, 0, W, Hh), d = im.data;
+  for (let i = 0; i < d.length; i += 4) { const v = Math.round(255 * (d[i] > 127 ? fg : bg)); d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; }
+  g.putImageData(im, 0, 0);
+  const t = new THREE.CanvasTexture(c); t.magFilter = t.minFilter = THREE.NearestFilter; t.generateMipmaps = false; t.colorSpace = THREE.SRGBColorSpace; t.userData.colour = false;
+  return t;
+}
+const TYAW = 12 * Math.PI / 180;                                       // the picked shot's yaw: a flat sign turned by it faces the crane cab square on
+function chainTo(G, a, b) { rod(G, a, b, 0.035, MT.dark, false); }
+// T1: the armillary's horizon ring, a broad brass band round the outside of the turning rings, the name pierced through it so
+// the core shines out through the letters; hung from the roof on three rods (clear of the rings, the wisps and the lamps)
+function tRing(G, text) {
+  const cx = -2, cy = 8.2, cz = 27, r = 7.45, bh = 1.25, front = Math.atan2(2 - cx, -(12 - cz));   // three's angle (atan2(x, z)) toward the crane cab
+  // the words run from a little left of the ring's front to a little right of it: that arc faces the cab, and it stays
+  // clear of the rope gate on the left and the nesting dolls on the right. The title face at four texels a face pixel
+  // (about a screen pixel and a third), set closer if the name is long.
+  const W = 2048, Hh = 52, A0 = -34, A1 = 20, span = ((A1 - A0) / 360) * W;
+  const fit = [[4, 2], [4, 1], [3, 2]].map(([k, gap]) => ({ k, m: TK.scale(nameMask(text, gap), k) })).find(({ m }) => m.w <= span && m.h <= Hh - 8);
+  if (!fit) throw new Error(`ring-1/z3t: ${text} does not fit the horizon ring`);
+  const m = fit.m, xs = Math.round(W / 2 + (A0 / 360) * W + (span - m.w) / 2), ys = Math.round((Hh - m.h) / 2);
+  const mk = (bg, fg) => letterTex(W, Hh, (g) => fillMask(g, m, xs, ys), bg, fg);
+  const band = mat('brass', '#a8c8ec', { map: mk(0.42, 1.0) }); band.emissive = new THREE.Color('#8cc8ff'); band.emissiveMap = mk(0, 1);
+  const cyl = new THREE.CylinderGeometry(r, r, bh, 160, 1, true, front - Math.PI, Math.PI * 2);
+  const outer = K.shadowed(new THREE.Mesh(cyl, band)); outer.position.copy(V(cx, cy, cz)); G.add(outer);
+  const inner = new THREE.Mesh(new THREE.CylinderGeometry(r - 0.08, r - 0.08, bh, 96, 1, true), MT.brass); inner.material = MT.brass.clone(); inner.material.side = THREE.BackSide; inner.position.copy(V(cx, cy, cz)); G.add(inner);
+  for (const dy of [-bh / 2, bh / 2]) { const lip = new THREE.Mesh(new THREE.TorusGeometry(r - 0.02, 0.09, 6, 96), MT.brass); lip.rotation.x = Math.PI / 2; lip.position.copy(V(cx, cy + dy, cz)); G.add(lip); }
+  for (const k of [0, 1, 2]) {
+    const a = front + Math.PI + (k - 1) * (2 * Math.PI / 3), x = cx + r * Math.sin(a), z = cz - r * Math.cos(a);
+    rod(G, [x, cy + bh / 2, z], [x, HY, z], 0.07, MT.brass);
+  }
+}
+// T2: an enamel station sign hung on two chains from a roof rib on the left, pale letters on dark enamel with a pale rule,
+// a steel frame round it and a hooded lamp on an arm over it
+function tEnamel(G, text) {
+  const gl = nameMask(text), pad = 4, W = gl.w + pad * 2, Hh = gl.h + pad * 2, s = 0.1;   // a face pixel about a screen pixel and a half
+  const tex = letterTex(W, Hh, (g) => { g.fillRect(1, 1, W - 2, 1); g.fillRect(1, Hh - 2, W - 2, 1); g.fillRect(1, 1, 1, Hh - 2); g.fillRect(W - 2, 1, 1, Hh - 2); fillMask(g, gl, pad, pad); }, 0.16, 1.0);
+  const m = mat('plate', '#dcefff', { map: tex }); m.emissive = new THREE.Color('#1c3a60'); m.emissiveMap = tex;
+  const w = W * s, h = Hh * s, x = -5.5, y = 13.0, z = 19.85;
+  const sg = new THREE.Group(); sg.position.copy(V(x, y, z)); sg.rotation.y = TYAW; G.add(sg);
+  const face = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); face.position.z = 0.04; sg.add(face);
+  sg.add(box(-w / 2 - 0.06, w / 2 + 0.06, -h / 2 - 0.06, h / 2 + 0.06, -0.04, 0.03, MT.dark));
+  for (const [y0, y1] of [[h / 2, h / 2 + 0.08], [-h / 2 - 0.08, -h / 2]]) sg.add(box(-w / 2 - 0.08, w / 2 + 0.08, y0, y1, -0.04, 0.1, MT.dark)); // the frame, proud of the face
+  for (const x0 of [-w / 2 - 0.08, w / 2]) sg.add(box(x0, x0 + 0.08, -h / 2 - 0.08, h / 2 + 0.08, -0.04, 0.1, MT.dark));
+  sg.add(box(-0.04, 0.04, h / 2 + 0.08, h / 2 + 0.5, -0.04, 0.04, MT.dark)); sg.add(box(-0.04, 0.04, h / 2 + 0.44, h / 2 + 0.5, 0, 1.1, MT.dark));
+  sg.add(box(-0.35, 0.35, h / 2 + 0.36, h / 2 + 0.56, 0.95, 1.35, MT.dark));
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.09, 8, 6), MT.neon); bulb.position.set(0, h / 2 + 0.33, 1.15); sg.add(bulb);
+  const pl = new THREE.PointLight(0xe0f0ff, 14, 6, 1.5); pl.position.set(0, h / 2 + 0.25, 1.3); sg.add(pl);
+  for (const sx of [-1, 1]) { const ax = x + sx * (w / 2 - 0.4) * Math.cos(TYAW), az = z + sx * (w / 2 - 0.4) * Math.sin(TYAW); chainTo(G, [ax, y + h / 2 + 0.08, az], [ax, HY - 1.6, az]); }
+}
+const RIBS = []; for (let z = 2; z < HZ1; z += 6) RIBS.push(z);
+const hangTop = (z) => (RIBS.some((r) => Math.abs(z - r) < 0.7) ? HY - 1.6 : HY);       // under a rib, a chain stops at the rib; elsewhere at the roof
+// T3: a lamp sign: letters made of small bulbs on a dark steel frame, hung from the roof on the right, between the
+// armillary and the tower (like a theatre's or a fairground's bulb letters); a hood lamp is not needed, the bulbs are the light
+function tBulbs(G, text) {
+  const gl = nameMask(text), pitch = 0.13, w = gl.w * pitch + 0.5, h = gl.h * pitch + 0.5;   // one bulb per face pixel
+  const x = 6.0, y = 14.9, z = 24.0;
+  const sg = new THREE.Group(); sg.position.copy(V(x, y, z)); sg.rotation.y = TYAW; G.add(sg);
+  sg.add(box(-w / 2, w / 2, -h / 2, h / 2, -0.06, 0.06, MT.dark));
+  const bulbs = K.boxes(MT.neon); let n = 0;
+  for (let j = 0; j < gl.h; j++) for (let i = 0; i < gl.w; i++) if (gl.bits[j * gl.w + i]) {
+    const bx0 = -w / 2 + 0.25 + i * pitch, by0 = h / 2 - 0.25 - (j + 1) * pitch; bulbs.add(bx0 + 0.012, bx0 + pitch - 0.012, by0 + 0.012, by0 + pitch - 0.012, -0.1, -0.06); n++;
+  }
+  if (!n) throw new Error('ring-1/z3t: the bulb sign has no bulbs');
+  sg.add(bulbs.build());
+  const pl = new THREE.PointLight(0xbfe4ff, 8, 6, 1.5); pl.position.set(0, 0, 0.8); sg.add(pl);
+  for (const sx of [-1, 1]) { const ax = x + sx * (w / 2 - 0.3) * Math.cos(TYAW), az = z + sx * (w / 2 - 0.3) * Math.sin(TYAW); chainTo(G, [ax, y + h / 2, az], [ax, hangTop(az), az]); }
+}
+const TITLES = [
+  { id: 'T1', name: 'Pierced horizon ring', designed: 'upper', how: 'Round 17: a broad brass band, like the engraved horizon ring of an armillary sphere, circles the turning rings with the name cut through it in the game\u2019s own title face, so the core shines out through the letters.', rec: true, why: 'The name sits on the hall\'s hero object at the middle of the shot, lit from behind by the core it belongs to, so it reads all through the loop without adding a new sign to the hall; the title face keeps every letter crisp on the curve.', build: tRing },
+  { id: 'T2', name: 'Enamel hanging sign', designed: 'as', how: 'Round 17: a dark enamel sign with pale letters in the game\u2019s title face, like a railway platform sign, in a steel frame with a hooded lamp on an arm over it, hangs on two chains from a roof rib over the left side of the hall.', build: tEnamel },
+  { id: 'T3', name: 'Bulb letters', designed: 'upper', how: 'Round 17: letters made of small lit bulbs, one bulb to each pixel of the game\u2019s title face, on a dark frame, like a theatre or fairground lamp sign, hang from the roof on the right, above the tower side of the hall.', build: tBulbs },
+];
+const TITLE_REC = TITLES.find((v) => v.rec).id;
+function buildTitles(H, anim) {
+  const out = [];
+  for (const v of TITLES) for (const mode of ['daily', 'endless']) {
+    const g = new THREE.Group(); g.visible = false; H.add(g);
+    const a = []; v.build(g, TK.cased('ring-1', TITLE_TEXT[mode], v.designed), a);
+    anim.push((t) => { if (g.visible) for (const f of a) f(t); });
+    out.push([v.id, mode, g]);
+  }
+  return out;
+}
 // ---- one world per shot -----------------------------------------------------------------------------------------------
 const worlds = new Map();
+TK.onCase('ring-1', () => worlds.clear());
 const shot = (P) => ({ vx: 150, vy: 80, f: 110, eye: 10.6, ex: 0, ez: -1.0, yaw: 0, ...P });
 function world(P) {
   init();
@@ -418,6 +520,7 @@ function world(P) {
   for (const [x, z] of [[-10, 12], [10, 12], [-10, 26], [10, 26], [-10, 40], [10, 40]]) lamp(H, x, z, anim);
   cabin(H, -12, 22); town(H, 8, 17, anim); tower(H, 16, 33, anim); glassRoom(H, -8, 37); cottage(H, -17, 44);
   trunk(H, GUESTS); richer(H, anim); heroes(H, anim); critters(H, anim);
+  const titleGroups = buildTitles(H, anim);
   // the lamps' pools (shadowed spots from the first four, plain ones from the rest), and each guest's own small light
   lampPts.splice(0);
   for (const [i, [x, z]] of [[-10, 12], [10, 12], [-10, 26], [10, 26], [-10, 40], [10, 40]].entries()) {
@@ -432,11 +535,15 @@ function world(P) {
   scene.add(new THREE.HemisphereLight(0x7aa0dc, 0x30487a, 2.0));
   scene.fog = new THREE.Fog(0x08183a, 18, 105);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, near: 0.15, far: 160 });
-  const w = { scene, cam, update: (t) => { for (const a of anim) a(t); } }; worlds.set(key, w); return w;
+  const w = { scene, cam, titleGroups, update: (t) => { for (const a of anim) a(t); } }; worlds.set(key, w); return w;
 }
 function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p);
+  const cur = window.SP_TITLE?.['ring-1'] ?? TITLE_REC, mode = window.SP_TITLE_MODE === 'endless' ? 'endless' : 'daily';
+  if (!TITLES.some((v) => v.id === cur)) throw new Error(`ring-1/z3t: no title variant ${cur}`);
+  for (const [id, m, g] of w.titleGroups) g.visible = id === cur && m === mode;
   w.update(fl.motion === false ? 0 : t);
+  if (window.SP_MODE === 'props') P3.furnish('ring-1/z3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL, R }); // the props page: props on seats (props3t/ring-1.js; seats are for the picked shot, thumb 3)
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.05, grain: 0.012, edge: 0.45, crease: 0.18, ao: 0.4 });
 }
 // hall floor points to the camera's scene coordinates (cm), for the props map
@@ -448,7 +555,7 @@ window.RING1Z = { shot, toCam, SLOTS };
 SCENES['ring-1/z3t'] = {
   title: 'Ring −1: the hall of the guests, from the crane cab, with critters (three.js)',
   name: 'The guest hall, Z: crane-cab view, critters, big props (three.js)',
-  card: 'Version Z (round 10, Y with the owner picked shot, the crane cab). Adds three little 3D critters that move about the guests (a mirrored pair of wisps, two beetles on the cable trunk, two sentinel drones round the tower) and enlarges the props 8x so they read (about 20 px or more in the picked shot). Ice blue stays; the hall is unchanged.',
+  card: 'Version Z (round 10, Y with the owner picked shot, the crane cab). Adds three little 3D critters that move about the guests (a mirrored pair of wisps, two beetles on the cable trunk, two sentinel drones round the tower) and enlarges the props 8x so they read (about 20 px or more in the picked shot). Ice blue stays; the hall is unchanged. Round 15 (titles) adds the layer\'s name in three variants (on the armillary\'s horizon ring, on a hanging enamel sign, in bulb letters); the recommended one, the horizon ring, is shown by default. Round 17, titles: the letters are now in the game\u2019s own title face at full detail, with a drawn minus sign, the hanging sign has a lamp of its own, and the name can be shown in any letter case.',
   layer: 'ring-1',
   mode: 'ice',
   ramps: R,
@@ -492,6 +599,8 @@ SCENES['ring-1/z3t'] = {
     { label: 'gallery, wide, whole hall', ex: -8, ez: 0, yaw: 8, vy: 62, f: 80 },
     { label: 'low, the twin wisps and a beetle on the trunk', ex: 0, ez: 19, eye: 3.6, yaw: 0, vy: 76, f: 84 },
   ],
+  titleCase: true,
+  titles: TITLES.map(({ build, designed, ...v }) => v),
   pick: 3,
   pickWhy: 'The owner picked shot 4 (the crane cab): the armillary ring fills the middle, the tower rises on the right and the cabin roof on the left, an imposing, sweeping view that also seats the enlarged props and the wisps on open floor either side of the cursor lane.',
   landed: {

@@ -72,7 +72,10 @@ all.push(...problemsOf(pr));
 for (const l of pr.text.split('\n')) if (/^(persist:|owner grade|scroll:)/.test(l)) console.log(l);
 console.log(`check-fast: page tests ${((Date.now() - t1) / 1000).toFixed(0)} s`);
 
-const uniq = [...new Set(all)];
-if (uniq.length) { console.log('PROBLEMS\n- ' + uniq.join('\n- ')); process.exit(1); }
+// Scroll smoothness is reported but does not block (owner, 2026-12-22: "scroll smoothness is no big deal"; it failed
+// on unchanged pages all night, so it measures the machine's load as much as the page). Everything else blocks.
+const uniq = [...new Set(all)], scroll = uniq.filter((p) => p.startsWith('scroll:')), blocking = uniq.filter((p) => !p.startsWith('scroll:'));
+if (scroll.length) console.log('SCROLL (reported, not blocking)\n- ' + scroll.join('\n- '));
+if (blocking.length) { console.log('PROBLEMS\n- ' + blocking.join('\n- ')); process.exit(1); }
 if (!changed) { fs.writeFileSync(STAMP, new Date(t0).toISOString() + ' ' + path.resolve(pagePath) + '\n'); fs.utimesSync(STAMP, t0 / 1000, t0 / 1000); } // edits made during the run count as changed
 console.log(`ok: no problems (${changed ? 'changed versions' : 'full'}); shots in ${outDir}`);

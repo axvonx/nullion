@@ -61,11 +61,14 @@ function Hs(G) {
   };
 }
 const worlds = new Map();
+TK.onCase('microcode', () => worlds.clear());   // round 17: the owner's letter case rebuilds the worlds
 function world(P) {
   init();
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
   const H = Hs(G);
   build(H, anim, G, scene);
+  const titles = buildTitles(G);
+  anim.push(() => { const cur = window.SP_TITLE?.['microcode'] ?? TITLE_REC; if (!titles[cur]) throw new Error('microcode/z4-3t: no title variant ' + cur); for (const [id, g] of Object.entries(titles)) g.visible = id === cur; });
   scene.add(new THREE.AmbientLight(0xffa0d8, 0.26));
   scene.fog = new THREE.Fog(0x6a2458, 45, 210);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: P.ex ?? 0, ez: P.ez ?? 0, near: 0.1, far: 220 });
@@ -81,6 +84,66 @@ function paint(img, fl, P, t, mask) {
 }
 // a faceted cone band: from radius r0 at y0 to r1 at y1, `n` facets
 const ring = (g, m, r0, r1, y0, y1, n = 16) => { const o = mesh(flat(new THREE.CylinderGeometry(r1, r0, y1 - y0, n, 1, true)), m, false); o.position.set(0, (y0 + y1) / 2, 0); g.add(o); return o; };
+
+// ---- titles (round 15): the layer's name built into the room, one group per variant, switched every frame ----------------------
+const TITLE_TEXT = 'Microcode', TITLE_REC = 'T1';
+// round 17: the letters are the game's title face (lettering kit), one font pixel per screen pixel in the picked shot
+// (PXAT: the world size of a screen pixel at scene depth z for that camera), as a grid of on cells for letterBoxes
+const PXAT = (z) => (z - DEF.ez) / DEF.f;
+const titleGrid = (designed) => { const m = TK.mask(TK.cased('microcode', TITLE_TEXT, designed), { font: 'nullion' }), cells = []; for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) cells.push([x, y]); return { w: m.w, h: m.h, cells }; };
+// a small hooded lamp on an arm out from a sign (local coords of the sign's group, the face toward +z): hood, bulb, light
+function signLamp(g, x, y, zOut, I, D) {
+  const arm = mesh(new THREE.BoxGeometry(0.05, 0.05, zOut), MT.brass); arm.position.set(x, y, zOut / 2); g.add(arm);
+  const hood = mesh(new THREE.CylinderGeometry(0.08, 0.2, 0.18, 8, 1, true), MT.brass); hood.position.set(x, y - 0.06, zOut); g.add(hood);
+  const L = new THREE.PointLight(0xffd0f0, I, D, 1.5); L.position.set(x, y - 0.25, zOut + 0.05); g.add(L);
+}
+// the grid's cells merged into row runs, as boxes in a group: x right, y up (row 0 at the top), the face toward +z
+function letterBoxes(gr, s, depth, m, { sy = s } = {}) {
+  const rows = new Map(), runs = []; for (const [x, y] of gr.cells) { if (!rows.has(y)) rows.set(y, []); rows.get(y).push(x); }
+  for (const [y, xs] of rows) { xs.sort((a, b) => a - b); let a = xs[0], b = xs[0]; for (let i = 1; i <= xs.length; i++) { if (i < xs.length && xs[i] === b + 1) { b = xs[i]; continue; } runs.push([a, b, y]); if (i < xs.length) a = b = xs[i]; } }
+  const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), m, runs.length), o = new THREE.Object3D();
+  runs.forEach(([a, b, y], i) => { o.position.set(((a + b + 1) / 2 - gr.w / 2) * s, (gr.h / 2 - y - 0.5) * sy, depth / 2); o.scale.set((b - a + 1) * s, sy, depth); o.updateMatrix(); im.setMatrixAt(i, o.matrix); });
+  im.castShadow = false; im.receiveShadow = true; return im;
+}
+function buildTitles(G) {
+  const T = {}, mk = (id) => { const g = new THREE.Group(); g.name = 'title ' + id; G.add(g); return (T[id] = g); };
+  const box = (g, m, w, h, d, x, y, z) => { const o = mesh(new THREE.BoxGeometry(w, h, d), m); o.position.set(x, y, z); g.add(o); return o; };
+  const gilt = mat(PAL.band('fresh'), '#fff0fa', { emissive: '#702060' });
+  const board = mat(PAL.band('wood'), '#3a1032', { map: MT.wood.map });
+  // T1: a carved nameboard hung on two chains from the dome, up to the right of the lens, facing the room
+  { const g = mk('T1'), gr = titleGrid('upper'), s = PXAT(CZ + 1.6), W = (gr.w + 10) * s, Hh = (gr.h + 7) * s;
+    const b = new THREE.Group(); b.position.copy(V(7.3, 7.1, CZ + 1.6)); g.add(b);                    // square to the picture, so it reads as a flat board
+    box(b, board, W, Hh, 0.14, 0, 0, 0); box(b, MT.brass, W + 0.12, 0.1, 0.18, 0, Hh / 2, 0); box(b, MT.brass, W + 0.12, 0.1, 0.18, 0, -Hh / 2, 0);
+    const lt = letterBoxes(gr, s, 0.05, gilt); lt.position.z = 0.07; b.add(lt);
+    signLamp(b, 0, Hh / 2 + 0.3, 0.9, 3.2, 3.2);                                                  // round 17: a sign lamp on an arm over the board
+    b.updateMatrixWorld();
+    for (const sx of [-1, 1]) { const p = new THREE.Vector3(sx * (W / 2 - 0.3), Hh / 2, 0).applyMatrix4(b.matrixWorld); const r = Math.hypot(p.x, -p.z - CZ), top = 10.1 + (10.7 - r) / 10.1 * 4.6; const ch = mesh(new THREE.BoxGeometry(0.09, top - p.y, 0.09), MT.brass); ch.position.set(p.x, (top + p.y) / 2, p.z); g.add(ch); }
+  }
+  // T2: a keeper's supply case on the floor before the table, the name stencilled on its side
+  { const g = mk('T2'), gr = titleGrid('upper'), D = 0.9, s = PXAT(CZ - 3.0 - D / 2), W = (gr.w + 16) * s, Hh = 0.9;
+    const deal = mat(PAL.band('wood'), '#8a3478', { map: MT.wood.map });
+    const c = new THREE.Group(); c.position.copy(V(5.0, 0, CZ - 3.0)); g.add(c);
+    const body = mesh(new THREE.BoxGeometry(W, Hh, D), deal, true); body.position.set(0, Hh / 2, 0); c.add(body);
+    for (const sx of [-1, 1]) { const bt = mesh(new THREE.BoxGeometry(0.12, Hh + 0.02, 0.06), MT.wood); bt.position.set(sx * (W / 2 - 0.06), Hh / 2, D / 2 + 0.03); c.add(bt); }
+    for (const y of [0.05, Hh - 0.05]) { const bt = mesh(new THREE.BoxGeometry(W - 0.24, 0.08, 0.05), MT.wood); bt.position.set(0, y, D / 2 + 0.025); c.add(bt); }
+    const paint = mat(PAL.band('fresh'), '#fff0fa', { emissive: '#a03888' }), lt = letterBoxes(gr, s, 0.01, paint); lt.position.set(0, Hh / 2, D / 2 + 0.005); c.add(lt);
+    { const L = new THREE.PointLight(0xffc8e8, 2.4, 3, 1.5); L.position.set(0.6, 1.4, D / 2 + 1.0); c.add(L); }   // round 17: the keeper's lantern's spill on the case
+  }
+  // T3: an enamel sign on an iron bracket off the big post right of the bay, square to the room, pale with dark letters
+  { const g = mk('T3'), gr = titleGrid('upper'), s = PXAT(CZ - 0.1), W = (gr.w + 8) * s, Hh = (gr.h + 7) * s;
+    const enamel = mat(PAL.band('fresh'), '#fce0f4', { emissive: '#7a2a68' }), ink = mat(PAL.band('iron'), '#2a0c24', {});
+    const X1 = 10.5 - 0.3, cx = X1 - 0.35 - W / 2, y = 3.75, z = CZ - 0.1;
+    const b = new THREE.Group(); b.position.copy(V(cx, y, z)); g.add(b);
+    box(b, ink, W + 0.1, Hh + 0.1, 0.06, 0, 0, -0.02); box(b, enamel, W - 0.06, Hh - 0.06, 0.06, 0, 0, 0.01);
+    const lt = letterBoxes(gr, s, 0.02, ink); lt.position.z = 0.04; b.add(lt);
+    signLamp(b, 0, Hh / 2 + 0.3, 0.6, 2.2, 2.4);                                                   // round 17: a small lamp on the bracket over the plate
+    // the bracket: an iron arm from the post over the sign, with two short drops
+    const arm = mesh(new THREE.BoxGeometry(W + 0.5, 0.1, 0.1), MT.ironD); arm.position.copy(V(cx + 0.2, y + Hh / 2 + 0.3, z)); g.add(arm);
+    for (const dx of [-W / 2 + 0.3, W / 2 - 0.3]) { const d = mesh(new THREE.BoxGeometry(0.05, 0.3, 0.05), MT.ironD); d.position.copy(V(cx + dx, y + Hh / 2 + 0.15, z)); g.add(d); }
+    const st = mesh(new THREE.BoxGeometry(0.08, 0.7, 0.08), MT.ironD); st.position.copy(V(X1 - 0.05, y + Hh / 2 + 0.05, z)); st.rotation.z = 0.7; g.add(st);
+  }
+  return T;
+}
 
 function build(H, anim, G, scene) {
   const hw = ROOM;
@@ -152,7 +215,7 @@ function build(H, anim, G, scene) {
 SCENES['microcode/z4-3t'] = {
   name: "Lantern room: the lens turns the code",
   title: "Microcode Z4T: Lantern room: the lens turns the code (three.js, round 11)",
-  card: "NEW (round 11, from T1): the lantern room of a lighthouse, polished. A great Fresnel lens of faceted prism rings in a brass frame stands on an iron pedestal; round it a ring of four shutters, dark strips cut with long and short openings (one pale shutter is the patch), turns and throws bars of light across the stone. Iron posts and glazing bars open on a night sea; a keeper's table and lamp stand to one side so the middle stays calm. Changed from T1: the lens is built from real prism rings, ribs and rings, the lamp casts the shutters' bars, textured stone, plate and brass, a sea and stars outside, a gear on the pedestal. Sound: glass prisms, brass, iron and stone · small · the shutter ring turns once in about 16.5 s (a bar of light every 4 s or so), the lens once in about 52 s, the pedestal gear once in about 12.6 s, the keeper's lamp flickers over about 3.7 s.",
+  card: "NEW (round 11, from T1): the lantern room of a lighthouse, polished. A great Fresnel lens of faceted prism rings in a brass frame stands on an iron pedestal; round it a ring of four shutters, dark strips cut with long and short openings (one pale shutter is the patch), turns and throws bars of light across the stone. Iron posts and glazing bars open on a night sea; a keeper's table and lamp stand to one side so the middle stays calm. Changed from T1: the lens is built from real prism rings, ribs and rings, the lamp casts the shutters' bars, textured stone, plate and brass, a sea and stars outside, a gear on the pedestal. Sound: glass prisms, brass, iron and stone · small · the shutter ring turns once in about 16.5 s (a bar of light every 4 s or so), the lens once in about 52 s, the pedestal gear once in about 12.6 s, the keeper's lamp flickers over about 3.7 s. Titles added (round 15, titles): three ways to carry the name in the room; the recommended one, a nameboard hung from the dome, is shown by default. Round 17, titles: all three are in the game's title face at full sharpness, each with a lamp of its own, and the letter case can be changed.",
   layer: 'microcode', mode: 'rose', customPal: null,
   s2: { default: 1 },
   ramps: RAMPS,
@@ -175,6 +238,12 @@ SCENES['microcode/z4-3t'] = {
     TH('the shutters\' bars on the stone', { eye: 0.9, ez: 2.5, f: 150, vx: 150, vy: 75 }, [105, 118]),
   ],
   pick: 0,
+  titleCase: true,
+  titles: [
+    { id: 'T1', name: 'Hanging nameboard', how: 'Round 17: a dark wooden board with raised pale letters in the game\'s title face and brass edges, like a ship\'s carved nameboard, hung on two brass chains from the dome up to the right of the lens, with a small brass lamp on an arm over it.', rec: true, why: 'It is the largest and clearest of the three, sits in the dark upper room where nothing else happens, clears the lens, the moon and the lane, and its own lamp keeps the raised letters crisp and even.' },
+    { id: 'T2', name: 'Stencilled supply case', how: 'Round 17: a long dark wooden case on the floor in front of the keeper\'s table, the name stencilled in pale paint in the game\'s title face on its side, lit by the keeper\'s lantern, like a lighthouse\'s paraffin cases.' },
+    { id: 'T3', name: 'Enamel sign on the post', how: 'Round 17: a small pale enamel plate with dark raised letters in the game\'s title face, like a railway station sign, hung from an iron bracket off the big post right of the moon, with a small lamp on the bracket.' },
+  ],
   pickWhy: 'The owner picked the lens and its shutters head on; this is that view, a little closer, with the lens moved to the left third so the cursor lane crosses glazing and sea and the keeper\'s table sits at the right.',
   landed: {
     T1: 'yes: the lens is a stack of faceted glowing rings between brass ribs and rings, with a crown and ball; the lower cone and the bullseye drum read as a Fresnel lens, and the high shot shows it whole inside the dome.',

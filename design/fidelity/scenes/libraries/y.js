@@ -15,6 +15,13 @@ const RAMPS = {
   ebony: ['#000000', '#000000', '#550000', '#555555'],
   gilt: ['#000000', '#550000', '#aa5500', '#ffaa00'],
   'gilt~s2': ['#000000', '#000000', '#555500', '#555500'],
+  // titles (round 15): their own ramps, so the in-game dim keeps the letters readable
+  tgilt: ['#000000', '#550000', '#aa5500', '#ffaa00', '#ffff55'], 'tgilt~s2': ['#000000', '#550000', '#aa5500', '#aa5500', '#ffaa00'],
+  tboard: ['#000000', '#000000', '#550000', '#550000', '#aa5500'], 'tboard~s2': ['#000000', '#000000', '#550000', '#550000', '#aa5500'],
+  tiron: ['#000000', '#000000', '#550000', '#555555'], 'tiron~s2': ['#000000', '#000000', '#550000', '#555555'],
+  tcream: ['#550000', '#aa5500', '#ffaa55', '#ffffaa'], 'tcream~s2': ['#550000', '#aa5500', '#aa5500', '#ffaa55'],
+  tink: ['#000000', '#000000', '#550000'], 'tink~s2': ['#000000', '#000000', '#550000'],
+  tred: ['#000000', '#550000', '#aa0000', '#ff5555'], 'tred~s2': ['#000000', '#550000', '#550000', '#aa0000'],
   carpet: ['#000000', '#550000', '#aa0000', '#ff5500', '#ffaa55'],
   damask: ['#000000', '#550000', '#550000', '#aa0000', '#aa0000'],
   plaster: ['#000000', '#550000', '#aa5500', '#ffaa55', '#ffffaa'],
@@ -148,6 +155,140 @@ function reflBeam(G, B, X, Z, dx, dy) {
   return s1 > s0 ? (s1 - s0) * Math.hypot(dX, dY, dZ) : 0;
 }
 
+
+// ---- titles (round 15): the layer's name in the room, one variant shown at a time (window.SP_TITLE.libraries) -------
+// Every variant is drawn into the frame in render (material, depth, kind), lit in post by role, never cached.
+const TITLE_TEXT = 'Libraries', TITLE_REC = 'T1', TITLE_KIND = 97;
+const G5 = {   // 5×7 capitals, the sign-writer's
+  L: ['#....', '#....', '#....', '#....', '#....', '#....', '#####'], I: ['###', '.#.', '.#.', '.#.', '.#.', '.#.', '###'],
+  B: ['####.', '#...#', '#...#', '####.', '#...#', '#...#', '####.'], R: ['####.', '#...#', '#...#', '####.', '#.#..', '#..#.', '#...#'],
+  A: ['.###.', '#...#', '#...#', '#####', '#...#', '#...#', '#...#'], E: ['#####', '#....', '#....', '####.', '#....', '#....', '#####'],
+  S: ['.####', '#....', '#....', '.###.', '....#', '....#', '####.'],
+};
+const G4 = {   // 4×7, condensed: a narrow board
+  L: ['#...', '#...', '#...', '#...', '#...', '#...', '####'], I: ['###', '.#.', '.#.', '.#.', '.#.', '.#.', '###'],
+  B: ['###.', '#..#', '#..#', '###.', '#..#', '#..#', '###.'], R: ['###.', '#..#', '#..#', '###.', '#.#.', '#..#', '#..#'],
+  A: ['.##.', '#..#', '#..#', '####', '#..#', '#..#', '#..#'], E: ['####', '#...', '#...', '###.', '#...', '#...', '####'],
+  S: ['.###', '#...', '#...', '.##.', '...#', '...#', '###.'],
+};
+// a word as a bitmap: rows of booleans, one column gap between letters
+function wordBits(font, text) {
+  const gl = [...text.toUpperCase()].map((ch) => { const g = font[ch]; if (!g) throw new Error('libraries titles: no glyph for ' + ch); return g; });
+  const w = gl.reduce((a, g) => a + g[0].length, 0) + gl.length - 1, rows = [];
+  for (let y = 0; y < 7; y++) { const r = []; gl.forEach((g, k) => { if (k) r.push(false); for (const c of g[y]) r.push(c === '#'); }); rows.push(r); }
+  return { w, h: 7, at: (x, y) => x >= 0 && y >= 0 && x < w && y < 7 && rows[y][x], glyphs: gl };
+}
+const titleCur = () => window.SP_TITLE?.['libraries'] ?? TITLE_REC;
+
+// put one pixel of a title piece into the frame: material, depth, a world normal (Y down, Z away), its role for light
+function tpx(F, ex, i, Z, r, tone, role, n = [0, 0, -1], spec = 0) {
+  F.ramp[i] = RID[r]; if (F.ramp[i] === undefined) throw new Error('libraries titles: unknown ramp ' + r);
+  F.tone[i] = tone; F.spec[i] = spec; F.glow[i] = 0; F.depth[i] = clamp01(Z / ex.G.zE);
+  F.nrm[i * 3] = n[0]; F.nrm[i * 3 + 1] = n[1]; F.nrm[i * 3 + 2] = -n[2];
+  ex.Zb[i] = Z; ex.kind[i] = TITLE_KIND; ex.trole[i] = role;
+}
+// a thin straight member (chain, rod, bracket) between two world points, ~1 px wide
+function tline(F, ex, a, b, r, role, tone = 0, link = 0) {
+  const G = ex.G, [x0, y0] = L.proj(G, ...a), [x1, y1] = L.proj(G, ...b), n = Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) * 2) + 1;
+  for (let k = 0; k <= n; k++) {
+    const f = k / n, x = Math.floor(x0 + (x1 - x0) * f), y = Math.floor(y0 + (y1 - y0) * f); if (x < 0 || y < 0 || x >= W || y >= H) continue;
+    const Z = a[2] + (b[2] - a[2]) * f, i = y * W + x; if (Z > ex.Zb[i]) continue;
+    tpx(F, ex, i, Z, r, tone + (link && ((x + y) & 1) ? -0.12 : 0), role);
+  }
+}
+// a flat board in the plane Z = z, facing down the hall: its screen rectangle, and a per-pixel painter (lx, ly from the
+// board's top-left pixel). Returns the rectangle so the lettering can be centred on whole pixels.
+function tboard(F, ex, X0, X1, Y0, Y1, z, paint) {
+  const G = ex.G, [sx0, sy0] = L.proj(G, X0, Y0, z), [sx1, sy1] = L.proj(G, X1, Y1, z);
+  const bx0 = Math.round(sx0), by0 = Math.round(sy0), bx1 = Math.round(sx1), by1 = Math.round(sy1);
+  for (let y = Math.max(0, by0); y < Math.min(H, by1); y++) for (let x = Math.max(0, bx0); x < Math.min(W, bx1); x++) {
+    const i = y * W + x; if (z > ex.Zb[i]) continue;
+    paint(i, x - bx0, y - by0, bx1 - bx0, by1 - by0, z);
+  }
+  return { bx0, by0, bx1, by1 };
+}
+// lettering centred on a board, whole pixels: is (lx, ly) a letter pixel? and its bevel (1 lit top-left, -1 shadow)
+function centred(bits, bw, bh, dx = 0, dy = 0) {
+  const ox = Math.floor((bw - bits.w) / 2) + dx, oy = Math.floor((bh - bits.h) / 2) + dy;
+  return (lx, ly) => bits.at(lx - ox, ly - oy) ? 1 : bits.at(lx - ox + 1, ly - oy + 1) ? -1 : 0;   // -1: the cut's shadow, down-right of a stroke
+}
+
+const TITLE_DRAW = {
+  // T1: a carved oak nameboard hanging on two chains from the vault, over the axis of the hall, gilt capitals
+  T1(F, ex) {
+    const z = 2.05, X0 = -0.46, X1 = 0.5, Y0 = -1.0, Y1 = -0.83, bits = wordBits(G5, TITLE_TEXT);
+    for (const X of [X0 + 0.1, X1 - 0.1]) tline(F, ex, [X, -1 - Math.sqrt(1 - X * X) + 0.02, z], [X, Y0, z], 'tiron', 3, 0.05, 1);
+    let at = null;
+    tboard(F, ex, X0, X1, Y0, Y1, z, (i, lx, ly, bw, bh, Z) => {
+      at ??= centred(bits, bw, bh);
+      const rim = lx === 0 || ly === 0 || lx === bw - 1 || ly === bh - 1, c = at(lx, ly);
+      if (rim) return tpx(F, ex, i, Z, 'tgilt', ly === bh - 1 || lx === bw - 1 ? -0.34 : -0.2, 7, [0, 0, -1], 0.3);   // a gilt moulding round the board
+      if (c === 1) return tpx(F, ex, i, Z, 'tgilt', 0, 2, [0, 0, -1], 0.4);
+      tpx(F, ex, i, Z, 'tboard', (c === -1 ? -0.14 : -0.04) + (vnoise(lx * 0.4, ly * 3) - 0.5) * 0.06, 1);
+    });
+  },
+  // T2: a painted bay sign on a wrought bracket off the right-hand pier, above the gallery: dark letters on cream
+  T2(F, ex) {
+    const z = 1.55, Xp = 0.83, X0 = 0.17, X1 = 0.74, Y0 = -0.8, Y1 = -0.665, Ya = -0.86, bits = wordBits(G4, TITLE_TEXT);
+    tline(F, ex, [Xp, Ya, z], [X0 - 0.03, Ya, z], 'tiron', 3, 0.05);
+    tline(F, ex, [Xp, Ya - 0.13, z], [Xp - 0.2, Ya, z], 'tiron', 3, 0);   // the stay, from higher up the pier
+    for (const X of [X0 + 0.06, X1 - 0.06]) tline(F, ex, [X, Ya, z], [X, Y0, z], 'tiron', 3, 0);
+    let at = null;
+    tboard(F, ex, X0, X1, Y0, Y1, z, (i, lx, ly, bw, bh, Z) => {
+      at ??= centred(bits, bw, bh);
+      if (lx === 0 || ly === 0 || lx === bw - 1 || ly === bh - 1) return tpx(F, ex, i, Z, 'tboard', ly === 0 ? 0.1 : 0, 1);
+      if (at(lx, ly) === 1) return tpx(F, ex, i, Z, 'tink', 0, 4);
+      tpx(F, ex, i, Z, 'tcream', (vnoise(lx * 0.5, ly * 0.9) - 0.5) * 0.08, 5);
+    });
+  },
+  // T3: a matched set of nine folios on the nearest shelf of the left wall, one gilt capital tooled on each spine. The
+  // wall is seen at a slant, but a spine's edges are upright on screen, so each capital is stamped on whole pixels,
+  // centred on its spine at the spine's own height.
+  T3(F, ex) {
+    const G = ex.G, z0 = 0.655, wv = 0.0245, chars = [...TITLE_TEXT.toUpperCase()], n = chars.length, row = 3, top = G.gY + G.st + row * G.sh;
+    const stamp = chars.map((ch, k) => {
+      const g = G4[ch], zc = z0 + (k + 0.5) * wv, xa = G.vx - G.f / (z0 + k * wv), xb = G.vx - G.f / (z0 + (k + 1) * wv);
+      const yc = G.vy + (G.f * (top + G.sh * 0.56)) / zc;
+      return { g, ox: Math.round((xa + xb) / 2 - g[0].length / 2), oy: Math.round(yc - 3.5) };
+    });
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const i = y * W + x; if (ex.kind[i] !== L.K.CASE) continue;
+      const Z = ex.Zb[i], X = ((x + 0.5 - G.vx) / G.f) * Z, Y = ((y + 0.5 - G.vy) / G.f) * Z; if (X > 0) continue;
+      const k = Math.floor((Z - z0) / wv), v = (Y - top) / G.sh; if (k < 0 || k >= n || v < 0 || v >= 1) continue;
+      const u = (Z - z0) / wv - k;
+      if (v < 0.07) { tpx(F, ex, i, Z, 'gap', 0, 1, [1, 0, 0]); continue; }               // the dark gap over the set
+      const { g, ox, oy } = stamp[k], gx = x - ox, gy = y - oy;
+      const on = gx >= 0 && gy >= 0 && gx < g[0].length && gy < 7 && g[gy][gx] === '#';
+      const band = Math.abs(v - 0.13) < 0.03 || Math.abs(v - 0.97) < 0.03;
+      if (on || band) { tpx(F, ex, i, Z, 'tgilt', on ? 0 : -0.14, 2, [1, 0, 0], 0.4); continue; }
+      tpx(F, ex, i, Z, 'tred', (0.5 - Math.abs(u - 0.5)) * 0.16 - (u < 0.12 ? 0.16 : 0), 6, [1, 0, 0]);
+    }
+  },
+  // T4: the name woven in gold into a crimson mat laid on the boards at the near end, right of the runner. Seen nearly
+  // flat-on in width, so the letters are woven on whole screen pixels, centred on the mat.
+  T4(F, ex) {
+    const G = ex.G, Xa = 0.12, Xb = 0.62, Za = 0.86, Zb = 1.1, bits = wordBits(G5, TITLE_TEXT);
+    const [cx] = L.proj(G, (Xa + Xb) / 2, G.hf, (Za + Zb) / 2), [, yt] = L.proj(G, 0, G.hf, Zb), [, yn] = L.proj(G, 0, G.hf, Za);
+    const ox = Math.round(cx - bits.w / 2), oy = Math.round((yt + yn) / 2 - 3.5);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const i = y * W + x, dy = (y + 0.5 - G.vy) / G.f; if (dy <= 0) continue;
+      const Z = G.hf / dy, X = ((x + 0.5 - G.vx) / G.f) * Z; if (Z < Za || Z > Zb || X < Xa || X > Xb || Z > ex.Zb[i] + 1e-3) continue;   // on the floor: same depth, give or take float32
+      const u = (X - Xa) / (Xb - Xa), v = (Zb - Z) / (Zb - Za);
+      if (u < 0.03 || u > 0.97 || v < 0.1 || v > 0.9) { tpx(F, ex, i, Z, 'tgilt', -0.12, 2, [0, -1, 0]); continue; }   // a gold border
+      if (bits.at(x - ox, y - oy)) { tpx(F, ex, i, Z, 'tgilt', 0, 2, [0, -1, 0]); continue; }
+      tpx(F, ex, i, Z, 'tred', (hash2(x, y) - 0.5) * 0.06, 6, [0, -1, 0]);
+    }
+  },
+};
+function drawTitle(F, ex) {
+  ex.trole = new Uint8Array(W * H);   // Libraries has one name in both modes, so SP_TITLE_MODE changes nothing here
+  const cur = titleCur(), d = TITLE_DRAW[cur]; if (!d) throw new Error('libraries: no title ' + cur);
+  d(F, ex);
+}
+// light by role, after the room's relight: the boards in their own shade, gilt catching the hall's light
+const TITLE_I = [0, 0.3, 0.86, 0.35, 0.3, 0.66, 0.6, 0.86];
+function titleLight(F, ex) { for (let i = 0; i < W * H; i++) { const r = ex.trole[i]; if (r) { F.I[i] = TITLE_I[r]; F.warm[i] = 0; } } }
+
 const NAME = 'libraries/y';
 SCENES[NAME] = {
   ...A2,
@@ -155,19 +296,27 @@ SCENES[NAME] = {
   s2: { ...A2.s2 },
   name: 'The long room, furnished',
   title: 'Libraries: the long room, sun through the rose, textured',
-  card: 'The long room of the dust beam, now made of things: spines in six leathers bound in sets, gilt bands and titles, shelf boards and uprights with grain, glazed doors with brass bars, a crimson runner with a gold border over polished boards that mirror the beam, a dentilled plaster cornice, gilt-beaded ribs, a damask end wall, brass newels and plinths, and the shadow of the gallery, the walls and the ladder. The hall, camera, beam and dust are a2’s.',
+  card: 'The long room of the dust beam, now made of things: spines in six leathers bound in sets, gilt bands and titles, shelf boards and uprights with grain, glazed doors with brass bars, a crimson runner with a gold border over polished boards that mirror the beam, a dentilled plaster cornice, gilt-beaded ribs, a damask end wall, brass newels and plinths, and the shadow of the gallery, the walls and the ladder. The hall, camera, beam and dust are a2’s. Round 15, titles: the layer’s name was added in four variants (a hanging nameboard, a bay sign, lettered spines, a woven mat), and the recommended one, the hanging nameboard, is shown by default.',
   pickWhy: 'a2’s camera and composition, unchanged, so a2’s props map seats every prop here.',
+  titles: [
+    { id: 'T1', name: 'Hanging nameboard', how: 'Gilt capitals on a dark oak board hung on two chains from the vault over the middle of the hall, like a college hall’s nameboard.', rec: true, why: 'It faces straight down the hall above the rose, dark against the lit vault, so it reads at a glance without touching the shelves, the ladder or the beam.' },
+    { id: 'T2', name: 'Bay sign on a bracket', how: 'Dark letters on a cream painted board hung from a wrought bracket off the right-hand pier above the gallery, like a library’s bay marker or a shop’s projecting sign.' },
+    { id: 'T3', name: 'Lettered spines', how: 'A matched set of crimson folios on the nearest left-hand shelf, one gilt capital tooled on each spine, like a lettered set of encyclopaedias.' },
+    { id: 'T4', name: 'Woven mat', how: 'The name woven in gold into a crimson mat laid on the boards at the near end of the hall, right of the runner, like an entrance mat.' },
+  ],
   render(F, flags, P, t) {
     const c = L.staticFrame(F, flags, P);
     let ov; const key = JSON.stringify(P) + (flags.tex ? 'T' : '') + (flags.light ? 'L' : '');
     if (flags.tex) { ov = OV.get(key); if (!ov) { ov = materialPass(c, flags, P); if (OV.size > 24) OV.clear(); OV.set(key, ov); } }
     const ex = A2.render.call(this, F, flags, P, t);
     if (ov) for (let i = 0; i < W * H; i++) if (F.ramp[i] === c.ramp[i] && F.tone[i] === c.tone[i] && c.Zb[i]) { F.ramp[i] = ov.ramp[i]; F.tone[i] = ov.tone[i]; F.spec[i] = ov.spec[i]; }
+    drawTitle(F, ex);
     return ex;
   },
   post(F, flags, P, t, ex) {
     if (!flags.light) return;
     L.relight(F, ex.G, ex.Zb, ex.kind, P, flags, t, ex.lamps);
+    titleLight(F, ex);
     const G = ex.G, B = ex.B, CARPET = RID.carpet, lowerTop = G.gallery ? G.gY + G.st : -G.hs + G.ch;
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
       const i = y * W + x, Z = ex.Zb[i]; if (!Z) continue;

@@ -252,22 +252,116 @@ function build(c) {
   });
   c.cyc = CYC;
 }
-const worlds = new Map(), shot = (P) => ({ eye: 11.5, vy: 30, f: 170, vx: 150, cx: 0, cz: 0, psi: 0, ...P });
+// ---- round 15, titles: the layer's name on the back of the cave, above the boats' water (boats never reach these rows) ----
+// Letters are laid on the camera's pixel grid of the picked shot (eye 8, horizon row 22, f 200, standing at z 4), so on a plane
+// that faces the camera one glyph pixel is one screen pixel at 1x.
+const TITLE_TEXT = 'Microarchitecture', TITLE_REC = 'T1';
+// round 17: T1 is in the game's title face and follows the owner's letter case; T2 and T3 keep their hand-made 5 x 7
+// capitals (GLYPH has capitals only), so they stay in capitals whatever the case. The chalk variant (T4) is dropped: a
+// thresholded handwriting face could not be made crisp at this size.
+const TITLES = [
+  { id: 'T1', name: 'Painted on the cave wall, lamp-lit', how: 'Round 17: the name painted large in the game\'s own letters, pale on a tarred black band, high on the back wall left of the lighthouse, with two hooded lamps on iron arms over it, like a harbour name painted on a sea wall.', rec: true, why: 'It adds almost nothing to the harbour: paint on the rock, now big and sharp, on a dark band and under its own lamps, so it reads at a glance without becoming a big sign.' },
+  { id: 'T2', name: 'Plank nameboard', how: 'A long board of two pale planks in a dark frame, on iron brackets on the back wall just over the plank door at the top of the stair, with the name painted on it in dark capitals, like a ship\'s nameboard or a harbour office sign.' },
+  { id: 'T3', name: 'Backlit iron plate', how: 'A dark iron plate hung on two chains on the back wall, left of the lighthouse, with the letters cut through it and a lamp behind that lights the letters and a halo of rock round the plate.' },
+];
+const GLYPH = { M: [17, 27, 21, 21, 17, 17, 17], I: [14, 4, 4, 4, 4, 4, 14], C: [14, 17, 16, 16, 16, 17, 14], R: [30, 17, 17, 30, 20, 18, 17], O: [14, 17, 17, 17, 17, 17, 14], A: [14, 17, 17, 31, 17, 17, 17], H: [17, 17, 17, 31, 17, 17, 17], T: [31, 4, 4, 4, 4, 4, 4], E: [31, 16, 16, 30, 16, 16, 31], U: [17, 17, 17, 17, 17, 17, 14] };
+// the lit pixels of a line of text, as screen cells [col, row] from (0, 0): the 5 x 7 capitals, or a canvas font thresholded
+function textCells(text, font) {
+  const out = [];
+  if (!font) {
+    [...text.toUpperCase()].forEach((ch, k) => { const g = GLYPH[ch]; if (!g) throw new Error(`uarch/z6-3t: no glyph for ${ch}`); for (let y = 0; y < 7; y++) for (let x = 0; x < 5; x++) if ((g[y] >> (4 - x)) & 1) out.push([k * 6 + x, y]); });
+    out.w = text.length * 6 - 1; out.h = 7; return out;
+  }
+  const fam = font.split('px ')[1].replace(/'/g, '');
+  if (!(window.SP_FONTS ?? []).includes(fam)) throw new Error(`uarch/z6-3t: font ${fam} not on the page`);
+  const cv = document.createElement('canvas'); cv.width = 200; cv.height = 40; const g = cv.getContext('2d');
+  g.font = font; g.textBaseline = 'alphabetic'; g.fillStyle = '#fff'; g.fillText(text, 2, 28);
+  const d = g.getImageData(0, 0, 200, 40).data; let x0 = 1e9, x1 = -1, y0 = 1e9, y1 = -1;
+  for (let y = 0; y < 40; y++) for (let x = 0; x < 200; x++) if (d[(y * 200 + x) * 4 + 3] > 120) { out.push([x, y]); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  if (!out.length) throw new Error('uarch/z6-3t: the chalk text drew nothing');
+  for (const c of out) { c[0] -= x0; c[1] -= y0; } out.w = x1 - x0 + 1; out.h = y1 - y0 + 1; return out;
+}
+// world box for screen cells (col c0..c1, row r0..r1, exclusive ends) on the plane at scene depth z: [x0, x1, y0, y1]
+const CAM = { cz: 4, eye: 8, vy: 22, f: 200, vx: 150 };
+const cellBox = (c0, c1, r0, r1, z) => { const d = (z - CAM.cz) / CAM.f; return [(c0 - CAM.vx) * d, (c1 - CAM.vx) * d, CAM.eye + (CAM.vy - r1) * d, CAM.eye + (CAM.vy - r0) * d]; };
+// letters as boxes, one per horizontal run of lit cells; zf the front face, zb the back; pick(c, r) chooses the material
+function lettering(G, cells, col, row, zf, zb, pick) {
+  const set = new Set(cells.map(([x, y]) => x + ',' + y)), groups = new Map();
+  for (let y = 0; y < cells.h; y++) for (let x = 0; x < cells.w; x++) {
+    if (!set.has(x + ',' + y) || set.has(x - 1 + ',' + y)) continue;
+    let e = x; while (set.has(e + 1 + ',' + y)) e++;
+    for (let k = x; k <= e; k++) { const m = pick(k, y); if (!groups.has(m)) groups.set(m, K.boxes(m)); const b = cellBox(col + k, col + k + 1, row + y, row + y + 1, zf); groups.get(m).add(b[0], b[1], b[2], b[3], zf, zb); }
+  }
+  for (const b of groups.values()) { const o = b.build(); o.castShadow = false; G.add(o); }
+}
+function buildTitles(G) {
+  const M = (b, c, o) => mat(PAL.band(b), c, o), out = [];
+  const grp = (id) => { const g = new THREE.Group(); g.name = 'title ' + id; G.add(g); out.push([id, g]); return g; };
+  const N = textCells(TITLE_TEXT);
+  // T1 (round 17): the title face, set close, one glyph pixel per screen pixel; on a tarred band with a ragged edge,
+  // under two hooded lamps on arms. Rows 4..14 sit left of the lantern room (which starts at col 143 there).
+  { const g = grp('T1'), paint = M('glass', '#f0fffc', { emissive: '#a8f0f4' }), tar = M('rock', '#03141a');
+    const m = TK.mask(TK.cased('uarch', TITLE_TEXT, 'as'), { font: 'nullion', gap: 1 }), cells = [];
+    for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) cells.push([x, y]);
+    cells.w = m.w; cells.h = m.h;
+    const c0 = Math.max(2, Math.round(68 - m.w / 2)), r0 = 6;
+    if (c0 + m.w > 139) throw new Error(`uarch/z6-3t: T1 is ${m.w} px wide, it runs into the lighthouse`);
+    const band = [];   // the tar band: two cells round the letters, its ends ragged
+    for (let y = -2; y < m.h + 2; y++) for (let x = -3 - Math.floor(h2(y, 3) * 2); x < m.w + 3 + Math.floor(h2(y, 5) * 2); x++) band.push([x + 3, y + 2]);
+    band.w = m.w + 10; band.h = m.h + 4;
+    lettering(g, band, c0 - 3, r0 - 2, ZB - 0.03, ZB + 0.02, () => tar);
+    lettering(g, cells, c0, r0, ZB - 0.06, ZB - 0.02, () => paint);
+    const foot = cellBox(0, 1, r0 + m.h + 2, r0 + m.h + 3, ZB)[3];
+    for (const u of [0.2, 0.5, 0.8]) {   // three hooded lamps on short iron arms under the band, shining up at it
+      const x = cellBox(c0 + m.w * u, c0 + m.w * u + 1, 0, 1, ZB)[0], y = foot - 0.35;
+      rod(g, MT.metal, [x, y - 0.1, ZB - 0.8], [x, y - 0.1, ZB], 0.06);
+      const hd = box(x - 0.5, x + 0.5, y - 0.3, y - 0.05, ZB - 1.1, ZB - 0.5, MT.metal); hd.castShadow = false; g.add(hd);
+      const lb = box(x - 0.35, x + 0.35, y - 0.05, y + 0.1, ZB - 1.0, ZB - 0.6, MT.glow); lb.castShadow = false; g.add(lb);
+      const pl = new THREE.PointLight(0xc0fff8, 14, 5, 1.5); pl.position.set(x, y + 0.5, -(ZB - 1.2)); g.add(pl);
+    } }
+  // T2: a plank board on brackets, dark painted capitals
+  { const g = grp('T2'), zf = ZB - 0.4, ink = M('wood', '#06262e');
+    const board = M('wood', '#a0e4f0', { map: K.canvasTex(32, (x, y) => (y === 15 || y === 16 ? 0.62 : 0.93 + (h2(x >> 2, y >> 4) - 0.5) * 0.1)), emissive: '#22808e' });
+    const b = cellBox(178, 287, 6, 18, zf), bd = box(b[0], b[1], b[2], b[3], zf, zf + 0.15, board, { uv: [b[1] - b[0], b[3] - b[2]] }); bd.castShadow = false; g.add(bd);
+    const r = cellBox(177, 288, 5, 19, zf + 0.05), rim = box(r[0], r[1], r[2], r[3], zf + 0.05, zf + 0.25, MT.woodD); rim.castShadow = false; g.add(rim);   // the frame round it
+    for (const x of [b[0] + 1.6, b[1] - 1.6]) { const k = box(x - 0.12, x + 0.12, r[2] - 0.8, r[2] + 0.4, zf + 0.25, ZB, MT.metal); k.castShadow = false; g.add(k); }   // two iron brackets from the rock, under it
+    for (const u of [0.25, 0.75]) {   // two hooded lamps on arms over the board
+      const x = b[0] + (b[1] - b[0]) * u, y = r[3] + 0.5; rod(g, MT.metal, [x, y, zf - 0.6], [x, y, ZB], 0.06);
+      const hd = box(x - 0.6, x + 0.6, y - 0.05, y + 0.3, zf - 1.0, zf - 0.3, MT.metal); hd.castShadow = false; g.add(hd);
+      const lb = box(x - 0.4, x + 0.4, y - 0.3, y - 0.05, zf - 0.9, zf - 0.4, MT.glow); lb.castShadow = false; g.add(lb);
+      const pl = new THREE.PointLight(0xc0fff8, 14, 5, 1.5); pl.position.set(x, y - 0.4, -(zf - 1.0)); g.add(pl);
+    }
+    lettering(g, N, 182, 8, zf - 0.03, zf, () => ink); }
+  // T3: an iron plate on chains, letters cut through, a lamp behind it lighting the letters and the rock round it
+  { const g = grp('T3'), zf = ZB - 1.4, iron = M('metal', '#0e3a44', { phong: true, shininess: 30, specular: 0x10404a }), lit = M('lamp', C3, { emissive: C3 });
+    lit.fog = false;
+    const b = cellBox(14, 125, 5, 18, zf), pt = box(b[0], b[1], b[2], b[3], zf, zf + 0.12, iron); pt.castShadow = false; g.add(pt);
+    for (const x of [b[0] + 2, b[1] - 2]) { rod(g, MT.trim, [x, b[3], zf + 0.06], [x, b[3] + 5, ZB - 0.05], 0.05); }   // chains up to bolts in the rock
+    lettering(g, N, 18, 8, zf - 0.02, zf + 0.12, () => lit);
+    for (const u of [0.2, 0.5, 0.8]) for (const y of [b[2] + 0.4, b[3] - 0.4]) { const pl = new THREE.PointLight(0x9ae8f0, 60, 4, 1.5); pl.position.set(b[0] + (b[1] - b[0]) * u, y, -(ZB - 0.25)); g.add(pl); } }   // lamps behind it, on the rock
+  return out;
+}
+const worlds = new Map(); TK.onCase('uarch', () => worlds.clear());
+const shot = (P) => ({ eye: 11.5, vy: 30, f: 170, vx: 150, cx: 0, cz: 0, psi: 0, ...P });
 function world(P) {
   init();
   const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
   const c = { G, anim }; build(c);
+  const titleGroups = buildTitles(G);
   scene.add(new THREE.AmbientLight(0x4ac0c8, 0.95), new THREE.HemisphereLight(0x70f0f0, 0x0a3038, 0.9));
   scene.fog = new THREE.Fog(0x062830, 26, 96);
   K.sun(scene, { toSun: [-0.35, 1, -0.3], colour: 0xa8fff4, intensity: 1.15, centre: [0, 0, CZ], size: 38, depth: 76, mapSize: 1024 });
   const th = P.psi, Cv = new THREE.Vector3(P.cx, 0, -P.cz);
   G.rotation.y = th; G.position.copy(Cv.clone().applyAxisAngle(UP, th).negate());
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, near: 0.2, far: 100 });
-  return { scene, cam, update: (t, on) => { for (const a of anim) a(t, on); } };
+  return { scene, cam, titleGroups, update: (t, on) => { for (const a of anim) a(t, on); } };
 }
 function paint(img, fl, P, t, mask) {
   const p = shot(P), key = JSON.stringify(p); if (!worlds.has(key)) worlds.set(key, world(p));
   const w = worlds.get(key), on = fl.motion !== false;
+  const cur = window.SP_TITLE?.['uarch'] ?? TITLE_REC;
+  if (!TITLES.some((v) => v.id === cur)) throw new Error(`uarch/z6-3t: no title variant ${cur}`);
+  for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(on ? t : 0, on);
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.015, edge: 0.4, crease: 0.2, ao: 0.4 });
 }
@@ -278,7 +372,7 @@ const TH = (label, o) => { const c = shot(o), r0 = Math.min(160, nearRow(o) + 2)
 SCENES['uarch/z6-3t'] = {
   title: 'Microarchitecture Z6T: The lighthouse harbour, no clipping (three.js, round 13)',
   name: 'Harbour, no clipping',
-  card: 'From Z4T (owner picked its shot 5, tight on the spokes). The boats never clip: each boat works on its own side of a jetty head with its numbered berth straight out in front, and every path and time is planned and checked over the whole loop when the scene is built (hulls at least 0.4 m apart, none touching a jetty, the island or the wall; it throws otherwise). The boats are a quarter smaller, the basin is wider and the jetties longer, and the camera is closer and lower, so the boats read at much the same size. Each boat surfaces beside its jetty with a ripple ring, runs up to the head and stops, works, crosses to its berth and stops, then sinks there with a ring, strictly in number order (they finish 2, 3, 1, 5, 4, 7, 6, 8). Number flags and berth plates are about a third of their old size. The black sea-gate opening in the back wall is gone: solid rock now, with a stair cut up it to a plank door, a crane over the water, nets on poles, bollards, crates and two bracket lanterns. Sound: stone, wet planks and iron hulls · cavern · boats surface and sink with a ripple ring (a start-and-stop run to the jetty head, then to the berth; about one every 0.9 s, the loop 18 s), ripples drift on the water, the work flags pulse while a boat works.',
+  card: 'From Z4T (owner picked its shot 5, tight on the spokes). The boats never clip: each boat works on its own side of a jetty head with its numbered berth straight out in front, and every path and time is planned and checked over the whole loop when the scene is built (hulls at least 0.4 m apart, none touching a jetty, the island or the wall; it throws otherwise). The boats are a quarter smaller, the basin is wider and the jetties longer, and the camera is closer and lower, so the boats read at much the same size. Each boat surfaces beside its jetty with a ripple ring, runs up to the head and stops, works, crosses to its berth and stops, then sinks there with a ring, strictly in number order (they finish 2, 3, 1, 5, 4, 7, 6, 8). Number flags and berth plates are about a third of their old size. The black sea-gate opening in the back wall is gone: solid rock now, with a stair cut up it to a plank door, a crane over the water, nets on poles, bollards, crates and two bracket lanterns. Sound: stone, wet planks and iron hulls · cavern · boats surface and sink with a ripple ring (a start-and-stop run to the jetty head, then to the berth; about one every 0.9 s, the loop 18 s), ripples drift on the water, the work flags pulse while a boat works. Titles added (round 15, titles): four ways to put the layer\'s name on the back wall of the cave, above the water the boats use; the recommended one is shown by default.',
   layer: 'uarch', mode: 'blueprint', customPal: null, s2: { default: 0.8 }, ramps: RAMPS,
   takes: [
     { id: 'T1', name: 'Spokes from a beacon', area: 'form', refs: ['r2', 'r5', 'r1'], seen: 'The round tower engraving stacks a ring round a central mass (r2); a pierhead lighthouse sits at the end of a long jetty (r5); the well is ringed with structure (r1).', rule: 'A lighthouse island at the heart, four long jetties run out from it, eight numbered berths on a quay arc, each berth straight out from a work spot at a jetty head.', apply: 'Island and tower, four planked jetties on piles, eight bollards with small number plates on the coping.' },
@@ -299,6 +393,8 @@ SCENES['uarch/z6-3t'] = {
     { ...TH('tight on the spokes, closer', { eye: 8, vy: 22, f: 200, cz: 4 }), pp: 62 },   // props drawn logically larger, so they read at 20 px or more
     TH('the back quay: stair, crane and nets', { eye: 9, vy: 80, f: 260, cz: 8, cx: 8 }),
   ],
+  titles: TITLES,
+  titleCase: true,
   pick: 4, pickWhy: 'The owner picked shot 5 of Z4T, tight on the spokes; this is the same view brought closer and a little lower, so the smaller boats read at about the same size and the island, the four jetties and the berth arc still fill the frame.',
   landed: {
     T1: 'yes: the island, its tower and the four long jetties read as spokes in the picked shot, with the berth bollards round the quay arc.',

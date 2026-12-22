@@ -514,15 +514,67 @@ function buildLights(scene, G, anim) {
   const FH = G.userData.furn.userData.fireHeat, FN = G.userData.furn.userData.fireNF;   // round 13: the lights follow the baked fire's heat, frame by frame
   anim.push((t) => { const f = ((Math.floor(t * 24) % FN) + FN) % FN, fk = FH[f], fq = FH[(f + 5) % FN]; fire.intensity = 6 * fk; spill.intensity = 16 * (0.5 + 0.5 * fk); lick.intensity = 9 * fk * fk * (0.8 + 0.2 * fq); ember.intensity = 5 * (0.7 + 0.3 * fq); bc.intensity = 9 * (0.55 + 0.45 * Math.max(0, Math.sin(t * 1.6))); });
 }
+// ---- titles (round 15): the layer's name in the hall, several variants; only the chosen one shows ---------------------
+const TITLE_REC = 'T1', TITLE_TEXT = 'Kernel';
+const enforce = (ok, msg) => { if (!ok) throw new Error(msg); };
+// Round 17 (owner on T1: "the font revisions and clarity improvements"): the name in the game's own title face (TK
+// 'nullion'), each face's texture sized to one texel per game pixel where it sits in the picked shot, so the letters are
+// crisp rather than a resampled font; grey textures (the band's ramp colours them). size: world w x h at depth z.
+const SHOT0 = { vx: 140, vy: 96, f: 120, ex: -3.2, ey: 1.7 };
+function titleTex(m, wm, hm, z, { fg = 1, bg = 0.2, rim = 0, wear = 0, hpx = null, dx = 0 } = {}) {
+  const w = Math.round((SHOT0.f * wm) / z), h = hpx ?? Math.round((SHOT0.f * hm) / z);
+  if (m.w + 4 > w || m.h + 1 > h) throw new Error(`kernel titles: the name (${m.w}x${m.h}) does not fit its face (${w}x${h})`);
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d');
+  const grey = (v) => `rgb(${Math.round(v * 255)},${Math.round(v * 255)},${Math.round(v * 255)})`;
+  g.fillStyle = grey(bg); g.fillRect(0, 0, w, h);
+  if (rim) { g.fillStyle = grey(rim); g.fillRect(1, 1, w - 2, 1); g.fillRect(1, h - 2, w - 2, 1); g.fillRect(1, 1, 1, h - 2); g.fillRect(w - 2, 1, 1, h - 2); }
+  const x0 = Math.floor((w - m.w) / 2) + dx, y0 = Math.floor((h - m.h) / 2);
+  for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (m.bits[y * m.w + x]) { g.fillStyle = grey(wear && hash2(x * 7 + 1, y * 5 + 2) < wear ? fg * 0.82 : fg); g.fillRect(x0 + x, y0 + y, 1, 1); }
+  const t = TK.texture(THREE, c); t.userData.colour = false; return t;
+}
+function buildTitles(G, anim) {
+  const P0 = palAt(), groups = {}, nm = TK.cased('kernel', TITLE_TEXT, 'as'), caps = TK.cased('kernel', TITLE_TEXT, 'upper');
+  const face = (t) => TK.mask(t, { font: 'nullion' });
+  const grp = (id, parent = G) => { const g = new THREE.Group(); g.name = 'title-' + id; parent.add(g); groups[id] = g; return g; };
+  const plane = (g, w, h, m) => { const p = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); p.receiveShadow = true; g.add(p); return p; };
+  // T2: a black-and-white enamel sign hung on two chains from the first roof truss's tie beam, over the lane's left
+  { const g = grp('T2'), z = 6.1, xa = -2.05, xb = 1.15, y0 = 4.6, y1 = 5.4;
+    const m = mat(P0.band('paper'), '#e1ded5', { map: titleTex(face(caps), xb - xa, y1 - y0, z, { bg: 0.1, fg: 0.95, rim: 0.8 }) });
+    g.add(box(xa, xb, y0, y1, z, z + 0.04, MT.ironD)); const p = plane(g, xb - xa, y1 - y0, m); p.position.copy(V((xa + xb) / 2, (y0 + y1) / 2, z - 0.005));
+    for (const x of [xa + 0.3, xb - 0.3]) for (let k = 0; y1 + 0.1 + k * 0.13 < HT - 1.45; k++) { const l = sh(new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.014, 4, 8), MT.chain)); l.scale.set(1, 1.4, 1); l.position.copy(V(x, y1 + 0.07 + k * 0.13, z + 0.02)); l.rotation.y = k & 1 ? 0 : Math.PI / 2; g.add(l); }
+    const L = new THREE.PointLight(0xffd9a0, 5, 2.4, 2); L.position.copy(V((xa + xb) / 2, y0 - 0.5, z - 0.9)); g.add(L); }
+  // T1: painted in lime-white along the face of the second roof beam, between the hanging chain and a bulb's cable, in
+  // the title face (round 17), lit from below by two bulkhead lamps hung under the beam
+  { const g = grp('T1'), z0 = 8.4, xa = -1.0, xb = 3.4, a = Math.atan2(0.13, 0.72), zc = z0 + 0.065 - 0.012;
+    // the beam's face leans its top towards the eye: its height on screen, from its top and bottom edges
+    const ys = (dy, dz) => SHOT0.vy - (SHOT0.f * (HT - 0.36 + dy - SHOT0.ey)) / (zc + dz), hpx = Math.round(ys(-0.35 * Math.cos(a), 0.35 * Math.sin(a)) - ys(0.35 * Math.cos(a), -0.35 * Math.sin(a)));
+    const tx = titleTex(face(nm), xb - xa, 0.7, zc, { bg: 0.22, fg: 1, hpx, dx: -4 }), m = mat(P0.band('paper'), '#e1ded5', { map: tx, emissive: '#141312' }); m.emissiveMap = tx;
+    const p = plane(g, xb - xa, 0.7, m); p.rotation.x = a; p.position.copy(V((xa + xb) / 2, HT - 0.36, zc));
+    for (const x of [-0.5, 2.9]) { // hung below the beam, under the name, so they never sit among the letters
+      const yb = HT - 0.72, yl = HT - 1.32, zl = z0 + 0.02;
+      g.add(box(x - 0.015, x + 0.015, yl + 0.1, yb, zl - 0.015, zl + 0.015, MT.iron)); // drop rod from the beam's underside
+      g.add(box(x - 0.13, x + 0.13, yl - 0.06, yl + 0.1, zl - 0.13, zl + 0.13, MT.ironD), box(x - 0.1, x + 0.1, yl + 0.1, yl + 0.12, zl - 0.1, zl + 0.1, MT.lamp)); // a bulkhead lamp, its glass facing up
+      const L = new THREE.PointLight(0xfff0d0, 10, 3.0, 2); L.position.copy(V(x, yl + 0.25, zl - 0.35)); g.add(L);
+    } }
+  // T3: a signal lamp box over the drum: a black tin box hung on rods from the first truss's tie beam, its letters cut
+  // through the face and lit amber from inside
+  { const g = grp('T3'), z = 6.2, xa = 1.8, xb = 5.0, y0 = 4.95, y1 = 5.75;
+    g.add(box(xa, xb, y0, y1, z, z + 0.3, MT.black));
+    const tx = titleTex(face(caps), xb - xa - 0.08, y1 - y0 - 0.08, z, { bg: 0.0, fg: 1 }), m = mat(P0.band('ember'), '#000000', { map: tx, emissive: '#deb95c' }); m.emissiveMap = tx;
+    const p = plane(g, xb - xa - 0.08, y1 - y0 - 0.08, m); p.position.copy(V((xa + xb) / 2, (y0 + y1) / 2, z - 0.005));
+    for (const x of [xa + 0.4, xb - 0.4]) g.add(box(x - 0.025, x + 0.025, y1, HT - 1.45, z + 0.12, z + 0.17, MT.iron)); }
+  anim.push(() => { const cur = window.SP_TITLE?.['kernel'] ?? TITLE_REC; enforce(groups[cur], 'kernel: unknown title ' + cur); for (const [id, g] of Object.entries(groups)) g.visible = id === cur; });
+}
 // ---- the world, one per shot; the camera's yaw turns the whole hall about the eye -----------------------------------------
 const worlds = new Map();
+TK.onCase('kernel', () => worlds.clear());
 const shotOf = (P) => ({ vx: 140, vy: 96, f: 120, ex: -3.2, ey: 1.7, ez: 0, yaw: 0, ...P });
 function world(P) {
   init();
   const p = shotOf(P), key = JSON.stringify([p.vx, p.vy, p.f, p.ex, p.ey, p.ez, p.yaw]); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), pivot = new THREE.Group(), G = new THREE.Group(), anim = []; scene.add(pivot); pivot.add(G);
   pivot.position.set(p.ex, p.ey, -p.ez); G.position.set(-p.ex, -p.ey, p.ez); pivot.rotation.y = (p.yaw * Math.PI) / 180;
-  buildHall(G); buildPuddles(G, anim); buildDrum(G, anim); buildEngine(G, anim); buildFurniture(G, anim); buildGrit(G, anim); buildLights(scene, G, anim);
+  buildHall(G); buildPuddles(G, anim); buildDrum(G, anim); buildEngine(G, anim); buildFurniture(G, anim); buildGrit(G, anim); buildLights(scene, G, anim); buildTitles(G, anim);
   scene.fog = new THREE.Fog(0x030203, 7, 22);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: p.vx, vy: p.vy, f: p.f, eye: p.ey, ex: p.ex, ez: p.ez, near: 0.1, far: 80 });
   const w = { scene, cam, update: (t) => { for (const a of anim) a(t); } };
@@ -530,6 +582,7 @@ function world(P) {
 }
 function paint(img, fl, P, t, mask) {
   const w = world(P); w.update(fl.motion === false ? 1.2 : t);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('kernel/z6-3t', w.scene.children[0].children[0], w.cam, fl.motion === false ? 1.2 : t, { K, PAL: palAt(), R }); } // the props page: props on seats in the hall's own group, so they turn with it in every shot (props3t/kernel.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: palAt(), mask, spread: 0.085, grain: 0.05, edge: 0.62, crease: 0.34, ao: 0.72 });
 }
 const TAKES = [
@@ -609,12 +662,18 @@ const TAKES = [
 SCENES['kernel/z6-3t'] = {
   name: 'Z6T Simulated fire',
   title: 'Kernel: the winding engine house, its furnace fire simulated and baked',
-  card: 'Z6T is Z5T with the fire simulated (owner, round 13: "fantastic, just try simulating the fire and baking it"): the fourteen hand-animated flame tongues are replaced by a particle fire simulated in JS when the page loads (no Blender; about 2,000 parcels over the loop, baked in a few milliseconds). Hot parcels rise off five wandering hot spots on the coal bed under buoyancy that grows with their heat, are carried by a turbulent draught (seven travelling swirls), cool as they climb, roll along the firebrick crown, and are coloured by temperature from white-yellow through orange to red; a few sparks shoot up, and some are spat out of the open door to rise and die in front of the arch. The draught and the hot spots repeat exactly every 3 s and every parcel is born within one loop, so the 3 s loop closes on itself with no seam. The coal bed and the fire\u2019s lights now breathe with the baked fire\u2019s heat. Everything else is Z5T. Z5T was Z4T with the furnace rebuilt (owner, round 12: "add more detailed architecture/geometry to the LHS furnace though, and make the fire 3D"): the firebox on the left is now a brick-set boiler front on a stepped plinth, bound by riveted buckstays and a top band, its mouth a firebrick arch of voussoirs with a proud keystone over a cast-iron frame; the whole furnace is turned 25 degrees toward the hall so the wide view looks into its mouth; the fire door hangs open on strap hinges, swung back flat along the setting\u2019s far cheek, ash-pit doors with draught rosettes sit below with a glowing slit, the green gauges hang on a riveted board with piping and a water glass, and a riveted cornice carries an iron hood into a flue that ducts back to the wall under the pipe runs. The fire is 3D: a firebrick-lined chamber with a mounded bed of coals in three heats and fourteen twisted flame tongues that rise, lean and flicker, lit from inside so the mouth shapes the light it spills. Rest of the hall unchanged, except: a bulb that sat buried in the old setting now hangs in front of the furnace, the steam drop that clipped it now feeds the steam main, and the coal heap, shovel and a puddle moved a little to clear the turned plinth. Z4T was Z with teeth and weight, from the owner\'s notes: the walls, piers and roof beams are board-marked concrete (chamfered, battered, one pier snapped off with its rebar showing) instead of red-brown panel; the gears have deep teeth that really mesh, with a toothed ring on each drum flange; the drum turns in a pit instead of sinking into a plinth; the firebox is hotter and flickers, and the room has unlike lamps (caged bulbs, green gauges, a pulsing red beacon, two wall lamps). Sound: fire in a brick firebox (a roaring draught, crackle, spark pops), cast iron, a steam engine, concrete hall \u00b7 hall \u00b7 the fire churns continuously on a 3 s loop with sparks popping out of the door about every 2 s, the crank turns at 1.35 rad/s and the drum at a third of it, the beacon pulses every 4 s, the depth needle creeps.',
+  card: 'Z6T is Z5T with the fire simulated (owner, round 13: "fantastic, just try simulating the fire and baking it"): the fourteen hand-animated flame tongues are replaced by a particle fire simulated in JS when the page loads (no Blender; about 2,000 parcels over the loop, baked in a few milliseconds). Hot parcels rise off five wandering hot spots on the coal bed under buoyancy that grows with their heat, are carried by a turbulent draught (seven travelling swirls), cool as they climb, roll along the firebrick crown, and are coloured by temperature from white-yellow through orange to red; a few sparks shoot up, and some are spat out of the open door to rise and die in front of the arch. The draught and the hot spots repeat exactly every 3 s and every parcel is born within one loop, so the 3 s loop closes on itself with no seam. The coal bed and the fire\u2019s lights now breathe with the baked fire\u2019s heat. Everything else is Z5T. Z5T was Z4T with the furnace rebuilt (owner, round 12: "add more detailed architecture/geometry to the LHS furnace though, and make the fire 3D"): the firebox on the left is now a brick-set boiler front on a stepped plinth, bound by riveted buckstays and a top band, its mouth a firebrick arch of voussoirs with a proud keystone over a cast-iron frame; the whole furnace is turned 25 degrees toward the hall so the wide view looks into its mouth; the fire door hangs open on strap hinges, swung back flat along the setting\u2019s far cheek, ash-pit doors with draught rosettes sit below with a glowing slit, the green gauges hang on a riveted board with piping and a water glass, and a riveted cornice carries an iron hood into a flue that ducts back to the wall under the pipe runs. The fire is 3D: a firebrick-lined chamber with a mounded bed of coals in three heats and fourteen twisted flame tongues that rise, lean and flicker, lit from inside so the mouth shapes the light it spills. Rest of the hall unchanged, except: a bulb that sat buried in the old setting now hangs in front of the furnace, the steam drop that clipped it now feeds the steam main, and the coal heap, shovel and a puddle moved a little to clear the turned plinth. Z4T was Z with teeth and weight, from the owner\'s notes: the walls, piers and roof beams are board-marked concrete (chamfered, battered, one pier snapped off with its rebar showing) instead of red-brown panel; the gears have deep teeth that really mesh, with a toothed ring on each drum flange; the drum turns in a pit instead of sinking into a plinth; the firebox is hotter and flickers, and the room has unlike lamps (caged bulbs, green gauges, a pulsing red beacon, two wall lamps). Sound: fire in a brick firebox (a roaring draught, crackle, spark pops), cast iron, a steam engine, concrete hall \u00b7 hall \u00b7 the fire churns continuously on a 3 s loop with sparks popping out of the door about every 2 s, the crank turns at 1.35 rad/s and the drum at a third of it, the beacon pulses every 4 s, the depth needle creeps. Round 15, titles: the layer\u2019s name was added to the hall in three variants (painted on a roof beam, an enamel sign on chains, a lit signal lamp box); the recommended one, painted on the roof beam, is shown by default. Round 17, titles: every title is now in the game\u2019s own title face, crisp at game size and following the chosen letter case; the painted beam name is lit by two small lamps of its own.',
   layer: 'kernel',
+  titleCase: true,
   mode: 'cga16-muted',
   ramps: R,
   s2: { default: 0.8, flame: 1, lamp: 0.95, dusk: 0.8, gauge: 0.95, alarm: 0.95 },
   takes: TAKES,
+  titles: [
+    { id: 'T1', name: 'Painted on the roof beam', how: 'Round 17: the name painted in lime-white in the game\u2019s own title face along the face of a concrete roof beam, crisp at game size, like a works name painted across a girder, lit from below by two small bulkhead lamps hung under the beam.', rec: true, why: 'It is part of the building itself, high over the drum and clear of the lane, and now reads sharply across the hall in the game\u2019s own letters, lit by lamps that belong to the beam.' },
+    { id: 'T2', name: 'Enamel sign on chains', how: 'Round 17: white capitals in the title face, crisp at game size, on a black enamel sign with a white line, hung on two chains from the first roof truss and lit by a small lamp below, like a pithead\u2019s enamel notice.' },
+    { id: 'T3', name: 'Signal lamp box', how: 'Round 17: capitals in the title face cut through a black tin box hung over the drum and lit amber from inside, like the lit signal board a winding engineman watches.' },
+  ],
   thumbs: [
     { label: 'down the hall: the drum right, the furnace left, the slot and its dusk far off', vx: 140, vy: 96, f: 120, ex: -3.2, ey: 1.7, ez: 0, yaw: 0, floor: { sy: [134, 166], sx: [130, 270], n: 3 } },
     { label: 'from the engine end, looking back: the red spur gear over the drum, the pinion at its foot', vx: 150, vy: 92, f: 120, ex: 0.9, ey: 1.5, ez: 14.2, yaw: 172, floor: { sy: [130, 164], sx: [20, 120], n: 3 } },
