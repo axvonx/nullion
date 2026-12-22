@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-05 (0.10.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+Updated 2026-12-21 (0.27.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
 in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
 them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
@@ -41,8 +41,8 @@ queue current").
    includes but the scope turns away: `microprocessor` rejects Ryzen and M1, `file-sharing` rejects Dropbox,
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
-5. **`REVIEW-chips.md`: the scope as at most four in/out chips under every approved prompt (2026-12-14), 216
-   ticked, 6 need you.** Your call in the Lavish `friendlier-prompt` session: the subtitle, the two-miss hint and the
+5. **`REVIEW-chips.md`: the scope as at most four in/out chips under every approved prompt (2026-12-14), 207
+   ticked.** Your call in the Lavish `friendlier-prompt` session: the subtitle, the two-miss hint and the
    sources line become one row (✓ what counts, ✗ what doesn't, then a globe badge); the full scope sentence stays a
    tap away behind the book, and misses no longer open anything. Sonnet drafted each from the prompt, its shipped
    subtitle and its Accepts line (examples removed), told to write rules, never names; ranked by next play date. The
@@ -52,10 +52,10 @@ queue current").
    fix one, then tell Claude: it runs `python3 -I scripts/bank/chips.py ship` (rewrites the file from your ticks).
    **Trimmed 2026-12-14 (your greenlight):** 70 categories' chips reworded or cut (silly, vague, or ruling out
    accepted answers: Bootstrap under "✗ CSS-only frameworks", Sway under "✗ compositors"); 9 now have none
-   and show their subtitle if they have one. **Section 3 is new and needs you:** a Sonnet pass found 89 ✗ chips that still seem
+   and show their subtitle if they have one. **`REVIEW-chip-clashes.md` needs you:** a Sonnet pass found 89 ✗ chips that still seem
    to rule out accepted answers ("✗ shell builtins" vs cd and echo, both Off-by-one). Tick to drop a chip.
-6. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 200 ticked, 22
-   need you.** Your call: spending two guesses to unlock the hint is a toll, so the scope goes up front (GitHub #6,
+6. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 157 ticked,
+   all shipped but the retired `refactoring`; 65 open.** Your call: spending two guesses to unlock the hint is a toll, so the scope goes up front (GitHub #6,
    #12 through-line 6). Sonnet drafted them from each scope, the vet's turned-away guesses and your playtest misses,
    with a sample of accepted answers it may not name or contradict. 8 prompts got none (judged clear). The 22 that
    need you contain a phrase the game's matcher accepts. Most of those are contradictions, not giveaways: "not
@@ -94,52 +94,18 @@ lower nothing and leave them stopped. Probe files: `design/recall/<id>-probe.md`
 - **vaporware** (74%): Perfect Dark, Metroid Prime 4, Vampire: The Masquerade – Bloodlines 2, Nintendo 64DD. Three of
   the four eventually shipped: does "vaporware" take long-delayed products that shipped?
 
-Settled 2026-12-05: all six earlier sheets, with Claude's recommendations (owner: "settle all outstanding
-reviews with the recommendations you've set, I agree on them"):
+Settled and applied items are in `docs/archive/review-settled.md`.
 
-- Bit Flip membership (owner's yes, 2026-12-05): lock's priority inheritance was not a lock (now Malthusian
-  lock); a Sonnet check of the 122 changed picks flagged 10, of which 3 were repinned (video-codec Sorenson Spark,
-  fft-algorithm Danielson-Lanczos algorithm, procedural-noise-function curl noise) and 7 kept. Sheet:
-  `design/bitflip/membership-review-2026-12-05.md`.
-- Bit Flips: 221 categories, 122 picks changed to the ticked contender (each with the judge's story as its
-  `note:`; the old pin went to Heisenbug as `(auto)`), 99 kept. Sheet: `design/bitflip/review-2026-12-02.md`.
-- Picks of the 20 categories approved 2026-12-05: the pipeline's Works on my machine picks stand (their Bit Flips
-  were on the Bit Flip sheet). Sheet: `design/womm/picks-round4-2026-12-05.md`.
-- Tiers: 3DO and Neo Geo AES to Memory leak, confirmed. Sheet: `design/tiers/review-2026-12-02.md`.
-- Inbox: 43 ticked plus 3 named (Abwehr Enigma, PQP, CRC-32K) promoted as `(auto)`, 12 rejects filed in
-  `design/inbox-rejected/`, the rest left in the Inboxes. Sheet: `design/recall/inbox-review-2026-12-04.md`.
-- Casing: 1,466 renames applied, 36 names keep their capitals (`scripts/bank/casing-keep.json`). Sheet:
-  `design/casing/review-2026-12-05.md`.
-- Layers: A1 (five kernel layers), B1 (Microcode) and the 22 renames built 2026-12-06. Sheet (with what was settled
-  while building): `design/layers/review-2026-12-03.md`.
+## Scope rulings that would clear the most Inbox lines
 
-Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
-round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
+The 2026-12-17 triage run cut the approved bank's Inboxes to 1,831 lines (2,540 accepted as `(auto)`, 386 aliased, 1,970
+rejected). These rulings, open since 2026-12-09, decide what the judges stay unsure of:
 
-## Why 8,464 Inbox lines are left (2026-12-09)
-
-`design/inbox-left/2026-12-09.md` gives each Inbox line one reason, built from the records:
-
-- **6,892 lines: Sonnet was unsure, and its reason wasn't recorded.**
-- **562 lines: the precision guard failed the whole run.**
-- **481 lines: their category is retired.**
-- **317 lines: titles left for you to name.**
-- **189 lines: the reviewer flagged them, with a reason.**
-
-Most of these lines are real items from exhaustive lists, so the open question is whether they're in scope, not whether they exist. The rulings that would clear the most lines:
-
-- penetration-testing-tool: should the whole BlackArch and Kali lists count (851 lines)?
+- penetration-testing-tool: should the whole BlackArch and Kali lists count?
 - win32-api-function: should ntdll `Rtl*`/`Zw*` functions and their A/W twins count?
 - serialization-format: should IANA media types count?
 - game-of-life-pattern: should Life catalogue codes (`60P312`) count?
-- The scope questions behind five categories whose precision check failed (LaTeX editors, podcast clients, circuit simulators, display marketing names, SciML symbols).
-
-The doc also lists two cleanups a script could do once you say so: the 14 clashing lines, and the chess-engine version strings.
-
-**2026-12-14 (GitHub #2, #3):** inbox-triage now sends Sonnet's unsure lines to Opus with a Wikipedia lookup, and a
-failed precision sample reviews every line instead of failing the run; sweeps run it on what they add. That covers the
-first two groups above. Nothing has run it yet over the approved bank: that run is the next pipeline step once the bank
-is free, and the rulings above still decide the lines Opus is unsure of.
+- The scope edges of the categories under "Six categories' Inbox finds" below.
 
 ## 0. Open decisions from the bank work
 
@@ -252,66 +218,9 @@ is free, and the rulings above still decide the lines Opus is unsure of.
   already played (hard disk, SSD, tape, floppy, CD, DVD, SD card, USB stick, CompactFlash). The universe pass's 53 new
   Inbox answers were judged under it (`design/coverage/memory-technology/finds.md`); the storage products it turned
   away are in `judged-accepts-line.json`. Also in the Inbox: 32 linux-tracing-tool finds. Both wait to be promoted.
-- **Entry levels (settled 2026-12-05 on Claude's recommendations):** the suspect Haiku ratings were corrected:
-  color-space and markup-language 1 to 2, complexity-class 2 to 3, quantum-algorithm 2 to 4, woman-in-computing 1
-  to 2, aapi-computing-pioneer 4 to 3, timekeeping-bug 3 to 2, it-outage 2 to 1. The other ratings are still
-  Haiku's; edit `bank/entry.md` freely, then `npm run bank:schedule`. Since 2026-12-06 they also set Endless's
-  difficulty ramp (each stretch of the stack draws at or under a ceiling, `ENDLESS_POOL` in `src/core/modes.ts`), so
-  a wrong rating now shows up in every Endless run, not only in a day's opener.
-- **Re-score applied (2026-12-04): pin anything you disagree with.** `score.py --recency --apply` moved 859 `(auto)`
-  lines in 145 approved categories (675 toward rarer, 184 toward commoner; 42 are recency lifts,
-  `design/recency/summary.md`), after 339 borrowed Wikipedia articles stopped counting
-  (`scripts/bank/not-this-article.json`, `design/links/not-own.md`). Five answers fell three tiers, from Null
-  pointer exception to Heisenbug, when a parent's article stopped counting: HolyC (TempleOS), Jai (Jonathan Blow),
-  Apex (Salesforce), `.pizza`, livepatch. Remove `(auto)` from a line at the tier you want and no script moves it.
-  GitHub stars stay sufficient evidence on their own (owner; 301 tail lines rest on them).
-- **Borrowed Stack Exchange tags taken away (2026-12-04): pin anything you disagree with.** 481 tags that were a
-  namesake's or a differently named parent's (`design/links/not-own-tags.md`, `scripts/bank/not-this-tag.json`) no
-  longer count, and the re-score moved 429 more `(auto)` lines in 92 categories, all toward rarer (Memory leak to
-  Heisenbug 338). Six fell from Null pointer exception: Object Pascal ([delphi]) and Whitespace to Race condition;
-  Jsonnet ([json.net]), Wolfram Language ([wolfram-mathematica]), FreeDOS ([dos]) and SunOS ([solaris]) to Memory
-  leak. A parent's tag with the answer's own name still counts (owner; 280 tags, listed at the foot of the report:
-  the Rust crate `numpy` on [numpy]'s Python questions is the weakest kind).
-- **Hacker News people now count as evidence (2026-12-05): pin anything you disagree with.** 18 different
-  people writing an answer's bare name in two years are some evidence, 99 strong (`docs/answer-bank.md`).
-  `score.py --recency --apply` moved 595 `(auto)` lines in 123 categories, all toward commoner:
-  495 Heisenbug to Race condition, 35 Heisenbug to Memory leak, 48 Race condition to
-  Memory leak, and 17 into Null pointer exception. Most are in operating-system (80) and
-  programming-language (48); the list by category is `design/scoring/mentions-dry-run.md`, less the 96 phrases
-  the judge rejected.
-  - **The 17 now in Null pointer exception** each have strong people evidence and a confirmed rise on top
-    (two tiers above where articles alone put them): /e/, ARC-AGI, Apple M3 Ultra, CoMaps, Codeberg, Cursor, Debian Trixie, GPQA, MXFP4, Moltbook, NVFP4, Panther Lake, RTX PRO Blackwell, Registration Data Access Protocol, Server-side request forgery, StreetComplete, ratatui.
-  - **Up two tiers, Heisenbug to Memory leak, with the most people:** Sam Altman and Peter Thiel
-    (lgbtq-person-in-computing), Syncthing, Asahi Linux, KiCad, postmarketOS, bcachefs, SourceHut, RP2350,
-    Organic Maps, Logseq, IRIX, ISDN.
-  - **96 phrases do not count** (`design/links/not-own-phrases.md`): 74 namesakes or plain speech ("asml" is
-    the lithography company, "my domain" is not .my, "msrp" is a retail price) and 22 that mostly mean a
-    parent under another name ("git repo" for the subcommand repo, "sparql" for SPARQL 1.0). 14 parents
-    still count because the phrase is the entry's name (RDNA, load shedding, Pi-KVM). The judge's doubtful
-    calls err toward not counting: "dl/i" for Data Language Interface and "a/ux" for A/UX were rejected.
-  - **It did not fix the categories that prompted it:** system-on-chip moved 15 of 445 tail lines,
-    graphics-card 12 of 193. They still rest on the decision model.
-- **The 20 categories approved 2026-12-05 are scored like the rest (2026-12-05): pin anything you disagree with.**
-  `score.py --recency --apply` over all 222 approved categories moved 1,553 `(auto)` lines: 1,519 in the 20 new
-  categories (16 had only the candidate scorer's first tiers) and 34 among the answers the settled sheets promoted or
-  un-pinned. 1,125 went toward rarer, 728 of them Race condition to Heisenbug. 12 are recency lifts (Cursor, CoMaps,
-  Komoot, Sonic Pi, Mixxx, Wero, Vipps, Bizum, Yoto, Steam Frame, Apple M5, Apple M3 Ultra); 402 Payment Required
-  is no longer one, being http-status-code's Bit Flip now. 19 more borrowed articles and 47 more tags are on the
-  block lists (`design/links/not-own-2026-12-05.md`, `not-own-tags-2026-12-05.md`; later the engine Hugo and JSONC).
-  Re-measured the same day on the local copy of Hacker News, four lines moved, each within two mentions or
-  people of a threshold: IDOR (bug) Heisenbug to Race condition, VXLAN (network-protocol) Race condition to
-  Memory leak, MS-DOS Editor Memory leak to Null pointer exception, and Forgejo Actions back to Heisenbug (49
-  people where the search service had counted 51; the bar is 50).
-  - **Falls from Off-by-one:** Voodoo (graphics-card) and Reason (music-software) to Heisenbug; KiCad, Discman and
-    IOI to Race condition; FreeCAD and DokuWiki to Memory leak. 44 more went to Null pointer exception.
-  - **41 fell from Null pointer exception to Heisenbug**, among them Reaper, Sibelius, Finale, SHRDLU, Deep Thought,
-    GeForce 3, Arc A770, Apple M1 Pro and Apple M2 Ultra. Two causes: readers just under the 1,500 bar (Reason
-    1,407, Sibelius 1,384, SHRDLU 1,374), and no article found at all (Reaper, Voodoo, GeForce 3, Deep Thought).
-  - **Where the scorer has little to go on:** no article is found for 94% of system-on-chip's answers (505 of 539:
-    chips share a family article, and a shared article counts for none), 72% of character-encoding's and half of
-    graphics-card's, tech-conference's, payment-system's and map-software's. Their tails are the decision model's
-    familiarity and little else. The same-name rule also keeps the conferences FPGA and Middleware on the
-    questions of [fpga] and [middleware], the weakest kind.
+- **Re-scores and entry levels already applied (2026-12-04, 2026-12-05):** nothing to decide. To overrule one, remove
+  `(auto)` from the line at the tier you want, or edit `bank/entry.md` and run `npm run bank:schedule`. What moved and
+  why: `docs/archive/review-settled.md`.
 - **Notes to vet:** every Bit Flip and Works on my machine pick has a `note:` whisper, written from model memory; a
   skim for anything wrong is worth it (the Bit Flip review rewrites the ones you change).
 - Keep copying Settings → Missed guesses into `design/misses/<date>.md` as you play; `scripts/bank/misses.py` triages it.
@@ -346,18 +255,17 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
   invented names off the model, but sends 8 to 12% of real answers to the nightly batch instead of the live judge
   (`design/junk-probe/2026-12-05.md`).
 
-- **Setpieces (2026-12-02):** the reworks run in batches (`docs/art-style.md`, "Setpieces"); look at each batch in
-  the browser as it lands. S5 is agreed and True Endless is exempt.
-- **Field Manual gaps (2026-12-02):** 58 world things have no page. They are listed exactly in `KNOWN_UNPAGED`
-  (`src/game/manual-registry.test.ts`): 26 Daily props, 1 copy of one of them, 29 True Endless props and both True
-  Endless critters. Name them in the naming desk (`npm run naming`), then `python3 -I scripts/manual-from-desk.py`
+- **Setpieces (2026-12-02):** all four rework batches landed 2026-12-02 (`docs/art-style.md`, "Setpieces"); look at them in
+  the browser. S5 is agreed and True Endless is exempt.
+- **Field Manual gaps (2026-12-02):** the world things that have no page are listed exactly in `KNOWN_UNPAGED`
+  (`src/game/manual-registry.test.ts`), including the 2026-12-06 kernel layers' props. Name them in the naming desk (`npm run naming`), then `python3 -I scripts/manual-from-desk.py`
   drafts their pages. The True Endless ones first need an inventory rebuild (`scripts/naming-inventory.mjs`).
   A new prop without a page now fails `npm test`.
 
 ## 3. Writing (whenever you want to start)
 
 - `writing/VOICE.md`: yours to write: what the game sounds like.
-- `writing/*.md`: 106 strings extracted verbatim, all `status: draft`. Rewrite any and mark it `status: owner`;
+- `writing/*.md`: 376 strings (2026-12-21), all `status: draft`. Rewrite any and mark it `status: owner`;
   agents never overwrite those. `npm run writing:report` shows draft vs owner counts.
 - `writing/manual/`: 38 approved Field Manual pages (with recorded style debt) and 347 LLM drafts (debug builds
   only). Promote a draft by editing it and setting `status: approved`.
@@ -388,7 +296,7 @@ revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, a
 - Big screens (1440p, 4K): the UI zoom (`src/ui/ui-scale.ts`), and the badge flights and reveal under zoom (only the
   end card was checked).
 - Prop pills: flashing "???", the snapshot, gray seen names, "Already seen".
-- UI-STYLE pass (`docs/ui-style.md` §12 lists the checks): the header book and its snapshot catch, Settings switches and volume bars,
+- UI-STYLE pass (`docs/ui-style.md` §11 lists the checks): the header book and its snapshot catch, Settings switches and volume bars,
   How to play modal, key clicks and the rare glitch, the Endless pager and pixel hearts; at 1280×800, 2560×1440 and phones.
 
 - Field Manual volumes (2026-12-14): open the book. First time it shows the shelf (I Daily, II Endless, III blank);

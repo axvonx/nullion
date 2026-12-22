@@ -1,7 +1,7 @@
 # Alias sources (GitHub #14, 2026-12-19/20)
 
 Why DC333 never became an alias of the MicroVAX 78032, what was measured, and what changed. The rules themselves are in
-`docs/answer-bank.md` ("Alias sources"); this file holds the evidence behind them.
+`docs/bank-names.md` ("Alias sources"); this file holds the evidence behind them.
 
 ## The finding
 

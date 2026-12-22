@@ -2,9 +2,7 @@
 
 Written 2026-11-27 after a consistency review. The v4 art was made over many sessions by different agents, and the
 only rule they all shared was the palette snap. Contact sheets of the review: `python3 -I scripts/art-sheet.py <layer>
-…` (it writes PNGs from `design/naming/sprites/`). These rules apply to every new or redrawn sprite. Existing sprites
-are brought in line as part of the world cull (`docs/decisions.md`, World cull), not before, so nothing about to be deleted
-gets redrawn.
+…` (it writes PNGs from `design/naming/sprites/`). These rules apply to every new or redrawn sprite.
 
 ## What already works (keep it)
 
@@ -46,12 +44,11 @@ gets redrawn.
 10. **Endless layers** may reuse Daily props, but each layer needs at least 5 props of its own that can't appear
     anywhere else, so the layer reads as a place rather than a recolour.
 
-## Checked in code (when the redraw starts)
+## Checked in code
 
-These rules can be measured, so they belong in `src/render/v4/place.test.ts` next to `checkLibrary`: size classes and
-the 8 px minimum (rule 7), text glyph count (rule 2), each Endless layer's own-prop count (rule 10), and an outline
-probe that renders each sprite and checks its silhouette edge is the palette's darkest ink (rule 3). Rules 1, 5, 6 and
-8 need eyes; review them on the contact sheets.
+`src/render/v4/place.test.ts` checks that every entity is at least 8×8 px, that text is at most 4 glyphs (rule 2) and that
+the silhouette's edge is the palette's darkest ink (rule 3). Not checked: each Endless layer's five own props (rule 10).
+Rules 1, 5, 6 and 8 need eyes; review them on the contact sheets.
 
 ## Setpieces (owner, 2026-12-02)
 
@@ -90,53 +87,8 @@ Uarch multiplexer shape) and almost nothing (Runtime). These rules apply to ever
   Lithography and Bandgap are machines on the way down through the chip; they don't have to look like Ring −3's die
   floorplan. Landauer is the finale's black hole and is left as it is.
 
-### Audit, 2026-12-02
+### Still open
 
-The audit is by eye, from screenshots at seed 7 (`.lavish/art-review/`, local only). Motion (S3) was read from the
-code for Userspace only; check the other layers in motion before reworking them. A layer marked "keep" needs nothing.
-
-| Layer | Setpiece | Kind | Breaks | Proposed fix |
-|---|---|---|---|---|
-| Application | sky, mountains, sun | horizon | S4: thin for a desktop; icons float in the sky | furnish a desktop surface the icons sit on (done: a monitor bezel, owner 2026-12-02) |
-| Runtime | shelving girders | almost nothing | S4: barely reads as a place | a heap machine: shelves with a collector cart |
-| Libraries | card wheel, bookcases | machine | – | keep |
-| OS userspace | night skyline, spire | horizon | S3: searchlight, beacon blink and train all move | keep the train, still the rest |
-| Kernel | interlocking gears | machine | S2: the full-chroma orange gear outshines the props | gears in mid and dark tones |
-| Drivers | neon die and traces | machine | S2, borderline: bright traces | dim the traces one step |
-| Firmware | phosphor ring | machine | S5 next to Ring −1 (fixed in batch 1) | keep; move the neighbours off green |
-| Ring −1 | wireframe room, bar-chart panels | place | S1: bar charts; S5: green | panels become racks; new hue |
-| Ring −2 | frozen clock | machine | – | keep |
-| Ring −3 | 1-bit rails and buildings | place | – | keep |
-| Internet | sky, hill, routing arcs | horizon | S1: arcs are strokes; S4: thin | arcs become cables on poles |
-| Browser | window panes | place (GUI) | S4: thin | furnish |
-| Bytecode | tree of diamond nodes | diagram | S1 | an object, e.g. a hanging mobile of nodes |
-| JIT | concentric target and cross | diagram | S1 | a machine, e.g. a forge or furnace |
-| Dynamic linker | grey pillars and rails | almost nothing | S4: thin | a switchyard or patch bay |
-| Kernel entry | gate hall, portcullis | place | – | keep |
-| Virtual file system | mount junction: a trunk main branching to four filesystems | machine | – | new (2026-12-06) |
-| Memory management | Kernel's interlocking gears | machine | as Kernel | shares Kernel's machine room |
-| Block layer | coupling yard: wagons couple behind a locomotive | machine | – | new (2026-12-06) |
-| Scheduler | paternoster with a time-slice clock | machine | – | new (2026-12-06) |
-| Arch & interrupt | red rails, central conduit | almost nothing | S1, S4 | an interrupt controller machine |
-| PCI Express | chip and traces | machine | S2: bright traces | dim |
-| VMM | wireframe room, monitor | place | S5: green | new hue |
-| Extended page tables | grid and pipe | almost nothing | S4: thin; S5: green | new hue; a machine |
-| SMRAM | vault padlock | machine | – | keep |
-| ME MINIX userspace | frame with a bar chart | diagram | S1 | racks or a small city |
-| MINIX microkernel | hub with spokes | diagram | S1: star topology | a machine |
-| Microcode | patch loader: ROM chip fed by a tape reader | machine | – | new (2026-12-06), palette `rose` |
-| Microarchitecture | multiplexer trapezoid | diagram | S1 | a die or pipeline machinery |
-| RTL & gates | wire and a gate glyph | diagram | S1, S4 | a breadboard of gates |
-| CMOS & metal | metal-layer stripes | place | S2: saturated stripes | dim |
-| Lithography | wafer rings | machine | – | keep |
-| Bandgap | sine wave on a ladder | diagram | S1 | a physical apparatus (a tunnelling junction) |
-| Landauer | near-empty | exception | – | keep (intentional) |
-| Slab Spa | perspective room, pool | place | exempt (True Endless) | keep |
-| Kthread Kabin | log wall, waterfall | place | exempt (True Endless) | keep |
-
-Tally (before the reworks): 7 need nothing, plus Firmware (keeps its own art) and the two exempt True Endless
-layers; S1 10, S2 4, S3 1, S4 8, S5 4. A layer can break more than one rule. Reworks go in thematic batches,
-most significant first: 1 Daily tuning (done 2026-12-02), 2 Daily redraws (done 2026-12-02), 3 Endless diagrams and 4 Endless leftovers (both done
-2026-12-02). Still open: Dynamic linker and Arch & interrupt look thin on screen although their code draws a
+The 2026-12-02 audit's reworks are done (the table is in `docs/archive/ui-and-art-history.md`). Still open: Dynamic linker and Arch & interrupt look thin on screen although their code draws a
 patch-bay switchboard and a relay spire, because both are dark 1-pixel strokes; making them read means more
 contrast or scale, which S2 limits.

@@ -68,8 +68,7 @@ disk's plane and spirals in, then the finale's black disc grows over everything.
 4. half a second of black;
 5. the Void fades in at the abyss (by 5.4 s).
 
-Never through white, no pop. The hole's look and pull are still to redo, after the finale's real black hole
-sequence (round 5).
+Never through white, no pop.
 
 **Fast travel** (round 5 (3)): the same floating hole beside the prompt, in Endless only, once the player has been
 through "Here goes Nothing". Jumping saves the run (resumable) and marks it jumped, so depth achievements don't count
@@ -81,8 +80,7 @@ in the menu (the Esc overlay) in the game's UI style. The hole replaces the Land
 stops. Inside the Void, the scroll rule replaces quick jump.
 
 **The hole is live 3D** (round 5 (4)): its canvas is made only while it is visible and torn down before the finale.
-It is tested beside the finale in real Chrome before building further (the prototype's hole blanked the finale in a
-headless browser; cause not found).
+A live hole beside the finale is fine in real Chrome (the prototype's blank finale was its own CSS).
 
 ## Worlds and islands
 

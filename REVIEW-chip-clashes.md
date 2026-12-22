@@ -1,0 +1,276 @@
+# Chip clashes: ✗ chips that seem to rule out answers the bank accepts
+
+Tick an item to drop that chip, then tell Claude: it edits the category's chips on `REVIEW-chips.md` and ships them.
+Split out of that sheet on 2026-12-21, because the review surface could not read the two together.
+
+## Clashes, shallowest answer first
+
+chips.py's check only catches a chip phrase that is itself an answer name; this pass had Sonnet read each ✗ chip against every accepted answer (`design/chips/clash.py`, results in `design/chips/clash-2026-12-14.json`). 89 chips, ranked by the shallowest answer they rule out, then by how many. Some are Sonnet stretching (Topcoder as a "single round"); the default fix is to drop the chip, but sometimes the bank is what is wrong (Creative Commons licences under software licence). Nothing here is applied. Tick = drop the chip; or write the fix after the line.
+
+- [ ] **1. Drop "✗ general ML algorithms"** · `game-ai-technique`
+  - rules out: 18: neural network (Off-by-one), reinforcement learning (Null pointer exception), Q-learning (Null pointer exception), deep Q-network (Null pointer exception), genetic algorithm (Null pointer exception), +13 more.
+  - why: Generic ML model, not game-specific
+- [ ] **2. Drop "✗ service outages"** · `software-failure`
+  - rules out: 9: 2024 CrowdStrike incident (Off-by-one), AT&T long-distance network crash of 1990 (Null pointer exception), 2022 Southwest Airlines scheduling meltdown (Null pointer exception), 2018 TSB IT migration failure (Null pointer exception), 2010 McAfee faulty update incident (Null pointer exception), +4 more.
+  - why: Global outage of Windows systems from a faulty update
+- [ ] **3. Drop "✗ shell builtins"** · `unix-command`
+  - rules out: 7: cd (Off-by-one), echo (Off-by-one), pwd (Off-by-one), kill (Off-by-one), printf (Off-by-one), +2 more.
+  - why: cd is the classic shell builtin
+- [ ] **4. Drop "✗ text editors"** · `ide`
+  - rules out: 6: Visual Studio Code (Off-by-one), Zed (Memory leak), Geany (Memory leak), Rapid PHP Editor (Race condition), PHPEdit (Race condition), +1 more.
+  - why: Widely described as a source-code/text editor, not a full IDE
+- [ ] **5. Drop "✗ error messages"** · `bug`
+  - rules out: 3: Syntax error (Off-by-one), Type error (Null pointer exception), Uncaught exception (Null pointer exception).
+  - why: Literally the compiler/interpreter error message players see
+- [ ] **6. Drop "✗ bare CPU cores"** · `system-on-chip`
+  - rules out: 2: Intel Atom (Off-by-one), BlackParrot (Heisenbug).
+  - why: Atom is a CPU core/microarchitecture family, not a specific SoC
+- [ ] **7. Drop "✗ clock drift"** · `timekeeping-bug`
+  - rules out: 1: Patriot missile failure at Dhahran (Off-by-one).
+  - why: Famous failure caused by accumulating clock error from truncation, i.e. clock drift.
+- [ ] **8. Drop "✗ forums"** · `social-network`
+  - rules out: 3: The WELL (Works on my machine), Moltbook (Null pointer exception), Front Porch Forum (Heisenbug).
+  - why: Classic online conferencing and discussion forum community
+- [ ] **9. Drop "✗ unofficial codes"** · `http-status-code`
+  - rules out: 2: 418 I'm a teapot (Works on my machine), 306 (Heisenbug).
+  - why: April Fools' joke code from RFC 2324, not an official status code
+- [ ] **10. Drop "✗ instruction mnemonics"** · `x86-cpu-feature-flag`
+  - rules out: 29: POPCNT (Null pointer exception), RDRAND (Null pointer exception), RDSEED (Null pointer exception), LZCNT (Memory leak), XSAVE (Memory leak), +24 more.
+  - why: Instruction mnemonic
+- [ ] **11. Drop "✗ specific chips"** · `instruction-set-architecture`
+  - rules out: 25: Motorola 68000 (Null pointer exception), Z80 (Null pointer exception), 8086 (Null pointer exception), 6502 (Null pointer exception), 8080 (Null pointer exception), +20 more.
+  - why: Named for a specific Motorola chip.
+- [ ] **12. Drop "✗ non-software licenses"** · `software-license`
+  - rules out: 20: CC BY (Null pointer exception), CC BY-NC-ND (Null pointer exception), CC BY-NC-SA (Null pointer exception), CC0 (Null pointer exception), CC BY-NC (Null pointer exception), +15 more.
+  - why: Creative Commons licenses cover creative content, not software
+- [ ] **13. Drop "✗ kernel threads"** · `unix-daemon`
+  - rules out: 14: khungtaskd (Null pointer exception), kthreadd (Heisenbug), kswapd (Heisenbug), ksoftirqd (Heisenbug), khugepaged (Heisenbug), +9 more.
+  - why: Kernel thread detecting hung tasks
+- [ ] **14. Drop "✗ data formats"** · `markup-language`
+  - rules out: 10: RSS (Null pointer exception), OPML (Memory leak), GraphML (Memory leak), Atom (Race condition), KML (Race condition), +5 more.
+  - why: RSS is a web feed data format.
+- [ ] **15. Drop "✗ texture mapping"** · `shading-technique`
+  - rules out: 10: normal mapping (Null pointer exception), bump mapping (Null pointer exception), Cube mapping (Null pointer exception), parallax mapping (Memory leak), Sphere mapping (Race condition), +5 more.
+  - why: Normal maps are textures applied to surfaces.
+- [ ] **16. Drop "✗ formal proof assistants"** · `proof-system`
+  - rules out: 9: Lean kernel (Null pointer exception), Agda (Memory leak), Isabelle/HOL (Memory leak), ACL2 (Memory leak), Prototype Verification System (PVS) (Memory leak), +4 more.
+  - why: Lean is a formal proof assistant.
+- [ ] **17. Drop "✗ bare techniques"** · `classic-ai-program`
+  - rules out: 8: perceptron (Null pointer exception), ID3 (Memory leak), C4.5 (Memory leak), LeNet (Race condition), Graphplan (Race condition), +3 more.
+  - why: A learning algorithm/model, not a standalone program
+- [ ] **18. Drop "✗ static site builders"** · `documentation-generator`
+  - rules out: 7: Docusaurus (Null pointer exception), VitePress (Null pointer exception), VuePress (Null pointer exception), MkDocs (Null pointer exception), Antora (Race condition), +2 more.
+  - why: Static site generator for documentation websites
+- [ ] **19. Drop "✗ keyboards and mice"** · `assistive-technology`
+  - rules out: 6: on-screen keyboard (Null pointer exception), Accessibility Keyboard (Null pointer exception), Camera Mouse (Heisenbug), HeadMouse (Heisenbug), Footmouse (Heisenbug), +1 more.
+  - why: A keyboard, just a virtual one.
+- [ ] **20. Drop "✗ specific games' AI"** · `game-ai-technique`
+  - rules out: 5: AlphaZero (Null pointer exception), AlphaZero-style training (Null pointer exception), MuZero (Race condition), AlphaStar league training (Heisenbug), Radiant AI (Heisenbug).
+  - why: Specific system playing Go/chess/shogi
+- [ ] **21. Drop "✗ libc-only functions"** · `linux-system-call`
+  - rules out: 5: readdir (Null pointer exception), syscall (Null pointer exception), signal (Null pointer exception), getpagesize (Heisenbug), getdtablesize (Heisenbug).
+  - why: glibc directory function; the real syscall is getdents
+- [ ] **22. Drop "✗ types and macros"** · `win32-api-function`
+  - rules out: 4: RtlFillMemory (Null pointer exception), RtlMoveMemory (Null pointer exception), RtlZeroMemory (Memory leak), RtlCopyMemory (Heisenbug).
+  - why: Documented as a macro; its alias FillMemory is one too.
+- [ ] **23. Drop "✗ wireless protocols"** · `bus-standard`
+  - rules out: 3: IrDA (Null pointer exception), Wireless USB (Memory leak), NFC-WI (Heisenbug).
+  - why: IrDA is an infrared wireless communication protocol
+- [ ] **24. Drop "✗ linters"** · `code-formatter`
+  - rules out: 3: Ruff (Null pointer exception), ktlint (Memory leak), sqlfluff (Memory leak).
+  - why: Ruff is best known as a fast Python linter.
+- [ ] **25. Drop "✗ hardware architectures"** · `computational-model`
+  - rules out: 3: stack machine (Null pointer exception), Topological quantum computer (Race condition), Accumulator machine (Heisenbug).
+  - why: Stack machines are a real CPU architecture family.
+- [ ] **26. Drop "✗ specific CPU models"** · `intel-microarchitecture`
+  - rules out: 3: i486 (Null pointer exception), Pentium Pro (Null pointer exception), iAPX 432 (Heisenbug).
+  - why: i486 is a specific processor model, not a microarchitecture name
+- [ ] **27. Drop "✗ performance benchmarks"** · `software-metric`
+  - rules out: 3: requests per second (Null pointer exception), p99 latency (Null pointer exception), throughput (Null pointer exception).
+  - why: RPS is a standard load-test benchmark figure.
+- [ ] **28. Drop "✗ blockchain coins"** · `consensus-protocol`
+  - rules out: 2: Algorand (Null pointer exception), Avalanche (Null pointer exception).
+  - why: Algorand is a blockchain with its own ALGO coin.
+- [ ] **29. Drop "✗ software companies"** · `defunct-computer-company`
+  - rules out: 2: Be Inc. (Null pointer exception), GO Corporation (Race condition).
+  - why: Best known for BeOS, an operating system company
+- [ ] **30. Drop "✗ architectural styles"** · `design-pattern`
+  - rules out: 2: Layered Architecture (Null pointer exception), hexagonal architecture (Memory leak).
+  - why: Layered architecture is a classic architectural style.
+- [ ] **31. Drop "✗ microcontrollers"** · `microprocessor`
+  - rules out: 2: Cortex-M3 (Null pointer exception), PicoBlaze (Race condition).
+  - why: ARM Cortex-M cores are designed for microcontrollers
+- [ ] **32. Drop "✗ static analysis"** · `testing-technique`
+  - rules out: 2: Static testing (Null pointer exception), Static program analysis (Null pointer exception).
+  - why: Static testing is examining code without executing it, i.e. static analysis.
+- [ ] **33. Drop "✗ code hosts"** · `ci-service`
+  - rules out: 1: Azure DevOps (Null pointer exception).
+  - why: Full platform including Azure Repos git hosting, not only CI
+- [ ] **34. Drop "✗ aliases"** · `git-subcommand`
+  - rules out: 1: stage (Null pointer exception).
+  - why: git stage is just a built-in synonym for git add.
+- [ ] **35. Drop "✗ data breaches"** · `it-outage`
+  - rules out: 1: PlayStation Network outage (Null pointer exception).
+  - why: The 2011 outage was the shutdown after a breach exposing 77 million accounts.
+- [ ] **36. Drop "✗ sysctl keys"** · `linux-boot-parameter`
+  - rules out: 1: disable_ipv6 (Null pointer exception).
+  - why: net.ipv6.conf.all.disable_ipv6 is a sysctl key; the boot parameter is ipv6.disable.
+- [ ] **37. Drop "✗ process viewers"** · `monitoring-system`
+  - rules out: 1: Glances (Null pointer exception).
+  - why: Glances is a top/htop-style system and process viewer.
+- [ ] **38. Drop "✗ single rounds"** · `programming-contest`
+  - rules out: 1: Topcoder (Null pointer exception).
+  - why: Accepts aliases 'Topcoder SRM' and 'Single Round Match', which are single rounds.
+- [ ] **39. Drop "✗ load balancing"** · `scheduling-algorithm`
+  - rules out: 1: Least connection scheduling (Null pointer exception).
+  - why: Least-connections is a classic load-balancing algorithm for distributing requests across servers.
+- [ ] **40. Drop "✗ word processors"** · `text-editor`
+  - rules out: 1: TextEdit (Null pointer exception).
+  - why: macOS rich-text app widely regarded as a basic word processor
+- [ ] **41. Drop "✗ network-level floods"** · `web-attack`
+  - rules out: 1: HTTP flood (Null pointer exception).
+  - why: A request flood DDoS, which players would read as a flood.
+- [ ] **42. Drop "✗ CSS kits"** · `web-framework`
+  - rules out: 1: Bootstrap (Null pointer exception).
+  - why: Bootstrap is the best-known CSS toolkit.
+- [ ] **43. Drop "✗ single-topic wikis"** · `wiki`
+  - rules out: 12: PCGamingWiki (Memory leak), Wookieepedia (Race condition), ArchWiki (Race condition), Liquipedia (Race condition), Ballotpedia (Race condition), +7 more.
+  - why: Wiki devoted solely to PC gaming
+- [ ] **44. Drop "✗ hardware gadgets"** · `penetration-testing-tool`
+  - rules out: 9: USB Rubber Ducky (Memory leak), WiFi Pineapple (Memory leak), Bash Bunny (Memory leak), WiFi Coconut (Memory leak), Proxmark3 (Memory leak), +4 more.
+  - why: Hak5 hardware keystroke-injection gadget
+- [ ] **45. Drop "✗ card models"** · `gpu-microarchitecture`
+  - rules out: 5: GeForce FX (Memory leak), Riva 128 (Race condition), Riva TNT (Race condition), Voodoo (Race condition), ATI Rage 128 (Race condition).
+  - why: GeForce FX is a consumer graphics card product line
+- [ ] **46. Drop "✗ multi-chip CPUs"** · `microprocessor`
+  - rules out: 5: iAPX 432 (Memory leak), DEC LSI-11 (Race condition), MCP-1600 (Heisenbug), National IMP-16 (Heisenbug), MCS-40 (Heisenbug).
+  - why: The CPU was implemented as a multi-chip set
+- [ ] **47. Drop "✗ CMSs"** · `static-site-generator`
+  - rules out: 3: Statamic (Memory leak), Publii (Memory leak), Openrat (Heisenbug).
+  - why: Statamic is a flat-file CMS.
+- [ ] **48. Drop "✗ static site generators"** · `cms`
+  - rules out: 2: Lektor (Memory leak), Publii (Memory leak).
+  - why: Lektor is a static site generator.
+- [ ] **49. Drop "✗ network protocols"** · `serialization-format`
+  - rules out: 2: XML-RPC (Memory leak), D-Bus (Memory leak).
+  - why: XML-RPC is a remote procedure call protocol sent over HTTP.
+- [ ] **50. Drop "✗ IDEs"** · `text-editor`
+  - rules out: 2: Geany (Memory leak), SlickEdit (Memory leak).
+  - why: Geany describes itself as a lightweight IDE
+- [ ] **51. Drop "✗ other firmware tables"** · `acpi-table`
+  - rules out: 1: UEFI (Memory leak).
+  - why: UEFI is firmware itself; reads as a non-ACPI firmware table
+- [ ] **52. Drop "✗ ciphers"** · `character-encoding`
+  - rules out: 1: Morse code (Memory leak).
+  - why: Players often call Morse a cipher, though it is really a code.
+- [ ] **53. Drop "✗ algorithms or schemes"** · `cryptographic-hardness-assumption`
+  - rules out: 1: NTRU (Memory leak).
+  - why: NTRU is a lattice-based encryption scheme, not an assumption by name.
+- [ ] **54. Drop "✗ service locators"** · `dependency-injection-framework`
+  - rules out: 1: laminas-servicemanager (Memory leak).
+  - why: Laminas ServiceManager is a PSR-11 service locator by its own description.
+- [ ] **55. Drop "✗ design patterns"** · `design-principle`
+  - rules out: 1: GRASP (Memory leak).
+  - why: Acronym literally stands for General Responsibility Assignment Software Patterns
+- [ ] **56. Drop "✗ editions"** · `windows-version`
+  - rules out: 1: Windows Mobile 2003 Second Edition (Memory leak).
+  - why: Name is literally an edition (Second Edition) of Windows Mobile 2003.
+- [ ] **57. Drop "✗ business PCs"** · `home-computer-1980s`
+  - rules out: 8: Osborne 1 (Race condition), NEC PC-9801 (Race condition), Lobo MAX-80 (Race condition), Triumph-Adler Alphatronic PC (Race condition), Ferguson Big Board (Race condition), +3 more.
+  - why: Portable CP/M computer aimed at business users
+- [ ] **58. Drop "✗ codes"** · `historical-cipher`
+  - rules out: 3: Tap code (Race condition), Shackle code (Heisenbug), Poem code (Heisenbug).
+  - why: Name is literally a 'code'
+- [ ] **59. Drop "✗ full desktops"** · `window-manager`
+  - rules out: 3: Project Looking Glass (Race condition), Visual User Environment (Heisenbug), Moksha (Heisenbug).
+  - why: It is a 3D desktop environment.
+- [ ] **60. Drop "✗ game engines"** · `graphics-api`
+  - rules out: 2: RenderWare (Race condition), Ab4d.SharpEngine (Heisenbug).
+  - why: RenderWare is a well-known game engine/middleware.
+- [ ] **61. Drop "✗ EULAs"** · `software-license`
+  - rules out: 2: IEC Code Components End-user license agreement (Race condition), IEC-Code-Components-EULA (Heisenbug).
+  - why: Explicitly an end-user license agreement
+- [ ] **62. Drop "✗ page builders"** · `static-site-generator`
+  - rules out: 2: Primo (Race condition), Silex (Heisenbug).
+  - why: Primo is a visual page builder and CMS.
+- [ ] **63. Drop "✗ mainframes"** · `supercomputer-pre-2000`
+  - rules out: 2: IBM System/360 Model 195 (Race condition), IBM System/360 Model 91 (Heisenbug).
+  - why: System/360 is IBM's archetypal mainframe family.
+- [ ] **64. Drop "✗ whole SoCs"** · `arm-core`
+  - rules out: 1: A64FX (Race condition).
+  - why: Fujitsu's A64FX is a complete processor/SoC, not a core design.
+- [ ] **65. Drop "✗ internal slots"** · `computer-port`
+  - rules out: 1: edge connector (Race condition).
+  - why: Card edge connectors are the internal expansion slots (PCI/PCIe/ISA) the chip excludes.
+- [ ] **66. Drop "✗ players"** · `music-software`
+  - rules out: 1: TiMidity++ (Race condition).
+  - why: Primarily a MIDI file player/renderer, not a music-making program.
+- [ ] **67. Drop "✗ media formats"** · `serialization-format`
+  - rules out: 1: Resource Interchange File Format (Race condition).
+  - why: RIFF is the container behind WAV and AVI media files.
+- [ ] **68. Drop "✗ multiplexers"** · `terminal-emulator`
+  - rules out: 1: mtm (Race condition).
+  - why: mtm is the Micro Terminal Multiplexer, a tmux-like multiplexer.
+- [ ] **69. Drop "✗ CMSs"** · `web-framework`
+  - rules out: 1: MODX (Race condition).
+  - why: MODX is a content management system.
+- [ ] **70. Drop "✗ other transforms"** · `fft-algorithm`
+  - rules out: 7: number-theoretic transform (Heisenbug), Fermat number transform (Heisenbug), Mersenne number transform (Heisenbug), Nussbaumer-Quandalle polynomial transform (Heisenbug), Nussbaumer's transform (Heisenbug), +2 more.
+  - why: NTT is a different transform, not a Fourier transform.
+- [ ] **71. Drop "✗ fuzzy matching"** · `string-matching-algorithm`
+  - rules out: 5: Levenshtein automaton (Heisenbug), Wu-Manber k-errors (Heisenbug), Bitap with errors (Heisenbug), Landau-Vishkin (Heisenbug), Myers' bit-vector algorithm (Heisenbug).
+  - why: Automaton for approximate (edit-distance) matching, i.e. fuzzy matching
+- [ ] **72. Drop "✗ plain encryption"** · `copy-protection`
+  - rules out: 4: CPS-2 encryption (Heisenbug), Common Scrambling Algorithm (Heisenbug), DVB-CSA (Heisenbug), MPEG Common Encryption (Heisenbug).
+  - why: Named as an encryption scheme, not a distinct copy-protection mechanism.
+- [ ] **73. Drop "✗ add-in functions"** · `spreadsheet-function`
+  - rules out: 4: WEEKNUM_ADD (Heisenbug), OPT_PROB_INMONEY (Heisenbug), EASTERSUNDAY (Heisenbug), EUROCONVERT (Heisenbug).
+  - why: Calc add-in function, not a built-in
+- [ ] **74. Drop "✗ keyboard models"** · `keyboard-layout`
+  - rules out: 2: Blickensderfer (Heisenbug), bit-paired keyboard (Bit Flip).
+  - why: Blickensderfer is a specific typewriter model, not a layout name.
+- [ ] **75. Drop "✗ hacker groups"** · `malware-family`
+  - rules out: 2: Vice Society (Heisenbug), Gentlemen (Heisenbug).
+  - why: Vice Society is a ransomware gang, not a malware family.
+- [ ] **76. Drop "✗ monitoring services"** · `profiler`
+  - rules out: 2: Blackfire Profiler (Heisenbug), Plumbr (Heisenbug).
+  - why: Blackfire is a hosted SaaS performance monitoring and profiling service.
+- [ ] **77. Drop "✗ image file formats"** · `texture-compression-format`
+  - rules out: 2: GNF (Heisenbug), RGBE (Heisenbug).
+  - why: GNF is Sony's PlayStation texture file format, an image container.
+- [ ] **78. Drop "✗ wikis"** · `cms`
+  - rules out: 1: Tiki Wiki CMS Groupware (Heisenbug).
+  - why: Tiki Wiki is a wiki-based platform, with wiki in its name.
+- [ ] **79. Drop "✗ bugs"** · `code-smell`
+  - rules out: 1: buggy tests (Heisenbug).
+  - why: Tests containing bugs; plainly reads as a bug
+- [ ] **80. Drop "✗ mutexes and locks"** · `concurrency-control-protocol`
+  - rules out: 1: transactional mutex lock (Heisenbug).
+  - why: Literally a mutex lock, so players would read it as excluded.
+- [ ] **81. Drop "✗ signature schemes"** · `elliptic-curve`
+  - rules out: 1: Ed448 (Heisenbug).
+  - why: Ed448 is the name of the EdDSA signature scheme in RFC 8032.
+- [ ] **82. Drop "✗ custom resources"** · `kubernetes-resource-kind`
+  - rules out: 1: CustomResourceDefinition (Heisenbug).
+  - why: A CRD is the definition of custom resources, plainly the excluded thing.
+- [ ] **83. Drop "✗ plain debuggers"** · `linux-tracing-tool`
+  - rules out: 1: rr (Heisenbug).
+  - why: rr is a record-and-replay reverse debugger, used like gdb.
+- [ ] **84. Drop "✗ launchers and skins"** · `mobile-operating-system`
+  - rules out: 1: Cherry OS (Heisenbug).
+  - why: Described as an Android-based Cherry Mobile release, i.e. an Android skin.
+- [ ] **85. Drop "✗ matrix methods"** · `multiplication-algorithm`
+  - rules out: 1: Winograd's inner-product trick (Heisenbug).
+  - why: Winograd's inner-product trick is a matrix-multiplication method, not general number multiplication.
+- [ ] **86. Drop "✗ optimization methods"** · `numerical-root-finding-method`
+  - rules out: 1: quasi-Newton method (Heisenbug).
+  - why: Quasi-Newton (BFGS family) is widely known as an optimization method.
+- [ ] **87. Drop "✗ messaging apps"** · `social-network`
+  - rules out: 1: Emojli (Heisenbug).
+  - why: Emoji-only messaging app
+- [ ] **88. Drop "✗ image-only formats"** · `video-codec`
+  - rules out: 1: Alias PIX (Heisenbug).
+  - why: Alias PIX is a still-image file format, not a video codec.
+- [ ] **89. Drop "✗ file-sharing clients"** · `distributed-hash-table`
+  - rules out: 1: Overnet (Bit Flip).
+  - why: Overnet was a P2P file-sharing client/network built on eDonkey.

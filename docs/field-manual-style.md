@@ -26,10 +26,10 @@ useful only as examples of what to avoid, and they all fail the checker today.
 | NAME line | `tag — Name` as printed, e.g. `lock-ness — Lock Ness` | What the binder shows | within the tag and name limits (no separate limit) |
 | (man tag) | `manTag` | The tag in the page header | base ≤ 14 characters (`TAG_BASE_MAX`) |
 | HABITAT | from `sightings` | Drawn by the binder, not written | none |
-| BEHAVIOR | from `SPECIES_MOTIONS` | Drawn by the binder, critters only | none |
+| BEHAVIOR | from the layer module's `critters.motions` | Drawn by the binder, critters only | none |
 | DESCRIPTION, part 1 | `blurb` | What the thing is and does, in the world | exactly 1 sentence, ≤ 140 characters (`BLURB_MAX`) |
 | DESCRIPTION, part 2 | `note` | The real computing fact | exactly 1 sentence, ≤ 160 characters (`NOTE_MAX`) |
-| BUGS | `bugs` | One dry line | exactly 1 sentence, ≤ 110 characters (`BUGS_MAX`); required (`BUGS_REQUIRED`) |
+| BUGS | `bugs` | One dry line | exactly 1 sentence, ≤ 110 characters (`BUGS_MAX`); optional (§8) |
 | SEE ALSO | `seeAlso` | Other entries to read next | 0–3 existing ids (`SEE_ALSO_MAX`), never itself, no repeats |
 | Plate detail | `sightings[].detailNote` | One line per appearance (hover) | ≤ 90 characters (`DETAIL_NOTE_MAX`), one line |
 
@@ -124,7 +124,7 @@ These rewrite current placeholder entries. Each "before" fails the checker for t
 
 The checker (`styleProblems`) catches: id, name and tag shape, uniqueness and lengths; filler
 and articles in NAME; one-sentence fields and their full stops; abbreviations with stops; emoji, exclamation marks,
-second person, marketing words, rarity words and percentages; a blurb that restates the name; required BUGS;
+second person, marketing words, rarity words and percentages; a blurb that restates the name;
 SEE ALSO references; sighting order, layer names and the critter, anomaly and prop field rules.
 
 The checker cannot catch: whether a note's fact is true; whether a blurb is dry enough; whether a BUGS line is
