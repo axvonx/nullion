@@ -116,7 +116,7 @@ describe('parsePicks', () => {
 });
 
 describe('the live sheets', () => {
-  // The sheets are untracked (docs/review-sheets.md): this checks whichever exist in this checkout.
+  // The sheets are tracked (docs/review-sheets.md) but come and go: this checks whichever exist in this checkout.
   const sheets = readdirSync('.').filter((f) => /^REVIEW-.+\.md$/.test(f));
   if (!sheets.length) it.skip('no REVIEW-*.md in this checkout', () => {});
   else it.each(sheets)('%s parses', (f) => {

@@ -2,8 +2,10 @@
 
 A review sheet is a Markdown checklist that puts a batch of owner decisions in front of the owner at once: new
 categories, picks, merges. `REVIEW.md` is the index: it lists the open sheets, most important first. The sheets
-themselves are the `REVIEW-*.md` files in the repo root (untracked, temporary: deleted or regenerated once their
-decisions are applied). This format is a work in progress; change it when a round shows something works better.
+themselves are the `REVIEW-*.md` files in the repo root. They are tracked in git (owner, 2026-12-21), because the ticks
+and `owner:` lines are decisions: commit a sheet when it is created, after the owner has worked through it, and before
+a script regenerates it. They are temporary: a finished sheet moves to `design/<area>/`. This format is a work in
+progress; change it when a round shows something works better.
 
 ## Rules
 
@@ -63,11 +65,11 @@ tests.
    them into prompts and write the items; they add an unmined idea only when the mined members point at it, marked
    "(not mined)".
 4. **Deduplicate (required, before the owner sees anything):** merge the candidates proposed more than once, then run
-   `python3 -I scripts/bank/overlap.py sheet <sheet>` (`docs/answer-bank.md`, "Deduplicate before proposing"). It exits 1 on
+   `python3 -I scripts/bank/overlap.py sheet <sheet>` (`docs/bank-harvest.md`, "Deduplicate before proposing"). It exits 1 on
    a ticked near-duplicate. Record what it finds in each item's `risks` (`overlap: 9/44 in lossless-compression-algorithm
    (FLAC, ALAC…)`), and name twins of an existing category (same shape, different answers) there too.
 5. **Vet the readings (flag, 2026-12-05):** `python3 -I scripts/bank/vet.py proposals --sheet <sheet> --run <name>`
-   reads every ticked prompt cold as four player types and judges them against the item (`docs/answer-bank.md`,
+   reads every ticked prompt cold as four player types and judges them against the item (`docs/bank-harvest.md`,
    "Vet how players read a prompt"). Record a flagged item's finding in its `risks` (`vet: reads as consensus
    mechanisms to 2 of 4 players; reword "…"`) and its rulings for the scope draft.
 6. **Rank and tick**, then hand the sheet over.

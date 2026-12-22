@@ -5,6 +5,10 @@ doc proposes a small formal definition (the **card**), a pipeline stage that che
 player sees (**align**), a pass over the live bank, and the gates. Background research:
 `docs/research/category-definition.md`. Index of the failures this answers: GitHub #12.
 
+**Status, 2026-12-21.** Built: `align.py`, the four scripts that apply its findings (`align-gaps.py`, `align-forms.py`,
+`align-misaligned.py`, `align-hybrids.py`), `## Rulings` and `subtitle:` lines on some scopes. Not built: the N/S
+clauses, the boundary examples, align as a step before approval, and every gate below except the giveaway test.
+
 ## The principle: the text the player sees is the contract
 
 Today the hidden scope is the contract and the prompt approximates it. A model writes the scope in an ontologist's
@@ -58,8 +62,9 @@ subtitle: A named protocol for agreeing on a value, including blockchain ones li
 What each part does:
 
 - **`subtitle:`** the one player-facing line lives on the card, so the card and subtitle are always written and
-  checked together. It ships to the game from here (where it lands in `writing/` or the bank file is part of the
-  subtitles change). The bank file's `>` line is checked against the card's clauses, so it can't drift (it has for
+  checked together. The game reads `bank/subtitles.json`, shipped from `REVIEW-subtitles.md`
+  (`ship-subtitles.py`), and shows it only when the category has no chips (`bank/chips.json`), so a card's line is a
+  second copy until it takes over. The bank file's `>` line is checked against the card's clauses, so it can't drift (it has for
   proof-system).
 - **Clauses** replace the prose paragraph + In + Out. Each is **N** (necessary: every member meets it) or **S**
   (sufficient: meeting it alone qualifies). A judge must name the clause that decided its verdict. That makes
@@ -79,9 +84,8 @@ Not proposed: OWL, ShEx or any logic encoding. The judges are LLMs reading text 
 ## The align stage (`scripts/bank/align.py`)
 
 Built 2026-12-08 for Phase 0: `python3 -I scripts/bank/align.py <id>... | --all [--also probes.json]`, writing
-`design/align/<date>/` (one JSON per category, `README.md` ranked). Phase 0 reads the probes from prompt-only readers
-(players see no subtitle yet), playtest misses, and the obvious names inbox-triage rejected; the routes in step 4 are
-Phase 1 work. Measured on the six spike categories: 31 calls, 83k input and 41k output tokens, 44 s.
+`design/align/<date>/` (one JSON per category, `README.md` ranked). It takes the subtitle from `REVIEW-subtitles.md`. Phase 0 read the probes from prompt-only readers, playtest misses, and the obvious names inbox-triage rejected; `align.py` itself only classifies: it edits nothing in
+`bank/` and writes no Rulings. The routes in step 4 are applied by the scripts named in the status above. Measured on the six spike categories: 31 calls, 83k input and 41k output tokens, 44 s.
 
 Run per category, before approval and after any card or subtitle change.
 
@@ -100,21 +104,21 @@ Run per category, before approval and after any card or subtitle change.
 | **gap** | the card says in, the bank rejects it | Card-in twice plus a cross-family text-in: added as an `(auto)` tier line, scored by `score.py` like any harvest. A name form of an existing line (Halstead complexity vs Halstead complexity measures) goes to the alias pass instead. |
 | **misaligned** | the player's text says in, the card says out | **Blocks the gate.** If readers named it unprompted, or a real player missed it, the default is to widen the card (a ruling by align). Otherwise a model rewrites the subtitle, and align runs again. |
 | **excluded** | both say out | Fine, but the **exclusion cost** is reported: how many reader families named it unprompted, plus real misses. A high-cost exclusion (both families named it) gets the Levels test: an alias if it maps to one member, otherwise it must be in the subtitle. |
-| **split** | a judge flips between its own calls, or the families disagree | A stronger judge (Sonnet, then Opus) decides with the card. The decision is written to Rulings, so no later stage decides it again. |
+| **split** | a judge flips between its own calls, or the families disagree | A stronger judge decides with the card (Sonnet in `align.py`, then Opus in the applying scripts). The decision is written to Rulings, so no later stage decides it again. |
 
-5. **Report** to `design/align/<date>/<id>.md`, and one digest for the owner listing only the rulings align made, to
+5. **Report** to `design/align/<date>/` (one JSON per category, one `README.md`), and one digest for the owner listing only the rulings align made, to
    veto blatant errors. The owner is not asked to judge items (owner, 2026-12-07: "I do not want my biases and reads
    to skew the game").
 
 ## The pass over the live bank
 
-- **Phase 0, read-only, can run now** (no bank edits): align's steps 1–3 over every approved category, on today's
+- **Phase 0, read-only, done 2026-12-08** (no bank edits): align's steps 1–3 over every approved category, on today's
   scope specs as a stand-in card. Output: per category the gap / misaligned / excluded / split counts and the
   exclusion cost. This ranks the bank by how badly each definition fits its prompt, and measures the whole problem
   before any rewrite.
 - **Phase 1, when the bank is free:** convert scope specs to cards, worst-ranked first. Sonnet drafts the clauses and
   boundary examples from the spec, the vet notes and the 346 contradictions, and align then validates the draft.
-  Owner rulings already made (pin `bank-free-queue` items 3, 4 and 6) go in as Rulings.
+  Owner rulings already made go in as Rulings.
 - **Phase 2:** every membership stage reads the card: filter, triage, inbox-triage, the precision check, sweeps and
   the vet. Their prompts get the clauses, the rulings and the boundary examples. Each judge returns the clause that
   decided it. Tripwires go to the align digest, never to a silent reject:
@@ -123,18 +127,18 @@ Run per category, before approval and after any card or subtitle change.
   - an "unsure" rejection;
   - a name accepted in a sibling category this card plausibly covers.
 
-## Gates
+## Gates (proposed; only the giveaway test exists)
 
 | Gate | Where | Blocks |
 |---|---|---|
 | Card grammar: N/S clauses, a near-miss per N, a positive per S, a `subtitle:` | `npm test` (a data test, like `bank.test.ts`) | any commit with a malformed card |
 | Boundary examples: every `+` accepted and every `-` rejected by the game's matcher | `npm test` | a bank edit that breaks a settled ruling |
-| Subtitle has no giveaway: no 1–5 word phrase of it is an exact accept | `npm test` | a subtitle that names an answer |
+| Subtitle has no giveaway: it names no answer deeper than Null pointer exception | `npm test` (built: `src/data/bank.test.ts`) | a subtitle that names an answer |
 | Align: zero **misaligned**; card self-agreement ≥ 0.9 on the boundary set | `build.py` approve step | approving or re-approving a category |
 | Stage consistency: a membership stage run on the boundary set contradicts none of it | align, after any change to a stage's prompt | merging a prompt change to that stage |
 
 Live categories are not pulled while they fail. Phase 0 ranks them, and they are fixed in that order. New approvals
-pass the gate from the start.
+would pass the gate from the start.
 
 ## Spike (2026-12-08): six categories
 
@@ -269,8 +273,8 @@ veto digest.
 |---|---|---|
 | Lean Claude (`llm.claude_text`), one-word reply | 1,828 | No CLAUDE.md, no tools: the lean flags work. Every scripted Claude call goes through `llm.py`, except `discover-authorities.py`, which builds its own command with the same lean flags plus WebSearch. |
 | agy from an empty folder | 11,919 | agy's own agent prompt, before any of ours |
-| agy from the repo (how `llm.py` runs it today) | 14,930 | +3,011: `AGENTS.md` is a symlink to `CLAUDE.md`, so every Gemini call also reads the project instructions |
-| Jev (TypeSafe API) | n/a | $0.042 per million input tokens (`docs/answer-bank.md`); no CLI wrapper at all |
+| agy from the repo (how `llm.py` ran it before the fix below) | 14,930 | +3,011: `AGENTS.md` is a symlink to `CLAUDE.md`, so every Gemini call also reads the project instructions |
+| Jev (TypeSafe API) | n/a | $0.042 per million input tokens (`docs/bank-names.md`); no CLI wrapper at all |
 
 - **Spike totals:** Haiku 137k input over 30 calls; Gemini 144k over 12 calls. Gemini's weekly quota went from 69% to
   67% for about 14 calls.

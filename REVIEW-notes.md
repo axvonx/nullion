@@ -1,0 +1,376 @@
+# Stray notes: answer notes the game no longer shows (2026-12-07)
+
+72 notes sit on answers outside Bit Flip and Works on my machine (format: `docs/review-sheets.md`). The game
+shows a bank note only on a pick's reveal (`TIERS[t].pick`), so these are dead text: most are the reveal lines of old
+picks that a repin or a Works on my machine re-pick moved down to Null pointer exception with their note (ZGC was
+one). Since 2026-12-07 those re-picks drop the note and `bankedit` refuses a new one; these are the leftovers.
+All 72 are in approved categories (played today), so the order is by category. Many read as old Works on my machine
+picks ("the classic 'I know more than AES' pick") that the 2026-11-30 re-pick dropped to "none by default".
+
+**How to hand back:** ticked = drop the note (Claude's call for all of them). To keep one, untick it and say what
+in its owner line: `owner: womm` (make this answer the Works on my machine pick, note and all) or `owner: keep`
+(leave the dead note; the load-time rule then waits on it). Then tell Claude: it applies the sheet through
+`bankedit` and, once no stray note is left, makes a note outside the picks a load-time error.
+
+## Claude's calls
+
+- [x] **1. VRML** · `3d-model-file-format` · approved · Memory leak
+  - note: The 1990s web-VR text format everyone reaches for when trying to sound retro.
+  - picks now: Bit Flip NDO · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/3d-model-file-format.md`
+- [x] **2. Twofish** · `block-cipher` · approved · Null pointer exception
+  - note: Bruce Schneier's AES finalist — the classic 'I know more than AES' pick.
+  - picks now: Bit Flip Khufu · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/block-cipher.md`
+- [x] **3. mean shift** · `clustering-algorithm` · approved · Memory leak
+  - note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
+  - picks now: Bit Flip BIRCH · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/clustering-algorithm.md`
+- [x] **4. SBCL** · `compiler` · approved · Memory leak
+  - note: A native-code Common Lisp forked from CMUCL; Steel and Bank nod to Carnegie and Mellon.
+  - picks now: Bit Flip mrustc · Works on my machine Stalin
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/compiler.md`
+- [x] **5. CHICKEN** · `compiler` · approved · Memory leak
+  - note: A Scheme compiler that emits C and collects garbage by never returning, Cheney on the MTA.
+  - picks now: Bit Flip mrustc · Works on my machine Stalin
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/compiler.md`
+- [x] **6. FASM** · `compiler` · approved · Memory leak
+  - note: Tomasz Grysztar's self-hosting x86 assembler, written in its own assembly language.
+  - picks now: Bit Flip mrustc · Works on my machine Stalin
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/compiler.md`
+- [x] **7. GHC** · `compiler` · approved · Race condition
+  - note: The de facto Haskell compiler, written mostly in Haskell itself.
+  - picks now: Bit Flip mrustc · Works on my machine Stalin
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/compiler.md`
+- [x] **8. peephole optimization** · `compiler-optimization` · approved · Null pointer exception
+  - note: The classic sliding-window instruction tweak everyone recalls from compilers class.
+  - picks now: Bit Flip DFA jump threading · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/compiler-optimization.md`
+- [x] **9. BQP** · `complexity-class` · approved · Race condition
+  - note: Bounded-error quantum polynomial time, where Shor's factoring algorithm lives.
+  - picks now: Bit Flip BQP_CTC · Works on my machine MIP*
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/complexity-class.md`
+- [x] **10. P/poly** · `complexity-class` · approved · Heisenbug
+  - note: Polynomial time with a polynomial-size advice string per input length; it contains BPP.
+  - picks now: Bit Flip BQP_CTC · Works on my machine MIP*
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/complexity-class.md`
+- [x] **11. A_0PP** · `complexity-class` · approved · Heisenbug
+  - note: A Complexity Zoo oddity from Vyalyi's work on QMA, later proved equal to PP by Kuperberg.
+  - picks now: Bit Flip BQP_CTC · Works on my machine MIP*
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/complexity-class.md`
+- [x] **12. L1 Terminal Fault** · `cpu-side-channel-attack` · approved · Heisenbug
+  - note: Foreshadow — the first speculative-execution leak people name after Spectre and Meltdown.
+  - picks now: Bit Flip NetSpectre · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/cpu-side-channel-attack.md`
+- [x] **13. Collide+Power** · `cpu-side-channel-attack` · approved · Heisenbug
+  - note: Leaks secrets across cores by measuring power-draw differences when cache lines collide.
+  - picks now: Bit Flip NetSpectre · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/cpu-side-channel-attack.md`
+- [x] **14. Whirlpool** · `cryptographic-hash-function` · approved · Heisenbug
+  - note: The 512-bit AES-derived hash everyone names to avoid saying SHA-256.
+  - picks now: Bit Flip RadioGatun · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/cryptographic-hash-function.md`
+- [x] **15. bloom filter** · `data-structure` · approved · Null pointer exception
+  - note: The probabilistic set everyone reaches for to sound clever — which is why everyone says it.
+  - picks now: Bit Flip fusion tree · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/data-structure.md`
+- [x] **16. XArray** · `data-structure` · approved · Race condition
+  - note: The Linux kernel's resizable-array replacement for the radix tree.
+  - picks now: Bit Flip fusion tree · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/data-structure.md`
+- [x] **17. maple tree** · `data-structure` · approved · Heisenbug
+  - note: Linux 6.1's RCU-safe B-tree for VMAs.
+  - picks now: Bit Flip fusion tree · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/data-structure.md`
+- [x] **18. DuckDB** · `database` · approved · Null pointer exception
+  - note: An in-process analytical SQL database, often called SQLite for analytics.
+  - picks now: Bit Flip Integrated Data Store · Works on my machine Microsoft Excel
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/database.md`
+- [x] **19. CockroachDB** · `database` · approved · Memory leak
+  - note: A distributed SQL database modelled on Google Spanner, named for being hard to kill.
+  - picks now: Bit Flip Integrated Data Store · Works on my machine Microsoft Excel
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/database.md`
+- [x] **20. Firebird** · `database` · approved · Race condition
+  - note: The open-source relational database forked from Borland's InterBase in 2000.
+  - picks now: Bit Flip Integrated Data Store · Works on my machine Microsoft Excel
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/database.md`
+- [x] **21. Ocient** · `database` · approved · Heisenbug
+  - note: A hyperscale SQL data warehouse from the Chicago startup founded by Cleversafe's creator.
+  - picks now: Bit Flip Integrated Data Store · Works on my machine Microsoft Excel
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/database.md`
+- [x] **22. HINFO** · `dns-record-type` · approved · Heisenbug
+  - note: Names a host's CPU and OS; nearly unused until RFC 8482 recycled it for minimal ANY answers.
+  - picks now: Bit Flip NULL · Works on my machine LOC
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/dns-record-type.md`
+- [x] **23. NAPTR** · `dns-record-type` · approved · Heisenbug
+  - note: Rewrites names with regular expressions; ENUM uses it to turn phone numbers into SIP addresses.
+  - picks now: Bit Flip NULL · Works on my machine LOC
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/dns-record-type.md`
+- [x] **24. X25** · `dns-record-type` · approved · Heisenbug
+  - note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
+  - picks now: Bit Flip NULL · Works on my machine LOC
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/dns-record-type.md`
+- [x] **25. irrational base discrete weighted transform** · `fft-algorithm` · approved · Heisenbug
+  - note: Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.
+  - picks now: Bit Flip Danielson-Lanczos algorithm · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/fft-algorithm.md`
+- [x] **26. Adventure Game Studio** · `game-engine` · approved · Race condition
+  - note: Chris Jones's free engine for point-and-click adventures, still in use by indie studios.
+  - picks now: Bit Flip Filmation · Works on my machine SCUMM
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/game-engine.md`
+- [x] **27. Twine** · `game-engine` · approved · Race condition
+  - note: Chris Klimas's open-source tool for branching hypertext fiction.
+  - picks now: Bit Flip Filmation · Works on my machine SCUMM
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/game-engine.md`
+- [x] **28. Tinsel** · `game-engine` · approved · Heisenbug
+  - note: Perfect Entertainment's engine behind the Discworld adventure games, now playable in ScummVM.
+  - picks now: Bit Flip Filmation · Works on my machine SCUMM
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/game-engine.md`
+- [x] **29. ZGC** · `garbage-collection-algorithm` · approved · Null pointer exception
+  - note: Java's sub-millisecond colored-pointer collector — everyone's modern GC flex.
+  - picks now: Bit Flip train algorithm · Works on my machine Epsilon GC
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/garbage-collection-algorithm.md`
+- [x] **30. stripspace** · `git-subcommand` · approved · Heisenbug
+  - note: Normalizes whitespace and strips comment lines from commit messages and patches.
+  - picks now: Bit Flip whatchanged · Works on my machine rerere
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/git-subcommand.md`
+- [x] **31. Lion** · `gradient-based-optimizer` · approved · Heisenbug
+  - note: Google's EvoLved Sign Momentum optimizer — everyone's favorite recent drop-in after AdamW.
+  - picks now: Bit Flip Shampoo · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/gradient-based-optimizer.md`
+- [x] **32. Tarjan's strongly connected components algorithm** · `graph-algorithm` · approved · Null pointer exception
+  - note: Everyone's favorite single-DFS strongly-connected-components flex.
+  - picks now: Bit Flip Gomory-Hu tree · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/graph-algorithm.md`
+- [x] **33. Atbash** · `historical-cipher` · approved · Null pointer exception
+  - note: The Hebrew substitution that maps the alphabet onto itself reversed, found in the Book of Jeremiah.
+  - picks now: Bit Flip VIC cipher · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/historical-cipher.md`
+- [x] **34. Rail fence cipher** · `historical-cipher` · approved · Null pointer exception
+  - note: A transposition that writes the message in a zigzag across rows, then reads it off row by row.
+  - picks now: Bit Flip VIC cipher · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/historical-cipher.md`
+- [x] **35. ADFGVX** · `historical-cipher` · approved · Heisenbug
+  - note: The German WWI field cipher of a Polybius square plus transposition, broken by Painvin in 1918.
+  - picks now: Bit Flip VIC cipher · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/historical-cipher.md`
+- [x] **36. M-209** · `historical-cipher` · approved · Heisenbug
+  - note: Hagelin's pin-and-lug cipher machine, a lunchbox-sized field unit of the US Army in WWII and Korea.
+  - picks now: Bit Flip VIC cipher · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/historical-cipher.md`
+- [x] **37. 226 IM Used** · `http-status-code` · approved · Heisenbug
+  - note: RFC 3229 delta-encoding response indicating the server applied instance manipulations.
+  - picks now: Bit Flip 402 Payment Required · Works on my machine 418 I'm a teapot
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/http-status-code.md`
+- [x] **38. PodDisruptionBudget** · `kubernetes-resource-kind` · approved · Heisenbug
+  - note: The availability guardrail everyone names to show they've run production clusters.
+  - picks now: Bit Flip ComponentStatus · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/kubernetes-resource-kind.md`
+- [x] **39. FlowSchema** · `kubernetes-resource-kind` · approved · Heisenbug
+  - note: Part of API Priority and Fairness — classifies incoming API requests into priority queues.
+  - picks now: Bit Flip ComponentStatus · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/kubernetes-resource-kind.md`
+- [x] **40. /dev/ptmx** · `linux-device-node` · approved · Heisenbug
+  - note: The pseudo-terminal multiplexer: each open hands out a fresh pty pair.
+  - picks now: Bit Flip /dev/scanners/cuecat · Works on my machine /dev/full
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/linux-device-node.md`
+- [x] **41. /dev/kmem** · `linux-device-node` · approved · Heisenbug
+  - note: Kernel virtual memory as a file, finally removed from Linux in 5.13.
+  - picks now: Bit Flip /dev/scanners/cuecat · Works on my machine /dev/full
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/linux-device-node.md`
+- [x] **42. /dev/kmsg** · `linux-device-node` · approved · Heisenbug
+  - note: The kernel log buffer: reads follow printk records, writes inject new ones.
+  - picks now: Bit Flip /dev/scanners/cuecat · Works on my machine /dev/full
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/linux-device-node.md`
+- [x] **43. subpage_prot** · `linux-system-call` · approved · Heisenbug
+  - note: PowerPC-specific syscall that sets per-4KiB page permissions inside a 64KiB base page.
+  - picks now: Bit Flip tuxcall · Works on my machine futex
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/linux-system-call.md`
+- [x] **44. SystemTap** · `linux-tracing-tool` · approved · Null pointer exception
+  - note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
+  - picks now: Bit Flip mmiotrace · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/linux-tracing-tool.md`
+- [x] **45. criticalstat** · `linux-tracing-tool` · approved · Heisenbug
+  - note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
+  - picks now: Bit Flip mmiotrace · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/linux-tracing-tool.md`
+- [x] **46. fissile lock** · `lock` · approved · Heisenbug
+  - note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
+  - picks now: Bit Flip Malthusian lock · Works on my machine RCU
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/lock.md`
+- [x] **47. LZW** · `lossless-compression-algorithm` · approved · Null pointer exception
+  - note: The GIF/TIFF dictionary coder everyone remembers from the Unisys patent drama.
+  - picks now: Bit Flip LZS · Works on my machine PAQ
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/lossless-compression-algorithm.md`
+- [x] **48. Tunstall coding** · `lossless-compression-algorithm` · approved · Heisenbug
+  - note: Variable-to-fixed-length prefix-free coding — the dual of Huffman coding.
+  - picks now: Bit Flip LZS · Works on my machine PAQ
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/lossless-compression-algorithm.md`
+- [x] **49. jemalloc** · `memory-allocator` · approved · Null pointer exception
+  - note: Jason Evans's arena allocator (Firefox, FreeBSD, Redis) — everyone's go-to beyond malloc.
+  - picks now: Bit Flip Mesh · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/memory-allocator.md`
+- [x] **50. Scudo** · `memory-allocator` · approved · Heisenbug
+  - note: Google's hardened user-mode allocator built to mitigate heap exploitation in Android and Fuchsia.
+  - picks now: Bit Flip Mesh · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/memory-allocator.md`
+- [x] **51. SCTP** · `network-protocol` · approved · Memory leak
+  - note: A message-oriented transport with multi-streaming and multi-homing, born for telephone signalling.
+  - picks now: Bit Flip Internet Stream Protocol · Works on my machine Gopher
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/network-protocol.md`
+- [x] **52. Chaosnet** · `network-protocol` · approved · Heisenbug
+  - note: MIT's network for Lisp machines; DNS still carries its CH class.
+  - picks now: Bit Flip Internet Stream Protocol · Works on my machine Gopher
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/network-protocol.md`
+- [x] **53. EtherIP** · `network-protocol` · approved · Heisenbug
+  - note: RFC 3378's tunnel of whole Ethernet frames inside IP packets, as IP protocol 97.
+  - picks now: Bit Flip Internet Stream Protocol · Works on my machine Gopher
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/network-protocol.md`
+- [x] **54. MurmurHash** · `non-cryptographic-hash-function` · approved · Off-by-one
+  - note: Austin Appleby's fast hash — the first non-crypto name almost every engineer thinks of.
+  - picks now: Bit Flip MeowHash · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/non-cryptographic-hash-function.md`
+- [x] **55. Falcon** · `post-quantum-signature-scheme` · approved · Null pointer exception
+  - note: Fast-Fourier Lattice-based Compact Signatures — the NTRU pick everyone reaches for after Dilithium.
+  - picks now: Bit Flip SQIsign · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/post-quantum-signature-scheme.md`
+- [x] **56. Weierstrass–Mandelbrot function** · `procedural-noise-function` · approved · Heisenbug
+  - note: It descends from Weierstrass's 1872 function, the first published example of a function continuous everywhere but differentiable nowhere, which Hermite greeted with 'fright and horror'.
+  - picks now: Bit Flip curl noise · Works on my machine OpenSimplex
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/procedural-noise-function.md`
+- [x] **57. V extension** · `riscv-extension` · approved · Null pointer exception
+  - note: The Vector extension — the headline RISC-V letter almost everyone names first.
+  - picks now: Bit Flip Zimop · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/riscv-extension.md`
+- [x] **58. Protocol Buffers** · `serialization-format` · approved · Null pointer exception
+  - note: Google's schema-compiled binary format, the pick that says you've shipped gRPC.
+  - picks now: Bit Flip Data Interchange Format · Works on my machine S-expressions
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/serialization-format.md`
+- [x] **59. Ion** · `serialization-format` · approved · Race condition
+  - note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
+  - picks now: Bit Flip Data Interchange Format · Works on my machine S-expressions
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/serialization-format.md`
+- [x] **60. ray tracing** · `shading-technique` · approved · Off-by-one
+  - note: The photorealistic rendering buzzword everyone reaches for first.
+  - picks now: Bit Flip Lommel-Seeliger · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/shading-technique.md`
+- [x] **61. Lorenz cipher** · `stream-cipher` · approved · Memory leak
+  - note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
+  - picks now: Bit Flip Content Scramble System · Works on my machine Solitaire
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/stream-cipher.md`
+- [x] **62. Salsa20** · `stream-cipher` · approved · Heisenbug
+  - note: Daniel J. Bernstein's ARX cipher — everyone's go-to pick right beside ChaCha20.
+  - picks now: Bit Flip Content Scramble System · Works on my machine Solitaire
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/hardware-security-history/stream-cipher.md`
+- [x] **63. TCP Vegas** · `tcp-congestion-control-algorithm` · approved · Heisenbug
+  - note: The delay-based classic everyone names right after Reno, CUBIC, and BBR.
+  - picks now: Bit Flip LEDBAT · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/tcp-congestion-control-algorithm.md`
+- [x] **64. CDG** · `tcp-congestion-control-algorithm` · approved · Heisenbug
+  - note: CAIA Delay-Gradient — infers queue buildup from RTT gradients while coexisting with loss-based flows.
+  - picks now: Bit Flip LEDBAT · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/tcp-congestion-control-algorithm.md`
+- [x] **65. Helix** · `text-editor` · approved · Null pointer exception
+  - note: A modal terminal editor in Rust with tree-sitter and language servers built in.
+  - picks now: Bit Flip QED · Works on my machine ed
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/text-editor.md`
+- [x] **66. Kakoune** · `text-editor` · approved · Memory leak
+  - note: A modal editor that selects first and acts second, Vim's grammar inverted.
+  - picks now: Bit Flip QED · Works on my machine ed
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/text-editor.md`
+- [x] **67. SciTECO** · `text-editor` · approved · Heisenbug
+  - note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
+  - picks now: Bit Flip QED · Works on my machine ed
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/languages-tools/text-editor.md`
+- [x] **68. inetd** · `unix-daemon` · approved · Null pointer exception
+  - note: The super-server that listens on many ports and starts the right daemon per connection.
+  - picks now: Bit Flip endlessh · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/unix-daemon.md`
+- [x] **69. fingerd** · `unix-daemon` · approved · Null pointer exception
+  - note: Answers finger queries; the 1988 Morris worm got in through its gets() overflow.
+  - picks now: Bit Flip endlessh · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/unix-daemon.md`
+- [x] **70. talkd** · `unix-daemon` · approved · Heisenbug
+  - note: Brokers the split-screen talk chat between logged-in users.
+  - picks now: Bit Flip endlessh · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/unix-daemon.md`
+- [x] **71. rpc.sprayd** · `unix-daemon` · approved · Heisenbug
+  - note: Answers the spray RPC, which floods a host with packets to measure network throughput.
+  - picks now: Bit Flip endlessh · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/os-systems/unix-daemon.md`
+- [x] **72. MDEC** · `video-codec` · approved · Heisenbug
+  - note: The original Sony PlayStation had a dedicated hardware chip, the MDEC (Motion Decoder), whose only job was decompressing the console's intra-frame, JPEG-like FMV video so cutscenes could play on a 33 MHz CPU.
+  - picks now: Bit Flip Sorenson Spark · Works on my machine none
+  - why: hidden since the reveal shows only a pick's note; dropping it loses nothing a player sees
+  - file: `bank/data-graphics-algorithms/video-codec.md`

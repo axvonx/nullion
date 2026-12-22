@@ -301,7 +301,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     the same day (`FIRST_CLASS` in `src/data/schedule.ts`).
   - *Answer-key casing:* lowercase except proper nouns and acronyms, for `(auto)` lines; confirmed lines go to the
     owner as a sheet. Supersedes "consider" in the casing pin above. Tool: `scripts/bank/casing.py` (2026-12-04;
-    `docs/answer-bank.md`, "Casing"); five categories done, the rest of the bank not yet.
+    `docs/bank-names.md`, "Casing"); five categories done, the rest of the bank not yet.
   - *Duplicates:* the 60 pairs `scripts/bank-dupes.py` flagged that day are distinct answers
     (`scripts/bank-dupes-known.txt`).
   - *Merges closed with no change:* Magma stays an alias on GOST 28147-89; stack overflow stays apart from
@@ -331,7 +331,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     of any machine.
   - **The kernel is split along one request, not by subsystem diagram:** the layers a blocking disk read or write
     passes through, in the order it meets them. Later option: the run seed picks the path (file, network, page
-    fault). The draft split is section A of `REVIEW-layers.md`.
+    fault). The split is section A of `design/layers/review-2026-12-03.md`.
   - **Layer names:** one noun phrase a practitioner would say, three words at most, no `&` or `/`, sentence case;
     what falls off goes to the blurb or the boundary label. Ids don't change in a rename.
 

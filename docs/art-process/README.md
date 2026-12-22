@@ -45,7 +45,8 @@ Each medium has a document that maps the loop onto its tools and keeps its own l
 
 - 3D characters and sets for the Void: [`docs/void-art-pipeline.md`](../void-art-pipeline.md) (cards, thumbnails,
   procedural build, rig, screen print, environments, viewer checks).
-- Sound: [`docs/sound.md`](../sound.md) (the language) and [`docs/sound-derivation.md`](../sound-derivation.md) (real
+- Sound: [`docs/sound-direction.md`](../sound-direction.md) (what each place sounds like and why; read first),
+  [`docs/sound.md`](../sound.md) (the language) and [`docs/sound-derivation.md`](../sound-derivation.md) (real
   recordings, chip copies, the harsh gate); the round 11 SFX lab showed directions, master references and per-prop
   options on one page.
 - 2D world art (set pieces, props, critters): the style rules in [`docs/art-style.md`](../art-style.md) are the

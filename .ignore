@@ -1,0 +1,4 @@
+# Read by ripgrep (and the search tools built on it), not by git: bulk run output that buries real matches.
+# Search it on purpose with `rg --no-ignore`, or by naming the folder.
+design/misses/*/
+design/misses/*.sources.json

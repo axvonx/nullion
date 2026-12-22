@@ -6,6 +6,10 @@ order: synth bells "do not at all sound like a 'bell'", so add real recordings m
 with the digital/chiptune", in several variants. Read this before adding a recording or a derived sound. The sound
 language it must obey (C major, the layers' rooms) is `docs/sound.md`.
 
+**Round 11 is retired as a page to pick from** (owner, 2026-12-21): its places were the old 2D ones. Its rules, directions,
+references and credits are in `art/sound/lab-round-11.md`; what each layer should sound like is in
+`docs/sound-direction.md`. The method below still applies.
+
 Where the code lives: the lab is `.lavish/sfx-lab/r11/` (gitignored, draft). Its derivation module is snapshotted in
 `art/sound/chip.ts`; re-copy it when the lab's `chip.ts` changes. The lab's render and check tools are snapshotted in
 `art/sound/tools/` (`render11.mjs`, `check11.mjs`, `analyze.py`), and one sourcing agent's working scripts in

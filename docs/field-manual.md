@@ -1,7 +1,7 @@
 # Field Manual plan
 
-Decisions from the design session on 2026-11-26 (the working page was `.lavish/field-manual.html`). The current
-The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffolding. Every word of them gets rewritten.
+Decisions from the design session on 2026-11-26 (the working page was `.lavish/field-manual.html`). The
+current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffolding. Every word of them gets rewritten.
 
 ## Rarity is real
 
@@ -13,9 +13,9 @@ The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffol
   
   It's the same for every player, like the world. On an off day the prop is **absent from the world**, not just
   unclickable.
-- **The shown % is measured, never typed.** A test places 365 seeded days, measures each appearance's share of
-  days, and fails when that share leaves its tier's band. The manual shows that measured number. Today's hand-typed
-  `rarityPct` goes away. Measured on 2026-11-26, "mythic 4%" props appeared on 98–100% of days.
+- **The shown % is measured, never typed.** `presenceRate` (`src/game/rarity.ts`) measures each appearance's share
+  of `RATE_WINDOW` (1,461) seeded days, and the manual shows that number. `src/render/v4/rarity-world.test.ts` checks
+  that placement follows the gates.
 - **Gated props are non-anchors**, or the placement rules get an explicit "may be absent" case.
 - **Critters.** A layer's core species is always present (common). The alternate species
   (`critters.alt` in a layer's module) become the uncommon and rare critters, gated the same way, each with its own entry.
@@ -89,8 +89,7 @@ The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffol
 
 ## Naming desk
 
-- **Purpose:** a local page for working through every entity: 769 of them (729 props and anchors, plus 40 critter
-  species with their colour variants).
+- **Purpose:** a local page for working through every entity (props, anchors, and critter species with their colour variants).
 - **For each one:**
   - images, with a dropdown of its appearances;
   - three proposed names from Gemini, with the reasoning shown on hover;
@@ -167,7 +166,7 @@ The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffol
 
 - `nullion.manual.v2`: per `(entry, layer)` appearance, the first-seen `{ puzzle, at }`, plus the wet-stamp set.
 - Migrate v1 once: its sightings get `puzzle: null`, shown undated.
-- Unknown ids or a corrupt save are removed with a visible notice, like the daily save. Never silently dropped.
+- Unknown ids are dropped and a corrupt save is quarantined, each with a visible notice. Never silent.
 - Included in the planned JSON export.
 
 ## Around the manual
@@ -218,7 +217,7 @@ The manual is three volumes on a shelf (decided 2026-12-03, `docs/decisions.md`,
 - **Daily-only rares.** Draw an alternate species for each of the 9 Daily layers that lack one (today only
   Application has one, the butterfly). Those 10 are the Daily-only rare critters, and they never spawn in Endless.
 - **Sprite pass first.** Before any Endless page is written, every species gets a distinct silhouette with at least
-  a 6×6 px body. Today VMM and EPT draw the identical sprite; SMRAM, Landauer and Bandgap are specks; and the two
+  a 6×6 px body. As of 2026-11-26, SMRAM, Landauer and Bandgap are specks; and the two
   MINIX species are recolours of each other.
 
 ## Build order
@@ -229,7 +228,6 @@ The manual is three volumes on a shelf (decided 2026-12-03, `docs/decisions.md`,
    - Tests: `src/game/rarity.test.ts` and `src/render/v4/rarity-world.test.ts`. The second checks phone, laptop and
      desktop viewports: an off-day prop is never placed, bleed included, and an on-day prop is placed on at least
      95% of its days.
-   - Hand-typed `rarityPct` is removed.
    - Scaffolding changes:
      - critter entries are common (core species);
      - the four entries with an anchor appearance (small-ben, silicon-heart, kernel-furnace, vault-keeper) are
@@ -256,8 +254,6 @@ The manual is three volumes on a shelf (decided 2026-12-03, `docs/decisions.md`,
      - locked and sealed pages;
      - the permuted index with search;
      - stepped open, turn and riffle motion; remembering the last page; one leaf at a time on phones.
-   - Still to do:
-     - BUGS and SEE ALSO content (the fields exist and are rendered when set);
-     - the flight of a logged sprite into the book icon.
+   - Still to do: BUGS and SEE ALSO content (the fields exist and are rendered when set).
    - Volumes: done 2026-12-14 (the Volumes section above).
 4. Entry content: hand-written against the style guide.

@@ -49,5 +49,4 @@ side can use it as soon as it has art. Endless runs can use the real date the sa
 
 ## Open
 
-- Which session builds it (render code is the UI session's area).
 - Whether the event's prompt (Cyber Monday: famous IT outages) should also trigger its topic displays (`topics.ts`).

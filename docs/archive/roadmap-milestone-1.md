@@ -1,0 +1,79 @@
+# Roadmap: where things stood 2026-12-03, and milestone 1 (question and answer generation)
+
+Moved out of `ROADMAP.md` on 2026-12-21, verbatim. The milestone is met; its stages and open questions are history.
+
+## Where things stand
+
+Updated 2026-12-03 (the bank line and the Endless chain; the rest is from 2026-11-27).
+
+- **GUI, world and code: far ahead of content.** Title, reveal, tier reactions, console forms, sound, favicon done. 29 + 2 layers (one module each in `src/layers/`), 588 prop types at 20+ per layer, all following `docs/art-style.md`. Endless is released (offered on the end card after the daily; hearts, saved runs, a personal best); True Endless is debug-only. The refactor of 2026-11-27 left one module per layer, per mode, per entity.
+- **Answer bank: past the launch bar.** 202 approved categories and 20 drafts (counted 2026-12-03; 45 approved on 2026-11-27). The 150-category bar is met and the count no longer gates launch (owner, 2026-12-03). What is open is quality: the Bit Flip re-judging, picks and tiers on the review sheets (`REVIEW.md`).
+- **Answer matching: fixed 2026-11-27** (phrasings, four-letter swaps, sure corrections; `docs/answer-bank.md`). Guesses outside the bank: a debug-only Wikipedia check is being evaluated (`src/game/outside-check.ts`).
+- **Field Manual: built, mostly unwritten.** The binder ships; 38 approved pages, 347 LLM-drafted pages (debug only) from the naming desk, about 220 new entities still unnamed there.
+- **Recall is measurable now:** `scripts/bank/recall.py` (Wikipedia categories as references, members judged) and the missed-guesses log (`scripts/bank/misses.py`) feed the Inbox. The database showed the gap: 13+ well-known systems missing from a two-listing plan.
+- **The Endless world has an order (2026-12-03):** the kernel split and added layers (built 2026-12-06) → prop pools per family → naming and the Field Manual gaps → the Field Manual's Endless volume (shelved early, 2026-12-14) → written pages; machines (other stacks, `docs/decisions.md`) come after all of it. Achievements are the next design session: five pins wait on them.
+- **Content is the bottleneck**, then matching. Further art passes have little value until there are enough questions to play the world through.
+
+## Milestone 1: question and answer generation (next)
+
+The goal is a bank of about 150 launch-quality categories. Each needs:
+- a deep accepted-answer list with aliases;
+- tiers that feel right at the top (obvious answers shallow) and at the bottom (deep cuts deep);
+- one Bit Flip and one Works-on-my-machine pick.
+
+**Pipeline built (2026-11-27):** `python3 -I scripts/bank/pipeline.py <id>` runs a category end to end (plan, harvest, two-model filter, compare, escalate, merge and score, obvious, dupes, links, precision, report), resumable per stage, and `--batch N` walks `design/triage/ranked.md`. Proven on the top two ranked categories (`compiler`, `complexity-class`); both stay drafts. Per category the owner now only vets what the report flags: the LLM-drafted plan, the LLM-chosen Bit Flip and Works on my machine pins, the drafted obvious list, and the link and precision results. Next: run `--batch` down the ranking, then approve.
+
+The user's time is the scarce resource, so per category the only manual work should be two picks and a glance at the flagged list.
+
+### What matters most
+
+1. **Recall of the deep tail.** This is the whole premise: xarray, maple tree, fissile lock and CNA lock must be accepted. A missing deep answer is worse than a slightly mis-tiered one.
+2. **The top tier must not be stingy.** If "spinlock" scores deeper than Off-by-one, the game feels broken on the very first answer most players give.
+3. **Low curation per category.** Everything automatic gets flagged, never silently decided.
+4. **Bundle size and loading.** A secondary concern, but it forces a format change before the bank grows.
+
+### Stages
+
+0. **Scorer fixes. Done 2026-11-26:** absolute cut-offs, robust per-category normalisation, per-category lazy files. Spinlock is now Off-by-one, and flags dropped from 7 to 3. Still to do: re-check the cut-offs on the first new category before freezing them.
+   - Tier by absolute cut-offs on the normalized score instead of fixed shares of the list. Shares depend on what's in the list: mining hundreds of obscure candidates would push spinlock deeper still.
+   - Calibrate the cut-offs on the two pilot categories plus one new category, then freeze them.
+   - Split the generated data per category (`src/data/generated/<id>.json`) and fetch only the day's 7 files. A static import of every category won't scale past a few dozen.
+1. **Category bank. Format and drafts done 2026-11-26:** Markdown bank (`bank/`, format in `docs/answer-bank.md`), with 186 draft prompts from 4 Haiku agents after removing 22 cross-domain duplicates. Their example answers are unverified. Next: harvest candidates per draft and run the admission test below.
+   - Original plan:
+   - Draft about 250 candidate prompts across systems, languages, architecture, networking, databases, graphics and game engines, security and computing history. Theoretical CS gets a lighter weight.
+   - Admit a category automatically only when its harvest (stage 2) yields:
+     - at least 40 candidate answers;
+     - at least 5 answers with strong evidence;
+     - a real deep tail;
+     - clear membership (no "Name a thing" prompts).
+   - The user greenlights the admitted list in a single review sheet.
+   - The bank then grows through a backlog plus GitHub Issue question submissions (links already wired in `src/ui/issues.ts`).
+2. **Harvest candidates from three recall sources, merged.**
+   - **LLM enumeration:** several passes per category ("common", "textbook", "papers and kernel internals", "industry and history").
+   - **Head-noun mining from the local corpora:** dblp and arXiv titles matching `<modifier> <head noun>` ("… lock", "… tree", "… heap"), plus kernel docs for Linux-specific names. This is where fissile lock and maple tree come from. It's noisy, so an LLM filter judges membership. It's a recall source, not an authority.
+   - **Structured lists where a class is well defined:** Wikidata, which is CC0 (programming languages, operating systems, CPUs).
+   - Then generate aliases and run the existing collision checks (`CategoryIndex` rejects ambiguous ties).
+3. **Tiering:** the existing counts-plus-judgement pipeline, generalized to every category.
+   - Counts decide only where evidence is strong; judgement decides the tail; disagreements of more than one tier are flagged.
+   - The LLM proposes 3 Bit Flip and 3 Works-on-my-machine candidates per category, and the user picks one of each. This is the only required manual step.
+4. **Checks in CI, failing the build rather than warning:**
+   - every category loads, with exactly one Bit Flip and one Works on my machine;
+   - minimum answer count per category;
+   - no alias collisions;
+   - tier distribution within bounds;
+   - the player-profile depth simulation still meets the layer intents in `CLAUDE.md`.
+5. **Schedule.**
+   - Done 2026-12-03 (`src/data/schedule.ts`, `bank/schedule.md`): a deterministic schedule maps day number to 7 categories: one everyday-computing prompt a day, a random draw among categories rested about 3 weeks, a domain cap, an opener and a cap on specialist prompts (`bank/entry.md`), and themed days (`bank/themes.md`). A test fails when an approved category is missing from it.
+   - Endless draws the whole bank, weighted deeper as the player descends. Each category's difficulty is derived from its tier distribution.
+6. **Playtest loop.**
+   - Export the debug build's rejected-guess log, triage it into additions, and re-run. That's the same path GitHub "I should've got this" reports will feed later.
+
+### Open questions for the user
+
+- **Who generates the candidate lists?**
+  - Option (a): Claude Code subagents on the Pro subscription. It costs nothing extra, but it's slow and hits usage limits (we already hit one).
+  - Option (b): an Anthropic API key with about $10 of credits for a Batch job. That covers roughly 250 categories, with headroom for re-runs at Haiku or Sonnet prices.
+  - (b) is the same key the launch judge needs anyway, and it matches "money goes to API credits". Recommendation: (b), once the stage-0 fixes and three hand-verified categories prove the prompts.
+- **Bank size at launch.** Decided 2026-12-03: the 150 bar is met; the count no longer gates launch.
+- **Spoilers.** Decided 2026-12-03: accepted. Obfuscating the lists is cheap and could be added later.
+- **Domain weighting.** Decided 2026-12-03: `everyday-computing` first-class, the other four regular; wired 2026-12-03 as one everyday-computing prompt in every daily (`FIRST_CLASS` in `src/data/schedule.ts`).
