@@ -52,6 +52,7 @@ import datetime
 import gzip
 import html
 import json
+import os
 import pathlib
 import re
 import sqlite3
@@ -68,7 +69,8 @@ TABLE = "hackernews_history"
 CHUNK = 250_000   # ids a file: well under the playground's 1,000,000 rows and 60 seconds
 PAUSE = 1.0       # seconds between requests
 TRIES, RETRY_WAIT = 4, 60
-INDEX = pathlib.Path("/Volumes/Development/nullion-hn/hn-index.sqlite")
+# NULLION_HN_INDEX names a copy elsewhere, for when the volume is unplugged (owner, 2026-12-22: ~/nullion-hn/).
+INDEX = pathlib.Path(os.environ.get("NULLION_HN_INDEX") or "/Volumes/Development/nullion-hn/hn-index.sqlite")
 SINCE = "2022-10-01"  # two months before recency.py's earliest window (T_PREV): a late comment's story is still there
 HN_CACHE = pathlib.Path("~/nullion-corpora/derived/hn-counts.json").expanduser()
 WINDOWS = {"prev": ("2022-12-01", "2024-12-01"), "now": ("2024-12-01", "2026-12-01"),  # recency.py's HN_WINDOWS
