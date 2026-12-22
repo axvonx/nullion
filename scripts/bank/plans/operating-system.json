@@ -9,6 +9,11 @@
    "tree": "refs",
    "file": "wikipedia-lists/List_of_operating_systems.links.txt",
    "regex": "^(.+)$"
+  },
+  {
+   "tree": "refs",
+   "file": "os-family-tree/names.txt",
+   "regex": "^(.+)$"
   }
  ],
  "main": {
@@ -23,29 +28,44 @@
   ],
   "Microkernels": [
    "Category:Microkernels"
+  ],
+  "Eylenburg's OS family tree": [
+   "refs/os-family-tree/names.txt"
   ]
  },
  "covers": {
   "general-purpose Unix-like": [
    "Category:Unix variants",
-   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt",
+   "refs/os-family-tree/names.txt"
   ],
   "desktop and personal": [
-   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt",
+   "refs/os-family-tree/names.txt"
   ],
   "mobile": [
    "Category:Mobile operating systems",
-   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt",
+   "refs/os-family-tree/names.txt"
   ],
   "mainframe and batch": [
-   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt",
+   "refs/os-family-tree/names.txt"
   ],
   "research and microkernel": [
    "Category:Microkernels",
-   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt",
+   "refs/os-family-tree/names.txt"
   ],
   "hobby and teaching": [
-   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt",
+   "refs/os-family-tree/names.txt"
+  ],
+  "distributions": [
+   "refs/os-family-tree/names.txt"
+  ],
+  "releases and editions with a name of their own": [
+   "refs/os-family-tree/names.txt"
   ]
  }
 }

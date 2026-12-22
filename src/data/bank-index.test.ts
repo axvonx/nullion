@@ -14,6 +14,6 @@ describe('bank index', () => {
     const path = new URL('../../bank/index.md', import.meta.url);
     if (process.env.UPDATE_BANK_INDEX === '1') writeFileSync(path, want);
     expect(readFileSync(path, 'utf8')).toBe(want);
-  });
+  }, 60_000); // reads every bank file: 5 s was not enough beside a pipeline run, and the run's write failed with it (2026-12-21)
 
 });

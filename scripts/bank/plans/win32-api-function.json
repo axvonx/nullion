@@ -26,45 +26,54 @@
   "files and I/O": [
    "Category:Windows APIs",
    "src/win32",
-   "src/windows-driver-docs"
+   "src/windows-driver-docs",
+   "refs/sdk-api/functions.tsv"
   ],
   "memory": [
    "Category:Windows APIs",
    "Category:Memory",
    "src/win32",
-   "src/windows-driver-docs"
+   "src/windows-driver-docs",
+   "refs/sdk-api/functions.tsv"
   ],
   "processes and threads": [
    "Category:Windows APIs",
    "src/win32",
-   "src/windows-driver-docs"
+   "src/windows-driver-docs",
+   "refs/sdk-api/functions.tsv"
   ],
   "synchronization": [
    "Category:Windows APIs",
    "Category:Synchronization",
    "src/win32",
-   "src/windows-driver-docs"
+   "src/windows-driver-docs",
+   "refs/sdk-api/functions.tsv"
   ],
   "windows and drawing (user32, gdi32)": [
    "Category:Windows APIs",
-   "src/win32"
+   "src/win32",
+   "refs/sdk-api/functions.tsv"
   ],
   "registry": [
    "Category:Windows APIs",
-   "src/win32"
+   "src/win32",
+   "refs/sdk-api/functions.tsv"
   ],
   "networking (Winsock)": [
    "Category:Windows APIs",
-   "src/win32"
+   "src/win32",
+   "refs/sdk-api/functions.tsv"
   ],
   "security": [
    "Category:Windows APIs",
    "Category:Security",
-   "src/win32"
+   "src/win32",
+   "refs/sdk-api/functions.tsv"
   ],
   "COM and shell": [
    "Category:Windows APIs",
-   "src/win32"
+   "src/win32",
+   "refs/sdk-api/functions.tsv"
   ],
   "kernel-mode (WDK)": [
    "Category:Windows APIs",
@@ -73,5 +82,12 @@
  },
  "context": [
   "Windows"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "sdk-api/functions.tsv",
+   "regex": "^(\\S+)\t"
+  }
  ]
 }

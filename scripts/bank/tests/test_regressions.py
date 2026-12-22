@@ -2521,6 +2521,95 @@ class SiblingPass(unittest.TestCase):
         self.assertIn("no article of its own", PV.describe(got["PowerPC 740"][0]))
 
 
+    def test_a_long_article_is_read_whole(self):
+        """Only the first 60,000 characters were read: most of the Nvidia list never was (2026-12-21)."""
+        for pad in ("", "x", "xx", "xxxxx "):  # fetch_text's text has no line ends: a cut can fall anywhere
+            text = self.SP.plain_wikitext(pad + "".join(f"GeForce {i} is a card\n" for i in range(1000, 7000)))
+            got = self.SP.parts(text)
+            self.assertGreater(len(got), 1)
+            self.assertTrue(all(len(p) <= self.SP.PAGE_CHARS for p in got))
+            whole = [set(re.findall(r"GeForce \d+(?= )", p)) for p in got]
+            self.assertEqual(set().union(*whole), {f"GeForce {i}" for i in range(1000, 7000)})
+
+
+class SourceImports(unittest.TestCase):
+    """The two authority lists added on 2026-12-21 (GitHub #8)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.OT = P.load_module("os_tree", P.HERE / "os-tree.py")
+        cls.SA = P.load_module("sdk_api", P.HERE / "sdk-api.py")
+
+    def test_tree_names_lose_the_vendor_but_not_their_meaning(self):
+        self.assertEqual(self.OT.clean("CP/M [Digital Research]"), ("CP/M", "Digital Research"))
+        self.assertEqual(self.OT.clean("OpenServer (v1-v6)"), ("OpenServer", ""))
+        self.assertEqual(self.OT.clean("UX (EWS-UX, UP-UX) [NEC]"), ("UX (EWS-UX, UP-UX)", "NEC"))
+
+    def test_rejudge_takes_back_only_what_the_old_card_refused(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "x.md"
+            f.write_text("- 4.2BSD (suggested: npe) — A BSD release, not the family.\n- 1BSD | BSD-1 (suggested: race) — A BSD release, not the family.\n- OSEK (suggested: leak) — A standard, not an OS.\n")
+            before = f.read_text()
+            back, rest = self.OT.rejudge(f)
+            self.assertEqual(list(back), ["4.2BSD", "1BSD"])
+            self.assertIn("Also written BSD-1", back["1BSD"][0]["under"])
+            self.assertEqual(rest, "- OSEK (suggested: leak) — A standard, not an OS.\n")
+            self.assertEqual(f.read_text(), before, "written only after the paste: a failure there lost the lines")
+
+    def test_a_and_w_forms_fold_and_a_real_last_letter_stays(self):
+        self.assertEqual(self.SA.fold({"CreateFileA", "CreateFileW", "DnsQuery_A", "DnsQuery_W", "Process32First",
+                                       "Process32FirstW", "OpenMutexW", "LineDDA", "ShowWindow"}),
+                         {"CreateFile": ["CreateFileA", "CreateFileW"], "DnsQuery": ["DnsQuery_A", "DnsQuery_W"],
+                          "Process32First": ["Process32First", "Process32FirstW"], "OpenMutexW": ["OpenMutexW"],
+                          "LineDDA": ["LineDDA"], "ShowWindow": ["ShowWindow"]})
+        self.assertEqual(self.SA.spellings("OpenMutexW", ["OpenMutexW"]), ["OpenMutexW", "OpenMutex"])
+        self.assertIsNone(self.SA.stem("LineDDA"))
+        self.assertIsNone(self.SA.stem("SnmpUtilOidToA"))
+
+    def test_a_split_function_becomes_one_answer(self):
+        """Process32First and Process32FirstW were two answers in two tiers; an Inbox form joins the answer in play and
+        brings its other spellings."""
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "x.md"
+            f.write_text("# Name a test thing\nid: x · domain: test · status: approved\n> Anything.\n\n"
+                         "## Off-by-one\n- WalkNext (auto)\n- CopyFileA\n\n## Heisenbug\n- WalkNextW | WalkWide (auto)\n\n"
+                         "## Inbox\n- CopyFileW | CopyFileWide (suggested: leak)\n")
+            b = self.SA.BE.Bank(f)
+            forms = self.SA.fold({"WalkNext", "WalkNextW", "CopyFileA", "CopyFileW"})
+            self.assertEqual(self.SA.settle_inbox(b, forms), 1)
+            self.assertEqual(self.SA.one_answer(b, forms), (1, 1))
+            self.assertEqual([e.names for _, e in b.tiered()], [["WalkNext", "WalkNextW", "WalkWide"],
+                                                                 ["CopyFileA", "CopyFileW", "CopyFileWide", "CopyFile"]])
+
+    def test_two_inbox_forms_become_one_answer(self):
+        """CopyFileA and CopyFileW sat in the Inbox as aliases of a CopyFile the bank lacked (2026-12-21)."""
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "x.md"
+            f.write_text(BANK.format(cid="x").split("## Inbox")[0]
+                         + "## Inbox\n- CopyFileA (suggested: leak)\n- CopyFileW (suggested: npe)\n- Other (suggested: leak)\n")
+            b = self.SA.BE.Bank(f)
+            self.assertEqual(self.SA.settle_inbox(b, {"CopyFile": ["CopyFileA", "CopyFileW"]}), 2)
+            section, e = b.find("CopyFile", "tiers")
+            self.assertEqual((section, e.names), ("Null pointer exception", ["CopyFile", "CopyFileA", "CopyFileW"]))
+            self.assertEqual([x.name for x in b.inbox()], ["Other"])
+
+    def test_a_plain_spelling_another_answer_owns_is_left_out(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "x.md"
+            f.write_text("# Name a test thing\nid: x · domain: test · status: approved\n> Anything.\n\n"
+                         "## Heisenbug\n- inet_ntop (auto)\n- InetNtopW (auto)\n\n## Inbox\n")
+            b = self.SA.BE.Bank(f)
+            self.assertEqual(self.SA.one_answer(b, self.SA.fold({"inet_ntop", "InetNtopW"})), (0, 0))
+            self.assertEqual([e.names for _, e in b.tiered()], [["inet_ntop"], ["InetNtopW"]])
+
+    def test_a_macro_is_not_an_exported_function(self):
+        page = "---\nUID: NF:winbase.{0}\ntitle: {0} {1} (winbase.h)\nreq.dll: {2}\n---\n"
+        self.assertEqual(self.SA.page(page.format("_lclose", "function", "Kernel32.dll"))["name"], "_lclose")
+        self.assertIsNone(self.SA.page(page.format("MAKEWORD", "macro", "")))
+        self.assertIsNone(self.SA.page(page.format("Callback", "function", "")))
+        self.assertIsNone(self.SA.page(page.format("ScreenSaverProc", "function", "None")))
+
+
 class ProbeTail(unittest.TestCase):
     """GitHub #3, part A: the probes' rarer misses were computed and dropped (KernelCI)."""
     PT = load("probe_tail", "scripts/bank/probe-tail.py")
