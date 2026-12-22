@@ -1,0 +1,547 @@
+{
+ "cid": "dependency-injection-framework",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pre-GitHub Java containers (about 1999-2010)",
+   "why": "They lived on Apache, Codehaus and SourceForge and mostly died before GitHub topics and awesome lists existed.",
+   "answers": [
+    {
+     "name": "Apache Avalon",
+     "aliases": [
+      "Avalon",
+      "Avalon Framework"
+     ]
+    },
+    {
+     "name": "Apache Excalibur",
+     "aliases": [
+      "Excalibur",
+      "Excalibur Fortress"
+     ]
+    },
+    {
+     "name": "Apache HiveMind",
+     "aliases": [
+      "HiveMind"
+     ]
+    },
+    {
+     "name": "NanoContainer",
+     "aliases": [
+      "Nano Container"
+     ]
+    },
+    {
+     "name": "Plexus",
+     "aliases": [
+      "Plexus Container",
+      "Codehaus Plexus"
+     ]
+    },
+    {
+     "name": "JBoss Microcontainer",
+     "aliases": [
+      "JBoss MC"
+     ]
+    },
+    {
+     "name": "Seasar2",
+     "aliases": [
+      "Seasar",
+      "S2Container"
+     ]
+    },
+    {
+     "name": "JBoss Seam",
+     "aliases": [
+      "Seam",
+      "Seam Framework"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://java-source.net/open-source/containers",
+     "path": "",
+     "why": "2000s directory of open source Java containers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apache_Avalon",
+     "path": "",
+     "why": "covers Avalon and its successor containers"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and minor .NET containers",
+   "why": "Many were hosted on CodePlex or Google Code, or carry no GitHub topic tag, so star-ranked topic data misses them.",
+   "answers": [
+    {
+     "name": "Spring.NET",
+     "aliases": [
+      "Spring NET"
+     ]
+    },
+    {
+     "name": "StructureMap",
+     "aliases": [
+      "Structure Map"
+     ]
+    },
+    {
+     "name": "Managed Extensibility Framework",
+     "aliases": [
+      "MEF",
+      "System.Composition"
+     ]
+    },
+    {
+     "name": "LinFu",
+     "aliases": [
+      "LinFu.IoC"
+     ]
+    },
+    {
+     "name": "Funq",
+     "aliases": []
+    },
+    {
+     "name": "TinyIoC",
+     "aliases": [
+      "Tiny IoC"
+     ]
+    },
+    {
+     "name": "Munq",
+     "aliases": [
+      "Munq IoC"
+     ]
+    },
+    {
+     "name": "Hiro",
+     "aliases": [
+      "Hiro IoC"
+     ]
+    },
+    {
+     "name": "Dynamo.IoC",
+     "aliases": [
+      "Dynamo"
+     ]
+    },
+    {
+     "name": "Griffin.Container",
+     "aliases": [
+      "Griffin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "danielpalme/IocPerformance",
+     "path": "README.md",
+     "why": "benchmark table listing dozens of .NET containers"
+    },
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "has an IoC section"
+    }
+   ]
+  },
+  {
+   "kind": "Containers inside larger Java platforms and CDI/OSGi implementations",
+   "why": "They are modules of bigger projects, so their repositories are not tagged or listed as DI frameworks.",
+   "answers": [
+    {
+     "name": "Apache OpenWebBeans",
+     "aliases": [
+      "OpenWebBeans",
+      "OWB"
+     ]
+    },
+    {
+     "name": "Tapestry IoC",
+     "aliases": [
+      "Apache Tapestry IoC",
+      "tapestry-ioc"
+     ]
+    },
+    {
+     "name": "Eclipse Sisu",
+     "aliases": [
+      "Sisu"
+     ]
+    },
+    {
+     "name": "Apache Aries Blueprint",
+     "aliases": [
+      "Aries Blueprint",
+      "Blueprint"
+     ]
+    },
+    {
+     "name": "Eclipse Gemini Blueprint",
+     "aliases": [
+      "Gemini Blueprint",
+      "Spring Dynamic Modules"
+     ]
+    },
+    {
+     "name": "CanDI",
+     "aliases": [
+      "Resin CanDI"
+     ]
+    },
+    {
+     "name": "HK2",
+     "aliases": [
+      "GlassFish HK2"
+     ]
+    },
+    {
+     "name": "Avaje Inject",
+     "aliases": [
+      "avaje-inject"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Jakarta_Contexts_and_Dependency_Injection",
+     "path": "",
+     "why": "names CDI implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "has a dependency injection section"
+    }
+   ]
+  },
+  {
+   "kind": "Scala and Clojure DI and component systems",
+   "why": "Functional communities call these modules, layers or component lifecycles, so injection keywords and topics skip them.",
+   "answers": [
+    {
+     "name": "MacWire",
+     "aliases": []
+    },
+    {
+     "name": "Scaldi",
+     "aliases": []
+    },
+    {
+     "name": "SubCut",
+     "aliases": []
+    },
+    {
+     "name": "distage",
+     "aliases": [
+      "Izumi distage",
+      "izumi"
+     ]
+    },
+    {
+     "name": "Airframe",
+     "aliases": [
+      "airframe-di"
+     ]
+    },
+    {
+     "name": "Component",
+     "aliases": [
+      "Stuart Sierra Component",
+      "com.stuartsierra.component"
+     ]
+    },
+    {
+     "name": "Integrant",
+     "aliases": []
+    },
+    {
+     "name": "Mount",
+     "aliases": [
+      "mount-clj"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "lauris/awesome-scala",
+     "path": "README.md",
+     "why": "lists Scala DI libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "razum2um/awesome-clojure",
+     "path": "README.md",
+     "why": "lists Clojure component libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Game engine and ActionScript/Flash containers",
+   "why": "They are catalogued under Unity or Flash tooling, and the Flash ones predate GitHub topics.",
+   "answers": [
+    {
+     "name": "Zenject",
+     "aliases": [
+      "Extenject"
+     ]
+    },
+    {
+     "name": "VContainer",
+     "aliases": []
+    },
+    {
+     "name": "StrangeIoC",
+     "aliases": [
+      "Strange",
+      "Strange IoC"
+     ]
+    },
+    {
+     "name": "Robotlegs",
+     "aliases": [
+      "Robotlegs AS3"
+     ]
+    },
+    {
+     "name": "SwiftSuspenders",
+     "aliases": [
+      "Swift Suspenders"
+     ]
+    },
+    {
+     "name": "Parsley",
+     "aliases": [
+      "Spicefactory Parsley"
+     ]
+    },
+    {
+     "name": "Swiz",
+     "aliases": [
+      "Swiz Framework"
+     ]
+    },
+    {
+     "name": "Spring ActionScript",
+     "aliases": [
+      "Prana",
+      "Spring AS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "RyanNielson/awesome-unity",
+     "path": "README.md",
+     "why": "lists Unity frameworks including DI"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/robotlegs",
+     "path": "",
+     "why": "repositories around the Flash DI framework"
+    }
+   ]
+  },
+  {
+   "kind": "Swift and Objective-C containers",
+   "why": "Apple-platform libraries are indexed in iOS lists, and older Objective-C ones rarely carry topics.",
+   "answers": [
+    {
+     "name": "Swinject",
+     "aliases": []
+    },
+    {
+     "name": "Typhoon",
+     "aliases": [
+      "Typhoon Framework"
+     ]
+    },
+    {
+     "name": "Objection",
+     "aliases": []
+    },
+    {
+     "name": "Needle",
+     "aliases": [
+      "Uber Needle"
+     ]
+    },
+    {
+     "name": "Cleanse",
+     "aliases": [
+      "Square Cleanse"
+     ]
+    },
+    {
+     "name": "Dip",
+     "aliases": []
+    },
+    {
+     "name": "Resolver",
+     "aliases": []
+    },
+    {
+     "name": "BloodMagic",
+     "aliases": [
+      "Blood Magic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "has a dependency injection section"
+    },
+    {
+     "kind": "github",
+     "ref": "matteocrippa/awesome-swift",
+     "path": "README.md",
+     "why": "has a dependency injection section"
+    }
+   ]
+  },
+  {
+   "kind": "Perl, Delphi and early Ruby containers",
+   "why": "They are distributed through CPAN, Delphi sites and RubyForge, outside the JS list and star-ranked GitHub topics.",
+   "answers": [
+    {
+     "name": "Bread::Board",
+     "aliases": [
+      "Bread Board"
+     ]
+    },
+    {
+     "name": "Beam::Wire",
+     "aliases": [
+      "Beam Wire"
+     ]
+    },
+    {
+     "name": "IOC",
+     "aliases": [
+      "Perl IOC"
+     ]
+    },
+    {
+     "name": "Spring4D",
+     "aliases": [
+      "Spring for Delphi",
+      "Delphi Spring Framework"
+     ]
+    },
+    {
+     "name": "Emballo",
+     "aliases": []
+    },
+    {
+     "name": "Copland",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://metacpan.org/search?q=dependency+injection",
+     "path": "",
+     "why": "searches CPAN for DI modules"
+    },
+    {
+     "kind": "github",
+     "ref": "Fr0sT-Brutal/awesome-pascal",
+     "path": "README.md",
+     "why": "lists Delphi and Pascal libraries"
+    }
+   ]
+  },
+  {
+   "kind": "PHP framework container components",
+   "why": "They ship as components of a larger framework, so they are tagged by framework rather than as standalone DI projects.",
+   "answers": [
+    {
+     "name": "Laravel Service Container",
+     "aliases": [
+      "Illuminate Container",
+      "illuminate/container",
+      "Laravel container"
+     ]
+    },
+    {
+     "name": "Laminas ServiceManager",
+     "aliases": [
+      "Zend ServiceManager",
+      "laminas-servicemanager"
+     ]
+    },
+    {
+     "name": "Laminas DI",
+     "aliases": [
+      "Zend\\Di",
+      "laminas-di",
+      "Zend DI"
+     ]
+    },
+    {
+     "name": "Nette DI",
+     "aliases": [
+      "nette/di"
+     ]
+    },
+    {
+     "name": "Aura.Di",
+     "aliases": [
+      "Aura DI"
+     ]
+    },
+    {
+     "name": "League Container",
+     "aliases": [
+      "league/container"
+     ]
+    },
+    {
+     "name": "Yii DI",
+     "aliases": [
+      "yiisoft/di"
+     ]
+    },
+    {
+     "name": "Auryn",
+     "aliases": [
+      "rdlowrey/auryn"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "has a dependency injection section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://packagist.org/providers/psr/container-implementation",
+     "path": "",
+     "why": "packages that provide a PSR-11 container"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,723 @@
+{
+ "cid": "system-on-chip",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Historical and 8/16-bit single-chip microcontroller families",
+   "why": "The wiki microcontroller category is ARM-only and the kernel trees cover only chips able to run a full OS, so small proprietary-core MCUs never appear.",
+   "answers": [
+    {
+     "name": "TI TMS1000",
+     "aliases": [
+      "TMS1000",
+      "TMS 1000"
+     ]
+    },
+    {
+     "name": "STMicroelectronics STM8",
+     "aliases": [
+      "STM8",
+      "ST STM8"
+     ]
+    },
+    {
+     "name": "STMicroelectronics ST6",
+     "aliases": [
+      "ST6",
+      "ST62"
+     ]
+    },
+    {
+     "name": "STMicroelectronics ST7",
+     "aliases": [
+      "ST7"
+     ]
+    },
+    {
+     "name": "National Semiconductor COP8",
+     "aliases": [
+      "COP8"
+     ]
+    },
+    {
+     "name": "National Semiconductor COP400",
+     "aliases": [
+      "COP400"
+     ]
+    },
+    {
+     "name": "TI TMS370",
+     "aliases": [
+      "TMS370"
+     ]
+    },
+    {
+     "name": "Freescale HCS12",
+     "aliases": [
+      "HCS12",
+      "68HCS12",
+      "MC9S12"
+     ]
+    },
+    {
+     "name": "Motorola 68HC08",
+     "aliases": [
+      "68HC08",
+      "HC08"
+     ]
+    },
+    {
+     "name": "Parallax Propeller",
+     "aliases": [
+      "Propeller",
+      "P8X32A"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microcontrollers",
+     "path": "",
+     "why": "lists MCU families of all architectures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+     "path": "",
+     "why": "MCU families listed by vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/cpu",
+     "path": "",
+     "why": "one directory per emulated CPU or MCU family"
+    }
+   ]
+  },
+  {
+   "kind": "MIPS and PowerPC router, network and handheld SoCs",
+   "why": "The device-tree listings cover only arm64 and riscv directories, and the wiki categories are mostly ARM.",
+   "answers": [
+    {
+     "name": "Atheros AR9331",
+     "aliases": [
+      "AR9331",
+      "Qualcomm Atheros AR9331"
+     ]
+    },
+    {
+     "name": "Atheros AR7161",
+     "aliases": [
+      "AR7161"
+     ]
+    },
+    {
+     "name": "Qualcomm Atheros QCA9558",
+     "aliases": [
+      "QCA9558"
+     ]
+    },
+    {
+     "name": "Ralink RT3052",
+     "aliases": [
+      "RT3052"
+     ]
+    },
+    {
+     "name": "Ralink RT5350",
+     "aliases": [
+      "RT5350"
+     ]
+    },
+    {
+     "name": "MediaTek MT7621",
+     "aliases": [
+      "MT7621",
+      "MT7621A"
+     ]
+    },
+    {
+     "name": "Ingenic JZ4740",
+     "aliases": [
+      "JZ4740"
+     ]
+    },
+    {
+     "name": "Ingenic JZ4780",
+     "aliases": [
+      "JZ4780"
+     ]
+    },
+    {
+     "name": "Broadcom BCM6358",
+     "aliases": [
+      "BCM6358"
+     ]
+    },
+    {
+     "name": "Freescale P2020",
+     "aliases": [
+      "P2020",
+      "QorIQ P2020"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/mips/boot/dts",
+     "why": "MIPS SoC device trees by vendor"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/powerpc/boot/dts",
+     "why": "PowerPC SoC and board device trees"
+    },
+    {
+     "kind": "github",
+     "ref": "openwrt/openwrt",
+     "path": "target/linux",
+     "why": "router SoC targets and their device trees"
+    }
+   ]
+  },
+  {
+   "kind": "Low-cost wireless, Bluetooth audio and RISC-V IoT chips",
+   "why": "These run an RTOS or bare-metal firmware, often come from smaller Chinese vendors, and so have neither Linux device trees nor Wikipedia pages.",
+   "answers": [
+    {
+     "name": "Bouffalo Lab BL602",
+     "aliases": [
+      "BL602"
+     ]
+    },
+    {
+     "name": "WCH CH32V003",
+     "aliases": [
+      "CH32V003"
+     ]
+    },
+    {
+     "name": "WCH CH582",
+     "aliases": [
+      "CH582",
+      "CH582F"
+     ]
+    },
+    {
+     "name": "Beken BK7231",
+     "aliases": [
+      "BK7231",
+      "BK7231T",
+      "BK7231N"
+     ]
+    },
+    {
+     "name": "Telink TLSR8258",
+     "aliases": [
+      "TLSR8258"
+     ]
+    },
+    {
+     "name": "Realtek RTL8710",
+     "aliases": [
+      "RTL8710",
+      "RTL8710BN"
+     ]
+    },
+    {
+     "name": "Winner Micro W800",
+     "aliases": [
+      "W800",
+      "WinnerMicro W800"
+     ]
+    },
+    {
+     "name": "HiSilicon Hi3861",
+     "aliases": [
+      "Hi3861"
+     ]
+    },
+    {
+     "name": "Bestechnic BES2300",
+     "aliases": [
+      "BES2300"
+     ]
+    },
+    {
+     "name": "Qualcomm CSR8675",
+     "aliases": [
+      "CSR8675"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "soc",
+     "why": "MCU and wireless SoCs by vendor"
+    },
+    {
+     "kind": "github",
+     "ref": "libretiny-eu/libretiny",
+     "path": "README.md",
+     "why": "lists supported Beken and Realtek IoT chips"
+    },
+    {
+     "kind": "github",
+     "ref": "openwch/ch32v003",
+     "path": "README.md",
+     "why": "vendor repository for the CH32V003"
+    }
+   ]
+  },
+  {
+   "kind": "IP camera, dashcam and set-top box media SoCs",
+   "why": "Their support lives mostly in vendor SDKs or 32-bit trees, outside the arm64 vendor directories and phone-focused wiki lists.",
+   "answers": [
+    {
+     "name": "HiSilicon Hi3516",
+     "aliases": [
+      "Hi3516",
+      "Hi3516CV300"
+     ]
+    },
+    {
+     "name": "HiSilicon Hi3518",
+     "aliases": [
+      "Hi3518",
+      "Hi3518EV200"
+     ]
+    },
+    {
+     "name": "Ingenic T31",
+     "aliases": [
+      "T31"
+     ]
+    },
+    {
+     "name": "SigmaStar SSC335",
+     "aliases": [
+      "SSC335"
+     ]
+    },
+    {
+     "name": "Goke GK7205V200",
+     "aliases": [
+      "GK7205V200",
+      "GK7205"
+     ]
+    },
+    {
+     "name": "Novatek NT96650",
+     "aliases": [
+      "NT96650"
+     ]
+    },
+    {
+     "name": "Ambarella A12",
+     "aliases": [
+      "A12"
+     ]
+    },
+    {
+     "name": "Grain Media GM8136",
+     "aliases": [
+      "GM8136"
+     ]
+    },
+    {
+     "name": "Sigma Designs SMP8635",
+     "aliases": [
+      "SMP8635"
+     ]
+    },
+    {
+     "name": "STMicroelectronics STi7105",
+     "aliases": [
+      "STi7105"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://openipc.org/supported-hardware/featured",
+     "path": "",
+     "why": "IP camera SoCs by vendor"
+    },
+    {
+     "kind": "github",
+     "ref": "OpenIPC/firmware",
+     "path": "br-ext-chip-hisilicon/configs",
+     "why": "build configs named by HiSilicon camera chip"
+    },
+    {
+     "kind": "github",
+     "ref": "OpenIPC/firmware",
+     "path": "br-ext-chip-ingenic/configs",
+     "why": "build configs named by Ingenic camera chip"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded and non-Intel x86 SoCs",
+   "why": "x86 systems rarely use per-chip device trees, and the only x86 list among the sources covers AMD APUs.",
+   "answers": [
+    {
+     "name": "AMD Élan SC520",
+     "aliases": [
+      "Elan SC520",
+      "AMD Elan SC520",
+      "SC520"
+     ]
+    },
+    {
+     "name": "AMD Élan SC400",
+     "aliases": [
+      "Elan SC400",
+      "AMD Elan SC400",
+      "SC400"
+     ]
+    },
+    {
+     "name": "Geode SC1100",
+     "aliases": [
+      "SC1100",
+      "National Semiconductor Geode SC1100"
+     ]
+    },
+    {
+     "name": "Vortex86DX",
+     "aliases": [
+      "DM&P Vortex86DX",
+      "Vortex86"
+     ]
+    },
+    {
+     "name": "Vortex86EX",
+     "aliases": [
+      "DM&P Vortex86EX"
+     ]
+    },
+    {
+     "name": "STMicroelectronics STPC",
+     "aliases": [
+      "STPC",
+      "STPC Consumer"
+     ]
+    },
+    {
+     "name": "ZFx86",
+     "aliases": [
+      "ZF Micro ZFx86"
+     ]
+    },
+    {
+     "name": "Intel Quark X1000",
+     "aliases": [
+      "Quark X1000",
+      "Quark SoC X1000"
+     ]
+    },
+    {
+     "name": "Intel CE4100",
+     "aliases": [
+      "Atom CE4100",
+      "Sodaville"
+     ]
+    },
+    {
+     "name": "Zhaoxin KX-6000",
+     "aliases": [
+      "KX-6000",
+      "KaiXian KX-6000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vortex86",
+     "path": "",
+     "why": "lists Vortex86 models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AMD_%C3%89lan",
+     "path": "",
+     "why": "covers the Élan SC line"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Geode_(processor)",
+     "path": "",
+     "why": "lists Geode models including the SC series"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud, DPU and AI accelerator chips",
+   "why": "Hyperscaler and startup server silicon is often in-house, recent or booted through ACPI, so it lacks entries in the chosen board directories and consumer chip lists.",
+   "answers": [
+    {
+     "name": "Google Axion",
+     "aliases": [
+      "Axion"
+     ]
+    },
+    {
+     "name": "Microsoft Azure Cobalt 100",
+     "aliases": [
+      "Cobalt 100",
+      "Azure Cobalt 100"
+     ]
+    },
+    {
+     "name": "AWS Inferentia",
+     "aliases": [
+      "Inferentia"
+     ]
+    },
+    {
+     "name": "AWS Trainium2",
+     "aliases": [
+      "Trainium2",
+      "Trainium 2"
+     ]
+    },
+    {
+     "name": "Tenstorrent Blackhole",
+     "aliases": [
+      "Blackhole"
+     ]
+    },
+    {
+     "name": "Esperanto ET-SoC-1",
+     "aliases": [
+      "ET-SoC-1"
+     ]
+    },
+    {
+     "name": "AMD Pensando Elba",
+     "aliases": [
+      "Pensando Elba",
+      "Elba"
+     ]
+    },
+    {
+     "name": "Intel Mount Evans",
+     "aliases": [
+      "Mount Evans",
+      "Intel IPU E2000"
+     ]
+    },
+    {
+     "name": "Fungible F1",
+     "aliases": [
+      "Fungible F1 DPU"
+     ]
+    },
+    {
+     "name": "Kalray MPPA",
+     "aliases": [
+      "MPPA",
+      "MPPA-256"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Data_processing_unit",
+     "path": "",
+     "why": "names DPU vendors and products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AI accelerators",
+     "path": "",
+     "why": "lists AI accelerator chips"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Annapurna_Labs",
+     "path": "",
+     "why": "covers AWS in-house chips"
+    }
+   ]
+  },
+  {
+   "kind": "Console, handheld and plug-and-play game chips",
+   "why": "Custom game silicon is documented by emulators and hardware wikis, which the plan does not harvest.",
+   "answers": [
+    {
+     "name": "Hudson Soft HuC6280",
+     "aliases": [
+      "HuC6280"
+     ]
+    },
+    {
+     "name": "CPU CGB",
+     "aliases": [
+      "Game Boy Color CPU",
+      "CGB CPU"
+     ]
+    },
+    {
+     "name": "CPU AGB",
+     "aliases": [
+      "AGB CPU",
+      "Game Boy Advance CPU"
+     ]
+    },
+    {
+     "name": "CPU NTR",
+     "aliases": [
+      "NTR CPU",
+      "Nintendo DS CPU"
+     ]
+    },
+    {
+     "name": "Hitachi SH7091",
+     "aliases": [
+      "SH7091",
+      "Dreamcast SH-4"
+     ]
+    },
+    {
+     "name": "V.R. Technology VT03",
+     "aliases": [
+      "VT03"
+     ]
+    },
+    {
+     "name": "V.R. Technology VT02",
+     "aliases": [
+      "VT02"
+     ]
+    },
+    {
+     "name": "Sunplus SPG243",
+     "aliases": [
+      "SPG243"
+     ]
+    },
+    {
+     "name": "MagicEyes MP2520F",
+     "aliases": [
+      "MP2520F",
+      "MMSP2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/cpu",
+     "path": "",
+     "why": "emulated console CPUs with on-chip peripherals"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/machine",
+     "path": "",
+     "why": "includes Sunplus SPG system-on-chip devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nesdev.org/wiki/VT02%2B",
+     "path": "",
+     "why": "documents the VT02 and later famiclone chips"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source and academic SoC designs",
+   "why": "These exist as RTL repositories, papers and test chips, while the sources list chips with mainline Linux support or a Wikipedia page.",
+   "answers": [
+    {
+     "name": "PULPissimo",
+     "aliases": [
+      "Pulpissimo"
+     ]
+    },
+    {
+     "name": "Cheshire",
+     "aliases": [
+      "PULP Cheshire"
+     ]
+    },
+    {
+     "name": "Occamy",
+     "aliases": [
+      "PULP Occamy"
+     ]
+    },
+    {
+     "name": "Carfield",
+     "aliases": [
+      "PULP Carfield"
+     ]
+    },
+    {
+     "name": "X-HEEP",
+     "aliases": [
+      "XHEEP",
+      "x-heep"
+     ]
+    },
+    {
+     "name": "Celerity",
+     "aliases": [
+      "Celerity SoC"
+     ]
+    },
+    {
+     "name": "BlackParrot",
+     "aliases": [
+      "Black Parrot"
+     ]
+    },
+    {
+     "name": "Caravel",
+     "aliases": [
+      "Efabless Caravel"
+     ]
+    },
+    {
+     "name": "Croc",
+     "aliases": [
+      "Croc SoC",
+      "PULP Croc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/orgs/pulp-platform/repositories",
+     "path": "",
+     "why": "PULP SoC repositories"
+    },
+    {
+     "kind": "github",
+     "ref": "riscvarchive/riscv-cores-list",
+     "path": "README.md",
+     "why": "tables of RISC-V cores, SoC platforms and SoCs"
+    },
+    {
+     "kind": "github",
+     "ref": "esl-epfl/x-heep",
+     "path": "README.md",
+     "why": "describes X-HEEP and chips built from it"
+    }
+   ]
+  }
+ ]
+}

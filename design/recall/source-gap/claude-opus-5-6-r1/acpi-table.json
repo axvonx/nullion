@@ -1,0 +1,336 @@
+{
+ "cid": "acpi-table",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "OEM and BIOS-vendor private tables",
+   "why": "ACPICA headers define only tables with a published structure, so signatures that AMI, Lenovo, Dell and others ship in real firmware never appear there.",
+   "answers": [
+    {
+     "name": "OEMB",
+     "aliases": [
+      "OEMB table",
+      "AMI OEMB"
+     ]
+    },
+    {
+     "name": "FIDT",
+     "aliases": [
+      "Firmware ID Table",
+      "AMI FIDT"
+     ]
+    },
+    {
+     "name": "AAFT",
+     "aliases": [
+      "ASUS AAFT"
+     ]
+    },
+    {
+     "name": "LUFT",
+     "aliases": [
+      "Lenovo LUFT"
+     ]
+    },
+    {
+     "name": "POAT",
+     "aliases": [
+      "Lenovo POAT"
+     ]
+    },
+    {
+     "name": "BATB",
+     "aliases": [
+      "Lenovo BATB"
+     ]
+    },
+    {
+     "name": "PTDT",
+     "aliases": [
+      "PTDT table"
+     ]
+    },
+    {
+     "name": "OEM1",
+     "aliases": [
+      "OEMx",
+      "OEM table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "linuxhw/ACPI",
+     "path": "README.md",
+     "why": "collection of ACPI dumps from real machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+     "path": "",
+     "why": "signature tables, including the OEMx reservation"
+    }
+   ]
+  },
+  {
+   "kind": "Signatures reserved by the spec without an ACPICA structure",
+   "why": "The spec reserves these signatures for external documents, but ACPICA's include files mostly cover tables it can parse or compile.",
+   "answers": [
+    {
+     "name": "ETDT",
+     "aliases": [
+      "Event Timer Description Table"
+     ]
+    },
+    {
+     "name": "CRAT",
+     "aliases": [
+      "Component Resource Attribute Table"
+     ]
+    },
+    {
+     "name": "CDIT",
+     "aliases": [
+      "Component Distance Information Table"
+     ]
+    },
+    {
+     "name": "MISC",
+     "aliases": [
+      "Miscellaneous GUIDed Table Entries"
+     ]
+    },
+    {
+     "name": "OSDT",
+     "aliases": [
+      "Override System Description Table"
+     ]
+    },
+    {
+     "name": "MHSP",
+     "aliases": [
+      "Microsoft Pluton Security Processor Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+     "path": "",
+     "why": "lists defined and reserved signatures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/acpi",
+     "path": "",
+     "why": "links to externally specified ACPI tables"
+    },
+    {
+     "kind": "github",
+     "ref": "tianocore/edk2",
+     "path": "MdePkg/Include/IndustryStandard/Acpi65.h",
+     "why": "defines a signature macro per table"
+    }
+   ]
+  },
+  {
+   "kind": "Retired and early-era tables",
+   "why": "Current headers drop or omit obsolete signatures, so tables from ACPI 1.0, early Intel chipsets and Intel MID platforms fall out.",
+   "answers": [
+    {
+     "name": "PSDT",
+     "aliases": [
+      "Persistent System Description Table"
+     ]
+    },
+    {
+     "name": "ETDT",
+     "aliases": [
+      "Event Timer Description Table"
+     ]
+    },
+    {
+     "name": "MATR",
+     "aliases": [
+      "Memory Address Translation Table"
+     ]
+    },
+    {
+     "name": "MTMR",
+     "aliases": [
+      "MID Timer Table"
+     ]
+    },
+    {
+     "name": "GSCI",
+     "aliases": [
+      "GMCH SCI Table"
+     ]
+    },
+    {
+     "name": "VRTC",
+     "aliases": [
+      "Virtual Real-Time Clock Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/arch/arm64/acpi_object_usage.rst",
+     "why": "lists tables by signature, including obsolete ones"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/acpi",
+     "why": "header history and remaining legacy signatures"
+    },
+    {
+     "kind": "github",
+     "ref": "acpica/acpica",
+     "path": "source/common/ahtable.c",
+     "why": "signature-to-description list outside the harvested directory"
+    }
+   ]
+  },
+  {
+   "kind": "Graphics, audio and accelerator tables defined in drivers",
+   "why": "Their layouts are often declared in GPU or audio driver code rather than in the ACPICA table headers.",
+   "answers": [
+    {
+     "name": "VFCT",
+     "aliases": [
+      "VBIOS Fetch Table",
+      "AMD VFCT"
+     ]
+    },
+    {
+     "name": "CRAT",
+     "aliases": [
+      "Component Resource Attribute Table"
+     ]
+    },
+    {
+     "name": "CDIT",
+     "aliases": [
+      "Component Distance Information Table"
+     ]
+    },
+    {
+     "name": "NHLT",
+     "aliases": [
+      "Non-HD Audio Link Table",
+      "Non HDAudio Link Table"
+     ]
+    },
+    {
+     "name": "SWFT",
+     "aliases": [
+      "SoundWire File Table"
+     ]
+    },
+    {
+     "name": "ASPT",
+     "aliases": [
+      "AMD Secure Processor Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/amd",
+     "why": "VFCT, CRAT and CDIT definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "coreboot/coreboot",
+     "path": "src/include/acpi/acpi.h",
+     "why": "firmware-side table definitions"
+    }
+   ]
+  },
+  {
+   "kind": "Recently added platform tables",
+   "why": "New RISC-V, LoongArch, Intel and storage tables arrive faster than an older header snapshot or its derived list is refreshed.",
+   "answers": [
+    {
+     "name": "RQSC",
+     "aliases": [
+      "RISC-V Quality of Service Controller table"
+     ]
+    },
+    {
+     "name": "RIMT",
+     "aliases": [
+      "RISC-V IO Mapping Table"
+     ]
+    },
+    {
+     "name": "IOVT",
+     "aliases": [
+      "I/O Virtualization Table"
+     ]
+    },
+    {
+     "name": "ERDT",
+     "aliases": [
+      "Enhanced Resource Director Technology table"
+     ]
+    },
+    {
+     "name": "MRRM",
+     "aliases": [
+      "Memory Range and Region Mapping table"
+     ]
+    },
+    {
+     "name": "KEYP",
+     "aliases": [
+      "Key Programming Interface table"
+     ]
+    },
+    {
+     "name": "DTPR",
+     "aliases": [
+      "DMA TXT Protection Ranges",
+      "TXT DMA Protection Ranges"
+     ]
+    },
+    {
+     "name": "NBFT",
+     "aliases": [
+      "NVMe Boot Firmware Table",
+      "NVMe-oF Boot Firmware Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/acpi",
+     "path": "",
+     "why": "registry page linking newer table specs"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/acpi/tables.c",
+     "why": "array of recognised table signatures"
+    },
+    {
+     "kind": "github",
+     "ref": "acpica/acpica",
+     "path": "source/common/ahtable.c",
+     "why": "current signature and description list"
+    }
+   ]
+  }
+ ]
+}

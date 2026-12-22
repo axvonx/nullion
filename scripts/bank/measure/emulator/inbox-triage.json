@@ -31,6 +31,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Has Wikipedia article; Ceibo in-circuit emulator for microcontrollers, hardware emulator."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "Ceibo emulator has a Wikipedia article; in-circuit emulators for microcontrollers, hardware emulator."
   }
  ],
  "Charon-SSP/SS20": [
@@ -149,6 +156,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Laserdisc arcade emulator, Daphne fork; separate project, packaged in some distros."
+  },
+  {
+   "first_why": "Laserdisc arcade emulator (Daphne fork); Wikipedia/distribution status unclear, may be a Hypseus variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "Real Daphne-derived laserdisc arcade emulator, separately named, packaged by Batocera and RetroPie."
   }
  ],
  "Kawaks": [
@@ -239,6 +256,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:24 UTC",
    "why": "ElSemi's arcade emulator; lookup hit astronomy namesake, no article or packaging confirmed."
+  },
+  {
+   "first_why": "Arcade emulator Nebula exists, but notability and packaging unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "ElSemi's arcade emulator; lookup hit astronomy namesake, no article or packaging confirmed."
   }
  ],
  "Nintendulator": [
@@ -268,6 +295,16 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:24 UTC",
+   "why": "Real PC Engine emulator; lookup hit a city, no article or packaging confirmed."
+  },
+  {
+   "first_why": "PC Engine emulator; Wikipedia article and packaging unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:06 UTC",
    "why": "Real PC Engine emulator; lookup hit a city, no article or packaging confirmed."
   }
  ],
@@ -313,6 +350,18 @@
    "why": "Arcade emulator, packaged in pkgsrc."
   }
  ],
+ "Renode": [
+  {
+   "first_why": "Embedded/SoC simulation framework; has Wikipedia article possibly, but may be simulator rather than emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "Antmicro's open-source emulator running unmodified firmware on emulated SoCs and boards."
+  }
+ ],
  "SimNow": [
   {
    "outcome": "accepted",
@@ -341,6 +390,16 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo makes in-circuit emulators for microcontroller development, not a computer or console hardware emulator in the sense of the scope; it is not a system emulator.); Hypseus Singe (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
+   "why": "Full-system hardware emulator with Wikipedia article, like QEMU in scope"
+  },
+  {
+   "first_why": "Simics is a full-system simulator; may be a research ISA simulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:06 UTC",
    "why": "Full-system hardware emulator with Wikipedia article, like QEMU in scope"
   }
  ],

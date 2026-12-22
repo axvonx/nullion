@@ -1,0 +1,397 @@
+{
+ "cid": "elf-section",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Processor-specific psABI sections",
+   "why": "The harvested trees are kernel, LLVM and OS sources read through a generic 'section' context, so per-architecture names defined in the ARM, MIPS, PowerPC and RISC-V psABI documents are rarely stated there as ELF section names.",
+   "answers": [
+    {
+     "name": ".ARM.exidx",
+     "aliases": [
+      "ARM.exidx"
+     ]
+    },
+    {
+     "name": ".ARM.extab",
+     "aliases": [
+      "ARM.extab"
+     ]
+    },
+    {
+     "name": ".ARM.attributes",
+     "aliases": [
+      "ARM.attributes"
+     ]
+    },
+    {
+     "name": ".MIPS.abiflags",
+     "aliases": [
+      "MIPS.abiflags"
+     ]
+    },
+    {
+     "name": ".MIPS.options",
+     "aliases": [
+      "MIPS.options"
+     ]
+    },
+    {
+     "name": ".reginfo",
+     "aliases": [
+      ".MIPS.reginfo"
+     ]
+    },
+    {
+     "name": ".riscv.attributes",
+     "aliases": [
+      "riscv.attributes"
+     ]
+    },
+    {
+     "name": ".opd",
+     "aliases": [
+      "opd"
+     ]
+    },
+    {
+     "name": ".toc",
+     "aliases": [
+      ".TOC."
+     ]
+    },
+    {
+     "name": ".PPC.EMB.apuinfo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ARM-software/abi-aa",
+     "path": "aaelf32/aaelf32.rst",
+     "why": "ARM ELF psABI section table"
+    },
+    {
+     "kind": "github",
+     "ref": "riscv-non-isa/riscv-elf-psabi-doc",
+     "path": "riscv-elf.adoc",
+     "why": "RISC-V ELF special sections"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "bfd/elfxx-mips.c",
+     "why": "MIPS special section names"
+    }
+   ]
+  },
+  {
+   "kind": "GNU binutils and glibc extensions",
+   "why": "binutils and glibc are named in the scope but are not among the harvested trees, so sections that only GNU ld, objcopy or glibc create are missing.",
+   "answers": [
+    {
+     "name": ".gnu_debuglink",
+     "aliases": [
+      "gnu_debuglink"
+     ]
+    },
+    {
+     "name": ".gnu.version_d",
+     "aliases": []
+    },
+    {
+     "name": ".gnu.warning",
+     "aliases": []
+    },
+    {
+     "name": ".gnu.attributes",
+     "aliases": []
+    },
+    {
+     "name": ".gnu.liblist",
+     "aliases": []
+    },
+    {
+     "name": ".gnu.conflict",
+     "aliases": []
+    },
+    {
+     "name": ".gnu.build.attributes",
+     "aliases": []
+    },
+    {
+     "name": ".note.gnu.gold-version",
+     "aliases": []
+    },
+    {
+     "name": "__libc_freeres_ptrs",
+     "aliases": []
+    },
+    {
+     "name": "__libc_atexit",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "bfd/elf.c",
+     "why": "special section table"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "ld/scripttempl/elf.sc",
+     "why": "default ELF linker script lists output sections"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/glibc",
+     "path": "include/libc-symbols.h",
+     "why": "glibc internal section names"
+    }
+   ]
+  },
+  {
+   "kind": "GCC runtime and code-placement sections",
+   "why": "GCC and libgcc are not in the corpora, so sections that crtstuff, LTO and GCC's hot/cold code placement emit go unharvested.",
+   "answers": [
+    {
+     "name": ".jcr",
+     "aliases": []
+    },
+    {
+     "name": ".tm_clone_table",
+     "aliases": []
+    },
+    {
+     "name": ".preinit_array",
+     "aliases": []
+    },
+    {
+     "name": ".data.rel.ro",
+     "aliases": []
+    },
+    {
+     "name": ".data.rel.ro.local",
+     "aliases": []
+    },
+    {
+     "name": ".text.unlikely",
+     "aliases": []
+    },
+    {
+     "name": ".text.hot",
+     "aliases": []
+    },
+    {
+     "name": ".text.startup",
+     "aliases": []
+    },
+    {
+     "name": ".gnu.lto_.opts",
+     "aliases": [
+      ".gnu.lto_"
+     ]
+    },
+    {
+     "name": ".gnu.linkonce.t",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "libgcc/crtstuff.c",
+     "why": ".jcr, .tm_clone_table, .ctors handling"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/varasm.cc",
+     "why": "section names GCC chooses for code and data"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/lto-section-names.h",
+     "why": "LTO section prefixes"
+    }
+   ]
+  },
+  {
+   "kind": "Go runtime sections",
+   "why": "src/golang is in the corpora but not among the plan's trees, so the Go linker's own ELF sections are never read.",
+   "answers": [
+    {
+     "name": ".gopclntab",
+     "aliases": [
+      "gopclntab"
+     ]
+    },
+    {
+     "name": ".gosymtab",
+     "aliases": []
+    },
+    {
+     "name": ".go.buildinfo",
+     "aliases": []
+    },
+    {
+     "name": ".note.go.buildid",
+     "aliases": []
+    },
+    {
+     "name": ".noptrdata",
+     "aliases": []
+    },
+    {
+     "name": ".noptrbss",
+     "aliases": []
+    },
+    {
+     "name": ".typelink",
+     "aliases": []
+    },
+    {
+     "name": ".itablink",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/cmd/link/internal/ld/data.go",
+     "why": "Go linker creates these sections"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/cmd/link/internal/ld/elf.go",
+     "why": "ELF section and note names"
+    }
+   ]
+  },
+  {
+   "kind": "Distro debuginfo and package metadata notes",
+   "why": "These come from GDB, systemd, Fedora and SystemTap conventions, none of which are harvested trees.",
+   "answers": [
+    {
+     "name": ".gnu_debugdata",
+     "aliases": [
+      "MiniDebugInfo"
+     ]
+    },
+    {
+     "name": ".gnu_debugaltlink",
+     "aliases": []
+    },
+    {
+     "name": ".note.package",
+     "aliases": []
+    },
+    {
+     "name": ".note.dlopen",
+     "aliases": []
+    },
+    {
+     "name": ".note.stapsdt",
+     "aliases": []
+    },
+    {
+     "name": ".stapsdt.base",
+     "aliases": []
+    },
+    {
+     "name": ".gdb_index",
+     "aliases": []
+    },
+    {
+     "name": ".debug_gdb_scripts",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "docs/ELF_PACKAGE_METADATA.md",
+     "why": ".note.package spec"
+    },
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "docs/ELF_DLOPEN_METADATA.md",
+     "why": ".note.dlopen spec"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Index-Section-Format.html",
+     "path": "",
+     "why": ".gdb_index format"
+    }
+   ]
+  },
+  {
+   "kind": "Solaris/illumos SUNW sections",
+   "why": "illumos-gate defines these through message catalogs and constants rather than prose that names a 'section', so a head-word harvest likely misses them.",
+   "answers": [
+    {
+     "name": ".SUNW_cap",
+     "aliases": []
+    },
+    {
+     "name": ".SUNW_ldynsym",
+     "aliases": []
+    },
+    {
+     "name": ".SUNW_syminfo",
+     "aliases": []
+    },
+    {
+     "name": ".SUNW_version",
+     "aliases": []
+    },
+    {
+     "name": ".SUNW_move",
+     "aliases": []
+    },
+    {
+     "name": ".SUNW_dynsymsort",
+     "aliases": []
+    },
+    {
+     "name": ".SUNW_dyntlssort",
+     "aliases": []
+    },
+    {
+     "name": ".SUNW_signature",
+     "aliases": []
+    },
+    {
+     "name": ".SUNW_capinfo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/cmd/sgs/libld/common/libld.msg",
+     "why": "link-editor section name strings"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/uts/common/sys/elf.h",
+     "why": "SHT_SUNW types with matching sections"
+    }
+   ]
+  }
+ ]
+}

@@ -24,3 +24,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - coreapi 1 (suggested: leak) — Fragment from an awesome list; Core API schema/client, not a doc generator by this name.
+
+## 2026-12-22
+
+- Quarkdown (suggested: heisenbug) — General Markdown typesetting for papers, books and slides; no documentation focus.

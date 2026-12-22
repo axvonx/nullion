@@ -1,0 +1,604 @@
+{
+ "cid": "gradient-based-optimizer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Paper-only Adam and momentum variants",
+   "why": "The sources are core framework directories that admit only a few widely adopted optimizers, so the long tail of 2018-2024 paper variants lives in third-party collections.",
+   "answers": [
+    {
+     "name": "AdaBelief",
+     "aliases": [
+      "AdaBelief optimizer"
+     ]
+    },
+    {
+     "name": "AdaBound",
+     "aliases": [
+      "AMSBound"
+     ]
+    },
+    {
+     "name": "Yogi",
+     "aliases": [
+      "Yogi optimizer"
+     ]
+    },
+    {
+     "name": "Adan",
+     "aliases": [
+      "Adaptive Nesterov Momentum"
+     ]
+    },
+    {
+     "name": "DiffGrad",
+     "aliases": [
+      "diffGrad"
+     ]
+    },
+    {
+     "name": "AdamP",
+     "aliases": []
+    },
+    {
+     "name": "AdaMod",
+     "aliases": []
+    },
+    {
+     "name": "QHAdam",
+     "aliases": [
+      "Quasi-Hyperbolic Adam"
+     ]
+    },
+    {
+     "name": "PAdam",
+     "aliases": [
+      "Partially adaptive momentum estimation"
+     ]
+    },
+    {
+     "name": "SWATS",
+     "aliases": [
+      "Switching from Adam to SGD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kozistr/pytorch_optimizer",
+     "path": "pytorch_optimizer/optimizer",
+     "why": "one file per optimizer, very broad"
+    },
+    {
+     "kind": "github",
+     "ref": "jettify/pytorch-optimizer",
+     "path": "torch_optimizer",
+     "why": "one file per paper optimizer"
+    }
+   ]
+  },
+  {
+   "kind": "LLM-era memory-efficient and matrix optimizers",
+   "why": "They are recent and ship in authors' own repositories or training stacks before core frameworks adopt them.",
+   "answers": [
+    {
+     "name": "GaLore",
+     "aliases": [
+      "Gradient Low-Rank Projection"
+     ]
+    },
+    {
+     "name": "LOMO",
+     "aliases": [
+      "Low-Memory Optimization"
+     ]
+    },
+    {
+     "name": "AdaLomo",
+     "aliases": []
+    },
+    {
+     "name": "CAME",
+     "aliases": [
+      "Confidence-guided Adaptive Memory Efficient Optimization"
+     ]
+    },
+    {
+     "name": "SM3",
+     "aliases": []
+    },
+    {
+     "name": "Scion",
+     "aliases": []
+    },
+    {
+     "name": "Dion",
+     "aliases": [
+      "Distributed Orthonormalization"
+     ]
+    },
+    {
+     "name": "PSGD",
+     "aliases": [
+      "Preconditioned SGD",
+      "PSGD Kron"
+     ]
+    },
+    {
+     "name": "Adam-mini",
+     "aliases": []
+    },
+    {
+     "name": "BAdam",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kozistr/pytorch_optimizer",
+     "path": "pytorch_optimizer/optimizer",
+     "why": "tracks recent LLM optimizers"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/dion",
+     "path": "README.md",
+     "why": "covers Dion and related matrix optimizers"
+    }
+   ]
+  },
+  {
+   "kind": "Variance-reduced stochastic gradient methods",
+   "why": "They come from the convex and finite-sum optimization literature, not the deep-learning frameworks being listed.",
+   "answers": [
+    {
+     "name": "SVRG",
+     "aliases": [
+      "Stochastic variance reduced gradient"
+     ]
+    },
+    {
+     "name": "SAG",
+     "aliases": [
+      "Stochastic average gradient"
+     ]
+    },
+    {
+     "name": "SAGA",
+     "aliases": []
+    },
+    {
+     "name": "SARAH",
+     "aliases": [
+      "StochAstic Recursive grAdient algoritHm"
+     ]
+    },
+    {
+     "name": "SPIDER",
+     "aliases": [
+      "Stochastic Path-Integrated Differential Estimator"
+     ]
+    },
+    {
+     "name": "Katyusha",
+     "aliases": []
+    },
+    {
+     "name": "STORM",
+     "aliases": [
+      "Stochastic Recursive Momentum"
+     ]
+    },
+    {
+     "name": "Finito",
+     "aliases": []
+    },
+    {
+     "name": "SDCA",
+     "aliases": [
+      "Stochastic dual coordinate ascent"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Stochastic_variance_reduction",
+     "path": "",
+     "why": "article surveying the family"
+    },
+    {
+     "kind": "github",
+     "ref": "scikit-learn/scikit-learn",
+     "path": "sklearn/linear_model",
+     "why": "SAG and SAGA solvers"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed, federated and communication-efficient optimizers",
+   "why": "Single-process optimizer directories omit methods defined by how workers exchange gradients or models.",
+   "answers": [
+    {
+     "name": "FedAvg",
+     "aliases": [
+      "Federated averaging"
+     ]
+    },
+    {
+     "name": "FedProx",
+     "aliases": []
+    },
+    {
+     "name": "FedAdam",
+     "aliases": []
+    },
+    {
+     "name": "SCAFFOLD",
+     "aliases": []
+    },
+    {
+     "name": "Local SGD",
+     "aliases": []
+    },
+    {
+     "name": "DiLoCo",
+     "aliases": [
+      "Distributed Low-Communication"
+     ]
+    },
+    {
+     "name": "Hogwild!",
+     "aliases": [
+      "Hogwild"
+     ]
+    },
+    {
+     "name": "Downpour SGD",
+     "aliases": []
+    },
+    {
+     "name": "Elastic Averaging SGD",
+     "aliases": [
+      "EASGD"
+     ]
+    },
+    {
+     "name": "1-bit Adam",
+     "aliases": [
+      "OneBitAdam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "adap/flower",
+     "path": "framework/py/flwr/server/strategy",
+     "why": "one file per federated strategy"
+    },
+    {
+     "kind": "github",
+     "ref": "deepspeedai/DeepSpeed",
+     "path": "deepspeed/runtime/fp16/onebit",
+     "why": "1-bit optimizer implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Federated_learning",
+     "path": "",
+     "why": "describes federated optimization methods"
+    }
+   ]
+  },
+  {
+   "kind": "Proximal, projected and mirror-type first-order methods",
+   "why": "Constrained and nonsmooth convex methods are filed under convex optimization or signal processing, not neural-network optimizer code.",
+   "answers": [
+    {
+     "name": "FISTA",
+     "aliases": [
+      "Fast iterative shrinkage-thresholding algorithm"
+     ]
+    },
+    {
+     "name": "ISTA",
+     "aliases": [
+      "Iterative shrinkage-thresholding algorithm"
+     ]
+    },
+    {
+     "name": "Proximal gradient descent",
+     "aliases": [
+      "Proximal gradient method",
+      "Forward-backward splitting"
+     ]
+    },
+    {
+     "name": "Projected gradient descent",
+     "aliases": [
+      "PGD",
+      "Gradient projection method"
+     ]
+    },
+    {
+     "name": "Mirror descent",
+     "aliases": []
+    },
+    {
+     "name": "Frank–Wolfe algorithm",
+     "aliases": [
+      "Frank-Wolfe",
+      "Conditional gradient method"
+     ]
+    },
+    {
+     "name": "Exponentiated gradient",
+     "aliases": [
+      "Exponentiated gradient descent"
+     ]
+    },
+    {
+     "name": "Dual averaging",
+     "aliases": [
+      "Nesterov dual averaging"
+     ]
+    },
+    {
+     "name": "Chambolle–Pock algorithm",
+     "aliases": [
+      "Chambolle-Pock",
+      "PDHG",
+      "Primal-dual hybrid gradient"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Optimization algorithms and methods",
+     "path": "",
+     "why": "broad listing of optimization method articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Convex optimization",
+     "path": "",
+     "why": "convex first-order method articles"
+    },
+    {
+     "kind": "github",
+     "ref": "PyLops/pyproximal",
+     "path": "pyproximal/optimization",
+     "why": "proximal solver implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Classical nonlinear conjugate gradient and pre-deep-learning methods",
+   "why": "Modern framework directories drop historical methods, and Wikipedia folds named formulas into one general article.",
+   "answers": [
+    {
+     "name": "Fletcher–Reeves",
+     "aliases": [
+      "Fletcher-Reeves conjugate gradient"
+     ]
+    },
+    {
+     "name": "Polak–Ribière",
+     "aliases": [
+      "Polak-Ribiere",
+      "Polak–Ribière–Polyak"
+     ]
+    },
+    {
+     "name": "Hestenes–Stiefel",
+     "aliases": [
+      "Hestenes-Stiefel"
+     ]
+    },
+    {
+     "name": "Dai–Yuan",
+     "aliases": [
+      "Dai-Yuan"
+     ]
+    },
+    {
+     "name": "Barzilai–Borwein method",
+     "aliases": [
+      "Barzilai-Borwein",
+      "BB method"
+     ]
+    },
+    {
+     "name": "Scaled conjugate gradient",
+     "aliases": [
+      "SCG"
+     ]
+    },
+    {
+     "name": "Delta-bar-delta",
+     "aliases": [
+      "Delta-bar-delta rule"
+     ]
+    },
+    {
+     "name": "SuperSAB",
+     "aliases": []
+    },
+    {
+     "name": "iRprop+",
+     "aliases": [
+      "iRprop",
+      "Improved Rprop"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+     "path": "",
+     "why": "names the four classic formulas"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Rprop",
+     "path": "",
+     "why": "lists the Rprop variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Barzilai-Borwein_method",
+     "path": "",
+     "why": "article on the method"
+    }
+   ]
+  },
+  {
+   "kind": "Sharpness-aware, lookahead and minimax optimizers",
+   "why": "They wrap a base optimizer or take extra gradient steps, so core directories mostly leave them to separate research repositories.",
+   "answers": [
+    {
+     "name": "ASAM",
+     "aliases": [
+      "Adaptive Sharpness-Aware Minimization"
+     ]
+    },
+    {
+     "name": "GSAM",
+     "aliases": [
+      "Surrogate Gap Guided Sharpness-Aware Minimization"
+     ]
+    },
+    {
+     "name": "LookSAM",
+     "aliases": []
+    },
+    {
+     "name": "Lookahead",
+     "aliases": [
+      "Lookahead optimizer"
+     ]
+    },
+    {
+     "name": "Ranger",
+     "aliases": [
+      "Ranger optimizer"
+     ]
+    },
+    {
+     "name": "Ranger21",
+     "aliases": []
+    },
+    {
+     "name": "Entropy-SGD",
+     "aliases": [
+      "Entropy SGD"
+     ]
+    },
+    {
+     "name": "Extragradient method",
+     "aliases": [
+      "Extragradient",
+      "Korpelevich method"
+     ]
+    },
+    {
+     "name": "Optimistic Adam",
+     "aliases": [
+      "OAdam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kozistr/pytorch_optimizer",
+     "path": "pytorch_optimizer/optimizer",
+     "why": "includes SAM variants, Lookahead and Ranger"
+    },
+    {
+     "kind": "github",
+     "ref": "davda54/sam",
+     "path": "README.md",
+     "why": "SAM and ASAM implementation"
+    }
+   ]
+  },
+  {
+   "kind": "Differentially private and variational Bayesian optimizers",
+   "why": "Privacy and Bayesian learning methods ship in specialist libraries, outside the general optimizer directories.",
+   "answers": [
+    {
+     "name": "DP-SGD",
+     "aliases": [
+      "Differentially private SGD",
+      "DPSGD"
+     ]
+    },
+    {
+     "name": "DP-Adam",
+     "aliases": [
+      "Differentially private Adam"
+     ]
+    },
+    {
+     "name": "DP-FTRL",
+     "aliases": []
+    },
+    {
+     "name": "IVON",
+     "aliases": [
+      "Improved Variational Online Newton"
+     ]
+    },
+    {
+     "name": "VOGN",
+     "aliases": [
+      "Variational Online Gauss-Newton"
+     ]
+    },
+    {
+     "name": "Vadam",
+     "aliases": [
+      "Variational Adam"
+     ]
+    },
+    {
+     "name": "Noisy Adam",
+     "aliases": []
+    },
+    {
+     "name": "Noisy K-FAC",
+     "aliases": [
+      "Noisy KFAC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tensorflow/privacy",
+     "path": "tensorflow_privacy/privacy/optimizers",
+     "why": "DP optimizer implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "pytorch/opacus",
+     "path": "opacus/optimizers",
+     "why": "DP optimizer variants"
+    },
+    {
+     "kind": "github",
+     "ref": "team-approx-bayes/ivon",
+     "path": "README.md",
+     "why": "IVON's reference implementation"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "cid": "cpu-side-channel-attack",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "academic cache-attack technique variants",
+   "why": "Wikipedia categories hold only attacks with their own articles and the kernel docs list only vendor-patched vulnerabilities, so the many named cache primitives that exist only in papers are missing.",
+   "answers": [
+    {
+     "name": "Evict+Reload",
+     "aliases": [
+      "Evict and Reload"
+     ]
+    },
+    {
+     "name": "Prime+Abort",
+     "aliases": [
+      "Prime and Abort"
+     ]
+    },
+    {
+     "name": "Reload+Refresh",
+     "aliases": [
+      "Reload and Refresh"
+     ]
+    },
+    {
+     "name": "Prime+Scope",
+     "aliases": [
+      "Prime and Scope"
+     ]
+    },
+    {
+     "name": "Flush+Prefetch",
+     "aliases": [
+      "Flush and Prefetch"
+     ]
+    },
+    {
+     "name": "Collide+Probe",
+     "aliases": [
+      "Collide and Probe"
+     ]
+    },
+    {
+     "name": "Load+Reload",
+     "aliases": [
+      "Load and Reload"
+     ]
+    },
+    {
+     "name": "Lord of the Ring(s)",
+     "aliases": [
+      "ring interconnect side channel",
+      "Lord of the Rings"
+     ]
+    },
+    {
+     "name": "Prefetch side-channel attack",
+     "aliases": [
+      "prefetch side-channel attacks"
+     ]
+    },
+    {
+     "name": "CacheBleed",
+     "aliases": [
+      "Cache Bleed"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gruss.cc/",
+     "path": "",
+     "why": "lists Graz cache-attack papers (Flush+Prefetch, Reload+Refresh)"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.vusec.net/projects/",
+     "path": "",
+     "why": "VUSec named microarchitectural attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://mlq.me/",
+     "path": "",
+     "why": "Lipp papers incl. Take A Way (Collide+Probe, Load+Reload)"
+    }
+   ]
+  },
+  {
+   "kind": "SGX and TEE enclave side channels",
+   "why": "Enclave attacks from academia rarely get Wikipedia pages or Linux hw-vuln documents because the fixes are SDK or microcode changes, not kernel changes.",
+   "answers": [
+    {
+     "name": "Controlled-channel attack",
+     "aliases": [
+      "page-fault side channel",
+      "controlled channel"
+     ]
+    },
+    {
+     "name": "Branch Shadowing",
+     "aliases": [
+      "branch shadowing attack"
+     ]
+    },
+    {
+     "name": "CacheZoom",
+     "aliases": []
+    },
+    {
+     "name": "MemJam",
+     "aliases": []
+    },
+    {
+     "name": "Nemesis",
+     "aliases": [
+      "interrupt latency side channel"
+     ]
+    },
+    {
+     "name": "CopyCat",
+     "aliases": []
+    },
+    {
+     "name": "Frontal attack",
+     "aliases": [
+      "Frontal"
+     ]
+    },
+    {
+     "name": "SGAxe",
+     "aliases": []
+    },
+    {
+     "name": "CacheOut",
+     "aliases": [
+      "L1D Eviction Sampling"
+     ]
+    },
+    {
+     "name": "AEPIC Leak",
+     "aliases": [
+      "ÆPIC Leak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sgx.fail/",
+     "path": "",
+     "why": "enumerates published SGX attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/jovanbulck/sgx-step",
+     "path": "",
+     "why": "README lists attacks built on SGX-Step"
+    }
+   ]
+  },
+  {
+   "kind": "Apple Silicon and ARM attacks",
+   "why": "The Linux hw-vuln docs focus on x86 and the Wikipedia categories are sparse on non-Intel vendors, so Apple M-series and ARM-specific attacks are missed.",
+   "answers": [
+    {
+     "name": "GoFetch",
+     "aliases": []
+    },
+    {
+     "name": "Augury",
+     "aliases": []
+    },
+    {
+     "name": "PACMAN",
+     "aliases": [
+      "Pacman attack"
+     ]
+    },
+    {
+     "name": "SLAP",
+     "aliases": [
+      "Speculation on Load Address Prediction"
+     ]
+    },
+    {
+     "name": "FLOP",
+     "aliases": [
+      "False Load Output Predictions"
+     ]
+    },
+    {
+     "name": "iLeakage",
+     "aliases": []
+    },
+    {
+     "name": "TikTag",
+     "aliases": []
+    },
+    {
+     "name": "ARMageddon",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://predictors.fail/",
+     "path": "",
+     "why": "SLAP and FLOP"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gofetch.fail/",
+     "path": "",
+     "why": "GoFetch with related Augury work"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pacmanattack.com/",
+     "path": "",
+     "why": "PACMAN"
+    }
+   ]
+  },
+  {
+   "kind": "AMD-specific microarchitectural attacks",
+   "why": "The kernel documents only AMD issues that needed kernel mitigations, and Wikipedia covers few AMD paper attacks, so contention and predictor attacks on AMD are absent.",
+   "answers": [
+    {
+     "name": "SQUIP",
+     "aliases": [
+      "scheduler queue side channel"
+     ]
+    },
+    {
+     "name": "Phantom",
+     "aliases": [
+      "Phantom speculation"
+     ]
+    },
+    {
+     "name": "Take A Way",
+     "aliases": [
+      "Take a Way"
+     ]
+    },
+    {
+     "name": "AMD Prefetch Attacks",
+     "aliases": [
+      "AMD prefetch attacks through power and time"
+     ]
+    },
+    {
+     "name": "Transient Scheduler Attacks",
+     "aliases": [
+      "TSA"
+     ]
+    },
+    {
+     "name": "Spectre-STC",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://comsec.ethz.ch/research/microarch/",
+     "path": "",
+     "why": "ETH microarchitecture attacks incl. Phantom"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.amd.com/en/resources/product-security.html",
+     "path": "",
+     "why": "AMD bulletins naming disclosed attacks"
+    }
+   ]
+  },
+  {
+   "kind": "browser and JavaScript microarchitectural attacks",
+   "why": "Attacks run from sandboxed web code are published as papers with no kernel document and seldom get their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "The Spy in the Sandbox",
+     "aliases": [
+      "JavaScript cache attack"
+     ]
+    },
+    {
+     "name": "AnC",
+     "aliases": [
+      "ASLR⊕Cache",
+      "ASLR-Cache"
+     ]
+    },
+    {
+     "name": "Spook.js",
+     "aliases": []
+    },
+    {
+     "name": "Hacky Racers",
+     "aliases": []
+    },
+    {
+     "name": "Prime+Probe 1, JavaScript 0",
+     "aliases": [
+      "cache occupancy attack"
+     ]
+    },
+    {
+     "name": "Hot Pixels",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.spookjs.com/",
+     "path": "",
+     "why": "Spook.js and related work"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.vusec.net/projects/anc/",
+     "path": "",
+     "why": "AnC"
+    }
+   ]
+  },
+  {
+   "kind": "recent predictor and speculation attacks (2023–2025)",
+   "why": "Recent disclosures arrive before Wikipedia articles or new kernel docs exist, so the newest named attacks lag behind in both sources.",
+   "answers": [
+    {
+     "name": "Pathfinder",
+     "aliases": []
+    },
+    {
+     "name": "Indirector",
+     "aliases": []
+    },
+    {
+     "name": "GhostRace",
+     "aliases": [
+      "Speculative Race Conditions"
+     ]
+    },
+    {
+     "name": "InSpectre Gadget",
+     "aliases": [
+      "Native BHI"
+     ]
+    },
+    {
+     "name": "Training Solo",
+     "aliases": []
+    },
+    {
+     "name": "Branch Privilege Injection",
+     "aliases": [
+      "BPI"
+     ]
+    },
+    {
+     "name": "AfterImage",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.vusec.net/projects/",
+     "path": "",
+     "why": "GhostRace, InSpectre Gadget, Training Solo"
+    },
+    {
+     "kind": "url",
+     "ref": "https://comsec.ethz.ch/research/microarch/",
+     "path": "",
+     "why": "Branch Privilege Injection"
+    }
+   ]
+  },
+  {
+   "kind": "frontend and micro-op cache attacks",
+   "why": "Attacks on the instruction frontend appear only as paper titles and have no vendor CVE driving kernel documentation.",
+   "answers": [
+    {
+     "name": "I See Dead µops",
+     "aliases": [
+      "I See Dead Micro-ops",
+      "micro-op cache attack"
+     ]
+    },
+    {
+     "name": "Leaky Frontends",
+     "aliases": []
+    },
+    {
+     "name": "Leaky Way",
+     "aliases": []
+    },
+    {
+     "name": "Jump Over ASLR",
+     "aliases": []
+    },
+    {
+     "name": "PLATYPUS",
+     "aliases": [
+      "Platypus attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://platypusattack.com/",
+     "path": "",
+     "why": "PLATYPUS"
+    },
+    {
+     "kind": "url",
+     "ref": "https://transient.fail/",
+     "path": "",
+     "why": "transient and frontend attack catalogue"
+    }
+   ]
+  }
+ ]
+}

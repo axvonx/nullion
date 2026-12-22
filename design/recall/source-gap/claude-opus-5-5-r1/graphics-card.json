@@ -1,0 +1,496 @@
+{
+ "cid": "graphics-card",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "1990s PC chips from second-tier vendors",
+   "why": "The wiki lists cover only NVIDIA, AMD and Intel, the heads match only a few brand words, and the 2D and early-3D chips are in the kernel's legacy fbdev drivers, not drivers/gpu/drm.",
+   "answers": [
+    {
+     "name": "Matrox G400",
+     "aliases": [
+      "G400",
+      "Millennium G400"
+     ]
+    },
+    {
+     "name": "Matrox Parhelia",
+     "aliases": [
+      "Parhelia-512"
+     ]
+    },
+    {
+     "name": "3dfx Banshee",
+     "aliases": [
+      "Voodoo Banshee"
+     ]
+    },
+    {
+     "name": "S3 Savage4",
+     "aliases": [
+      "Savage 4",
+      "Savage4"
+     ]
+    },
+    {
+     "name": "Trident Blade3D",
+     "aliases": [
+      "Blade 3D"
+     ]
+    },
+    {
+     "name": "SiS 6326",
+     "aliases": [
+      "SiS6326"
+     ]
+    },
+    {
+     "name": "NeoMagic MagicGraph 256",
+     "aliases": [
+      "MagicGraph",
+      "NM2200"
+     ]
+    },
+    {
+     "name": "VIA UniChrome",
+     "aliases": [
+      "UniChrome Pro"
+     ]
+    },
+    {
+     "name": "Number Nine Imagine 128",
+     "aliases": [
+      "Imagine 128",
+      "I128"
+     ]
+    },
+    {
+     "name": "PowerVR Kyro II",
+     "aliases": [
+      "Kyro II",
+      "Kyro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/video/fbdev",
+     "why": "one driver per legacy chip: matroxfb, tdfxfb, savage, tridentfb, sis, neofb, viafb, kyro"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "drivers/video/fbdev/Kconfig",
+     "why": "Kconfig help text names each supported card and chip"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gitlab.freedesktop.org/xorg/driver",
+     "path": "",
+     "why": "X.Org DDX driver repos: i128, neomagic, savage, sis, trident, openchrome"
+    }
+   ]
+  },
+  {
+   "kind": "model-level mobile and SoC GPUs",
+   "why": "The family names (Adreno, Mali) are heads, but numbered models, PowerVR series, Vivante GC and Samsung Xclipse appear only in vendor articles and device trees, not in the NVIDIA, AMD and Intel lists.",
+   "answers": [
+    {
+     "name": "Adreno 740",
+     "aliases": [
+      "Adreno740"
+     ]
+    },
+    {
+     "name": "Adreno 330",
+     "aliases": []
+    },
+    {
+     "name": "Mali-G78",
+     "aliases": [
+      "Mali G78"
+     ]
+    },
+    {
+     "name": "Mali-T880",
+     "aliases": [
+      "Mali T880"
+     ]
+    },
+    {
+     "name": "Mali-400",
+     "aliases": [
+      "Mali 400",
+      "Mali400"
+     ]
+    },
+    {
+     "name": "Immortalis-G720",
+     "aliases": [
+      "Immortalis"
+     ]
+    },
+    {
+     "name": "PowerVR SGX544",
+     "aliases": [
+      "SGX544"
+     ]
+    },
+    {
+     "name": "PowerVR GE8320",
+     "aliases": [
+      "GE8320"
+     ]
+    },
+    {
+     "name": "Vivante GC2000",
+     "aliases": [
+      "GC2000"
+     ]
+    },
+    {
+     "name": "Samsung Xclipse 920",
+     "aliases": [
+      "Xclipse"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Adreno",
+     "path": "",
+     "why": "model table of all Adreno GPUs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mali_(processor)",
+     "path": "",
+     "why": "lists Utgard, Midgard, Bifrost, Valhall and Immortalis models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PowerVR",
+     "path": "",
+     "why": "lists PowerVR series and cores"
+    }
+   ]
+  },
+  {
+   "kind": "Unix workstation frame buffers",
+   "why": "Sun, SGI, DEC, HP and IBM graphics boards predate DRM and fall outside the PC-oriented wiki lists, so they sit only in fbdev and BSD drivers.",
+   "answers": [
+    {
+     "name": "Sun GX",
+     "aliases": [
+      "cgsix",
+      "CG6",
+      "GXplus"
+     ]
+    },
+    {
+     "name": "Sun CG3",
+     "aliases": [
+      "cgthree"
+     ]
+    },
+    {
+     "name": "Sun Elite3D",
+     "aliases": [
+      "Elite 3D",
+      "AFB"
+     ]
+    },
+    {
+     "name": "Sun ZX",
+     "aliases": [
+      "Leo"
+     ]
+    },
+    {
+     "name": "Sun XVR-1000",
+     "aliases": [
+      "XVR1000"
+     ]
+    },
+    {
+     "name": "SGI RealityEngine",
+     "aliases": [
+      "RealityEngine2"
+     ]
+    },
+    {
+     "name": "SGI VPro",
+     "aliases": [
+      "V8",
+      "V12"
+     ]
+    },
+    {
+     "name": "SGI Newport",
+     "aliases": [
+      "Indy XL",
+      "XL24"
+     ]
+    },
+    {
+     "name": "DEC TGA",
+     "aliases": [
+      "ZLXp",
+      "tgafb"
+     ]
+    },
+    {
+     "name": "HP Visualize FX",
+     "aliases": [
+      "Visualize FX6"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/video/fbdev",
+     "why": "cg3, cg6, cg14, ffb, leo, tcx, bw2, tgafb drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/dev/sbus",
+     "why": "Sun SBus frame buffer drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/sgimips/gio",
+     "why": "SGI Newport, Light and GR2 drivers"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese domestic GPUs",
+   "why": "No upstream Linux driver exists for most of them, and the wiki lists are NVIDIA, AMD and Intel only, so Chinese vendors never surface.",
+   "answers": [
+    {
+     "name": "Moore Threads MTT S80",
+     "aliases": [
+      "MTT S80"
+     ]
+    },
+    {
+     "name": "Moore Threads MTT S3000",
+     "aliases": [
+      "MTT S3000"
+     ]
+    },
+    {
+     "name": "Jingjia JM7200",
+     "aliases": [
+      "JM7200"
+     ]
+    },
+    {
+     "name": "Jingjia JM9271",
+     "aliases": [
+      "JM9271"
+     ]
+    },
+    {
+     "name": "Biren BR100",
+     "aliases": [
+      "BR100"
+     ]
+    },
+    {
+     "name": "Innosilicon Fantasy One",
+     "aliases": [
+      "Fenghua No.1"
+     ]
+    },
+    {
+     "name": "Glenfly Arise",
+     "aliases": [
+      "Arise GT10C0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Moore_Threads",
+     "path": "",
+     "why": "lists MTT product models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Jingjia_Micro",
+     "path": "",
+     "why": "lists JM-series GPUs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Biren_Technology",
+     "path": "",
+     "why": "BR100 and BR104"
+    }
+   ]
+  },
+  {
+   "kind": "Amiga and Macintosh add-in graphics boards",
+   "why": "These platforms used Zorro and NuBus cards that neither the Linux DRM tree, the MAME video devices nor the PC-centric wiki categories enumerate.",
+   "answers": [
+    {
+     "name": "Picasso II",
+     "aliases": [
+      "Picasso 2"
+     ]
+    },
+    {
+     "name": "Picasso IV",
+     "aliases": [
+      "Picasso 4"
+     ]
+    },
+    {
+     "name": "CyberVision 64",
+     "aliases": [
+      "CV64"
+     ]
+    },
+    {
+     "name": "CyberVision 64/3D",
+     "aliases": [
+      "CV64/3D"
+     ]
+    },
+    {
+     "name": "Retina Z3",
+     "aliases": [
+      "Retina BLT Z3"
+     ]
+    },
+    {
+     "name": "Piccolo SD64",
+     "aliases": [
+      "Piccolo"
+     ]
+    },
+    {
+     "name": "Merlin",
+     "aliases": [
+      "X-Calibur Merlin"
+     ]
+    },
+    {
+     "name": "Commodore A2410",
+     "aliases": [
+      "A2410"
+     ]
+    },
+    {
+     "name": "Macintosh Display Card 8•24",
+     "aliases": [
+      "8*24 GC",
+      "Display Card 8-24"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/amiga/dev",
+     "why": "grf_cv, grf_cv3d, grf_rt, grf_cl, grf_ul drivers name each Amiga card"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/mac68k/nubus",
+     "why": "grf_nubus.c lists NuBus video cards"
+    }
+   ]
+  },
+  {
+   "kind": "releases since the corpora snapshots",
+   "why": "The local kernel trees and the wiki categories lag new launches, so the latest consumer and datacenter models are thin or missing.",
+   "answers": [
+    {
+     "name": "GeForce RTX 5090",
+     "aliases": [
+      "RTX 5090",
+      "5090"
+     ]
+    },
+    {
+     "name": "GeForce RTX 5070 Ti",
+     "aliases": [
+      "RTX 5070 Ti"
+     ]
+    },
+    {
+     "name": "Radeon RX 9070 XT",
+     "aliases": [
+      "RX 9070 XT",
+      "9070 XT"
+     ]
+    },
+    {
+     "name": "Intel Arc B580",
+     "aliases": [
+      "Arc B580",
+      "B580"
+     ]
+    },
+    {
+     "name": "NVIDIA H200",
+     "aliases": [
+      "H200"
+     ]
+    },
+    {
+     "name": "NVIDIA GB200",
+     "aliases": [
+      "GB200",
+      "Grace Blackwell"
+     ]
+    },
+    {
+     "name": "AMD Instinct MI325X",
+     "aliases": [
+      "MI325X"
+     ]
+    },
+    {
+     "name": "AMD Instinct MI355X",
+     "aliases": [
+      "MI355X"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GeForce_RTX_50_series",
+     "path": "",
+     "why": "RTX 50 model table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Radeon_RX_9000_series",
+     "path": "",
+     "why": "RDNA 4 model table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AMD_Instinct",
+     "path": "",
+     "why": "Instinct product list"
+    }
+   ]
+  }
+ ]
+}

@@ -130,7 +130,7 @@ id: process-vm · domain: languages-tools · status: approved
 - LLInt | Low Level Interpreter (auto)
 - Racket BC (auto)
 - Self (auto)
-- Smalltalk-80 (auto)
+- Smalltalk-80 | Smalltalk VM (auto)
 - WasmEdge (auto)
 - wasmi (auto)
 - WAMR | WebAssembly Micro Runtime (auto)

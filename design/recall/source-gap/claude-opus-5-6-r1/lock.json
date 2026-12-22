@@ -1,0 +1,669 @@
+{
+ "cid": "lock",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "vendor-specific database lock modes and types",
+   "why": "The sources are a general lock article, a theory category and a kernel directory, so none lists the lock modes in a DBMS vendor's manual.",
+   "answers": [
+    {
+     "name": "ACCESS SHARE lock",
+     "aliases": [
+      "access share",
+      "AccessShareLock"
+     ]
+    },
+    {
+     "name": "SHARE UPDATE EXCLUSIVE lock",
+     "aliases": [
+      "share update exclusive",
+      "ShareUpdateExclusiveLock"
+     ]
+    },
+    {
+     "name": "SHARE ROW EXCLUSIVE lock",
+     "aliases": [
+      "share row exclusive",
+      "ShareRowExclusiveLock"
+     ]
+    },
+    {
+     "name": "metadata lock",
+     "aliases": [
+      "MDL",
+      "MySQL metadata lock"
+     ]
+    },
+    {
+     "name": "insert intention lock",
+     "aliases": [
+      "insert intention gap lock"
+     ]
+    },
+    {
+     "name": "AUTO-INC lock",
+     "aliases": [
+      "auto-increment lock",
+      "autoinc lock"
+     ]
+    },
+    {
+     "name": "schema modification lock",
+     "aliases": [
+      "Sch-M lock",
+      "Sch-M"
+     ]
+    },
+    {
+     "name": "schema stability lock",
+     "aliases": [
+      "Sch-S lock",
+      "Sch-S"
+     ]
+    },
+    {
+     "name": "key-range lock",
+     "aliases": [
+      "key range lock",
+      "range lock"
+     ]
+    },
+    {
+     "name": "bulk update lock",
+     "aliases": [
+      "BU lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.postgresql.org/docs/current/explicit-locking.html",
+     "path": "",
+     "why": "lists all PostgreSQL table and row lock modes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.4/en/innodb-locking.html",
+     "path": "",
+     "why": "lists InnoDB lock types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+     "path": "",
+     "why": "lists SQL Server lock modes"
+    }
+   ]
+  },
+  {
+   "kind": "language standard library and userspace library lock classes",
+   "why": "The sources name locks by concept or Linux kernel file, not by the class names that languages and libraries ship.",
+   "answers": [
+    {
+     "name": "ReentrantLock",
+     "aliases": [
+      "reentrant lock"
+     ]
+    },
+    {
+     "name": "StampedLock",
+     "aliases": [
+      "stamped lock"
+     ]
+    },
+    {
+     "name": "ReentrantReadWriteLock",
+     "aliases": [
+      "reentrant read-write lock"
+     ]
+    },
+    {
+     "name": "std::shared_mutex",
+     "aliases": [
+      "shared mutex",
+      "shared_mutex"
+     ]
+    },
+    {
+     "name": "std::recursive_mutex",
+     "aliases": [
+      "recursive mutex",
+      "recursive_mutex"
+     ]
+    },
+    {
+     "name": "std::timed_mutex",
+     "aliases": [
+      "timed mutex",
+      "timed_mutex"
+     ]
+    },
+    {
+     "name": "RWMutex",
+     "aliases": [
+      "sync.RWMutex"
+     ]
+    },
+    {
+     "name": "RLock",
+     "aliases": [
+      "threading.RLock"
+     ]
+    },
+    {
+     "name": "MicroLock",
+     "aliases": [
+      "folly::MicroLock"
+     ]
+    },
+    {
+     "name": "DistributedMutex",
+     "aliases": [
+      "folly::DistributedMutex"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/concurrent/locks",
+     "why": "one file per Java lock class"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/thread",
+     "path": "",
+     "why": "lists the C++ mutex types"
+    },
+    {
+     "kind": "github",
+     "ref": "facebook/folly",
+     "path": "folly/synchronization",
+     "why": "folly lock headers"
+    }
+   ]
+  },
+  {
+   "kind": "BSD, Apple and Windows kernel and OS locks",
+   "why": "The only kernel tree harvested is Linux, so primitives named by other operating systems are absent.",
+   "answers": [
+    {
+     "name": "sx lock",
+     "aliases": [
+      "sx",
+      "shared/exclusive lock"
+     ]
+    },
+    {
+     "name": "rmlock",
+     "aliases": [
+      "read-mostly lock",
+      "rm lock"
+     ]
+    },
+    {
+     "name": "lockmgr lock",
+     "aliases": [
+      "lockmgr"
+     ]
+    },
+    {
+     "name": "mtx_pool",
+     "aliases": [
+      "pool mutex",
+      "mutex pool"
+     ]
+    },
+    {
+     "name": "os_unfair_lock",
+     "aliases": [
+      "unfair lock"
+     ]
+    },
+    {
+     "name": "OSSpinLock",
+     "aliases": [
+      "OS spin lock"
+     ]
+    },
+    {
+     "name": "guarded mutex",
+     "aliases": [
+      "KGUARDED_MUTEX"
+     ]
+    },
+    {
+     "name": "queued spin lock",
+     "aliases": [
+      "in-stack queued spin lock",
+      "KLOCK_QUEUE_HANDLE"
+     ]
+    },
+    {
+     "name": "interrupt spin lock",
+     "aliases": [
+      "interrupt spinlock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "share/man/man9/locking.9",
+     "why": "overview of FreeBSD lock types"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/xnu",
+     "path": "osfmk/kern",
+     "why": "XNU lock implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/introduction-to-spin-locks",
+     "path": "",
+     "why": "Windows kernel spin lock kinds"
+    }
+   ]
+  },
+  {
+   "kind": "named lock instances guarding Linux subsystems",
+   "why": "kernel/locking holds only generic primitives, while individual named locks are declared in the mm, fs, net and sched code.",
+   "answers": [
+    {
+     "name": "mmap_lock",
+     "aliases": [
+      "mmap lock",
+      "mmap_sem"
+     ]
+    },
+    {
+     "name": "RTNL lock",
+     "aliases": [
+      "rtnl_mutex",
+      "rtnl",
+      "rtnl_lock"
+     ]
+    },
+    {
+     "name": "per-VMA lock",
+     "aliases": [
+      "VMA lock"
+     ]
+    },
+    {
+     "name": "page table lock",
+     "aliases": [
+      "PTL",
+      "split page table lock"
+     ]
+    },
+    {
+     "name": "runqueue lock",
+     "aliases": [
+      "rq lock",
+      "rq->lock"
+     ]
+    },
+    {
+     "name": "tasklist_lock",
+     "aliases": [
+      "tasklist lock"
+     ]
+    },
+    {
+     "name": "inode lock",
+     "aliases": [
+      "i_rwsem",
+      "i_mutex"
+     ]
+    },
+    {
+     "name": "folio lock",
+     "aliases": [
+      "folio_lock"
+     ]
+    },
+    {
+     "name": "rename_lock",
+     "aliases": [
+      "rename lock"
+     ]
+    },
+    {
+     "name": "zone lock",
+     "aliases": [
+      "zone->lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/filesystems/locking.rst",
+     "why": "VFS locking rules by lock name"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/mm/process_addrs.rst",
+     "why": "mmap, VMA and page table locks"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "mm/rmap.c",
+     "why": "header comment lists the mm lock ordering"
+    }
+   ]
+  },
+  {
+   "kind": "research-paper scalable and delegation locks",
+   "why": "These locks are named in systems papers and benchmark repositories and mostly lack a Wikipedia article or a mainline kernel file.",
+   "answers": [
+    {
+     "name": "K42 lock",
+     "aliases": [
+      "K42 MCS lock"
+     ]
+    },
+    {
+     "name": "HCLH lock",
+     "aliases": [
+      "hierarchical CLH lock"
+     ]
+    },
+    {
+     "name": "RH lock",
+     "aliases": []
+    },
+    {
+     "name": "MCS-TP lock",
+     "aliases": [
+      "MCS-TP",
+      "time-published MCS lock"
+     ]
+    },
+    {
+     "name": "AHMCS lock",
+     "aliases": [
+      "adaptive HMCS lock"
+     ]
+    },
+    {
+     "name": "Mutexee",
+     "aliases": [
+      "mutexee lock"
+     ]
+    },
+    {
+     "name": "BRAVO lock",
+     "aliases": [
+      "BRAVO",
+      "biased locking for reader-writer locks"
+     ]
+    },
+    {
+     "name": "Fissile lock",
+     "aliases": [
+      "fissile locks"
+     ]
+    },
+    {
+     "name": "remote core locking",
+     "aliases": [
+      "RCL"
+     ]
+    },
+    {
+     "name": "C-BO-MCS lock",
+     "aliases": [
+      "C-BO-MCS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "multicore-locks/litl",
+     "path": "src",
+     "why": "library with one file per research lock"
+    },
+    {
+     "kind": "github",
+     "ref": "tudordavid/libslock",
+     "path": "",
+     "why": "collection of scalable lock implementations"
+    }
+   ]
+  },
+  {
+   "kind": "file-range, lease and network filesystem locks",
+   "why": "File locking is defined in man pages and in the NFS and SMB protocols, which none of the current sources cover.",
+   "answers": [
+    {
+     "name": "open file description lock",
+     "aliases": [
+      "OFD lock"
+     ]
+    },
+    {
+     "name": "POSIX lock",
+     "aliases": [
+      "fcntl lock",
+      "POSIX record lock"
+     ]
+    },
+    {
+     "name": "BSD lock",
+     "aliases": [
+      "flock lock"
+     ]
+    },
+    {
+     "name": "byte-range lock",
+     "aliases": [
+      "byte range lock"
+     ]
+    },
+    {
+     "name": "opportunistic lock",
+     "aliases": [
+      "oplock"
+     ]
+    },
+    {
+     "name": "batch oplock",
+     "aliases": [
+      "batch opportunistic lock"
+     ]
+    },
+    {
+     "name": "filter oplock",
+     "aliases": [
+      "filter opportunistic lock"
+     ]
+    },
+    {
+     "name": "file lease",
+     "aliases": [
+      "lease lock",
+      "lease"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/locks.c",
+     "why": "implements POSIX, flock, OFD and lease locks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/win32/fileio/types-of-opportunistic-locks",
+     "path": "",
+     "why": "lists oplock types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "File locking",
+     "path": "",
+     "why": "article covering file lock kinds across systems"
+    }
+   ]
+  },
+  {
+   "kind": "distributed mutual exclusion algorithms and lock services",
+   "why": "The sources focus on shared-memory locking, while message-passing algorithms and coordination services are filed under distributed computing.",
+   "answers": [
+    {
+     "name": "Ricart-Agrawala algorithm",
+     "aliases": [
+      "Ricart Agrawala"
+     ]
+    },
+    {
+     "name": "Suzuki-Kasami algorithm",
+     "aliases": [
+      "Suzuki Kasami"
+     ]
+    },
+    {
+     "name": "Maekawa's algorithm",
+     "aliases": [
+      "Maekawa"
+     ]
+    },
+    {
+     "name": "Raymond's algorithm",
+     "aliases": [
+      "Raymond's tree algorithm"
+     ]
+    },
+    {
+     "name": "Naimi-Trehel algorithm",
+     "aliases": [
+      "Naimi Trehel"
+     ]
+    },
+    {
+     "name": "Lamport's distributed mutual exclusion algorithm",
+     "aliases": [
+      "Lamport mutual exclusion"
+     ]
+    },
+    {
+     "name": "Chubby lock",
+     "aliases": [
+      "Chubby",
+      "Google Chubby"
+     ]
+    },
+    {
+     "name": "ZooKeeper lock",
+     "aliases": [
+      "ZooKeeper distributed lock"
+     ]
+    },
+    {
+     "name": "etcd lock",
+     "aliases": [
+      "etcd distributed lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed algorithms",
+     "path": "",
+     "why": "holds articles on distributed algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_lock_manager",
+     "path": "",
+     "why": "names lock services and DLM modes"
+    }
+   ]
+  },
+  {
+   "kind": "historical shared-memory mutual exclusion algorithms",
+   "why": "Many of the 1960s to 1990s software algorithms are known by author name in the literature, and the sources surface only the few with prominent articles.",
+   "answers": [
+    {
+     "name": "Eisenberg-McGuire algorithm",
+     "aliases": [
+      "Eisenberg & McGuire algorithm",
+      "Eisenberg McGuire"
+     ]
+    },
+    {
+     "name": "Szymanski's algorithm",
+     "aliases": [
+      "Szymanski"
+     ]
+    },
+    {
+     "name": "Lamport's fast mutex",
+     "aliases": [
+      "Lamport's fast mutual exclusion algorithm",
+      "Lamport fast lock"
+     ]
+    },
+    {
+     "name": "Yang-Anderson lock",
+     "aliases": [
+      "Yang-Anderson algorithm"
+     ]
+    },
+    {
+     "name": "black-white bakery algorithm",
+     "aliases": [
+      "black-white bakery lock"
+     ]
+    },
+    {
+     "name": "tournament lock",
+     "aliases": [
+      "tournament tree lock",
+      "Peterson tournament lock"
+     ]
+    },
+    {
+     "name": "Burns-Lamport algorithm",
+     "aliases": [
+      "Burns-Lamport lock",
+      "one-bit algorithm"
+     ]
+    },
+    {
+     "name": "Kessels' algorithm",
+     "aliases": [
+      "Kessels lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency control algorithms",
+     "path": "",
+     "why": "lists named mutual exclusion algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mutual_exclusion",
+     "path": "",
+     "why": "lists software solutions by name"
+    }
+   ]
+  }
+ ]
+}

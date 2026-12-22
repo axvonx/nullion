@@ -543,6 +543,12 @@
    "text": "VMware Workstation 7.0 and 8.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: VMware is a vendor/brand name, but 'VMware' is how people commonly say the hypervisor product (Workstation/ESXi); a reasonable player naming it expects credit, and the bank has many VMware products. Accepting or prompting for the specific product would avoid feeling cheated.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "Virtual PC 7 for Mac": [

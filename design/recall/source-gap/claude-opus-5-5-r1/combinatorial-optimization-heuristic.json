@@ -1,0 +1,526 @@
+{
+ "cid": "combinatorial-optimization-heuristic",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Nature-inspired swarm and metaphor metaheuristics",
+   "why": "Wikipedia's heuristics and combinatorial categories leave out most of the post-2000 population-based metaheuristics, and the jMetal multiobjective directory lists only multiobjective EAs, not swarm methods.",
+   "answers": [
+    {
+     "name": "cuckoo search",
+     "aliases": [
+      "CS"
+     ]
+    },
+    {
+     "name": "bat algorithm",
+     "aliases": []
+    },
+    {
+     "name": "grey wolf optimizer",
+     "aliases": [
+      "GWO",
+      "gray wolf optimizer"
+     ]
+    },
+    {
+     "name": "whale optimization algorithm",
+     "aliases": [
+      "WOA"
+     ]
+    },
+    {
+     "name": "harmony search",
+     "aliases": [
+      "HS"
+     ]
+    },
+    {
+     "name": "gravitational search algorithm",
+     "aliases": [
+      "GSA"
+     ]
+    },
+    {
+     "name": "bacterial foraging optimization",
+     "aliases": [
+      "BFO",
+      "BFOA"
+     ]
+    },
+    {
+     "name": "glowworm swarm optimization",
+     "aliases": [
+      "GSO"
+     ]
+    },
+    {
+     "name": "intelligent water drops algorithm",
+     "aliases": [
+      "IWD"
+     ]
+    },
+    {
+     "name": "imperialist competitive algorithm",
+     "aliases": [
+      "ICA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Nature-inspired metaheuristics",
+     "path": "",
+     "why": "enumerates swarm and metaphor-based metaheuristics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
+     "path": "",
+     "why": "chronological table of named metaheuristics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Swarm intelligence",
+     "path": "",
+     "why": "lists swarm algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Vehicle routing and TSP construction and improvement heuristics",
+   "why": "Routing heuristics live in OR textbooks and routing-solver enums, not in general heuristic categories, so problem-specific names like sweep or farthest insertion are missed.",
+   "answers": [
+    {
+     "name": "sweep algorithm",
+     "aliases": [
+      "Gillett-Miller sweep",
+      "sweep heuristic"
+     ]
+    },
+    {
+     "name": "farthest insertion",
+     "aliases": [
+      "furthest insertion"
+     ]
+    },
+    {
+     "name": "nearest insertion",
+     "aliases": []
+    },
+    {
+     "name": "3-opt",
+     "aliases": [
+      "3-opt move"
+     ]
+    },
+    {
+     "name": "Or-opt",
+     "aliases": [
+      "or opt"
+     ]
+    },
+    {
+     "name": "cross-exchange",
+     "aliases": [
+      "CROSS exchange"
+     ]
+    },
+    {
+     "name": "space-filling curve heuristic",
+     "aliases": [
+      "Hilbert curve heuristic"
+     ]
+    },
+    {
+     "name": "Fisher-Jaikumar heuristic",
+     "aliases": [
+      "generalized assignment heuristic"
+     ]
+    },
+    {
+     "name": "path cheapest arc",
+     "aliases": [
+      "PATH_CHEAPEST_ARC"
+     ]
+    },
+    {
+     "name": "convex hull insertion",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google/or-tools",
+     "path": "ortools/routing",
+     "why": "routing enums list first-solution strategies and local-search operators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Travelling salesman problem",
+     "path": "",
+     "why": "TSP heuristic articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vehicle_routing_problem",
+     "path": "",
+     "why": "names construction and improvement heuristics"
+    }
+   ]
+  },
+  {
+   "kind": "Lesser-known OR metaheuristic frameworks and local-search variants",
+   "why": "Named schemes from the OR literature (acceptance criteria, neighbourhood frameworks, matheuristics) rarely get Wikipedia articles placed in the harvested categories.",
+   "answers": [
+    {
+     "name": "adaptive large neighbourhood search",
+     "aliases": [
+      "ALNS",
+      "adaptive large neighborhood search"
+     ]
+    },
+    {
+     "name": "great deluge algorithm",
+     "aliases": [
+      "great deluge"
+     ]
+    },
+    {
+     "name": "path relinking",
+     "aliases": []
+    },
+    {
+     "name": "step counting hill climbing",
+     "aliases": [
+      "SCHC"
+     ]
+    },
+    {
+     "name": "squeaky wheel optimization",
+     "aliases": [
+      "SWO"
+     ]
+    },
+    {
+     "name": "POPMUSIC",
+     "aliases": [
+      "partial optimization metaheuristic under special intensification conditions"
+     ]
+    },
+    {
+     "name": "pilot method",
+     "aliases": []
+    },
+    {
+     "name": "noising method",
+     "aliases": []
+    },
+    {
+     "name": "variable neighbourhood descent",
+     "aliases": [
+      "VND",
+      "variable neighborhood descent"
+     ]
+    },
+    {
+     "name": "hyper-heuristic",
+     "aliases": [
+      "hyperheuristic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Metaheuristics",
+     "path": "",
+     "why": "articles on metaheuristic frameworks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Metaheuristic",
+     "path": "",
+     "why": "names frameworks and variants"
+    }
+   ]
+  },
+  {
+   "kind": "Machine scheduling heuristics and dispatching rules",
+   "why": "Production-scheduling heuristics come from industrial engineering literature and sit outside the computing-focused heuristic and combinatorial categories.",
+   "answers": [
+    {
+     "name": "NEH heuristic",
+     "aliases": [
+      "Nawaz-Enscore-Ham"
+     ]
+    },
+    {
+     "name": "shifting bottleneck heuristic",
+     "aliases": [
+      "shifting bottleneck procedure"
+     ]
+    },
+    {
+     "name": "Campbell-Dudek-Smith heuristic",
+     "aliases": [
+      "CDS heuristic"
+     ]
+    },
+    {
+     "name": "Palmer's heuristic",
+     "aliases": [
+      "Palmer slope index"
+     ]
+    },
+    {
+     "name": "apparent tardiness cost rule",
+     "aliases": [
+      "ATC rule"
+     ]
+    },
+    {
+     "name": "critical ratio rule",
+     "aliases": [
+      "critical ratio"
+     ]
+    },
+    {
+     "name": "earliest due date",
+     "aliases": [
+      "EDD"
+     ]
+    },
+    {
+     "name": "longest processing time",
+     "aliases": [
+      "LPT rule"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Flow-shop_scheduling",
+     "path": "",
+     "why": "flow-shop heuristics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Job-shop_scheduling",
+     "path": "",
+     "why": "job-shop heuristics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Optimal scheduling",
+     "path": "",
+     "why": "scheduling method articles"
+    }
+   ]
+  },
+  {
+   "kind": "Single-objective evolutionary algorithm variants",
+   "why": "The harvested jMetal path covers only the multiobjective directory, so single-objective evolutionary methods are skipped.",
+   "answers": [
+    {
+     "name": "differential evolution",
+     "aliases": [
+      "DE"
+     ]
+    },
+    {
+     "name": "CMA-ES",
+     "aliases": [
+      "covariance matrix adaptation evolution strategy"
+     ]
+    },
+    {
+     "name": "evolution strategy",
+     "aliases": [
+      "ES",
+      "evolution strategies"
+     ]
+    },
+    {
+     "name": "estimation of distribution algorithm",
+     "aliases": [
+      "EDA"
+     ]
+    },
+    {
+     "name": "cultural algorithm",
+     "aliases": []
+    },
+    {
+     "name": "biogeography-based optimization",
+     "aliases": [
+      "BBO"
+     ]
+    },
+    {
+     "name": "clonal selection algorithm",
+     "aliases": [
+      "CLONALG"
+     ]
+    },
+    {
+     "name": "coral reefs optimization",
+     "aliases": [
+      "CRO"
+     ]
+    },
+    {
+     "name": "steady-state genetic algorithm",
+     "aliases": [
+      "SSGA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jMetal/jMetal",
+     "path": "jmetal-algorithm/src/main/java/org/uma/jmetal/algorithm/singleobjective",
+     "why": "single-objective algorithm directory"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Evolutionary algorithms",
+     "path": "",
+     "why": "EA variant articles"
+    }
+   ]
+  },
+  {
+   "kind": "Graph partitioning and community detection heuristics",
+   "why": "These heuristics are filed under graph algorithms and network science rather than under heuristics or combinatorial optimization.",
+   "answers": [
+    {
+     "name": "Fiduccia-Mattheyses algorithm",
+     "aliases": [
+      "FM algorithm",
+      "Fiduccia-Mattheyses"
+     ]
+    },
+    {
+     "name": "Louvain method",
+     "aliases": [
+      "Louvain algorithm"
+     ]
+    },
+    {
+     "name": "Leiden algorithm",
+     "aliases": []
+    },
+    {
+     "name": "label propagation algorithm",
+     "aliases": [
+      "LPA"
+     ]
+    },
+    {
+     "name": "multilevel graph partitioning",
+     "aliases": [
+      "multilevel partitioning"
+     ]
+    },
+    {
+     "name": "Girvan-Newman algorithm",
+     "aliases": []
+    },
+    {
+     "name": "spectral bisection",
+     "aliases": [
+      "spectral partitioning"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Graph_partition",
+     "path": "",
+     "why": "names partitioning heuristics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Community_structure",
+     "path": "",
+     "why": "community detection heuristics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Network theory",
+     "path": "",
+     "why": "community detection articles"
+    }
+   ]
+  },
+  {
+   "kind": "SAT and constraint satisfaction local search",
+   "why": "SAT and CSP local search belongs to the constraint and logic categories, not the OR heuristic categories that were harvested.",
+   "answers": [
+    {
+     "name": "WalkSAT",
+     "aliases": [
+      "Walk SAT"
+     ]
+    },
+    {
+     "name": "GSAT",
+     "aliases": []
+    },
+    {
+     "name": "min-conflicts algorithm",
+     "aliases": [
+      "min-conflicts heuristic"
+     ]
+    },
+    {
+     "name": "probSAT",
+     "aliases": []
+    },
+    {
+     "name": "Novelty",
+     "aliases": [
+      "Novelty+"
+     ]
+    },
+    {
+     "name": "breakout method",
+     "aliases": [
+      "breakout algorithm"
+     ]
+    },
+    {
+     "name": "survey propagation",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Constraint programming",
+     "path": "",
+     "why": "CSP methods incl. min-conflicts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/WalkSAT",
+     "path": "",
+     "why": "names GSAT and WalkSAT"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Satisfiability problems",
+     "path": "",
+     "why": "SAT method articles"
+    }
+   ]
+  }
+ ]
+}

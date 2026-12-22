@@ -1,0 +1,321 @@
+{
+ "cid": "systemd-directive",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "IO limit keys in resource-control",
+   "why": "The gperf table writes these as templated {{type}}.Key lines that the regex skips, and their man-page terms put <replaceable> arguments inside <varname>, so the Key=</varname> regex misses them too.",
+   "answers": [
+    {
+     "name": "IOReadIOPSMax",
+     "aliases": [
+      "IOReadIOPSMax="
+     ]
+    },
+    {
+     "name": "IOWriteIOPSMax",
+     "aliases": [
+      "IOWriteIOPSMax="
+     ]
+    },
+    {
+     "name": "IOReadBandwidthMax",
+     "aliases": [
+      "IOReadBandwidthMax="
+     ]
+    },
+    {
+     "name": "IOWriteBandwidthMax",
+     "aliases": [
+      "IOWriteBandwidthMax="
+     ]
+    },
+    {
+     "name": "IODeviceWeight",
+     "aliases": [
+      "IODeviceWeight="
+     ]
+    },
+    {
+     "name": "IODeviceLatencyTargetSec",
+     "aliases": [
+      "IODeviceLatencyTargetSec="
+     ]
+    },
+    {
+     "name": "StartupIOWeight",
+     "aliases": [
+      "StartupIOWeight="
+     ]
+    },
+    {
+     "name": "IOAccounting",
+     "aliases": [
+      "IOAccounting="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd/man/systemd.resource-control.xml",
+     "path": "",
+     "why": "documents every IO key, with argument markup"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "docs/TRANSIENT-SETTINGS.md",
+     "why": "flat list of all unit settings"
+    }
+   ]
+  },
+  {
+   "kind": "Memory and CPU limit keys in resource-control",
+   "why": "These are templated {{type}}.Key gperf lines, and their man terms carry <replaceable>bytes</replaceable> or similar inside <varname>, so both regexes skip the rarer ones.",
+   "answers": [
+    {
+     "name": "MemoryMin",
+     "aliases": [
+      "MemoryMin="
+     ]
+    },
+    {
+     "name": "MemoryLow",
+     "aliases": [
+      "MemoryLow="
+     ]
+    },
+    {
+     "name": "StartupMemoryHigh",
+     "aliases": [
+      "StartupMemoryHigh="
+     ]
+    },
+    {
+     "name": "MemorySwapMax",
+     "aliases": [
+      "MemorySwapMax="
+     ]
+    },
+    {
+     "name": "MemoryZSwapMax",
+     "aliases": [
+      "MemoryZSwapMax="
+     ]
+    },
+    {
+     "name": "MemoryZSwapWriteback",
+     "aliases": [
+      "MemoryZSwapWriteback="
+     ]
+    },
+    {
+     "name": "CPUQuotaPeriodSec",
+     "aliases": [
+      "CPUQuotaPeriodSec="
+     ]
+    },
+    {
+     "name": "AllowedCPUs",
+     "aliases": [
+      "AllowedCPUs="
+     ]
+    },
+    {
+     "name": "StartupAllowedCPUs",
+     "aliases": [
+      "StartupAllowedCPUs="
+     ]
+    },
+    {
+     "name": "AllowedMemoryNodes",
+     "aliases": [
+      "AllowedMemoryNodes="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd/man/systemd.resource-control.xml",
+     "path": "",
+     "why": "memory and CPU sections"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "docs/TRANSIENT-SETTINGS.md",
+     "why": "lists every cgroup setting"
+    }
+   ]
+  },
+  {
+   "kind": "Network, BPF, device and oomd cgroup keys",
+   "why": "This is the same templated cgroup macro block, and its man entries take address, path or device arguments inside the varname markup.",
+   "answers": [
+    {
+     "name": "IPAddressAllow",
+     "aliases": [
+      "IPAddressAllow="
+     ]
+    },
+    {
+     "name": "IPIngressFilterPath",
+     "aliases": [
+      "IPIngressFilterPath="
+     ]
+    },
+    {
+     "name": "IPEgressFilterPath",
+     "aliases": [
+      "IPEgressFilterPath="
+     ]
+    },
+    {
+     "name": "BPFProgram",
+     "aliases": [
+      "BPFProgram="
+     ]
+    },
+    {
+     "name": "SocketBindAllow",
+     "aliases": [
+      "SocketBindAllow="
+     ]
+    },
+    {
+     "name": "SocketBindDeny",
+     "aliases": [
+      "SocketBindDeny="
+     ]
+    },
+    {
+     "name": "RestrictNetworkInterfaces",
+     "aliases": [
+      "RestrictNetworkInterfaces="
+     ]
+    },
+    {
+     "name": "DeviceAllow",
+     "aliases": [
+      "DeviceAllow="
+     ]
+    },
+    {
+     "name": "ManagedOOMMemoryPressure",
+     "aliases": [
+      "ManagedOOMMemoryPressure="
+     ]
+    },
+    {
+     "name": "DelegateSubgroup",
+     "aliases": [
+      "DelegateSubgroup="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd/man/systemd.resource-control.xml",
+     "path": "",
+     "why": "network, BPF, device and oomd sections"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "docs/TRANSIENT-SETTINGS.md",
+     "why": "full settings list"
+    }
+   ]
+  },
+  {
+   "kind": "Deprecated legacy aliases (cgroup v1, renamed paths)",
+   "why": "The current man pages mostly dropped the cgroup-v1 and renamed keys, and the gperf entries that still accept them are templated {{type}}.Key lines the regex skips.",
+   "answers": [
+    {
+     "name": "CPUShares",
+     "aliases": [
+      "CPUShares="
+     ]
+    },
+    {
+     "name": "StartupCPUShares",
+     "aliases": [
+      "StartupCPUShares="
+     ]
+    },
+    {
+     "name": "MemoryLimit",
+     "aliases": [
+      "MemoryLimit="
+     ]
+    },
+    {
+     "name": "BlockIOAccounting",
+     "aliases": [
+      "BlockIOAccounting="
+     ]
+    },
+    {
+     "name": "BlockIOWeight",
+     "aliases": [
+      "BlockIOWeight="
+     ]
+    },
+    {
+     "name": "BlockIODeviceWeight",
+     "aliases": [
+      "BlockIODeviceWeight="
+     ]
+    },
+    {
+     "name": "BlockIOReadBandwidth",
+     "aliases": [
+      "BlockIOReadBandwidth="
+     ]
+    },
+    {
+     "name": "ReadWriteDirectories",
+     "aliases": [
+      "ReadWriteDirectories="
+     ]
+    },
+    {
+     "name": "ReadOnlyDirectories",
+     "aliases": [
+      "ReadOnlyDirectories="
+     ]
+    },
+    {
+     "name": "InaccessibleDirectories",
+     "aliases": [
+      "InaccessibleDirectories="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd/src/core/load-fragment-gperf.gperf.in",
+     "path": "",
+     "why": "the templated compat entries"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "NEWS",
+     "why": "records each rename and deprecation"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "docs/TRANSIENT-SETTINGS.md",
+     "why": "lists the deprecated settings"
+    }
+   ]
+  }
+ ]
+}

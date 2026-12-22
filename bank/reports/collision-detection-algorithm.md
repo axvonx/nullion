@@ -201,3 +201,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/collision-detection-algorithm.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:03 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 0/1; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's linear-time convex polygon intersection is a real algorithm (Computational Geometry in C), but it computes the intersection region of two polygons, and it is a single pairwise test rather than a named collision detection method. No source line or article supports it, and the evidence is only a model's memory. The scope also excludes single pair tests.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/collision-detection-algorithm.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

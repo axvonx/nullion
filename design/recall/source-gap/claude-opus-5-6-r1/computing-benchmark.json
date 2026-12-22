@@ -1,0 +1,654 @@
+{
+ "cid": "computing-benchmark",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Agentic, coding and tool-use AI benchmarks",
+   "why": "The only AI listing is lm-evaluation-harness, which holds prompt-and-score tasks, not benchmarks that need sandboxes, browsers or multi-turn agents and ship in their own repos.",
+   "answers": [
+    {
+     "name": "SWE-bench",
+     "aliases": [
+      "SWEbench",
+      "SWE-bench Verified"
+     ]
+    },
+    {
+     "name": "Terminal-Bench",
+     "aliases": [
+      "TerminalBench",
+      "tbench"
+     ]
+    },
+    {
+     "name": "OSWorld",
+     "aliases": [
+      "OS World"
+     ]
+    },
+    {
+     "name": "WebArena",
+     "aliases": [
+      "Web Arena"
+     ]
+    },
+    {
+     "name": "GAIA",
+     "aliases": [
+      "GAIA benchmark"
+     ]
+    },
+    {
+     "name": "tau-bench",
+     "aliases": [
+      "τ-bench",
+      "taubench"
+     ]
+    },
+    {
+     "name": "AgentBench",
+     "aliases": [
+      "Agent Bench"
+     ]
+    },
+    {
+     "name": "LiveCodeBench",
+     "aliases": [
+      "Live Code Bench"
+     ]
+    },
+    {
+     "name": "BigCodeBench",
+     "aliases": [
+      "Big Code Bench"
+     ]
+    },
+    {
+     "name": "MLE-bench",
+     "aliases": [
+      "MLEbench"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "UKGovernmentBEIS/inspect_evals",
+     "path": "src/inspect_evals",
+     "why": "one directory per eval, many agentic"
+    },
+    {
+     "kind": "github",
+     "ref": "UKGovernmentBEIS/inspect_evals",
+     "path": "README.md",
+     "why": "names evals by group: coding, assistants, cybersecurity"
+    }
+   ]
+  },
+  {
+   "kind": "Developer benchmarking libraries and load-testing tools",
+   "why": "These tools ship through language package managers or as commercial products, while the sources are OS package categories and were chosen before benchmarking tools were folded into the scope.",
+   "answers": [
+    {
+     "name": "BenchmarkDotNet",
+     "aliases": [
+      "Benchmark.NET"
+     ]
+    },
+    {
+     "name": "Google Benchmark",
+     "aliases": [
+      "google-benchmark",
+      "gbench"
+     ]
+    },
+    {
+     "name": "Criterion.rs",
+     "aliases": [
+      "criterion"
+     ]
+    },
+    {
+     "name": "pytest-benchmark",
+     "aliases": [
+      "pytest benchmark"
+     ]
+    },
+    {
+     "name": "Benchmark.js",
+     "aliases": [
+      "benchmarkjs"
+     ]
+    },
+    {
+     "name": "Gatling",
+     "aliases": [
+      "Gatling load testing"
+     ]
+    },
+    {
+     "name": "Locust",
+     "aliases": [
+      "locust.io"
+     ]
+    },
+    {
+     "name": "Vegeta",
+     "aliases": [
+      "vegeta attack"
+     ]
+    },
+    {
+     "name": "Artillery",
+     "aliases": [
+      "artillery.io"
+     ]
+    },
+    {
+     "name": "LoadRunner",
+     "aliases": [
+      "HP LoadRunner",
+      "OpenText LoadRunner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Load testing tools",
+     "path": "",
+     "why": "load-testing products, including commercial ones"
+    },
+    {
+     "kind": "github",
+     "ref": "denji/awesome-http-benchmark",
+     "path": "README.md",
+     "why": "list of HTTP benchmarking tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/benchmarking",
+     "path": "",
+     "why": "benchmarking libraries across languages"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary Windows and overclocking benchmarks",
+   "why": "The package sources cover BSD, Linux and Amiga-like systems, so closed-source Windows freeware and commercial utilities appear only if Wikipedia has an article on them.",
+   "answers": [
+    {
+     "name": "CrystalDiskMark",
+     "aliases": [
+      "Crystal Disk Mark",
+      "CDM"
+     ]
+    },
+    {
+     "name": "ATTO Disk Benchmark",
+     "aliases": [
+      "ATTO"
+     ]
+    },
+    {
+     "name": "AS SSD Benchmark",
+     "aliases": [
+      "AS SSD"
+     ]
+    },
+    {
+     "name": "HD Tune",
+     "aliases": [
+      "HD Tune Pro",
+      "HDTune"
+     ]
+    },
+    {
+     "name": "PCMark",
+     "aliases": [
+      "PCMark 10"
+     ]
+    },
+    {
+     "name": "PassMark PerformanceTest",
+     "aliases": [
+      "PassMark",
+      "PerformanceTest"
+     ]
+    },
+    {
+     "name": "FurMark",
+     "aliases": [
+      "Fur Mark"
+     ]
+    },
+    {
+     "name": "Super PI",
+     "aliases": [
+      "SuperPi"
+     ]
+    },
+    {
+     "name": "wPrime",
+     "aliases": [
+      "wPrime Benchmark"
+     ]
+    },
+    {
+     "name": "UserBenchmark",
+     "aliases": [
+      "User Benchmark"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ScoopInstaller/Extras",
+     "path": "bucket",
+     "why": "manifests for Windows GUI apps, including benchmarks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://hwbot.org/benchmarks",
+     "path": "",
+     "why": "benchmarks used in competitive overclocking"
+    }
+   ]
+  },
+  {
+   "kind": "Academic architecture, compiler and runtime suites",
+   "why": "These are distributed as research tarballs or repos and cited in papers, so OS benchmark categories rarely package them and few have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "PARSEC",
+     "aliases": [
+      "PARSEC benchmark suite",
+      "Princeton Application Repository for Shared-Memory Computers"
+     ]
+    },
+    {
+     "name": "SPLASH-2",
+     "aliases": [
+      "SPLASH2",
+      "SPLASH"
+     ]
+    },
+    {
+     "name": "Rodinia",
+     "aliases": [
+      "Rodinia benchmark suite"
+     ]
+    },
+    {
+     "name": "Parboil",
+     "aliases": [
+      "Parboil benchmarks"
+     ]
+    },
+    {
+     "name": "PolyBench",
+     "aliases": [
+      "PolyBench/C"
+     ]
+    },
+    {
+     "name": "MiBench",
+     "aliases": [
+      "Mi Bench"
+     ]
+    },
+    {
+     "name": "MediaBench",
+     "aliases": [
+      "MediaBench II"
+     ]
+    },
+    {
+     "name": "DaCapo",
+     "aliases": [
+      "DaCapo benchmark suite"
+     ]
+    },
+    {
+     "name": "Renaissance",
+     "aliases": [
+      "Renaissance Suite"
+     ]
+    },
+    {
+     "name": "CloudSuite",
+     "aliases": [
+      "Cloud Suite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-test-suite",
+     "path": "MultiSource/Benchmarks",
+     "why": "directories for bundled suites such as MiBench and MediaBench"
+    },
+    {
+     "kind": "github",
+     "ref": "spack/spack-packages",
+     "path": "repos/spack_repo/builtin/packages",
+     "why": "HPC and research packages, including benchmark suites"
+    }
+   ]
+  },
+  {
+   "kind": "Database, big-data and vector-search benchmarks",
+   "why": "The sources list installable benchmark programs, while these are specifications, research workloads or vendor repos for analytics, graph, time-series and vector systems.",
+   "answers": [
+    {
+     "name": "ClickBench",
+     "aliases": [
+      "Click Bench"
+     ]
+    },
+    {
+     "name": "Star Schema Benchmark",
+     "aliases": [
+      "SSB"
+     ]
+    },
+    {
+     "name": "Join Order Benchmark",
+     "aliases": [
+      "JOB"
+     ]
+    },
+    {
+     "name": "LDBC Social Network Benchmark",
+     "aliases": [
+      "LDBC SNB",
+      "LDBC"
+     ]
+    },
+    {
+     "name": "TPCx-BB",
+     "aliases": [
+      "BigBench",
+      "TPC Express Big Bench"
+     ]
+    },
+    {
+     "name": "HiBench",
+     "aliases": [
+      "Intel HiBench"
+     ]
+    },
+    {
+     "name": "TSBS",
+     "aliases": [
+      "Time Series Benchmark Suite"
+     ]
+    },
+    {
+     "name": "ANN-Benchmarks",
+     "aliases": [
+      "ann benchmarks"
+     ]
+    },
+    {
+     "name": "SmallBank",
+     "aliases": [
+      "Small Bank benchmark"
+     ]
+    },
+    {
+     "name": "TATP",
+     "aliases": [
+      "Telecom Application Transaction Processing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cmu-db/benchbase",
+     "path": "src/main/java/com/oltpbenchmark/benchmarks",
+     "why": "one directory per database benchmark"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.tpc.org/information/benchmarks5.asp",
+     "path": "",
+     "why": "the TPC's own benchmark list"
+    }
+   ]
+  },
+  {
+   "kind": "Vision, multimodal, retrieval and reinforcement-learning benchmarks",
+   "why": "The AI source evaluates language models on text, so benchmarks for images, video, embeddings, graphs and control fall outside it.",
+   "answers": [
+    {
+     "name": "ILSVRC",
+     "aliases": [
+      "ImageNet Large Scale Visual Recognition Challenge",
+      "ImageNet challenge"
+     ]
+    },
+    {
+     "name": "KITTI",
+     "aliases": [
+      "KITTI Vision Benchmark Suite"
+     ]
+    },
+    {
+     "name": "MMBench",
+     "aliases": [
+      "MM Bench"
+     ]
+    },
+    {
+     "name": "MathVista",
+     "aliases": [
+      "Math Vista"
+     ]
+    },
+    {
+     "name": "Video-MME",
+     "aliases": [
+      "VideoMME"
+     ]
+    },
+    {
+     "name": "MTEB",
+     "aliases": [
+      "Massive Text Embedding Benchmark"
+     ]
+    },
+    {
+     "name": "BEIR",
+     "aliases": [
+      "Benchmarking IR"
+     ]
+    },
+    {
+     "name": "Open Graph Benchmark",
+     "aliases": [
+      "OGB"
+     ]
+    },
+    {
+     "name": "Procgen",
+     "aliases": [
+      "Procgen Benchmark"
+     ]
+    },
+    {
+     "name": "Meta-World",
+     "aliases": [
+      "Metaworld"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "open-compass/VLMEvalKit",
+     "path": "vlmeval/dataset",
+     "why": "modules for image and video benchmarks"
+    },
+    {
+     "kind": "github",
+     "ref": "embeddings-benchmark/mteb",
+     "path": "README.md",
+     "why": "embedding and retrieval benchmarks"
+    }
+   ]
+  },
+  {
+   "kind": "Browser and JavaScript engine benchmarks",
+   "why": "These run as web pages or live in browser source trees, so no OS package category lists them and no browser tree is among the sources.",
+   "answers": [
+    {
+     "name": "Speedometer",
+     "aliases": [
+      "Speedometer 3",
+      "BrowserBench Speedometer"
+     ]
+    },
+    {
+     "name": "MotionMark",
+     "aliases": [
+      "Motion Mark"
+     ]
+    },
+    {
+     "name": "SunSpider",
+     "aliases": [
+      "SunSpider JavaScript Benchmark"
+     ]
+    },
+    {
+     "name": "Kraken",
+     "aliases": [
+      "Mozilla Kraken",
+      "Kraken JavaScript Benchmark"
+     ]
+    },
+    {
+     "name": "Dromaeo",
+     "aliases": [
+      "Mozilla Dromaeo"
+     ]
+    },
+    {
+     "name": "ARES-6",
+     "aliases": [
+      "ARES6"
+     ]
+    },
+    {
+     "name": "WebXPRT",
+     "aliases": [
+      "WebXPRT 4"
+     ]
+    },
+    {
+     "name": "Basemark Web",
+     "aliases": [
+      "Basemark Web 3.0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "WebKit/WebKit",
+     "path": "PerformanceTests",
+     "why": "directories for the browser benchmarks WebKit runs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://browserbench.org/",
+     "path": "",
+     "why": "home of Speedometer, JetStream and MotionMark"
+    }
+   ]
+  },
+  {
+   "kind": "Vintage magazine, DOS and early workstation benchmarks",
+   "why": "Current package repositories dropped or never carried programs from the 1970s to 1990s, and many have no Wikipedia article of their own.",
+   "answers": [
+    {
+     "name": "Livermore Loops",
+     "aliases": [
+      "Livermore Fortran Kernels",
+      "LFK"
+     ]
+    },
+    {
+     "name": "Gabriel benchmarks",
+     "aliases": [
+      "Gabriel Lisp benchmarks"
+     ]
+    },
+    {
+     "name": "Khornerstone",
+     "aliases": [
+      "Khornerstones"
+     ]
+    },
+    {
+     "name": "Rhealstone",
+     "aliases": [
+      "Rhealstone benchmark"
+     ]
+    },
+    {
+     "name": "Byte Sieve",
+     "aliases": [
+      "BYTE Sieve of Eratosthenes"
+     ]
+    },
+    {
+     "name": "BYTEmark",
+     "aliases": [
+      "nbench",
+      "NBench"
+     ]
+    },
+    {
+     "name": "Rugg/Feldman benchmarks",
+     "aliases": [
+      "Rugg Feldman",
+      "Kilobaud benchmarks"
+     ]
+    },
+    {
+     "name": "Norton SI",
+     "aliases": [
+      "Norton SysInfo",
+      "Norton System Information"
+     ]
+    },
+    {
+     "name": "Landmark Speed Test",
+     "aliases": [
+      "Landmark System Speed Test"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary with entries for older benchmarks"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.roylongbottom.org.uk/",
+     "path": "",
+     "why": "archive of classic and PC benchmarks"
+    }
+   ]
+  }
+ ]
+}

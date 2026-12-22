@@ -45,6 +45,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Chrome DevTools": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Browser debuggers are in scope under their own name (Firebug and Opera Dragonfly are in the bank), and DevTools is a named suite, not an IDE. The bank is missing it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
  "Chronon": [
   {
    "source": "model memory",
@@ -90,6 +98,14 @@
    "text": "Application debugger for Microsoft Windows",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Firefox Developer Tools": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: This is the successor to Firebug and Venkman, a browser debugger under its own name. It is the same kind as the Dragonfly entry the bank already has.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "IKARUS": [

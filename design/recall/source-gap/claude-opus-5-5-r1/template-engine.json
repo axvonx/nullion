@@ -1,0 +1,421 @@
+{
+ "cid": "template-engine",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JVM engines beyond the classics",
+   "why": "The Wikipedia category lists only well-known Java engines, and the openjdk tree holds none, so newer and library-level JVM engines are missed.",
+   "answers": [
+    {
+     "name": "Pebble",
+     "aliases": [
+      "Pebble Templates"
+     ]
+    },
+    {
+     "name": "Jinjava",
+     "aliases": []
+    },
+    {
+     "name": "jte",
+     "aliases": [
+      "Java Template Engine"
+     ]
+    },
+    {
+     "name": "Rocker",
+     "aliases": []
+    },
+    {
+     "name": "StringTemplate",
+     "aliases": [
+      "ST4"
+     ]
+    },
+    {
+     "name": "Jtwig",
+     "aliases": []
+    },
+    {
+     "name": "Handlebars.java",
+     "aliases": []
+    },
+    {
+     "name": "Mustache.java",
+     "aliases": []
+    },
+    {
+     "name": "Jade4j",
+     "aliases": []
+    },
+    {
+     "name": "Trimou",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Has a Template Engine section"
+    }
+   ]
+  },
+  {
+   "kind": "Go template engines",
+   "why": "The golang tree has only text/template and html/template, and no listed source covers third-party Go engines.",
+   "answers": [
+    {
+     "name": "pongo2",
+     "aliases": []
+    },
+    {
+     "name": "templ",
+     "aliases": [
+      "a-h/templ"
+     ]
+    },
+    {
+     "name": "Jet",
+     "aliases": [
+      "CloudyKit Jet"
+     ]
+    },
+    {
+     "name": "quicktemplate",
+     "aliases": []
+    },
+    {
+     "name": "Plush",
+     "aliases": []
+    },
+    {
+     "name": "Amber",
+     "aliases": []
+    },
+    {
+     "name": "Ace",
+     "aliases": []
+    },
+    {
+     "name": "hero",
+     "aliases": []
+    },
+    {
+     "name": "fasttemplate",
+     "aliases": []
+    },
+    {
+     "name": "raymond",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Has a Template Engines section"
+    }
+   ]
+  },
+  {
+   "kind": "Rust template crates",
+   "why": "The rust tree is the compiler and stdlib, which hold no template crates, and Wikipedia barely covers Rust.",
+   "answers": [
+    {
+     "name": "MiniJinja",
+     "aliases": []
+    },
+    {
+     "name": "Sailfish",
+     "aliases": []
+    },
+    {
+     "name": "Maud",
+     "aliases": []
+    },
+    {
+     "name": "Ructe",
+     "aliases": []
+    },
+    {
+     "name": "handlebars-rust",
+     "aliases": [
+      "handlebars-rs"
+     ]
+    },
+    {
+     "name": "Horrorshow",
+     "aliases": []
+    },
+    {
+     "name": "upon",
+     "aliases": []
+    },
+    {
+     "name": "Yarte",
+     "aliases": []
+    },
+    {
+     "name": "Rinja",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Has a Template engine section"
+    }
+   ]
+  },
+  {
+   "kind": ".NET template engines",
+   "why": "None of the source trees is a .NET project, and Wikipedia lists little besides Razor.",
+   "answers": [
+    {
+     "name": "Scriban",
+     "aliases": []
+    },
+    {
+     "name": "DotLiquid",
+     "aliases": []
+    },
+    {
+     "name": "Fluid",
+     "aliases": []
+    },
+    {
+     "name": "RazorLight",
+     "aliases": []
+    },
+    {
+     "name": "Handlebars.Net",
+     "aliases": []
+    },
+    {
+     "name": "Stubble",
+     "aliases": []
+    },
+    {
+     "name": "NVelocity",
+     "aliases": []
+    },
+    {
+     "name": "Spark View Engine",
+     "aliases": [
+      "Spark"
+     ]
+    },
+    {
+     "name": "Nustache",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Has a Template Engine section"
+    }
+   ]
+  },
+  {
+   "kind": "PHP template engines beyond Twig and Smarty",
+   "why": "No PHP tree or PHP list is among the sources, so minor and framework-native PHP engines are missed.",
+   "answers": [
+    {
+     "name": "Latte",
+     "aliases": []
+    },
+    {
+     "name": "Plates",
+     "aliases": []
+    },
+    {
+     "name": "Volt",
+     "aliases": [
+      "Phalcon Volt"
+     ]
+    },
+    {
+     "name": "Dwoo",
+     "aliases": []
+    },
+    {
+     "name": "RainTPL",
+     "aliases": [
+      "Rain TPL"
+     ]
+    },
+    {
+     "name": "PHPTAL",
+     "aliases": []
+    },
+    {
+     "name": "Mustache.php",
+     "aliases": []
+    },
+    {
+     "name": "Savant",
+     "aliases": [
+      "Savant3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "Has a Templating section"
+    }
+   ]
+  },
+  {
+   "kind": "Perl CPAN template modules",
+   "why": "Historical Perl engines live on CPAN, which none of the sources covers, and Wikipedia names only a few.",
+   "answers": [
+    {
+     "name": "HTML::Template",
+     "aliases": []
+    },
+    {
+     "name": "HTML::Mason",
+     "aliases": [
+      "Mason"
+     ]
+    },
+    {
+     "name": "Text::Xslate",
+     "aliases": [
+      "Xslate"
+     ]
+    },
+    {
+     "name": "Mojo::Template",
+     "aliases": []
+    },
+    {
+     "name": "Embperl",
+     "aliases": []
+    },
+    {
+     "name": "Template::Alloy",
+     "aliases": []
+    },
+    {
+     "name": "Text::MicroTemplate",
+     "aliases": []
+    },
+    {
+     "name": "Template::Tiny",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "hachiojipm/awesome-perl",
+     "path": "README.md",
+     "why": "Has a Template section"
+    }
+   ]
+  },
+  {
+   "kind": "Functional-language engines (Elixir, Erlang, Haskell)",
+   "why": "The sources skip the BEAM and Haskell ecosystems entirely.",
+   "answers": [
+    {
+     "name": "EEx",
+     "aliases": [
+      "Embedded Elixir"
+     ]
+    },
+    {
+     "name": "HEEx",
+     "aliases": []
+    },
+    {
+     "name": "ErlyDTL",
+     "aliases": []
+    },
+    {
+     "name": "Slime",
+     "aliases": []
+    },
+    {
+     "name": "Calliope",
+     "aliases": []
+    },
+    {
+     "name": "Heist",
+     "aliases": []
+    },
+    {
+     "name": "Hamlet",
+     "aliases": [
+      "Shakespearean templates"
+     ]
+    },
+    {
+     "name": "Ginger",
+     "aliases": []
+    },
+    {
+     "name": "bbmustache",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "h4cc/awesome-elixir",
+     "path": "README.md",
+     "why": "Has a Templating section"
+    },
+    {
+     "kind": "github",
+     "ref": "krispo/awesome-haskell",
+     "path": "README.md",
+     "why": "Lists Haskell template libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Lua template engines",
+   "why": "No Lua source is listed, and Wikipedia ignores Lua and OpenResty templating.",
+   "answers": [
+    {
+     "name": "etlua",
+     "aliases": []
+    },
+    {
+     "name": "lustache",
+     "aliases": []
+    },
+    {
+     "name": "Cosmo",
+     "aliases": []
+    },
+    {
+     "name": "lua-resty-template",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "LewisJEllis/awesome-lua",
+     "path": "README.md",
+     "why": "Lists Lua templating libraries"
+    }
+   ]
+  }
+ ]
+}

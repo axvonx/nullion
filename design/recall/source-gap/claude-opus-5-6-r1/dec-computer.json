@@ -1,0 +1,626 @@
+{
+ "cid": "dec-computer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "x86 desktop PCs and PC servers",
+   "why": "MAME, the kernel trees and the harvested name heads centre on PDP, VAX, MIPS and Alpha, so DEC's Intel-based PC brands are not listed.",
+   "answers": [
+    {
+     "name": "DECpc",
+     "aliases": [
+      "DEC pc",
+      "Digital DECpc"
+     ]
+    },
+    {
+     "name": "DECpc LPv",
+     "aliases": [
+      "DECpc LPv+",
+      "DECpc LPv 433dx"
+     ]
+    },
+    {
+     "name": "Digital Venturis",
+     "aliases": [
+      "Venturis",
+      "DEC Venturis",
+      "Venturis FX"
+     ]
+    },
+    {
+     "name": "Digital Celebris",
+     "aliases": [
+      "Celebris",
+      "DEC Celebris",
+      "Celebris GL",
+      "Celebris XL"
+     ]
+    },
+    {
+     "name": "Digital Starion",
+     "aliases": [
+      "Starion",
+      "DEC Starion"
+     ]
+    },
+    {
+     "name": "Digital Prioris",
+     "aliases": [
+      "Prioris",
+      "DEC Prioris",
+      "Prioris HX",
+      "Prioris ZX"
+     ]
+    },
+    {
+     "name": "VAXmate",
+     "aliases": [
+      "DEC VAXmate",
+      "VAX mate"
+     ]
+    },
+    {
+     "name": "DECstation 316",
+     "aliases": [
+      "DECstation 316SX",
+      "DECstation 300 series"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DECstation",
+     "path": "",
+     "why": "covers the PC-compatible DECstation line"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Digital_Equipment_Corporation",
+     "path": "",
+     "why": "company article mentions the PC lines"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.bitsavers.org/pdf/dec/",
+     "path": "",
+     "why": "manual directories by DEC product line"
+    }
+   ]
+  },
+  {
+   "kind": "36-bit systems by marketed model number",
+   "why": "The sources name the PDP-10 family or its processors, not the numbered DECsystem-10 and DECSYSTEM-20 configurations that were sold.",
+   "answers": [
+    {
+     "name": "DECsystem-10",
+     "aliases": [
+      "DECsystem 10",
+      "DEC-10",
+      "DEC System 10"
+     ]
+    },
+    {
+     "name": "DECsystem-1050",
+     "aliases": [
+      "DECsystem 1050",
+      "DEC 1050"
+     ]
+    },
+    {
+     "name": "DECsystem-1070",
+     "aliases": [
+      "DECsystem 1070",
+      "DEC 1070"
+     ]
+    },
+    {
+     "name": "DECsystem-1080",
+     "aliases": [
+      "DECsystem 1080",
+      "DEC 1080"
+     ]
+    },
+    {
+     "name": "DECsystem-1090",
+     "aliases": [
+      "DECsystem 1090",
+      "DEC 1090"
+     ]
+    },
+    {
+     "name": "DECSYSTEM-2020",
+     "aliases": [
+      "DECSYSTEM 2020",
+      "DEC 2020"
+     ]
+    },
+    {
+     "name": "DECSYSTEM-2040",
+     "aliases": [
+      "DECSYSTEM 2040",
+      "DEC 2040"
+     ]
+    },
+    {
+     "name": "DECSYSTEM-2050",
+     "aliases": [
+      "DECSYSTEM 2050",
+      "DEC 2050"
+     ]
+    },
+    {
+     "name": "DECSYSTEM-2060",
+     "aliases": [
+      "DECSYSTEM 2060",
+      "DEC 2060"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PDP-10",
+     "path": "",
+     "why": "maps processors to system models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DECSYSTEM-20",
+     "path": "",
+     "why": "lists the 20xx models"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.bitsavers.org/pdf/dec/pdp10/",
+     "path": "",
+     "why": "36-bit system manuals"
+    }
+   ]
+  },
+  {
+   "kind": "Packaged lab, graphics, business and education systems",
+   "why": "These are PDP-8 and PDP-11 machines sold under application-specific names, which PDP name heads and emulator driver lists do not match.",
+   "answers": [
+    {
+     "name": "MINC-11",
+     "aliases": [
+      "MINC",
+      "DEC MINC",
+      "MINC-23"
+     ]
+    },
+    {
+     "name": "DECLAB-11",
+     "aliases": [
+      "DECLAB",
+      "DEClab 11/03"
+     ]
+    },
+    {
+     "name": "GT40",
+     "aliases": [
+      "DEC GT40",
+      "GT-40"
+     ]
+    },
+    {
+     "name": "GT44",
+     "aliases": [
+      "DEC GT44",
+      "GT-44"
+     ]
+    },
+    {
+     "name": "DECdatasystem",
+     "aliases": [
+      "DEC Datasystem",
+      "Datasystem"
+     ]
+    },
+    {
+     "name": "LAB-8",
+     "aliases": [
+      "LAB-8/E",
+      "LAB 8"
+     ]
+    },
+    {
+     "name": "LINC-8",
+     "aliases": [
+      "LINC 8",
+      "DEC LINC-8"
+     ]
+    },
+    {
+     "name": "EduSystem",
+     "aliases": [
+      "Edusystem",
+      "DEC EduSystem"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PDP-11",
+     "path": "",
+     "why": "has a section on special-purpose versions"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.bitsavers.org/pdf/dec/pdp11/",
+     "path": "",
+     "why": "directories for PDP-11 based systems"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.bitsavers.org/pdf/dec/pdp8/",
+     "path": "",
+     "why": "directories for PDP-8 based systems"
+    }
+   ]
+  },
+  {
+   "kind": "Notebook computers",
+   "why": "Mid-1990s x86 portables are absent from minicomputer emulation sources and from the workstation-oriented name heads.",
+   "answers": [
+    {
+     "name": "Digital HiNote",
+     "aliases": [
+      "HiNote",
+      "DEC HiNote"
+     ]
+    },
+    {
+     "name": "Digital HiNote Ultra",
+     "aliases": [
+      "HiNote Ultra",
+      "DEC HiNote Ultra"
+     ]
+    },
+    {
+     "name": "Digital HiNote Ultra II",
+     "aliases": [
+      "HiNote Ultra II",
+      "HiNote Ultra 2"
+     ]
+    },
+    {
+     "name": "Digital HiNote Ultra 2000",
+     "aliases": [
+      "HiNote Ultra 2000",
+      "DEC HiNote Ultra 2000"
+     ]
+    },
+    {
+     "name": "Digital HiNote VP",
+     "aliases": [
+      "HiNote VP",
+      "DEC HiNote VP",
+      "HiNote VP 500"
+     ]
+    },
+    {
+     "name": "DECpc 325SLC",
+     "aliases": [
+      "DECpc 325 SLC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Digital_Equipment_Corporation",
+     "path": "",
+     "why": "company article, 1990s products"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.bitsavers.org/pdf/dec/",
+     "path": "",
+     "why": "top-level index of DEC product manuals"
+    }
+   ]
+  },
+  {
+   "kind": "MIPS servers under the DECsystem name",
+   "why": "The heads include DECstation but not DECsystem, so the server versions sold for Ultrix fall through.",
+   "answers": [
+    {
+     "name": "DECsystem 3100",
+     "aliases": [
+      "DECsystem-3100"
+     ]
+    },
+    {
+     "name": "DECsystem 5000",
+     "aliases": [
+      "DECsystem 5000/200",
+      "DECsystem-5000"
+     ]
+    },
+    {
+     "name": "DECsystem 5100",
+     "aliases": [
+      "DECsystem-5100"
+     ]
+    },
+    {
+     "name": "DECsystem 5400",
+     "aliases": [
+      "DECsystem-5400"
+     ]
+    },
+    {
+     "name": "DECsystem 5500",
+     "aliases": [
+      "DECsystem-5500"
+     ]
+    },
+    {
+     "name": "DECsystem 5800",
+     "aliases": [
+      "DECsystem 5810",
+      "DECsystem 5820",
+      "DECsystem-5800"
+     ]
+    },
+    {
+     "name": "DECsystem 5900",
+     "aliases": [
+      "DECsystem-5900"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/mips/dec/prom/identify.c",
+     "why": "maps system IDs to DEC MIPS models"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/pmax/pmax",
+     "why": "per-model support for DEC MIPS machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DECstation",
+     "path": "",
+     "why": "covers the related DECsystem servers"
+    }
+   ]
+  },
+  {
+   "kind": "Fault-tolerant, real-time and server-only VAX lines",
+   "why": "These use VAXft, rtVAX and VAXserver prefixes, which differ from the VAX, MicroVAX and VAXstation names searched and are mostly not emulated.",
+   "answers": [
+    {
+     "name": "VAXft",
+     "aliases": [
+      "VAX ft",
+      "VAXft 3000"
+     ]
+    },
+    {
+     "name": "VAXft 110",
+     "aliases": [
+      "VAXft Model 110"
+     ]
+    },
+    {
+     "name": "VAXft 410",
+     "aliases": [
+      "VAXft Model 410"
+     ]
+    },
+    {
+     "name": "VAXft 610",
+     "aliases": [
+      "VAXft Model 610"
+     ]
+    },
+    {
+     "name": "VAXft 810",
+     "aliases": [
+      "VAXft Model 810"
+     ]
+    },
+    {
+     "name": "rtVAX 1000",
+     "aliases": [
+      "rtVAX1000"
+     ]
+    },
+    {
+     "name": "VAXserver 3100",
+     "aliases": [
+      "VAXserver-3100"
+     ]
+    },
+    {
+     "name": "VAXserver 3900",
+     "aliases": [
+      "VAXserver-3900"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
+     "path": "",
+     "why": "enumerates VAX models by line"
+    },
+    {
+     "kind": "github",
+     "ref": "simh/simh",
+     "path": "VAX",
+     "why": "simulator sources name VAXserver and rtVAX variants"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.bitsavers.org/pdf/dec/vax/",
+     "path": "",
+     "why": "VAX manuals by model"
+    }
+   ]
+  },
+  {
+   "kind": "Alpha systems outside the AlphaServer, AlphaStation and DEC 3000 names",
+   "why": "The heads cover only three Alpha brands, and kernel sources often identify the others by internal codename instead of product name.",
+   "answers": [
+    {
+     "name": "DEC 2000 AXP",
+     "aliases": [
+      "DEC 2000",
+      "DEC 2000 Model 300",
+      "DECpc AXP 150",
+      "Jensen"
+     ]
+    },
+    {
+     "name": "DEC 4000 AXP",
+     "aliases": [
+      "DEC 4000",
+      "Cobra"
+     ]
+    },
+    {
+     "name": "DEC 7000 AXP",
+     "aliases": [
+      "DEC 7000"
+     ]
+    },
+    {
+     "name": "DEC 10000 AXP",
+     "aliases": [
+      "DEC 10000"
+     ]
+    },
+    {
+     "name": "Digital Personal Workstation",
+     "aliases": [
+      "DEC Personal Workstation",
+      "Personal Workstation au",
+      "Miata"
+     ]
+    },
+    {
+     "name": "Digital Personal Workstation 433au",
+     "aliases": [
+      "Personal Workstation 433au",
+      "PWS 433au"
+     ]
+    },
+    {
+     "name": "Digital Personal Workstation 500au",
+     "aliases": [
+      "Personal Workstation 500au",
+      "PWS 500au"
+     ]
+    },
+    {
+     "name": "Digital Personal Workstation 600au",
+     "aliases": [
+      "Personal Workstation 600au",
+      "PWS 600au"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/alpha/alpha",
+     "why": "per-system files with product names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/alpha/kernel/setup.c",
+     "why": "system type and variation name tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DEC_Alpha",
+     "path": "",
+     "why": "lists Alpha-based systems"
+    }
+   ]
+  },
+  {
+   "kind": "Research machines and prototypes",
+   "why": "Machines built in DEC's research labs were not mainstream products, so emulator drivers and product name heads rarely include them.",
+   "answers": [
+    {
+     "name": "DEC Firefly",
+     "aliases": [
+      "Firefly",
+      "Firefly workstation"
+     ]
+    },
+    {
+     "name": "Itsy Pocket Computer",
+     "aliases": [
+      "Itsy",
+      "DEC Itsy"
+     ]
+    },
+    {
+     "name": "DEC Titan",
+     "aliases": [
+      "Titan",
+      "WRL Titan"
+     ]
+    },
+    {
+     "name": "MultiTitan",
+     "aliases": [
+      "DEC MultiTitan",
+      "WRL MultiTitan"
+     ]
+    },
+    {
+     "name": "Lectrice",
+     "aliases": [
+      "DEC Lectrice"
+     ]
+    },
+    {
+     "name": "Digital Network Appliance Reference Design",
+     "aliases": [
+      "DNARD",
+      "Shark",
+      "Digital Shark"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DEC_Systems_Research_Center",
+     "path": "",
+     "why": "covers SRC lab projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Itsy_Pocket_Computer",
+     "path": "",
+     "why": "article on the Itsy"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/shark",
+     "why": "port for the DNARD Shark"
+    }
+   ]
+  }
+ ]
+}

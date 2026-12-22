@@ -1,0 +1,429 @@
+{
+ "cid": "window-manager",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recent Wayland compositors",
+   "why": "Wikipedia window-manager categories and distro package categories lag new Wayland compositors, which are often filed under compositors or display servers.",
+   "answers": [
+    {
+     "name": "niri",
+     "aliases": []
+    },
+    {
+     "name": "river",
+     "aliases": [
+      "riverwm"
+     ]
+    },
+    {
+     "name": "labwc",
+     "aliases": []
+    },
+    {
+     "name": "Wayfire",
+     "aliases": []
+    },
+    {
+     "name": "dwl",
+     "aliases": []
+    },
+    {
+     "name": "hikari",
+     "aliases": []
+    },
+    {
+     "name": "cagebreak",
+     "aliases": []
+    },
+    {
+     "name": "cosmic-comp",
+     "aliases": [
+      "COSMIC compositor"
+     ]
+    },
+    {
+     "name": "Jay",
+     "aliases": [
+      "jay compositor"
+     ]
+    },
+    {
+     "name": "Pinnacle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rcalixte/awesome-wayland",
+     "path": "README.md",
+     "why": "curated list with a compositors section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Wayland",
+     "path": "",
+     "why": "compositor tables: tiling, stacking, dynamic"
+    }
+   ]
+  },
+  {
+   "kind": "Windows third-party tilers and snappers",
+   "why": "The sources cover X11 and Unix packaging only and include no Windows software catalog.",
+   "answers": [
+    {
+     "name": "komorebi",
+     "aliases": []
+    },
+    {
+     "name": "GlazeWM",
+     "aliases": [
+      "glaze"
+     ]
+    },
+    {
+     "name": "bug.n",
+     "aliases": [
+      "bugn"
+     ]
+    },
+    {
+     "name": "FancyWM",
+     "aliases": []
+    },
+    {
+     "name": "workspacer",
+     "aliases": []
+    },
+    {
+     "name": "FancyZones",
+     "aliases": [
+      "PowerToys FancyZones"
+     ]
+    },
+    {
+     "name": "AquaSnap",
+     "aliases": []
+    },
+    {
+     "name": "Whim",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Awesome-Windows/Awesome",
+     "path": "README.md",
+     "why": "lists Windows window-management tools"
+    },
+    {
+     "kind": "github",
+     "ref": "LGUG2Z/komorebi",
+     "path": "README.md",
+     "why": "names related Windows tiling WMs"
+    }
+   ]
+  },
+  {
+   "kind": "macOS third-party window managers",
+   "why": "No macOS app catalog is among the sources, and Wikipedia rarely categorizes these utilities as window managers.",
+   "answers": [
+    {
+     "name": "yabai",
+     "aliases": []
+    },
+    {
+     "name": "Amethyst",
+     "aliases": []
+    },
+    {
+     "name": "AeroSpace",
+     "aliases": []
+    },
+    {
+     "name": "Rectangle",
+     "aliases": []
+    },
+    {
+     "name": "Spectacle",
+     "aliases": []
+    },
+    {
+     "name": "chunkwm",
+     "aliases": [
+      "kwm"
+     ]
+    },
+    {
+     "name": "Magnet",
+     "aliases": []
+    },
+    {
+     "name": "Moom",
+     "aliases": []
+    },
+    {
+     "name": "Divvy",
+     "aliases": []
+    },
+    {
+     "name": "BetterSnapTool",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/awesome-mac",
+     "path": "README.md",
+     "why": "has a window management section"
+    },
+    {
+     "kind": "github",
+     "ref": "serhii-londar/open-source-mac-os-apps",
+     "path": "README.md",
+     "why": "has a window management section"
+    }
+   ]
+  },
+  {
+   "kind": "Small hobby X11 window managers on GitHub",
+   "why": "Minimal one-author window managers rarely get Wikipedia articles or packages in the four listed distro categories.",
+   "answers": [
+    {
+     "name": "berry",
+     "aliases": [
+      "berrywm"
+     ]
+    },
+    {
+     "name": "sowm",
+     "aliases": []
+    },
+    {
+     "name": "2bwm",
+     "aliases": [
+      "mcwm"
+     ]
+    },
+    {
+     "name": "cwm",
+     "aliases": [
+      "calmwm"
+     ]
+    },
+    {
+     "name": "frankenwm",
+     "aliases": []
+    },
+    {
+     "name": "catwm",
+     "aliases": []
+    },
+    {
+     "name": "monsterwm",
+     "aliases": []
+    },
+    {
+     "name": "tinywm",
+     "aliases": []
+    },
+    {
+     "name": "LeftWM",
+     "aliases": []
+    },
+    {
+     "name": "herbstluftwm",
+     "aliases": [
+      "hlwm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Window_manager",
+     "path": "",
+     "why": "lists stacking, tiling and dynamic X11 WMs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Comparison_of_tiling_window_managers",
+     "path": "",
+     "why": "comparison table of tiling WMs"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary-vendor and early X window managers",
+   "why": "Vendor-shipped and pre-1995 window managers survive mostly in old docs and archives, not in current Wikipedia categories or distro packages.",
+   "answers": [
+    {
+     "name": "dtwm",
+     "aliases": [
+      "CDE window manager"
+     ]
+    },
+    {
+     "name": "vuewm",
+     "aliases": [
+      "HP VUE window manager"
+     ]
+    },
+    {
+     "name": "olvwm",
+     "aliases": []
+    },
+    {
+     "name": "vtwm",
+     "aliases": []
+    },
+    {
+     "name": "gwm",
+     "aliases": [
+      "Generic Window Manager"
+     ]
+    },
+    {
+     "name": "piewm",
+     "aliases": []
+    },
+    {
+     "name": "awm",
+     "aliases": [
+      "Ardent Window Manager"
+     ]
+    },
+    {
+     "name": "swm",
+     "aliases": [
+      "Solbourne Window Manager"
+     ]
+    },
+    {
+     "name": "wm",
+     "aliases": [
+      "X10 wm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.xwinman.org/others.php",
+     "path": "",
+     "why": "catalog of historical and obscure X WMs"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.xwinman.org/",
+     "path": "",
+     "why": "per-WM index with history pages"
+    }
+   ]
+  },
+  {
+   "kind": "Window managers programmed in a host language",
+   "why": "Window managers built in Lisp, Emacs, Python or Lua are often categorized by language or as libraries, not as window managers.",
+   "answers": [
+    {
+     "name": "StumpWM",
+     "aliases": [
+      "stump"
+     ]
+    },
+    {
+     "name": "Qtile",
+     "aliases": []
+    },
+    {
+     "name": "EXWM",
+     "aliases": [
+      "Emacs X Window Manager"
+     ]
+    },
+    {
+     "name": "scwm",
+     "aliases": [
+      "Scheme Constraints Window Manager"
+     ]
+    },
+    {
+     "name": "subtle",
+     "aliases": []
+    },
+    {
+     "name": "Mahogany",
+     "aliases": []
+    },
+    {
+     "name": "Notion",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Window_manager",
+     "path": "",
+     "why": "includes StumpWM, Qtile, EXWM, Notion"
+    },
+    {
+     "kind": "github",
+     "ref": "ch11ng/exwm",
+     "path": "README.md",
+     "why": "EXWM project page"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile, embedded and kiosk window managers",
+   "why": "Window managers for phones and embedded devices ship inside device stacks, not as desktop packages in general window-manager categories.",
+   "answers": [
+    {
+     "name": "Matchbox",
+     "aliases": [
+      "matchbox-window-manager"
+     ]
+    },
+    {
+     "name": "phoc",
+     "aliases": []
+    },
+    {
+     "name": "Weston",
+     "aliases": []
+    },
+    {
+     "name": "Cage",
+     "aliases": []
+    },
+    {
+     "name": "hildon-desktop",
+     "aliases": []
+    },
+    {
+     "name": "lipstick",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Wayland",
+     "path": "",
+     "why": "lists Weston, Cage, phoc"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded Linux",
+     "path": "",
+     "why": "covers Matchbox, Maemo shells"
+    }
+   ]
+  }
+ ]
+}

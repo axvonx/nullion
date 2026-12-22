@@ -1,0 +1,440 @@
+{
+ "cid": "keyboard-layout",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Community-designed alternative English layouts, 2010s-2020s",
+   "why": "Enthusiast layouts are published on forums, GitHub and analyzer sites, not in Wikipedia categories or kernel/BSD keymaps, and most are too recent or niche to get an article.",
+   "answers": [
+    {
+     "name": "Halmak",
+     "aliases": []
+    },
+    {
+     "name": "Canary",
+     "aliases": [
+      "Canaria"
+     ]
+    },
+    {
+     "name": "Sturdy",
+     "aliases": []
+    },
+    {
+     "name": "Graphite",
+     "aliases": []
+    },
+    {
+     "name": "Engram",
+     "aliases": []
+    },
+    {
+     "name": "Gallium",
+     "aliases": []
+    },
+    {
+     "name": "Semimak",
+     "aliases": []
+    },
+    {
+     "name": "Norman",
+     "aliases": []
+    },
+    {
+     "name": "Minimak",
+     "aliases": []
+    },
+    {
+     "name": "Hands Down",
+     "aliases": [
+      "Hands Down Neu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+     "path": "",
+     "why": "surveys modern alt layouts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cyanophage.github.io/",
+     "path": "",
+     "why": "layout playground listing many layouts"
+    },
+    {
+     "kind": "github",
+     "ref": "GalileoBlues/Gallium",
+     "path": "",
+     "why": "Gallium and related layouts"
+    }
+   ]
+  },
+  {
+   "kind": "National layouts for non-Latin scripts",
+   "why": "One harvested category is Latin-script only, and kernel keymaps name non-Latin layouts by code or file, not by the names people use.",
+   "answers": [
+    {
+     "name": "Greek keyboard layout",
+     "aliases": [
+      "Greek"
+     ]
+    },
+    {
+     "name": "Hebrew keyboard layout",
+     "aliases": [
+      "Hebrew"
+     ]
+    },
+    {
+     "name": "Arabic keyboard layout",
+     "aliases": [
+      "Arabic 101"
+     ]
+    },
+    {
+     "name": "Kedmanee",
+     "aliases": [
+      "Thai Kedmanee"
+     ]
+    },
+    {
+     "name": "Pattachote",
+     "aliases": [
+      "Thai Pattachote"
+     ]
+    },
+    {
+     "name": "Persian keyboard layout",
+     "aliases": [
+      "Farsi"
+     ]
+    },
+    {
+     "name": "Armenian phonetic",
+     "aliases": []
+    },
+    {
+     "name": "Georgian keyboard layout",
+     "aliases": [
+      "Georgian"
+     ]
+    },
+    {
+     "name": "Bulgarian Phonetic",
+     "aliases": [
+      "BDS"
+     ]
+    },
+    {
+     "name": "Ukrainian keyboard layout",
+     "aliases": [
+      "ЙЦУКЕН Ukrainian"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
+     "path": "",
+     "why": "Windows layout list with human names"
+    },
+    {
+     "kind": "github",
+     "ref": "freedesktop/xkeyboard-config",
+     "path": "symbols",
+     "why": "name[Group1] descriptions per layout"
+    }
+   ]
+  },
+  {
+   "kind": "South and East Asian script layouts",
+   "why": "Indic and Asian layouts are standardized by national bodies or distributed as Windows/vendor software, so they rarely appear in kernel trees or the Latin-script category.",
+   "answers": [
+    {
+     "name": "Tamil 99",
+     "aliases": [
+      "Tamil99"
+     ]
+    },
+    {
+     "name": "Remington",
+     "aliases": [
+      "Remington Devanagari",
+      "Remington Gail"
+     ]
+    },
+    {
+     "name": "Bijoy",
+     "aliases": [
+      "Bijoy Bayanno"
+     ]
+    },
+    {
+     "name": "Probhat",
+     "aliases": []
+    },
+    {
+     "name": "Wijesekara",
+     "aliases": [
+      "Sinhala Wijesekara"
+     ]
+    },
+    {
+     "name": "Zhuyin keyboard layout",
+     "aliases": [
+      "Dachen",
+      "Bopomofo layout"
+     ]
+    },
+    {
+     "name": "Khmer NiDA",
+     "aliases": [
+      "Khmer keyboard layout"
+     ]
+    },
+    {
+     "name": "Avro Easy",
+     "aliases": [
+      "Avro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Indic computing",
+     "path": "",
+     "why": "Indic layouts and standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
+     "path": "",
+     "why": "Indic and Asian Windows layouts"
+    }
+   ]
+  },
+  {
+   "kind": "German Neo-family optimized layouts",
+   "why": "The Neo community publishes its derived layouts on German sites, so English Wikipedia categories and kernel keymaps miss them.",
+   "answers": [
+    {
+     "name": "Bone",
+     "aliases": [
+      "Neo Bone"
+     ]
+    },
+    {
+     "name": "KOY",
+     "aliases": []
+    },
+    {
+     "name": "AdNW",
+     "aliases": [
+      "Aus der Neo-Welt"
+     ]
+    },
+    {
+     "name": "Neo 2",
+     "aliases": [
+      "Neo2"
+     ]
+    },
+    {
+     "name": "Mine",
+     "aliases": [
+      "Neo Mine"
+     ]
+    },
+    {
+     "name": "Noted",
+     "aliases": []
+    },
+    {
+     "name": "Vou",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://neo-layout.org/",
+     "path": "",
+     "why": "Neo project and its derived layouts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.adnw.de/",
+     "path": "",
+     "why": "AdNW/KOY/Bone optimizer family"
+    }
+   ]
+  },
+  {
+   "kind": "Touchscreen and stylus keyboard layouts",
+   "why": "Virtual-keyboard layouts come from HCI research papers and mobile apps, not from OS keymaps or the Wikipedia layout categories.",
+   "answers": [
+    {
+     "name": "MessagEase",
+     "aliases": []
+    },
+    {
+     "name": "FITALY",
+     "aliases": []
+    },
+    {
+     "name": "ATOMIK",
+     "aliases": []
+    },
+    {
+     "name": "OPTI",
+     "aliases": []
+    },
+    {
+     "name": "Metropolis",
+     "aliases": []
+    },
+    {
+     "name": "KALQ",
+     "aliases": []
+    },
+    {
+     "name": "Thumb-Key",
+     "aliases": [
+      "Thumbkey"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dessalines/thumb-key",
+     "path": "",
+     "why": "Thumb-Key and MessagEase-style layouts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Keyboard_layout",
+     "path": "",
+     "why": "mentions virtual layouts like FITALY"
+    }
+   ]
+  },
+  {
+   "kind": "Historical typewriter and early-computer layouts",
+   "why": "Pre-PC typewriter and workstation layouts have no kernel keymap and are scattered across individual articles outside the layout categories.",
+   "answers": [
+    {
+     "name": "Blickensderfer",
+     "aliases": [
+      "DHIATENSOR"
+     ]
+    },
+    {
+     "name": "HCESAR",
+     "aliases": []
+    },
+    {
+     "name": "Turkish F",
+     "aliases": [
+      "F keyboard"
+     ]
+    },
+    {
+     "name": "Space-cadet",
+     "aliases": [
+      "Space-cadet keyboard"
+     ]
+    },
+    {
+     "name": "APL keyboard",
+     "aliases": [
+      "APL layout"
+     ]
+    },
+    {
+     "name": "Maltron",
+     "aliases": []
+    },
+    {
+     "name": "Hall typewriter",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Typewriters",
+     "path": "",
+     "why": "historical typewriter layouts"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "space-cadet and Lisp-era keyboards"
+    }
+   ]
+  },
+  {
+   "kind": "One-handed and chorded layouts",
+   "why": "Accessibility and chording layouts ship as niche software or hobby firmware, not as named OS keymaps or category members.",
+   "answers": [
+    {
+     "name": "Dvorak left-handed",
+     "aliases": [
+      "Left-hand Dvorak"
+     ]
+    },
+    {
+     "name": "Dvorak right-handed",
+     "aliases": [
+      "Right-hand Dvorak"
+     ]
+    },
+    {
+     "name": "Half-QWERTY",
+     "aliases": []
+    },
+    {
+     "name": "ASETNIOP",
+     "aliases": []
+    },
+    {
+     "name": "GKOS",
+     "aliases": []
+    },
+    {
+     "name": "Plover steno layout",
+     "aliases": [
+      "Steno",
+      "Stenotype"
+     ]
+    },
+    {
+     "name": "Programmer Dvorak",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.kaufmann.no/roland/dvorak/",
+     "path": "",
+     "why": "Programmer Dvorak"
+    },
+    {
+     "kind": "github",
+     "ref": "openstenoproject/plover",
+     "path": "",
+     "why": "steno layout"
+    }
+   ]
+  }
+ ]
+}

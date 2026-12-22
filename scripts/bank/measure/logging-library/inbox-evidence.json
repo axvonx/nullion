@@ -7,6 +7,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Android Log": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`android_log`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CocoaLumberjack": [
   {
    "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
@@ -27,6 +35,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ELMAH": [
+  {
+   "source": "github:quozd/awesome-dotnet README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Error Logging Modules and Handlers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EasyLogger": [
@@ -59,12 +81,42 @@
    "when": "2026-12-21"
   }
  ],
+ "KLogger": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called katzgrau/KLogger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Katip": [
   {
    "source": "model memory",
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Kermit": [
+  {
+   "source": "wiki:Kermit (protocol)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Touchlab Kermit, touchlab Kermit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LibLog": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lib Log",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Log4s": [
@@ -75,6 +127,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Logary": [
+  {
+   "source": "github:quozd/awesome-dotnet README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Logfire": [
   {
    "source": "https://awesome-python.com/categories/logging/",
@@ -83,12 +149,86 @@
    "when": "2026-12-06"
   }
  ],
+ "Logforth": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`logforth`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Loggifier": [
   {
    "source": "https://en.wikipedia.org/wiki/Java_logging_framework",
    "text": "Loggifier",
    "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Logging Application Block": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Enterprise Library Logging, Microsoft Enterprise Library Logging Application Block",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lograge": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called roidrage/lograge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Logs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ocaml logs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://pkg.go.dev/search?q=logging",
+   "text": "logs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MinLog": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EsotericSoftware minlog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NSLogger": [
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NS Logger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Napier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AAkira/Napier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nim logging": [
@@ -105,6 +245,20 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Pantheios": [
+  {
+   "source": "github:fffaraz/awesome-cpp README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pantheios logging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Perf4J": [
@@ -155,6 +309,26 @@
    "when": "2026-12-21"
   }
  ],
+ "Willow": [
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nike Willow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "XCGLogger": [
   {
    "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
@@ -179,12 +353,36 @@
    "when": "2026-12-21"
   }
  ],
+ "alterable_logger": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`alterable_logger`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "apex/log": [
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "binlog": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bole": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called node bole",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "caarlos0/log": [
@@ -195,12 +393,102 @@
    "when": "2026-12-07"
   }
  ],
+ "call_logger": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`call_logger`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "charmbracelet/log": [
   {
    "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
    "text": "https://github.com/charmbracelet/log",
    "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "clang_log": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`clang_log`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "co-log": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "context-logger": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`context-logger`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "db_logger": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`db_logger`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "defmt": [
+  {
+   "source": "github:rust-lang/log README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called deferred formatting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fast-logger": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fmtlog": [
+  {
+   "source": "github:fffaraz/awesome-cpp README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/logging?l=c%2B%2B",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fmt log",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ftail": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`ftail`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "glg": [
@@ -219,12 +507,40 @@
    "when": "2026-12-06"
   }
  ],
+ "go-logging": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://pkg.go.dev/search?q=logging",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called op/go-logging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "hslogger": [
   {
    "source": "model memory",
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "js-logger": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called jslogger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "kotlin-logging": [
@@ -235,12 +551,42 @@
    "when": "2026-12-07"
   }
  ],
+ "log-to-defmt": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`log-to-defmt`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "log.c": [
+  {
+   "source": "github:fffaraz/awesome-cpp README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rxi log, rxi/log.c",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "log15": [
   {
    "source": "https://awesome-go.com/logging/",
    "text": "log15",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "log4cats": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called log 4 cats",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "log4j": [
@@ -251,6 +597,14 @@
    "when": "2026-12-07"
   }
  ],
+ "log4php": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apache log4php",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "logging (Ruby gem)": [
   {
    "source": "model memory",
@@ -259,12 +613,56 @@
    "when": "2026-12-21"
   }
  ],
+ "logxi": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "micrologger": [
+  {
+   "source": "https://pkg.go.dev/search?q=logging",
+   "text": "micrologger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "morgan": [
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "npmlog": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called npm log",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "onelog": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "phuslu/log": [
@@ -283,12 +681,74 @@
    "when": "2026-12-21"
   }
  ],
+ "pretty_env_logger": [
+  {
+   "source": "github:rust-lang/log README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called pretty env logger, pretty-env-logger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "python-json-logger": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "reckless": [
+  {
+   "source": "github:fffaraz/awesome-cpp README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/logging?l=c%2B%2B",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called mattiasflodin/reckless",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "roarr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called roarr.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "simple_logger": [
+  {
+   "source": "github:rust-lang/log README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called simple logger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "simplelog": [
@@ -315,6 +775,14 @@
    "when": "2026-12-07"
   }
  ],
+ "slog-stdlog": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`slog-stdlog`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "slog-zap": [
   {
    "source": "https://awesome-go.com/logging/",
@@ -331,12 +799,52 @@
    "when": "2026-12-07"
   }
  ],
+ "spdlog-rs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "std-logger": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`std-logger`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stderrlog": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`stderrlog`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "structured-logger": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`structured-logger`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "swift-log": [
   {
    "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
    "text": "https://github.com/apple/swift-log",
    "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "systemd-journal-logger": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`systemd-journal-logger`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "tint": [
@@ -353,6 +861,14 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "win_dbg_logger": [
+  {
+   "source": "https://github.com/rust-lang/log/README.md",
+   "text": "`win_dbg_logger`",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "zkits-logger": [

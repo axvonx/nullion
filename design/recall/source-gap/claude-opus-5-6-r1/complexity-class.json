@@ -1,0 +1,569 @@
+{
+ "cid": "complexity-class",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Parameterized classes beyond FPT and the basic W levels",
+   "why": "The zoo data centres on classical time/space classes, and Wikipedia folds parameterized classes into one article instead of giving each its own category page.",
+   "answers": [
+    {
+     "name": "XNLP",
+     "aliases": [
+      "N[f poly, f log]"
+     ]
+    },
+    {
+     "name": "XALP",
+     "aliases": []
+    },
+    {
+     "name": "XNL",
+     "aliases": [
+      "slicewise NL"
+     ]
+    },
+    {
+     "name": "XL",
+     "aliases": [
+      "slicewise logspace"
+     ]
+    },
+    {
+     "name": "para-NP",
+     "aliases": [
+      "paraNP"
+     ]
+    },
+    {
+     "name": "para-L",
+     "aliases": [
+      "paraL",
+      "parameterized logspace"
+     ]
+    },
+    {
+     "name": "A[1]",
+     "aliases": [
+      "A1"
+     ]
+    },
+    {
+     "name": "AW[*]",
+     "aliases": [
+      "AW star"
+     ]
+    },
+    {
+     "name": "M[1]",
+     "aliases": [
+      "M1"
+     ]
+    },
+    {
+     "name": "W[SAT]",
+     "aliases": [
+      "WSAT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Parameterized complexity",
+     "path": "",
+     "why": "groups the parameterized articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Parameterized_complexity",
+     "path": "",
+     "why": "describes the W hierarchy, para-NP, XP and A hierarchy"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2105.14882",
+     "path": "",
+     "why": "XNLP paper, covers related parameterized space classes"
+    }
+   ]
+  },
+  {
+   "kind": "Real-number and algebraic-existential classes",
+   "why": "The real hierarchy was mostly named in the 2010s and later in computational geometry papers, after the zoo data's core was compiled.",
+   "answers": [
+    {
+     "name": "∃R",
+     "aliases": [
+      "ER",
+      "exists R",
+      "existential theory of the reals"
+     ]
+    },
+    {
+     "name": "∀R",
+     "aliases": [
+      "forall R",
+      "co-ER",
+      "universal theory of the reals"
+     ]
+    },
+    {
+     "name": "∀∃R",
+     "aliases": [
+      "forall exists R",
+      "UER"
+     ]
+    },
+    {
+     "name": "∃∀R",
+     "aliases": [
+      "exists forall R"
+     ]
+    },
+    {
+     "name": "P_R",
+     "aliases": [
+      "PR over the reals",
+      "P over the reals"
+     ]
+    },
+    {
+     "name": "NP_R",
+     "aliases": [
+      "NP over the reals"
+     ]
+    },
+    {
+     "name": "NP_C",
+     "aliases": [
+      "NP over the complex numbers"
+     ]
+    },
+    {
+     "name": "BP(NP_R^0)",
+     "aliases": [
+      "BP(NP0R)",
+      "Boolean part of NP_R^0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2407.18006",
+     "path": "",
+     "why": "compendium of the existential theory of the reals as a class"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Existential_theory_of_the_reals",
+     "path": "",
+     "why": "defines ∃R and related classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Blum%E2%80%93Shub%E2%80%93Smale_machine",
+     "path": "",
+     "why": "the model behind P_R and NP_R"
+    }
+   ]
+  },
+  {
+   "kind": "Non-elementary and fast-growing classes",
+   "why": "These come from verification and logic papers that index classes by ordinals, a naming level the zoo and the Wikipedia category barely cover.",
+   "answers": [
+    {
+     "name": "TOWER",
+     "aliases": [
+      "F_3",
+      "F3"
+     ]
+    },
+    {
+     "name": "ACKERMANN",
+     "aliases": [
+      "ACK",
+      "F_ω",
+      "F_omega"
+     ]
+    },
+    {
+     "name": "HYPER-ACKERMANN",
+     "aliases": [
+      "HYPERACKERMANN",
+      "HACK",
+      "F_ω^ω"
+     ]
+    },
+    {
+     "name": "F_ε0",
+     "aliases": [
+      "F_epsilon_0",
+      "F epsilon zero"
+     ]
+    },
+    {
+     "name": "F_4",
+     "aliases": [
+      "F4"
+     ]
+    },
+    {
+     "name": "2-EXPSPACE",
+     "aliases": [
+      "2EXPSPACE",
+      "double exponential space"
+     ]
+    },
+    {
+     "name": "3-EXPTIME",
+     "aliases": [
+      "3EXPTIME",
+      "3-EXP",
+      "triple exponential time"
+     ]
+    },
+    {
+     "name": "AEXP(poly)",
+     "aliases": [
+      "AEXPpoly",
+      "AEXP_pol",
+      "STA(*, 2^poly, poly)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1312.5686",
+     "path": "",
+     "why": "Schmitz, Complexity Hierarchies Beyond Elementary"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fast-growing_hierarchy",
+     "path": "",
+     "why": "background on the ordinal-indexed hierarchy"
+    }
+   ]
+  },
+  {
+   "kind": "Recent total-search (TFNP-family) classes",
+   "why": "Most were defined from 2011 onwards in game theory and cryptography papers, and the category lists only the older ones that have articles.",
+   "answers": [
+    {
+     "name": "CLS",
+     "aliases": [
+      "Continuous Local Search"
+     ]
+    },
+    {
+     "name": "EOPL",
+     "aliases": [
+      "End of Potential Line",
+      "EndOfPotentialLine"
+     ]
+    },
+    {
+     "name": "UEOPL",
+     "aliases": [
+      "Unique End of Potential Line",
+      "UniqueEOPL"
+     ]
+    },
+    {
+     "name": "SOPL",
+     "aliases": [
+      "Sink of Potential Line"
+     ]
+    },
+    {
+     "name": "PWPP",
+     "aliases": [
+      "Polynomial Weak Pigeonhole Principle"
+     ]
+    },
+    {
+     "name": "PPADS",
+     "aliases": []
+    },
+    {
+     "name": "PLC",
+     "aliases": [
+      "Polynomial Long Choice"
+     ]
+    },
+    {
+     "name": "APEPP",
+     "aliases": [
+      "Abundant Polynomial Empty Pigeonhole Principle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/TFNP",
+     "path": "",
+     "why": "describes the TFNP subclasses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1804.03450",
+     "path": "",
+     "why": "Unique End of Potential Line paper, relates the subclasses"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum state- and unitary-synthesis classes",
+   "why": "They were introduced in the 2020s for quantum inputs and outputs, too recent for the zoo data and without their own Wikipedia articles.",
+   "answers": [
+    {
+     "name": "stateBQP",
+     "aliases": [
+      "state-BQP"
+     ]
+    },
+    {
+     "name": "stateQIP",
+     "aliases": [
+      "state-QIP"
+     ]
+    },
+    {
+     "name": "statePSPACE",
+     "aliases": [
+      "state-PSPACE"
+     ]
+    },
+    {
+     "name": "stateQMA",
+     "aliases": [
+      "state-QMA"
+     ]
+    },
+    {
+     "name": "unitaryBQP",
+     "aliases": [
+      "unitary-BQP"
+     ]
+    },
+    {
+     "name": "unitaryPSPACE",
+     "aliases": [
+      "unitary-PSPACE"
+     ]
+    },
+    {
+     "name": "unitaryQIP",
+     "aliases": [
+      "unitary-QIP"
+     ]
+    },
+    {
+     "name": "avgUnitaryBQP",
+     "aliases": [
+      "average-case unitaryBQP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2306.13073",
+     "path": "",
+     "why": "defines the unitary complexity classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2108.07192",
+     "path": "",
+     "why": "defines the state synthesis classes"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed and massively parallel computation classes",
+   "why": "They are defined over network rounds or cluster machines in distributed-computing papers, outside the Turing-machine and circuit literature the sources draw on.",
+   "answers": [
+    {
+     "name": "LD",
+     "aliases": [
+      "Local Decision"
+     ]
+    },
+    {
+     "name": "NLD",
+     "aliases": [
+      "Nondeterministic Local Decision"
+     ]
+    },
+    {
+     "name": "BPLD",
+     "aliases": [
+      "Bounded-error Probabilistic Local Decision"
+     ]
+    },
+    {
+     "name": "LCP",
+     "aliases": [
+      "Locally Checkable Proofs"
+     ]
+    },
+    {
+     "name": "LCL",
+     "aliases": [
+      "Locally Checkable Labeling",
+      "Locally Checkable Labelling"
+     ]
+    },
+    {
+     "name": "MRC",
+     "aliases": [
+      "MapReduce Class"
+     ]
+    },
+    {
+     "name": "DMRC",
+     "aliases": [
+      "Deterministic MapReduce Class"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1606.04434",
+     "path": "",
+     "why": "survey of distributed decision and its classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1011.2152",
+     "path": "",
+     "why": "Local Distributed Decision, defines LD, NLD and BPLD"
+    }
+   ]
+  },
+  {
+   "kind": "Dynamic (update-based) descriptive classes",
+   "why": "They come from database theory and measure the logic needed to maintain answers under updates, a model the sources hardly treat.",
+   "answers": [
+    {
+     "name": "DynFO",
+     "aliases": [
+      "Dyn-FO",
+      "Dynamic First-Order"
+     ]
+    },
+    {
+     "name": "DynProp",
+     "aliases": [
+      "Dyn-Prop"
+     ]
+    },
+    {
+     "name": "DynQF",
+     "aliases": [
+      "Dyn-QF"
+     ]
+    },
+    {
+     "name": "DynTC0",
+     "aliases": [
+      "Dyn-TC0",
+      "DynTC^0"
+     ]
+    },
+    {
+     "name": "DynAC0",
+     "aliases": [
+      "Dyn-AC0",
+      "DynAC^0"
+     ]
+    },
+    {
+     "name": "DynCQ",
+     "aliases": [
+      "Dyn-CQ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1502.07467",
+     "path": "",
+     "why": "Reachability is in DynFO, discusses the dynamic classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://complexityzoo.net/Complexity_Zoo:D",
+     "path": "",
+     "why": "current zoo page for the letter D, to check for Dyn entries"
+    }
+   ]
+  },
+  {
+   "kind": "Catalytic-space classes",
+   "why": "The model dates from 2014 and most of its variants from the following decade, so older zoo data and the article-level category miss them.",
+   "answers": [
+    {
+     "name": "CL",
+     "aliases": [
+      "Catalytic Logspace",
+      "catalytic L"
+     ]
+    },
+    {
+     "name": "CNL",
+     "aliases": [
+      "Catalytic Nondeterministic Logspace",
+      "catalytic NL"
+     ]
+    },
+    {
+     "name": "CBPL",
+     "aliases": [
+      "Catalytic BPL"
+     ]
+    },
+    {
+     "name": "CUL",
+     "aliases": [
+      "Catalytic Unambiguous Logspace"
+     ]
+    },
+    {
+     "name": "CLP",
+     "aliases": [
+      "Catalytic Logspace Polynomial Time"
+     ]
+    },
+    {
+     "name": "CSPACE",
+     "aliases": [
+      "Catalytic Space",
+      "CSPACE(s, c)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Catalytic_computing",
+     "path": "",
+     "why": "overview of the catalytic model and its classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://complexityzoo.net/Complexity_Zoo:C",
+     "path": "",
+     "why": "current zoo page for the letter C, to check for catalytic entries"
+    }
+   ]
+  }
+ ]
+}

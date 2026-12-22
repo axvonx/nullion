@@ -542,5 +542,17 @@
  "ftime": "ftime system call Linux",
  "lock": "lock Linux kernel system call",
  "ulimit": "ulimit Linux resource limits",
+ "kern_features": "kern_features Alpha Linux system call",
+ "old_adjtimex": "old_adjtimex Linux system call",
+ "osf_getdirentries": "osf_getdirentries Alpha OSF/1 compatibility system call",
+ "osf_getsysinfo": "osf_getsysinfo Alpha OSF/1 compatibility system call",
+ "osf_mount": "osf_mount Alpha OSF/1 compatibility system call",
+ "osf_select": "osf_select Alpha OSF/1 compatibility system call",
+ "osf_setsysinfo": "osf_setsysinfo Alpha OSF/1 compatibility system call",
+ "osf_sigprocmask": "osf_sigprocmask Alpha OSF/1 compatibility system call",
+ "osf_statfs": "osf_statfs Alpha OSF/1 compatibility system call",
+ "osf_usleep_thread": "osf_usleep_thread Alpha OSF/1 compatibility system call",
+ "osf_utsname": "osf_utsname Alpha OSF/1 compatibility system call",
+ "riscv_hwprobe": "riscv_hwprobe RISC-V Linux system call",
  "tuxcall": "Linux tuxcall system call"
 }

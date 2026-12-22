@@ -1,0 +1,577 @@
+{
+ "cid": "fuzzer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Academic research fuzzers (directed, hybrid, taint-guided, grammar-aware)",
+   "why": "FuzzBench lists only fuzzers integrated for its benchmark and Pentoo only packaged tools, so most fuzzers published as papers never appear.",
+   "answers": [
+    {
+     "name": "AFLGo",
+     "aliases": [
+      "AFL Go"
+     ]
+    },
+    {
+     "name": "Angora",
+     "aliases": [
+      "Angora fuzzer"
+     ]
+    },
+    {
+     "name": "VUzzer",
+     "aliases": [
+      "VUzzer64"
+     ]
+    },
+    {
+     "name": "Driller",
+     "aliases": []
+    },
+    {
+     "name": "T-Fuzz",
+     "aliases": [
+      "TFuzz"
+     ]
+    },
+    {
+     "name": "REDQUEEN",
+     "aliases": [
+      "Redqueen"
+     ]
+    },
+    {
+     "name": "Nautilus",
+     "aliases": [
+      "Nautilus fuzzer"
+     ]
+    },
+    {
+     "name": "Superion",
+     "aliases": []
+    },
+    {
+     "name": "CollAFL",
+     "aliases": []
+    },
+    {
+     "name": "Hawkeye",
+     "aliases": [
+      "Hawkeye fuzzer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "large list of fuzzing papers by tool name"
+    },
+    {
+     "kind": "github",
+     "ref": "Microsvuln/Awesome-AFL",
+     "path": "README.md",
+     "why": "lists AFL forks and derivatives"
+    },
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "general fuzzer list with papers and tools"
+    }
+   ]
+  },
+  {
+   "kind": "JavaScript engine, browser and compiler fuzzers",
+   "why": "These generate programs or web pages for one class of target, so they fit neither FuzzBench's general-purpose fuzzers nor Pentoo's network-heavy packages.",
+   "answers": [
+    {
+     "name": "Fuzzilli",
+     "aliases": []
+    },
+    {
+     "name": "jsfunfuzz",
+     "aliases": [
+      "funfuzz"
+     ]
+    },
+    {
+     "name": "Domato",
+     "aliases": [
+      "Domato DOM fuzzer"
+     ]
+    },
+    {
+     "name": "LangFuzz",
+     "aliases": []
+    },
+    {
+     "name": "CodeAlchemist",
+     "aliases": []
+    },
+    {
+     "name": "DIE",
+     "aliases": [
+      "DIE fuzzer"
+     ]
+    },
+    {
+     "name": "Montage",
+     "aliases": [
+      "Montage fuzzer"
+     ]
+    },
+    {
+     "name": "YARPGen",
+     "aliases": [
+      "Yet Another Random Program Generator"
+     ]
+    },
+    {
+     "name": "Dharma",
+     "aliases": [
+      "Mozilla Dharma"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "covers JavaScript engine and compiler fuzzing papers"
+    },
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "lists browser and grammar fuzzers"
+    }
+   ]
+  },
+  {
+   "kind": "Language-ecosystem fuzzers (Python, .NET, JavaScript, Ruby, OCaml, Java)",
+   "why": "They ship through language package registries, while FuzzBench targets C and C++ and Pentoo packages security tools.",
+   "answers": [
+    {
+     "name": "Atheris",
+     "aliases": [
+      "Google Atheris"
+     ]
+    },
+    {
+     "name": "Jazzer.js",
+     "aliases": [
+      "JazzerJS"
+     ]
+    },
+    {
+     "name": "SharpFuzz",
+     "aliases": []
+    },
+    {
+     "name": "Ruzzy",
+     "aliases": []
+    },
+    {
+     "name": "Kelinci",
+     "aliases": []
+    },
+    {
+     "name": "python-afl",
+     "aliases": [
+      "py-afl"
+     ]
+    },
+    {
+     "name": "afl.rs",
+     "aliases": [
+      "cargo-afl"
+     ]
+    },
+    {
+     "name": "PHP-Fuzzer",
+     "aliases": [
+      "php fuzzer"
+     ]
+    },
+    {
+     "name": "Crowbar",
+     "aliases": [
+      "OCaml Crowbar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "lists fuzzers by language and platform"
+    },
+    {
+     "kind": "github",
+     "ref": "google/oss-fuzz",
+     "path": "docs/getting-started/new-project-guide",
+     "why": "per-language guides name each language's fuzzer"
+    },
+    {
+     "kind": "github",
+     "ref": "Microsvuln/Awesome-AFL",
+     "path": "README.md",
+     "why": "lists AFL ports to other languages"
+    }
+   ]
+  },
+  {
+   "kind": "Kernel, driver and hypervisor fuzzers",
+   "why": "The kernel trees name only the few fuzzers mentioned in their own comments and docs, and FuzzBench covers only userspace targets.",
+   "answers": [
+    {
+     "name": "Nyx",
+     "aliases": [
+      "Nyx-Fuzz"
+     ]
+    },
+    {
+     "name": "Hyper-Cube",
+     "aliases": [
+      "HyperCube"
+     ]
+    },
+    {
+     "name": "HEALER",
+     "aliases": [
+      "Healer fuzzer"
+     ]
+    },
+    {
+     "name": "DIFUZE",
+     "aliases": []
+    },
+    {
+     "name": "Razzer",
+     "aliases": []
+    },
+    {
+     "name": "HFL",
+     "aliases": [
+      "Hybrid Fuzzing on the Linux Kernel"
+     ]
+    },
+    {
+     "name": "perf_fuzzer",
+     "aliases": [
+      "perf fuzzer"
+     ]
+    },
+    {
+     "name": "IOCTL Fuzzer",
+     "aliases": [
+      "ioctlfuzzer"
+     ]
+    },
+    {
+     "name": "KernelFuzzer",
+     "aliases": [
+      "MWR KernelFuzzer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xairy/linux-kernel-exploitation",
+     "path": "README.md",
+     "why": "has a section on kernel fuzzers"
+    },
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "covers kernel and hypervisor fuzzing papers"
+    }
+   ]
+  },
+  {
+   "kind": "Windows, commercial and early historical fuzzers",
+   "why": "FuzzBench is recent and Linux-only, and Pentoo packages only redistributable Linux tools, so Windows, paid and abandoned fuzzers are missed.",
+   "answers": [
+    {
+     "name": "WinAFL",
+     "aliases": [
+      "Win AFL"
+     ]
+    },
+    {
+     "name": "Jackalope",
+     "aliases": [
+      "Jackalope fuzzer"
+     ]
+    },
+    {
+     "name": "beSTORM",
+     "aliases": [
+      "Beyond Security beSTORM"
+     ]
+    },
+    {
+     "name": "MiniFuzz",
+     "aliases": [
+      "Microsoft MiniFuzz",
+      "SDL MiniFuzz File Fuzzer"
+     ]
+    },
+    {
+     "name": "CERT BFF",
+     "aliases": [
+      "Basic Fuzzing Framework",
+      "BFF"
+     ]
+    },
+    {
+     "name": "FOE",
+     "aliases": [
+      "Failure Observation Engine",
+      "CERT FOE"
+     ]
+    },
+    {
+     "name": "crashme",
+     "aliases": []
+    },
+    {
+     "name": "mangleme",
+     "aliases": []
+    },
+    {
+     "name": "COMRaider",
+     "aliases": []
+    },
+    {
+     "name": "AxMan",
+     "aliases": [
+      "AxMan ActiveX Fuzzer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://blackarch.org/fuzzer.html",
+     "path": "",
+     "why": "enumerates a distribution's fuzzer category, including old tools"
+    },
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "lists file-format, Windows and commercial fuzzers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fuzzing",
+     "path": "",
+     "why": "history section names early fuzzers"
+    }
+   ]
+  },
+  {
+   "kind": "CPU, hardware-design and firmware fuzzers",
+   "why": "Their targets are processors, RTL designs and microcontroller images, which neither a userspace benchmark nor a pentest overlay covers.",
+   "answers": [
+    {
+     "name": "SiliFuzz",
+     "aliases": []
+    },
+    {
+     "name": "Revizor",
+     "aliases": []
+    },
+    {
+     "name": "RFUZZ",
+     "aliases": []
+    },
+    {
+     "name": "DifuzzRTL",
+     "aliases": [
+      "Difuzz RTL"
+     ]
+    },
+    {
+     "name": "TheHuzz",
+     "aliases": [
+      "The Huzz"
+     ]
+    },
+    {
+     "name": "ProcessorFuzz",
+     "aliases": []
+    },
+    {
+     "name": "P2IM",
+     "aliases": []
+    },
+    {
+     "name": "FIRM-AFL",
+     "aliases": [
+      "FirmAFL"
+     ]
+    },
+    {
+     "name": "IoTFuzzer",
+     "aliases": [
+      "IoT Fuzzer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "andreia-oca/awesome-embedded-fuzzing",
+     "path": "README.md",
+     "why": "lists embedded and firmware fuzzers"
+    },
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "covers firmware and hardware fuzzing papers"
+    }
+   ]
+  },
+  {
+   "kind": "Smart-contract fuzzers",
+   "why": "Blockchain tooling is a recent, separate ecosystem that none of the systems source trees or security packages track.",
+   "answers": [
+    {
+     "name": "Echidna",
+     "aliases": [
+      "Echidna fuzzer"
+     ]
+    },
+    {
+     "name": "Medusa",
+     "aliases": [
+      "Medusa fuzzer"
+     ]
+    },
+    {
+     "name": "ItyFuzz",
+     "aliases": [
+      "Ity Fuzz"
+     ]
+    },
+    {
+     "name": "ContractFuzzer",
+     "aliases": [
+      "Contract Fuzzer"
+     ]
+    },
+    {
+     "name": "Harvey",
+     "aliases": [
+      "Harvey fuzzer"
+     ]
+    },
+    {
+     "name": "ConFuzzius",
+     "aliases": []
+    },
+    {
+     "name": "Smartian",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "covers smart-contract fuzzing papers"
+    },
+    {
+     "kind": "github",
+     "ref": "crytic/building-secure-contracts",
+     "path": "program-analysis",
+     "why": "documents Echidna and Medusa"
+    }
+   ]
+  },
+  {
+   "kind": "Database and REST API fuzzers",
+   "why": "They generate SQL queries or schema-driven API requests, a target class absent from FuzzBench and newer than most Pentoo packages.",
+   "answers": [
+    {
+     "name": "SQLsmith",
+     "aliases": [
+      "SQL Smith"
+     ]
+    },
+    {
+     "name": "SQLancer",
+     "aliases": [
+      "Synthesized Query Lancer"
+     ]
+    },
+    {
+     "name": "SQUIRREL",
+     "aliases": [
+      "Squirrel DBMS fuzzer"
+     ]
+    },
+    {
+     "name": "SQLRight",
+     "aliases": []
+    },
+    {
+     "name": "RESTler",
+     "aliases": [
+      "restler-fuzzer",
+      "Microsoft RESTler"
+     ]
+    },
+    {
+     "name": "EvoMaster",
+     "aliases": [
+      "Evo Master"
+     ]
+    },
+    {
+     "name": "CATS",
+     "aliases": [
+      "Endava CATS"
+     ]
+    },
+    {
+     "name": "APIFuzzer",
+     "aliases": [
+      "API Fuzzer"
+     ]
+    },
+    {
+     "name": "TnT-Fuzzer",
+     "aliases": [
+      "tntfuzzer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zhangysh1995/awesome-database-testing",
+     "path": "README.md",
+     "why": "lists database testing and fuzzing tools"
+    },
+    {
+     "kind": "github",
+     "ref": "arainho/awesome-api-security",
+     "path": "README.md",
+     "why": "lists API security tools, including fuzzers"
+    }
+   ]
+  }
+ ]
+}

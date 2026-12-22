@@ -164,6 +164,16 @@
    "why": "Color Inversion is a named display accommodation on iOS and Android"
   }
  ],
+ "Colorblind mode": [
+  {
+   "of": "Color Filters",
+   "outcome": "aliased to Color Filters",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Dragonfly (No source line names it; Wikipedia 'Dragonfly' is the insect or a namesake. I know of no assistive technology called Dragonfly (Dragon NaturallySpeaking is a different product), so existence is unconfirmed.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Common name for color-blindness display accommodation, same kind as Color Filters."
+  }
+ ],
  "Dragon Dictation": [
   {
    "first_why": "Dragon Dictation is a general dictation app, not specifically assistive.",
@@ -183,6 +193,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "Dragonfly is a voice-control speech recognition framework for Dragon users"
+  },
+  {
+   "first_why": "Dragonfly could be a voice-control or Dragon-related tool, but no source; namesake ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line names it; Wikipedia 'Dragonfly' is the insect or a namesake. I know of no assistive technology called Dragonfly (Dragon NaturallySpeaking is a different product), so existence is unconfirmed.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Dragonfly (No source line names it; Wikipedia 'Dragonfly' is the insect or a namesake. I know of no assistive technology called Dragonfly (Dragon NaturallySpeaking is a different product), so existence is unconfirmed.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Dragonfly: Python voice-command framework over Dragon/WSR, used for hands-free computer control."
   }
  ],
  "Duxbury Braille Translator": [
@@ -522,6 +542,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Dragonfly (No evidence of an assistive tech named Dragonfly; the Wikipedia article is a namesake. Unsure it exists as such.)",
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
+   "why": "Spoken is a named AAC app for people with speech impairments."
+  },
+  {
+   "first_why": "Spoken is an AAC app, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Dragonfly (No source line names it; Wikipedia 'Dragonfly' is the insect or a namesake. I know of no assistive technology called Dragonfly (Dragon NaturallySpeaking is a different product), so existence is unconfirmed.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:00 UTC",
    "why": "Spoken is a named AAC app for people with speech impairments."
   }
  ],

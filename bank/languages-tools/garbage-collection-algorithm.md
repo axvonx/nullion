@@ -52,6 +52,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Mostly parallel collection (auto)
 - Older-first (auto)
 - Sticky mark bits (auto)
+- Generation scavenging | Ungar's generation scavenging (auto)
 
 ## Heisenbug
 - Immix | mark-region | Immix GC | mark-region GC (auto)
@@ -84,7 +85,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Bartlett's mostly-copying collection | Bartlett's conservative-compacting collection | mostly-copying GC (auto)
 - Goldberg's tagless garbage collection | Goldberg's tagless collection (auto)
 - Collins's reference counting (auto)
-- Doligez-Leroy-Gonthier (auto)
+- Doligez-Leroy-Gonthier | DLG (auto)
 - Jonkers compaction (auto)
 - Recycler (auto)
 - Steele's collector (auto)
@@ -100,4 +101,3 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 
 ## Inbox
 - .NET garbage collector (suggested: npe)
-- Generation scavenging (suggested: race)

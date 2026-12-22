@@ -1,0 +1,415 @@
+{
+ "cid": "elliptic-curve",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "SNARK and pairing curves outside gnark",
+   "why": "The only ZK listing is gnark-crypto's ecc directory, so curves defined only in arkworks, Zcash, Mina or Ethereum research never appear.",
+   "answers": [
+    {
+     "name": "Bandersnatch",
+     "aliases": [
+      "ed_on_bls12_381_bandersnatch"
+     ]
+    },
+    {
+     "name": "Tweedledum",
+     "aliases": []
+    },
+    {
+     "name": "Tweedledee",
+     "aliases": []
+    },
+    {
+     "name": "MNT4-298",
+     "aliases": [
+      "mnt4_298"
+     ]
+    },
+    {
+     "name": "MNT6-298",
+     "aliases": [
+      "mnt6_298"
+     ]
+    },
+    {
+     "name": "MNT6-753",
+     "aliases": [
+      "mnt6_753"
+     ]
+    },
+    {
+     "name": "CP6-782",
+     "aliases": [
+      "cp6_782"
+     ]
+    },
+    {
+     "name": "secq256k1",
+     "aliases": []
+    },
+    {
+     "name": "Pluto",
+     "aliases": []
+    },
+    {
+     "name": "Eris",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "arkworks-rs/curves",
+     "path": "",
+     "why": "one crate directory per named curve"
+    },
+    {
+     "kind": "github",
+     "ref": "arkworks-rs/curves",
+     "path": "README.md",
+     "why": "lists every supported curve by name"
+    }
+   ]
+  },
+  {
+   "kind": "SafeCurves research catalogue",
+   "why": "The research curves come from papers and the SafeCurves site, which no Wikipedia category, kernel or JDK tree enumerates.",
+   "answers": [
+    {
+     "name": "E-222",
+     "aliases": []
+    },
+    {
+     "name": "E-382",
+     "aliases": []
+    },
+    {
+     "name": "M-511",
+     "aliases": [
+      "Curve511187"
+     ]
+    },
+    {
+     "name": "Ed448-Goldilocks",
+     "aliases": [
+      "Goldilocks"
+     ]
+    },
+    {
+     "name": "Anomalous",
+     "aliases": []
+    },
+    {
+     "name": "BN(2,254)",
+     "aliases": []
+    },
+    {
+     "name": "M-383",
+     "aliases": [
+      "Curve383187"
+     ]
+    },
+    {
+     "name": "Curve41417",
+     "aliases": [
+      "Curve3617"
+     ]
+    },
+    {
+     "name": "M-221",
+     "aliases": [
+      "Curve2213"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://safecurves.cr.yp.to/",
+     "path": "",
+     "why": "table of all curves evaluated"
+    },
+    {
+     "kind": "url",
+     "ref": "https://safecurves.cr.yp.to/equation.html",
+     "path": "",
+     "why": "equation per named curve"
+    }
+   ]
+  },
+  {
+   "kind": "Microsoft NUMS curves",
+   "why": "The NUMS curves exist only in an IETF draft and Microsoft Research papers, not in Linux, OpenJDK, gnark or the wiki categories.",
+   "answers": [
+    {
+     "name": "numsp256d1",
+     "aliases": [
+      "Ed-256-mers"
+     ]
+    },
+    {
+     "name": "numsp256t1",
+     "aliases": []
+    },
+    {
+     "name": "numsp384d1",
+     "aliases": [
+      "Ed-384-mers"
+     ]
+    },
+    {
+     "name": "numsp384t1",
+     "aliases": []
+    },
+    {
+     "name": "numsp512d1",
+     "aliases": [
+      "Ed-512-mers"
+     ]
+    },
+    {
+     "name": "numsp512t1",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://datatracker.ietf.org/doc/html/draft-black-numscurves-02",
+     "path": "",
+     "why": "defines all NUMS curves by name"
+    }
+   ]
+  },
+  {
+   "kind": "National standard curves",
+   "why": "The Chinese, Russian and French curves sit in national standards and non-US libraries, so the US-centric JDK and NIST-focused sources miss them.",
+   "answers": [
+    {
+     "name": "SM2 curve",
+     "aliases": [
+      "sm2p256v1",
+      "curveSM2"
+     ]
+    },
+    {
+     "name": "FRP256v1",
+     "aliases": [
+      "ANSSI FRP256v1"
+     ]
+    },
+    {
+     "name": "id-GostR3410-2001-CryptoPro-A-ParamSet",
+     "aliases": [
+      "CryptoPro-A",
+      "gost_256A"
+     ]
+    },
+    {
+     "name": "id-GostR3410-2001-CryptoPro-B-ParamSet",
+     "aliases": [
+      "CryptoPro-B"
+     ]
+    },
+    {
+     "name": "id-GostR3410-2001-CryptoPro-C-ParamSet",
+     "aliases": [
+      "CryptoPro-C"
+     ]
+    },
+    {
+     "name": "id-tc26-gost-3410-2012-256-paramSetA",
+     "aliases": [
+      "tc26-256-A"
+     ]
+    },
+    {
+     "name": "id-tc26-gost-3410-2012-512-paramSetA",
+     "aliases": [
+      "tc26-512-A",
+      "gost_512A"
+     ]
+    },
+    {
+     "name": "id-tc26-gost-3410-2012-512-paramSetB",
+     "aliases": [
+      "tc26-512-B"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "randombit/botan",
+     "path": "src/build-data/ec_groups.txt",
+     "why": "lists sm2p256v1, frp256v1 and the GOST groups"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc4357",
+     "path": "",
+     "why": "CryptoPro parameter sets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc7836",
+     "path": "",
+     "why": "TC26 parameter sets"
+    }
+   ]
+  },
+  {
+   "kind": "Twisted Brainpool curves",
+   "why": "The JDK and kernel carry only the brainpool r1 curves, so the t1 twists defined in the standard are never listed.",
+   "answers": [
+    {
+     "name": "brainpoolP160t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP192t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP224t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP256t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP320t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP384t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP512t1",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc5639",
+     "path": "",
+     "why": "defines every r1 and t1 Brainpool curve"
+    },
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/ec/ec_curve.c",
+     "why": "built-in curve table includes the t1 curves"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy WTLS and IKE Oakley curves",
+   "why": "These come from the WAP and early IPsec eras and survive only in OpenSSL's curve table, not in modern kernel, JDK or wiki sources.",
+   "answers": [
+    {
+     "name": "wap-wsg-idm-ecid-wtls1",
+     "aliases": [
+      "wtls1"
+     ]
+    },
+    {
+     "name": "wap-wsg-idm-ecid-wtls8",
+     "aliases": [
+      "wtls8"
+     ]
+    },
+    {
+     "name": "wap-wsg-idm-ecid-wtls9",
+     "aliases": [
+      "wtls9"
+     ]
+    },
+    {
+     "name": "wap-wsg-idm-ecid-wtls12",
+     "aliases": [
+      "wtls12"
+     ]
+    },
+    {
+     "name": "Oakley-EC2N-3",
+     "aliases": [
+      "IPSec/IKE group 3"
+     ]
+    },
+    {
+     "name": "Oakley-EC2N-4",
+     "aliases": [
+      "IPSec/IKE group 4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/ec/ec_curve.c",
+     "why": "curve_list names all WTLS and Oakley curves"
+    }
+   ]
+  },
+  {
+   "kind": "Standardized pairing curves beyond gnark",
+   "why": "The IRTF pairing draft, ISO and TPM curves are absent from gnark's directory and from the wiki categories.",
+   "answers": [
+    {
+     "name": "BN462",
+     "aliases": []
+    },
+    {
+     "name": "BLS12-461",
+     "aliases": []
+    },
+    {
+     "name": "BLS48-581",
+     "aliases": []
+    },
+    {
+     "name": "BLS12-446",
+     "aliases": []
+    },
+    {
+     "name": "BN-P256",
+     "aliases": [
+      "Fp256BN",
+      "TPM_ECC_BN_P256"
+     ]
+    },
+    {
+     "name": "BN-P638",
+     "aliases": [
+      "TPM_ECC_BN_P638"
+     ]
+    },
+    {
+     "name": "Fp254BNb",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-pairing-friendly-curves",
+     "path": "",
+     "why": "lists the BN, BLS12 and BLS48 curves"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tpm2-tss",
+     "path": "include/tss2/tss2_tpm2_types.h",
+     "why": "TPM ECC curve identifiers incl. BN_P256 and BN_P638"
+    }
+   ]
+  }
+ ]
+}

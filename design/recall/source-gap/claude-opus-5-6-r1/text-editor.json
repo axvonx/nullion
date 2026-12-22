@@ -1,0 +1,626 @@
+{
+ "cid": "text-editor",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Japanese, Chinese and Korean Windows editors",
+   "why": "English Wikipedia lists and Unix package trees rarely carry East Asian shareware and freeware known mainly in its home market.",
+   "answers": [
+    {
+     "name": "Hidemaru Editor",
+     "aliases": [
+      "Hidemaru",
+      "秀丸エディタ",
+      "秀丸"
+     ]
+    },
+    {
+     "name": "Sakura Editor",
+     "aliases": [
+      "Sakura",
+      "サクラエディタ"
+     ]
+    },
+    {
+     "name": "TeraPad",
+     "aliases": [
+      "Tera Pad"
+     ]
+    },
+    {
+     "name": "Mery",
+     "aliases": [
+      "Mery editor"
+     ]
+    },
+    {
+     "name": "MIFES",
+     "aliases": [
+      "MIFES editor"
+     ]
+    },
+    {
+     "name": "WZ Editor",
+     "aliases": [
+      "WZ"
+     ]
+    },
+    {
+     "name": "VZ Editor",
+     "aliases": [
+      "VZ"
+     ]
+    },
+    {
+     "name": "xyzzy",
+     "aliases": [
+      "xyzzy editor"
+     ]
+    },
+    {
+     "name": "AcroEdit",
+     "aliases": [
+      "Acro Edit"
+     ]
+    },
+    {
+     "name": "Notepad--",
+     "aliases": [
+      "NDD",
+      "notepad minus minus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+     "path": "",
+     "why": "Japanese Wikipedia text editor category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/テキストエディタ",
+     "path": "",
+     "why": "Japanese article naming local editors"
+    }
+   ]
+  },
+  {
+   "kind": "Amiga, Atari ST and RISC OS editors",
+   "why": "The package trees cover only living Unix systems, and Wikipedia lists keep few editors from defunct home computer platforms.",
+   "answers": [
+    {
+     "name": "CygnusEd",
+     "aliases": [
+      "CygnusEd Professional",
+      "CED"
+     ]
+    },
+    {
+     "name": "GoldED",
+     "aliases": [
+      "GoldED Studio",
+      "Cubic IDE"
+     ]
+    },
+    {
+     "name": "TurboText",
+     "aliases": [
+      "Turbo Text"
+     ]
+    },
+    {
+     "name": "BlacksEditor",
+     "aliases": [
+      "Blacks Editor",
+      "BED"
+     ]
+    },
+    {
+     "name": "Annotate",
+     "aliases": [
+      "Annotate Amiga"
+     ]
+    },
+    {
+     "name": "Tempus",
+     "aliases": [
+      "Tempus Editor"
+     ]
+    },
+    {
+     "name": "Everest",
+     "aliases": [
+      "Everest editor"
+     ]
+    },
+    {
+     "name": "StrongED",
+     "aliases": [
+      "Strong ED",
+      "!StrongED"
+     ]
+    },
+    {
+     "name": "Zap",
+     "aliases": [
+      "!Zap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aminet.net/text/edit",
+     "path": "",
+     "why": "Aminet's Amiga text editor directory"
+    },
+    {
+     "kind": "url",
+     "ref": "http://texteditors.org/cgi-bin/wiki.pl?action=index",
+     "path": "",
+     "why": "Page index of the TextEditors wiki, all platforms"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe and minicomputer editors",
+   "why": "These shipped inside vendor operating systems before package trees existed and often lack their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "EDT",
+     "aliases": [
+      "DEC EDT",
+      "VMS EDT"
+     ]
+    },
+    {
+     "name": "EVE",
+     "aliases": [
+      "Extensible Versatile Editor",
+      "EVE editor"
+     ]
+    },
+    {
+     "name": "KED",
+     "aliases": [
+      "Keypad Editor"
+     ]
+    },
+    {
+     "name": "ISPF editor",
+     "aliases": [
+      "ISPF",
+      "ISPF/PDF",
+      "ISPF Edit"
+     ]
+    },
+    {
+     "name": "WYLBUR",
+     "aliases": [
+      "Wylbur editor"
+     ]
+    },
+    {
+     "name": "EDGAR",
+     "aliases": [
+      "EDGAR editor"
+     ]
+    },
+    {
+     "name": "qedx",
+     "aliases": [
+      "Multics qedx"
+     ]
+    },
+    {
+     "name": "TVEDIT",
+     "aliases": [
+      "TV-Edit",
+      "TVEdit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://texteditors.org/cgi-bin/wiki.pl?action=index",
+     "path": "",
+     "why": "Page index including historical editors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:OpenVMS software",
+     "path": "",
+     "why": "DEC VMS programs, editors among them"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM mainframe software",
+     "path": "",
+     "why": "IBM mainframe programs, editors among them"
+    }
+   ]
+  },
+  {
+   "kind": "DOS and OS/2 commercial and shareware editors",
+   "why": "Closed-source DOS-era products are not packaged by FreeBSD or Nix, and many have no Wikipedia page.",
+   "answers": [
+    {
+     "name": "QEdit",
+     "aliases": [
+      "Q Edit",
+      "QEdit Advanced"
+     ]
+    },
+    {
+     "name": "The SemWare Editor",
+     "aliases": [
+      "TSE",
+      "SemWare Editor",
+      "TSE Pro"
+     ]
+    },
+    {
+     "name": "Brief",
+     "aliases": [
+      "BRIEF editor"
+     ]
+    },
+    {
+     "name": "Multi-Edit",
+     "aliases": [
+      "MultiEdit"
+     ]
+    },
+    {
+     "name": "KEDIT",
+     "aliases": [
+      "Kedit for Windows"
+     ]
+    },
+    {
+     "name": "Boxer",
+     "aliases": [
+      "Boxer Text Editor"
+     ]
+    },
+    {
+     "name": "VEDIT",
+     "aliases": [
+      "VEDIT Plus"
+     ]
+    },
+    {
+     "name": "SPF/PC",
+     "aliases": [
+      "SPFPC",
+      "SPF PC"
+     ]
+    },
+    {
+     "name": "Aurora",
+     "aliases": [
+      "Aurora Editor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://texteditors.org/cgi-bin/wiki.pl?action=index",
+     "path": "",
+     "why": "Page index with many DOS and OS/2 editors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS text editors",
+     "path": "",
+     "why": "DOS editor category"
+    }
+   ]
+  },
+  {
+   "kind": "Android and iOS editors",
+   "why": "Mobile apps ship through app stores, which neither the Unix package trees nor the desktop-centred comparison lists cover.",
+   "answers": [
+    {
+     "name": "Acode",
+     "aliases": [
+      "Acode editor"
+     ]
+    },
+    {
+     "name": "QuickEdit",
+     "aliases": [
+      "QuickEdit Text Editor",
+      "Quick Edit"
+     ]
+    },
+    {
+     "name": "Textastic",
+     "aliases": [
+      "Textastic Code Editor"
+     ]
+    },
+    {
+     "name": "Jota+",
+     "aliases": [
+      "Jota",
+      "Jota Text Editor",
+      "Jota Plus"
+     ]
+    },
+    {
+     "name": "DroidEdit",
+     "aliases": [
+      "Droid Edit"
+     ]
+    },
+    {
+     "name": "Turbo Editor",
+     "aliases": [
+      "Turbo Text Editor"
+     ]
+    },
+    {
+     "name": "Squircle CE",
+     "aliases": [
+      "Squircle",
+      "Squircle IDE"
+     ]
+    },
+    {
+     "name": "Kodex",
+     "aliases": [
+      "Kodex editor"
+     ]
+    },
+    {
+     "name": "Runestone",
+     "aliases": [
+      "Runestone Text Editor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "offa/android-foss",
+     "path": "README.md",
+     "why": "Open-source Android apps by type, with editors"
+    },
+    {
+     "kind": "github",
+     "ref": "dkhamsing/open-source-ios-apps",
+     "path": "README.md",
+     "why": "Open-source iOS apps by type, with editors"
+    }
+   ]
+  },
+  {
+   "kind": "Recent terminal and GUI editors in Rust, Go or Zig",
+   "why": "New independent projects appear on GitHub long before they get a Wikipedia entry, and the Nix directory used no longer receives most new packages.",
+   "answers": [
+    {
+     "name": "Microsoft Edit",
+     "aliases": [
+      "Edit",
+      "msedit",
+      "edit.exe"
+     ]
+    },
+    {
+     "name": "Lapce",
+     "aliases": [
+      "Lapce editor"
+     ]
+    },
+    {
+     "name": "Ox",
+     "aliases": [
+      "Ox editor"
+     ]
+    },
+    {
+     "name": "Amp",
+     "aliases": [
+      "Amp editor"
+     ]
+    },
+    {
+     "name": "kibi",
+     "aliases": [
+      "kibi editor"
+     ]
+    },
+    {
+     "name": "Zee",
+     "aliases": [
+      "zee editor"
+     ]
+    },
+    {
+     "name": "Pepper",
+     "aliases": [
+      "pepper editor"
+     ]
+    },
+    {
+     "name": "Flow Control",
+     "aliases": [
+      "flow",
+      "flow editor"
+     ]
+    },
+    {
+     "name": "Fresh",
+     "aliases": [
+      "fresh editor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Has a text editors section for Rust projects"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/by-name",
+     "why": "Where new Nix packages now live"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/text-editor",
+     "path": "",
+     "why": "GitHub projects tagged text-editor"
+    }
+   ]
+  },
+  {
+   "kind": "Mac-only indie and classic Mac OS editors",
+   "why": "Mac apps are sold directly or through the App Store, so BSD and Nix trees skip them and the lists keep only the famous ones.",
+   "answers": [
+    {
+     "name": "CotEditor",
+     "aliases": [
+      "Cot Editor"
+     ]
+    },
+    {
+     "name": "Nova",
+     "aliases": [
+      "Panic Nova"
+     ]
+    },
+    {
+     "name": "Chime",
+     "aliases": [
+      "Chime editor"
+     ]
+    },
+    {
+     "name": "Smultron",
+     "aliases": [
+      "Smultron editor"
+     ]
+    },
+    {
+     "name": "Fraise",
+     "aliases": [
+      "Fraise editor"
+     ]
+    },
+    {
+     "name": "Tincta",
+     "aliases": [
+      "Tincta Pro"
+     ]
+    },
+    {
+     "name": "skEdit",
+     "aliases": [
+      "sk Edit"
+     ]
+    },
+    {
+     "name": "Espresso",
+     "aliases": [
+      "Espresso editor",
+      "MacRabbit Espresso"
+     ]
+    },
+    {
+     "name": "SimpleText",
+     "aliases": [
+      "Simple Text"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/awesome-mac",
+     "path": "README.md",
+     "why": "Mac apps by type, with a text editors section"
+    },
+    {
+     "kind": "github",
+     "ref": "serhii-londar/open-source-mac-os-apps",
+     "path": "README.md",
+     "why": "Open-source Mac apps with an editors section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS text editors",
+     "path": "",
+     "why": "Mac editor category"
+    }
+   ]
+  },
+  {
+   "kind": "Editors of hobby and alternative operating systems",
+   "why": "They live in each system's own source tree or ports collection, not in FreeBSD, Nix or general Wikipedia lists.",
+   "answers": [
+    {
+     "name": "StyledEdit",
+     "aliases": [
+      "Styled Edit",
+      "Haiku StyledEdit"
+     ]
+    },
+    {
+     "name": "Pe",
+     "aliases": [
+      "Programmer's Editor",
+      "Pe editor"
+     ]
+    },
+    {
+     "name": "Koder",
+     "aliases": [
+      "Koder for Haiku"
+     ]
+    },
+    {
+     "name": "bim",
+     "aliases": [
+      "ToaruOS bim"
+     ]
+    },
+    {
+     "name": "Sodium",
+     "aliases": [
+      "Redox Sodium"
+     ]
+    },
+    {
+     "name": "Tinypad",
+     "aliases": [
+      "KolibriOS Tinypad"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "haikuports/haikuports",
+     "path": "app-editors",
+     "why": "Haiku's editor ports directory"
+    },
+    {
+     "kind": "github",
+     "ref": "haiku/haiku",
+     "path": "src/apps",
+     "why": "Haiku's bundled apps, including StyledEdit"
+    }
+   ]
+  }
+ ]
+}

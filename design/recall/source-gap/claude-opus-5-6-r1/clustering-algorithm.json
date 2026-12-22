@@ -1,0 +1,649 @@
+{
+ "cid": "clustering-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Data-stream and online clustering algorithms",
+   "why": "scikit-learn is batch-oriented and Wikipedia covers streaming clustering in one overview article rather than one page per algorithm.",
+   "answers": [
+    {
+     "name": "CluStream",
+     "aliases": [
+      "Clu Stream"
+     ]
+    },
+    {
+     "name": "DenStream",
+     "aliases": [
+      "Den Stream"
+     ]
+    },
+    {
+     "name": "D-Stream",
+     "aliases": [
+      "DStream"
+     ]
+    },
+    {
+     "name": "ClusTree",
+     "aliases": [
+      "Clus Tree"
+     ]
+    },
+    {
+     "name": "StreamKM++",
+     "aliases": [
+      "StreamKM",
+      "Stream KM++"
+     ]
+    },
+    {
+     "name": "DBSTREAM",
+     "aliases": [
+      "DB-Stream"
+     ]
+    },
+    {
+     "name": "HPStream",
+     "aliases": [
+      "HP Stream"
+     ]
+    },
+    {
+     "name": "STREAM",
+     "aliases": [
+      "STREAM algorithm",
+      "LSEARCH"
+     ]
+    },
+    {
+     "name": "evoStream",
+     "aliases": [
+      "evo stream"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "online-ml/river",
+     "path": "river/cluster",
+     "why": "one file per stream clusterer"
+    },
+    {
+     "kind": "github",
+     "ref": "Waikato/moa",
+     "path": "moa/src/main/java/moa/clusterers",
+     "why": "MOA stream clusterers by directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/packages/stream/index.html",
+     "path": "",
+     "why": "R stream package, lists implemented algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Subspace, projected and correlation clustering algorithms",
+   "why": "These live in data-mining papers and the ELKI toolkit; scikit-learn implements none and Wikipedia folds them into overview articles.",
+   "answers": [
+    {
+     "name": "SUBCLU",
+     "aliases": [
+      "density-connected subspace clustering"
+     ]
+    },
+    {
+     "name": "PreDeCon",
+     "aliases": [
+      "subspace preference weighted density connected clustering"
+     ]
+    },
+    {
+     "name": "ORCLUS",
+     "aliases": [
+      "arbitrarily oriented projected cluster generation"
+     ]
+    },
+    {
+     "name": "4C",
+     "aliases": [
+      "computing correlation connected clusters",
+      "4C algorithm"
+     ]
+    },
+    {
+     "name": "ERiC",
+     "aliases": [
+      "ERiC algorithm"
+     ]
+    },
+    {
+     "name": "HiSC",
+     "aliases": [
+      "hierarchical subspace clustering"
+     ]
+    },
+    {
+     "name": "DiSH",
+     "aliases": [
+      "detecting subspace cluster hierarchies"
+     ]
+    },
+    {
+     "name": "P3C",
+     "aliases": [
+      "P3C algorithm"
+     ]
+    },
+    {
+     "name": "MAFIA",
+     "aliases": [
+      "MAFIA clustering"
+     ]
+    },
+    {
+     "name": "ENCLUS",
+     "aliases": [
+      "entropy-based subspace clustering"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://elki-project.github.io/algorithms/",
+     "path": "",
+     "why": "ELKI's list of implemented algorithms with subspace and correlation sections"
+    },
+    {
+     "kind": "github",
+     "ref": "elki-project/elki",
+     "path": "elki-clustering/src/main/java/elki/clustering",
+     "why": "class files grouped by clustering family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Clustering_high-dimensional_data",
+     "path": "",
+     "why": "overview naming subspace and projected methods"
+    }
+   ]
+  },
+  {
+   "kind": "Deep neural clustering methods",
+   "why": "They are recent paper-named methods needing deep learning frameworks, which scikit-learn excludes and Wikipedia rarely gives articles.",
+   "answers": [
+    {
+     "name": "Deep Embedded Clustering",
+     "aliases": [
+      "DEC"
+     ]
+    },
+    {
+     "name": "Improved Deep Embedded Clustering",
+     "aliases": [
+      "IDEC"
+     ]
+    },
+    {
+     "name": "DeepCluster",
+     "aliases": [
+      "Deep Cluster"
+     ]
+    },
+    {
+     "name": "Variational Deep Embedding",
+     "aliases": [
+      "VaDE"
+     ]
+    },
+    {
+     "name": "Deep Clustering Network",
+     "aliases": [
+      "DCN"
+     ]
+    },
+    {
+     "name": "JULE",
+     "aliases": [
+      "Joint Unsupervised Learning"
+     ]
+    },
+    {
+     "name": "Invariant Information Clustering",
+     "aliases": [
+      "IIC"
+     ]
+    },
+    {
+     "name": "SCAN",
+     "aliases": [
+      "Semantic Clustering by Adopting Nearest neighbors"
+     ]
+    },
+    {
+     "name": "SpectralNet",
+     "aliases": [
+      "Spectral Net"
+     ]
+    },
+    {
+     "name": "Contrastive Clustering",
+     "aliases": [
+      "CC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zhoushengisnoob/DeepClustering",
+     "path": "README.md",
+     "why": "paper list of deep clustering methods"
+    },
+    {
+     "kind": "github",
+     "ref": "collinleiber/ClustPy",
+     "path": "clustpy/deep",
+     "why": "one file per deep clustering algorithm"
+    }
+   ]
+  },
+  {
+   "kind": "Bioinformatics sequence and single-cell clustering algorithms",
+   "why": "They are published as biology tools, so they sit outside a general ML library and under bioinformatics categories on Wikipedia.",
+   "answers": [
+    {
+     "name": "CD-HIT",
+     "aliases": [
+      "CDHIT"
+     ]
+    },
+    {
+     "name": "UCLUST",
+     "aliases": [
+      "U-CLUST"
+     ]
+    },
+    {
+     "name": "Linclust",
+     "aliases": [
+      "MMseqs2 Linclust"
+     ]
+    },
+    {
+     "name": "PhenoGraph",
+     "aliases": [
+      "Pheno Graph"
+     ]
+    },
+    {
+     "name": "FlowSOM",
+     "aliases": [
+      "Flow SOM"
+     ]
+    },
+    {
+     "name": "SC3",
+     "aliases": [
+      "single-cell consensus clustering"
+     ]
+    },
+    {
+     "name": "BLASTClust",
+     "aliases": [
+      "BLAST Clust"
+     ]
+    },
+    {
+     "name": "CLICK",
+     "aliases": [
+      "Cluster Identification via Connectivity Kernels"
+     ]
+    },
+    {
+     "name": "MCODE",
+     "aliases": [
+      "Molecular Complex Detection"
+     ]
+    },
+    {
+     "name": "SPICi",
+     "aliases": [
+      "Speed and Performance In Clustering"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sequence_clustering",
+     "path": "",
+     "why": "lists sequence clustering algorithms and packages"
+    },
+    {
+     "kind": "github",
+     "ref": "seandavi/awesome-single-cell",
+     "path": "README.md",
+     "why": "software list with cell clustering tools"
+    }
+   ]
+  },
+  {
+   "kind": "Biclustering and co-clustering algorithms",
+   "why": "scikit-learn ships only two spectral variants and Wikipedia treats the rest inside a single Biclustering article.",
+   "answers": [
+    {
+     "name": "Cheng and Church",
+     "aliases": [
+      "Cheng-Church algorithm",
+      "CC biclustering"
+     ]
+    },
+    {
+     "name": "Plaid model",
+     "aliases": [
+      "plaid models",
+      "plaid biclustering"
+     ]
+    },
+    {
+     "name": "BiMax",
+     "aliases": [
+      "Bimax algorithm"
+     ]
+    },
+    {
+     "name": "FABIA",
+     "aliases": [
+      "Factor Analysis for Bicluster Acquisition"
+     ]
+    },
+    {
+     "name": "QUBIC",
+     "aliases": [
+      "Qualitative Biclustering"
+     ]
+    },
+    {
+     "name": "SAMBA",
+     "aliases": [
+      "Statistical-Algorithmic Method for Bicluster Analysis"
+     ]
+    },
+    {
+     "name": "ISA",
+     "aliases": [
+      "Iterative Signature Algorithm"
+     ]
+    },
+    {
+     "name": "xMOTIFs",
+     "aliases": [
+      "xMOTIF",
+      "conserved gene expression motifs"
+     ]
+    },
+    {
+     "name": "OPSM",
+     "aliases": [
+      "Order-Preserving Submatrix"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Biclustering",
+     "path": "",
+     "why": "names most published biclustering algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/packages/biclust/index.html",
+     "path": "",
+     "why": "R package covering several biclustering methods"
+    }
+   ]
+  },
+  {
+   "kind": "Categorical, mixed-data and transactional clustering algorithms",
+   "why": "scikit-learn's clusterers assume numeric features and most of these are known only from database-conference papers or small packages.",
+   "answers": [
+    {
+     "name": "k-prototypes",
+     "aliases": [
+      "k prototypes"
+     ]
+    },
+    {
+     "name": "CACTUS",
+     "aliases": [
+      "Clustering Categorical Data Using Summaries"
+     ]
+    },
+    {
+     "name": "COOLCAT",
+     "aliases": [
+      "COOLCAT algorithm"
+     ]
+    },
+    {
+     "name": "STIRR",
+     "aliases": [
+      "STIRR algorithm"
+     ]
+    },
+    {
+     "name": "LIMBO",
+     "aliases": [
+      "scalable information bottleneck clustering"
+     ]
+    },
+    {
+     "name": "CLOPE",
+     "aliases": [
+      "Clustering with sLOPE"
+     ]
+    },
+    {
+     "name": "Squeezer",
+     "aliases": [
+      "Squeezer algorithm"
+     ]
+    },
+    {
+     "name": "TwoStep cluster",
+     "aliases": [
+      "SPSS TwoStep",
+      "two-step clustering"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nicodv/kmodes",
+     "path": "README.rst",
+     "why": "k-modes and k-prototypes implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/views/Cluster.html",
+     "path": "",
+     "why": "CRAN cluster task view, with categorical and mixed-data packages"
+    }
+   ]
+  },
+  {
+   "kind": "Fuzzy, possibilistic and rough clustering variants",
+   "why": "scikit-learn has no fuzzy clustering and Wikipedia covers the family mostly through one fuzzy clustering article.",
+   "answers": [
+    {
+     "name": "Gustafson-Kessel",
+     "aliases": [
+      "Gustafson-Kessel algorithm",
+      "GK clustering"
+     ]
+    },
+    {
+     "name": "Gath-Geva",
+     "aliases": [
+      "Gath-Geva algorithm",
+      "fuzzy maximum likelihood clustering"
+     ]
+    },
+    {
+     "name": "Possibilistic c-means",
+     "aliases": [
+      "PCM"
+     ]
+    },
+    {
+     "name": "Possibilistic fuzzy c-means",
+     "aliases": [
+      "PFCM"
+     ]
+    },
+    {
+     "name": "Rough k-means",
+     "aliases": [
+      "rough c-means"
+     ]
+    },
+    {
+     "name": "FANNY",
+     "aliases": [
+      "Fuzzy Analysis Clustering"
+     ]
+    },
+    {
+     "name": "Kernel fuzzy c-means",
+     "aliases": [
+      "KFCM"
+     ]
+    },
+    {
+     "name": "Evidential c-means",
+     "aliases": [
+      "ECM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/packages/fclust/index.html",
+     "path": "",
+     "why": "R fuzzy clustering package"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/packages/ppclust/index.html",
+     "path": "",
+     "why": "probabilistic and possibilistic clustering algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/views/Cluster.html",
+     "path": "",
+     "why": "task view with fuzzy clustering packages"
+    }
+   ]
+  },
+  {
+   "kind": "Accelerated and named k-means variants",
+   "why": "The sources name k-means as one entry, while its published speedups and extensions appear as solver options or only in papers and other toolkits.",
+   "answers": [
+    {
+     "name": "Elkan's algorithm",
+     "aliases": [
+      "Elkan k-means",
+      "Elkan"
+     ]
+    },
+    {
+     "name": "Hamerly's algorithm",
+     "aliases": [
+      "Hamerly k-means",
+      "Hamerly"
+     ]
+    },
+    {
+     "name": "Yinyang k-means",
+     "aliases": [
+      "Yin-Yang k-means"
+     ]
+    },
+    {
+     "name": "Hartigan-Wong",
+     "aliases": [
+      "Hartigan-Wong algorithm",
+      "Hartigan-Wong k-means"
+     ]
+    },
+    {
+     "name": "X-means",
+     "aliases": [
+      "xmeans"
+     ]
+    },
+    {
+     "name": "G-means",
+     "aliases": [
+      "Gaussian-means",
+      "gmeans"
+     ]
+    },
+    {
+     "name": "Spherical k-means",
+     "aliases": [
+      "skmeans"
+     ]
+    },
+    {
+     "name": "Kernel k-means",
+     "aliases": [
+      "kernel kmeans"
+     ]
+    },
+    {
+     "name": "ISODATA",
+     "aliases": [
+      "Iterative Self-Organizing Data Analysis Technique"
+     ]
+    },
+    {
+     "name": "k-means||",
+     "aliases": [
+      "scalable k-means++",
+      "k-means parallel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "elki-project/elki",
+     "path": "elki-clustering/src/main/java/elki/clustering/kmeans",
+     "why": "one class per k-means variant"
+    },
+    {
+     "kind": "github",
+     "ref": "annoviko/pyclustering",
+     "path": "pyclustering/cluster",
+     "why": "one module per algorithm, including x-means and g-means"
+    },
+    {
+     "kind": "github",
+     "ref": "mlpack/mlpack",
+     "path": "src/mlpack/methods/kmeans",
+     "why": "Elkan, Hamerly and other Lloyd variants"
+    }
+   ]
+  }
+ ]
+}

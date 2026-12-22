@@ -1,0 +1,626 @@
+{
+ "cid": "language-designer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Designers of recent independent languages (2005 onward)",
+   "why": "Wikipedia people categories need a biography article, and most modern language creators appear only in their language's infobox or repo.",
+   "answers": [
+    {
+     "name": "Louis Pilfold",
+     "aliases": [
+      "Pilfold",
+      "lpil"
+     ]
+    },
+    {
+     "name": "Ginger Bill",
+     "aliases": [
+      "Bill Hall",
+      "gingerBill"
+     ]
+    },
+    {
+     "name": "Andreas Rumpf",
+     "aliases": [
+      "Rumpf",
+      "Araq"
+     ]
+    },
+    {
+     "name": "Ary Borenszweig",
+     "aliases": [
+      "Borenszweig",
+      "asterite"
+     ]
+    },
+    {
+     "name": "Evan Czaplicki",
+     "aliases": [
+      "Czaplicki"
+     ]
+    },
+    {
+     "name": "Alexander Medvednikov",
+     "aliases": [
+      "Alex Medvednikov",
+      "Medvednikov"
+     ]
+    },
+    {
+     "name": "Richard Feldman",
+     "aliases": [
+      "Feldman",
+      "rtfeldman"
+     ]
+    },
+    {
+     "name": "Sylvan Clebsch",
+     "aliases": [
+      "Clebsch"
+     ]
+    },
+    {
+     "name": "Nicolas Cannasse",
+     "aliases": [
+      "Cannasse"
+     ]
+    },
+    {
+     "name": "Calvin Rose",
+     "aliases": [
+      "bakpakin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "creators field per language"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_programming_languages",
+     "path": "",
+     "why": "chief developer column by year"
+    }
+   ]
+  },
+  {
+   "kind": "Esoteric language designers",
+   "why": "Esolang authors are hobbyists or students documented on the esolangs wiki, rarely with a Wikipedia biography to categorise.",
+   "answers": [
+    {
+     "name": "Don Woods",
+     "aliases": [
+      "Donald R. Woods",
+      "Donald Woods"
+     ]
+    },
+    {
+     "name": "James M. Lyon",
+     "aliases": [
+      "James Lyon",
+      "Jim Lyon"
+     ]
+    },
+    {
+     "name": "Ben Olmstead",
+     "aliases": [
+      "Olmstead"
+     ]
+    },
+    {
+     "name": "David Madore",
+     "aliases": [
+      "Madore"
+     ]
+    },
+    {
+     "name": "Wouter van Oortmerssen",
+     "aliases": [
+      "van Oortmerssen",
+      "Aardappel"
+     ]
+    },
+    {
+     "name": "Daniel Temkin",
+     "aliases": [
+      "Temkin"
+     ]
+    },
+    {
+     "name": "Dylan Beattie",
+     "aliases": [
+      "Beattie"
+     ]
+    },
+    {
+     "name": "Lauri Hartikka",
+     "aliases": [
+      "Hartikka"
+     ]
+    },
+    {
+     "name": "Adam Lindsay",
+     "aliases": []
+    },
+    {
+     "name": "Jon Åslund",
+     "aliases": [
+      "Jon Aslund"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Esoteric_programming_language",
+     "path": "",
+     "why": "names creators of the best-known esolangs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "creators field includes esolangs"
+    }
+   ]
+  },
+  {
+   "kind": "Early autocode and 1950s-60s language designers",
+   "why": "These pioneers are filed as mathematicians, engineers or computer scientists by nationality, not as programmers or language designers.",
+   "answers": [
+    {
+     "name": "Alick Glennie",
+     "aliases": [
+      "Glennie"
+     ]
+    },
+    {
+     "name": "Tony Brooker",
+     "aliases": [
+      "Ralph Anthony Brooker",
+      "R. A. Brooker"
+     ]
+    },
+    {
+     "name": "Heinz Rutishauser",
+     "aliases": [
+      "Rutishauser"
+     ]
+    },
+    {
+     "name": "Corrado Böhm",
+     "aliases": [
+      "Corrado Bohm",
+      "Corrado Boehm"
+     ]
+    },
+    {
+     "name": "J. Halcombe Laning",
+     "aliases": [
+      "Hal Laning",
+      "Laning"
+     ]
+    },
+    {
+     "name": "Charles Katz",
+     "aliases": []
+    },
+    {
+     "name": "Jules Schwartz",
+     "aliases": [
+      "Jules I. Schwartz"
+     ]
+    },
+    {
+     "name": "Victor Yngve",
+     "aliases": [
+      "Yngve"
+     ]
+    },
+    {
+     "name": "Calvin Mooers",
+     "aliases": [
+      "Mooers"
+     ]
+    },
+    {
+     "name": "Christopher Strachey",
+     "aliases": [
+      "Strachey"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_programming_languages",
+     "path": "",
+     "why": "developer column from the 1940s on"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "creators of historical languages"
+    }
+   ]
+  },
+  {
+   "kind": "Shell, stylesheet, configuration and query language designers",
+   "why": "Their creators are categorised as web, Unix or business figures, or have no article, because the languages are not general-purpose.",
+   "answers": [
+    {
+     "name": "Jeffrey Snover",
+     "aliases": [
+      "Snover"
+     ]
+    },
+    {
+     "name": "Paul Falstad",
+     "aliases": [
+      "Falstad"
+     ]
+    },
+    {
+     "name": "Axel Liljencrantz",
+     "aliases": [
+      "Liljencrantz"
+     ]
+    },
+    {
+     "name": "Håkon Wium Lie",
+     "aliases": [
+      "Hakon Wium Lie",
+      "Wium Lie"
+     ]
+    },
+    {
+     "name": "Bert Bos",
+     "aliases": []
+    },
+    {
+     "name": "Hampton Catlin",
+     "aliases": [
+      "Catlin"
+     ]
+    },
+    {
+     "name": "Eelco Dolstra",
+     "aliases": [
+      "Dolstra"
+     ]
+    },
+    {
+     "name": "Stephen Dolan",
+     "aliases": []
+    },
+    {
+     "name": "Marcel van Lohuizen",
+     "aliases": [
+      "van Lohuizen"
+     ]
+    },
+    {
+     "name": "Gabriella Gonzalez",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "covers shell, style, config and query languages with creators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+     "path": "",
+     "why": "enumerates shells"
+    }
+   ]
+  },
+  {
+   "kind": "Proof assistant and dependently typed language designers",
+   "why": "Many are European academics filed under logicians or university staff, or lacking articles, and not all are ACM Fellows.",
+   "answers": [
+    {
+     "name": "Leonardo de Moura",
+     "aliases": [
+      "Leo de Moura",
+      "de Moura"
+     ]
+    },
+    {
+     "name": "Ulf Norell",
+     "aliases": [
+      "Norell"
+     ]
+    },
+    {
+     "name": "Edwin Brady",
+     "aliases": [
+      "Brady"
+     ]
+    },
+    {
+     "name": "Thierry Coquand",
+     "aliases": [
+      "Coquand"
+     ]
+    },
+    {
+     "name": "Gérard Huet",
+     "aliases": [
+      "Gerard Huet",
+      "Huet"
+     ]
+    },
+    {
+     "name": "Conor McBride",
+     "aliases": [
+      "McBride"
+     ]
+    },
+    {
+     "name": "K. Rustan M. Leino",
+     "aliases": [
+      "Rustan Leino",
+      "Leino"
+     ]
+    },
+    {
+     "name": "Nikhil Swamy",
+     "aliases": [
+      "Swamy"
+     ]
+    },
+    {
+     "name": "Daan Leijen",
+     "aliases": [
+      "Leijen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Proof_assistant",
+     "path": "",
+     "why": "comparison table with developers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "creators of academic languages"
+    }
+   ]
+  },
+  {
+   "kind": "Music, audio and creative-coding language designers",
+   "why": "They are categorised as composers, musicians or artists rather than programmers.",
+   "answers": [
+    {
+     "name": "Miller Puckette",
+     "aliases": [
+      "Puckette"
+     ]
+    },
+    {
+     "name": "Barry Vercoe",
+     "aliases": [
+      "Vercoe"
+     ]
+    },
+    {
+     "name": "James McCartney",
+     "aliases": []
+    },
+    {
+     "name": "Ge Wang",
+     "aliases": []
+    },
+    {
+     "name": "Alex McLean",
+     "aliases": [
+      "Yaxu"
+     ]
+    },
+    {
+     "name": "Yann Orlarey",
+     "aliases": [
+      "Orlarey"
+     ]
+    },
+    {
+     "name": "Casey Reas",
+     "aliases": [
+      "C. E. B. Reas",
+      "Reas"
+     ]
+    },
+    {
+     "name": "Ben Fry",
+     "aliases": [
+      "Benjamin Fry"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_audio_programming_languages",
+     "path": "",
+     "why": "enumerates audio languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "creators field for audio and visual languages"
+    }
+   ]
+  },
+  {
+   "kind": "Educational and game-making language designers",
+   "why": "They are filed as educators, education researchers or game developers, outside the language and compiler categories.",
+   "answers": [
+    {
+     "name": "Mitchel Resnick",
+     "aliases": [
+      "Mitch Resnick",
+      "Resnick"
+     ]
+    },
+    {
+     "name": "Cynthia Solomon",
+     "aliases": []
+    },
+    {
+     "name": "Wally Feurzeig",
+     "aliases": [
+      "Wallace Feurzeig",
+      "Feurzeig"
+     ]
+    },
+    {
+     "name": "Uri Wilensky",
+     "aliases": [
+      "Wilensky"
+     ]
+    },
+    {
+     "name": "Felienne Hermans",
+     "aliases": [
+      "Felienne"
+     ]
+    },
+    {
+     "name": "Richard E. Pattis",
+     "aliases": [
+      "Richard Pattis",
+      "Rich Pattis"
+     ]
+    },
+    {
+     "name": "Jens Mönig",
+     "aliases": [
+      "Jens Moenig",
+      "Jens Monig"
+     ]
+    },
+    {
+     "name": "Graham Nelson",
+     "aliases": []
+    },
+    {
+     "name": "Mark Overmars",
+     "aliases": [
+      "Overmars"
+     ]
+    },
+    {
+     "name": "Tim Sweeney",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_educational_programming_languages",
+     "path": "",
+     "why": "enumerates teaching languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "creators field for teaching and game languages"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware, GPU and smart-contract language designers",
+   "why": "They are filed under electrical engineering, graphics or cryptocurrency, or have no biography at all.",
+   "answers": [
+    {
+     "name": "Phil Moorby",
+     "aliases": [
+      "Philip Moorby",
+      "Moorby"
+     ]
+    },
+    {
+     "name": "Prabhu Goel",
+     "aliases": []
+    },
+    {
+     "name": "Jonathan Bachrach",
+     "aliases": [
+      "Bachrach"
+     ]
+    },
+    {
+     "name": "Ian Buck",
+     "aliases": []
+    },
+    {
+     "name": "Jonathan Ragan-Kelley",
+     "aliases": [
+      "Ragan-Kelley"
+     ]
+    },
+    {
+     "name": "Gavin Wood",
+     "aliases": []
+    },
+    {
+     "name": "Christian Reitwiessner",
+     "aliases": [
+      "Christian Reitwießner",
+      "Reitwiessner"
+     ]
+    },
+    {
+     "name": "Vitalik Buterin",
+     "aliases": [
+      "Buterin"
+     ]
+    },
+    {
+     "name": "Sam Blackshear",
+     "aliases": [
+      "Blackshear"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "creators field for HDL, GPU and contract languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hardware_description_language",
+     "path": "",
+     "why": "HDL history and list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Solidity",
+     "path": "",
+     "why": "names Solidity's designers"
+    }
+   ]
+  }
+ ]
+}

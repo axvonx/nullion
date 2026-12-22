@@ -1,0 +1,568 @@
+{
+ "cid": "network-protocol",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "RFC-only experimental and historic protocols (1970s-1990s)",
+   "why": "Dissectors cover protocols still seen in captures and Wikipedia covers notable ones, so protocols that live only in an old RFC appear in neither.",
+   "answers": [
+    {
+     "name": "NETBLT",
+     "aliases": [
+      "Network Block Transfer",
+      "Bulk Data Transfer Protocol"
+     ]
+    },
+    {
+     "name": "VMTP",
+     "aliases": [
+      "Versatile Message Transaction Protocol"
+     ]
+    },
+    {
+     "name": "Reliable Data Protocol",
+     "aliases": [
+      "RDP"
+     ]
+    },
+    {
+     "name": "Internet Reliable Transaction Protocol",
+     "aliases": [
+      "IRTP"
+     ]
+    },
+    {
+     "name": "Host Monitoring Protocol",
+     "aliases": [
+      "HMP"
+     ]
+    },
+    {
+     "name": "Network Voice Protocol",
+     "aliases": [
+      "NVP",
+      "NVP-II"
+     ]
+    },
+    {
+     "name": "Resource Location Protocol",
+     "aliases": [
+      "RLP"
+     ]
+    },
+    {
+     "name": "Simple File Transfer Protocol",
+     "aliases": [
+      "RFC 913 SFTP"
+     ]
+    },
+    {
+     "name": "Coherent File Distribution Protocol",
+     "aliases": [
+      "CFDP"
+     ]
+    },
+    {
+     "name": "SUPDUP",
+     "aliases": [
+      "SUPDUP protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "every RFC title, including Historic and Experimental"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-protocol-numbers.csv",
+     "path": "",
+     "why": "IP protocol numbers with full names"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptographic, authentication and key-exchange protocols",
+   "why": "Wikipedia files these under cryptography categories rather than network protocols, and they usually run inside another protocol so have no dissector file.",
+   "answers": [
+    {
+     "name": "Signal Protocol",
+     "aliases": [
+      "TextSecure Protocol",
+      "Axolotl"
+     ]
+    },
+    {
+     "name": "Off-the-Record Messaging",
+     "aliases": [
+      "OTR"
+     ]
+    },
+    {
+     "name": "Noise Protocol Framework",
+     "aliases": [
+      "Noise",
+      "Noise protocol"
+     ]
+    },
+    {
+     "name": "Messaging Layer Security",
+     "aliases": [
+      "MLS"
+     ]
+    },
+    {
+     "name": "OAuth",
+     "aliases": [
+      "OAuth 2.0",
+      "OAuth2"
+     ]
+    },
+    {
+     "name": "OpenID Connect",
+     "aliases": [
+      "OIDC"
+     ]
+    },
+    {
+     "name": "Secure Remote Password protocol",
+     "aliases": [
+      "SRP"
+     ]
+    },
+    {
+     "name": "Needham-Schroeder protocol",
+     "aliases": [
+      "Needham-Schroeder"
+     ]
+    },
+    {
+     "name": "ACME",
+     "aliases": [
+      "Automatic Certificate Management Environment"
+     ]
+    },
+    {
+     "name": "SCEP",
+     "aliases": [
+      "Simple Certificate Enrollment Protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic protocols",
+     "path": "",
+     "why": "lists cryptographic protocol articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Authentication protocols",
+     "path": "",
+     "why": "lists authentication protocol articles"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial, building and home automation protocols",
+   "why": "Many run on serial buses, powerline or proprietary radio that Wireshark does not capture, and Wikipedia files them under automation.",
+   "answers": [
+    {
+     "name": "PROFIBUS",
+     "aliases": [
+      "Process Field Bus"
+     ]
+    },
+    {
+     "name": "LonTalk",
+     "aliases": [
+      "LonWorks protocol"
+     ]
+    },
+    {
+     "name": "X10",
+     "aliases": [
+      "X10 protocol"
+     ]
+    },
+    {
+     "name": "Insteon",
+     "aliases": []
+    },
+    {
+     "name": "HART",
+     "aliases": [
+      "Highway Addressable Remote Transducer",
+      "HART Protocol"
+     ]
+    },
+    {
+     "name": "DALI",
+     "aliases": [
+      "Digital Addressable Lighting Interface"
+     ]
+    },
+    {
+     "name": "Meter-Bus",
+     "aliases": [
+      "M-Bus"
+     ]
+    },
+    {
+     "name": "Interbus",
+     "aliases": [
+      "INTERBUS"
+     ]
+    },
+    {
+     "name": "EnOcean",
+     "aliases": []
+    },
+    {
+     "name": "CC-Link",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_automation_protocols",
+     "path": "",
+     "why": "enumerates automation protocols by use"
+    }
+   ]
+  },
+  {
+   "kind": "Decentralised, social-web and small-web protocols",
+   "why": "They are community or W3C specifications carried over HTTP, WebSocket or TLS, so they rarely get a dissector and are filed under social or peer-to-peer topics.",
+   "answers": [
+    {
+     "name": "ActivityPub",
+     "aliases": []
+    },
+    {
+     "name": "AT Protocol",
+     "aliases": [
+      "ATProto",
+      "Authenticated Transfer Protocol"
+     ]
+    },
+    {
+     "name": "Nostr",
+     "aliases": [
+      "Notes and Other Stuff Transmitted by Relays"
+     ]
+    },
+    {
+     "name": "Matrix",
+     "aliases": [
+      "Matrix protocol"
+     ]
+    },
+    {
+     "name": "Gemini",
+     "aliases": [
+      "Gemini protocol"
+     ]
+    },
+    {
+     "name": "Secure Scuttlebutt",
+     "aliases": [
+      "SSB",
+      "Scuttlebutt"
+     ]
+    },
+    {
+     "name": "OStatus",
+     "aliases": []
+    },
+    {
+     "name": "WebFinger",
+     "aliases": []
+    },
+    {
+     "name": "Webmention",
+     "aliases": []
+    },
+    {
+     "name": "Micropub",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+     "path": "",
+     "why": "tables of social networking protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/TR/social-web-protocols/",
+     "path": "",
+     "why": "W3C overview naming the social web protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Modem and BBS file transfer protocols",
+   "why": "They ran over dial-up serial lines, outside packet capture, and Wikipedia puts them in a BBS category.",
+   "answers": [
+    {
+     "name": "XMODEM",
+     "aliases": []
+    },
+    {
+     "name": "YMODEM",
+     "aliases": []
+    },
+    {
+     "name": "ZMODEM",
+     "aliases": []
+    },
+    {
+     "name": "Kermit",
+     "aliases": [
+      "Kermit protocol"
+     ]
+    },
+    {
+     "name": "Punter",
+     "aliases": [
+      "Punter protocol"
+     ]
+    },
+    {
+     "name": "SEAlink",
+     "aliases": []
+    },
+    {
+     "name": "BiModem",
+     "aliases": []
+    },
+    {
+     "name": "HS/Link",
+     "aliases": [
+      "HSLink"
+     ]
+    },
+    {
+     "name": "LeechModem",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:BBS file transfer protocols",
+     "path": "",
+     "why": "lists dial-up transfer protocols"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines protocols of the dial-up era"
+    }
+   ]
+  },
+  {
+   "kind": "Recent IETF and AI-agent protocols",
+   "why": "They are new, encrypted or layered on HTTP and QUIC, so articles and dissectors lag behind the specifications.",
+   "answers": [
+    {
+     "name": "Model Context Protocol",
+     "aliases": [
+      "MCP"
+     ]
+    },
+    {
+     "name": "Agent2Agent",
+     "aliases": [
+      "A2A",
+      "Agent2Agent Protocol"
+     ]
+    },
+    {
+     "name": "Oblivious HTTP",
+     "aliases": [
+      "OHTTP"
+     ]
+    },
+    {
+     "name": "DNS over QUIC",
+     "aliases": [
+      "DoQ"
+     ]
+    },
+    {
+     "name": "JMAP",
+     "aliases": [
+      "JSON Meta Application Protocol"
+     ]
+    },
+    {
+     "name": "RDAP",
+     "aliases": [
+      "Registration Data Access Protocol"
+     ]
+    },
+    {
+     "name": "Network Time Security",
+     "aliases": [
+      "NTS"
+     ]
+    },
+    {
+     "name": "WHIP",
+     "aliases": [
+      "WebRTC-HTTP Ingestion Protocol"
+     ]
+    },
+    {
+     "name": "WebTransport",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "recent RFC titles name the IETF members"
+    },
+    {
+     "kind": "url",
+     "ref": "https://datatracker.ietf.org/wg/",
+     "path": "",
+     "why": "active working groups, often named after new protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Ad hoc and mesh routing protocols",
+   "why": "Many come from research papers and appear only in a Wikipedia list article, not as category members or dissectors.",
+   "answers": [
+    {
+     "name": "DSDV",
+     "aliases": [
+      "Destination-Sequenced Distance Vector",
+      "Destination-Sequenced Distance Vector routing"
+     ]
+    },
+    {
+     "name": "Dynamic Source Routing",
+     "aliases": [
+      "DSR"
+     ]
+    },
+    {
+     "name": "TORA",
+     "aliases": [
+      "Temporally Ordered Routing Algorithm"
+     ]
+    },
+    {
+     "name": "Zone Routing Protocol",
+     "aliases": [
+      "ZRP"
+     ]
+    },
+    {
+     "name": "TBRPF",
+     "aliases": [
+      "Topology Broadcast based on Reverse-Path Forwarding"
+     ]
+    },
+    {
+     "name": "Hazy Sighted Link State",
+     "aliases": [
+      "HSLS",
+      "Hazy Sighted Link State Routing Protocol"
+     ]
+    },
+    {
+     "name": "HWMP",
+     "aliases": [
+      "Hybrid Wireless Mesh Protocol"
+     ]
+    },
+    {
+     "name": "Associativity-Based Routing",
+     "aliases": [
+      "ABR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+     "path": "",
+     "why": "enumerates ad hoc routing protocols by type"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ad hoc routing protocols",
+     "path": "",
+     "why": "articles on ad hoc routing protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Amateur radio data protocols",
+   "why": "They run over radio links rather than computer networks, so they are filed under amateur radio and mostly lack dissectors.",
+   "answers": [
+    {
+     "name": "APRS",
+     "aliases": [
+      "Automatic Packet Reporting System"
+     ]
+    },
+    {
+     "name": "PACTOR",
+     "aliases": []
+    },
+    {
+     "name": "D-STAR",
+     "aliases": [
+      "Digital Smart Technologies for Amateur Radio"
+     ]
+    },
+    {
+     "name": "FX.25",
+     "aliases": []
+    },
+    {
+     "name": "AMTOR",
+     "aliases": [
+      "Amateur Teleprinting Over Radio"
+     ]
+    },
+    {
+     "name": "FT8",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Packet radio",
+     "path": "",
+     "why": "lists packet radio systems and protocols"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amateur radio digital modes",
+     "path": "",
+     "why": "may list the digital modes together"
+    }
+   ]
+  }
+ ]
+}

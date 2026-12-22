@@ -1,0 +1,626 @@
+{
+ "cid": "media-player",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Closed-source Windows freeware and shareware players",
+   "why": "The package sources are Linux, Android and Amiga repositories, and the Wikipedia categories only list players notable enough for an article.",
+   "answers": [
+    {
+     "name": "PotPlayer",
+     "aliases": [
+      "Daum PotPlayer",
+      "Pot Player"
+     ]
+    },
+    {
+     "name": "AIMP",
+     "aliases": [
+      "AIMP3"
+     ]
+    },
+    {
+     "name": "MusicBee",
+     "aliases": [
+      "Music Bee"
+     ]
+    },
+    {
+     "name": "1by1",
+     "aliases": [
+      "1by1 Directory Player"
+     ]
+    },
+    {
+     "name": "Zoom Player",
+     "aliases": [
+      "Zoom Player MAX"
+     ]
+    },
+    {
+     "name": "BS.Player",
+     "aliases": [
+      "BSPlayer",
+      "BS Player"
+     ]
+    },
+    {
+     "name": "GOM Player",
+     "aliases": [
+      "GOM",
+      "Gretech Online Movie Player"
+     ]
+    },
+    {
+     "name": "Screenbox",
+     "aliases": [
+      "Screenbox Media Player"
+     ]
+    },
+    {
+     "name": "Dopamine",
+     "aliases": [
+      "Dopamine music player"
+     ]
+    },
+    {
+     "name": "MPC-BE",
+     "aliases": [
+      "Media Player Classic Black Edition"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ScoopInstaller/Extras",
+     "path": "bucket",
+     "why": "Windows desktop app manifests, including freeware players"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
+     "path": "",
+     "why": "tables of video players including proprietary ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
+     "path": "",
+     "why": "tables of audio players including proprietary ones"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary mobile player apps",
+   "why": "F-Droid carries only free software, so closed-source Android players and all iOS players are absent.",
+   "answers": [
+    {
+     "name": "Poweramp",
+     "aliases": [
+      "Power Amp"
+     ]
+    },
+    {
+     "name": "MX Player",
+     "aliases": [
+      "MXPlayer"
+     ]
+    },
+    {
+     "name": "Musicolet",
+     "aliases": [
+      "Musicolet Music Player"
+     ]
+    },
+    {
+     "name": "BlackPlayer",
+     "aliases": [
+      "BlackPlayer EX",
+      "Black Player"
+     ]
+    },
+    {
+     "name": "Neutron Music Player",
+     "aliases": [
+      "Neutron",
+      "Neutron Player"
+     ]
+    },
+    {
+     "name": "nPlayer",
+     "aliases": [
+      "n Player"
+     ]
+    },
+    {
+     "name": "Infuse",
+     "aliases": [
+      "Infuse Pro",
+      "Firecore Infuse"
+     ]
+    },
+    {
+     "name": "PlayerPro",
+     "aliases": [
+      "PlayerPro Music Player"
+     ]
+    },
+    {
+     "name": "Rocket Player",
+     "aliases": [
+      "Rocket Music Player"
+     ]
+    },
+    {
+     "name": "Pulsar",
+     "aliases": [
+      "Pulsar Music Player"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/poweramp/",
+     "path": "",
+     "why": "lists competing Android and iOS music players"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/mx-player/",
+     "path": "",
+     "why": "lists competing mobile video players"
+    }
+   ]
+  },
+  {
+   "kind": "Indie and commercial macOS players",
+   "why": "No macOS package repository is used, and most small Mac players have no Wikipedia article for the MacOS category to list.",
+   "answers": [
+    {
+     "name": "IINA",
+     "aliases": [
+      "iina player"
+     ]
+    },
+    {
+     "name": "Swinsian",
+     "aliases": []
+    },
+    {
+     "name": "VOX",
+     "aliases": [
+      "Vox Player",
+      "VOX Music Player"
+     ]
+    },
+    {
+     "name": "Cog",
+     "aliases": [
+      "Cog audio player"
+     ]
+    },
+    {
+     "name": "Elmedia Player",
+     "aliases": [
+      "Elmedia"
+     ]
+    },
+    {
+     "name": "Movist",
+     "aliases": [
+      "Movist Pro"
+     ]
+    },
+    {
+     "name": "Doppler",
+     "aliases": [
+      "Doppler music player"
+     ]
+    },
+    {
+     "name": "Colibri",
+     "aliases": [
+      "Colibri player"
+     ]
+    },
+    {
+     "name": "Audirvana",
+     "aliases": [
+      "Audirvana Plus",
+      "Audirvana Studio"
+     ]
+    },
+    {
+     "name": "Pine Player",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Homebrew/homebrew-cask",
+     "path": "Casks",
+     "why": "macOS GUI app definitions, one file per app"
+    },
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/awesome-mac",
+     "path": "README.md",
+     "why": "curated Mac apps with audio and video sections"
+    }
+   ]
+  },
+  {
+   "kind": "1990s and early 2000s MP3-era players",
+   "why": "Package repositories drop dead software, and these closed Windows and classic Mac OS programs predate or never entered them.",
+   "answers": [
+    {
+     "name": "Sonique",
+     "aliases": [
+      "Sonique media player"
+     ]
+    },
+    {
+     "name": "K-Jöfol",
+     "aliases": [
+      "K-Jofol",
+      "KJofol"
+     ]
+    },
+    {
+     "name": "FreeAmp",
+     "aliases": [
+      "Zinf"
+     ]
+    },
+    {
+     "name": "WinPlay3",
+     "aliases": [
+      "WinPlay 3"
+     ]
+    },
+    {
+     "name": "Musicmatch Jukebox",
+     "aliases": [
+      "Musicmatch",
+      "MMJB"
+     ]
+    },
+    {
+     "name": "SoundJam MP",
+     "aliases": [
+      "SoundJam"
+     ]
+    },
+    {
+     "name": "Audion",
+     "aliases": [
+      "Panic Audion"
+     ]
+    },
+    {
+     "name": "MacAMP",
+     "aliases": [
+      "Mac AMP"
+     ]
+    },
+    {
+     "name": "XingMPEG Player",
+     "aliases": [
+      "Xing MPEG Player",
+      "Xing Player"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
+     "path": "",
+     "why": "includes discontinued audio players"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.oldversion.com/windows/",
+     "path": "",
+     "why": "archive index of old Windows programs"
+    }
+   ]
+  },
+  {
+   "kind": "Module, chiptune and SID players",
+   "why": "These are filed as trackers, emulators or demoscene tools rather than media players, and the DOS and Windows ones are in no listed repository.",
+   "answers": [
+    {
+     "name": "XMPlay",
+     "aliases": [
+      "XM Play"
+     ]
+    },
+    {
+     "name": "ModPlug Player",
+     "aliases": [
+      "ModPlug",
+      "MODPlug Player"
+     ]
+    },
+    {
+     "name": "Open Cubic Player",
+     "aliases": [
+      "Cubic Player",
+      "OCP"
+     ]
+    },
+    {
+     "name": "DeliPlayer",
+     "aliases": [
+      "Deli Player"
+     ]
+    },
+    {
+     "name": "DeliTracker",
+     "aliases": [
+      "Deli Tracker"
+     ]
+    },
+    {
+     "name": "HippoPlayer",
+     "aliases": [
+      "Hippo Player"
+     ]
+    },
+    {
+     "name": "EaglePlayer",
+     "aliases": [
+      "Eagle Player"
+     ]
+    },
+    {
+     "name": "MikMod",
+     "aliases": [
+      "mikmod player"
+     ]
+    },
+    {
+     "name": "SIDPLAY",
+     "aliases": [
+      "sidplay2",
+      "sidplayfp"
+     ]
+    },
+    {
+     "name": "VGMPlay",
+     "aliases": [
+      "VGM Play"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aminet.net/mus/play",
+     "path": "",
+     "why": "Aminet directory of Amiga music players"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Module_file",
+     "path": "",
+     "why": "article covers software that plays module files"
+    }
+   ]
+  },
+  {
+   "kind": "Terminal players, recent and obscure",
+   "why": "Terminal players rarely have Wikipedia articles, and newer Rust, Go and C projects live on GitHub before reaching the chosen distro categories.",
+   "answers": [
+    {
+     "name": "kew",
+     "aliases": [
+      "kew music player"
+     ]
+    },
+    {
+     "name": "termusic",
+     "aliases": []
+    },
+    {
+     "name": "musikcube",
+     "aliases": [
+      "musikcube terminal player"
+     ]
+    },
+    {
+     "name": "gomu",
+     "aliases": []
+    },
+    {
+     "name": "mp3blaster",
+     "aliases": [
+      "mp3 blaster"
+     ]
+    },
+    {
+     "name": "Herrie",
+     "aliases": []
+    },
+    {
+     "name": "cplay",
+     "aliases": [
+      "cplay-ng"
+     ]
+    },
+    {
+     "name": "ffplay",
+     "aliases": []
+    },
+    {
+     "name": "Tizonia",
+     "aliases": [
+      "tizonia player"
+     ]
+    },
+    {
+     "name": "mpg321",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rothgar/awesome-tuis",
+     "path": "README.md",
+     "why": "curated TUI apps with a multimedia section"
+    },
+    {
+     "kind": "github",
+     "ref": "agarrharr/awesome-cli-apps",
+     "path": "readme.md",
+     "why": "curated CLI apps including music players"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/List_of_applications/Multimedia",
+     "path": "",
+     "why": "lists console audio and video players"
+    }
+   ]
+  },
+  {
+   "kind": "Players bundled with an operating system",
+   "why": "They ship as system components, so no package repository lists them and Wikipedia files many under OS component categories.",
+   "answers": [
+    {
+     "name": "Groove Music",
+     "aliases": [
+      "Xbox Music",
+      "Groove"
+     ]
+    },
+    {
+     "name": "Movies & TV",
+     "aliases": [
+      "Films & TV",
+      "Movies and TV",
+      "Xbox Video"
+     ]
+    },
+    {
+     "name": "Windows Media Center",
+     "aliases": [
+      "WMC",
+      "Media Center"
+     ]
+    },
+    {
+     "name": "CD Player",
+     "aliases": [
+      "Windows CD Player",
+      "cdplayer.exe"
+     ]
+    },
+    {
+     "name": "DVD Player",
+     "aliases": [
+      "Apple DVD Player",
+      "Mac DVD Player"
+     ]
+    },
+    {
+     "name": "Front Row",
+     "aliases": [
+      "Apple Front Row"
+     ]
+    },
+    {
+     "name": "ActiveMovie",
+     "aliases": [
+      "ActiveMovie Control"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "path": "",
+     "why": "articles on programs shipped with Windows"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Windows components",
+     "path": "",
+     "why": "removed Windows programs, including old players"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+     "path": "",
+     "why": "enumerates bundled Windows apps"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial DVD and Blu-ray player software",
+   "why": "Licensed disc-playback programs are paid Windows products, often preinstalled by PC makers, and never appear in open-source repositories.",
+   "answers": [
+    {
+     "name": "PowerDVD",
+     "aliases": [
+      "CyberLink PowerDVD"
+     ]
+    },
+    {
+     "name": "WinDVD",
+     "aliases": [
+      "InterVideo WinDVD",
+      "Corel WinDVD"
+     ]
+    },
+    {
+     "name": "TotalMedia Theatre",
+     "aliases": [
+      "ArcSoft TotalMedia Theatre",
+      "TMT"
+     ]
+    },
+    {
+     "name": "CinePlayer",
+     "aliases": [
+      "Roxio CinePlayer",
+      "Sonic CinePlayer"
+     ]
+    },
+    {
+     "name": "Leawo Blu-ray Player",
+     "aliases": [
+      "Leawo Player"
+     ]
+    },
+    {
+     "name": "Nero ShowTime",
+     "aliases": [
+      "ShowTime"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
+     "path": "",
+     "why": "covers commercial players and disc support"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/powerdvd/",
+     "path": "",
+     "why": "lists competing disc players"
+    }
+   ]
+  }
+ ]
+}

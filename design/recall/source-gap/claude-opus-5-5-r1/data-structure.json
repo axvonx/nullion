@@ -1,0 +1,608 @@
+{
+ "cid": "data-structure",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Kernel-internal named structures",
+   "why": "Wikipedia categories list textbook designs and skip the names used in kernel docs and headers, such as the Linux core-api structures.",
+   "answers": [
+    {
+     "name": "maple tree",
+     "aliases": [
+      "maple_tree"
+     ]
+    },
+    {
+     "name": "IDR",
+     "aliases": [
+      "idr",
+      "ID radix tree"
+     ]
+    },
+    {
+     "name": "IDA",
+     "aliases": [
+      "ida",
+      "ID allocator"
+     ]
+    },
+    {
+     "name": "hlist",
+     "aliases": [
+      "hash list",
+      "hlist_head"
+     ]
+    },
+    {
+     "name": "llist",
+     "aliases": [
+      "lock-less list",
+      "lockless list"
+     ]
+    },
+    {
+     "name": "kfifo",
+     "aliases": [
+      "kernel fifo"
+     ]
+    },
+    {
+     "name": "plist",
+     "aliases": [
+      "priority sorted list",
+      "priority list"
+     ]
+    },
+    {
+     "name": "rhashtable",
+     "aliases": [
+      "resizable hash table",
+      "relativistic hash table"
+     ]
+    },
+    {
+     "name": "augmented rbtree",
+     "aliases": [
+      "augmented red-black tree",
+      "rb_augment"
+     ]
+    },
+    {
+     "name": "RCU list",
+     "aliases": [
+      "rculist",
+      "RCU-protected list"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "Documentation/core-api",
+     "why": "maple_tree, xarray, idr, rbtree, kfifo, llist docs"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "include/linux",
+     "why": "headers: plist.h, llist.h, rhashtable.h, rculist.h, kfifo.h, idr.h"
+    }
+   ]
+  },
+  {
+   "kind": "Standard-library and vendor container designs",
+   "why": "The list pages name abstract designs, not the concrete named containers that Abseil, Folly and the JDK ship and that experts call by name.",
+   "answers": [
+    {
+     "name": "Swiss table",
+     "aliases": [
+      "SwissTable",
+      "flat_hash_map",
+      "absl::flat_hash_map"
+     ]
+    },
+    {
+     "name": "F14 hash table",
+     "aliases": [
+      "F14",
+      "F14FastMap",
+      "F14ValueMap"
+     ]
+    },
+    {
+     "name": "ConcurrentHashMap",
+     "aliases": [
+      "concurrent hash map"
+     ]
+    },
+    {
+     "name": "CopyOnWriteArrayList",
+     "aliases": [
+      "copy-on-write array list"
+     ]
+    },
+    {
+     "name": "ConcurrentSkipListMap",
+     "aliases": [
+      "concurrent skip list",
+      "ConcurrentSkipList"
+     ]
+    },
+    {
+     "name": "LinkedHashSet",
+     "aliases": []
+    },
+    {
+     "name": "WeakHashMap",
+     "aliases": []
+    },
+    {
+     "name": "IdentityHashMap",
+     "aliases": []
+    },
+    {
+     "name": "small vector",
+     "aliases": [
+      "SmallVector",
+      "small_vector",
+      "InlinedVector"
+     ]
+    },
+    {
+     "name": "sorted vector map",
+     "aliases": [
+      "sorted_vector_map",
+      "flat map",
+      "flat_map"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/abseil",
+     "path": "absl/container",
+     "why": "flat_hash_map, btree_map, inlined_vector"
+    },
+    {
+     "kind": "local",
+     "ref": "src/folly",
+     "path": "folly/container",
+     "why": "F14, sorted_vector_types, small_vector"
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk",
+     "path": "src/java.base/share/classes/java/util",
+     "why": "java.util and java.util.concurrent collections"
+    }
+   ]
+  },
+  {
+   "kind": "Database index and storage structures",
+   "why": "The categories cover generic trees and hashing, so they miss DBMS index access methods and page layouts named in database docs.",
+   "answers": [
+    {
+     "name": "GiST",
+     "aliases": [
+      "generalized search tree"
+     ]
+    },
+    {
+     "name": "SP-GiST",
+     "aliases": [
+      "space-partitioned GiST"
+     ]
+    },
+    {
+     "name": "GIN",
+     "aliases": [
+      "generalized inverted index"
+     ]
+    },
+    {
+     "name": "BRIN",
+     "aliases": [
+      "block range index"
+     ]
+    },
+    {
+     "name": "Bw-tree",
+     "aliases": [
+      "BW-tree"
+     ]
+    },
+    {
+     "name": "adaptive radix tree",
+     "aliases": [
+      "ART"
+     ]
+    },
+    {
+     "name": "fractal tree index",
+     "aliases": [
+      "fractal tree"
+     ]
+    },
+    {
+     "name": "B-epsilon tree",
+     "aliases": [
+      "Bε-tree",
+      "B^ε tree"
+     ]
+    },
+    {
+     "name": "slotted page",
+     "aliases": [
+      "slotted page layout"
+     ]
+    },
+    {
+     "name": "bitmap index",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "src/backend/access",
+     "why": "gin, gist, spgist, brin, nbtree, hash access methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Database index techniques",
+     "path": "",
+     "why": "enumerates index structures"
+    }
+   ]
+  },
+  {
+   "kind": "Lock-free and concurrent structures",
+   "why": "No harvested category covers concurrency, so the named non-blocking designs from papers and runtimes are missing.",
+   "answers": [
+    {
+     "name": "Treiber stack",
+     "aliases": []
+    },
+    {
+     "name": "Michael-Scott queue",
+     "aliases": [
+      "MS queue",
+      "Michael and Scott queue"
+     ]
+    },
+    {
+     "name": "Chase-Lev deque",
+     "aliases": [
+      "work-stealing deque"
+     ]
+    },
+    {
+     "name": "Harris linked list",
+     "aliases": [
+      "Harris's lock-free list"
+     ]
+    },
+    {
+     "name": "split-ordered list",
+     "aliases": [
+      "split-ordered hash table"
+     ]
+    },
+    {
+     "name": "LMAX Disruptor",
+     "aliases": [
+      "Disruptor"
+     ]
+    },
+    {
+     "name": "MPSC queue",
+     "aliases": [
+      "multi-producer single-consumer queue"
+     ]
+    },
+    {
+     "name": "SPSC queue",
+     "aliases": [
+      "single-producer single-consumer queue"
+     ]
+    },
+    {
+     "name": "ConcurrentLinkedQueue",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/folly",
+     "path": "folly/concurrency",
+     "why": "UnboundedQueue, ProducerConsumerQueue, MPMC designs"
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk",
+     "path": "src/java.base/share/classes/java/util/concurrent",
+     "why": "lock-free JDK collections"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST DADS term list"
+    }
+   ]
+  },
+  {
+   "kind": "Persistent and functional structures",
+   "why": "Functional-programming structures live in their own literature and library docs, outside the imperative-leaning categories that were harvested.",
+   "answers": [
+    {
+     "name": "finger tree",
+     "aliases": [
+      "2-3 finger tree"
+     ]
+    },
+    {
+     "name": "RRB tree",
+     "aliases": [
+      "relaxed radix balanced tree",
+      "RRB vector"
+     ]
+    },
+    {
+     "name": "zipper",
+     "aliases": [
+      "Huet zipper"
+     ]
+    },
+    {
+     "name": "banker's queue",
+     "aliases": [
+      "banker's deque"
+     ]
+    },
+    {
+     "name": "real-time queue",
+     "aliases": [
+      "Okasaki real-time queue"
+     ]
+    },
+    {
+     "name": "skew binomial heap",
+     "aliases": []
+    },
+    {
+     "name": "persistent vector",
+     "aliases": [
+      "bitmapped vector trie"
+     ]
+    },
+    {
+     "name": "weight-balanced tree",
+     "aliases": [
+      "WBT",
+      "BB[α] tree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Functional data structures",
+     "path": "",
+     "why": "enumerates persistent and functional structures"
+    },
+    {
+     "kind": "github",
+     "ref": "haskell/containers",
+     "path": "containers/src/Data",
+     "why": "Seq finger tree, weight-balanced Map and Set"
+    }
+   ]
+  },
+  {
+   "kind": "Recent filters and streaming sketches",
+   "why": "Post-2015 designs from papers and libraries are often missing from the Wikipedia probabilistic category.",
+   "answers": [
+    {
+     "name": "xor filter",
+     "aliases": []
+    },
+    {
+     "name": "binary fuse filter",
+     "aliases": []
+    },
+    {
+     "name": "ribbon filter",
+     "aliases": []
+    },
+    {
+     "name": "vacuum filter",
+     "aliases": []
+    },
+    {
+     "name": "Morton filter",
+     "aliases": []
+    },
+    {
+     "name": "t-digest",
+     "aliases": [
+      "tdigest"
+     ]
+    },
+    {
+     "name": "KLL sketch",
+     "aliases": [
+      "KLL"
+     ]
+    },
+    {
+     "name": "theta sketch",
+     "aliases": []
+    },
+    {
+     "name": "q-digest",
+     "aliases": []
+    },
+    {
+     "name": "Count sketch",
+     "aliases": [
+      "CountSketch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/datasketches-java",
+     "path": "src/main/java/org/apache/datasketches",
+     "why": "KLL, theta, tdigest, quantile sketches"
+    },
+    {
+     "kind": "github",
+     "ref": "FastFilter/fastfilter_java",
+     "path": "fastfilter/src/main/java/org/fastfilter",
+     "why": "xor, binary fuse, ribbon, Morton, cuckoo variants"
+    }
+   ]
+  },
+  {
+   "kind": "Vector-search index structures",
+   "why": "Approximate-nearest-neighbour indexes are recent and come from the ML and systems field, outside the classic structure categories.",
+   "answers": [
+    {
+     "name": "HNSW",
+     "aliases": [
+      "hierarchical navigable small world graph"
+     ]
+    },
+    {
+     "name": "Vamana graph",
+     "aliases": [
+      "DiskANN",
+      "Vamana"
+     ]
+    },
+    {
+     "name": "navigating spreading-out graph",
+     "aliases": [
+      "NSG"
+     ]
+    },
+    {
+     "name": "IVF index",
+     "aliases": [
+      "inverted file index",
+      "IVF"
+     ]
+    },
+    {
+     "name": "Annoy tree",
+     "aliases": [
+      "Annoy"
+     ]
+    },
+    {
+     "name": "k-nearest neighbor graph",
+     "aliases": [
+      "kNN graph"
+     ]
+    },
+    {
+     "name": "vantage-point tree",
+     "aliases": [
+      "VP tree",
+      "vp-tree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "facebookresearch/faiss",
+     "path": "faiss",
+     "why": "IndexHNSW, IndexIVF, NSG and related index types"
+    },
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "ann_benchmarks/algorithms",
+     "why": "enumerates ANN index implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Compiler intermediate-representation graphs",
+   "why": "Compiler IR structures are documented in compiler texts and LLVM docs rather than the generic graph category, which mainly lists representations.",
+   "answers": [
+    {
+     "name": "e-graph",
+     "aliases": [
+      "egraph",
+      "equality graph"
+     ]
+    },
+    {
+     "name": "sea of nodes",
+     "aliases": []
+    },
+    {
+     "name": "use-define chain",
+     "aliases": [
+      "use-def chain",
+      "def-use chain",
+      "UD chain"
+     ]
+    },
+    {
+     "name": "program dependence graph",
+     "aliases": [
+      "PDG"
+     ]
+    },
+    {
+     "name": "interference graph",
+     "aliases": [
+      "register interference graph"
+     ]
+    },
+    {
+     "name": "loop nesting forest",
+     "aliases": [
+      "loop nest tree"
+     ]
+    },
+    {
+     "name": "SparseBitVector",
+     "aliases": [
+      "sparse bit vector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/docs/ProgrammersManual.rst",
+     "why": "'Picking the right data structure' section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/include/llvm/ADT",
+     "why": "named LLVM container designs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "compiler terminology entries"
+    }
+   ]
+  }
+ ]
+}

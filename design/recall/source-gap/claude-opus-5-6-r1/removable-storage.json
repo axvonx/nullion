@@ -1,0 +1,602 @@
+{
+ "cid": "removable-storage",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Removable rigid-disk cartridges for personal computers",
+   "why": "The wiki categories cover only optical and floppy media, so hard-platter cartridges from SyQuest, Iomega and their rivals have no source.",
+   "answers": [
+    {
+     "name": "Castlewood Orb",
+     "aliases": [
+      "Orb",
+      "Orb disk",
+      "Orb Drive"
+     ]
+    },
+    {
+     "name": "SyQuest SparQ",
+     "aliases": [
+      "SparQ",
+      "SparQ disk"
+     ]
+    },
+    {
+     "name": "SyQuest SyJet",
+     "aliases": [
+      "SyJet",
+      "SyJet cartridge"
+     ]
+    },
+    {
+     "name": "SyQuest SQ400",
+     "aliases": [
+      "SQ400",
+      "SyQuest 44 MB cartridge"
+     ]
+    },
+    {
+     "name": "SyQuest EZFlyer",
+     "aliases": [
+      "EZFlyer",
+      "EZFlyer 230"
+     ]
+    },
+    {
+     "name": "Iomega REV",
+     "aliases": [
+      "REV",
+      "REV disk",
+      "Iomega REV disk"
+     ]
+    },
+    {
+     "name": "Iomega Jaz",
+     "aliases": [
+      "Jaz",
+      "Jaz disk",
+      "Jaz cartridge"
+     ]
+    },
+    {
+     "name": "RDX",
+     "aliases": [
+      "RDX cartridge",
+      "RDX Technology",
+      "RDX QuikStor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/SyQuest_Technology",
+     "path": "",
+     "why": "lists SyQuest cartridge lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Iomega",
+     "path": "",
+     "why": "lists Iomega removable media products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Removable_media",
+     "path": "",
+     "why": "overview of removable media types"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe and minicomputer disk packs and cartridges",
+   "why": "These 1960s-80s removable media are neither optical nor floppy, and the kernel trees name drives and controllers rather than the packs.",
+   "answers": [
+    {
+     "name": "Disk pack",
+     "aliases": [
+      "disc pack",
+      "removable disk pack"
+     ]
+    },
+    {
+     "name": "IBM 1316",
+     "aliases": [
+      "1316 disk pack",
+      "IBM 1316 Disk Pack"
+     ]
+    },
+    {
+     "name": "IBM 2316",
+     "aliases": [
+      "2316 disk pack",
+      "IBM 2316 Disk Pack"
+     ]
+    },
+    {
+     "name": "IBM 2315",
+     "aliases": [
+      "2315 disk cartridge",
+      "IBM 2315 Disk Cartridge"
+     ]
+    },
+    {
+     "name": "IBM 3336",
+     "aliases": [
+      "3336 disk pack",
+      "IBM 3336 Disk Pack"
+     ]
+    },
+    {
+     "name": "IBM 5440",
+     "aliases": [
+      "5440 disk cartridge",
+      "IBM 5440 Disk Cartridge"
+     ]
+    },
+    {
+     "name": "IBM 3348 Data Module",
+     "aliases": [
+      "IBM 3348",
+      "3348 Data Module"
+     ]
+    },
+    {
+     "name": "RL02K",
+     "aliases": [
+      "RL02 cartridge",
+      "RL02 disk pack",
+      "DEC RL02K"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Disk_pack",
+     "path": "",
+     "why": "disk pack history and models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_IBM_magnetic_disk_drives",
+     "path": "",
+     "why": "names the packs used by each IBM drive"
+    }
+   ]
+  },
+  {
+   "kind": "Professional, archival and data-only optical or magneto-optical cartridges",
+   "why": "Broadcast and enterprise archive media sit under vendor or video-production topics, not the consumer disc categories and head terms.",
+   "answers": [
+    {
+     "name": "Ultra Density Optical",
+     "aliases": [
+      "UDO",
+      "UDO disc"
+     ]
+    },
+    {
+     "name": "Professional Disc",
+     "aliases": [
+      "PFD",
+      "XDCAM disc",
+      "Sony Professional Disc"
+     ]
+    },
+    {
+     "name": "Professional Disc for DATA",
+     "aliases": [
+      "PDD",
+      "ProDATA"
+     ]
+    },
+    {
+     "name": "Archival Disc",
+     "aliases": [
+      "AD",
+      "Sony Archival Disc"
+     ]
+    },
+    {
+     "name": "Optical Disc Archive",
+     "aliases": [
+      "ODA",
+      "Sony Optical Disc Archive"
+     ]
+    },
+    {
+     "name": "GIGAMO",
+     "aliases": [
+      "GigaMO",
+      "Giga MO"
+     ]
+    },
+    {
+     "name": "Phase-change Dual",
+     "aliases": [
+      "PD",
+      "Phase-change Disc",
+      "PD disc"
+     ]
+    },
+    {
+     "name": "Hi-MD",
+     "aliases": [
+      "HiMD",
+      "Hi-MD disc"
+     ]
+    },
+    {
+     "name": "DataPlay",
+     "aliases": [
+      "DataPlay disc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Optical_disc",
+     "path": "",
+     "why": "generation tables and format navigation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Magneto-optical_drive",
+     "path": "",
+     "why": "MO media generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/XDCAM",
+     "path": "",
+     "why": "Professional Disc media variants"
+    }
+   ]
+  },
+  {
+   "kind": "Odd-size and proprietary floppy formats",
+   "why": "The floppy sources centre on mainstream sizes and drives, while failed sizes and vendor-only disks appear mostly inside prose articles.",
+   "answers": [
+    {
+     "name": "3-inch floppy disk",
+     "aliases": [
+      "Compact Floppy",
+      "Compact Floppy Disc",
+      "CF2",
+      "3-inch floppy"
+     ]
+    },
+    {
+     "name": "Quick Disk",
+     "aliases": [
+      "QuickDisk",
+      "Mitsumi Quick Disk"
+     ]
+    },
+    {
+     "name": "Famicom Disk System Disk Card",
+     "aliases": [
+      "Disk Card",
+      "Famicom disk",
+      "FDS disk"
+     ]
+    },
+    {
+     "name": "Video Floppy",
+     "aliases": [
+      "Still Video Floppy",
+      "VF disk",
+      "2-inch video floppy"
+     ]
+    },
+    {
+     "name": "LT-1",
+     "aliases": [
+      "LT-1 floppy",
+      "2-inch LT-1 disk"
+     ]
+    },
+    {
+     "name": "Sony HiFD",
+     "aliases": [
+      "HiFD",
+      "High capacity Floppy Disk"
+     ]
+    },
+    {
+     "name": "Caleb UHD144",
+     "aliases": [
+      "UHD144",
+      "Caleb it"
+     ]
+    },
+    {
+     "name": "FileWare",
+     "aliases": [
+      "Twiggy",
+      "Twiggy disk",
+      "Apple FileWare"
+     ]
+    },
+    {
+     "name": "IBM DemiDiskette",
+     "aliases": [
+      "DemiDiskette",
+      "4-inch floppy",
+      "Demi Diskette"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
+     "path": "",
+     "why": "enumerates non-standard floppies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_floppy_disk_formats",
+     "path": "",
+     "why": "table of sizes and formats"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/lib/formats/flopimg.h",
+     "path": "",
+     "why": "form factor and density constants"
+    }
+   ]
+  },
+  {
+   "kind": "Console-specific game discs",
+   "why": "Proprietary game media are usually described inside console articles, so computer-storage categories and kernel trees rarely list them.",
+   "answers": [
+    {
+     "name": "GD-ROM",
+     "aliases": [
+      "Gigabyte Disc",
+      "GD",
+      "Dreamcast disc"
+     ]
+    },
+    {
+     "name": "GameCube Game Disc",
+     "aliases": [
+      "GameCube disc",
+      "Nintendo GameCube Game Disc",
+      "GameCube Optical Disc"
+     ]
+    },
+    {
+     "name": "Wii Optical Disc",
+     "aliases": [
+      "Wii disc",
+      "Wii Game Disc"
+     ]
+    },
+    {
+     "name": "Wii U Optical Disc",
+     "aliases": [
+      "Wii U disc",
+      "Wii U Game Disc"
+     ]
+    },
+    {
+     "name": "MIL-CD",
+     "aliases": [
+      "Music Interactive Live CD",
+      "MIL CD"
+     ]
+    },
+    {
+     "name": "XGD3",
+     "aliases": [
+      "Xbox Game Disc 3",
+      "XGD"
+     ]
+    },
+    {
+     "name": "LD-ROM",
+     "aliases": [
+      "Mega LD",
+      "LD-ROM²",
+      "LaserDisc ROM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+     "path": "",
+     "why": "all Nintendo disc formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GD-ROM",
+     "path": "",
+     "why": "GD-ROM and related Sega media"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LaserActive",
+     "path": "",
+     "why": "Mega LD and LD-ROM² media"
+    }
+   ]
+  },
+  {
+   "kind": "Recordable, layered and capacity variants of DVD and Blu-ray",
+   "why": "Encyclopedia categories work at article level, so variants covered by a section or redirect are not separate entries.",
+   "answers": [
+    {
+     "name": "DVD+R DL",
+     "aliases": [
+      "DVD+R Double Layer",
+      "DVD+R9"
+     ]
+    },
+    {
+     "name": "DVD-R DL",
+     "aliases": [
+      "DVD-R Dual Layer",
+      "DVD-R9"
+     ]
+    },
+    {
+     "name": "BD-R",
+     "aliases": [
+      "Blu-ray Disc Recordable",
+      "recordable Blu-ray"
+     ]
+    },
+    {
+     "name": "BD-RE",
+     "aliases": [
+      "Blu-ray Disc Rewritable",
+      "Blu-ray Disc Recordable Erasable",
+      "rewritable Blu-ray"
+     ]
+    },
+    {
+     "name": "BDXL",
+     "aliases": [
+      "BD-XL",
+      "Blu-ray XL"
+     ]
+    },
+    {
+     "name": "BD-R LTH",
+     "aliases": [
+      "LTH BD-R",
+      "Low to High BD-R"
+     ]
+    },
+    {
+     "name": "HD DVD-R",
+     "aliases": [
+      "HD DVD Recordable"
+     ]
+    },
+    {
+     "name": "HD DVD-RW",
+     "aliases": [
+      "HD DVD Rewritable"
+     ]
+    },
+    {
+     "name": "HD DVD-RAM",
+     "aliases": [
+      "HD DVD RAM"
+     ]
+    },
+    {
+     "name": "Mini Blu-ray Disc",
+     "aliases": [
+      "Mini BD",
+      "Mini Blu-ray"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Blu-ray",
+     "path": "",
+     "why": "Blu-ray physical variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DVD_recordable",
+     "path": "",
+     "why": "recordable DVD variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/HD_DVD",
+     "path": "",
+     "why": "HD DVD recordable variants"
+    }
+   ]
+  },
+  {
+   "kind": "Regional and failed DVD or Blu-ray rivals",
+   "why": "Formats from China, Taiwan and small vendors had little Western use, so English-language heads and OS source trees barely mention them.",
+   "answers": [
+    {
+     "name": "Enhanced Versatile Disc",
+     "aliases": [
+      "EVD",
+      "Enhanced Video Disc"
+     ]
+    },
+    {
+     "name": "China Blue High-definition Disc",
+     "aliases": [
+      "CBHD",
+      "CH-DVD",
+      "China Blue HD"
+     ]
+    },
+    {
+     "name": "Forward Versatile Disc",
+     "aliases": [
+      "FVD"
+     ]
+    },
+    {
+     "name": "Versatile Multilayer Disc",
+     "aliases": [
+      "VMD",
+      "HD VMD"
+     ]
+    },
+    {
+     "name": "China Video Disc",
+     "aliases": [
+      "CVD",
+      "Chaoji Video CD"
+     ]
+    },
+    {
+     "name": "Super Video CD",
+     "aliases": [
+      "SVCD",
+      "Super VCD"
+     ]
+    },
+    {
+     "name": "Digital Multilayer Disk",
+     "aliases": [
+      "DMD",
+      "Digital Multilayer Disc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_high-definition_optical_disc_formats",
+     "path": "",
+     "why": "compares HD disc rivals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Enhanced_Versatile_Disc",
+     "path": "",
+     "why": "EVD and Chinese competitors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video storage",
+     "path": "",
+     "why": "video disc formats by article"
+    }
+   ]
+  }
+ ]
+}

@@ -27,6 +27,7 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Pablo Moscato (auto)
 - Sebastián Uchitel (auto)
 - Tomás Lozano-Pérez (auto)
+- Javier Soltero (auto)
 
 ## Heisenbug
 - Manuel Blum | Blum (auto)

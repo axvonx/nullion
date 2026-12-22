@@ -1,0 +1,687 @@
+{
+ "cid": "named-graph",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "ISGCI-style graph classes (intersection, perfect and forbidden-subgraph classes)",
+   "why": "The generator libraries build concrete graphs and the wiki categories used stop at families, so classes defined only by a property or intersection model sit in subcategories and specialist catalogues.",
+   "answers": [
+    {
+     "name": "Circular-arc graph",
+     "aliases": [
+      "circular arc graph"
+     ]
+    },
+    {
+     "name": "Trapezoid graph",
+     "aliases": [
+      "trapezoid graphs"
+     ]
+    },
+    {
+     "name": "Distance-hereditary graph",
+     "aliases": [
+      "distance hereditary graph",
+      "completely separable graph"
+     ]
+    },
+    {
+     "name": "Ptolemaic graph",
+     "aliases": [
+      "ptolemaic graphs"
+     ]
+    },
+    {
+     "name": "Trivially perfect graph",
+     "aliases": [
+      "quasi-threshold graph",
+      "comparability graph of a tree"
+     ]
+    },
+    {
+     "name": "Strongly chordal graph",
+     "aliases": [
+      "strongly chordal"
+     ]
+    },
+    {
+     "name": "String graph",
+     "aliases": [
+      "string graphs"
+     ]
+    },
+    {
+     "name": "Circle graph",
+     "aliases": [
+      "chord intersection graph"
+     ]
+    },
+    {
+     "name": "Meyniel graph",
+     "aliases": [
+      "very strongly perfect graph"
+     ]
+    },
+    {
+     "name": "Claw-free graph",
+     "aliases": [
+      "claw free graph"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.graphclasses.org/classes.cgi",
+     "path": "",
+     "why": "ISGCI list of graph classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Intersection classes of graphs",
+     "path": "",
+     "why": "intersection-defined classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Perfect graphs",
+     "path": "",
+     "why": "perfect graph subclasses"
+    }
+   ]
+  },
+  {
+   "kind": "Program-analysis, compiler and systems graphs",
+   "why": "The mathematical sources ignore graphs named for what they model, and code trees expose them mostly as identifiers rather than as listed names.",
+   "answers": [
+    {
+     "name": "Control-flow graph",
+     "aliases": [
+      "CFG",
+      "control flow graph"
+     ]
+    },
+    {
+     "name": "Program dependence graph",
+     "aliases": [
+      "PDG",
+      "program dependency graph"
+     ]
+    },
+    {
+     "name": "System dependence graph",
+     "aliases": [
+      "SDG"
+     ]
+    },
+    {
+     "name": "Interference graph",
+     "aliases": [
+      "register interference graph"
+     ]
+    },
+    {
+     "name": "Code property graph",
+     "aliases": [
+      "CPG"
+     ]
+    },
+    {
+     "name": "Data-flow graph",
+     "aliases": [
+      "DFG",
+      "dataflow graph"
+     ]
+    },
+    {
+     "name": "Wait-for graph",
+     "aliases": [
+      "WFG",
+      "waits-for graph"
+     ]
+    },
+    {
+     "name": "Precedence graph",
+     "aliases": [
+      "conflict graph",
+      "serializability graph"
+     ]
+    },
+    {
+     "name": "E-graph",
+     "aliases": [
+      "egraph",
+      "equality graph"
+     ]
+    },
+    {
+     "name": "Dominator tree",
+     "aliases": [
+      "dominance tree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Application-specific graphs",
+     "path": "",
+     "why": "graphs named by application"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/docs",
+     "why": "compiler docs name many of these graphs"
+    }
+   ]
+  },
+  {
+   "kind": "Real-world graph datasets and benchmarks",
+   "why": "NetworkX and Sage bundle only a few classic social networks, while benchmark graphs are published by dataset repositories.",
+   "answers": [
+    {
+     "name": "Cora",
+     "aliases": [
+      "Cora citation network",
+      "Cora dataset"
+     ]
+    },
+    {
+     "name": "CiteSeer",
+     "aliases": [
+      "CiteSeer citation network"
+     ]
+    },
+    {
+     "name": "PubMed citation network",
+     "aliases": [
+      "PubMed graph",
+      "PubMed Diabetes"
+     ]
+    },
+    {
+     "name": "ogbn-products",
+     "aliases": [
+      "OGB products"
+     ]
+    },
+    {
+     "name": "ogbn-arxiv",
+     "aliases": [
+      "OGB arxiv"
+     ]
+    },
+    {
+     "name": "ogbn-papers100M",
+     "aliases": [
+      "papers100M"
+     ]
+    },
+    {
+     "name": "Enron email network",
+     "aliases": [
+      "email-Enron",
+      "Enron graph"
+     ]
+    },
+    {
+     "name": "Dolphin social network",
+     "aliases": [
+      "dolphins network",
+      "Lusseau's dolphins"
+     ]
+    },
+    {
+     "name": "American college football network",
+     "aliases": [
+      "football network"
+     ]
+    },
+    {
+     "name": "LiveJournal social network",
+     "aliases": [
+      "soc-LiveJournal1",
+      "com-LiveJournal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://snap.stanford.edu/data/index.html",
+     "path": "",
+     "why": "SNAP network dataset index"
+    },
+    {
+     "kind": "github",
+     "ref": "pyg-team/pytorch_geometric",
+     "path": "torch_geometric/datasets",
+     "why": "one module per graph dataset"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ogb.stanford.edu/docs/nodeprop/",
+     "path": "",
+     "why": "OGB node-level graphs"
+    }
+   ]
+  },
+  {
+   "kind": "Datacentre, supercomputer and switching topologies",
+   "why": "These are named in networking and architecture papers and simulators, not in graph-theory generators or graph-family categories.",
+   "answers": [
+    {
+     "name": "Slim Fly",
+     "aliases": [
+      "SlimFly"
+     ]
+    },
+    {
+     "name": "Jellyfish",
+     "aliases": [
+      "Jellyfish topology"
+     ]
+    },
+    {
+     "name": "BCube",
+     "aliases": [
+      "BCube network"
+     ]
+    },
+    {
+     "name": "DCell",
+     "aliases": [
+      "DCell network"
+     ]
+    },
+    {
+     "name": "HyperX",
+     "aliases": [
+      "HyperX topology"
+     ]
+    },
+    {
+     "name": "Flattened butterfly",
+     "aliases": [
+      "flatfly",
+      "flattened butterfly network"
+     ]
+    },
+    {
+     "name": "Omega network",
+     "aliases": [
+      "omega topology"
+     ]
+    },
+    {
+     "name": "Banyan network",
+     "aliases": [
+      "banyan switch"
+     ]
+    },
+    {
+     "name": "Xpander",
+     "aliases": [
+      "Xpander topology"
+     ]
+    },
+    {
+     "name": "Leaf-spine",
+     "aliases": [
+      "spine-leaf",
+      "leaf-spine topology"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Network topology",
+     "path": "",
+     "why": "network topology articles"
+    },
+    {
+     "kind": "github",
+     "ref": "booksim/booksim2",
+     "path": "src/networks",
+     "why": "one file per simulated topology"
+    }
+   ]
+  },
+  {
+   "kind": "Geometric, proximity and nearest-neighbour search graphs",
+   "why": "They are defined on point sets, so they belong to computational geometry and vector search rather than to parametric graph families.",
+   "answers": [
+    {
+     "name": "Gabriel graph",
+     "aliases": [
+      "Gabriel graphs"
+     ]
+    },
+    {
+     "name": "Relative neighborhood graph",
+     "aliases": [
+      "RNG",
+      "relative neighbourhood graph"
+     ]
+    },
+    {
+     "name": "Urquhart graph",
+     "aliases": [
+      "Urquhart graphs"
+     ]
+    },
+    {
+     "name": "Yao graph",
+     "aliases": [
+      "Yao graphs"
+     ]
+    },
+    {
+     "name": "Theta graph",
+     "aliases": [
+      "Θ-graph",
+      "theta-graph"
+     ]
+    },
+    {
+     "name": "Beta skeleton",
+     "aliases": [
+      "β-skeleton"
+     ]
+    },
+    {
+     "name": "Delaunay triangulation",
+     "aliases": [
+      "Delaunay graph"
+     ]
+    },
+    {
+     "name": "Unit disk graph",
+     "aliases": [
+      "unit disc graph",
+      "UDG"
+     ]
+    },
+    {
+     "name": "Visibility graph",
+     "aliases": [
+      "visibility graphs"
+     ]
+    },
+    {
+     "name": "Hierarchical navigable small world",
+     "aliases": [
+      "HNSW",
+      "HNSW graph"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Geometric graphs",
+     "path": "",
+     "why": "geometric graph articles"
+    },
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "ann_benchmarks/algorithms",
+     "why": "includes graph-based search indexes"
+    }
+   ]
+  },
+  {
+   "kind": "Probabilistic, coding and knowledge-representation graphs",
+   "why": "These come from machine learning, coding theory and AI, where the name describes the meaning of the edges and no graph generator produces them.",
+   "answers": [
+    {
+     "name": "Bayesian network",
+     "aliases": [
+      "Bayes net",
+      "belief network"
+     ]
+    },
+    {
+     "name": "Markov random field",
+     "aliases": [
+      "MRF",
+      "Markov network"
+     ]
+    },
+    {
+     "name": "Factor graph",
+     "aliases": [
+      "factor graphs"
+     ]
+    },
+    {
+     "name": "Tanner graph",
+     "aliases": [
+      "Tanner graphs"
+     ]
+    },
+    {
+     "name": "Knowledge graph",
+     "aliases": [
+      "KG"
+     ]
+    },
+    {
+     "name": "Semantic network",
+     "aliases": [
+      "semantic net",
+      "frame network"
+     ]
+    },
+    {
+     "name": "Influence diagram",
+     "aliases": [
+      "decision network",
+      "relevance diagram"
+     ]
+    },
+    {
+     "name": "Conceptual graph",
+     "aliases": [
+      "conceptual graphs"
+     ]
+    },
+    {
+     "name": "Ancestral graph",
+     "aliases": [
+      "maximal ancestral graph",
+      "MAG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical models",
+     "path": "",
+     "why": "probabilistic graph models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Application-specific graphs",
+     "path": "",
+     "why": "includes AI and coding graphs"
+    }
+   ]
+  },
+  {
+   "kind": "Generalised graph kinds (signed, mixed, multi-edge, hyperedge)",
+   "why": "The sources list simple graphs and their families, while kinds that change the definition of an edge or vertex are filed separately as generalisations.",
+   "answers": [
+    {
+     "name": "Hypergraph",
+     "aliases": [
+      "hypergraphs"
+     ]
+    },
+    {
+     "name": "Multigraph",
+     "aliases": [
+      "multi-graph"
+     ]
+    },
+    {
+     "name": "Signed graph",
+     "aliases": [
+      "signed graphs"
+     ]
+    },
+    {
+     "name": "Mixed graph",
+     "aliases": [
+      "mixed graphs"
+     ]
+    },
+    {
+     "name": "Bidirected graph",
+     "aliases": [
+      "bidirected graphs"
+     ]
+    },
+    {
+     "name": "Gain graph",
+     "aliases": [
+      "gain graphs"
+     ]
+    },
+    {
+     "name": "Voltage graph",
+     "aliases": [
+      "voltage graphs"
+     ]
+    },
+    {
+     "name": "Biased graph",
+     "aliases": [
+      "biased graphs"
+     ]
+    },
+    {
+     "name": "Quiver",
+     "aliases": [
+      "quiver graph"
+     ]
+    },
+    {
+     "name": "Ribbon graph",
+     "aliases": [
+      "fat graph"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Extensions and generalizations of graphs",
+     "path": "",
+     "why": "generalised graph kinds"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Glossary_of_graph_theory",
+     "path": "",
+     "why": "defines graph variants"
+    }
+   ]
+  },
+  {
+   "kind": "Search, spatial and string trees from data structures",
+   "why": "The graph sources treat trees as shapes, so trees named for their balancing or indexing rule appear only in data-structure lists that were not harvested.",
+   "answers": [
+    {
+     "name": "Red-black tree",
+     "aliases": [
+      "red black tree",
+      "RB tree"
+     ]
+    },
+    {
+     "name": "Splay tree",
+     "aliases": [
+      "splay trees"
+     ]
+    },
+    {
+     "name": "Scapegoat tree",
+     "aliases": [
+      "scapegoat trees"
+     ]
+    },
+    {
+     "name": "Cartesian tree",
+     "aliases": [
+      "cartesian trees"
+     ]
+    },
+    {
+     "name": "Suffix tree",
+     "aliases": [
+      "PAT tree"
+     ]
+    },
+    {
+     "name": "Van Emde Boas tree",
+     "aliases": [
+      "vEB tree",
+      "van Emde Boas priority queue"
+     ]
+    },
+    {
+     "name": "Merkle tree",
+     "aliases": [
+      "hash tree"
+     ]
+    },
+    {
+     "name": "Vantage-point tree",
+     "aliases": [
+      "VP tree",
+      "vp-tree"
+     ]
+    },
+    {
+     "name": "BK-tree",
+     "aliases": [
+      "Burkhard-Keller tree"
+     ]
+    },
+    {
+     "name": "Fenwick tree",
+     "aliases": [
+      "binary indexed tree",
+      "BIT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST dictionary of data structures"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.links.txt",
+     "path": "",
+     "why": "lists many named trees"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Trees (data structures)",
+     "path": "",
+     "why": "tree data structure articles"
+    }
+   ]
+  }
+ ]
+}

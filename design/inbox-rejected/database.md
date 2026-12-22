@@ -57,3 +57,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Islander (suggested: heisenbug) — Genomic islands data collection, not a DBMS
 - Leiden Open Variation Database (suggested: heisenbug) — Variant-curation web application and data collection, not a DBMS
 - SPIKE (suggested: heisenbug) — A biology database of data, not a DBMS
+
+## 2026-12-22
+
+- Meilisearch | Meilisearch [ 45 ] [ 46 ] (suggested: race) — Meilisearch is primarily a search engine; scope excludes search engines.
+- Typesense | Typesense [ 77 ] (suggested: race) — Typesense is a search engine; scope excludes search engines.
+- Vespa | Vespa [ 79 ] (suggested: heisenbug) — Vespa is primarily a search/serving engine; search engines are out of scope.

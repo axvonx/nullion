@@ -1,0 +1,704 @@
+{
+ "cid": "microprocessor",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Desktop, mobile and server x86 core codenames, plus x86 clone chips",
+   "why": "MAME and compiler or kernel tables identify x86 parts by generation, model number or -march target, so per-die codenames and minor clone vendors rarely appear.",
+   "answers": [
+    {
+     "name": "Northwood",
+     "aliases": [
+      "Intel Northwood",
+      "Pentium 4 Northwood"
+     ]
+    },
+    {
+     "name": "Willamette",
+     "aliases": [
+      "Intel Willamette"
+     ]
+    },
+    {
+     "name": "Coppermine",
+     "aliases": [
+      "Intel Coppermine",
+      "Pentium III Coppermine"
+     ]
+    },
+    {
+     "name": "Tualatin",
+     "aliases": [
+      "Intel Tualatin"
+     ]
+    },
+    {
+     "name": "Katmai",
+     "aliases": [
+      "Intel Katmai"
+     ]
+    },
+    {
+     "name": "Dothan",
+     "aliases": [
+      "Intel Dothan",
+      "Pentium M Dothan"
+     ]
+    },
+    {
+     "name": "Thoroughbred",
+     "aliases": [
+      "AMD Thoroughbred",
+      "Athlon XP Thoroughbred"
+     ]
+    },
+    {
+     "name": "Palomino",
+     "aliases": [
+      "AMD Palomino"
+     ]
+    },
+    {
+     "name": "Rise mP6",
+     "aliases": [
+      "mP6"
+     ]
+    },
+    {
+     "name": "NexGen Nx586",
+     "aliases": [
+      "Nx586"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
+     "path": "",
+     "why": "enumerates Intel codenames"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_AMD_Athlon_XP_processors",
+     "path": "",
+     "why": "groups Athlon XP chips by core codename"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:X86 microprocessors",
+     "path": "",
+     "why": "x86 chips including clone vendors"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source RISC-V and FPGA soft cores",
+   "why": "These live in their own HDL repositories, and mostly have no MAME emulator, dedicated kernel port or compiler CPU target.",
+   "answers": [
+    {
+     "name": "SERV",
+     "aliases": [
+      "SERV RISC-V",
+      "bit-serial RISC-V core"
+     ]
+    },
+    {
+     "name": "VexRiscv",
+     "aliases": [
+      "Vex RISC-V"
+     ]
+    },
+    {
+     "name": "CVA6",
+     "aliases": [
+      "Ariane",
+      "OpenHW CVA6"
+     ]
+    },
+    {
+     "name": "CV32E40P",
+     "aliases": [
+      "RI5CY",
+      "OpenHW CV32E40P"
+     ]
+    },
+    {
+     "name": "NEORV32",
+     "aliases": [
+      "NEO RV32"
+     ]
+    },
+    {
+     "name": "DarkRISCV",
+     "aliases": [
+      "Dark RISC-V"
+     ]
+    },
+    {
+     "name": "SweRV EH1",
+     "aliases": [
+      "VeeR EH1",
+      "Western Digital SweRV"
+     ]
+    },
+    {
+     "name": "ZipCPU",
+     "aliases": [
+      "Zip CPU"
+     ]
+    },
+    {
+     "name": "OpenRISC 1200",
+     "aliases": [
+      "OR1200"
+     ]
+    },
+    {
+     "name": "LatticeMico32",
+     "aliases": [
+      "LM32",
+      "Mico32"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscvarchive/riscv-cores-list",
+     "path": "README.md",
+     "why": "table of RISC-V cores and SoCs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Soft microprocessors",
+     "path": "",
+     "why": "soft cores of all architectures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Soft_microprocessor",
+     "path": "",
+     "why": "comparison table of soft cores"
+    }
+   ]
+  },
+  {
+   "kind": "Workstation and server RISC implementations",
+   "why": "Kernel trees organise these by architecture or platform and MAME emulates few such machines, so individual chip generations are absent or hidden behind internal codes.",
+   "answers": [
+    {
+     "name": "hyperSPARC",
+     "aliases": [
+      "ROSS hyperSPARC"
+     ]
+    },
+    {
+     "name": "TurboSPARC",
+     "aliases": [
+      "Fujitsu TurboSPARC"
+     ]
+    },
+    {
+     "name": "UltraSPARC T1",
+     "aliases": [
+      "Niagara",
+      "Sun Niagara"
+     ]
+    },
+    {
+     "name": "SPARC64 V",
+     "aliases": [
+      "Fujitsu SPARC64 V"
+     ]
+    },
+    {
+     "name": "PA-8000",
+     "aliases": [
+      "HP PA-8000",
+      "PA8000"
+     ]
+    },
+    {
+     "name": "PA-8800",
+     "aliases": [
+      "HP PA-8800",
+      "Mako"
+     ]
+    },
+    {
+     "name": "Alpha 21364",
+     "aliases": [
+      "21364",
+      "EV7"
+     ]
+    },
+    {
+     "name": "R8000",
+     "aliases": [
+      "MIPS R8000",
+      "TFP"
+     ]
+    },
+    {
+     "name": "PWRficient",
+     "aliases": [
+      "PA6T",
+      "PWRficient PA6T-1682M"
+     ]
+    },
+    {
+     "name": "Tukwila",
+     "aliases": [
+      "Intel Tukwila",
+      "Itanium 9300"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:SPARC microprocessors",
+     "path": "",
+     "why": "SPARC implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:HP microprocessors",
+     "path": "",
+     "why": "PA-RISC chips and other HP designs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MIPS implementations",
+     "path": "",
+     "why": "MIPS chip generations"
+    }
+   ]
+  },
+  {
+   "kind": "Early 1970s microprocessors outside home computers and arcades",
+   "why": "MAME covers chips found in machines it emulates, so early industrial, calculator, military and short-lived chips have no entry, and modern toolchains never supported them.",
+   "answers": [
+    {
+     "name": "Four-Phase AL1",
+     "aliases": [
+      "AL1",
+      "Four-Phase Systems AL1"
+     ]
+    },
+    {
+     "name": "MP944",
+     "aliases": [
+      "F-14 CADC",
+      "Garrett AiResearch MP944"
+     ]
+    },
+    {
+     "name": "TMX 1795",
+     "aliases": [
+      "TMX1795",
+      "TI TMX 1795"
+     ]
+    },
+    {
+     "name": "Toshiba TLCS-12",
+     "aliases": [
+      "TLCS-12",
+      "TLCS12"
+     ]
+    },
+    {
+     "name": "Mostek 5065",
+     "aliases": [
+      "MK5065",
+      "MK5065P"
+     ]
+    },
+    {
+     "name": "Electronic Arrays 9002",
+     "aliases": [
+      "EA9002",
+      "EA 9002"
+     ]
+    },
+    {
+     "name": "Ferranti F100-L",
+     "aliases": [
+      "F100-L",
+      "F100L"
+     ]
+    },
+    {
+     "name": "MCP-1600",
+     "aliases": [
+      "Western Digital MCP-1600",
+      "WD MCP-1600"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
+     "path": "",
+     "why": "year-by-year tables from the 1970s on"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cpushack.com/CPU/cpu.html",
+     "path": "",
+     "why": "survey of great and obscure microprocessors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:16-bit microprocessors",
+     "path": "",
+     "why": "includes early 16-bit chips"
+    }
+   ]
+  },
+  {
+   "kind": "In-house minicomputer and mainframe processors on a chip",
+   "why": "Vendors used these only inside their own systems, so sources name the machine or architecture level rather than the chip.",
+   "answers": [
+    {
+     "name": "CVAX",
+     "aliases": [
+      "DEC CVAX",
+      "CVAX 78034"
+     ]
+    },
+    {
+     "name": "NVAX",
+     "aliases": [
+      "DEC NVAX"
+     ]
+    },
+    {
+     "name": "MicroVAX 78032",
+     "aliases": [
+      "DC333",
+      "78032"
+     ]
+    },
+    {
+     "name": "V-11",
+     "aliases": [
+      "DEC V-11",
+      "Scorpio"
+     ]
+    },
+    {
+     "name": "HP FOCUS",
+     "aliases": [
+      "FOCUS",
+      "Hewlett-Packard FOCUS"
+     ]
+    },
+    {
+     "name": "Bellmac 32",
+     "aliases": [
+      "BELLMAC-32",
+      "BELLMAC-32A"
+     ]
+    },
+    {
+     "name": "Fairchild 9440",
+     "aliases": [
+      "F9440",
+      "MicroFlame"
+     ]
+    },
+    {
+     "name": "mN601",
+     "aliases": [
+      "microNOVA",
+      "Data General mN601"
+     ]
+    },
+    {
+     "name": "IBM Telum",
+     "aliases": [
+      "Telum"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:DEC microprocessors",
+     "path": "",
+     "why": "VAX, PDP-11 and Alpha chips"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM microprocessors",
+     "path": "",
+     "why": "mainframe and POWER chips"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:HP microprocessors",
+     "path": "",
+     "why": "HP in-house chips"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet and Eastern Bloc microprocessors",
+   "why": "The sources are organised around Western originals, so clones and domestic designs are folded into the parent device or left out.",
+   "answers": [
+    {
+     "name": "KR580VM80A",
+     "aliases": [
+      "K580VM80A",
+      "КР580ВМ80А",
+      "KR580IK80A"
+     ]
+    },
+    {
+     "name": "K1801VM1",
+     "aliases": [
+      "1801VM1",
+      "К1801ВМ1"
+     ]
+    },
+    {
+     "name": "K1810VM86",
+     "aliases": [
+      "KR1810VM86",
+      "К1810ВМ86"
+     ]
+    },
+    {
+     "name": "KR1858VM1",
+     "aliases": [
+      "1858VM1",
+      "КР1858ВМ1"
+     ]
+    },
+    {
+     "name": "U880",
+     "aliases": [
+      "UA880",
+      "MME U880"
+     ]
+    },
+    {
+     "name": "U808",
+     "aliases": [
+      "U808D",
+      "MME U808"
+     ]
+    },
+    {
+     "name": "MMN80CPU",
+     "aliases": [
+      "Microelectronica MMN80CPU"
+     ]
+    },
+    {
+     "name": "Tesla MHB8080A",
+     "aliases": [
+      "MHB8080A",
+      "MHB8080"
+     ]
+    },
+    {
+     "name": "CM601",
+     "aliases": [
+      "SM601",
+      "СМ601"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Soviet_microprocessors",
+     "path": "",
+     "why": "lists Soviet processor series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Zilog_Z80",
+     "path": "",
+     "why": "clone section names Eastern Bloc Z80 copies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Intel_8080",
+     "path": "",
+     "why": "names Eastern Bloc 8080 clones"
+    }
+   ]
+  },
+  {
+   "kind": "Academic, asynchronous and manycore research processors",
+   "why": "They were described in papers and made in tiny numbers, so they seldom reached emulators, mainline kernels or shipping compilers.",
+   "answers": [
+    {
+     "name": "RISC-II",
+     "aliases": [
+      "Berkeley RISC II",
+      "RISC II"
+     ]
+    },
+    {
+     "name": "MIPS-X",
+     "aliases": [
+      "Stanford MIPS-X"
+     ]
+    },
+    {
+     "name": "AMULET1",
+     "aliases": [
+      "Amulet 1",
+      "AMULET"
+     ]
+    },
+    {
+     "name": "Caltech Asynchronous Microprocessor",
+     "aliases": [
+      "CAM",
+      "Caltech async microprocessor"
+     ]
+    },
+    {
+     "name": "TRIPS",
+     "aliases": [
+      "TRIPS processor",
+      "UT Austin TRIPS"
+     ]
+    },
+    {
+     "name": "MIT Raw",
+     "aliases": [
+      "Raw",
+      "RAW processor"
+     ]
+    },
+    {
+     "name": "Teraflops Research Chip",
+     "aliases": [
+      "Polaris",
+      "Intel Polaris"
+     ]
+    },
+    {
+     "name": "Berkeley SOAR",
+     "aliases": [
+      "SOAR",
+      "Smalltalk on a RISC"
+     ]
+    },
+    {
+     "name": "Celerity",
+     "aliases": [
+      "Celerity RISC-V"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Asynchronous_circuit",
+     "path": "",
+     "why": "lists asynchronous CPUs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Manycore processors",
+     "path": "",
+     "why": "research and commercial manycore chips"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Berkeley_RISC",
+     "path": "",
+     "why": "covers the Berkeley RISC chips and successors"
+    }
+   ]
+  },
+  {
+   "kind": "Radiation-hardened and military processors",
+   "why": "Aerospace parts run proprietary real-time systems and appear in no arcade or home machine, so emulators and mainstream kernels have little reason to name them.",
+   "answers": [
+    {
+     "name": "RAD750",
+     "aliases": [
+      "BAE RAD750"
+     ]
+    },
+    {
+     "name": "RAD6000",
+     "aliases": [
+      "IBM RAD6000",
+      "BAE RAD6000"
+     ]
+    },
+    {
+     "name": "RAD5500",
+     "aliases": [
+      "BAE RAD5500"
+     ]
+    },
+    {
+     "name": "Mongoose-V",
+     "aliases": [
+      "Mongoose V",
+      "Synova Mongoose-V"
+     ]
+    },
+    {
+     "name": "ERC32",
+     "aliases": [
+      "TSC695",
+      "TSC695F"
+     ]
+    },
+    {
+     "name": "GR740",
+     "aliases": [
+      "Gaisler GR740"
+     ]
+    },
+    {
+     "name": "RTX2010",
+     "aliases": [
+      "Harris RTX2010",
+      "RTX 2010"
+     ]
+    },
+    {
+     "name": "Fairchild F9450",
+     "aliases": [
+      "F9450"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Radiation-hardened microprocessors",
+     "path": "",
+     "why": "direct category for this kind"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Radiation_hardening",
+     "path": "",
+     "why": "lists rad-hard computer chips"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MIL-STD-1750A",
+     "path": "",
+     "why": "names 1750A processor implementations"
+    }
+   ]
+  }
+ ]
+}

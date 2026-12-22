@@ -1,0 +1,539 @@
+{
+ "cid": "test-framework",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript and TypeScript test frameworks",
+   "why": "The harvest uses Hackage, design-theory wiki categories and C, C++, Java and Rust source trees, so nothing enumerates the npm testing ecosystem.",
+   "answers": [
+    {
+     "name": "Jasmine",
+     "aliases": [
+      "jasmine.js"
+     ]
+    },
+    {
+     "name": "QUnit",
+     "aliases": []
+    },
+    {
+     "name": "AVA",
+     "aliases": [
+      "ava.js"
+     ]
+    },
+    {
+     "name": "Vitest",
+     "aliases": []
+    },
+    {
+     "name": "tape",
+     "aliases": []
+    },
+    {
+     "name": "Karma",
+     "aliases": [
+      "Karma runner"
+     ]
+    },
+    {
+     "name": "TestCafe",
+     "aliases": []
+    },
+    {
+     "name": "Nightwatch.js",
+     "aliases": [
+      "Nightwatch"
+     ]
+    },
+    {
+     "name": "WebdriverIO",
+     "aliases": [
+      "wdio"
+     ]
+    },
+    {
+     "name": "uvu",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "README.md",
+     "why": "Testing Frameworks section lists JS runners"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:JavaScript programming tools",
+     "path": "",
+     "why": "covers QUnit, Jasmine, Karma"
+    }
+   ]
+  },
+  {
+   "kind": "Ruby, PHP, Perl and Lua frameworks",
+   "why": "No source covers scripting-language package ecosystems such as RubyGems, Packagist, CPAN or LuaRocks.",
+   "answers": [
+    {
+     "name": "Minitest",
+     "aliases": []
+    },
+    {
+     "name": "Test::Unit",
+     "aliases": [
+      "test-unit"
+     ]
+    },
+    {
+     "name": "PHPUnit",
+     "aliases": []
+    },
+    {
+     "name": "Pest",
+     "aliases": [
+      "PestPHP"
+     ]
+    },
+    {
+     "name": "Codeception",
+     "aliases": []
+    },
+    {
+     "name": "Behat",
+     "aliases": []
+    },
+    {
+     "name": "Test::More",
+     "aliases": [
+      "Test::Simple"
+     ]
+    },
+    {
+     "name": "Test2",
+     "aliases": [
+      "Test2::Suite"
+     ]
+    },
+    {
+     "name": "busted",
+     "aliases": []
+    },
+    {
+     "name": "Kahlan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "Testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "Testing section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+     "path": "",
+     "why": "per-language tables for Perl and Lua"
+    }
+   ]
+  },
+  {
+   "kind": "JVM and .NET frameworks beyond JUnit",
+   "why": "The OpenJDK tree only shows jtreg and JUnit, and no .NET, Kotlin, Groovy, Scala or F# ecosystem is harvested.",
+   "answers": [
+    {
+     "name": "Spock",
+     "aliases": [
+      "Spock Framework"
+     ]
+    },
+    {
+     "name": "Kotest",
+     "aliases": [
+      "KotlinTest"
+     ]
+    },
+    {
+     "name": "Spek",
+     "aliases": []
+    },
+    {
+     "name": "specs2",
+     "aliases": []
+    },
+    {
+     "name": "MUnit",
+     "aliases": []
+    },
+    {
+     "name": "utest",
+     "aliases": [
+      "µTest"
+     ]
+    },
+    {
+     "name": "Fixie",
+     "aliases": []
+    },
+    {
+     "name": "Expecto",
+     "aliases": []
+    },
+    {
+     "name": "jqwik",
+     "aliases": []
+    },
+    {
+     "name": "Arquillian",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "lauris/awesome-scala",
+     "path": "README.md",
+     "why": "Testing section"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile platform frameworks (iOS and Android)",
+   "why": "No Apple or Android source trees or mobile ecosystem lists are among the sources.",
+   "answers": [
+    {
+     "name": "XCTest",
+     "aliases": [
+      "XCUITest"
+     ]
+    },
+    {
+     "name": "Espresso",
+     "aliases": []
+    },
+    {
+     "name": "Robolectric",
+     "aliases": []
+    },
+    {
+     "name": "Quick",
+     "aliases": []
+    },
+    {
+     "name": "EarlGrey",
+     "aliases": []
+    },
+    {
+     "name": "KIF",
+     "aliases": [
+      "Keep It Functional"
+     ]
+    },
+    {
+     "name": "Kiwi",
+     "aliases": []
+    },
+    {
+     "name": "Specta",
+     "aliases": []
+    },
+    {
+     "name": "Detox",
+     "aliases": []
+    },
+    {
+     "name": "UI Automator",
+     "aliases": [
+      "UiAutomator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "Testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "JStumpp/awesome-android",
+     "path": "README.md",
+     "why": "Testing libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and historical GUI test automation tools",
+   "why": "Proprietary vendor tools from the 1990s and 2000s appear in no open-source tree or design-theory wiki category.",
+   "answers": [
+    {
+     "name": "WinRunner",
+     "aliases": [
+      "Mercury WinRunner"
+     ]
+    },
+    {
+     "name": "SilkTest",
+     "aliases": [
+      "Silk Test"
+     ]
+    },
+    {
+     "name": "QuickTest Professional",
+     "aliases": [
+      "QTP",
+      "UFT",
+      "Unified Functional Testing"
+     ]
+    },
+    {
+     "name": "TestComplete",
+     "aliases": []
+    },
+    {
+     "name": "Ranorex",
+     "aliases": [
+      "Ranorex Studio"
+     ]
+    },
+    {
+     "name": "Rational Functional Tester",
+     "aliases": [
+      "RFT"
+     ]
+    },
+    {
+     "name": "Squish",
+     "aliases": []
+    },
+    {
+     "name": "Katalon Studio",
+     "aliases": [
+      "Katalon"
+     ]
+    },
+    {
+     "name": "Rational Robot",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical user interface testing",
+     "path": "",
+     "why": "enumerates GUI test tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software testing tools",
+     "path": "",
+     "why": "commercial suites"
+    }
+   ]
+  },
+  {
+   "kind": "Functional and BEAM language frameworks",
+   "why": "Hackage covers only Haskell, so the Erlang, Elixir, OCaml, Lisp and Racket ecosystems are missed.",
+   "answers": [
+    {
+     "name": "ExUnit",
+     "aliases": []
+    },
+    {
+     "name": "EUnit",
+     "aliases": []
+    },
+    {
+     "name": "Common Test",
+     "aliases": [
+      "ct"
+     ]
+    },
+    {
+     "name": "PropEr",
+     "aliases": []
+    },
+    {
+     "name": "OUnit",
+     "aliases": []
+    },
+    {
+     "name": "Alcotest",
+     "aliases": []
+    },
+    {
+     "name": "FiveAM",
+     "aliases": [
+      "5am"
+     ]
+    },
+    {
+     "name": "RackUnit",
+     "aliases": []
+    },
+    {
+     "name": "ScalaCheck",
+     "aliases": []
+    },
+    {
+     "name": "clojure.test",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "h4cc/awesome-elixir",
+     "path": "README.md",
+     "why": "Testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "drobakowski/awesome-erlang",
+     "path": "README.md",
+     "why": "Testing section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+     "path": "",
+     "why": "OCaml, Common Lisp, Racket and Clojure tables"
+    }
+   ]
+  },
+  {
+   "kind": "Go and Rust ecosystem frameworks",
+   "why": "The golang and rust trees show the standard libraries only, not third-party crates and modules.",
+   "answers": [
+    {
+     "name": "Testify",
+     "aliases": []
+    },
+    {
+     "name": "GoConvey",
+     "aliases": []
+    },
+    {
+     "name": "gocheck",
+     "aliases": [
+      "check.v1"
+     ]
+    },
+    {
+     "name": "Terratest",
+     "aliases": []
+    },
+    {
+     "name": "proptest",
+     "aliases": []
+    },
+    {
+     "name": "rstest",
+     "aliases": []
+    },
+    {
+     "name": "cargo-nextest",
+     "aliases": [
+      "nextest"
+     ]
+    },
+    {
+     "name": "gopter",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Testing Frameworks section"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Testing section"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware-design and scientific-language frameworks",
+   "why": "HDL verification and Fortran or MATLAB tooling lies outside every harvested tree and category.",
+   "answers": [
+    {
+     "name": "cocotb",
+     "aliases": []
+    },
+    {
+     "name": "VUnit",
+     "aliases": []
+    },
+    {
+     "name": "SVUnit",
+     "aliases": []
+    },
+    {
+     "name": "OSVVM",
+     "aliases": []
+    },
+    {
+     "name": "pFUnit",
+     "aliases": []
+    },
+    {
+     "name": "FRUIT",
+     "aliases": [
+      "Fortran Unit Test"
+     ]
+    },
+    {
+     "name": "MOxUnit",
+     "aliases": []
+    },
+    {
+     "name": "Ceedling",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+     "path": "",
+     "why": "Fortran, MATLAB and VHDL tables"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Unit testing frameworks",
+     "path": "",
+     "why": "enumerates frameworks across languages"
+    }
+   ]
+  }
+ ]
+}

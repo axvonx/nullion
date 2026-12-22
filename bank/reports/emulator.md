@@ -281,3 +281,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/emulator.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:06 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Hypseus Singe, Renode.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/emulator.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

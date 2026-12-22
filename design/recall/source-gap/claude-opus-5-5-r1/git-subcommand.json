@@ -1,0 +1,352 @@
+{
+ "cid": "git-subcommand",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "recently added commands",
+   "why": "A harvest of one Documentation snapshot misses or under-weights commands added in the last few releases, whose names are not yet in older docs, tldr pages or common lists.",
+   "answers": [
+    {
+     "name": "replay",
+     "aliases": [
+      "git replay",
+      "git-replay"
+     ]
+    },
+    {
+     "name": "backfill",
+     "aliases": [
+      "git backfill",
+      "git-backfill"
+     ]
+    },
+    {
+     "name": "refs",
+     "aliases": [
+      "git refs",
+      "git-refs"
+     ]
+    },
+    {
+     "name": "diagnose",
+     "aliases": [
+      "git diagnose",
+      "git-diagnose"
+     ]
+    },
+    {
+     "name": "hook",
+     "aliases": [
+      "git hook",
+      "git-hook"
+     ]
+    },
+    {
+     "name": "bugreport",
+     "aliases": [
+      "git bugreport",
+      "git-bugreport"
+     ]
+    },
+    {
+     "name": "for-each-repo",
+     "aliases": [
+      "git for-each-repo"
+     ]
+    },
+    {
+     "name": "sparse-checkout",
+     "aliases": [
+      "git sparse-checkout"
+     ]
+    },
+    {
+     "name": "last-modified",
+     "aliases": [
+      "git last-modified"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "canonical categorized list of every git command"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "Documentation/RelNotes",
+     "why": "release notes announce each new command"
+    }
+   ]
+  },
+  {
+   "kind": "foreign SCM and email interop",
+   "why": "These are optional, build-dependent (Perl/Python) commands that a filtered or platform-specific harvest tends to drop.",
+   "answers": [
+    {
+     "name": "svn",
+     "aliases": [
+      "git svn",
+      "git-svn"
+     ]
+    },
+    {
+     "name": "p4",
+     "aliases": [
+      "git p4",
+      "git-p4"
+     ]
+    },
+    {
+     "name": "cvsimport",
+     "aliases": [
+      "git cvsimport"
+     ]
+    },
+    {
+     "name": "cvsexportcommit",
+     "aliases": [
+      "git cvsexportcommit"
+     ]
+    },
+    {
+     "name": "cvsserver",
+     "aliases": [
+      "git cvsserver"
+     ]
+    },
+    {
+     "name": "archimport",
+     "aliases": [
+      "git archimport"
+     ]
+    },
+    {
+     "name": "quiltimport",
+     "aliases": [
+      "git quiltimport"
+     ]
+    },
+    {
+     "name": "send-email",
+     "aliases": [
+      "git send-email"
+     ]
+    },
+    {
+     "name": "imap-send",
+     "aliases": [
+      "git imap-send"
+     ]
+    },
+    {
+     "name": "request-pull",
+     "aliases": [
+      "git request-pull"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "foreignscminterface and interacting-with-others categories"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/common",
+     "why": "per-command git-*.md pages"
+    }
+   ]
+  },
+  {
+   "kind": "double-dash internal helpers",
+   "why": "Names containing '--' are often normalized away or treated as non-commands by a filename harvest, yet git help -a and command-list.txt list them.",
+   "answers": [
+    {
+     "name": "mergetool--lib",
+     "aliases": [
+      "git-mergetool--lib"
+     ]
+    },
+    {
+     "name": "web--browse",
+     "aliases": [
+      "git web--browse"
+     ]
+    },
+    {
+     "name": "sh-setup",
+     "aliases": [
+      "git-sh-setup"
+     ]
+    },
+    {
+     "name": "sh-i18n",
+     "aliases": [
+      "git-sh-i18n"
+     ]
+    },
+    {
+     "name": "sh-i18n--envsubst",
+     "aliases": [
+      "git-sh-i18n--envsubst"
+     ]
+    },
+    {
+     "name": "fsmonitor--daemon",
+     "aliases": [
+      "git fsmonitor--daemon"
+     ]
+    },
+    {
+     "name": "difftool--helper",
+     "aliases": [
+      "git-difftool--helper"
+     ]
+    },
+    {
+     "name": "submodule--helper",
+     "aliases": [
+      "git submodule--helper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "purehelpers category"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "Makefile",
+     "why": "SCRIPT_LIB and BUILT_INS enumerate helper commands"
+    }
+   ]
+  },
+  {
+   "kind": "merge strategy backends",
+   "why": "These commands are installed in the exec path and shown by git help -a but have no Documentation page of their own, so a Documentation file listing cannot see them.",
+   "answers": [
+    {
+     "name": "merge-octopus",
+     "aliases": [
+      "git merge-octopus"
+     ]
+    },
+    {
+     "name": "merge-ours",
+     "aliases": [
+      "git merge-ours"
+     ]
+    },
+    {
+     "name": "merge-recursive",
+     "aliases": [
+      "git merge-recursive"
+     ]
+    },
+    {
+     "name": "merge-resolve",
+     "aliases": [
+      "git merge-resolve"
+     ]
+    },
+    {
+     "name": "merge-subtree",
+     "aliases": [
+      "git merge-subtree"
+     ]
+    },
+    {
+     "name": "merge-recursive-ours",
+     "aliases": []
+    },
+    {
+     "name": "merge-recursive-theirs",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "Makefile",
+     "why": "SCRIPT_SH and BUILTIN_OBJS list merge backends"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "git.c",
+     "why": "builtin command table"
+    }
+   ]
+  },
+  {
+   "kind": "Tcl/Tk GUI commands",
+   "why": "gitk's doc file lacks the git- prefix and the GUI tools come from separate subtrees (gitk-git, git-gui), so a git-*-pattern harvest skips them.",
+   "answers": [
+    {
+     "name": "gitk",
+     "aliases": [
+      "git k"
+     ]
+    },
+    {
+     "name": "gui",
+     "aliases": [
+      "git gui",
+      "git-gui"
+     ]
+    },
+    {
+     "name": "citool",
+     "aliases": [
+      "git citool"
+     ]
+    },
+    {
+     "name": "instaweb",
+     "aliases": [
+      "git instaweb"
+     ]
+    },
+    {
+     "name": "difftool",
+     "aliases": [
+      "git difftool"
+     ]
+    },
+    {
+     "name": "mergetool",
+     "aliases": [
+      "git mergetool"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "lists gitk, git-gui and git-citool"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "Documentation/gitk.adoc",
+     "why": "gitk doc without the git- prefix"
+    }
+   ]
+  }
+ ]
+}

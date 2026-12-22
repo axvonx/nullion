@@ -1,0 +1,387 @@
+{
+ "cid": "portable-media-player",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "sub-lines sold as their own line",
+   "why": "The sources harvest article titles at the brand-head level, so named sub-lines that live as sections or redirects inside a brand article are never emitted as separate answers.",
+   "answers": [
+    {
+     "name": "iPod mini",
+     "aliases": []
+    },
+    {
+     "name": "iPod classic",
+     "aliases": [
+      "iPod Classic"
+     ]
+    },
+    {
+     "name": "Sansa Clip",
+     "aliases": [
+      "SanDisk Sansa Clip"
+     ]
+    },
+    {
+     "name": "Sansa Fuze",
+     "aliases": [
+      "SanDisk Sansa Fuze"
+     ]
+    },
+    {
+     "name": "Creative Zen Micro",
+     "aliases": [
+      "Zen Micro"
+     ]
+    },
+    {
+     "name": "Creative Zen Stone",
+     "aliases": [
+      "Zen Stone"
+     ]
+    },
+    {
+     "name": "iRiver Clix",
+     "aliases": [
+      "Clix"
+     ]
+    },
+    {
+     "name": "Archos Gmini",
+     "aliases": [
+      "Gmini"
+     ]
+    },
+    {
+     "name": "Network Walkman",
+     "aliases": [
+      "Sony Network Walkman"
+     ]
+    },
+    {
+     "name": "Rio Karma",
+     "aliases": [
+      "Karma"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IPod",
+     "path": "",
+     "why": "one article per iPod line"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_portable_media_players",
+     "path": "",
+     "why": "tables name lines and sub-lines across vendors"
+    },
+    {
+     "kind": "github",
+     "ref": "Rockbox/rockbox",
+     "path": "firmware/export/config",
+     "why": "one config per supported player family"
+    }
+   ]
+  },
+  {
+   "kind": "audiophile hi-res DAP brands",
+   "why": "Niche hi-fi brands rarely get Wikipedia articles or player categories, and the head list covers only Astell&Kern and HiBy-style leaders.",
+   "answers": [
+    {
+     "name": "iBasso",
+     "aliases": []
+    },
+    {
+     "name": "Cayin",
+     "aliases": []
+    },
+    {
+     "name": "Lotoo",
+     "aliases": [
+      "Lotoo PAW"
+     ]
+    },
+    {
+     "name": "Hidizs",
+     "aliases": []
+    },
+    {
+     "name": "Questyle",
+     "aliases": []
+    },
+    {
+     "name": "HiFiMAN",
+     "aliases": [
+      "Hifiman"
+     ]
+    },
+    {
+     "name": "xDuoo",
+     "aliases": []
+    },
+    {
+     "name": "Tempotec",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Rockbox/rockbox",
+     "path": "firmware/export/config",
+     "why": "configs for xDuoo, iBasso, HiFiMAN, Shanling targets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Digital_audio_player",
+     "path": "",
+     "why": "names current hi-res DAP makers"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese budget and recent players",
+   "why": "Cheap Chinese and post-2020 players are sold through online shops without encyclopedia coverage, so neither the categories nor the heads reach them.",
+   "answers": [
+    {
+     "name": "Ruizu",
+     "aliases": []
+    },
+    {
+     "name": "AGPTEK",
+     "aliases": [
+      "AGPtek"
+     ]
+    },
+    {
+     "name": "Innioasis",
+     "aliases": []
+    },
+    {
+     "name": "Surfans",
+     "aliases": []
+    },
+    {
+     "name": "Snowsky",
+     "aliases": [
+      "Snowsky Echo Mini"
+     ]
+    },
+    {
+     "name": "HIFI WALKER",
+     "aliases": [
+      "Hifiwalker"
+     ]
+    },
+    {
+     "name": "Aigo",
+     "aliases": [
+      "Eros Q"
+     ]
+    },
+    {
+     "name": "Onda",
+     "aliases": []
+    },
+    {
+     "name": "Meizu MiniPlayer",
+     "aliases": [
+      "Meizu M6"
+     ]
+    },
+    {
+     "name": "Teclast",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Rockbox/rockbox",
+     "path": "firmware/export/config",
+     "why": "targets for AGPTek Rocker, Surfans F28, Eros Q, Onda VX"
+    }
+   ]
+  },
+  {
+   "kind": "early-2000s Western jukebox and flash lines",
+   "why": "Defunct brands from before 2005 sit in vendor or discontinued-product categories, not the current player categories or the head list.",
+   "answers": [
+    {
+     "name": "RCA Lyra",
+     "aliases": [
+      "Lyra"
+     ]
+    },
+    {
+     "name": "Iomega HipZip",
+     "aliases": [
+      "HipZip"
+     ]
+    },
+    {
+     "name": "Dell DJ",
+     "aliases": [
+      "Dell Digital Jukebox"
+     ]
+    },
+    {
+     "name": "Neuros",
+     "aliases": [
+      "Neuros Audio"
+     ]
+    },
+    {
+     "name": "Personal Jukebox",
+     "aliases": [
+      "PJB-100"
+     ]
+    },
+    {
+     "name": "Philips GoGear",
+     "aliases": [
+      "GoGear"
+     ]
+    },
+    {
+     "name": "Rio Carbon",
+     "aliases": []
+    },
+    {
+     "name": "MPMan",
+     "aliases": [
+      "Saehan MPMan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_portable_media_players",
+     "path": "",
+     "why": "lists defunct lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Portable_media_player",
+     "path": "",
+     "why": "history section names early lines"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese and Korean domestic lines",
+   "why": "Japan- and Korea-market lines are covered on ja/ko Wikipedia, not in the English categories.",
+   "answers": [
+    {
+     "name": "Kenwood Media Keg",
+     "aliases": [
+      "Media Keg"
+     ]
+    },
+    {
+     "name": "JVC Alneo",
+     "aliases": [
+      "Alneo",
+      "Victor Alneo"
+     ]
+    },
+    {
+     "name": "Olympus m:robe",
+     "aliases": [
+      "m:robe",
+      "mrobe"
+     ]
+    },
+    {
+     "name": "Panasonic D-snap",
+     "aliases": [
+      "D-snap"
+     ]
+    },
+    {
+     "name": "MPIO",
+     "aliases": []
+    },
+    {
+     "name": "mobiBLU",
+     "aliases": [
+      "MobiBlu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Rockbox/rockbox",
+     "path": "firmware/export/config",
+     "why": "configs for mrobe, MPIO, Samsung YH targets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/デジタルオーディオプレーヤー",
+     "path": "",
+     "why": "lists Japanese domestic DAP lines"
+    }
+   ]
+  },
+  {
+   "kind": "analog-era non-Sony portables",
+   "why": "The cassette and CD era predates the digital-player categories, and the heads cover only Sony's Walkman and Discman.",
+   "answers": [
+    {
+     "name": "Toshiba Walky",
+     "aliases": [
+      "Walky"
+     ]
+    },
+    {
+     "name": "Panasonic Shockwave",
+     "aliases": [
+      "Shockwave"
+     ]
+    },
+    {
+     "name": "Aiwa CassetteBoy",
+     "aliases": [
+      "CassetteBoy"
+     ]
+    },
+    {
+     "name": "Sports Walkman",
+     "aliases": [
+      "Sony Sports Walkman"
+     ]
+    },
+    {
+     "name": "Video Walkman",
+     "aliases": [
+      "Sony Video Walkman"
+     ]
+    },
+    {
+     "name": "My First Sony",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Walkman",
+     "path": "",
+     "why": "names competitors and Sony sub-lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Portable_CD_player",
+     "path": "",
+     "why": "lists rival portable CD lines"
+    }
+   ]
+  }
+ ]
+}

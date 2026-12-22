@@ -42,7 +42,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 ## Race condition
 - Frances Yao (auto)
 - Francisco D'Souza (auto)
-- John S. Chen (auto)
+- John S. Chen | John Chen (auto)
 - Leon Chua (auto)
 - Lip-Bu Tan (auto)
 - Neal Mohan (auto)
@@ -66,6 +66,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Kanwal Rekhi (auto)
 - Shang-Hua Teng (auto)
 - Suhas Patil (auto)
+- Jawed Karim (auto)
 
 ## Heisenbug
 - Ravindra K. Ahuja | Ravindra Ahuja (auto)

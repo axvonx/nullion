@@ -1,0 +1,361 @@
+{
+ "cid": "string-matching-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Exact single-pattern variants from the Charras-Lecroq handbook",
+   "why": "The sources hold Wikipedia categories and production source trees, which name only a dozen classic searches, while 1980s-90s paper variants appear only in specialist catalogues.",
+   "answers": [
+    {
+     "name": "Not So Naive",
+     "aliases": [
+      "Not-So-Naive algorithm"
+     ]
+    },
+    {
+     "name": "Raita",
+     "aliases": [
+      "Raita algorithm"
+     ]
+    },
+    {
+     "name": "Berry-Ravindran",
+     "aliases": [
+      "Berry Ravindran algorithm"
+     ]
+    },
+    {
+     "name": "Zhu-Takaoka",
+     "aliases": [
+      "Zhu Takaoka algorithm"
+     ]
+    },
+    {
+     "name": "Turbo Boyer-Moore",
+     "aliases": [
+      "Turbo-BM",
+      "TBM"
+     ]
+    },
+    {
+     "name": "Colussi",
+     "aliases": [
+      "Colussi algorithm"
+     ]
+    },
+    {
+     "name": "Reverse Colussi",
+     "aliases": [
+      "Reverse Colussi algorithm"
+     ]
+    },
+    {
+     "name": "Apostolico-Crochemore",
+     "aliases": [
+      "Apostolico Crochemore algorithm"
+     ]
+    },
+    {
+     "name": "Skip Search",
+     "aliases": [
+      "Skip Search algorithm"
+     ]
+    },
+    {
+     "name": "Smith",
+     "aliases": [
+      "Smith algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www-igm.univ-mlv.fr/~lecroq/string/index.html",
+     "path": "",
+     "why": "Handbook enumerating about 35 exact algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "smart-tool/smart",
+     "path": "source/algos",
+     "why": "SMART suite, one file per named algorithm"
+    }
+   ]
+  },
+  {
+   "kind": "Factor- and oracle-based backward automaton searches",
+   "why": "Navarro-Raffinot style suffix-automaton and oracle methods live in papers and benchmark suites, not in OS or language source trees.",
+   "answers": [
+    {
+     "name": "Backward DAWG Matching",
+     "aliases": [
+      "BDM",
+      "Reverse Factor"
+     ]
+    },
+    {
+     "name": "Turbo Reverse Factor",
+     "aliases": [
+      "TRF"
+     ]
+    },
+    {
+     "name": "Backward Nondeterministic DAWG Matching",
+     "aliases": [
+      "BNDM"
+     ]
+    },
+    {
+     "name": "Backward Oracle Matching",
+     "aliases": [
+      "BOM"
+     ]
+    },
+    {
+     "name": "Simplified BNDM",
+     "aliases": [
+      "SBNDM"
+     ]
+    },
+    {
+     "name": "Forward Simplified BNDM",
+     "aliases": [
+      "FSBNDM"
+     ]
+    },
+    {
+     "name": "Set Backward Oracle Matching",
+     "aliases": [
+      "SBOM"
+     ]
+    },
+    {
+     "name": "Set Horspool",
+     "aliases": [
+      "Set-Horspool"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "smart-tool/smart",
+     "path": "source/algos",
+     "why": "Includes bndm, sbndm, bom, bdm, fsbndm implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www-igm.univ-mlv.fr/~lecroq/string/index.html",
+     "path": "",
+     "why": "Lists Reverse Factor and Turbo Reverse Factor"
+    }
+   ]
+  },
+  {
+   "kind": "SIMD, packed-string and q-gram hashing searches (post-2005)",
+   "why": "These are recent and named in benchmark papers or niche engines such as Hyperscan, which the listed source trees and wiki categories do not carry.",
+   "answers": [
+    {
+     "name": "Teddy",
+     "aliases": [
+      "Teddy algorithm"
+     ]
+    },
+    {
+     "name": "FDR",
+     "aliases": [
+      "Hyperscan FDR"
+     ]
+    },
+    {
+     "name": "EPSM",
+     "aliases": [
+      "Exact Packed String Matching"
+     ]
+    },
+    {
+     "name": "SSEF",
+     "aliases": [
+      "SSE Filter"
+     ]
+    },
+    {
+     "name": "Hash3",
+     "aliases": [
+      "Lecroq Hash3",
+      "Hash q"
+     ]
+    },
+    {
+     "name": "Generic SIMD",
+     "aliases": [
+      "SIMD-friendly substring search",
+      "Mula's algorithm"
+     ]
+    },
+    {
+     "name": "Rabin-Karp q-gram",
+     "aliases": [
+      "QF",
+      "q-gram filtering"
+     ]
+    },
+    {
+     "name": "Fast Average Optimal Shift-Or",
+     "aliases": [
+      "FAOSO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "intel/hyperscan",
+     "path": "src/fdr",
+     "why": "Implements FDR and Teddy"
+    },
+    {
+     "kind": "github",
+     "ref": "BurntSushi/aho-corasick",
+     "path": "src/packed/teddy",
+     "why": "Teddy implementation and docs"
+    },
+    {
+     "kind": "github",
+     "ref": "smart-tool/smart",
+     "path": "source/algos",
+     "why": "epsm, ssef, hash3, faoso files"
+    }
+   ]
+  },
+  {
+   "kind": "Approximate (k-mismatch / k-difference) search methods from papers",
+   "why": "Wikipedia categories hold few approximate-search names, and production trees rarely implement them, so research-era methods are absent.",
+   "answers": [
+    {
+     "name": "Sellers algorithm",
+     "aliases": [
+      "Sellers' algorithm"
+     ]
+    },
+    {
+     "name": "Ukkonen cut-off",
+     "aliases": [
+      "Ukkonen's cutoff algorithm"
+     ]
+    },
+    {
+     "name": "Chang-Lawler",
+     "aliases": [
+      "Chang Lawler algorithm"
+     ]
+    },
+    {
+     "name": "Tarhio-Ukkonen",
+     "aliases": [
+      "approximate Boyer-Moore"
+     ]
+    },
+    {
+     "name": "Baeza-Yates-Perleberg",
+     "aliases": [
+      "Baeza-Yates Perleberg algorithm"
+     ]
+    },
+    {
+     "name": "ABNDM",
+     "aliases": [
+      "Approximate BNDM"
+     ]
+    },
+    {
+     "name": "Myers' bit-vector algorithm",
+     "aliases": [
+      "Myers algorithm",
+      "Myers 1999"
+     ]
+    },
+    {
+     "name": "Landau-Vishkin",
+     "aliases": [
+      "Landau Vishkin k-differences"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Approximate_string_matching",
+     "path": "",
+     "why": "Overview naming the methods"
+    }
+   ]
+  },
+  {
+   "kind": "Theoretical linear-time, constant-space and parallel searches",
+   "why": "Complexity-theory algorithms named after their authors stay in the literature and are rarely implemented in the scanned trees.",
+   "answers": [
+    {
+     "name": "Galil-Seiferas",
+     "aliases": [
+      "Galil Seiferas algorithm"
+     ]
+    },
+    {
+     "name": "Crochemore-Perrin",
+     "aliases": [
+      "Two-way algorithm",
+      "Two-Way"
+     ]
+    },
+    {
+     "name": "Apostolico-Giancarlo",
+     "aliases": [
+      "Apostolico Giancarlo algorithm"
+     ]
+    },
+    {
+     "name": "Galil-Giancarlo",
+     "aliases": [
+      "Galil Giancarlo algorithm"
+     ]
+    },
+    {
+     "name": "Simon",
+     "aliases": [
+      "Simon's algorithm (string matching)"
+     ]
+    },
+    {
+     "name": "Vishkin's dueling algorithm",
+     "aliases": [
+      "witness dueling",
+      "deterministic sampling"
+     ]
+    },
+    {
+     "name": "Morris-Pratt",
+     "aliases": [
+      "MP algorithm"
+     ]
+    },
+    {
+     "name": "Maximal Shift",
+     "aliases": [
+      "Maximal Shift algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www-igm.univ-mlv.fr/~lecroq/string/index.html",
+     "path": "",
+     "why": "Lists Galil-Giancarlo, Simon, Morris-Pratt, Maximal Shift"
+    }
+   ]
+  }
+ ]
+}

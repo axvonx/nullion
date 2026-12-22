@@ -7,6 +7,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Alloc-dealloc mismatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mismatched free, new/delete mismatch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Atomicity violation": [
   {
    "source": "model memory",
@@ -39,6 +47,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Cache stampede": [
+  {
+   "source": "wiki:Cache stampede",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dog-pile effect, dogpiling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clipping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called clipping bug, clipping glitch, noclip glitch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Copy-paste bug": [
   {
    "source": "model memory",
@@ -63,12 +93,62 @@
    "when": "2026-12-21"
   }
  ],
+ "Desync": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called desynchronization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dirty read": [
+  {
+   "source": "local:src/postgres/doc/src/sgml/mvcc.sgml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Isolation_(database_systems)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called uncommitted read",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Double encoding": [
+  {
+   "source": "wiki:Double encoding",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called double escaping, double-encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Double fetch": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Endianness bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called NUXI problem, byte order bug, endian bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fall-through bug": [
@@ -87,12 +167,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Goroutine leak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called leaked goroutine, thread leak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Halloween Problem": [
   {
    "source": "https://en.wikipedia.org/wiki/Halloween_Problem",
    "text": "Phenomenon with database updates where a row is updated more than once",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Infinite recursion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called unbounded recursion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Integer truncation": [
@@ -111,6 +207,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Leap second bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called leap second problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lock convoy": [
   {
    "source": "model memory",
@@ -119,12 +223,26 @@
    "when": "2026-12-21"
   }
  ],
+ "Lock inversion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AB-BA deadlock, lock order inversion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lock order inversion": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AB-BA deadlock, ABBA deadlock, lock inversion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lost update": [
@@ -151,12 +269,82 @@
    "when": "2026-12-21"
   }
  ],
+ "Metastability": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called metastable state",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Misaligned access": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called unaligned access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Misaligned pointer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called misaligned access, unaligned access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Missing break statement": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called accidental fallthrough, missing break, switch fallthrough",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Missing memory barrier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called memory ordering bug, missing barrier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Missing unlock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called lock leak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Operator precedence error": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called operator precedence bug, precedence bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Order violation": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Overrun screw": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called overrun",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Paper cut bug": [
@@ -167,12 +355,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Phantom read": [
+  {
+   "source": "local:src/postgres/doc/src/sgml/mvcc.sgml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Isolation_(database_systems)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called phantom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Poison message": [
   {
    "source": "https://en.wikipedia.org/wiki/Poison_message",
    "text": "Computing issue where sending a message fails too many times",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Precedence lossage": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called precedence loss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Reference count leak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called reference count leak, reference leak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Reference counting bug": [
@@ -183,12 +413,54 @@
    "when": "2026-12-21"
   }
  ],
+ "Rowhammer": [
+  {
+   "source": "wiki:Category:Computer memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Data quality",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Row hammer",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called row hammer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Runtime error": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: A runtime failure class is in scope and sits beside the banked Syntax error and Logic error; the bank is missing it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
  "Sign extension bug": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Signed integer overflow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called signed overflow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Signedness bug": [
@@ -199,12 +471,54 @@
    "when": "2026-12-21"
   }
  ],
+ "Sleep in atomic context": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called scheduling while atomic, sleeping in atomic context",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sleeping in atomic context": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Soft error": [
+  {
+   "source": "wiki:Category:Computer memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Data quality",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Soft error",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SEU, single event upset",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Split brain": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called split-brain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Spurious wakeup": [
@@ -223,6 +537,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Stack exhaustion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stack underflow": [
   {
    "source": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)",
@@ -230,6 +552,14 @@
    "under": "counterpart of stack overflow",
    "via": "sibling-pass.py (paired term)",
    "when": "2026-12-21"
+  }
+ ],
+ "Stale closure": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stale closure bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Starvation": [
@@ -240,12 +570,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Static initialization order fiasco": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called initialization order bug, static init order fiasco",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Storage violation": [
   {
    "source": "https://en.wikipedia.org/wiki/Storage_violation",
    "text": "Hardware or software fault",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Strict aliasing violation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aliasing violation, type punning bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stuck-at fault": [
+  {
+   "source": "wiki:Stuck-at fault",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stuck at fault, stuck bit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Uncontrolled format string": [
@@ -264,6 +624,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Write hole": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RAID 5 write hole, RAID write hole",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Write skew": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Isolation_(database_systems)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called write skew anomaly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Y10K problem": [
   {
    "source": "https://en.wikipedia.org/wiki/Year_2000_problem",
@@ -271,6 +653,28 @@
    "under": "Year 2000 problem; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Y2K22": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called Y2K22 bug, year 2022 problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Year 2036 problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called NTP rollover, Y2036",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Year 2100 problem": [
@@ -290,6 +694,48 @@
    "when": "2026-12-07"
   }
  ],
+ "core leak": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "memory smash": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called memory stomp, smash the stack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "obi-wan error": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called obi wan error, off-by-one-kenobi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "phase-of-the-moon bug": [
   {
    "source": "model memory",
@@ -298,12 +744,46 @@
    "when": "2026-12-06"
   }
  ],
+ "secondary damage": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "thundering herd": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "truncation error": [
+  {
+   "source": "wiki:Category:Numerical analysis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Truncation error",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called integer truncation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "use-after-return": [

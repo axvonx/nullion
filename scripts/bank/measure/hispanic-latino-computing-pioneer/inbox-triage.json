@@ -103,6 +103,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:31 UTC",
    "why": "Astronaut with computer science degrees; Ochoa precedent makes this borderline"
+  },
+  {
+   "first_why": "Astronaut with computer science degree; like Ochoa but weaker computing notability.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Astronaut with computer science degrees; Ochoa precedent makes this borderline"
   }
  ],
  "Cecilia Berdichevsky": [
@@ -191,6 +201,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:31 UTC",
    "why": "Disambiguation page; cannot tell which person is meant"
+  },
+  {
+   "first_why": "Ambiguous name resolving to disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Disambiguation page; cannot tell which person is meant"
   }
  ],
  "Fernando Flores": [
@@ -246,6 +266,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:31 UTC",
    "why": "No article; field unknown"
+  },
+  {
+   "first_why": "No article evidence; computing role unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "No article; field unknown"
   }
  ],
  "Gerardo Pardo-Castellote": [
@@ -257,6 +287,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): José M. Hernández (José M. Hernández is a NASA astronaut and engineer, but he is not notable for computing; the evidence gives no computing work and the namesake is uncertain.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:31 UTC",
+   "why": "DDS pioneer at RTI, but possibly Spain-born; classification unknown"
+  },
+  {
+   "first_why": "RTI DDS pioneer; Hispanic classification and Wikipedia notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:08 UTC",
    "why": "DDS pioneer at RTI, but possibly Spain-born; classification unknown"
   }
  ],
@@ -293,6 +333,18 @@
    "why": "Jockey; not computing"
   }
  ],
+ "Javier Soltero": [
+  {
+   "first_why": "Real software executive, but Wikipedia's Hispanic/Latino classification of Soltero is unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Venezuelan-born software executive (Hyperic, Acompli, Outlook); Latin American-born is in scope."
+  }
+ ],
  "Jo-Ann Feigofsky Burdian": [
   {
    "first_why": "No article evidence; field unverified.",
@@ -312,6 +364,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): José M. Hernández (José M. Hernández is a NASA astronaut and engineer, but he is not notable for computing; the evidence gives no computing work and the namesake is uncertain.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:31 UTC",
+   "why": "No article; field unknown"
+  },
+  {
+   "first_why": "No article evidence; field unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:08 UTC",
    "why": "No article; field unknown"
   }
  ],
@@ -336,6 +398,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): José M. Hernández (José M. Hernández is a NASA astronaut and engineer, but he is not notable for computing; the evidence gives no computing work and the namesake is uncertain.)",
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
+   "why": "Hispanic engineer-astronaut; co-developed digital mammography imaging, like Ochoa"
+  },
+  {
+   "first_why": "Mexican-American engineer and astronaut; computing notability borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
    "why": "Hispanic engineer-astronaut; co-developed digital mammography imaging, like Ochoa"
   }
  ],

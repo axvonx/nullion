@@ -54,7 +54,11 @@ id: bug · domain: languages-tools · status: approved
 - wild pointer (auto)
 - Server-side request forgery | SSRF | XSPA (auto)
 - Dangling else (auto)
-- Fall-through bug (auto)
+- Fall-through bug | implicit fallthrough (auto)
+- Infinite recursion (auto)
+- Operator precedence error (auto)
+- Signed integer overflow (auto)
+- Runtime error (auto)
 
 ## Memory leak
 - use-after-free | uaf
@@ -68,11 +72,19 @@ id: bug · domain: languages-tools · status: approved
 - Insecure direct object reference | IDOR | CWE-639 (auto)
 - bit flip | cosmic ray | cosmic ray bit flip (auto)
 - Stack underflow (auto)
-- Aging-related bug (auto)
+- Aging-related bug | software aging (auto)
 - Integer truncation (auto)
 - Invalid free (auto)
 - Reference counting bug (auto)
 - Unreachable code (auto)
+- Y2K22 (auto)
+- Alloc-dealloc mismatch (auto)
+- Double encoding (auto)
+- Endianness bug (auto)
+- Goroutine leak (auto)
+- Misaligned access | unaligned access (auto)
+- Reference count leak | refcount leak (auto)
+- Stuck-at fault (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -116,6 +128,18 @@ id: bug · domain: languages-tools · status: approved
 - Starvation (auto)
 - use-after-return (auto)
 - use-after-scope (auto)
+- Year 2036 problem (auto)
+- Cache stampede | dogpile effect (auto)
+- Dirty read (auto)
+- Leap second bug (auto)
+- Lock inversion (auto)
+- Sleep in atomic context (auto)
+- Soft error (auto)
+- Stale closure (auto)
+- Static initialization order fiasco | SIOF (auto)
+- Strict aliasing violation (auto)
+- Write hole (auto)
+- Write skew (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -172,6 +196,7 @@ id: bug · domain: languages-tools · status: approved
 - Memory ordering bug (auto)
 - Sleeping in atomic context (auto)
 - Stack clash (auto)
+- Missing memory barrier | missing memory fence (auto)
 
 ## Bit Flip
 - moth | the moth
@@ -180,3 +205,20 @@ id: bug · domain: languages-tools · status: approved
 ## Inbox
 - Copy-paste bug (suggested: npe)
 - Lock order inversion (suggested: race)
+- Clipping (suggested: npe)
+- core leak (suggested: leak)
+- Desync (suggested: race)
+- memory smash (suggested: leak)
+- Metastability (suggested: heisenbug)
+- Misaligned pointer (suggested: leak)
+- Missing break statement (suggested: off-by-one)
+- Missing unlock (suggested: leak)
+- obi-wan error (suggested: leak)
+- Overrun screw (suggested: race)
+- Phantom read (suggested: race)
+- Precedence lossage (suggested: race)
+- Rowhammer (suggested: race)
+- secondary damage (suggested: heisenbug)
+- Split brain (suggested: leak)
+- Stack exhaustion (suggested: leak)
+- truncation error (suggested: npe)

@@ -1,0 +1,594 @@
+{
+ "cid": "testing-technique",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "structural and data-flow coverage criteria",
+   "why": "They are named '... coverage' or 'all-...', which the heads list omits, and Wikipedia folds them into one code coverage article.",
+   "answers": [
+    {
+     "name": "all-uses coverage",
+     "aliases": [
+      "all-uses",
+      "all uses criterion"
+     ]
+    },
+    {
+     "name": "all-defs coverage",
+     "aliases": [
+      "all-defs",
+      "all definitions coverage"
+     ]
+    },
+    {
+     "name": "all-du-paths coverage",
+     "aliases": [
+      "all-du-paths",
+      "du-path coverage"
+     ]
+    },
+    {
+     "name": "prime path coverage",
+     "aliases": [
+      "prime paths"
+     ]
+    },
+    {
+     "name": "condition coverage",
+     "aliases": [
+      "predicate coverage"
+     ]
+    },
+    {
+     "name": "multiple condition coverage",
+     "aliases": [
+      "MCC",
+      "branch condition combination coverage"
+     ]
+    },
+    {
+     "name": "LCSAJ coverage",
+     "aliases": [
+      "LCSAJ",
+      "linear code sequence and jump",
+      "jump-to-jump path coverage"
+     ]
+    },
+    {
+     "name": "loop coverage",
+     "aliases": [
+      "loop testing"
+     ]
+    },
+    {
+     "name": "function coverage",
+     "aliases": [
+      "procedure coverage"
+     ]
+    },
+    {
+     "name": "parameter value coverage",
+     "aliases": [
+      "PVC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code_coverage",
+     "path": "",
+     "why": "lists the basic and further criteria"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Linear_code_sequence_and_jump",
+     "path": "",
+     "why": "LCSAJ and its aliases"
+    }
+   ]
+  },
+  {
+   "kind": "production and release-time testing",
+   "why": "These come from industry blogs and SRE practice, with names built on launch, traffic or deployment instead of testing.",
+   "answers": [
+    {
+     "name": "dark launching",
+     "aliases": [
+      "dark launch"
+     ]
+    },
+    {
+     "name": "traffic shadowing",
+     "aliases": [
+      "shadow testing",
+      "traffic mirroring",
+      "shadow traffic"
+     ]
+    },
+    {
+     "name": "tap compare",
+     "aliases": [
+      "tap-compare testing"
+     ]
+    },
+    {
+     "name": "canary release",
+     "aliases": [
+      "canary deployment",
+      "canarying"
+     ]
+    },
+    {
+     "name": "dogfooding",
+     "aliases": [
+      "eating your own dog food"
+     ]
+    },
+    {
+     "name": "game day",
+     "aliases": [
+      "gameday",
+      "game day exercise"
+     ]
+    },
+    {
+     "name": "synthetic monitoring",
+     "aliases": [
+      "synthetic testing",
+      "active monitoring"
+     ]
+    },
+    {
+     "name": "A/A testing",
+     "aliases": [
+      "A/A test"
+     ]
+    },
+    {
+     "name": "multivariate testing",
+     "aliases": [
+      "MVT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://copyconstruct.medium.com/testing-in-production-the-safe-way-18ca102d0ef1",
+     "path": "",
+     "why": "survey of production testing techniques"
+    },
+    {
+     "kind": "github",
+     "ref": "dastergon/awesome-chaos-engineering",
+     "path": "README.md",
+     "why": "chaos and game day practices"
+    }
+   ]
+  },
+  {
+   "kind": "concurrency and distributed-system testing",
+   "why": "The names come from systems papers and end in checking, simulation or reduction, so the head words and the wiki category pass over them.",
+   "answers": [
+    {
+     "name": "deterministic simulation testing",
+     "aliases": [
+      "DST",
+      "deterministic simulation"
+     ]
+    },
+    {
+     "name": "linearizability checking",
+     "aliases": [
+      "linearizability testing"
+     ]
+    },
+    {
+     "name": "stateless model checking",
+     "aliases": [
+      "systematic concurrency testing"
+     ]
+    },
+    {
+     "name": "dynamic partial order reduction",
+     "aliases": [
+      "DPOR"
+     ]
+    },
+    {
+     "name": "probabilistic concurrency testing",
+     "aliases": [
+      "PCT"
+     ]
+    },
+    {
+     "name": "context bounding",
+     "aliases": [
+      "preemption bounding",
+      "iterative context bounding"
+     ]
+    },
+    {
+     "name": "lineage-driven fault injection",
+     "aliases": [
+      "LDFI"
+     ]
+    },
+    {
+     "name": "schedule fuzzing",
+     "aliases": [
+      "concurrency fuzzing",
+      "interleaving fuzzing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "asatarin/testing-distributed-systems",
+     "path": "README.md",
+     "why": "curated list of distributed testing approaches"
+    }
+   ]
+  },
+  {
+   "kind": "compiler and database testing methods from papers",
+   "why": "They are recent research names known by acronym, below the level at which Wikipedia writes articles.",
+   "answers": [
+    {
+     "name": "equivalence modulo inputs",
+     "aliases": [
+      "EMI",
+      "EMI testing"
+     ]
+    },
+    {
+     "name": "pivoted query synthesis",
+     "aliases": [
+      "PQS"
+     ]
+    },
+    {
+     "name": "ternary logic partitioning",
+     "aliases": [
+      "TLP"
+     ]
+    },
+    {
+     "name": "non-optimizing reference engine construction",
+     "aliases": [
+      "NoREC"
+     ]
+    },
+    {
+     "name": "query partitioning",
+     "aliases": []
+    },
+    {
+     "name": "differential query plans",
+     "aliases": [
+      "DQP"
+     ]
+    },
+    {
+     "name": "skeletal program enumeration",
+     "aliases": [
+      "SPE"
+     ]
+    },
+    {
+     "name": "swarm testing",
+     "aliases": [
+      "swarm fuzzing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sqlancer/sqlancer",
+     "path": "README.md",
+     "why": "lists its test oracles with papers"
+    }
+   ]
+  },
+  {
+   "kind": "exploratory and experience-based approaches",
+   "why": "They live in practitioner books and the context-driven community, and many are named as tours, guesses or sessions.",
+   "answers": [
+    {
+     "name": "error guessing",
+     "aliases": []
+    },
+    {
+     "name": "session-based testing",
+     "aliases": [
+      "session-based test management",
+      "SBTM"
+     ]
+    },
+    {
+     "name": "bug bash",
+     "aliases": [
+      "bug bashing"
+     ]
+    },
+    {
+     "name": "checklist-based testing",
+     "aliases": [
+      "checklist testing"
+     ]
+    },
+    {
+     "name": "soap opera testing",
+     "aliases": [
+      "soap opera tests"
+     ]
+    },
+    {
+     "name": "tour-based testing",
+     "aliases": [
+      "testing tours",
+      "exploratory testing tours"
+     ]
+    },
+    {
+     "name": "pair testing",
+     "aliases": [
+      "paired testing"
+     ]
+    },
+    {
+     "name": "crowdtesting",
+     "aliases": [
+      "crowdsourced testing",
+      "crowd testing"
+     ]
+    },
+    {
+     "name": "monkey testing",
+     "aliases": [
+      "gorilla testing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Exploratory_testing",
+     "path": "",
+     "why": "links the related approaches"
+    },
+    {
+     "kind": "github",
+     "ref": "TheJambo/awesome-testing",
+     "path": "README.md",
+     "why": "practitioner testing resources"
+    }
+   ]
+  },
+  {
+   "kind": "combinatorial and specification-based design methods",
+   "why": "Textbook and ISO/IEC/IEEE 29119-4 methods are named as methods, graphs, arrays or strategies and seldom have their own article.",
+   "answers": [
+    {
+     "name": "classification tree method",
+     "aliases": [
+      "classification tree testing",
+      "CTM"
+     ]
+    },
+    {
+     "name": "category-partition method",
+     "aliases": [
+      "category partition testing"
+     ]
+    },
+    {
+     "name": "cause-effect graphing",
+     "aliases": [
+      "cause-effect graph",
+      "cause and effect graphing"
+     ]
+    },
+    {
+     "name": "orthogonal array testing",
+     "aliases": [
+      "OATS",
+      "orthogonal array testing strategy"
+     ]
+    },
+    {
+     "name": "base choice testing",
+     "aliases": [
+      "base choice coverage"
+     ]
+    },
+    {
+     "name": "each choice testing",
+     "aliases": [
+      "each choice coverage"
+     ]
+    },
+    {
+     "name": "t-way testing",
+     "aliases": [
+      "n-wise testing",
+      "t-wise testing"
+     ]
+    },
+    {
+     "name": "domain analysis testing",
+     "aliases": [
+      "domain testing",
+      "domain analysis"
+     ]
+    },
+    {
+     "name": "syntax testing",
+     "aliases": [
+      "grammar-based testing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ISO/IEC_29119",
+     "path": "",
+     "why": "part 4 lists the test design techniques"
+    },
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software",
+     "path": "",
+     "why": "NIST combinatorial testing project"
+    }
+   ]
+  },
+  {
+   "kind": "automated test generation, selection and prioritisation",
+   "why": "Research names end in generation, selection, prioritization or execution, none of which is a harvested head.",
+   "answers": [
+    {
+     "name": "adaptive random testing",
+     "aliases": [
+      "ART"
+     ]
+    },
+    {
+     "name": "feedback-directed random testing",
+     "aliases": [
+      "feedback-directed random test generation"
+     ]
+    },
+    {
+     "name": "search-based software testing",
+     "aliases": [
+      "SBST",
+      "search-based testing"
+     ]
+    },
+    {
+     "name": "dynamic symbolic execution",
+     "aliases": [
+      "DSE"
+     ]
+    },
+    {
+     "name": "test case prioritization",
+     "aliases": [
+      "test prioritization",
+      "TCP"
+     ]
+    },
+    {
+     "name": "regression test selection",
+     "aliases": [
+      "RTS",
+      "test impact analysis"
+     ]
+    },
+    {
+     "name": "test suite minimization",
+     "aliases": [
+      "test suite reduction"
+     ]
+    },
+    {
+     "name": "bounded exhaustive testing",
+     "aliases": [
+      "small scope testing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "uds-se/fuzzingbook",
+     "path": "notebooks",
+     "why": "one chapter per generation technique"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Regression_testing",
+     "path": "",
+     "why": "covers selection, minimization and prioritization"
+    }
+   ]
+  },
+  {
+   "kind": "security testing methods",
+   "why": "Wikipedia files these under computer security instead of software testing, and the security source trees were not harvested.",
+   "answers": [
+    {
+     "name": "penetration testing",
+     "aliases": [
+      "pentesting",
+      "pen testing",
+      "pentest"
+     ]
+    },
+    {
+     "name": "dynamic application security testing",
+     "aliases": [
+      "DAST"
+     ]
+    },
+    {
+     "name": "interactive application security testing",
+     "aliases": [
+      "IAST"
+     ]
+    },
+    {
+     "name": "red teaming",
+     "aliases": [
+      "red team testing",
+      "red team exercise"
+     ]
+    },
+    {
+     "name": "vulnerability scanning",
+     "aliases": [
+      "vulnerability assessment"
+     ]
+    },
+    {
+     "name": "breach and attack simulation",
+     "aliases": [
+      "BAS"
+     ]
+    },
+    {
+     "name": "authorization testing",
+     "aliases": [
+      "access control testing"
+     ]
+    },
+    {
+     "name": "abuse case testing",
+     "aliases": [
+      "misuse case testing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OWASP/wstg",
+     "path": "document",
+     "why": "OWASP Web Security Testing Guide"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Application_security",
+     "path": "",
+     "why": "names DAST, IAST and related methods"
+    }
+   ]
+  }
+ ]
+}

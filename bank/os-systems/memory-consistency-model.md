@@ -28,11 +28,20 @@ id: memory-consistency-model · domain: os-systems · status: approved
 ## Memory leak
 - ARMv7 (auto)
 - OpenMP memory model | OpenMP (auto)
+- .NET memory model (auto)
 
 ## Race condition
 - z/Architecture memory model | s390x memory model (auto)
 - UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
 - RISC-V Ztso | RISC-V TSO (auto)
+- Chapel memory consistency model (auto)
+- IBM 370 memory model (auto)
+- Kotlin memory model (auto)
+- MIPS memory model (auto)
+- Metal memory model (auto)
+- SYCL memory model (auto)
+- WeakestMO (auto)
+- WebGPU memory model (auto)
 
 ## Heisenbug
 - AMDGPU memory model (auto)
@@ -42,7 +51,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - DRF-1 (auto)
 - SPARC PSO | PSO | Partial Store Order (auto)
 - lazy caching (auto)
-- eager release consistency (auto)
+- eager release consistency | ERC (auto)
 - home-based lazy release consistency | HLRC (auto)
 - automatic update release consistency | AURC (auto)
 - hybrid consistency (auto)
@@ -82,6 +91,24 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - DRFrlx (auto)
 - Delayed consistency (auto)
 - z/Architecture storage model | IBM z/Architecture memory model (auto)
+- Flowing model (auto)
+- DRFx (auto)
+- Dag consistency (auto)
+- GAM (auto)
+- MPI RMA memory model (auto)
+- Modular relaxed dependencies (auto)
+- ORC11 (auto)
+- OpenSHMEM memory model (auto)
+- PA-RISC memory model | HP-PA memory model (auto)
+- PLpc (auto)
+- POP model (auto)
+- Pomsets with preconditions (auto)
+- Promising 2.0 (auto)
+- Promising-ARM (auto)
+- Strong release-acquire (auto)
+- Titanium memory model (auto)
+- Local DRF (auto)
+- view-based consistency (auto)
 
 ## Bit Flip
 - entry consistency
@@ -90,5 +117,5 @@ id: memory-consistency-model · domain: os-systems · status: approved
 ## Inbox
 - Delta consistency (suggested: race)
 - Flat model (suggested: race)
-- Flowing model (suggested: heisenbug)
 - Properly labeled models (suggested: heisenbug)
+- IBM System/370 memory model (suggested: race)

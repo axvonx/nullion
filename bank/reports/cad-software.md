@@ -291,3 +291,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cad-software.md: 17.
 - Left for you in the Inbox: 11 (10 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:02 UTC (Sonnet; its 34 unsure to Opus, which answered 29; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (68): KOMPAS-Builder, ZEISS Reverse Engineering, Advance Steel, Applicon BRAVO, Arcol, AutoCAD Mechanical, Autodesk Forma, Bentley OpenPlant, CADMATIC, CADWorx, CADian, CAXA, Cascade Studio, Chili3D, Convergence Geometric Modeler, Curv, Dune 3D, EPLAN Electric P8, Fornjot, Fujitsu ICAD, Generic CADD, Gerber AccuMark, Granite, Jw_cad, KLayout, ManifoldCAD, MatrixGold, Maxsurf, NAPA, Ondsel ES, OpenBuildings Designer, OpenPlant Modeler, Optitex, PDGS, Replicad, SDS/2, STRIM, Seamly2D, ShipConstructor, Sketchpad III, Snaptrude, SolidPython, Tanner L-Edit, VersaCAD, Xschem, Zoo Design Studio, exocad, gdsfactory, nTop, pythonOCC, 3DEXPERIENCE, APM Engine, APM Studio, Astree/Foucault2, CR-2000, Calma, Delta Design, ESPRIT, European Solid Modeller (ESM), Alias FreeStyle, OSLO, PRONTO, RSDC APM, STEPEngine, SolidFace, SteamCAD, Teigha Platform, Flux.
+- Folded into an existing answer as an alias (1): FINE -> FINE MEP.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cad-software.md: 20.
+- Left for you in the Inbox: 14 (13 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

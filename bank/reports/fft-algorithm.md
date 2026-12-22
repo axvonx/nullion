@@ -201,3 +201,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/fft-algorithm.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:08 UTC (Sonnet; its 20 unsure to Opus, which answered 20; precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.))
+
+- Accepted into their suggested tiers as (auto), no source names them (33): Nonuniform FFT, Sande-Tukey, AAFFT, Additive FFT, Bergland real FFT, Binary-exchange FFT, Burrus-Eschenbacher algorithm, Circle FFT, Dutt-Rokhlin algorithm, ECFFT, Exponential of semicircle NUFFT, FFAST, FMM-FFT, Frobenius FFT, Gauss's FFT, Hopping DFT, Kolba-Parks algorithm, Lin-Chung-Han FFT, Min-max NUFFT, Modulated sliding DFT, Pencil decomposition FFT, Polar FFT, Pseudo-polar FFT, Radix-2/8 split-radix FFT, Radix-2^3 FFT, Recursive cyclotomic factorization, Runge-König algorithm, SOI FFT, Singleton's FFT, Slab decomposition FFT, Sorensen real-valued split-radix FFT, Split vector-radix FFT, Truncated Fourier transform.
+- Folded into an existing answer as an alias (4): Good's algorithm -> Good-Thomas algorithm, Markel's pruned FFT -> pruned FFT, Skinner's pruned FFT -> pruned FFT, Sliding Goertzel -> Goertzel algorithm.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/fft-algorithm.md: 1.
+- Left for you in the Inbox: 7 (6 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

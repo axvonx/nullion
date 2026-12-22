@@ -232,6 +232,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/assistive-technology.md: 1.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 19:00 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 0/1; flagged (stayed in the Inbox): Dragonfly (No source line names it; Wikipedia 'Dragonfly' is the insect or a namesake. I know of no assistive technology called Dragonfly (Dragon NaturallySpeaking is a different product), so existence is unconfirmed.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Colorblind mode -> Color Filters.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/assistive-technology.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## assistive-technology
 _Name an assistive or accessibility technology_
 

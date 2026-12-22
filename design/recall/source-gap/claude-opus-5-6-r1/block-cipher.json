@@ -1,0 +1,491 @@
+{
+ "cid": "block-cipher",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Lightweight ciphers for RFID, sensors and microcontrollers (2005 onward)",
+   "why": "Wikipedia gives articles to only a few lightweight designs and general-purpose crypto libraries rarely ship them, so most exist only in papers and benchmark suites.",
+   "answers": [
+    {
+     "name": "LED",
+     "aliases": [
+      "LED cipher",
+      "Light Encryption Device"
+     ]
+    },
+    {
+     "name": "KLEIN",
+     "aliases": [
+      "KLEIN cipher"
+     ]
+    },
+    {
+     "name": "TWINE",
+     "aliases": [
+      "TWINE cipher"
+     ]
+    },
+    {
+     "name": "Piccolo",
+     "aliases": [
+      "Piccolo cipher"
+     ]
+    },
+    {
+     "name": "LBlock",
+     "aliases": [
+      "L-Block"
+     ]
+    },
+    {
+     "name": "RECTANGLE",
+     "aliases": [
+      "RECTANGLE cipher"
+     ]
+    },
+    {
+     "name": "mCrypton",
+     "aliases": [
+      "mCrypton cipher"
+     ]
+    },
+    {
+     "name": "Simeck",
+     "aliases": [
+      "Simeck cipher"
+     ]
+    },
+    {
+     "name": "GIFT",
+     "aliases": [
+      "GIFT cipher",
+      "GIFT-64",
+      "GIFT-128"
+     ]
+    },
+    {
+     "name": "SPARX",
+     "aliases": [
+      "SPARX cipher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cryptolux.org/index.php/Lightweight_Block_Ciphers",
+     "path": "",
+     "why": "survey table of lightweight block ciphers"
+    },
+    {
+     "kind": "github",
+     "ref": "Crypto-TII/claasp",
+     "path": "claasp/ciphers/block_ciphers",
+     "why": "one file per block cipher"
+    },
+    {
+     "kind": "github",
+     "ref": "sagemath/sage",
+     "path": "src/sage/crypto/sboxes.py",
+     "why": "S-boxes keyed by cipher name"
+    }
+   ]
+  },
+  {
+   "kind": "Tweakable and low-latency ciphers for memory, cache and pointer protection",
+   "why": "These hardware-oriented designs are recent and appear in papers and chip documentation, not in software crypto directories or many Wikipedia articles.",
+   "answers": [
+    {
+     "name": "QARMA",
+     "aliases": [
+      "QARMA-64",
+      "QARMA-128",
+      "QARMAv2"
+     ]
+    },
+    {
+     "name": "MANTIS",
+     "aliases": [
+      "MANTIS cipher"
+     ]
+    },
+    {
+     "name": "Midori",
+     "aliases": [
+      "Midori64",
+      "Midori128"
+     ]
+    },
+    {
+     "name": "CRAFT",
+     "aliases": [
+      "CRAFT cipher"
+     ]
+    },
+    {
+     "name": "SPEEDY",
+     "aliases": [
+      "SPEEDY cipher"
+     ]
+    },
+    {
+     "name": "BipBip",
+     "aliases": [
+      "BipBip cipher"
+     ]
+    },
+    {
+     "name": "SCARF",
+     "aliases": [
+      "SCARF cipher"
+     ]
+    },
+    {
+     "name": "PRINCEv2",
+     "aliases": [
+      "PRINCE v2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Crypto-TII/claasp",
+     "path": "claasp/ciphers/block_ciphers",
+     "why": "includes tweakable and low-latency designs"
+    },
+    {
+     "kind": "github",
+     "ref": "sagemath/sage",
+     "path": "src/sage/crypto/sboxes.py",
+     "why": "S-boxes keyed by cipher name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=low-latency%20block%20cipher",
+     "path": "",
+     "why": "paper titles naming the designs"
+    }
+   ]
+  },
+  {
+   "kind": "Block ciphers inside authenticated-encryption competition entries",
+   "why": "The sources list the AEAD scheme, if anything, and not the separately named block cipher within it.",
+   "answers": [
+    {
+     "name": "Deoxys-BC",
+     "aliases": [
+      "Deoxys-BC-256",
+      "Deoxys-BC-384"
+     ]
+    },
+    {
+     "name": "Joltik-BC",
+     "aliases": [
+      "Joltik"
+     ]
+    },
+    {
+     "name": "Kiasu-BC",
+     "aliases": [
+      "KIASU"
+     ]
+    },
+    {
+     "name": "Saturnin",
+     "aliases": [
+      "Saturnin cipher"
+     ]
+    },
+    {
+     "name": "Pyjamask",
+     "aliases": [
+      "Pyjamask-96",
+      "Pyjamask-128"
+     ]
+    },
+    {
+     "name": "Clyde-128",
+     "aliases": [
+      "Clyde"
+     ]
+    },
+    {
+     "name": "Lilliput-TBC",
+     "aliases": [
+      "Lilliput"
+     ]
+    },
+    {
+     "name": "TweGIFT",
+     "aliases": [
+      "TweGIFT-64"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/lightweight-cryptography/round-2-candidates",
+     "path": "",
+     "why": "NIST lightweight candidates with specifications"
+    },
+    {
+     "kind": "url",
+     "ref": "https://competitions.cr.yp.to/caesar-submissions.html",
+     "path": "",
+     "why": "all CAESAR submissions"
+    }
+   ]
+  },
+  {
+   "kind": "Arithmetization-oriented ciphers for MPC, FHE and zero-knowledge proofs",
+   "why": "This family dates from about 2015 and lives in papers and proof-system code, outside kernel, TLS and encyclopedia coverage.",
+   "answers": [
+    {
+     "name": "LowMC",
+     "aliases": [
+      "Low MC"
+     ]
+    },
+    {
+     "name": "MiMC",
+     "aliases": [
+      "MiMC cipher"
+     ]
+    },
+    {
+     "name": "GMiMC",
+     "aliases": [
+      "Generalized MiMC"
+     ]
+    },
+    {
+     "name": "HadesMiMC",
+     "aliases": [
+      "Hades"
+     ]
+    },
+    {
+     "name": "Jarvis",
+     "aliases": [
+      "JARVIS cipher"
+     ]
+    },
+    {
+     "name": "Vision",
+     "aliases": [
+      "Vision cipher"
+     ]
+    },
+    {
+     "name": "CHAGHRI",
+     "aliases": [
+      "Chaghri cipher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://stap-zoo.com/",
+     "path": "",
+     "why": "catalogue of symmetric primitives for advanced protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=MiMC",
+     "path": "",
+     "why": "papers on the MiMC family"
+    }
+   ]
+  },
+  {
+   "kind": "Recent East Asian and Eastern European national designs",
+   "why": "Chinese competition entries, newer Korean designs and the Belarusian standard are documented mostly in local standards and papers, which English Wikipedia and Western libraries underrepresent.",
+   "answers": [
+    {
+     "name": "BelT",
+     "aliases": [
+      "Belt",
+      "STB 34.101.31"
+     ]
+    },
+    {
+     "name": "uBlock",
+     "aliases": [
+      "uBlock cipher"
+     ]
+    },
+    {
+     "name": "Ballet",
+     "aliases": [
+      "Ballet cipher"
+     ]
+    },
+    {
+     "name": "FESH",
+     "aliases": [
+      "FESH cipher"
+     ]
+    },
+    {
+     "name": "TANGRAM",
+     "aliases": [
+      "TANGRAM cipher"
+     ]
+    },
+    {
+     "name": "ANT",
+     "aliases": [
+      "ANT cipher"
+     ]
+    },
+    {
+     "name": "CHAM",
+     "aliases": [
+      "CHAM cipher"
+     ]
+    },
+    {
+     "name": "PIPO",
+     "aliases": [
+      "PIPO cipher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Crypto-TII/claasp",
+     "path": "claasp/ciphers/block_ciphers",
+     "why": "includes several Asian designs"
+    },
+    {
+     "kind": "github",
+     "ref": "weidai11/cryptopp",
+     "path": "",
+     "why": "library root with one source file per cipher, including CHAM"
+    },
+    {
+     "kind": "github",
+     "ref": "agievich/bee2",
+     "path": "src/crypto/belt",
+     "why": "reference code for the Belarusian standard"
+    }
+   ]
+  },
+  {
+   "kind": "Side-channel-friendly and masking-oriented ciphers",
+   "why": "They were designed for cheap masking or fault resistance and published at specialist workshops, with little deployment to put them in libraries.",
+   "answers": [
+    {
+     "name": "Zorro",
+     "aliases": [
+      "Zorro cipher"
+     ]
+    },
+    {
+     "name": "PICARO",
+     "aliases": [
+      "PICARO cipher"
+     ]
+    },
+    {
+     "name": "Robin",
+     "aliases": [
+      "Robin cipher"
+     ]
+    },
+    {
+     "name": "Fantomas",
+     "aliases": [
+      "Fantomas cipher"
+     ]
+    },
+    {
+     "name": "FRIET",
+     "aliases": []
+    },
+    {
+     "name": "CRAX",
+     "aliases": [
+      "CRAX-S-10"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sagemath/sage",
+     "path": "src/sage/crypto/sboxes.py",
+     "why": "S-boxes keyed by cipher name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptolux.org/index.php/Lightweight_Block_Ciphers",
+     "path": "",
+     "why": "survey covers several masking-friendly designs"
+    }
+   ]
+  },
+  {
+   "kind": "Dedicated white-box and space-hard ciphers",
+   "why": "These are purpose-built for running in hostile software environments and appear only in research papers since about 2015.",
+   "answers": [
+    {
+     "name": "SPACE",
+     "aliases": [
+      "SPACE cipher",
+      "SPACE-16"
+     ]
+    },
+    {
+     "name": "SPNbox",
+     "aliases": [
+      "SPNbox-16"
+     ]
+    },
+    {
+     "name": "WhiteBlock",
+     "aliases": [
+      "White Block"
+     ]
+    },
+    {
+     "name": "WEM",
+     "aliases": [
+      "WEM cipher"
+     ]
+    },
+    {
+     "name": "Yoroi",
+     "aliases": [
+      "Yoroi cipher"
+     ]
+    },
+    {
+     "name": "WARX",
+     "aliases": [
+      "WARX cipher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=white-box%20block%20cipher",
+     "path": "",
+     "why": "papers introducing white-box ciphers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=space-hard",
+     "path": "",
+     "why": "papers on space-hard ciphers"
+    }
+   ]
+  }
+ ]
+}

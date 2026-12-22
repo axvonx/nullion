@@ -1,0 +1,435 @@
+{
+ "cid": "video-game-console",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "model revisions and OEM licensed variants",
+   "why": "The categories list one article per console family, so slim, pro, lite and third-party-built versions that live as sections or redirects inside the parent article never appear as members.",
+   "answers": [
+    {
+     "name": "Game Boy Pocket",
+     "aliases": [
+      "GB Pocket"
+     ]
+    },
+    {
+     "name": "Nintendo DS Lite",
+     "aliases": [
+      "DS Lite"
+     ]
+    },
+    {
+     "name": "Nintendo Switch Lite",
+     "aliases": [
+      "Switch Lite"
+     ]
+    },
+    {
+     "name": "Nintendo Switch OLED Model",
+     "aliases": [
+      "Switch OLED"
+     ]
+    },
+    {
+     "name": "PS one",
+     "aliases": [
+      "PSone",
+      "PlayStation PS one"
+     ]
+    },
+    {
+     "name": "PlayStation 4 Pro",
+     "aliases": [
+      "PS4 Pro"
+     ]
+    },
+    {
+     "name": "Xbox One X",
+     "aliases": []
+    },
+    {
+     "name": "Sharp Twin Famicom",
+     "aliases": [
+      "Twin Famicom"
+     ]
+    },
+    {
+     "name": "Victor Wondermega",
+     "aliases": [
+      "WonderMega",
+      "JVC X'Eye"
+     ]
+    },
+    {
+     "name": "Sega Genesis CDX",
+     "aliases": [
+      "Sega Multi-Mega",
+      "CDX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+     "path": "",
+     "why": "lists revisions and variants per console"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
+     "path": "",
+     "why": "includes handheld revisions such as Pocket and Lite"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nintendo consoles",
+     "path": "",
+     "why": "maker subcategory with revision articles"
+    }
+   ]
+  },
+  {
+   "kind": "retro mini and plug-and-play reissue consoles",
+   "why": "Licensed miniature reissues and plug-and-play TV units are filed under retro-gaming or toy categories, not the generic console categories that were crawled.",
+   "answers": [
+    {
+     "name": "NES Classic Edition",
+     "aliases": [
+      "NES Mini",
+      "Nintendo Classic Mini",
+      "Famicom Mini"
+     ]
+    },
+    {
+     "name": "Super NES Classic Edition",
+     "aliases": [
+      "SNES Classic",
+      "SNES Mini",
+      "Super Famicom Mini"
+     ]
+    },
+    {
+     "name": "PlayStation Classic",
+     "aliases": [
+      "PS Classic"
+     ]
+    },
+    {
+     "name": "Sega Genesis Mini",
+     "aliases": [
+      "Mega Drive Mini"
+     ]
+    },
+    {
+     "name": "TurboGrafx-16 Mini",
+     "aliases": [
+      "PC Engine Mini",
+      "PC Engine CoreGrafx Mini"
+     ]
+    },
+    {
+     "name": "Neo Geo Mini",
+     "aliases": []
+    },
+    {
+     "name": "Atari Flashback",
+     "aliases": []
+    },
+    {
+     "name": "Atari 2600+",
+     "aliases": [
+      "Atari 2600 Plus"
+     ]
+    },
+    {
+     "name": "Evercade VS",
+     "aliases": []
+    },
+    {
+     "name": "Capcom Home Arcade",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+     "path": "",
+     "why": "enumerates mini and reissue consoles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Plug and play video game consoles",
+     "path": "",
+     "why": "plug-and-play TV game units"
+    }
+   ]
+  },
+  {
+   "kind": "regional hardware clones (Brazil, Russia, Asia)",
+   "why": "Licensed and unlicensed national clones such as Famiclones and Brazilian Atari and Sega units are covered in clone articles or local-language wikis, not in console categories.",
+   "answers": [
+    {
+     "name": "Dendy",
+     "aliases": [
+      "Dendy Classic"
+     ]
+    },
+    {
+     "name": "Micro Genius",
+     "aliases": []
+    },
+    {
+     "name": "Gradiente Phantom System",
+     "aliases": [
+      "Phantom System"
+     ]
+    },
+    {
+     "name": "Dynavision",
+     "aliases": [
+      "Dynacom Dynavision"
+     ]
+    },
+    {
+     "name": "CCE Supergame VG-2800",
+     "aliases": [
+      "Supergame"
+     ]
+    },
+    {
+     "name": "Tectoy Mega Drive 4",
+     "aliases": []
+    },
+    {
+     "name": "Master System Evolution",
+     "aliases": [
+      "Tectoy Master System Evolution"
+     ]
+    },
+    {
+     "name": "Polyvox Atari 2600",
+     "aliases": [
+      "Polyvox VS 2600"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+     "path": "",
+     "why": "enumerates Famicom clones by country"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pt.wikipedia.org/wiki/Lista_de_consoles_de_videogame",
+     "path": "",
+     "why": "Brazilian consoles and clones"
+    }
+   ]
+  },
+  {
+   "kind": "European and Eastern Bloc first and second generation consoles",
+   "why": "Early European, Soviet and East German Pong and programmable units sit in generation categories and national-history articles, not in the crawled top-level categories.",
+   "answers": [
+    {
+     "name": "Interton VC 4000",
+     "aliases": [
+      "VC 4000"
+     ]
+    },
+    {
+     "name": "Interton Video 2000",
+     "aliases": []
+    },
+    {
+     "name": "Elektronika Videosport",
+     "aliases": [
+      "Videosport"
+     ]
+    },
+    {
+     "name": "Ameprod TVG-10",
+     "aliases": [
+      "TVG-10"
+     ]
+    },
+    {
+     "name": "BSS 01",
+     "aliases": [
+      "Bildschirmspiel 01"
+     ]
+    },
+    {
+     "name": "Philips Tele-Spiel ES-2201",
+     "aliases": [
+      "Tele-Spiel"
+     ]
+    },
+    {
+     "name": "Hanimex HMG-2650",
+     "aliases": []
+    },
+    {
+     "name": "Radofin 1292 Advanced Programmable Video System",
+     "aliases": [
+      "Radofin 1292"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:First-generation video game consoles",
+     "path": "",
+     "why": "generation subcategory"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Second-generation video game consoles",
+     "path": "",
+     "why": "generation subcategory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
+     "path": "",
+     "why": "exhaustive dedicated-console list by country"
+    }
+   ]
+  },
+  {
+   "kind": "children's educational consoles",
+   "why": "Learning consoles from toy makers are categorized as educational toys or under their maker, not as video game consoles.",
+   "answers": [
+    {
+     "name": "VTech V.Smile",
+     "aliases": [
+      "V.Smile"
+     ]
+    },
+    {
+     "name": "V.Smile Pocket",
+     "aliases": []
+    },
+    {
+     "name": "VTech Socrates",
+     "aliases": [
+      "Socrates"
+     ]
+    },
+    {
+     "name": "VTech V.Flash",
+     "aliases": [
+      "V.Flash"
+     ]
+    },
+    {
+     "name": "LeapFrog Leapster",
+     "aliases": [
+      "Leapster"
+     ]
+    },
+    {
+     "name": "Leapster Explorer",
+     "aliases": []
+    },
+    {
+     "name": "LeapFrog Didj",
+     "aliases": [
+      "Didj"
+     ]
+    },
+    {
+     "name": "LeapTV",
+     "aliases": []
+    },
+    {
+     "name": "Mattel HyperScan",
+     "aliases": [
+      "HyperScan"
+     ]
+    },
+    {
+     "name": "Advanced Pico Beena",
+     "aliases": [
+      "Beena"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "hash",
+     "why": "software lists per console, incl. vsmile, leapster, socrates, beena"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
+     "path": "",
+     "why": "lists educational handhelds"
+    }
+   ]
+  },
+  {
+   "kind": "recent releases (2022 onward)",
+   "why": "New hardware is often missing from older category snapshots or is filed only under a maker or brand page.",
+   "answers": [
+    {
+     "name": "Nintendo Switch 2",
+     "aliases": [
+      "Switch 2"
+     ]
+    },
+    {
+     "name": "PlayStation 5 Pro",
+     "aliases": [
+      "PS5 Pro"
+     ]
+    },
+    {
+     "name": "Playdate",
+     "aliases": [
+      "Panic Playdate"
+     ]
+    },
+    {
+     "name": "Atari 7800+",
+     "aliases": [
+      "Atari 7800 Plus"
+     ]
+    },
+    {
+     "name": "Evercade EXP",
+     "aliases": []
+    },
+    {
+     "name": "Nex Playground",
+     "aliases": []
+    },
+    {
+     "name": "Atari Gamestation Pro",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+     "path": "",
+     "why": "current-generation section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ninth-generation video game consoles",
+     "path": "",
+     "why": "current-generation members"
+    }
+   ]
+  }
+ ]
+}

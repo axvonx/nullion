@@ -30,6 +30,15 @@
    "why": "ATA over Ethernet is a real storage network protocol/interface standard."
   }
  ],
+ "Bluetooth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Bluetooth is a wireless peripheral interface standard"
+  }
+ ],
  "Bluetooth 1.1": [
   {
    "of": "Bluetooth",
@@ -38,6 +47,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Version of Bluetooth, not counted separately."
+  },
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Version of Bluetooth; not counted separately"
   }
  ],
  "Bluetooth 2.0+EDR": [
@@ -48,6 +65,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Version of Bluetooth, not counted separately."
+  },
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Version of Bluetooth; not counted separately"
   }
  ],
  "Bluetooth 3.0": [
@@ -58,6 +83,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Version of Bluetooth, not counted separately."
+  },
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Version of Bluetooth; not counted separately"
   }
  ],
  "Bluetooth 4.0": [
@@ -68,6 +101,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Version of Bluetooth, not counted separately."
+  },
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Version of Bluetooth; not counted separately"
   }
  ],
  "Bluetooth 5.0": [
@@ -78,6 +119,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Version of Bluetooth, not counted separately."
+  },
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Version of Bluetooth; not counted separately"
   }
  ],
  "Channel I/O": [
@@ -179,6 +228,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "FCoE is the abbreviation of Fibre Channel over Ethernet."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Network storage protocol over Ethernet, not a bus or peripheral interface"
   }
  ],
  "Fibre Channel over Ethernet": [
@@ -234,6 +290,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Speed variant of HP GSC bus"
+  },
+  {
+   "first_why": "HP GSC is a real bus; speed-variant name 1X, unclear counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP GSC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Speed variant of HP GSC bus"
   }
  ],
  "HP GSC-2X": [
@@ -247,6 +314,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Speed variant of HP GSC bus"
+  },
+  {
+   "first_why": "HP GSC is a real bus; speed-variant name 2X, unclear counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP GSC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Speed variant of HP GSC bus"
   }
  ],
  "IEEE 1394 (FireWire)": [
@@ -255,6 +333,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
    "why": ""
   }
  ],
@@ -310,6 +395,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Named National Semiconductor display interface standard (LDI)"
+  },
+  {
+   "first_why": "LVDS display interface; real display link, name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Named National Semiconductor display interface standard (LDI)"
   }
  ],
  "M-Bus (Meter-Bus)": [
@@ -318,6 +413,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
    "why": ""
   }
  ],
@@ -328,6 +430,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
+   "why": ""
   }
  ],
  "MDDI (Mobile Display Digital Interface)": [
@@ -336,6 +445,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
    "why": ""
   }
  ],
@@ -346,6 +462,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
+   "why": ""
   }
  ],
  "MXM (Mobile PCI Express Module)": [
@@ -354,6 +477,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
    "why": ""
   }
  ],
@@ -375,6 +505,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
    "why": ""
   }
  ],
@@ -496,6 +633,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
+   "why": ""
   }
  ],
  "Qualcomm MSM Interface": [
@@ -530,6 +674,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "RSGMII-PLUS is a variant of RSGMII."
+  },
+  {
+   "first_why": "Obscure Ethernet SGMII variant; chip-level interface, unclear if in scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Cisco/Realtek chip-level Ethernet MAC-PHY interface variant; named peripheral interface standard"
   }
  ],
  "Reduced serial gigabit/s MII plus": [
@@ -543,6 +697,17 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Expanded name of RSGMII-PLUS, an RSGMII variant"
+  },
+  {
+   "first_why": "Expanded name of RSGMII plus; relation to RSGMII-PLUS unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RSGMII",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Expanded name of RSGMII-PLUS, an RSGMII variant"
   }
  ],
  "SD (Secure Digital)": [
@@ -551,6 +716,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:00 UTC",
    "why": ""
   }
  ],
@@ -583,6 +755,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:52 UTC",
    "why": "Wikipedia title is SSI; the same standard in different case"
+  },
+  {
+   "first_why": "Generic SSI term; SSI is also a specific protocol, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "SSI is a named serial bus standard for sensors/encoders; Serial buses category"
   }
  ],
  "Synchronous Serial Port": [

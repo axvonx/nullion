@@ -1,0 +1,656 @@
+{
+ "cid": "graph-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "competitive-programming names and tree techniques",
+   "why": "NetworkX lists module and function names and Wikipedia lists encyclopedic articles, so contest-community names and tricks without their own article are missed.",
+   "answers": [
+    {
+     "name": "0-1 BFS",
+     "aliases": [
+      "01 BFS",
+      "zero-one BFS"
+     ]
+    },
+    {
+     "name": "Shortest Path Faster Algorithm",
+     "aliases": [
+      "SPFA"
+     ]
+    },
+    {
+     "name": "Kuhn's algorithm",
+     "aliases": [
+      "Kuhn's matching algorithm",
+      "Kuhn's bipartite matching"
+     ]
+    },
+    {
+     "name": "D'Esopo-Pape algorithm",
+     "aliases": [
+      "Pape's algorithm",
+      "D'Esopo-Pape"
+     ]
+    },
+    {
+     "name": "MPM algorithm",
+     "aliases": [
+      "Malhotra-Pramodh Kumar-Maheshwari",
+      "Malhotra, Pramodh-Kumar and Maheshwari algorithm"
+     ]
+    },
+    {
+     "name": "Tarjan's off-line lowest common ancestors algorithm",
+     "aliases": [
+      "Tarjan's offline LCA",
+      "Tarjan's LCA algorithm"
+     ]
+    },
+    {
+     "name": "Binary lifting",
+     "aliases": [
+      "LCA by binary lifting",
+      "jump pointers"
+     ]
+    },
+    {
+     "name": "Centroid decomposition",
+     "aliases": [
+      "centroid decomposition of a tree"
+     ]
+    },
+    {
+     "name": "Dial's algorithm",
+     "aliases": [
+      "Dial's shortest path algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cp-algorithms/cp-algorithms",
+     "path": "src/graph",
+     "why": "one file per contest graph algorithm"
+    },
+    {
+     "kind": "github",
+     "ref": "kth-competitive-programming/kactl",
+     "path": "content/graph",
+     "why": "contest notebook of graph algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-cp",
+     "path": "",
+     "why": "competitive programming resource list"
+    }
+   ]
+  },
+  {
+   "kind": "robotics and game pathfinding variants",
+   "why": "NetworkX ships only basic A*, and Wikipedia files many heuristic searches under search or game AI categories instead of graph algorithms.",
+   "answers": [
+    {
+     "name": "D* Lite",
+     "aliases": [
+      "D star Lite"
+     ]
+    },
+    {
+     "name": "Lifelong Planning A*",
+     "aliases": [
+      "LPA*",
+      "LPA star"
+     ]
+    },
+    {
+     "name": "Theta*",
+     "aliases": [
+      "Theta star"
+     ]
+    },
+    {
+     "name": "Jump point search",
+     "aliases": [
+      "JPS"
+     ]
+    },
+    {
+     "name": "Iterative deepening A*",
+     "aliases": [
+      "IDA*",
+      "IDA star"
+     ]
+    },
+    {
+     "name": "Anytime Repairing A*",
+     "aliases": [
+      "ARA*",
+      "ARA star"
+     ]
+    },
+    {
+     "name": "Hierarchical Pathfinding A*",
+     "aliases": [
+      "HPA*",
+      "HPA star"
+     ]
+    },
+    {
+     "name": "SMA*",
+     "aliases": [
+      "Simplified Memory-Bounded A*",
+      "Simplified memory bounded A star"
+     ]
+    },
+    {
+     "name": "Conflict-based search",
+     "aliases": [
+      "CBS"
+     ]
+    },
+    {
+     "name": "Field D*",
+     "aliases": [
+      "Field D star"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zhm-real/PathPlanning",
+     "path": "Search_based_Planning/Search_2D",
+     "why": "one file per search-based planner"
+    },
+    {
+     "kind": "github",
+     "ref": "AtsushiSakai/PythonRobotics",
+     "path": "PathPlanning",
+     "why": "directory of path planners"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Search algorithms",
+     "path": "",
+     "why": "holds heuristic search articles"
+    }
+   ]
+  },
+  {
+   "kind": "road-network and transit routing techniques",
+   "why": "These come from route-planning research and routing engines, which a general graph library does not implement and an article category covers only thinly.",
+   "answers": [
+    {
+     "name": "Contraction hierarchies",
+     "aliases": [
+      "CH"
+     ]
+    },
+    {
+     "name": "Customizable contraction hierarchies",
+     "aliases": [
+      "CCH"
+     ]
+    },
+    {
+     "name": "Customizable Route Planning",
+     "aliases": [
+      "CRP"
+     ]
+    },
+    {
+     "name": "Hub labeling",
+     "aliases": [
+      "hub labels",
+      "hub-based labeling"
+     ]
+    },
+    {
+     "name": "Transit node routing",
+     "aliases": [
+      "TNR"
+     ]
+    },
+    {
+     "name": "ALT algorithm",
+     "aliases": [
+      "A* landmarks triangle inequality",
+      "ALT"
+     ]
+    },
+    {
+     "name": "Arc flags",
+     "aliases": [
+      "arc-flags"
+     ]
+    },
+    {
+     "name": "Highway hierarchies",
+     "aliases": [
+      "highway hierarchy routing"
+     ]
+    },
+    {
+     "name": "RAPTOR",
+     "aliases": [
+      "Round-Based Public Transit Routing",
+      "Round-bAsed Public Transit Optimized Router"
+     ]
+    },
+    {
+     "name": "Connection Scan Algorithm",
+     "aliases": [
+      "CSA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1504.05140",
+     "path": "",
+     "why": "survey: Route Planning in Transportation Networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Routing algorithms",
+     "path": "",
+     "why": "routing algorithm articles"
+    }
+   ]
+  },
+  {
+   "kind": "compiler and program-analysis graph algorithms",
+   "why": "They work on control-flow and interference graphs and are named in compiler papers and source comments, outside a network-analysis library and usually without a graph category tag.",
+   "answers": [
+    {
+     "name": "Lengauer-Tarjan algorithm",
+     "aliases": [
+      "Lengauer-Tarjan dominator algorithm",
+      "Lengauer-Tarjan"
+     ]
+    },
+    {
+     "name": "Semi-NCA",
+     "aliases": [
+      "SNCA",
+      "Semi-NCA dominator algorithm"
+     ]
+    },
+    {
+     "name": "Cooper-Harvey-Kennedy algorithm",
+     "aliases": [
+      "Cooper-Harvey-Kennedy dominance algorithm",
+      "A Simple, Fast Dominance Algorithm"
+     ]
+    },
+    {
+     "name": "Chaitin's algorithm",
+     "aliases": [
+      "Chaitin's graph coloring register allocation"
+     ]
+    },
+    {
+     "name": "Chaitin-Briggs algorithm",
+     "aliases": [
+      "Briggs' algorithm",
+      "Chaitin-Briggs register allocation"
+     ]
+    },
+    {
+     "name": "Iterated register coalescing",
+     "aliases": [
+      "George-Appel algorithm",
+      "George and Appel register allocation"
+     ]
+    },
+    {
+     "name": "Havlak's algorithm",
+     "aliases": [
+      "Havlak loop finding",
+      "Havlak-Tarjan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/include/llvm/Support/GenericDomTreeConstruction.h",
+     "why": "names dominator algorithms in comments"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dominator_(graph_theory)",
+     "path": "",
+     "why": "covers dominator algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Register_allocation",
+     "path": "",
+     "why": "covers graph-colouring allocators"
+    }
+   ]
+  },
+  {
+   "kind": "parallel, GPU and distributed graph algorithms",
+   "why": "NetworkX is sequential Python, and Wikipedia tends to file these under distributed or parallel computing.",
+   "answers": [
+    {
+     "name": "Delta-stepping",
+     "aliases": [
+      "Δ-stepping",
+      "delta stepping algorithm"
+     ]
+    },
+    {
+     "name": "Direction-optimizing BFS",
+     "aliases": [
+      "direction-optimizing breadth-first search",
+      "Beamer's BFS"
+     ]
+    },
+    {
+     "name": "Shiloach-Vishkin algorithm",
+     "aliases": [
+      "Shiloach-Vishkin connected components"
+     ]
+    },
+    {
+     "name": "Afforest",
+     "aliases": [
+      "Afforest connected components"
+     ]
+    },
+    {
+     "name": "FastSV",
+     "aliases": [
+      "Fast SV"
+     ]
+    },
+    {
+     "name": "Gallager-Humblet-Spira algorithm",
+     "aliases": [
+      "GHS algorithm",
+      "GHS"
+     ]
+    },
+    {
+     "name": "Luby's algorithm",
+     "aliases": [
+      "Luby's maximal independent set algorithm",
+      "Luby's MIS"
+     ]
+    },
+    {
+     "name": "Cole-Vishkin algorithm",
+     "aliases": [
+      "Cole-Vishkin colouring",
+      "Cole-Vishkin coloring"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sbeamer/gapbs",
+     "path": "README.md",
+     "why": "lists kernels with algorithm names"
+    },
+    {
+     "kind": "github",
+     "ref": "GraphBLAS/LAGraph",
+     "path": "src/algorithm",
+     "why": "parallel graph algorithm files"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed algorithms",
+     "path": "",
+     "why": "distributed spanning tree and related articles"
+    }
+   ]
+  },
+  {
+   "kind": "research-paper flow, cut, tree and shortest-path algorithms",
+   "why": "Theory results are known by author names inside problem articles and papers, so neither library file names nor article titles show them, especially recent ones.",
+   "answers": [
+    {
+     "name": "Karger-Stein algorithm",
+     "aliases": [
+      "Karger-Stein",
+      "recursive contraction algorithm"
+     ]
+    },
+    {
+     "name": "Orlin's algorithm",
+     "aliases": [
+      "Orlin's max flow algorithm"
+     ]
+    },
+    {
+     "name": "King-Rao-Tarjan algorithm",
+     "aliases": [
+      "KRT algorithm",
+      "King-Rao-Tarjan"
+     ]
+    },
+    {
+     "name": "Goldberg-Rao algorithm",
+     "aliases": [
+      "Goldberg-Rao",
+      "binary blocking flow algorithm"
+     ]
+    },
+    {
+     "name": "Karger-Klein-Tarjan algorithm",
+     "aliases": [
+      "expected linear time MST algorithm",
+      "KKT algorithm"
+     ]
+    },
+    {
+     "name": "Chazelle's minimum spanning tree algorithm",
+     "aliases": [
+      "Chazelle's algorithm",
+      "Chazelle's MST"
+     ]
+    },
+    {
+     "name": "Pettie-Ramachandran algorithm",
+     "aliases": [
+      "optimal minimum spanning tree algorithm"
+     ]
+    },
+    {
+     "name": "Chen-Kyng-Liu-Peng-Probst Gutenberg-Sachdeva algorithm",
+     "aliases": [
+      "almost-linear-time max flow algorithm",
+      "Chen et al. maximum flow"
+     ]
+    },
+    {
+     "name": "Hao-Orlin algorithm",
+     "aliases": [
+      "Hao-Orlin minimum cut"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Maximum_flow_problem",
+     "path": "",
+     "why": "table of max-flow algorithms by author"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Minimum_spanning_tree",
+     "path": "",
+     "why": "names research MST algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Minimum_cut",
+     "path": "",
+     "why": "names minimum-cut algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "subgraph matching, isomorphism and graph mining algorithms",
+   "why": "NetworkX exposes mainly VF2-style matching, while the rest live in pattern-recognition and database papers or specialist solvers.",
+   "answers": [
+    {
+     "name": "Ullmann's algorithm",
+     "aliases": [
+      "Ullmann subgraph isomorphism algorithm",
+      "Ullman's algorithm"
+     ]
+    },
+    {
+     "name": "VF3",
+     "aliases": [
+      "VF3 algorithm"
+     ]
+    },
+    {
+     "name": "LAD",
+     "aliases": [
+      "LAD algorithm",
+      "Solnon's LAD"
+     ]
+    },
+    {
+     "name": "TurboISO",
+     "aliases": [
+      "Turbo ISO"
+     ]
+    },
+    {
+     "name": "QuickSI",
+     "aliases": [
+      "Quick SI"
+     ]
+    },
+    {
+     "name": "gSpan",
+     "aliases": [
+      "graph-based substructure pattern mining"
+     ]
+    },
+    {
+     "name": "McGregor's algorithm",
+     "aliases": [
+      "McGregor maximum common subgraph algorithm"
+     ]
+    },
+    {
+     "name": "McSplit",
+     "aliases": [
+      "McSplit algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Subgraph_isomorphism_problem",
+     "path": "",
+     "why": "names subgraph matching algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "RapidsAtHKUST/SubgraphMatching",
+     "path": "README.md",
+     "why": "compares named subgraph matching algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "igraph/igraph",
+     "path": "src/isomorphism",
+     "why": "isomorphism algorithm implementations"
+    }
+   ]
+  },
+  {
+   "kind": "network-science community detection algorithms",
+   "why": "They come from physics and bioinformatics, are often named after a tool or paper, and reach NetworkX only in part or under generic function names.",
+   "answers": [
+    {
+     "name": "Leiden algorithm",
+     "aliases": [
+      "Leiden",
+      "Leiden method"
+     ]
+    },
+    {
+     "name": "Infomap",
+     "aliases": [
+      "map equation algorithm",
+      "Infomap algorithm"
+     ]
+    },
+    {
+     "name": "Walktrap",
+     "aliases": [
+      "Walktrap algorithm",
+      "Pons-Latapy algorithm"
+     ]
+    },
+    {
+     "name": "Markov Cluster Algorithm",
+     "aliases": [
+      "MCL",
+      "Markov clustering"
+     ]
+    },
+    {
+     "name": "Clauset-Newman-Moore algorithm",
+     "aliases": [
+      "CNM algorithm",
+      "fast greedy modularity"
+     ]
+    },
+    {
+     "name": "Speaker-listener Label Propagation Algorithm",
+     "aliases": [
+      "SLPA"
+     ]
+    },
+    {
+     "name": "Clique percolation method",
+     "aliases": [
+      "CPM",
+      "CFinder algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "igraph/igraph",
+     "path": "src/community",
+     "why": "one file per community algorithm"
+    },
+    {
+     "kind": "github",
+     "ref": "GiulioRossetti/cdlib",
+     "path": "cdlib/algorithms",
+     "why": "large catalogue of community detection methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Community_structure",
+     "path": "",
+     "why": "surveys community-finding algorithms"
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,17 @@
 {
+ "Concurrent": [
+  {
+   "first_why": "Bare 'concurrent' is a short form of concurrent programming; owner should decide on adjective-only answers.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "concurrent programming",
+   "outcome": "aliased to concurrent programming",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Standard short form of concurrent programming, already in the bank."
+  }
+ ],
  "Context-oriented programming": [
   {
    "outcome": "accepted",
@@ -49,6 +62,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:48 UTC",
    "why": "Linda is the coordination language/model; scope lists Linda tuple spaces as the answer."
+  },
+  {
+   "of": "Linda tuple spaces",
+   "outcome": "left: alias of 'Linda tuple spaces', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Linda is the coordination model; scope lists Linda tuple spaces as the paradigm."
   }
  ],
  "Natural language programming": [
@@ -83,6 +104,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:48 UTC",
    "why": "Origami programming (Gibbons fold/unfold style) is named; FOSD origami categorised paradigm"
+  },
+  {
+   "first_why": "FOSD origami is a feature-oriented software development technique; paradigm status unclear, listed in the paradigm category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Origami programming (Gibbons fold/unfold style) is named; FOSD origami categorised paradigm"
   }
  ],
  "Petri net": [
@@ -107,6 +138,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:48 UTC",
    "why": "Petri net model of computation; scope example is Petri-net-based"
+  },
+  {
+   "first_why": "Petri-net-based is an example paradigm, but bare 'Petri net' is a model, not clearly a programming style.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Petri-net-based",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Petri net model of computation; scope example is Petri-net-based"
   }
  ],
  "Quantum computing": [
@@ -130,6 +172,17 @@
    "run": "precision check 4/4",
    "verdict": "alias",
    "when": "2026-12-22 05:48 UTC",
+   "why": "Listed on paradigm page; players mean quantum programming"
+  },
+  {
+   "first_why": "Quantum programming is in scope; 'Quantum computing' is the hardware/field, not the paradigm name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "quantum",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:19 UTC",
    "why": "Listed on paradigm page; players mean quantum programming"
   }
  ],

@@ -218,5 +218,13 @@
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
   }
+ ],
+ "leap year bug": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Mishandled leap years are in scope (Zune, Excel 1900), but the generic family name was not accepted as an alias.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
  ]
 }

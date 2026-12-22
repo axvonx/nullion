@@ -7,12 +7,46 @@
    "when": "2026-12-06"
   }
  ],
+ "CPS Changer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Capcom CPS Changer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Capcom Power System Changer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CPS Changer, Capcom CPS Changer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dendy": [
   {
    "source": "https://en.wikipedia.org/wiki/Dendy",
    "text": "Series of home video game consoles",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Unlicensed Nintendo hardware",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dendy Classic, Dendy Junior",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Design Master Denshi Mangajuku": [
@@ -37,6 +71,42 @@
    "text": "1990 German handheld game console",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Golden China": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Golden China TV Game",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Koei PasoGo": [
+  {
+   "source": "github:mamedev/mame src/mame/mame.lst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PasoGo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Konami Picno": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Picno",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Neo Geo AES": [
@@ -68,6 +138,24 @@
    "text": "Home video game console",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Unlicensed Nintendo hardware",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pegasus IQ-502, Pegasus console",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PocketStation": [
@@ -95,6 +183,26 @@
    "under": "Wikipedia Category:PlayStation (console) (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PolyStation": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Unlicensed Nintendo hardware",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Poly Station",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "R-Zone": [
@@ -125,6 +233,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Sega Multi-Mega": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Genesis CDX, Multi-Mega, Sega CDX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sega Nomad": [
   {
    "source": "https://en.wikipedia.org/wiki/Fifth_generation_of_video_game_consoles",
@@ -143,6 +259,26 @@
    "text": "Genesis Nomad",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Subor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Unlicensed Nintendo hardware",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Little Tyrant, Xiaobawang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Super Nintendo Entertainment System": [
@@ -177,6 +313,22 @@
    "text": "Video Information System",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wondermega": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JVC X'Eye, Victor Wondermega, X'Eye",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yamaha Copera": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Copera, Mixt Book Player Copera",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

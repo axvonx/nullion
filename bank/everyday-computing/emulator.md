@@ -49,7 +49,7 @@ id: emulator · domain: everyday-computing · status: approved
 - Wabbitemu (auto)
 - Palm OS Emulator | POSE (auto)
 - Delta (auto)
-- SimNow (auto)
+- SimNow | AMD SimNow (auto)
 - Amiberry (auto)
 - Demul (auto)
 - GnGeo (auto)
@@ -61,7 +61,7 @@ id: emulator · domain: everyday-computing · status: approved
 - Flycast (auto)
 - openMSX (auto)
 - bsnes | bsnes SNES | bsnes emulator (auto)
-- Nestopia (auto)
+- Nestopia | Nestopia UE (auto)
 - Stella | Stella (emulator) | Atari 2600 emulator | Stella Atari (auto)
 - FinalBurn Neo | fbneo (auto)
 - DeSmuME (auto)
@@ -219,6 +219,8 @@ id: emulator · domain: everyday-computing · status: approved
 - Raine (auto)
 - jzIntv (auto)
 - puNES (auto)
+- Hypseus Singe (auto)
+- Renode (auto)
 
 ## Bit Flip
 - PearPC
@@ -227,6 +229,5 @@ id: emulator · domain: everyday-computing · status: approved
 ## Inbox
 - Ceibo emulator (suggested: heisenbug)
 - Simics (suggested: race)
-- Hypseus Singe (suggested: heisenbug)
 - Nebula (suggested: heisenbug)
 - Ootake (suggested: heisenbug)

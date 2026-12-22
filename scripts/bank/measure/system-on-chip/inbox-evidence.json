@@ -1,4 +1,12 @@
 {
+ "A15 Bionic": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Apple A15 is in scope and in the bank (Apple A15); the matcher missed the 'Bionic' suffix variant.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
  "AIoT i300A": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
@@ -7023,6 +7031,14 @@
    "text": "ON RSL15",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Oberon": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Refers to the PS5's SoC (Oberon), which is in the bank; just an alias miss.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "Philips Nexperia PNX4008": [

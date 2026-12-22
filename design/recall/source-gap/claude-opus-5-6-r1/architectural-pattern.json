@@ -1,0 +1,595 @@
+{
+ "cid": "architectural-pattern",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Cloud and microservice patterns",
+   "why": "Vendor and practitioner catalogues name these on documentation sites, while the Wikipedia category holds only patterns with their own article and the code trees are single-host C/C++ projects.",
+   "answers": [
+    {
+     "name": "Sidecar",
+     "aliases": [
+      "sidecar pattern",
+      "sidekick pattern"
+     ]
+    },
+    {
+     "name": "Ambassador",
+     "aliases": [
+      "ambassador pattern"
+     ]
+    },
+    {
+     "name": "Backends for Frontends",
+     "aliases": [
+      "BFF",
+      "backend for frontend"
+     ]
+    },
+    {
+     "name": "Strangler Fig",
+     "aliases": [
+      "strangler pattern",
+      "strangler fig application"
+     ]
+    },
+    {
+     "name": "Anti-Corruption Layer",
+     "aliases": [
+      "ACL",
+      "anticorruption layer"
+     ]
+    },
+    {
+     "name": "Saga",
+     "aliases": [
+      "saga pattern",
+      "distributed saga"
+     ]
+    },
+    {
+     "name": "API Gateway",
+     "aliases": [
+      "API gateway pattern",
+      "gateway aggregation"
+     ]
+    },
+    {
+     "name": "Bulkhead",
+     "aliases": [
+      "bulkhead pattern"
+     ]
+    },
+    {
+     "name": "Database per Service",
+     "aliases": [
+      "database-per-service"
+     ]
+    },
+    {
+     "name": "Geode",
+     "aliases": [
+      "geode pattern",
+      "geographical node"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/architecture-center",
+     "path": "docs/patterns",
+     "why": "one file per cloud pattern"
+    },
+    {
+     "kind": "url",
+     "ref": "https://microservices.io/patterns/index.html",
+     "path": "",
+     "why": "microservice pattern language index"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise integration and messaging patterns",
+   "why": "They come from the Hohpe and Woolf book catalogue under bare names without 'architecture' or 'pattern', so the head-word and context harvests miss them.",
+   "answers": [
+    {
+     "name": "Message Bus",
+     "aliases": [
+      "message bus architecture"
+     ]
+    },
+    {
+     "name": "Message Broker",
+     "aliases": [
+      "hub and spoke integration"
+     ]
+    },
+    {
+     "name": "Process Manager",
+     "aliases": [
+      "process manager pattern"
+     ]
+    },
+    {
+     "name": "Scatter-Gather",
+     "aliases": [
+      "scatter gather"
+     ]
+    },
+    {
+     "name": "Competing Consumers",
+     "aliases": [
+      "competing consumers pattern"
+     ]
+    },
+    {
+     "name": "Claim Check",
+     "aliases": [
+      "claim-check pattern"
+     ]
+    },
+    {
+     "name": "Routing Slip",
+     "aliases": [
+      "routing slip pattern"
+     ]
+    },
+    {
+     "name": "Content-Based Router",
+     "aliases": [
+      "content based routing"
+     ]
+    },
+    {
+     "name": "Shared Database",
+     "aliases": [
+      "shared database integration"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+     "path": "",
+     "why": "full book pattern list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Enterprise application integration",
+     "path": "",
+     "why": "integration styles with articles"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise application patterns (Fowler's PoEAA)",
+   "why": "The scope names this book, but its catalogue is not a source and most entries have no article in the Wikipedia category.",
+   "answers": [
+    {
+     "name": "Front Controller",
+     "aliases": [
+      "front controller pattern"
+     ]
+    },
+    {
+     "name": "Page Controller",
+     "aliases": [
+      "page controller pattern"
+     ]
+    },
+    {
+     "name": "Service Layer",
+     "aliases": [
+      "service layer pattern"
+     ]
+    },
+    {
+     "name": "Domain Model",
+     "aliases": [
+      "domain model pattern"
+     ]
+    },
+    {
+     "name": "Transaction Script",
+     "aliases": [
+      "transaction script pattern"
+     ]
+    },
+    {
+     "name": "Table Module",
+     "aliases": [
+      "table module pattern"
+     ]
+    },
+    {
+     "name": "Active Record",
+     "aliases": [
+      "active record pattern"
+     ]
+    },
+    {
+     "name": "Data Mapper",
+     "aliases": [
+      "data mapper pattern"
+     ]
+    },
+    {
+     "name": "Application Controller",
+     "aliases": [
+      "application controller pattern"
+     ]
+    },
+    {
+     "name": "Two Step View",
+     "aliases": [
+      "two-step view"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/eaaCatalog/",
+     "path": "",
+     "why": "complete catalogue index"
+    }
+   ]
+  },
+  {
+   "kind": "Web front-end and mobile app architectures",
+   "why": "They come from recent JavaScript, iOS and Android community writing, which systems code trees and an older Wikipedia category barely cover.",
+   "answers": [
+    {
+     "name": "Flux",
+     "aliases": [
+      "flux architecture",
+      "unidirectional data flow"
+     ]
+    },
+    {
+     "name": "Model-View-Intent",
+     "aliases": [
+      "MVI"
+     ]
+    },
+    {
+     "name": "VIPER",
+     "aliases": [
+      "View Interactor Presenter Entity Router"
+     ]
+    },
+    {
+     "name": "Micro frontends",
+     "aliases": [
+      "micro frontend",
+      "microfrontends"
+     ]
+    },
+    {
+     "name": "Islands architecture",
+     "aliases": [
+      "component islands",
+      "islands"
+     ]
+    },
+    {
+     "name": "Single-page application",
+     "aliases": [
+      "SPA"
+     ]
+    },
+    {
+     "name": "Jamstack",
+     "aliases": [
+      "JAMstack architecture"
+     ]
+    },
+    {
+     "name": "App shell",
+     "aliases": [
+      "app shell model",
+      "application shell architecture"
+     ]
+    },
+    {
+     "name": "Clean Swift",
+     "aliases": [
+      "VIP",
+      "View Interactor Presenter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "onmyway133/awesome-ios-architecture",
+     "path": "README.md",
+     "why": "lists mobile app architectures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.patterns.dev/",
+     "path": "",
+     "why": "web rendering and UI patterns"
+    }
+   ]
+  },
+  {
+   "kind": "Analytics and data platform architectures",
+   "why": "Data engineering names come from vendors and warehousing literature, a field absent from the software pattern category and only thinly touched by the database source trees.",
+   "answers": [
+    {
+     "name": "Data mesh",
+     "aliases": [
+      "data mesh architecture"
+     ]
+    },
+    {
+     "name": "Data lakehouse",
+     "aliases": [
+      "lakehouse",
+      "lakehouse architecture"
+     ]
+    },
+    {
+     "name": "Medallion architecture",
+     "aliases": [
+      "multi-hop architecture",
+      "bronze silver gold"
+     ]
+    },
+    {
+     "name": "Data fabric",
+     "aliases": [
+      "data fabric architecture"
+     ]
+    },
+    {
+     "name": "Data lake",
+     "aliases": [
+      "data lake architecture"
+     ]
+    },
+    {
+     "name": "Corporate Information Factory",
+     "aliases": [
+      "CIF",
+      "Inmon architecture"
+     ]
+    },
+    {
+     "name": "Data warehouse bus architecture",
+     "aliases": [
+      "Kimball architecture",
+      "enterprise data warehouse bus architecture"
+     ]
+    },
+    {
+     "name": "Data vault",
+     "aliases": [
+      "data vault modeling",
+      "data vault architecture"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Data warehousing",
+     "path": "",
+     "why": "warehouse and lake architectures"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/architecture-center",
+     "path": "docs/data-guide",
+     "why": "data architecture guide"
+    }
+   ]
+  },
+  {
+   "kind": "LLM and AI agent system architectures",
+   "why": "These names spread from about 2020 onward in papers and vendor guides, too recently for the category and outside the subject of the code trees.",
+   "answers": [
+    {
+     "name": "Retrieval-augmented generation",
+     "aliases": [
+      "RAG",
+      "RAG architecture"
+     ]
+    },
+    {
+     "name": "Orchestrator-workers",
+     "aliases": [
+      "orchestrator-worker",
+      "orchestrator-subagent"
+     ]
+    },
+    {
+     "name": "Evaluator-optimizer",
+     "aliases": [
+      "generator-critic",
+      "maker-checker"
+     ]
+    },
+    {
+     "name": "Prompt chaining",
+     "aliases": [
+      "prompt chain",
+      "sequential orchestration"
+     ]
+    },
+    {
+     "name": "Multi-agent system",
+     "aliases": [
+      "multi-agent architecture",
+      "MAS"
+     ]
+    },
+    {
+     "name": "Group chat orchestration",
+     "aliases": [
+      "multi-agent group chat",
+      "multi-agent debate"
+     ]
+    },
+    {
+     "name": "Handoff orchestration",
+     "aliases": [
+      "agent handoff",
+      "handoff pattern"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.anthropic.com/engineering/building-effective-agents",
+     "path": "",
+     "why": "names agent workflow patterns"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns",
+     "path": "",
+     "why": "agent orchestration pattern list"
+    }
+   ]
+  },
+  {
+   "kind": "POSA concurrency and interactive-system patterns",
+   "why": "The POSA volumes are books rather than a harvested list, and Wikipedia files many of their patterns under concurrency or design patterns instead of architectural ones.",
+   "answers": [
+    {
+     "name": "Proactor",
+     "aliases": [
+      "proactor pattern"
+     ]
+    },
+    {
+     "name": "Half-Sync/Half-Async",
+     "aliases": [
+      "half sync half async"
+     ]
+    },
+    {
+     "name": "Acceptor-Connector",
+     "aliases": [
+      "acceptor connector"
+     ]
+    },
+    {
+     "name": "Active Object",
+     "aliases": [
+      "active object pattern"
+     ]
+    },
+    {
+     "name": "Presentation-Abstraction-Control",
+     "aliases": [
+      "PAC"
+     ]
+    },
+    {
+     "name": "Reflection",
+     "aliases": [
+      "reflection pattern",
+      "open implementation"
+     ]
+    },
+    {
+     "name": "Interceptor",
+     "aliases": [
+      "interceptor pattern"
+     ]
+    },
+    {
+     "name": "Component Configurator",
+     "aliases": [
+      "service configurator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+     "path": "",
+     "why": "POSA2 pattern overview"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software design patterns",
+     "path": "",
+     "why": "holds many POSA articles"
+    }
+   ]
+  },
+  {
+   "kind": "Operating system kernel structures",
+   "why": "Kernel designs sit in operating-system categories, and the harvested kernel tree documents one design rather than listing the alternatives.",
+   "answers": [
+    {
+     "name": "Monolithic kernel",
+     "aliases": [
+      "monolithic kernel architecture"
+     ]
+    },
+    {
+     "name": "Hybrid kernel",
+     "aliases": [
+      "hybrid kernel architecture"
+     ]
+    },
+    {
+     "name": "Exokernel",
+     "aliases": [
+      "exokernel architecture"
+     ]
+    },
+    {
+     "name": "Unikernel",
+     "aliases": [
+      "library operating system",
+      "libOS"
+     ]
+    },
+    {
+     "name": "Multikernel",
+     "aliases": [
+      "multikernel architecture"
+     ]
+    },
+    {
+     "name": "Nanokernel",
+     "aliases": [
+      "picokernel"
+     ]
+    },
+    {
+     "name": "Separation kernel",
+     "aliases": [
+      "MILS architecture"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Operating system kernels",
+     "path": "",
+     "why": "kernel design articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Kernel_(operating_system)",
+     "path": "",
+     "why": "section on kernel design approaches"
+    }
+   ]
+  }
+ ]
+}

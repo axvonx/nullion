@@ -1,0 +1,638 @@
+{
+ "cid": "markup-language",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "domain and industry XML vocabularies",
+   "why": "Pandoc covers only document formats and the wiki categories used are document-centric, so finance, science, health and engineering vocabularies filed under XML-based standards are missed.",
+   "answers": [
+    {
+     "name": "FpML",
+     "aliases": [
+      "Financial products Markup Language"
+     ]
+    },
+    {
+     "name": "XBRL",
+     "aliases": [
+      "eXtensible Business Reporting Language"
+     ]
+    },
+    {
+     "name": "SBML",
+     "aliases": [
+      "Systems Biology Markup Language"
+     ]
+    },
+    {
+     "name": "CellML",
+     "aliases": [
+      "Cell Markup Language"
+     ]
+    },
+    {
+     "name": "PMML",
+     "aliases": [
+      "Predictive Model Markup Language"
+     ]
+    },
+    {
+     "name": "CityGML",
+     "aliases": [
+      "City Geography Markup Language"
+     ]
+    },
+    {
+     "name": "LandXML",
+     "aliases": [
+      "Land XML"
+     ]
+    },
+    {
+     "name": "NewsML",
+     "aliases": [
+      "NewsML-G2",
+      "News Markup Language"
+     ]
+    },
+    {
+     "name": "SAML",
+     "aliases": [
+      "Security Assertion Markup Language"
+     ]
+    },
+    {
+     "name": "BPML",
+     "aliases": [
+      "Business Process Modeling Language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:XML-based standards",
+     "path": "",
+     "why": "main category of named XML vocabularies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Industry-specific XML-based standards",
+     "path": "",
+     "why": "vocabularies by industry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_XML_markup_languages",
+     "path": "",
+     "why": "long alphabetical list"
+    }
+   ]
+  },
+  {
+   "kind": "in-source documentation comment markup",
+   "why": "These notations are filed under documentation generators or a programming language's own docs, not under markup languages.",
+   "answers": [
+    {
+     "name": "Javadoc",
+     "aliases": [
+      "Javadoc markup",
+      "Javadoc tags"
+     ]
+    },
+    {
+     "name": "JSDoc",
+     "aliases": [
+      "JSDoc markup",
+      "JSDoc 3"
+     ]
+    },
+    {
+     "name": "KDoc",
+     "aliases": [
+      "Kotlin KDoc"
+     ]
+    },
+    {
+     "name": "RDoc",
+     "aliases": [
+      "RDoc markup",
+      "Ruby RDoc"
+     ]
+    },
+    {
+     "name": "EDoc",
+     "aliases": [
+      "Erlang EDoc"
+     ]
+    },
+    {
+     "name": "Epytext",
+     "aliases": [
+      "Epydoc markup",
+      "epytext markup language"
+     ]
+    },
+    {
+     "name": "Rd",
+     "aliases": [
+      "R documentation format",
+      "Rd markup"
+     ]
+    },
+    {
+     "name": "Ddoc",
+     "aliases": [
+      "D documentation comments"
+     ]
+    },
+    {
+     "name": "Scaladoc",
+     "aliases": [
+      "Scaladoc markup"
+     ]
+    },
+    {
+     "name": "TSDoc",
+     "aliases": [
+      "TypeScript TSDoc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free documentation generators",
+     "path": "",
+     "why": "generators that name their markup"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
+     "path": "",
+     "why": "table of generators and formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists some documentation markups as languages"
+    }
+   ]
+  },
+  {
+   "kind": "user interface markup languages",
+   "why": "They belong to app frameworks and vendor toolkits and sit in their own category, outside document and typesetting listings.",
+   "answers": [
+    {
+     "name": "XUL",
+     "aliases": [
+      "XML User Interface Language"
+     ]
+    },
+    {
+     "name": "MXML",
+     "aliases": [
+      "Flex MXML",
+      "Macromedia MXML"
+     ]
+    },
+    {
+     "name": "FXML",
+     "aliases": [
+      "JavaFX FXML"
+     ]
+    },
+    {
+     "name": "ZUML",
+     "aliases": [
+      "ZK User Interface Markup Language",
+      "ZUL"
+     ]
+    },
+    {
+     "name": "UIML",
+     "aliases": [
+      "User Interface Markup Language"
+     ]
+    },
+    {
+     "name": "UsiXML",
+     "aliases": [
+      "User Interface eXtensible Markup Language"
+     ]
+    },
+    {
+     "name": "XRC",
+     "aliases": [
+      "wxWidgets XRC",
+      "XML Resource"
+     ]
+    },
+    {
+     "name": "WXML",
+     "aliases": [
+      "WeiXin Markup Language",
+      "WeChat Markup Language"
+     ]
+    },
+    {
+     "name": "LZX",
+     "aliases": [
+      "OpenLaszlo LZX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:User interface markup languages",
+     "path": "",
+     "why": "category for exactly this kind"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_user_interface_markup_languages",
+     "path": "",
+     "why": "list of UI markup languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/User_interface_markup_language",
+     "path": "",
+     "why": "describes them by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "recent and small-community lightweight markup",
+   "why": "Languages born in GitHub projects or niche communities often have no Wikipedia article and no Pandoc reader or writer.",
+   "answers": [
+    {
+     "name": "Gemtext",
+     "aliases": [
+      "text/gemini",
+      "Gemini markup"
+     ]
+    },
+    {
+     "name": "Norg",
+     "aliases": [
+      "Neorg markup",
+      "Neorg"
+     ]
+    },
+    {
+     "name": "Markdoc",
+     "aliases": [
+      "Stripe Markdoc"
+     ]
+    },
+    {
+     "name": "Quarkdown",
+     "aliases": []
+    },
+    {
+     "name": "Djot",
+     "aliases": [
+      "djot markup"
+     ]
+    },
+    {
+     "name": "Scribble",
+     "aliases": [
+      "Racket Scribble"
+     ]
+    },
+    {
+     "name": "Pollen",
+     "aliases": [
+      "Pollen markup"
+     ]
+    },
+    {
+     "name": "SiSU",
+     "aliases": [
+      "SiSU markup"
+     ]
+    },
+    {
+     "name": "txt2tags",
+     "aliases": [
+      "t2t"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "entries typed markup or prose"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "language database that includes text markup"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+     "path": "",
+     "why": "comparison tables name languages without articles"
+    }
+   ]
+  },
+  {
+   "kind": "mainframe, minicomputer and vendor help markup",
+   "why": "Pre-web and proprietary formats are described inside articles or manuals on their host systems, and Pandoc does not convert them.",
+   "answers": [
+    {
+     "name": "IBM Generalized Markup Language",
+     "aliases": [
+      "IBM GML",
+      "GML",
+      "Generalized Markup Language"
+     ]
+    },
+    {
+     "name": "SCRIPT",
+     "aliases": [
+      "IBM SCRIPT",
+      "SCRIPT/VS",
+      "Waterloo SCRIPT"
+     ]
+    },
+    {
+     "name": "BookMaster",
+     "aliases": [
+      "IBM BookMaster"
+     ]
+    },
+    {
+     "name": "Information Presentation Facility",
+     "aliases": [
+      "IPF",
+      "OS/2 IPF"
+     ]
+    },
+    {
+     "name": "AmigaGuide",
+     "aliases": [
+      "Amiga Guide"
+     ]
+    },
+    {
+     "name": "DIGITAL Standard Runoff",
+     "aliases": [
+      "DSR",
+      "DEC Standard Runoff"
+     ]
+    },
+    {
+     "name": "VAX DOCUMENT",
+     "aliases": [
+      "DECdocument",
+      "SDML"
+     ]
+    },
+    {
+     "name": "setext",
+     "aliases": [
+      "Structure Enhanced Text"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary strong on historical languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Generalized_Markup_Language",
+     "path": "",
+     "why": "names the SCRIPT and BookMaster family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online help",
+     "path": "",
+     "why": "help systems and their source formats"
+    }
+   ]
+  },
+  {
+   "kind": "voice, speech and dialogue markup",
+   "why": "These come from telephony, speech and chatbot work, which document and typesetting listings do not cover.",
+   "answers": [
+    {
+     "name": "VoiceXML",
+     "aliases": [
+      "VXML",
+      "Voice Extensible Markup Language"
+     ]
+    },
+    {
+     "name": "SSML",
+     "aliases": [
+      "Speech Synthesis Markup Language"
+     ]
+    },
+    {
+     "name": "CCXML",
+     "aliases": [
+      "Call Control eXtensible Markup Language"
+     ]
+    },
+    {
+     "name": "AIML",
+     "aliases": [
+      "Artificial Intelligence Markup Language"
+     ]
+    },
+    {
+     "name": "TwiML",
+     "aliases": [
+      "Twilio Markup Language"
+     ]
+    },
+    {
+     "name": "EmotionML",
+     "aliases": [
+      "Emotion Markup Language"
+     ]
+    },
+    {
+     "name": "EMMA",
+     "aliases": [
+      "Extensible MultiModal Annotation markup language"
+     ]
+    },
+    {
+     "name": "JSML",
+     "aliases": [
+      "Java Speech Markup Language",
+      "JSpeech Markup Language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/VoiceXML",
+     "path": "",
+     "why": "names the related W3C speech standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/TR/",
+     "path": "",
+     "why": "index of W3C specifications"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:World Wide Web Consortium standards",
+     "path": "",
+     "why": "holds the W3C voice standards"
+    }
+   ]
+  },
+  {
+   "kind": "caption, subtitle and script markup",
+   "why": "Timed text and screenplay formats are filed under subtitles, video or screenwriting instead of markup.",
+   "answers": [
+    {
+     "name": "TTML",
+     "aliases": [
+      "Timed Text Markup Language",
+      "DFXP"
+     ]
+    },
+    {
+     "name": "WebVTT",
+     "aliases": [
+      "Web Video Text Tracks",
+      "VTT"
+     ]
+    },
+    {
+     "name": "SAMI",
+     "aliases": [
+      "Synchronized Accessible Media Interchange"
+     ]
+    },
+    {
+     "name": "RealText",
+     "aliases": [
+      "RealNetworks RealText"
+     ]
+    },
+    {
+     "name": "Fountain",
+     "aliases": [
+      "Fountain markup",
+      "Fountain screenplay format"
+     ]
+    },
+    {
+     "name": "EBU-TT",
+     "aliases": [
+      "EBU Timed Text",
+      "EBU-TT-D"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Subtitle file formats",
+     "path": "",
+     "why": "enumerates caption formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Subtitles",
+     "path": "",
+     "why": "table of subtitle formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://fountain.io/syntax",
+     "path": "",
+     "why": "Fountain language specification"
+    }
+   ]
+  },
+  {
+   "kind": "app, toolkit and game rich-text markup",
+   "why": "Small inline markups are documented only in a product's or library's own docs, so encyclopedic categories and Pandoc skip them.",
+   "answers": [
+    {
+     "name": "Pango markup",
+     "aliases": [
+      "Pango Text Attribute Markup",
+      "GTK Pango markup"
+     ]
+    },
+    {
+     "name": "MiniMessage",
+     "aliases": [
+      "Adventure MiniMessage"
+     ]
+    },
+    {
+     "name": "mrkdwn",
+     "aliases": [
+      "Slack mrkdwn",
+      "Slack markup"
+     ]
+    },
+    {
+     "name": "Unity rich text",
+     "aliases": [
+      "TextMeshPro rich text",
+      "TMP rich text tags"
+     ]
+    },
+    {
+     "name": "Rich console markup",
+     "aliases": [
+      "Rich markup",
+      "Textual markup"
+     ]
+    },
+    {
+     "name": "Spectre.Console markup",
+     "aliases": [
+      "Spectre markup"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.gtk.org/Pango/pango_markup.html",
+     "path": "",
+     "why": "Pango markup reference"
+    },
+    {
+     "kind": "url",
+     "ref": "https://rich.readthedocs.io/en/stable/markup.html",
+     "path": "",
+     "why": "Rich console markup reference"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.advntr.dev/minimessage/format.html",
+     "path": "",
+     "why": "MiniMessage format reference"
+    }
+   ]
+  }
+ ]
+}

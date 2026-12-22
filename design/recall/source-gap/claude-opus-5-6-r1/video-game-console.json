@@ -1,0 +1,662 @@
+{
+ "cid": "video-game-console",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pong-era dedicated consoles from regional makers",
+   "why": "Hundreds of 1970s TV-game units from small European, American and Australian brands have no Wikipedia article of their own, only rows in list pages, so category harvesting skips them.",
+   "answers": [
+    {
+     "name": "Binatone TV Master",
+     "aliases": [
+      "Binatone TV Master MK IV",
+      "TV Master"
+     ]
+    },
+    {
+     "name": "Videomaster Home T.V. Game",
+     "aliases": [
+      "Videomaster",
+      "Videomaster Home TV Game"
+     ]
+    },
+    {
+     "name": "Zanussi Ping-O-Tronic",
+     "aliases": [
+      "Ping-O-Tronic",
+      "Sèleco Ping-O-Tronic"
+     ]
+    },
+    {
+     "name": "Philips Tele-Game ES 2201",
+     "aliases": [
+      "Tele-Game ES 2201",
+      "Philips ES 2201"
+     ]
+    },
+    {
+     "name": "Unisonic Tournament 2000",
+     "aliases": [
+      "Tournament 2000"
+     ]
+    },
+    {
+     "name": "APF TV Fun",
+     "aliases": [
+      "TV Fun",
+      "APF TV Fun 401"
+     ]
+    },
+    {
+     "name": "Allied Leisure Name of the Game",
+     "aliases": [
+      "Name of the Game"
+     ]
+    },
+    {
+     "name": "Sears Tele-Games Pong",
+     "aliases": [
+      "Tele-Games Pong",
+      "Sears Pong"
+     ]
+    },
+    {
+     "name": "BSS 01",
+     "aliases": [
+      "Bildschirmspiel 01",
+      "RFT BSS 01"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
+     "path": "",
+     "why": "table of first-generation units by maker"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:First-generation video game consoles",
+     "path": "",
+     "why": "generation category for the era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.pong-story.com/",
+     "path": "",
+     "why": "specialist catalogue of Pong systems"
+    }
+   ]
+  },
+  {
+   "kind": "Emulation-focused retro handhelds from Chinese makers",
+   "why": "These brands release many models a year that rarely earn individual Wikipedia articles, so the Linux and Android handheld categories hold only a few.",
+   "answers": [
+    {
+     "name": "Anbernic RG35XX",
+     "aliases": [
+      "RG35XX"
+     ]
+    },
+    {
+     "name": "Anbernic RG351P",
+     "aliases": [
+      "RG351P"
+     ]
+    },
+    {
+     "name": "Anbernic RG353V",
+     "aliases": [
+      "RG353V"
+     ]
+    },
+    {
+     "name": "Miyoo Mini",
+     "aliases": [
+      "Miyoo Mini Plus"
+     ]
+    },
+    {
+     "name": "Retroid Pocket 2",
+     "aliases": [
+      "RP2",
+      "Retroid Pocket"
+     ]
+    },
+    {
+     "name": "Powkiddy RGB30",
+     "aliases": [
+      "RGB30"
+     ]
+    },
+    {
+     "name": "TrimUI Smart Pro",
+     "aliases": [
+      "Trimui Smart Pro"
+     ]
+    },
+    {
+     "name": "Odroid-Go Advance",
+     "aliases": [
+      "ODROID Go Advance",
+      "OGA"
+     ]
+    },
+    {
+     "name": "AYN Odin",
+     "aliases": [
+      "Odin"
+     ]
+    },
+    {
+     "name": "LDK Game",
+     "aliases": [
+      "LDK"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ROCKNIX/distribution",
+     "path": "README.md",
+     "why": "handheld firmware with supported devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://rocknix.org/devices/",
+     "path": "",
+     "why": "supported handhelds by maker"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
+     "path": "",
+     "why": "handheld list including models without articles"
+    }
+   ]
+  },
+  {
+   "kind": "Famicom clones and other unlicensed clone consoles",
+   "why": "Clones sold under local brands in Russia, Poland, Brazil and Asia are mostly covered inside one shared article rather than as members of the console categories.",
+   "answers": [
+    {
+     "name": "Dendy",
+     "aliases": [
+      "Dendy Junior",
+      "Dendy Classic"
+     ]
+    },
+    {
+     "name": "Micro Genius",
+     "aliases": [
+      "Micro Genius IQ-501"
+     ]
+    },
+    {
+     "name": "Pegasus",
+     "aliases": [
+      "Pegasus IQ-502"
+     ]
+    },
+    {
+     "name": "Phantom System",
+     "aliases": [
+      "Gradiente Phantom System"
+     ]
+    },
+    {
+     "name": "Dynavision",
+     "aliases": [
+      "Dynacom Dynavision"
+     ]
+    },
+    {
+     "name": "Subor",
+     "aliases": [
+      "Xiaobawang"
+     ]
+    },
+    {
+     "name": "PolyStation",
+     "aliases": [
+      "Poly Station"
+     ]
+    },
+    {
+     "name": "Terminator 2",
+     "aliases": [
+      "Ending-Man Terminator",
+      "Ending Man"
+     ]
+    },
+    {
+     "name": "Bit System",
+     "aliases": [
+      "Dismac Bit System"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Famiclone",
+     "path": "",
+     "why": "article naming clones by country"
+    },
+    {
+     "kind": "url",
+     "ref": "https://bootleggames.fandom.com/wiki/Famiclone",
+     "path": "",
+     "why": "bootleg wiki's clone overview"
+    }
+   ]
+  },
+  {
+   "kind": "Second-generation rebadges and software-compatible families",
+   "why": "Licensed variants of one design share a single Wikipedia article, so the category gives the lead name and drops the brand names people actually owned.",
+   "answers": [
+    {
+     "name": "Interton VC 4000",
+     "aliases": [
+      "VC 4000",
+      "Interton Video Computer 4000"
+     ]
+    },
+    {
+     "name": "Acetronic MPU-1000",
+     "aliases": [
+      "MPU-1000",
+      "Acetronic MPU 1000"
+     ]
+    },
+    {
+     "name": "Audiosonic PP-1292",
+     "aliases": [
+      "Audiosonic 1292",
+      "PP-1292"
+     ]
+    },
+    {
+     "name": "Voltmace Database",
+     "aliases": [
+      "Database Games Computer"
+     ]
+    },
+    {
+     "name": "Hanimex MPT-03",
+     "aliases": [
+      "MPT-03"
+     ]
+    },
+    {
+     "name": "Leisure Vision",
+     "aliases": [
+      "Leisure-Vision"
+     ]
+    },
+    {
+     "name": "Tunix Home Arcade",
+     "aliases": [
+      "Tunix"
+     ]
+    },
+    {
+     "name": "Palladium Video-Computer-Game",
+     "aliases": [
+      "Palladium"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+     "path": "",
+     "why": "lists the 1292/VC 4000 family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Arcadia_2001",
+     "path": "",
+     "why": "lists Arcadia 2001 variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_second_generation_home_video_game_consoles",
+     "path": "",
+     "why": "generation-wide list"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware revisions and model variants",
+   "why": "The sources list one article per console line, while slim, XL, budget and mid-generation models are often redirects or sections within it.",
+   "answers": [
+    {
+     "name": "Game Boy Pocket",
+     "aliases": [
+      "GBP",
+      "Pocket Game Boy"
+     ]
+    },
+    {
+     "name": "Game Boy Advance SP",
+     "aliases": [
+      "GBA SP"
+     ]
+    },
+    {
+     "name": "Nintendo DSi XL",
+     "aliases": [
+      "DSi XL",
+      "DSi LL"
+     ]
+    },
+    {
+     "name": "New Nintendo 3DS XL",
+     "aliases": [
+      "New 3DS XL",
+      "New 3DS LL"
+     ]
+    },
+    {
+     "name": "PSP Go",
+     "aliases": [
+      "PSPgo",
+      "PSP-N1000"
+     ]
+    },
+    {
+     "name": "PS one",
+     "aliases": [
+      "PSone"
+     ]
+    },
+    {
+     "name": "Wii Mini",
+     "aliases": [
+      "RVL-201"
+     ]
+    },
+    {
+     "name": "Xbox One X",
+     "aliases": [
+      "Project Scorpio"
+     ]
+    },
+    {
+     "name": "PlayStation 4 Pro",
+     "aliases": [
+      "PS4 Pro"
+     ]
+    },
+    {
+     "name": "Nintendo Switch Lite",
+     "aliases": [
+      "Switch Lite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PlayStation_models",
+     "path": "",
+     "why": "enumerates PlayStation revisions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nintendo_video_game_consoles",
+     "path": "",
+     "why": "Nintendo consoles with their variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
+     "path": "",
+     "why": "lists handheld variants"
+    }
+   ]
+  },
+  {
+   "kind": "Mini and plug-and-play retro consoles",
+   "why": "Reissues with built-in games are usually filed under retro-style or plug-and-play headings, and later or regional models lack their own articles.",
+   "answers": [
+    {
+     "name": "Sega Genesis Mini 2",
+     "aliases": [
+      "Mega Drive Mini 2",
+      "Genesis Mini 2"
+     ]
+    },
+    {
+     "name": "TurboGrafx-16 Mini",
+     "aliases": [
+      "PC Engine Mini",
+      "PC Engine CoreGrafx Mini"
+     ]
+    },
+    {
+     "name": "Neo Geo Mini",
+     "aliases": [
+      "NEOGEO mini"
+     ]
+    },
+    {
+     "name": "Astro City Mini",
+     "aliases": [
+      "Sega Astro City Mini"
+     ]
+    },
+    {
+     "name": "Egret II Mini",
+     "aliases": [
+      "Taito Egret II Mini"
+     ]
+    },
+    {
+     "name": "Intellivision Flashback",
+     "aliases": []
+    },
+    {
+     "name": "ColecoVision Flashback",
+     "aliases": []
+    },
+    {
+     "name": "Atari Flashback 2",
+     "aliases": [
+      "Flashback 2"
+     ]
+    },
+    {
+     "name": "Atari Gamestation Pro",
+     "aliases": [
+      "Gamestation Pro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+     "path": "",
+     "why": "direct list of retro reissues"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Handheld_TV_game",
+     "path": "",
+     "why": "covers plug-and-play TV games"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Atari_Flashback",
+     "path": "",
+     "why": "lists the Flashback models"
+    }
+   ]
+  },
+  {
+   "kind": "Children's educational consoles",
+   "why": "Learning systems from toy makers tend to be categorised as educational toys or under their maker, not as video game consoles.",
+   "answers": [
+    {
+     "name": "V.Smile",
+     "aliases": [
+      "VTech V.Smile",
+      "VSmile"
+     ]
+    },
+    {
+     "name": "V.Smile Pocket",
+     "aliases": [
+      "VTech V.Smile Pocket"
+     ]
+    },
+    {
+     "name": "V.Flash",
+     "aliases": [
+      "V.Smile Pro",
+      "VTech V.Flash"
+     ]
+    },
+    {
+     "name": "VTech Socrates",
+     "aliases": [
+      "Socrates",
+      "Video Technology Socrates"
+     ]
+    },
+    {
+     "name": "MobiGo",
+     "aliases": [
+      "VTech MobiGo"
+     ]
+    },
+    {
+     "name": "Leapster",
+     "aliases": [
+      "LeapFrog Leapster"
+     ]
+    },
+    {
+     "name": "Leapster Explorer",
+     "aliases": [
+      "LeapsterGS"
+     ]
+    },
+    {
+     "name": "Didj",
+     "aliases": [
+      "LeapFrog Didj"
+     ]
+    },
+    {
+     "name": "LeapTV",
+     "aliases": [
+      "LeapFrog LeapTV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/VTech",
+     "path": "",
+     "why": "names VTech's learning consoles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LeapFrog_Enterprises",
+     "path": "",
+     "why": "names LeapFrog's systems"
+    }
+   ]
+  },
+  {
+   "kind": "Recent cartridge revivals and 2020s releases",
+   "why": "New niche hardware appears faster than articles and category tags do, and follow-up models are folded into the parent product's page.",
+   "answers": [
+    {
+     "name": "Nintendo Switch 2",
+     "aliases": [
+      "Switch 2"
+     ]
+    },
+    {
+     "name": "PlayStation 5 Pro",
+     "aliases": [
+      "PS5 Pro"
+     ]
+    },
+    {
+     "name": "Atari 2600+",
+     "aliases": [
+      "2600+",
+      "Atari 2600 Plus"
+     ]
+    },
+    {
+     "name": "Atari 7800+",
+     "aliases": [
+      "7800+",
+      "Atari 7800 Plus"
+     ]
+    },
+    {
+     "name": "Evercade VS",
+     "aliases": [
+      "Blaze Evercade VS"
+     ]
+    },
+    {
+     "name": "Evercade EXP",
+     "aliases": [
+      "Blaze Evercade EXP"
+     ]
+    },
+    {
+     "name": "HyperMegaTech Super Pocket",
+     "aliases": [
+      "Super Pocket"
+     ]
+    },
+    {
+     "name": "Nex Playground",
+     "aliases": [
+      "Playground"
+     ]
+    },
+    {
+     "name": "Playdate",
+     "aliases": [
+      "Panic Playdate"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Ninth-generation video game consoles",
+     "path": "",
+     "why": "current-generation category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+     "path": "",
+     "why": "home console list including recent units"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Evercade",
+     "path": "",
+     "why": "covers the Evercade hardware family"
+    }
+   ]
+  }
+ ]
+}

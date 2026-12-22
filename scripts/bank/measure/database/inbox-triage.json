@@ -38,6 +38,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "Company name; product (A2DB) unconfirmed as the answer name"
+  },
+  {
+   "first_why": "Algebraix Data: algebraic data platform; DBMS status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Company name; product (A2DB) unconfirmed as the answer name"
   }
  ],
  "Apache Hive": [
@@ -59,6 +69,16 @@
    "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "SQL data warehouse system over Hadoop; widely listed as DBMS"
+  },
+  {
+   "first_why": "Hive is a data warehouse over Hadoop; DBMS status borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
    "why": "SQL data warehouse system over Hadoop; widely listed as DBMS"
   }
  ],
@@ -100,6 +120,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "BagelDB was a named vector database product from Bagel."
+  },
+  {
+   "first_why": "No source and I can't confirm it as a real DBMS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "BagelDB was a named vector database product from Bagel."
+  }
+ ],
+ "Bank Street Filer": [
+  {
+   "first_why": "Bank Street Filer was a database/filing program for Apple II, but obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Real Brøderbund 1984 flat-file database program for Apple II and Commodore."
   }
  ],
  "Bitcask": [
@@ -138,6 +180,15 @@
    "why": "Plastics material-property data collection, not a DBMS"
   }
  ],
+ "Cardbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Cardbox is a real flat-file/card database product, also Cardbox-Plus."
+  }
+ ],
  "CaskDB": [
   {
    "outcome": "accepted",
@@ -156,6 +207,24 @@
    "why": "ComputeDB is a real database (SnappyData-derived), listed on dbdb.io."
   }
  ],
+ "Couchbase Lite": [
+  {
+   "outcome": "left: the precision guard flagged it (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Couchbase Lite is a named embedded NoSQL database."
+  }
+ ],
+ "DB Master": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "DBMaster is a real commercial relational DBMS by CASEMaker."
+  }
+ ],
  "DIMA": [
   {
    "first_why": "Cannot confirm it is a DBMS",
@@ -168,6 +237,33 @@
    "why": "Protein domain interaction data collection, not a DBMS"
   }
  ],
+ "DMS-1100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Univac DMS 1100 is a real historical CODASYL DBMS."
+  }
+ ],
+ "Dameng": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Dameng (DM) is a real Chinese relational DBMS."
+  }
+ ],
+ "DataStax": [
+  {
+   "outcome": "left: the precision guard flagged it (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "DataStax sells Astra DB and DSE; a company name, borderline but listed in DBMS category."
+  }
+ ],
  "DeepDB": [
   {
    "first_why": "MySQL storage engine; may be a component",
@@ -178,6 +274,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "Sold as a MySQL storage engine replacing InnoDB; component, out of scope"
+  }
+ ],
+ "EDB Postgres Distributed (PGD)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "EDB Postgres Distributed is a real named distributed Postgres DBMS."
   }
  ],
  "Earthstar": [
@@ -282,6 +387,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "GNU plain-text database system with query, insert and join tools"
+  },
+  {
+   "first_why": "Toolset for plain-text databases; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "GNU plain-text database system with query, insert and join tools"
   }
  ],
  "HailDB": [
@@ -322,6 +437,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Named time-series database built on Cassandra, listed on dbdb"
+  },
+  {
+   "first_why": "Hawkular Metrics is a metrics storage service on Cassandra.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Named time-series database built on Cassandra, listed on dbdb"
   }
  ],
  "HaystackDB": [
@@ -356,6 +481,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Spotify's named time-series database"
+  },
+  {
+   "first_why": "Heroic is a time-series metrics store from Spotify; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Spotify's named time-series database"
   }
  ],
  "Heurist": [
@@ -377,6 +512,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Graph database system listed on dbdb.io"
+  }
+ ],
+ "HighGo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "HighGo DB is a real Chinese PostgreSQL-based DBMS."
   }
  ],
  "HollowDB": [
@@ -424,6 +568,15 @@
    "why": "IBM Planning Analytics (TM1) is an OLAP database; in the DBMS category"
   }
  ],
+ "IDS/II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "IDS/II is a real historical network DBMS from Honeywell/Bull."
+  }
+ ],
  "Infinity": [
   {
    "first_why": "Infinity is an AI-native database, but name ambiguous with InfinityDB.",
@@ -434,6 +587,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "InfiniFlow's AI-native database, listed on dbdb"
+  }
+ ],
+ "Isar": [
+  {
+   "first_why": "Isar database existence unclear; Wikipedia Isar is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Isar is a real embedded NoSQL database for Flutter/Dart."
   }
  ],
  "Islander": [
@@ -500,6 +665,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:20 UTC",
    "why": "Version 10 of the Linter RDBMS"
+  },
+  {
+   "first_why": "Version of Linter RDBMS; unclear whether the base Linter is in the bank",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Linter",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Version 10 of the Linter RDBMS"
   }
  ],
  "MMKV": [
@@ -548,6 +724,25 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "Vector search engine; scope excludes search engines"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Marqo is a real vector database/search system; strip citation marker."
+  }
+ ],
+ "Meilisearch": [
+  {
+   "first_why": "Meilisearch is a search engine, which scope excludes, though listed as vector DB.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Meilisearch is primarily a search engine; scope excludes search engines."
   }
  ],
  "Memcached": [
@@ -644,6 +839,15 @@
    "why": "Oxia is a real scalable metadata store/database."
   }
  ],
+ "PFS:File": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "PFS:File is a real historical flat-file database program."
+  }
+ ],
  "Pick": [
   {
    "first_why": "Pick is an OS/multivalue database environment; ambiguous name.",
@@ -663,6 +867,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "PocketBase is a real backend with embedded SQLite database."
+  }
+ ],
+ "Postgres Pro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Postgres Pro is a real commercial PostgreSQL-based DBMS by Postgres Professional."
   }
  ],
  "RRDtool": [
@@ -685,6 +898,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Round-robin time-series database; categorized as free DBMS"
+  },
+  {
+   "first_why": "RRDtool is a round-robin database tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Round-robin time-series database; categorized as free DBMS"
+  }
+ ],
+ "RapidFile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "RapidFile was a real Ashton-Tate flat-file database for PCs."
   }
  ],
  "RediSQL": [
@@ -694,6 +926,19 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "RediSQL is a Redis module offering SQL via SQLite; listed on dbdb"
+  }
+ ],
+ "Redis Stack": [
+  {
+   "first_why": "Redis Stack is a Redis distribution; possibly alias of Redis.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Redis",
+   "outcome": "aliased to Redis",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Redis Stack is a Redis distribution bundling modules."
   }
  ],
  "SPIKE": [
@@ -724,6 +969,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "ScaleDB is a clustered database listed on dbdb"
+  }
+ ],
+ "ScarletDME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "ScarletDME is a real open-source MultiValue database, OpenQM fork."
   }
  ],
  "SchoonerSQL": [
@@ -758,6 +1012,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "RDF triple store, predecessor of RDF4J"
+  },
+  {
+   "first_why": "RDF triple store, now RDF4J; name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "RDF triple store, predecessor of RDF4J"
   }
  ],
  "ShardingSphere": [
@@ -770,6 +1034,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Distributed SQL database layer, listed on dbdb"
+  }
+ ],
+ "ShenTong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "ShenTong (Oscar) is a real Chinese relational DBMS."
   }
  ],
  "Shore-MT": [
@@ -808,6 +1081,15 @@
    "why": "Named database listed on dbdb encyclopedia"
   }
  ],
+ "System 1022": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "System 1022 is a real historical DEC/Compuserve DBMS."
+  }
+ ],
  "TAO": [
   {
    "first_why": "Facebook's TAO graph store; a component or system, ambiguous name",
@@ -827,6 +1109,16 @@
    "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Facebook's named distributed graph data store"
+  },
+  {
+   "first_why": "Facebook's TAO graph store; a component or system, ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
    "why": "Facebook's named distributed graph data store"
   }
  ],
@@ -849,6 +1141,16 @@
    "run": "precision check 3/5; flagged (stayed in the Inbox): VictoriaLogs (A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.); BagelDB (No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.)",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Baidu's Bigtable-like distributed table store"
+  },
+  {
+   "first_why": "Ambiguous name; cannot identify the database",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
    "why": "Baidu's Bigtable-like distributed table store"
   }
  ],
@@ -897,6 +1199,18 @@
    "why": "RocksDB fork storage engine; scope excludes storage engines"
   }
  ],
+ "Typesense": [
+  {
+   "first_why": "Typesense is a search engine, which scope excludes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Typesense is a search engine; scope excludes search engines."
+  }
+ ],
  "UniData / UniVerse": [
   {
    "first_why": "Two separate products combined in one line.",
@@ -909,6 +1223,15 @@
    "why": "Two products combined in one line"
   }
  ],
+ "VAX DBMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "VAX DBMS is a real DEC CODASYL database system."
+  }
+ ],
  "VMDS": [
   {
    "first_why": "IBM VM relational database technology; cannot confirm it is a standalone DBMS",
@@ -919,6 +1242,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Smallworld Version Managed Data Store, a GIS database system"
+  }
+ ],
+ "VP-Info": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "VP-Info is a real French/DOS relational database product."
   }
  ],
  "Valthree": [
@@ -955,6 +1287,16 @@
    "verdict": "reject",
    "when": "2026-12-18 01:28 UTC",
    "why": "Search/serving engine; scope excludes search engines"
+  },
+  {
+   "first_why": "Vespa is a search/vector engine; scope excludes search engines.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Vespa is primarily a search/serving engine; search engines are out of scope."
   }
  ],
  "VictoriaLogs": [
@@ -974,6 +1316,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "VictoriaMetrics log database with its own query language, LogsQL."
+  },
+  {
+   "first_why": "Log database from VictoriaMetrics; unclear if it counts as a DBMS or a log tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "VictoriaMetrics log database with its own query language, LogsQL."
+  }
+ ],
+ "WatermelonDB": [
+  {
+   "outcome": "left: the precision guard flagged it (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "WatermelonDB is a real named reactive database for React Native."
   }
  ],
  "ZeptoDB": [
@@ -986,6 +1347,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:28 UTC",
    "why": "Database system listed on dbdb.io under this exact name"
+  }
+ ],
+ "Zilliz Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Zilliz Cloud is a hosted vector database sold under its own name."
   }
  ],
  "Zvec": [

@@ -1,0 +1,342 @@
+{
+ "cid": "code-formatter",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Commercial, Windows and IDE add-in formatters",
+   "why": "conform.nvim lists only CLI tools a Neovim user can shell out to, so closed-source, GUI and Visual Studio/Delphi/Office add-in formatters never appear.",
+   "answers": [
+    {
+     "name": "Jalopy",
+     "aliases": [
+      "jalopy"
+     ]
+    },
+    {
+     "name": "Jindent",
+     "aliases": []
+    },
+    {
+     "name": "XAML Styler",
+     "aliases": [
+      "xamlstyler"
+     ]
+    },
+    {
+     "name": "Smart Indenter",
+     "aliases": [
+      "SmartIndenter"
+     ]
+    },
+    {
+     "name": "Jedi Code Format",
+     "aliases": [
+      "JCF",
+      "jcf"
+     ]
+    },
+    {
+     "name": "DelForEx",
+     "aliases": [
+      "DelFor"
+     ]
+    },
+    {
+     "name": "Polystyle",
+     "aliases": []
+    },
+    {
+     "name": "dotnet-format",
+     "aliases": [
+      "dotnet format"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "per-language list including GUI and commercial formatters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Prettyprint",
+     "path": "",
+     "why": "names legacy and vendor pretty-printers"
+    }
+   ]
+  },
+  {
+   "kind": "Prettier plugins",
+   "why": "conform.nvim lists Prettier as one entry, so the separately named plugin projects that format other languages are hidden behind it.",
+   "answers": [
+    {
+     "name": "prettier-plugin-java",
+     "aliases": [
+      "prettier-java"
+     ]
+    },
+    {
+     "name": "prettier-plugin-solidity",
+     "aliases": []
+    },
+    {
+     "name": "prettier-plugin-svelte",
+     "aliases": []
+    },
+    {
+     "name": "@prettier/plugin-php",
+     "aliases": [
+      "prettier-plugin-php",
+      "plugin-php"
+     ]
+    },
+    {
+     "name": "@prettier/plugin-ruby",
+     "aliases": [
+      "prettier-plugin-ruby"
+     ]
+    },
+    {
+     "name": "@prettier/plugin-xml",
+     "aliases": [
+      "prettier-plugin-xml"
+     ]
+    },
+    {
+     "name": "prettier-plugin-sh",
+     "aliases": []
+    },
+    {
+     "name": "prettier-plugin-apex",
+     "aliases": []
+    },
+    {
+     "name": "prettier-plugin-toml",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "prettier/prettier",
+     "path": "docs/plugins.md",
+     "why": "official and community plugin list"
+    }
+   ]
+  },
+  {
+   "kind": "Historical Unix and pre-2000 pretty-printers",
+   "why": "The sources are a 2020s editor plugin and modern source trees, so beautifiers from the 1970s to 1990s that no editor still calls are missing.",
+   "answers": [
+    {
+     "name": "cb",
+     "aliases": [
+      "C beautifier"
+     ]
+    },
+    {
+     "name": "bcpp",
+     "aliases": [
+      "C++ beautifier"
+     ]
+    },
+    {
+     "name": "ptop",
+     "aliases": []
+    },
+    {
+     "name": "grind",
+     "aliases": []
+    },
+    {
+     "name": "HTML Tidy",
+     "aliases": [
+      "tidy",
+      "tidy-html5"
+     ]
+    },
+    {
+     "name": "TIDY",
+     "aliases": [
+      "Fortran tidy"
+     ]
+    },
+    {
+     "name": "pindent.py",
+     "aliases": [
+      "pindent"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "Unix man page names include cb, indent and bcpp"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "old pretty-printer and grind entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File pretty-print and grind entries"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor and web SQL formatters",
+   "why": "Only CLI SQL formatters that plug into Neovim are listed, so database-vendor, SSMS add-in and web SQL beautifiers are missed.",
+   "answers": [
+    {
+     "name": "SQL Prompt",
+     "aliases": [
+      "Redgate SQL Prompt"
+     ]
+    },
+    {
+     "name": "ApexSQL Refactor",
+     "aliases": []
+    },
+    {
+     "name": "Poor Man's T-SQL Formatter",
+     "aliases": [
+      "PoorMansTSqlFormatter"
+     ]
+    },
+    {
+     "name": "SQLinForm",
+     "aliases": []
+    },
+    {
+     "name": "Instant SQL Formatter",
+     "aliases": []
+    },
+    {
+     "name": "sqlparse",
+     "aliases": [
+      "sqlformat"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "SQL section"
+    }
+   ]
+  },
+  {
+   "kind": "Formatters for scientific, enterprise and legacy languages",
+   "why": "conform.nvim follows what Neovim users edit, so formatters for MATLAB, Ada, Pascal, VBA, R and HDLs that are used inside other IDEs are thin or absent.",
+   "answers": [
+    {
+     "name": "MBeautifier",
+     "aliases": []
+    },
+    {
+     "name": "formatR",
+     "aliases": []
+    },
+    {
+     "name": "gnatpp",
+     "aliases": [
+      "GNAT pretty printer"
+     ]
+    },
+    {
+     "name": "istyle",
+     "aliases": [
+      "istyle-verilog-formatter"
+     ]
+    },
+    {
+     "name": "verilog-format",
+     "aliases": []
+    },
+    {
+     "name": "findent",
+     "aliases": []
+    },
+    {
+     "name": "pasfmt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "per-language sections for niche languages"
+    },
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "README.md",
+     "why": "HDL tools including formatters"
+    }
+   ]
+  },
+  {
+   "kind": "Formatters released 2024-2026",
+   "why": "One snapshot of a plugin repo and older source trees lag behind formatters that appeared very recently.",
+   "answers": [
+    {
+     "name": "air",
+     "aliases": [
+      "Posit air"
+     ]
+    },
+    {
+     "name": "oxfmt",
+     "aliases": []
+    },
+    {
+     "name": "mago",
+     "aliases": []
+    },
+    {
+     "name": "tombi",
+     "aliases": []
+    },
+    {
+     "name": "nph",
+     "aliases": []
+    },
+    {
+     "name": "tex-fmt",
+     "aliases": []
+    },
+    {
+     "name": "pretty-php",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/code-formatter",
+     "path": "",
+     "why": "recently active formatter repositories"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/common",
+     "why": "CLI pages for newer formatters"
+    }
+   ]
+  }
+ ]
+}

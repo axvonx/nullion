@@ -8,6 +8,27 @@
    "why": "Abseil's C++ logging library (absl/log), real and named."
   }
  ],
+ "Analog": [
+  {
+   "first_why": "Analog is a web log analyzer, not a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Analog is a web log analyzer program, not a logging library."
+  }
+ ],
+ "Android Log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "android_log is a Rust logger for Android listed in the log README."
+  }
+ ],
  "Common.Logging": [
   {
    "outcome": "accepted",
@@ -15,6 +36,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Common.Logging is a real .NET logging facade library."
+  }
+ ],
+ "ELMAH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "ELMAH is a real .NET error logging library."
   }
  ],
  "Elixir Logger": [
@@ -47,6 +77,15 @@
    "why": "JBoss Logging is a real logging facade/bridge for JVM."
   }
  ],
+ "KLogger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "KLogger is a real PHP logging library (katzgrau)."
+  }
+ ],
  "Katip": [
   {
    "outcome": "accepted",
@@ -56,6 +95,24 @@
    "why": "Katip is a real Haskell structured logging library."
   }
  ],
+ "Kermit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Touchlab Kermit is a Kotlin Multiplatform logging library."
+  }
+ ],
+ "LibLog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "LibLog is a real .NET logging abstraction library."
+  }
+ ],
  "Log4s": [
   {
    "outcome": "accepted",
@@ -63,6 +120,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "log4s is a real Scala logging wrapper around SLF4J."
+  }
+ ],
+ "Logary": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Logary is a real .NET/F# logging and metrics library."
+  }
+ ],
+ "Logforth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Logforth is a Rust logging framework compatible with log"
+  }
+ ],
+ "Logging Application Block": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Enterprise Library Logging Application Block is a real .NET logging library."
+  }
+ ],
+ "Lograge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Lograge is a real Ruby on Rails logging library."
   }
  ],
  "Logrusly": [
@@ -75,6 +168,42 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "Logrus hook shipping logs to the Loggly service; a transport add-on"
+  }
+ ],
+ "Logs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Logs is a real OCaml logging library."
+  }
+ ],
+ "MinLog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "MinLog is a real Java logging library by Esoteric Software."
+  }
+ ],
+ "NSLogger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "NSLogger is a real iOS/macOS logging library."
+  }
+ ],
+ "Napier": [
+  {
+   "outcome": "left: the precision guard flagged it (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Napier is a real Kotlin Multiplatform logging library."
   }
  ],
  "Nim logging": [
@@ -105,6 +234,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "PSR-3 is an interface specification, not a published library."
+  }
+ ],
+ "Pantheios": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Pantheios is a real C++ logging API library."
   }
  ],
  "Perf4J": [
@@ -138,6 +276,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
+   "why": "kean/Pulse is a published Swift logging framework with a log store"
+  },
+  {
+   "first_why": "Pulse is a Swift network logger and inspector; partly a viewer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
    "why": "kean/Pulse is a published Swift logging framework with a log store"
   }
  ],
@@ -174,6 +322,18 @@
    "why": "Timbre is a real Clojure logging library."
   }
  ],
+ "Willow": [
+  {
+   "first_why": "Nike Willow is a logging library for Android? Unverified.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Nike's Willow is a published Swift logging library."
+  }
+ ],
  "ZLogger": [
   {
    "outcome": "accepted",
@@ -181,6 +341,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "ZLogger is a real .NET zero-allocation logging library by Cysharp."
+  }
+ ],
+ "alterable_logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "alterable_logger is a Rust log-facade implementation listed in the log crate README."
   }
  ],
  "apex/log": [
@@ -192,6 +361,72 @@
    "why": "apex/log is a real Go structured logging library."
   }
  ],
+ "binlog": [
+  {
+   "first_why": "binlog could be a Rust/C++ library; ambiguous, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Morgan Stanley's binlog is a published high-performance C++ logging library."
+  }
+ ],
+ "bole": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "bole is a real Node.js logging library."
+  }
+ ],
+ "call_logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "call_logger is a Rust logger listed in the log README."
+  }
+ ],
+ "clang_log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "clang_log is a Rust logger listed in the log README."
+  }
+ ],
+ "co-log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "co-log is a real Haskell logging library."
+  }
+ ],
+ "context-logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "context-logger is a Rust logger listed in the log README."
+  }
+ ],
+ "db_logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "db_logger is a Rust logger listed in the log README."
+  }
+ ],
  "debug": [
   {
    "outcome": "rejected",
@@ -199,6 +434,63 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "Generic word 'debug', a log level or topic, not a library."
+  }
+ ],
+ "defmt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "defmt is a real Rust embedded logging framework."
+  }
+ ],
+ "fast-logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "fast-logger is a real Haskell logging library."
+  }
+ ],
+ "fmtlog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "fmtlog is a real C++ logging library."
+  }
+ ],
+ "ftail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "ftail is a Rust logger listed in the log README."
+  }
+ ],
+ "go-logging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "go-logging (op/go-logging) is a real Go logging library."
+  }
+ ],
+ "grpclog": [
+  {
+   "first_why": "gRPC-Go's internal logging package; a component, not standalone library",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Internal logging package of grpc-go, not a standalone logging library."
   }
  ],
  "hslogger": [
@@ -210,6 +502,99 @@
    "why": "hslogger is a real Haskell logging library."
   }
  ],
+ "js-logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "js-logger is a real JavaScript logging library."
+  }
+ ],
+ "log documentation": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Documentation link text for the log crate, not a library name"
+  }
+ ],
+ "log-reload": [
+  {
+   "first_why": "Rust log implementation crate for reloading; obscure, may be a helper not a library",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Helper that makes another Rust logger reloadable; writes nothing itself."
+  }
+ ],
+ "log-to-defmt": [
+  {
+   "first_why": "Rust logger bridging log to defmt; real but a bridge utility",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Rust bridge from the log facade to defmt; bridges are in scope."
+  }
+ ],
+ "log.c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "log.c by rxi is a real C logging library."
+  }
+ ],
+ "log4cats": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "log4cats is a real Scala logging library."
+  }
+ ],
+ "log4php": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Apache log4php is a real PHP logging library."
+  }
+ ],
+ "log_err": [
+  {
+   "first_why": "Rust crate for logging errors; unclear whether it's a logging library",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Helper adding log-on-unwrap methods, not a logging library."
+  }
+ ],
+ "logcontrol-log": [
+  {
+   "first_why": "Rust log implementation for logcontrol D-Bus; niche, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Utility for controlling log levels over D-Bus, not a logging library."
+  }
+ ],
  "logging (Ruby gem)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -217,6 +602,31 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:38 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:13 UTC",
+   "why": ""
+  }
+ ],
+ "logxi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "logxi is a real Go logging library."
+  }
+ ],
+ "micrologger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "micrologger is a Go logging library"
   }
  ],
  "morgan": [
@@ -229,6 +639,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Published Node.js request logging library, commonly listed among Node loggers."
+  }
+ ],
+ "npmlog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "npmlog is a real Node.js logging library."
+  }
+ ],
+ "onelog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "onelog is a real Go logging library."
   }
  ],
  "p6spy": [
@@ -250,6 +678,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "picologging is a real Microsoft high-performance Python logging library."
+  }
+ ],
+ "pretty_env_logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "pretty_env_logger is a real Rust logging crate."
+  }
+ ],
+ "reckless": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "reckless is a real C++ logging library."
+  }
+ ],
+ "roarr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Roarr is a real JavaScript logging library."
+  }
+ ],
+ "simple_logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "simple_logger is a real Rust logging crate."
   }
  ],
  "simplelog": [
@@ -293,6 +757,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Published slog-to-logrus bridge library; bridges are in scope"
+  },
+  {
+   "first_why": "slog-logrus bridges slog and logrus; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Published slog-to-logrus bridge library; bridges are in scope"
   }
  ],
  "slog-loki": [
@@ -324,6 +798,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Published Go slog handler library for fanout and pipelines"
+  },
+  {
+   "first_why": "slog-multi offers slog handler pipelines and fanout; a handler toolkit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Published Go slog handler library for fanout and pipelines"
   }
  ],
  "slog-sentry": [
@@ -342,6 +826,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "slog-slack is a handler sending logs to Slack, a sink adapter."
+  }
+ ],
+ "slog-stdlog": [
+  {
+   "first_why": "slog-stdlog bridges slog and log; a bridge crate, not clearly a library",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Published Rust bridge between slog and log; bridges are in scope."
   }
  ],
  "slog-zap": [
@@ -363,6 +859,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
+   "why": "Published slog-to-zap bridge library; bridges are in scope"
+  },
+  {
+   "first_why": "slog-zap bridges slog to zap; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
    "why": "Published slog-to-zap bridge library; bridges are in scope"
   }
  ],
@@ -386,6 +892,61 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Published slog-to-zerolog bridge library; bridges are in scope"
+  },
+  {
+   "first_why": "slog-zerolog bridges slog to zerolog; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "Published slog-to-zerolog bridge library; bridges are in scope"
+  }
+ ],
+ "spdlog-rs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "spdlog-rs is a real Rust port of spdlog."
+  }
+ ],
+ "std-logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "std-logger is a Rust logging implementation crate"
+  }
+ ],
+ "stderrlog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "stderrlog is a Rust logger crate writing to stderr"
+  }
+ ],
+ "structured-logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "structured-logger is a Rust structured logging crate"
+  }
+ ],
+ "systemd-journal-logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "systemd-journal-logger is a Rust log backend crate writing to journald"
   }
  ],
  "tint": [
@@ -404,6 +965,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "tools.logging is a real Clojure logging facade library."
+  }
+ ],
+ "win_dbg_logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:13 UTC",
+   "why": "win_dbg_logger is a Rust logger for Windows debugger output"
   }
  ]
 }

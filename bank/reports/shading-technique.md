@@ -80,3 +80,74 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (2): Fast Phong shading -> Phong shading, Per-vertex lighting -> Gouraud shading.
 - Rejected to design/inbox-rejected/shading-technique.md: 0.
 - Left for you in the Inbox: 2 (0 unsure, 2 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:25 UTC (Sonnet; its 15 unsure to Opus, which answered 15; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (58): Christensen-Burley, Marschner hair model, ReSTIR GI, Torrance-Sparrow model, Ward model, X-Toon, Contact shadows, Decoupled shading, Deferred texturing, Dipole approximation, Distance field ambient occlusion, Dual scattering, Dynamic diffuse global illumination, Energy redistribution path tracing, Exponential shadow maps, Exponential variance shadow maps, Gradient-domain path tracing, Ground-truth ambient occlusion, Irradiance volumes, Light space perspective shadow maps, Line-sweep ambient obscurance, Manifold exploration, Moment shadow mapping, Multi-resolution screen-space ambient occlusion, Multi-scale volumetric obscurance, Perspective shadow maps, Photon beam diffusion, Pre-integrated skin shading, Primary sample space Metropolis light transport, Progressive photon mapping, Radiance cascades, Ramp shading, Random walk subsurface scattering, Ray-traced shadows, Scalable ambient obscurance, Screen-space subsurface scattering, Signed distance field global illumination, Stippling, Stochastic progressive photon mapping, Surfel global illumination, Texture-space diffusion, Vertex connection and merging, Voxel ambient occlusion, Deep Adaptive Shadow Maps, Forward shadow mapping, Hapke scattering model, Hardware shadow mapping, Logarithmic Perspective Shadow Maps, Lightcuts, Lumen, Point-based global illumination, Ray casting, Scanline rendering, Trapezoid shadow maps, Volume rendering, Anisotropic shading, Microfacet BRDF, Surfels.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (5): Blinn–Phong model -> Blinn-Phong, Cook–Torrance model -> Cook-Torrance, Oren–Nayar model -> Oren-Nayar, Phong reflectance model -> Phong shading, Spherical harmonics -> spherical harmonic lighting.
+- Rejected to design/inbox-rejected/shading-technique.md: 22.
+- Left for you in the Inbox: 10 (3 unsure, 7 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Pipeline report
+
+Generated 2026-12-22 19:25 UTC by scripts/bank/pipeline.py (stages built by pipeline none). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion-wt-opus56/scripts/bank/alias-pass.py shading-technique` exited 1: shading-technique: FAILED: haiku exited 1: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-ho**
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| link coverage | PASS | 60/116 answers have an article (1 found now) (52%); score.py looks up the rest itself |
+| answer count | PASS | 174 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
+| source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 5 | 1 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 16 | 12 |
+| Memory leak | 21 | 18 |
+| Race condition | 41 | 37 |
+| Heisenbug | 90 | 87 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 10.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## shading-technique
+_Name a shading technique_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | pending |  |
+| harvest | pending |  |
+| filter | pending |  |
+| compare | pending |  |
+| escalate | pending |  |
+| merge | pending |  |
+| aliases | failed | 4 |
+| recall | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |

@@ -1,0 +1,433 @@
+{
+ "cid": "linux-device-node",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "dynamic-minor misc nodes added after devices.txt stopped being maintained",
+   "why": "devices.txt lists only fixed major/minor assignments, so newer misc devices that take a dynamic minor never get an 'N = /dev/name' line.",
+   "answers": [
+    {
+     "name": "/dev/userfaultfd",
+     "aliases": [
+      "userfaultfd"
+     ]
+    },
+    {
+     "name": "/dev/udmabuf",
+     "aliases": [
+      "udmabuf"
+     ]
+    },
+    {
+     "name": "/dev/cpu_dma_latency",
+     "aliases": [
+      "cpu_dma_latency"
+     ]
+    },
+    {
+     "name": "/dev/vga_arbiter",
+     "aliases": [
+      "vga_arbiter"
+     ]
+    },
+    {
+     "name": "/dev/ublk-control",
+     "aliases": [
+      "ublk-control"
+     ]
+    },
+    {
+     "name": "/dev/uleds",
+     "aliases": [
+      "uleds"
+     ]
+    },
+    {
+     "name": "/dev/dlm-control",
+     "aliases": [
+      "dlm-control"
+     ]
+    },
+    {
+     "name": "/dev/ecryptfs",
+     "aliases": [
+      "ecryptfs"
+     ]
+    },
+    {
+     "name": "/dev/dma_heap/system",
+     "aliases": [
+      "dma_heap/system"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation",
+     "path": "admin-guide/mm/userfaultfd.rst",
+     "why": "documents /dev/userfaultfd"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation",
+     "path": "block/ublk.rst",
+     "why": "documents /dev/ublk-control"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation",
+     "path": "power/pm_qos_interface.rst",
+     "why": "documents /dev/cpu_dma_latency"
+    }
+   ]
+  },
+  {
+   "kind": "confidential-computing and hypervisor control nodes",
+   "why": "SGX, SEV, TDX, Nitro, ACRN, VFIO and iommufd postdate the frozen devices.txt list and register their nodes dynamically.",
+   "answers": [
+    {
+     "name": "/dev/sgx_enclave",
+     "aliases": [
+      "sgx_enclave"
+     ]
+    },
+    {
+     "name": "/dev/sgx_provision",
+     "aliases": [
+      "sgx_provision"
+     ]
+    },
+    {
+     "name": "/dev/sgx_vepc",
+     "aliases": [
+      "sgx_vepc"
+     ]
+    },
+    {
+     "name": "/dev/sev",
+     "aliases": [
+      "sev"
+     ]
+    },
+    {
+     "name": "/dev/sev-guest",
+     "aliases": [
+      "sev-guest"
+     ]
+    },
+    {
+     "name": "/dev/tdx_guest",
+     "aliases": [
+      "tdx_guest"
+     ]
+    },
+    {
+     "name": "/dev/nitro_enclaves",
+     "aliases": [
+      "nitro_enclaves"
+     ]
+    },
+    {
+     "name": "/dev/acrn_hsm",
+     "aliases": [
+      "acrn_hsm"
+     ]
+    },
+    {
+     "name": "/dev/vfio/vfio",
+     "aliases": [
+      "vfio"
+     ]
+    },
+    {
+     "name": "/dev/iommu",
+     "aliases": [
+      "iommufd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/virt",
+     "path": "",
+     "why": "nitro_enclaves, acrn, coco/sev-guest, coco/tdx-guest drivers name their nodes"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation",
+     "path": "arch/x86/sgx.rst",
+     "why": "documents the SGX nodes"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation",
+     "path": "driver-api/vfio.rst",
+     "why": "documents /dev/vfio/vfio and /dev/iommu"
+    }
+   ]
+  },
+  {
+   "kind": "out-of-tree vendor driver nodes (GPU, hypervisors)",
+   "why": "devices.txt covers only in-tree LANANA assignments, so proprietary or out-of-tree modules like NVIDIA, VirtualBox and VMware never appear.",
+   "answers": [
+    {
+     "name": "/dev/nvidiactl",
+     "aliases": [
+      "nvidiactl"
+     ]
+    },
+    {
+     "name": "/dev/nvidia-uvm",
+     "aliases": [
+      "nvidia-uvm"
+     ]
+    },
+    {
+     "name": "/dev/nvidia-uvm-tools",
+     "aliases": [
+      "nvidia-uvm-tools"
+     ]
+    },
+    {
+     "name": "/dev/nvidia-modeset",
+     "aliases": [
+      "nvidia-modeset"
+     ]
+    },
+    {
+     "name": "/dev/kfd",
+     "aliases": [
+      "kfd"
+     ]
+    },
+    {
+     "name": "/dev/vboxdrv",
+     "aliases": [
+      "vboxdrv"
+     ]
+    },
+    {
+     "name": "/dev/vboxdrvu",
+     "aliases": [
+      "vboxdrvu"
+     ]
+    },
+    {
+     "name": "/dev/vboxnetctl",
+     "aliases": [
+      "vboxnetctl"
+     ]
+    },
+    {
+     "name": "/dev/vmmon",
+     "aliases": [
+      "vmmon"
+     ]
+    },
+    {
+     "name": "/dev/dxg",
+     "aliases": [
+      "dxg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NVIDIA/nvidia-modprobe",
+     "path": "modprobe-utils/nvidia-modprobe-utils.h",
+     "why": "defines the NVIDIA device node names"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/gpu/drm/amd/amdkfd",
+     "path": "kfd_chardev.c",
+     "why": "registers /dev/kfd"
+    },
+    {
+     "kind": "github",
+     "ref": "mkubecek/vmware-host-modules",
+     "path": "",
+     "why": "vmmon and vmnet sources"
+    }
+   ]
+  },
+  {
+   "kind": "Xen interface nodes under /dev/xen",
+   "why": "The Xen drivers register misc devices in a /dev/xen subdirectory with dynamic minors, which devices.txt does not enumerate.",
+   "answers": [
+    {
+     "name": "/dev/xen/privcmd",
+     "aliases": [
+      "privcmd"
+     ]
+    },
+    {
+     "name": "/dev/xen/evtchn",
+     "aliases": [
+      "evtchn"
+     ]
+    },
+    {
+     "name": "/dev/xen/gntdev",
+     "aliases": [
+      "gntdev"
+     ]
+    },
+    {
+     "name": "/dev/xen/gntalloc",
+     "aliases": [
+      "gntalloc"
+     ]
+    },
+    {
+     "name": "/dev/xen/xenbus",
+     "aliases": [
+      "xenbus"
+     ]
+    },
+    {
+     "name": "/dev/xen/xenbus_backend",
+     "aliases": [
+      "xenbus_backend"
+     ]
+    },
+    {
+     "name": "/dev/xen/hypercall",
+     "aliases": [
+      "xen hypercall"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/xen",
+     "path": "",
+     "why": "privcmd.c, evtchn.c, gntdev.c, gntalloc.c and xenbus/ name the nodes"
+    }
+   ]
+  },
+  {
+   "kind": "Android-originated IPC and memory nodes",
+   "why": "Binder, ashmem and ION came from Android trees and use dynamic misc or binderfs nodes that devices.txt never lists.",
+   "answers": [
+    {
+     "name": "/dev/binder",
+     "aliases": [
+      "binder"
+     ]
+    },
+    {
+     "name": "/dev/hwbinder",
+     "aliases": [
+      "hwbinder"
+     ]
+    },
+    {
+     "name": "/dev/vndbinder",
+     "aliases": [
+      "vndbinder"
+     ]
+    },
+    {
+     "name": "/dev/binderfs/binder-control",
+     "aliases": [
+      "binder-control"
+     ]
+    },
+    {
+     "name": "/dev/ashmem",
+     "aliases": [
+      "ashmem"
+     ]
+    },
+    {
+     "name": "/dev/ion",
+     "aliases": [
+      "ion"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation",
+     "path": "admin-guide/binderfs.rst",
+     "why": "names binder-control and the default binder devices"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/android",
+     "path": "",
+     "why": "binder driver sources"
+    }
+   ]
+  },
+  {
+   "kind": "virtio and vhost host-side backends",
+   "why": "Only the earliest vhost minors were reserved in devices.txt; later backends register dynamically.",
+   "answers": [
+    {
+     "name": "/dev/vhost-scsi",
+     "aliases": [
+      "vhost-scsi"
+     ]
+    },
+    {
+     "name": "/dev/vsock",
+     "aliases": [
+      "vsock"
+     ]
+    },
+    {
+     "name": "/dev/vmci",
+     "aliases": [
+      "vmci"
+     ]
+    },
+    {
+     "name": "/dev/mshv",
+     "aliases": [
+      "mshv"
+     ]
+    },
+    {
+     "name": "/dev/dlm-monitor",
+     "aliases": [
+      "dlm-monitor"
+     ]
+    },
+    {
+     "name": "/dev/dlm_plock",
+     "aliases": [
+      "dlm_plock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/vhost",
+     "path": "scsi.c",
+     "why": "registers vhost-scsi"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/misc/vmw_vmci",
+     "path": "",
+     "why": "registers vmci"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/fs/dlm",
+     "path": "",
+     "why": "registers the dlm control, monitor and plock nodes"
+    }
+   ]
+  }
+ ]
+}

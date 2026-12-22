@@ -1,0 +1,660 @@
+{
+ "cid": "frontend-ui-library",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "CSS-only frameworks and utility styling libraries",
+   "why": "DefinitelyTyped only holds type declarations for JavaScript APIs, so stylesheet libraries with no script API have no entry.",
+   "answers": [
+    {
+     "name": "Bulma",
+     "aliases": [
+      "Bulma CSS"
+     ]
+    },
+    {
+     "name": "Pure.css",
+     "aliases": [
+      "Pure",
+      "PureCSS"
+     ]
+    },
+    {
+     "name": "Milligram",
+     "aliases": [
+      "Milligram CSS"
+     ]
+    },
+    {
+     "name": "Tachyons",
+     "aliases": [
+      "Tachyons CSS"
+     ]
+    },
+    {
+     "name": "Pico.css",
+     "aliases": [
+      "Pico",
+      "Pico CSS"
+     ]
+    },
+    {
+     "name": "Spectre.css",
+     "aliases": [
+      "Spectre"
+     ]
+    },
+    {
+     "name": "UnoCSS",
+     "aliases": [
+      "Uno CSS"
+     ]
+    },
+    {
+     "name": "Water.css",
+     "aliases": [
+      "Water"
+     ]
+    },
+    {
+     "name": "daisyUI",
+     "aliases": [
+      "Daisy UI"
+     ]
+    },
+    {
+     "name": "UIkit",
+     "aliases": [
+      "UI kit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "README.md",
+     "why": "curated list of CSS frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:CSS frameworks",
+     "path": "",
+     "why": "notable CSS frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "TypeScript-era view frameworks and meta-frameworks",
+   "why": "Newer frameworks ship their own type declarations, so they never need a DefinitelyTyped package.",
+   "answers": [
+    {
+     "name": "SolidJS",
+     "aliases": [
+      "Solid",
+      "Solid.js"
+     ]
+    },
+    {
+     "name": "Qwik",
+     "aliases": [
+      "Qwik City"
+     ]
+    },
+    {
+     "name": "Svelte",
+     "aliases": [
+      "Svelte.js"
+     ]
+    },
+    {
+     "name": "SvelteKit",
+     "aliases": [
+      "Svelte Kit"
+     ]
+    },
+    {
+     "name": "Astro",
+     "aliases": [
+      "Astro.js"
+     ]
+    },
+    {
+     "name": "Nuxt",
+     "aliases": [
+      "Nuxt.js",
+      "NuxtJS"
+     ]
+    },
+    {
+     "name": "Remix",
+     "aliases": [
+      "Remix.run"
+     ]
+    },
+    {
+     "name": "Inferno",
+     "aliases": [
+      "Inferno.js",
+      "InfernoJS"
+     ]
+    },
+    {
+     "name": "VanJS",
+     "aliases": [
+      "Van"
+     ]
+    },
+    {
+     "name": "Marko",
+     "aliases": [
+      "Marko.js",
+      "MarkoJS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "krausest/js-framework-benchmark",
+     "path": "frameworks/keyed",
+     "why": "one directory per view framework"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "curated JavaScript library list"
+    }
+   ]
+  },
+  {
+   "kind": "React component kits and headless primitives",
+   "why": "These are mostly written in TypeScript or published under npm scopes with bundled types, leaving nothing for DefinitelyTyped to list.",
+   "answers": [
+    {
+     "name": "Mantine",
+     "aliases": [
+      "Mantine UI"
+     ]
+    },
+    {
+     "name": "Chakra UI",
+     "aliases": [
+      "Chakra"
+     ]
+    },
+    {
+     "name": "Radix UI",
+     "aliases": [
+      "Radix",
+      "Radix Primitives"
+     ]
+    },
+    {
+     "name": "shadcn/ui",
+     "aliases": [
+      "shadcn",
+      "shadcn ui"
+     ]
+    },
+    {
+     "name": "Headless UI",
+     "aliases": [
+      "HeadlessUI"
+     ]
+    },
+    {
+     "name": "HeroUI",
+     "aliases": [
+      "NextUI",
+      "Hero UI"
+     ]
+    },
+    {
+     "name": "Ant Design",
+     "aliases": [
+      "antd",
+      "AntD"
+     ]
+    },
+    {
+     "name": "Blueprint",
+     "aliases": [
+      "BlueprintJS",
+      "Blueprint.js"
+     ]
+    },
+    {
+     "name": "Grommet",
+     "aliases": []
+    },
+    {
+     "name": "Evergreen",
+     "aliases": [
+      "Evergreen UI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "",
+     "why": "has React component library sections"
+    },
+    {
+     "kind": "github",
+     "ref": "brillout/awesome-react-components",
+     "path": "README.md",
+     "why": "curated React components and UI kits"
+    }
+   ]
+  },
+  {
+   "kind": "Vue, Angular and Svelte component kits",
+   "why": "DefinitelyTyped leans toward React and jQuery packages, while these ecosystems publish types inside their own packages.",
+   "answers": [
+    {
+     "name": "Vuetify",
+     "aliases": [
+      "Vuetify.js"
+     ]
+    },
+    {
+     "name": "Quasar",
+     "aliases": [
+      "Quasar Framework"
+     ]
+    },
+    {
+     "name": "Element Plus",
+     "aliases": [
+      "Element UI",
+      "Element"
+     ]
+    },
+    {
+     "name": "PrimeVue",
+     "aliases": [
+      "Prime Vue"
+     ]
+    },
+    {
+     "name": "Naive UI",
+     "aliases": [
+      "NaiveUI"
+     ]
+    },
+    {
+     "name": "Vant",
+     "aliases": [
+      "Vant UI"
+     ]
+    },
+    {
+     "name": "Buefy",
+     "aliases": []
+    },
+    {
+     "name": "PrimeNG",
+     "aliases": [
+      "Prime NG"
+     ]
+    },
+    {
+     "name": "NG-ZORRO",
+     "aliases": [
+      "ng-zorro-antd",
+      "NG Zorro"
+     ]
+    },
+    {
+     "name": "Angular Material",
+     "aliases": [
+      "Material Angular"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue",
+     "path": "",
+     "why": "has Vue UI component sections"
+    },
+    {
+     "kind": "github",
+     "ref": "PatrickJS/awesome-angular",
+     "path": "README.md",
+     "why": "lists Angular UI libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "TheComputerM/awesome-svelte",
+     "path": "README.md",
+     "why": "lists Svelte UI libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Corporate and government design systems, and web component kits",
+   "why": "They are known by a brand name but ship as scoped packages, stylesheets or custom elements, which a flat directory of type packages does not surface.",
+   "answers": [
+    {
+     "name": "Carbon",
+     "aliases": [
+      "Carbon Design System",
+      "IBM Carbon"
+     ]
+    },
+    {
+     "name": "Fluent UI",
+     "aliases": [
+      "Fabric",
+      "Office UI Fabric"
+     ]
+    },
+    {
+     "name": "Polaris",
+     "aliases": [
+      "Shopify Polaris"
+     ]
+    },
+    {
+     "name": "PatternFly",
+     "aliases": [
+      "Pattern Fly"
+     ]
+    },
+    {
+     "name": "Primer",
+     "aliases": [
+      "Primer CSS",
+      "GitHub Primer"
+     ]
+    },
+    {
+     "name": "Clarity",
+     "aliases": [
+      "Clarity Design System",
+      "VMware Clarity"
+     ]
+    },
+    {
+     "name": "GOV.UK Frontend",
+     "aliases": [
+      "GOV.UK Design System",
+      "govuk-frontend"
+     ]
+    },
+    {
+     "name": "USWDS",
+     "aliases": [
+      "U.S. Web Design System",
+      "US Web Design System"
+     ]
+    },
+    {
+     "name": "Shoelace",
+     "aliases": [
+      "Web Awesome",
+      "Shoelace.style"
+     ]
+    },
+    {
+     "name": "Stencil",
+     "aliases": [
+      "StencilJS",
+      "Stencil.js"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "alexpate/awesome-design-systems",
+     "path": "README.md",
+     "why": "table of named design systems"
+    },
+    {
+     "kind": "github",
+     "ref": "web-padawan/awesome-web-components",
+     "path": "README.md",
+     "why": "lists web component libraries and kits"
+    }
+   ]
+  },
+  {
+   "kind": "Historical Ajax and early rich-web-app toolkits",
+   "why": "Many were abandoned before DefinitelyTyped began in 2012 or were never distributed on npm, so nobody wrote types for them.",
+   "answers": [
+    {
+     "name": "script.aculo.us",
+     "aliases": [
+      "Scriptaculous"
+     ]
+    },
+    {
+     "name": "MochiKit",
+     "aliases": [
+      "Mochi Kit"
+     ]
+    },
+    {
+     "name": "Spry",
+     "aliases": [
+      "Spry framework",
+      "Adobe Spry"
+     ]
+    },
+    {
+     "name": "SproutCore",
+     "aliases": [
+      "Sprout Core"
+     ]
+    },
+    {
+     "name": "Cappuccino",
+     "aliases": [
+      "Cappuccino framework"
+     ]
+    },
+    {
+     "name": "qooxdoo",
+     "aliases": []
+    },
+    {
+     "name": "Enyo",
+     "aliases": [
+      "EnyoJS",
+      "Enyo.js"
+     ]
+    },
+    {
+     "name": "Rico",
+     "aliases": [
+      "OpenRico"
+     ]
+    },
+    {
+     "name": "YUI",
+     "aliases": [
+      "Yahoo! User Interface Library",
+      "YUI Library"
+     ]
+    },
+    {
+     "name": "midori",
+     "aliases": [
+      "Midori JavaScript framework"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:JavaScript libraries",
+     "path": "",
+     "why": "includes discontinued libraries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ajax (programming)",
+     "path": "",
+     "why": "covers Ajax-era toolkits"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
+     "path": "",
+     "why": "comparison table of frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Modern state-management libraries",
+   "why": "Recent stores are written in TypeScript with bundled types, so only older or untyped ones would appear in DefinitelyTyped.",
+   "answers": [
+    {
+     "name": "Zustand",
+     "aliases": []
+    },
+    {
+     "name": "Jotai",
+     "aliases": []
+    },
+    {
+     "name": "Valtio",
+     "aliases": []
+    },
+    {
+     "name": "Recoil",
+     "aliases": [
+      "Recoil.js",
+      "RecoilJS"
+     ]
+    },
+    {
+     "name": "XState",
+     "aliases": [
+      "X State"
+     ]
+    },
+    {
+     "name": "Pinia",
+     "aliases": []
+    },
+    {
+     "name": "Effector",
+     "aliases": []
+    },
+    {
+     "name": "Nano Stores",
+     "aliases": [
+      "nanostores"
+     ]
+    },
+    {
+     "name": "Redux Toolkit",
+     "aliases": [
+      "RTK"
+     ]
+    },
+    {
+     "name": "MobX",
+     "aliases": [
+      "Mobservable"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "",
+     "why": "has a state management section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue",
+     "path": "",
+     "why": "covers Vue state management"
+    }
+   ]
+  },
+  {
+   "kind": "HTML-first and hypermedia libraries",
+   "why": "They are driven by markup attributes and usually loaded by script tag, so they have little typed API to declare.",
+   "answers": [
+    {
+     "name": "htmx",
+     "aliases": [
+      "intercooler.js",
+      "intercooler"
+     ]
+    },
+    {
+     "name": "Unpoly",
+     "aliases": [
+      "Unpoly.js"
+     ]
+    },
+    {
+     "name": "Turbo",
+     "aliases": [
+      "Hotwire Turbo",
+      "Hotwire"
+     ]
+    },
+    {
+     "name": "Datastar",
+     "aliases": [
+      "Data-Star"
+     ]
+    },
+    {
+     "name": "hyperscript",
+     "aliases": [
+      "_hyperscript"
+     ]
+    },
+    {
+     "name": "petite-vue",
+     "aliases": [
+      "Petite Vue"
+     ]
+    },
+    {
+     "name": "Alpine.js",
+     "aliases": [
+      "Alpine",
+      "AlpineJS"
+     ]
+    },
+    {
+     "name": "Stimulus",
+     "aliases": [
+      "Stimulus.js",
+      "StimulusJS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://htmx.org/essays/alternatives/",
+     "path": "",
+     "why": "names htmx alternatives"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "curated list covering small DOM libraries"
+    }
+   ]
+  }
+ ]
+}

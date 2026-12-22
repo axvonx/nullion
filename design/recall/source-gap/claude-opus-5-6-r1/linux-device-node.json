@@ -1,0 +1,582 @@
+{
+ "cid": "linux-device-node",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Virtualization, hypervisor and confidential-computing nodes",
+   "why": "They register as misc devices with a dynamic minor, so devices.txt never assigned them an 'N = /dev/name' line.",
+   "answers": [
+    {
+     "name": "/dev/sev",
+     "aliases": [
+      "sev"
+     ]
+    },
+    {
+     "name": "/dev/sev-guest",
+     "aliases": [
+      "sev-guest"
+     ]
+    },
+    {
+     "name": "/dev/tdx_guest",
+     "aliases": [
+      "tdx_guest"
+     ]
+    },
+    {
+     "name": "/dev/sgx_enclave",
+     "aliases": [
+      "sgx_enclave",
+      "/dev/sgx/enclave"
+     ]
+    },
+    {
+     "name": "/dev/sgx_provision",
+     "aliases": [
+      "sgx_provision",
+      "/dev/sgx/provision"
+     ]
+    },
+    {
+     "name": "/dev/nitro_enclaves",
+     "aliases": [
+      "nitro_enclaves"
+     ]
+    },
+    {
+     "name": "/dev/vboxguest",
+     "aliases": [
+      "vboxguest"
+     ]
+    },
+    {
+     "name": "/dev/vsock",
+     "aliases": [
+      "vsock"
+     ]
+    },
+    {
+     "name": "/dev/xen/evtchn",
+     "aliases": [
+      "xen/evtchn"
+     ]
+    },
+    {
+     "name": "/dev/xen/gntdev",
+     "aliases": [
+      "xen/gntdev"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/virt",
+     "why": "guest and enclave drivers with their miscdevice names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/xen",
+     "why": "Xen nodes declared as xen/* misc devices"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "",
+     "why": "search for miscdevice .name and .nodename strings"
+    }
+   ]
+  },
+  {
+   "kind": "Recent core-kernel interface nodes with dynamic minors",
+   "why": "devices.txt is a mostly frozen registry of fixed numbers, while newer subsystems take dynamic minors and are documented elsewhere.",
+   "answers": [
+    {
+     "name": "/dev/userfaultfd",
+     "aliases": [
+      "userfaultfd"
+     ]
+    },
+    {
+     "name": "/dev/iommu",
+     "aliases": [
+      "iommu",
+      "iommufd"
+     ]
+    },
+    {
+     "name": "/dev/udmabuf",
+     "aliases": [
+      "udmabuf"
+     ]
+    },
+    {
+     "name": "/dev/ntsync",
+     "aliases": [
+      "ntsync"
+     ]
+    },
+    {
+     "name": "/dev/dma_heap/system",
+     "aliases": [
+      "dma_heap/system"
+     ]
+    },
+    {
+     "name": "/dev/cpu_dma_latency",
+     "aliases": [
+      "cpu_dma_latency"
+     ]
+    },
+    {
+     "name": "/dev/vduse/control",
+     "aliases": [
+      "vduse/control"
+     ]
+    },
+    {
+     "name": "/dev/cachefiles",
+     "aliases": [
+      "cachefiles"
+     ]
+    },
+    {
+     "name": "/dev/nvme-fabrics",
+     "aliases": [
+      "nvme-fabrics"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/userspace-api",
+     "why": "documents iommufd, ntsync, vduse and dma-buf heap nodes"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "",
+     "why": "search docs and drivers for /dev/ paths and miscdevice names"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "rules.d/50-udev-default.rules.in",
+     "why": "udev rules naming modern kernel nodes"
+    }
+   ]
+  },
+  {
+   "kind": "Android kernel nodes",
+   "why": "Android drivers used dynamic minors and lived in staging or vendor trees, outside the devices.txt registry.",
+   "answers": [
+    {
+     "name": "/dev/binder",
+     "aliases": [
+      "binder"
+     ]
+    },
+    {
+     "name": "/dev/hwbinder",
+     "aliases": [
+      "hwbinder"
+     ]
+    },
+    {
+     "name": "/dev/vndbinder",
+     "aliases": [
+      "vndbinder"
+     ]
+    },
+    {
+     "name": "/dev/ashmem",
+     "aliases": [
+      "ashmem"
+     ]
+    },
+    {
+     "name": "/dev/ion",
+     "aliases": [
+      "ion"
+     ]
+    },
+    {
+     "name": "/dev/alarm",
+     "aliases": [
+      "alarm"
+     ]
+    },
+    {
+     "name": "/dev/xt_qtaguid",
+     "aliases": [
+      "xt_qtaguid"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aosp-mirror/platform_system_core",
+     "path": "rootdir/ueventd.rc",
+     "why": "lists Android device nodes with permissions"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/android",
+     "why": "binder device names in Kconfig and source"
+    }
+   ]
+  },
+  {
+   "kind": "Out-of-tree and vendor GPU, compute and filesystem driver nodes",
+   "why": "The source is the mainline kernel's own registry, which does not list proprietary or out-of-tree modules or dynamically numbered compute drivers.",
+   "answers": [
+    {
+     "name": "/dev/nvidiactl",
+     "aliases": [
+      "nvidiactl"
+     ]
+    },
+    {
+     "name": "/dev/nvidia-uvm",
+     "aliases": [
+      "nvidia-uvm"
+     ]
+    },
+    {
+     "name": "/dev/nvidia-uvm-tools",
+     "aliases": [
+      "nvidia-uvm-tools"
+     ]
+    },
+    {
+     "name": "/dev/nvidia-modeset",
+     "aliases": [
+      "nvidia-modeset"
+     ]
+    },
+    {
+     "name": "/dev/kfd",
+     "aliases": [
+      "kfd"
+     ]
+    },
+    {
+     "name": "/dev/zfs",
+     "aliases": [
+      "zfs"
+     ]
+    },
+    {
+     "name": "/dev/vboxdrv",
+     "aliases": [
+      "vboxdrv"
+     ]
+    },
+    {
+     "name": "/dev/vmmon",
+     "aliases": [
+      "vmmon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NVIDIA/nvidia-container-toolkit",
+     "path": "",
+     "why": "enumerates the NVIDIA control nodes injected into containers"
+    },
+    {
+     "kind": "github",
+     "ref": "NVIDIA/nvidia-modprobe",
+     "path": "",
+     "why": "creates the NVIDIA device files by path"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/amd/amdkfd",
+     "why": "kfd character device"
+    }
+   ]
+  },
+  {
+   "kind": "IBM mainframe and POWER platform nodes",
+   "why": "Architecture-specific drivers mostly use dynamic misc minors and are documented in s390 and powerpc docs instead of devices.txt.",
+   "answers": [
+    {
+     "name": "/dev/z90crypt",
+     "aliases": [
+      "z90crypt"
+     ]
+    },
+    {
+     "name": "/dev/pkey",
+     "aliases": [
+      "pkey"
+     ]
+    },
+    {
+     "name": "/dev/vmcp",
+     "aliases": [
+      "vmcp"
+     ]
+    },
+    {
+     "name": "/dev/chsc",
+     "aliases": [
+      "chsc"
+     ]
+    },
+    {
+     "name": "/dev/hmcdrv",
+     "aliases": [
+      "hmcdrv"
+     ]
+    },
+    {
+     "name": "/dev/uv",
+     "aliases": [
+      "uv"
+     ]
+    },
+    {
+     "name": "/dev/opal-prd",
+     "aliases": [
+      "opal-prd"
+     ]
+    },
+    {
+     "name": "/dev/papr-vpd",
+     "aliases": [
+      "papr-vpd"
+     ]
+    },
+    {
+     "name": "/dev/crypto/nx-gzip",
+     "aliases": [
+      "nx-gzip"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/s390",
+     "why": "s390 char and crypto drivers with node names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/powerpc/platforms",
+     "why": "pseries and powernv misc devices"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/userspace-api/ioctl/ioctl-number.rst",
+     "why": "ioctl registry covering s390 and papr interfaces"
+    }
+   ]
+  },
+  {
+   "kind": "Raspberry Pi and Broadcom board nodes",
+   "why": "These come from a downstream board kernel or staging drivers, which the mainline number registry does not track.",
+   "answers": [
+    {
+     "name": "/dev/gpiomem",
+     "aliases": [
+      "gpiomem"
+     ]
+    },
+    {
+     "name": "/dev/vcio",
+     "aliases": [
+      "vcio"
+     ]
+    },
+    {
+     "name": "/dev/vchiq",
+     "aliases": [
+      "vchiq"
+     ]
+    },
+    {
+     "name": "/dev/vcsm-cma",
+     "aliases": [
+      "vcsm-cma"
+     ]
+    },
+    {
+     "name": "/dev/vc-mem",
+     "aliases": [
+      "vc-mem"
+     ]
+    },
+    {
+     "name": "/dev/vcsm",
+     "aliases": [
+      "vcsm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "raspberrypi/linux",
+     "path": "drivers/char/broadcom",
+     "why": "vcio, vc-mem and gpiomem drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "RPi-Distro/raspberrypi-sys-mods",
+     "path": "",
+     "why": "udev rules naming the board's nodes"
+    }
+   ]
+  },
+  {
+   "kind": "Cluster, RDMA and storage-controller management nodes",
+   "why": "Control nodes of server drivers get dynamic numbers, or their major is listed without the path that userspace opens.",
+   "answers": [
+    {
+     "name": "/dev/infiniband/rdma_cm",
+     "aliases": [
+      "rdma_cm",
+      "/dev/rdma_cm"
+     ]
+    },
+    {
+     "name": "/dev/dlm-control",
+     "aliases": [
+      "dlm-control",
+      "/dev/misc/dlm-control"
+     ]
+    },
+    {
+     "name": "/dev/dlm-monitor",
+     "aliases": [
+      "dlm-monitor",
+      "/dev/misc/dlm-monitor"
+     ]
+    },
+    {
+     "name": "/dev/dlm_plock",
+     "aliases": [
+      "dlm_plock",
+      "/dev/misc/dlm_plock"
+     ]
+    },
+    {
+     "name": "/dev/megaraid_sas_ioctl_node",
+     "aliases": [
+      "megaraid_sas_ioctl_node"
+     ]
+    },
+    {
+     "name": "/dev/mpt2ctl",
+     "aliases": [
+      "mpt2ctl"
+     ]
+    },
+    {
+     "name": "/dev/mpt3ctl",
+     "aliases": [
+      "mpt3ctl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/dlm",
+     "why": "dlm misc device names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/scsi",
+     "why": "megaraid and mpt3sas control nodes"
+    },
+    {
+     "kind": "github",
+     "ref": "linux-rdma/rdma-core",
+     "path": "kernel-boot",
+     "why": "udev rules for the infiniband nodes"
+    }
+   ]
+  },
+  {
+   "kind": "Laptop, firmware and x86 platform-management nodes",
+   "why": "Platform drivers register dynamic misc devices described only in their own driver docs or source.",
+   "answers": [
+    {
+     "name": "/dev/freefall",
+     "aliases": [
+      "freefall"
+     ]
+    },
+    {
+     "name": "/dev/isst_interface",
+     "aliases": [
+      "isst_interface"
+     ]
+    },
+    {
+     "name": "/dev/hsmp",
+     "aliases": [
+      "hsmp"
+     ]
+    },
+    {
+     "name": "/dev/wmi/dell-smbios",
+     "aliases": [
+      "dell-smbios"
+     ]
+    },
+    {
+     "name": "/dev/surface/aggregator",
+     "aliases": [
+      "surface/aggregator"
+     ]
+    },
+    {
+     "name": "/dev/cros_ec",
+     "aliases": [
+      "cros_ec"
+     ]
+    },
+    {
+     "name": "/dev/acpi_thermal_rel",
+     "aliases": [
+      "acpi_thermal_rel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/platform",
+     "why": "x86, surface and chrome platform misc devices"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/userspace-api/ioctl/ioctl-number.rst",
+     "why": "lists ioctl users including platform drivers"
+    }
+   ]
+  }
+ ]
+}

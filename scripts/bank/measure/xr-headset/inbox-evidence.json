@@ -1,4 +1,12 @@
 {
+ "3S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "3S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ANTVR Cyclop": [
   {
    "source": "https://vrarwiki.com/wiki/VR_HMDs",
@@ -52,6 +60,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Android XR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "Android XR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Anduril EagleEye": [
   {
    "source": "model memory",
@@ -84,6 +100,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Atheer AiR Glasses": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Atheer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Avegant Glyph": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_virtual_reality_headsets",
@@ -96,6 +120,22 @@
    "text": "Avegant Glyph",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BAE Striker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called Striker II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baofeng Mojing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Mojing, Storm Mirror",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Brilliant Labs Frame": [
@@ -170,6 +210,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Durovis Dive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Dive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elbit DASH": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DASH, DASH III, Display and Sight Helmet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Electrocular": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "Electrocular",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Engo Eyewear": [
   {
    "source": "https://en.wikipedia.org/wiki/Smartglasses",
@@ -184,6 +254,34 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Even G1, Even G2, Even Realities",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Everysight Maverick": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Maverick",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Everysight Raptor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Smartglasses",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Raptor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Eye-Trek": [
@@ -192,6 +290,22 @@
    "text": "Eye Trek",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "F-35 HMDS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called F-35 helmet, HMDS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FORM Smart Swim Goggles": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FORM Swim Goggles, FORM goggles, Form Smart Swim",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fakespace Labs Wide5": [
@@ -228,6 +342,22 @@
    "text": "GFL Developer Kit [ 140 ]",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Garmin Varia Vision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Varia Vision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gentex Scorpion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Scorpion HMCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Gentle Monster Intelligent Eyewear": [
@@ -281,11 +411,63 @@
    "when": "2026-12-06"
   }
  ],
+ "Halliday": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Halliday glasses",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Headsight": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Holocake": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Meta Holocake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Holocake 2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Holocake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Homido": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Homido V2, Homido VR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IHADSS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Apache helmet, Integrated Helmet and Display Sight System, Integrated Helmet and Display Sighting System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "IHADSS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "IIS VFX3D": [
@@ -300,6 +482,14 @@
    "text": "IIS VFX3D",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "INMO Air": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called INMO, INMO Air 2, INMO Air 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Impression Pi": [
@@ -318,12 +508,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Iristick": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Iristick G2, Iristick H1, Iristick.Z1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JHMCS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Joint Helmet Mounted Cueing System, Joint Helmet-Mounted Cueing System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Joint Helmet Mounted Cueing System": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called JHMCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kaiser ProView": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kaiser Electro-Optics ProView, ProView, ProView XL50",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LEEP": [
   {
    "source": "https://xvrwiki.org/wiki/List_of_VR_headsets",
    "text": "LEEP",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LEEP Cyberface": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cyberface, Cyberface 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LG 360 VR": [
@@ -347,6 +589,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called ThinkReality",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Liquid Image": [
@@ -376,12 +624,36 @@
    "when": "2026-12-06"
   }
  ],
+ "MAD Gaze": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MAD Gaze Glow, MAD Gaze Vader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MRG2.2": [
   {
    "source": "https://vrarwiki.com/wiki/VR_HMDs",
    "text": "MRG2.2",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "MeganeX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MeganeX superlight, Shiftall MeganeX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Meizu MYVU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MYVU, StarV Air",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Merge VR": [
@@ -408,6 +680,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Meta Quest 3/3S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "Meta Quest 3 3S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Meta smart glasses": [
   {
    "source": "model memory",
@@ -424,6 +704,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Mirror Lake": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Meta Mirror Lake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NVIS nVisor SX": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_virtual_reality_headsets",
@@ -438,12 +726,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Nolo": [
+  {
+   "source": "github:OpenHMD/OpenHMD src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Nolo Sonic, Nolo VR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nolo Sonic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NOLO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "North Focals": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OPPO Air Glass": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Air Glass, OPPO Air Glass 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OSVR": [
@@ -474,6 +792,12 @@
    "under": "Wikipedia Category:Virtual reality (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "Open Source Virtual Reality",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Oculus Rift": [
@@ -482,6 +806,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Optinvent ORA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called ORA-1, ORA-2, Optinvent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Orion": [
@@ -508,6 +840,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Philips Scuba": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Philips Scuba VR, Scuba VR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pico": [
   {
    "source": "model memory",
@@ -529,6 +869,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Portals Technology": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "Portals Technology",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Private Eye": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Reflection Technology Private Eye",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ProView 30": [
@@ -622,6 +978,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HMT-1, RealWear, RealWear Navigator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RealWear Navigator": [
@@ -630,6 +992,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RealWear, RealWear HMT-1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Recon Jet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Recon Instruments Jet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Recon Snow2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Recon MOD Live, Snow2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Relativty": [
@@ -640,6 +1024,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Scorpion HMCS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Scorpion Helmet Mounted Cueing System, Thales Scorpion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sensics piSight": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called piSight",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sensics zSight": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zSight",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shiftall MeganeX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called MeganeX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Skully": [
   {
    "source": "batch-00.txt line 326",
@@ -647,6 +1069,14 @@
    "under": "Wikipedia Category:Wearable devices (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Skully AR-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Skully, Skully helmet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sony Glasstron": [
@@ -664,6 +1094,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Sony SmartEyeglass": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called SmartEyeglass",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "StarVR": [
   {
    "source": "model memory",
@@ -672,12 +1110,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Starburst": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Meta Starburst",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Striker": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BAE Striker, Striker II, Striker helmet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sulon Q": [
   {
    "source": "https://vrarwiki.com/wiki/VR_HMDs",
    "text": "Sulon Q",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Super Cockpit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VCASS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Takara Dynovisor": [
@@ -693,6 +1161,28 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Thales Scorpion": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Scorpion HMCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Thales TopOwl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called TopOwl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "The Sword of Damocles": [
@@ -715,11 +1205,33 @@
    "when": "2026-12-06"
   }
  ],
+ "ThirdEye Gen X2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ThirdEye",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ThirdEye X2": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called ThirdEye, ThirdEye Gen X2, X2 MR Glasses",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Toshiba dynaEdge": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called dynaEdge, dynaEdge AR100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Trimble XR10": [
@@ -728,6 +1240,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VCASS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Visually Coupled Airborne Systems Simulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VR Box": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VRBox",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VR-1": [
@@ -769,12 +1297,44 @@
    "when": "2026-12-06"
   }
  ],
+ "VTime XR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "VTime XR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Varjo": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VictorMaxx CyberMaxx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called CyberMaxx, Cybermaxx, VictorMaxx StuntMaster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VictorMaxx StuntMaster": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called StuntMaster, Stuntmaster VR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "View-Master VR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Mattel View-Master VR, View-Master Virtual Reality",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Virtual Interface Environment Workstation": [
@@ -805,6 +1365,22 @@
    "text": "Virtuality 1000CS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Virtuality Visette": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Visette",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vision Systems International": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "Vision Systems International",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Viture": [
@@ -903,6 +1479,14 @@
    "when": "2026-12-06"
   }
  ],
+ "cue weapons systems": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "cue weapons systems",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "eMagin Z800 3DVisor": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtual_reality_headsets",
@@ -923,6 +1507,22 @@
    "text": "Virtual i-O i-glasses!",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iQIYI Qiyu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Qiyu, Qiyu Dream, iQIYI VR, iQUT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "n-Vision Datavisor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Datavisor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "vivo Vision": [

@@ -1,0 +1,668 @@
+{
+ "cid": "web-attack",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Classic attacks from OWASP, WASC and CAPEC taxonomies",
+   "why": "PayloadsAllTheThings follows current bug-bounty payloads and CheatSheetSeries is organised by defence, so older taxonomy names never appear as titles.",
+   "answers": [
+    {
+     "name": "Cross-site tracing",
+     "aliases": [
+      "XST",
+      "cross site tracing"
+     ]
+    },
+    {
+     "name": "Forced browsing",
+     "aliases": [
+      "forceful browsing",
+      "direct request"
+     ]
+    },
+    {
+     "name": "HTTP verb tampering",
+     "aliases": [
+      "verb tampering",
+      "HTTP method tampering"
+     ]
+    },
+    {
+     "name": "Web parameter tampering",
+     "aliases": [
+      "parameter tampering"
+     ]
+    },
+    {
+     "name": "Cookie poisoning",
+     "aliases": [
+      "cookie manipulation",
+      "cookie tampering"
+     ]
+    },
+    {
+     "name": "Null byte injection",
+     "aliases": [
+      "embedding null code",
+      "poison null byte",
+      "null byte attack"
+     ]
+    },
+    {
+     "name": "Double encoding",
+     "aliases": [
+      "double URL encoding",
+      "double encoding attack"
+     ]
+    },
+    {
+     "name": "Session prediction",
+     "aliases": [
+      "credential/session prediction",
+      "session ID prediction"
+     ]
+    },
+    {
+     "name": "Cross-user defacement",
+     "aliases": [
+      "cross user defacement"
+     ]
+    },
+    {
+     "name": "XQuery injection",
+     "aliases": [
+      "XQuery injection attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OWASP/www-community",
+     "path": "pages/attacks",
+     "why": "one page per named attack"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/capec.xml",
+     "path": "",
+     "why": "full attack pattern catalogue with alternate terms"
+    }
+   ]
+  },
+  {
+   "kind": "TLS and HTTPS protocol attacks",
+   "why": "The sources cover application-layer flaws, while TLS attacks are named in papers and RFCs with coined names that match no head word.",
+   "answers": [
+    {
+     "name": "POODLE",
+     "aliases": [
+      "POODLE attack",
+      "Padding Oracle On Downgraded Legacy Encryption"
+     ]
+    },
+    {
+     "name": "Lucky Thirteen",
+     "aliases": [
+      "Lucky 13",
+      "Lucky Thirteen attack"
+     ]
+    },
+    {
+     "name": "FREAK",
+     "aliases": [
+      "FREAK attack",
+      "Factoring RSA Export Keys"
+     ]
+    },
+    {
+     "name": "Logjam",
+     "aliases": [
+      "Logjam attack"
+     ]
+    },
+    {
+     "name": "DROWN",
+     "aliases": [
+      "DROWN attack",
+      "Decrypting RSA with Obsolete and Weakened eNcryption"
+     ]
+    },
+    {
+     "name": "Sweet32",
+     "aliases": [
+      "Sweet32 attack"
+     ]
+    },
+    {
+     "name": "SSL stripping",
+     "aliases": [
+      "TLS stripping",
+      "HTTPS stripping",
+      "sslstrip attack"
+     ]
+    },
+    {
+     "name": "Triple handshake attack",
+     "aliases": [
+      "3SHAKE",
+      "triple handshake"
+     ]
+    },
+    {
+     "name": "ROBOT",
+     "aliases": [
+      "ROBOT attack",
+      "Return Of Bleichenbacher's Oracle Threat"
+     ]
+    },
+    {
+     "name": "Raccoon attack",
+     "aliases": [
+      "Raccoon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc7457.txt",
+     "path": "",
+     "why": "summarises known attacks on TLS up to 2015"
+    },
+    {
+     "kind": "github",
+     "ref": "testssl/testssl.sh",
+     "path": "doc/testssl.1.md",
+     "why": "manual lists each TLS attack it checks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transport Layer Security",
+     "path": "",
+     "why": "holds articles on named TLS attacks"
+    }
+   ]
+  },
+  {
+   "kind": "HTTP and application-layer denial of service",
+   "why": "The sources focus on data theft and code execution, and no head word covers floods, slow requests or resource exhaustion.",
+   "answers": [
+    {
+     "name": "Slowloris",
+     "aliases": [
+      "Slowloris attack",
+      "slow headers attack"
+     ]
+    },
+    {
+     "name": "R-U-Dead-Yet",
+     "aliases": [
+      "RUDY",
+      "R.U.D.Y.",
+      "slow POST attack",
+      "slow body attack"
+     ]
+    },
+    {
+     "name": "Slow read attack",
+     "aliases": [
+      "slow read",
+      "slow read DoS"
+     ]
+    },
+    {
+     "name": "HTTP flood",
+     "aliases": [
+      "HTTP flood attack",
+      "HTTP GET flood",
+      "HTTP POST flood"
+     ]
+    },
+    {
+     "name": "HTTP/2 Rapid Reset",
+     "aliases": [
+      "Rapid Reset",
+      "Rapid Reset attack"
+     ]
+    },
+    {
+     "name": "HTTP/2 CONTINUATION flood",
+     "aliases": [
+      "CONTINUATION flood"
+     ]
+    },
+    {
+     "name": "ReDoS",
+     "aliases": [
+      "regular expression denial of service",
+      "regex DoS"
+     ]
+    },
+    {
+     "name": "Billion laughs attack",
+     "aliases": [
+      "billion laughs",
+      "XML bomb",
+      "exponential entity expansion"
+     ]
+    },
+    {
+     "name": "Cache-poisoned denial of service",
+     "aliases": [
+      "CPDoS",
+      "cache poisoned denial of service"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Denial-of-service attacks",
+     "path": "",
+     "why": "lists named DoS attacks, including HTTP ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cpdos.org/",
+     "path": "",
+     "why": "describes CPDoS and its variants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/capec.xml",
+     "path": "",
+     "why": "flooding, slow HTTP and entity expansion patterns"
+    }
+   ]
+  },
+  {
+   "kind": "Desync and HTTP/2-era research techniques",
+   "why": "These names come from recent conference talks and research blogs, and the sources fold them into one broad request smuggling or caching page.",
+   "answers": [
+    {
+     "name": "Client-side desync",
+     "aliases": [
+      "CSD",
+      "client-side desync attack"
+     ]
+    },
+    {
+     "name": "Pause-based desync",
+     "aliases": [
+      "pause-based request smuggling"
+     ]
+    },
+    {
+     "name": "Response queue poisoning",
+     "aliases": [
+      "HTTP response queue poisoning"
+     ]
+    },
+    {
+     "name": "H2.CL request smuggling",
+     "aliases": [
+      "H2.CL",
+      "H2.CL desync"
+     ]
+    },
+    {
+     "name": "H2.TE request smuggling",
+     "aliases": [
+      "H2.TE",
+      "H2.TE desync"
+     ]
+    },
+    {
+     "name": "h2c smuggling",
+     "aliases": [
+      "HTTP/2 cleartext smuggling"
+     ]
+    },
+    {
+     "name": "HTTP request tunnelling",
+     "aliases": [
+      "request tunnelling",
+      "request tunneling"
+     ]
+    },
+    {
+     "name": "Single-packet attack",
+     "aliases": [
+      "single packet attack"
+     ]
+    },
+    {
+     "name": "Web cache entanglement",
+     "aliases": [
+      "cache entanglement"
+     ]
+    },
+    {
+     "name": "Cookie sandwich",
+     "aliases": [
+      "cookie sandwich attack",
+      "cookie sandwich technique"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://portswigger.net/web-security/all-topics",
+     "path": "",
+     "why": "index of PortSwigger topics and subtopics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://portswigger.net/web-security/request-smuggling/advanced",
+     "path": "",
+     "why": "names the HTTP/2 smuggling variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://portswigger.net/research/top-10-web-hacking-techniques",
+     "path": "",
+     "why": "yearly lists of new techniques"
+    }
+   ]
+  },
+  {
+   "kind": "Browser side channels and cross-site leaks",
+   "why": "The sources treat XS-Leaks as a single topic, while its individual techniques are named only in browser security papers and a dedicated wiki.",
+   "answers": [
+    {
+     "name": "Cross-site script inclusion",
+     "aliases": [
+      "XSSI",
+      "cross site script inclusion"
+     ]
+    },
+    {
+     "name": "JSON hijacking",
+     "aliases": [
+      "JavaScript hijacking",
+      "JSON array hijacking"
+     ]
+    },
+    {
+     "name": "Cross-site search",
+     "aliases": [
+      "XS-Search",
+      "cross-site search attack"
+     ]
+    },
+    {
+     "name": "Frame counting",
+     "aliases": [
+      "frame counting attack"
+     ]
+    },
+    {
+     "name": "History sniffing",
+     "aliases": [
+      "browser history sniffing",
+      "CSS history leak"
+     ]
+    },
+    {
+     "name": "Cache probing",
+     "aliases": [
+      "browser cache probing"
+     ]
+    },
+    {
+     "name": "HEIST",
+     "aliases": [
+      "HEIST attack",
+      "HTTP Encrypted Information can be Stolen Through TCP-Windows"
+     ]
+    },
+    {
+     "name": "Pixel stealing",
+     "aliases": [
+      "pixel stealing attack",
+      "pixel-stealing attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xsleaks/wiki",
+     "path": "content/docs/attacks",
+     "why": "one page per leak technique"
+    },
+    {
+     "kind": "url",
+     "ref": "https://xsleaks.dev/",
+     "path": "",
+     "why": "rendered index of the same wiki"
+    }
+   ]
+  },
+  {
+   "kind": "OAuth, SAML and token attacks",
+   "why": "The sources have broad OAuth, SAML and JWT pages, but the attack names sit in section headings or in RFC security documents.",
+   "answers": [
+    {
+     "name": "XML signature wrapping",
+     "aliases": [
+      "XSW",
+      "signature wrapping attack"
+     ]
+    },
+    {
+     "name": "JWT algorithm confusion",
+     "aliases": [
+      "algorithm confusion",
+      "key confusion attack"
+     ]
+    },
+    {
+     "name": "OAuth mix-up attack",
+     "aliases": [
+      "mix-up attack",
+      "IdP mix-up"
+     ]
+    },
+    {
+     "name": "Authorization code injection",
+     "aliases": [
+      "OAuth code injection"
+     ]
+    },
+    {
+     "name": "Access token injection",
+     "aliases": [
+      "token injection"
+     ]
+    },
+    {
+     "name": "PKCE downgrade attack",
+     "aliases": [
+      "PKCE downgrade"
+     ]
+    },
+    {
+     "name": "Covert redirect",
+     "aliases": [
+      "covert redirect attack"
+     ]
+    },
+    {
+     "name": "Account pre-hijacking",
+     "aliases": [
+      "pre-hijacking",
+      "pre-account takeover"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc9700.txt",
+     "path": "",
+     "why": "OAuth security practice, one section per attack"
+    },
+    {
+     "kind": "url",
+     "ref": "https://portswigger.net/web-security/jwt",
+     "path": "",
+     "why": "names JWT attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cheatsheetseries.owasp.org/cheatsheets/SAML_Security_Cheat_Sheet.html",
+     "path": "",
+     "why": "body text names SAML attacks that a title harvest misses"
+    }
+   ]
+  },
+  {
+   "kind": "Automated abuse of web applications",
+   "why": "These attacks misuse valid functions with bots rather than exploit a flaw, so payload lists and injection categories leave them out.",
+   "answers": [
+    {
+     "name": "Carding",
+     "aliases": [
+      "card stuffing",
+      "carding attack"
+     ]
+    },
+    {
+     "name": "Card cracking",
+     "aliases": [
+      "card enumeration",
+      "card testing"
+     ]
+    },
+    {
+     "name": "Credential cracking",
+     "aliases": [
+      "login cracking"
+     ]
+    },
+    {
+     "name": "Token cracking",
+     "aliases": [
+      "coupon cracking",
+      "coupon enumeration"
+     ]
+    },
+    {
+     "name": "Denial of inventory",
+     "aliases": [
+      "inventory hoarding",
+      "inventory denial"
+     ]
+    },
+    {
+     "name": "Scalping",
+     "aliases": [
+      "ticket scalping bots"
+     ]
+    },
+    {
+     "name": "Web scraping",
+     "aliases": [
+      "scraping",
+      "content scraping"
+     ]
+    },
+    {
+     "name": "CAPTCHA defeat",
+     "aliases": [
+      "CAPTCHA bypass",
+      "CAPTCHA solving"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://owasp.org/www-project-automated-threats-to-web-applications/",
+     "path": "",
+     "why": "lists the OAT threat names"
+    },
+    {
+     "kind": "github",
+     "ref": "OWASP/www-project-automated-threats-to-web-applications",
+     "path": "",
+     "why": "project source for the OAT list"
+    }
+   ]
+  },
+  {
+   "kind": "Clickjacking variants and tab or window tricks",
+   "why": "The sources give clickjacking one page, while its coined variants come from blog posts, news and talks and mostly end in joined words the heads do not match.",
+   "answers": [
+    {
+     "name": "Reverse tabnabbing",
+     "aliases": [
+      "reverse tabnapping"
+     ]
+    },
+    {
+     "name": "Likejacking",
+     "aliases": [
+      "like jacking"
+     ]
+    },
+    {
+     "name": "Cursorjacking",
+     "aliases": [
+      "cursor jacking"
+     ]
+    },
+    {
+     "name": "Cookiejacking",
+     "aliases": [
+      "cookie jacking"
+     ]
+    },
+    {
+     "name": "Filejacking",
+     "aliases": [
+      "file jacking"
+     ]
+    },
+    {
+     "name": "DoubleClickjacking",
+     "aliases": [
+      "double clickjacking",
+      "double-clickjacking"
+     ]
+    },
+    {
+     "name": "Cross-site WebSocket hijacking",
+     "aliases": [
+      "CSWSH",
+      "WebSocket hijacking"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Clickjacking",
+     "path": "",
+     "why": "has a section for each clickjacking variant"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Web security exploits",
+     "path": "",
+     "why": "lists browser and web exploit articles"
+    },
+    {
+     "kind": "github",
+     "ref": "OWASP/www-community",
+     "path": "pages/attacks",
+     "why": "includes reverse tabnabbing and clickjacking pages"
+    }
+   ]
+  }
+ ]
+}

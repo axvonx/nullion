@@ -1,0 +1,553 @@
+{
+ "cid": "elliptic-curve",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pasta, Jubjub-style and other SNARK cycle or embedded curves outside gnark",
+   "why": "gnark-crypto lists only the curves Consensys implements, so curves from Zcash, Mina, Ethereum research and arkworks are absent or buried as unnamed twisted Edwards companions.",
+   "answers": [
+    {
+     "name": "Pallas",
+     "aliases": [
+      "Pallas curve"
+     ]
+    },
+    {
+     "name": "Vesta",
+     "aliases": [
+      "Vesta curve"
+     ]
+    },
+    {
+     "name": "Jubjub",
+     "aliases": [
+      "JubJub",
+      "ed_on_bls12_381"
+     ]
+    },
+    {
+     "name": "Baby Jubjub",
+     "aliases": [
+      "BabyJubJub",
+      "Baby Jubjub curve"
+     ]
+    },
+    {
+     "name": "Bandersnatch",
+     "aliases": [
+      "ed_on_bls12_381_bandersnatch"
+     ]
+    },
+    {
+     "name": "MNT4-753",
+     "aliases": [
+      "mnt4_753"
+     ]
+    },
+    {
+     "name": "MNT6-753",
+     "aliases": [
+      "mnt6_753"
+     ]
+    },
+    {
+     "name": "MNT4-298",
+     "aliases": [
+      "mnt4_298"
+     ]
+    },
+    {
+     "name": "Tweedledum",
+     "aliases": []
+    },
+    {
+     "name": "secq256k1",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "arkworks-rs/algebra",
+     "path": "curves",
+     "why": "one directory per curve"
+    },
+    {
+     "kind": "github",
+     "ref": "J08nY/std-curves",
+     "path": "mnt/curves.json",
+     "why": "MNT curve list"
+    }
+   ]
+  },
+  {
+   "kind": "SafeCurves and academic Montgomery/Edwards curves",
+   "why": "These come from papers and a comparison site, and were mostly never adopted by OpenJDK, the Linux kernel or given their own Wikipedia articles.",
+   "answers": [
+    {
+     "name": "M-221",
+     "aliases": [
+      "M221",
+      "Curve2213"
+     ]
+    },
+    {
+     "name": "E-222",
+     "aliases": [
+      "E222"
+     ]
+    },
+    {
+     "name": "Curve1174",
+     "aliases": [
+      "Curve 1174"
+     ]
+    },
+    {
+     "name": "E-382",
+     "aliases": [
+      "E382"
+     ]
+    },
+    {
+     "name": "M-383",
+     "aliases": [
+      "M383"
+     ]
+    },
+    {
+     "name": "Curve383187",
+     "aliases": [
+      "Curve 383187"
+     ]
+    },
+    {
+     "name": "Curve41417",
+     "aliases": [
+      "Curve3617"
+     ]
+    },
+    {
+     "name": "M-511",
+     "aliases": [
+      "M511",
+      "Curve511187"
+     ]
+    },
+    {
+     "name": "E-521",
+     "aliases": [
+      "E521"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://safecurves.cr.yp.to/",
+     "path": "",
+     "why": "table of all assessed curves"
+    },
+    {
+     "kind": "github",
+     "ref": "J08nY/std-curves",
+     "path": "other/curves.json",
+     "why": "research curves with parameters"
+    }
+   ]
+  },
+  {
+   "kind": "Older and high-security pairing-friendly curves",
+   "why": "gnark-crypto carries only SNARK-oriented pairing curves, not those from pairing libraries, IETF drafts, TPM and ISO standards.",
+   "answers": [
+    {
+     "name": "BN462",
+     "aliases": [
+      "BN-462"
+     ]
+    },
+    {
+     "name": "BLS48-581",
+     "aliases": [
+      "BLS48581"
+     ]
+    },
+    {
+     "name": "BLS12-461",
+     "aliases": [
+      "BLS12461"
+     ]
+    },
+    {
+     "name": "BLS12-383",
+     "aliases": [
+      "BLS12383"
+     ]
+    },
+    {
+     "name": "BLS24-479",
+     "aliases": [
+      "BLS24479"
+     ]
+    },
+    {
+     "name": "BLS12-446",
+     "aliases": [
+      "B12-446"
+     ]
+    },
+    {
+     "name": "Fp254BNb",
+     "aliases": [
+      "BN254N",
+      "Fp254BNb curve"
+     ]
+    },
+    {
+     "name": "FP256BN",
+     "aliases": [
+      "Fp256BN",
+      "BN-P256",
+      "TPM_ECC_BN_P256"
+     ]
+    },
+    {
+     "name": "FP512BN",
+     "aliases": [
+      "Fp512BN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-pairing-friendly-curves",
+     "path": "",
+     "why": "surveys and names pairing curves"
+    },
+    {
+     "kind": "github",
+     "ref": "miracl/core",
+     "path": "rust",
+     "why": "build config lists supported curves"
+    },
+    {
+     "kind": "github",
+     "ref": "J08nY/std-curves",
+     "path": "bn/curves.json",
+     "why": "Barreto-Naehrig curve list"
+    }
+   ]
+  },
+  {
+   "kind": "National standard curves (China, France, Russia)",
+   "why": "OpenJDK's curve table is SEC, X9.62 and Brainpool only, and Linux names its few GOST curves by internal symbols rather than standard names.",
+   "answers": [
+    {
+     "name": "sm2p256v1",
+     "aliases": [
+      "curveSM2",
+      "SM2 curve",
+      "SM2 P-256"
+     ]
+    },
+    {
+     "name": "wapip192v1",
+     "aliases": [
+      "WAPI P-192"
+     ]
+    },
+    {
+     "name": "FRP256v1",
+     "aliases": [
+      "ANSSI FRP256v1"
+     ]
+    },
+    {
+     "name": "id-GostR3410-2001-CryptoPro-A-ParamSet",
+     "aliases": [
+      "CryptoPro-A",
+      "GostR3410-2001-CryptoPro-A"
+     ]
+    },
+    {
+     "name": "id-GostR3410-2001-CryptoPro-B-ParamSet",
+     "aliases": [
+      "CryptoPro-B",
+      "GostR3410-2001-CryptoPro-B"
+     ]
+    },
+    {
+     "name": "id-GostR3410-2001-CryptoPro-C-ParamSet",
+     "aliases": [
+      "CryptoPro-C",
+      "GostR3410-2001-CryptoPro-C"
+     ]
+    },
+    {
+     "name": "id-tc26-gost-3410-2012-512-paramSetA",
+     "aliases": [
+      "tc26-gost-3410-12-512-paramSetA"
+     ]
+    },
+    {
+     "name": "id-tc26-gost-3410-2012-512-paramSetC",
+     "aliases": [
+      "tc26-gost-3410-12-512-paramSetC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "J08nY/std-curves",
+     "path": "gost/curves.json",
+     "why": "GOST parameter sets"
+    },
+    {
+     "kind": "github",
+     "ref": "J08nY/std-curves",
+     "path": "anssi/curves.json",
+     "why": "French curve"
+    },
+    {
+     "kind": "github",
+     "ref": "J08nY/std-curves",
+     "path": "oscaa/curves.json",
+     "why": "Chinese SM2 curve"
+    }
+   ]
+  },
+  {
+   "kind": "Brainpool twisted (t1) curves",
+   "why": "OpenJDK's table includes only the random r1 Brainpool curves, not their t1 twists from RFC 5639.",
+   "answers": [
+    {
+     "name": "brainpoolP160t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP192t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP224t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP256t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP320t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP384t1",
+     "aliases": []
+    },
+    {
+     "name": "brainpoolP512t1",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc5639.txt",
+     "path": "",
+     "why": "defines every r1 and t1 curve"
+    },
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/ec/ec_curve.c",
+     "why": "built-in table includes t1 curves"
+    }
+   ]
+  },
+  {
+   "kind": "Recent high-performance curves from papers and small libraries",
+   "why": "They are defined in individual papers and specialist implementations, not in general platforms or Wikipedia categories.",
+   "answers": [
+    {
+     "name": "FourQ",
+     "aliases": [
+      "Four Q",
+      "Curve4Q"
+     ]
+    },
+    {
+     "name": "GLS254",
+     "aliases": [
+      "GLS-254"
+     ]
+    },
+    {
+     "name": "jq255e",
+     "aliases": [
+      "Jq255e"
+     ]
+    },
+    {
+     "name": "jq255s",
+     "aliases": [
+      "Jq255s"
+     ]
+    },
+    {
+     "name": "do255e",
+     "aliases": [
+      "Do255e"
+     ]
+    },
+    {
+     "name": "do255s",
+     "aliases": [
+      "Do255s"
+     ]
+    },
+    {
+     "name": "Curve9767",
+     "aliases": [
+      "Curve 9767"
+     ]
+    },
+    {
+     "name": "EcGFp5",
+     "aliases": [
+      "ecgfp5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pornin/crrl",
+     "path": "src",
+     "why": "one module per curve"
+    },
+    {
+     "kind": "url",
+     "ref": "https://doubleodd.group/",
+     "path": "",
+     "why": "names the double-odd curves"
+    }
+   ]
+  },
+  {
+   "kind": "Microsoft NUMS curves",
+   "why": "This proposed vendor family from an expired IETF draft was never added to OpenJDK or Linux.",
+   "answers": [
+    {
+     "name": "numsp256d1",
+     "aliases": []
+    },
+    {
+     "name": "numsp384d1",
+     "aliases": []
+    },
+    {
+     "name": "numsp512d1",
+     "aliases": []
+    },
+    {
+     "name": "numsp256t1",
+     "aliases": []
+    },
+    {
+     "name": "numsp384t1",
+     "aliases": []
+    },
+    {
+     "name": "numsp512t1",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "J08nY/std-curves",
+     "path": "nums/curves.json",
+     "why": "full NUMS family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://datatracker.ietf.org/doc/html/draft-black-numscurves-02",
+     "path": "",
+     "why": "original curve definitions"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy WAP and IPsec curves",
+   "why": "These 1990s protocol-specific curves predate or sit outside the SEC and X9.62 tables that OpenJDK copies.",
+   "answers": [
+    {
+     "name": "wap-wsg-idm-ecid-wtls1",
+     "aliases": [
+      "WTLS curve 1",
+      "wtls1"
+     ]
+    },
+    {
+     "name": "wap-wsg-idm-ecid-wtls7",
+     "aliases": [
+      "WTLS curve 7",
+      "wtls7"
+     ]
+    },
+    {
+     "name": "wap-wsg-idm-ecid-wtls8",
+     "aliases": [
+      "WTLS curve 8",
+      "wtls8"
+     ]
+    },
+    {
+     "name": "wap-wsg-idm-ecid-wtls9",
+     "aliases": [
+      "WTLS curve 9",
+      "wtls9"
+     ]
+    },
+    {
+     "name": "wap-wsg-idm-ecid-wtls12",
+     "aliases": [
+      "WTLS curve 12",
+      "wtls12"
+     ]
+    },
+    {
+     "name": "Oakley-EC2N-3",
+     "aliases": [
+      "Oakley Group 3",
+      "ipsec3"
+     ]
+    },
+    {
+     "name": "Oakley-EC2N-4",
+     "aliases": [
+      "Oakley Group 4",
+      "ipsec4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/ec/ec_curve.c",
+     "why": "lists WTLS and Oakley curves"
+    },
+    {
+     "kind": "github",
+     "ref": "J08nY/std-curves",
+     "path": "wtls/curves.json",
+     "why": "WTLS curve list"
+    }
+   ]
+  }
+ ]
+}

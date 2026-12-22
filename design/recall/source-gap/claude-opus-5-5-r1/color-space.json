@@ -1,0 +1,396 @@
+{
+ "cid": "color-space",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Camera log encodings (vendor transfer curves)",
+   "why": "The plan reads the colour RGB datasets folder, which holds gamut primaries, not the sibling transfer_functions folder where vendor log curves live.",
+   "answers": [
+    {
+     "name": "S-Log3",
+     "aliases": [
+      "Sony S-Log3",
+      "SLog3"
+     ]
+    },
+    {
+     "name": "LogC3",
+     "aliases": [
+      "ARRI LogC",
+      "Log C",
+      "LogC"
+     ]
+    },
+    {
+     "name": "LogC4",
+     "aliases": [
+      "ARRI LogC4"
+     ]
+    },
+    {
+     "name": "V-Log",
+     "aliases": [
+      "Panasonic V-Log",
+      "VLog"
+     ]
+    },
+    {
+     "name": "C-Log3",
+     "aliases": [
+      "Canon Log 3",
+      "CLog3"
+     ]
+    },
+    {
+     "name": "F-Log2",
+     "aliases": [
+      "Fujifilm F-Log2",
+      "FLog2"
+     ]
+    },
+    {
+     "name": "N-Log",
+     "aliases": [
+      "Nikon N-Log",
+      "NLog"
+     ]
+    },
+    {
+     "name": "Apple Log",
+     "aliases": []
+    },
+    {
+     "name": "D-Log",
+     "aliases": [
+      "DJI D-Log",
+      "DLog"
+     ]
+    },
+    {
+     "name": "Log3G10",
+     "aliases": [
+      "RED Log3G10"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "colour-science/colour",
+     "path": "colour/models/rgb/transfer_functions",
+     "why": "one file per vendor log curve"
+    }
+   ]
+  },
+  {
+   "kind": "Print and CMYK characterization spaces",
+   "why": "colour is an RGB and colorimetry library, and the kernel and FreeBSD trees cover display and video only, so press-standard CMYK spaces never appear.",
+   "answers": [
+    {
+     "name": "FOGRA39",
+     "aliases": [
+      "Coated FOGRA39",
+      "ISO Coated v2"
+     ]
+    },
+    {
+     "name": "FOGRA51",
+     "aliases": [
+      "PSO Coated v3"
+     ]
+    },
+    {
+     "name": "GRACoL 2006",
+     "aliases": [
+      "GRACoL",
+      "CGATS21 CRPC6"
+     ]
+    },
+    {
+     "name": "SWOP",
+     "aliases": [
+      "U.S. Web Coated (SWOP) v2",
+      "SWOP v2"
+     ]
+    },
+    {
+     "name": "Japan Color 2001 Coated",
+     "aliases": [
+      "Japan Color"
+     ]
+    },
+    {
+     "name": "Hexachrome",
+     "aliases": [
+      "Pantone Hexachrome"
+     ]
+    },
+    {
+     "name": "CMYK",
+     "aliases": [
+      "process color",
+      "four-color process"
+     ]
+    },
+    {
+     "name": "FOGRA27",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.color.org/registry/index.xalter",
+     "path": "",
+     "why": "ICC registry of print characterization data sets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Color space",
+     "path": "",
+     "why": "includes print spaces"
+    }
+   ]
+  },
+  {
+   "kind": "Web/CSS and design-tool perceptual spaces",
+   "why": "These are recent, web or app oriented spaces defined in CSS specs and design libraries, not in a colorimetry library's model folder.",
+   "answers": [
+    {
+     "name": "HWB",
+     "aliases": [
+      "hue whiteness blackness"
+     ]
+    },
+    {
+     "name": "HSLuv",
+     "aliases": [
+      "HUSL"
+     ]
+    },
+    {
+     "name": "HPLuv",
+     "aliases": []
+    },
+    {
+     "name": "HCT",
+     "aliases": [
+      "Hue Chroma Tone",
+      "CAM16-HCT"
+     ]
+    },
+    {
+     "name": "Okhsl",
+     "aliases": []
+    },
+    {
+     "name": "Okhsv",
+     "aliases": []
+    },
+    {
+     "name": "OKLCH",
+     "aliases": [
+      "Oklch",
+      "OkLCh"
+     ]
+    },
+    {
+     "name": "Display P3",
+     "aliases": [
+      "display-p3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "color-js/color.js",
+     "path": "src/spaces",
+     "why": "one file per supported space"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/csswg-drafts",
+     "path": "css-color-4/Overview.bs",
+     "why": "CSS predefined color spaces"
+    }
+   ]
+  },
+  {
+   "kind": "Analog TV and codec-internal encodings",
+   "why": "colour models only the common modern YCbCr variants, and codec- or analog-era encodings sit outside its model list.",
+   "answers": [
+    {
+     "name": "YIQ",
+     "aliases": []
+    },
+    {
+     "name": "YUV",
+     "aliases": []
+    },
+    {
+     "name": "YDbDr",
+     "aliases": []
+    },
+    {
+     "name": "YPbPr",
+     "aliases": []
+    },
+    {
+     "name": "PhotoYCC",
+     "aliases": [
+      "Kodak PhotoYCC",
+      "YCC"
+     ]
+    },
+    {
+     "name": "XYB",
+     "aliases": [
+      "JPEG XL XYB"
+     ]
+    },
+    {
+     "name": "YCCK",
+     "aliases": []
+    },
+    {
+     "name": "YCoCg-R",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_color_spaces_and_their_uses",
+     "path": "",
+     "why": "enumerates TV and codec encodings"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Color space",
+     "path": "",
+     "why": "category members"
+    }
+   ]
+  },
+  {
+   "kind": "Color order systems",
+   "why": "Atlas-based systems sit in colour's notation module or nowhere in code, not under the models paths the plan reads.",
+   "answers": [
+    {
+     "name": "Munsell color system",
+     "aliases": [
+      "Munsell"
+     ]
+    },
+    {
+     "name": "Natural Color System",
+     "aliases": [
+      "NCS"
+     ]
+    },
+    {
+     "name": "Ostwald color system",
+     "aliases": [
+      "Ostwald"
+     ]
+    },
+    {
+     "name": "DIN 6164",
+     "aliases": [
+      "DIN color system"
+     ]
+    },
+    {
+     "name": "Coloroid",
+     "aliases": []
+    },
+    {
+     "name": "RAL Design System",
+     "aliases": [
+      "RAL"
+     ]
+    },
+    {
+     "name": "RYB color model",
+     "aliases": [
+      "RYB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Color space",
+     "path": "",
+     "why": "includes order systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_color_spaces_and_their_uses",
+     "path": "",
+     "why": "lists order systems"
+    }
+   ]
+  },
+  {
+   "kind": "HDR, broadcast and film-scan transfer encodings",
+   "why": "These are transfer functions or encodings named by standards, not RGB gamut datasets, so a dataset listing skips them.",
+   "answers": [
+    {
+     "name": "PQ",
+     "aliases": [
+      "Perceptual Quantizer",
+      "SMPTE ST 2084"
+     ]
+    },
+    {
+     "name": "HLG",
+     "aliases": [
+      "Hybrid Log-Gamma",
+      "ARIB STD-B67"
+     ]
+    },
+    {
+     "name": "BT.1886",
+     "aliases": [
+      "ITU-R BT.1886"
+     ]
+    },
+    {
+     "name": "Cineon",
+     "aliases": [
+      "Cineon log",
+      "Kodak Cineon"
+     ]
+    },
+    {
+     "name": "DCDM X'Y'Z'",
+     "aliases": [
+      "DCDM XYZ",
+      "SMPTE ST 428-1"
+     ]
+    },
+    {
+     "name": "scRGB",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "colour-science/colour",
+     "path": "colour/models/rgb/transfer_functions",
+     "why": "standard transfer encodings"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Transfer_functions_in_imaging",
+     "path": "",
+     "why": "lists transfer encodings"
+    }
+   ]
+  }
+ ]
+}

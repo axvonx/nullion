@@ -77,6 +77,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Apache Spark": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Spark is the project name people use, and its streaming engine is in scope; bare 'Spark' is ambiguous (batch) but a near-miss alias to Spark Structured Streaming is plausible. Marginal.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache StreamPipes": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",

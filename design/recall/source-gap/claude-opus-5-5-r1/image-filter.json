@@ -1,0 +1,642 @@
+{
+ "cid": "image-filter",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pixel-art and emulator upscalers",
+   "why": "OpenCV and Kornia only implement general interpolation, so the retro-gaming scaler family from emulator and shader projects is never listed.",
+   "answers": [
+    {
+     "name": "hq2x",
+     "aliases": [
+      "hqx",
+      "hq3x",
+      "hq4x"
+     ]
+    },
+    {
+     "name": "xBR",
+     "aliases": [
+      "xbr",
+      "Super-xBR"
+     ]
+    },
+    {
+     "name": "xBRZ",
+     "aliases": [
+      "xbrz"
+     ]
+    },
+    {
+     "name": "Scale2x",
+     "aliases": [
+      "AdvMAME2x",
+      "EPX",
+      "Scale3x",
+      "ScaleNx"
+     ]
+    },
+    {
+     "name": "Eagle",
+     "aliases": [
+      "Eagle scaler"
+     ]
+    },
+    {
+     "name": "2xSaI",
+     "aliases": [
+      "2xSAI",
+      "Super 2xSaI",
+      "Super Eagle"
+     ]
+    },
+    {
+     "name": "ScaleFX",
+     "aliases": [
+      "scalefx"
+     ]
+    },
+    {
+     "name": "SABR",
+     "aliases": [
+      "sabr"
+     ]
+    },
+    {
+     "name": "Omniscale",
+     "aliases": [
+      "OmniScale"
+     ]
+    },
+    {
+     "name": "Kopf-Lischinski",
+     "aliases": [
+      "Depixelizing Pixel Art"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+     "path": "",
+     "why": "article enumerates the scaler family"
+    },
+    {
+     "kind": "github",
+     "ref": "libretro/glsl-shaders",
+     "path": "",
+     "why": "top-level dirs per scaler: xbr, hqx, scalenx, eagle, sabr, scalefx"
+    }
+   ]
+  },
+  {
+   "kind": "Dithering and halftoning kernels",
+   "why": "OpenCV imgproc and Kornia filters have no dithering code, and image datatype packages are codecs, not quantisers.",
+   "answers": [
+    {
+     "name": "Floyd-Steinberg dithering",
+     "aliases": [
+      "Floyd-Steinberg",
+      "Floyd–Steinberg"
+     ]
+    },
+    {
+     "name": "Atkinson dithering",
+     "aliases": [
+      "Atkinson"
+     ]
+    },
+    {
+     "name": "Jarvis-Judice-Ninke dithering",
+     "aliases": [
+      "JJN",
+      "Jarvis dithering"
+     ]
+    },
+    {
+     "name": "Stucki dithering",
+     "aliases": [
+      "Stucki"
+     ]
+    },
+    {
+     "name": "Burkes dithering",
+     "aliases": [
+      "Burkes"
+     ]
+    },
+    {
+     "name": "Sierra dithering",
+     "aliases": [
+      "Sierra Lite",
+      "Two-row Sierra",
+      "Sierra-3"
+     ]
+    },
+    {
+     "name": "Bayer ordered dithering",
+     "aliases": [
+      "ordered dithering",
+      "Bayer matrix"
+     ]
+    },
+    {
+     "name": "Riemersma dithering",
+     "aliases": [
+      "Riemersma",
+      "Hilbert curve dithering"
+     ]
+    },
+    {
+     "name": "Ostromoukhov dithering",
+     "aliases": [
+      "variable-coefficient error diffusion"
+     ]
+    },
+    {
+     "name": "void-and-cluster",
+     "aliases": [
+      "blue-noise dithering",
+      "Ulichney void-and-cluster"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dither",
+     "path": "",
+     "why": "algorithms section lists the named error-diffusion and ordered kernels"
+    },
+    {
+     "kind": "url",
+     "ref": "https://imagemagick.org/script/command-line-options.php#dither",
+     "path": "",
+     "why": "lists Riemersma and Floyd-Steinberg modes"
+    }
+   ]
+  },
+  {
+   "kind": "Resampling window kernels",
+   "why": "OpenCV exposes only a handful of interpolation flags, so the named windowed-sinc and cubic family from ImageMagick and print-imaging is absent.",
+   "answers": [
+    {
+     "name": "Lanczos",
+     "aliases": [
+      "Lanczos-3",
+      "Lanczos3",
+      "Lanczos resampling"
+     ]
+    },
+    {
+     "name": "Mitchell-Netravali",
+     "aliases": [
+      "Mitchell",
+      "Mitchell filter",
+      "BC-spline"
+     ]
+    },
+    {
+     "name": "Catmull-Rom",
+     "aliases": [
+      "Catmull-Rom spline",
+      "Catrom"
+     ]
+    },
+    {
+     "name": "Hermite filter",
+     "aliases": [
+      "Hermite"
+     ]
+    },
+    {
+     "name": "Jinc",
+     "aliases": [
+      "EWA Jinc",
+      "Bessel filter"
+     ]
+    },
+    {
+     "name": "Kaiser window",
+     "aliases": [
+      "Kaiser"
+     ]
+    },
+    {
+     "name": "Hann window",
+     "aliases": [
+      "Hanning",
+      "Hann"
+     ]
+    },
+    {
+     "name": "Blackman window",
+     "aliases": [
+      "Blackman"
+     ]
+    },
+    {
+     "name": "Robidoux",
+     "aliases": [
+      "Robidoux sharp"
+     ]
+    },
+    {
+     "name": "B-spline",
+     "aliases": [
+      "cubic B-spline",
+      "Spline"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://imagemagick.org/script/command-line-options.php#filter",
+     "path": "",
+     "why": "-filter option enumerates every named resampling kernel"
+    },
+    {
+     "kind": "url",
+     "ref": "https://imagemagick.org/Usage/filter/",
+     "path": "",
+     "why": "explains each windowed and cubic filter"
+    }
+   ]
+  },
+  {
+   "kind": "Edge-preserving smoothing and denoising",
+   "why": "The listing covers only imgproc core files, but these filters live in OpenCV's photo and contrib ximgproc modules or exist only in papers.",
+   "answers": [
+    {
+     "name": "non-local means",
+     "aliases": [
+      "NLM",
+      "NL-means"
+     ]
+    },
+    {
+     "name": "BM3D",
+     "aliases": [
+      "block-matching and 3D filtering"
+     ]
+    },
+    {
+     "name": "guided filter",
+     "aliases": [
+      "guided image filter"
+     ]
+    },
+    {
+     "name": "total variation denoising",
+     "aliases": [
+      "ROF",
+      "Rudin-Osher-Fatemi"
+     ]
+    },
+    {
+     "name": "Perona-Malik diffusion",
+     "aliases": [
+      "anisotropic diffusion"
+     ]
+    },
+    {
+     "name": "domain transform filter",
+     "aliases": [
+      "domain transform"
+     ]
+    },
+    {
+     "name": "rolling guidance filter",
+     "aliases": [
+      "rolling guidance"
+     ]
+    },
+    {
+     "name": "L0 smoothing",
+     "aliases": [
+      "L0 gradient minimization"
+     ]
+    },
+    {
+     "name": "Wiener filter",
+     "aliases": [
+      "Wiener deconvolution"
+     ]
+    },
+    {
+     "name": "symmetric nearest neighbour",
+     "aliases": [
+      "SNN filter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "opencv/opencv_contrib",
+     "path": "modules/ximgproc/src",
+     "why": "guided, domain transform, rolling guidance, L0 smooth files"
+    },
+    {
+     "kind": "github",
+     "ref": "opencv/opencv",
+     "path": "modules/photo/src",
+     "why": "fast NL-means denoising"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Image noise reduction techniques",
+     "path": "",
+     "why": "enumerates named denoisers"
+    }
+   ]
+  },
+  {
+   "kind": "Artistic and photo-style effects in GIMP/GEGL",
+   "why": "Computer-vision libraries skip stylisation effects that ship in desktop editors and their GEGL op library.",
+   "answers": [
+    {
+     "name": "Kuwahara filter",
+     "aliases": [
+      "Kuwahara"
+     ]
+    },
+    {
+     "name": "oil paint",
+     "aliases": [
+      "oilify",
+      "oil painting filter"
+     ]
+    },
+    {
+     "name": "solarize",
+     "aliases": [
+      "solarise",
+      "Sabattier effect"
+     ]
+    },
+    {
+     "name": "posterize",
+     "aliases": [
+      "posterise"
+     ]
+    },
+    {
+     "name": "emboss",
+     "aliases": [
+      "emboss filter"
+     ]
+    },
+    {
+     "name": "cubism",
+     "aliases": [
+      "cubism filter"
+     ]
+    },
+    {
+     "name": "photocopy",
+     "aliases": [
+      "photocopy filter"
+     ]
+    },
+    {
+     "name": "softglow",
+     "aliases": [
+      "soft glow"
+     ]
+    },
+    {
+     "name": "pixelize",
+     "aliases": [
+      "pixelate",
+      "mosaic"
+     ]
+    },
+    {
+     "name": "XDoG",
+     "aliases": [
+      "extended difference of Gaussians"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GNOME/gegl",
+     "path": "operations/common",
+     "why": "one file per GEGL effect: oilify, cubism, photocopy, softglow, emboss"
+    },
+    {
+     "kind": "github",
+     "ref": "GNOME/gegl",
+     "path": "operations/common-gpl3+",
+     "why": "more effect ops"
+    }
+   ]
+  },
+  {
+   "kind": "Tone-mapping operators",
+   "why": "HDR operators come from graphics and photography papers and game engines, which these sources do not cover.",
+   "answers": [
+    {
+     "name": "Reinhard tone mapping",
+     "aliases": [
+      "Reinhard",
+      "Reinhard05"
+     ]
+    },
+    {
+     "name": "Drago tone mapping",
+     "aliases": [
+      "Drago"
+     ]
+    },
+    {
+     "name": "Mantiuk tone mapping",
+     "aliases": [
+      "Mantiuk06",
+      "Mantiuk"
+     ]
+    },
+    {
+     "name": "Fattal tone mapping",
+     "aliases": [
+      "Fattal02",
+      "Fattal"
+     ]
+    },
+    {
+     "name": "Durand bilateral tone mapping",
+     "aliases": [
+      "Durand"
+     ]
+    },
+    {
+     "name": "ACES filmic",
+     "aliases": [
+      "ACES tone mapping"
+     ]
+    },
+    {
+     "name": "Hable filmic",
+     "aliases": [
+      "Uncharted 2 tone mapping",
+      "Hable"
+     ]
+    },
+    {
+     "name": "AgX",
+     "aliases": [
+      "AgX tone mapping"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GNOME/gegl",
+     "path": "operations/common",
+     "why": "reinhard05, mantiuk06, fattal02 ops"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Tone_mapping",
+     "path": "",
+     "why": "lists named operators"
+    }
+   ]
+  },
+  {
+   "kind": "SVG and CSS filter primitives",
+   "why": "Web filter primitives are defined in W3C specs, not in CV libraries or OS image packages.",
+   "answers": [
+    {
+     "name": "feGaussianBlur",
+     "aliases": []
+    },
+    {
+     "name": "feColorMatrix",
+     "aliases": []
+    },
+    {
+     "name": "feConvolveMatrix",
+     "aliases": []
+    },
+    {
+     "name": "feMorphology",
+     "aliases": []
+    },
+    {
+     "name": "feComponentTransfer",
+     "aliases": []
+    },
+    {
+     "name": "feDisplacementMap",
+     "aliases": []
+    },
+    {
+     "name": "feDiffuseLighting",
+     "aliases": []
+    },
+    {
+     "name": "feSpecularLighting",
+     "aliases": []
+    },
+    {
+     "name": "feTurbulence",
+     "aliases": []
+    },
+    {
+     "name": "feDropShadow",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/SVG/Element#filter_primitive_elements",
+     "path": "",
+     "why": "lists every fe* primitive"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/fxtf-drafts",
+     "path": "filter-effects/index.bs",
+     "why": "Filter Effects spec source"
+    }
+   ]
+  },
+  {
+   "kind": "Compass and classic gradient edge operators",
+   "why": "OpenCV and Kornia ship only Sobel, Scharr, Laplacian and Canny, which leaves out the textbook compass masks.",
+   "answers": [
+    {
+     "name": "Kirsch operator",
+     "aliases": [
+      "Kirsch",
+      "Kirsch compass"
+     ]
+    },
+    {
+     "name": "Robinson compass mask",
+     "aliases": [
+      "Robinson operator"
+     ]
+    },
+    {
+     "name": "Frei-Chen",
+     "aliases": [
+      "Frei-Chen edge detector"
+     ]
+    },
+    {
+     "name": "Roberts cross",
+     "aliases": [
+      "Roberts operator"
+     ]
+    },
+    {
+     "name": "Prewitt operator",
+     "aliases": [
+      "Prewitt"
+     ]
+    },
+    {
+     "name": "Marr-Hildreth",
+     "aliases": [
+      "Marr-Hildreth edge detector"
+     ]
+    },
+    {
+     "name": "Deriche edge detector",
+     "aliases": [
+      "Deriche"
+     ]
+    },
+    {
+     "name": "Nevatia-Babu",
+     "aliases": [
+      "Nevatia-Babu operator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Feature detection (computer vision)",
+     "path": "",
+     "why": "edge-detector articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Edge_detection",
+     "path": "",
+     "why": "names the classic operators"
+    }
+   ]
+  }
+ ]
+}

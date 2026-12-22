@@ -1,0 +1,195 @@
+{
+ "cid": "linux-capability",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Proposed, renamed or rejected upstream names",
+   "why": "The header holds only the final merged names (its 41 numbered defines are the complete current set), so names used in patch series or release candidates and then renamed or dropped never appear; fewer than 6 per kind are given below where I am not confident of more.",
+   "answers": [
+    {
+     "name": "CAP_EPOLLWAKEUP",
+     "aliases": [
+      "epollwakeup"
+     ]
+    },
+    {
+     "name": "CAP_COMPROMISE_KERNEL",
+     "aliases": [
+      "compromise_kernel"
+     ]
+    },
+    {
+     "name": "CAP_SECURE_FIRMWARE",
+     "aliases": [
+      "secure_firmware"
+     ]
+    },
+    {
+     "name": "CAP_TRACING",
+     "aliases": [
+      "tracing"
+     ]
+    },
+    {
+     "name": "CAP_SYS_PERFMON",
+     "aliases": [
+      "sys_perfmon"
+     ]
+    },
+    {
+     "name": "CAP_NS_OVERRIDE",
+     "aliases": [
+      "ns_override"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://lore.kernel.org/all/?q=CAP_COMPROMISE_KERNEL",
+     "path": "",
+     "why": "list archive search; repeat per name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://lore.kernel.org/all/?q=CAP_TRACING",
+     "path": "",
+     "why": "threads on splitting CAP_SYS_ADMIN"
+    },
+    {
+     "kind": "url",
+     "ref": "https://lore.kernel.org/all/?q=CAP_EPOLLWAKEUP",
+     "path": "",
+     "why": "rename to CAP_BLOCK_SUSPEND"
+    }
+   ]
+  },
+  {
+   "kind": "Container-fork capabilities (OpenVZ, Linux-VServer)",
+   "why": "These are defined only in out-of-tree container kernels, and the plan reads only the mainline header.",
+   "answers": [
+    {
+     "name": "CAP_VE_ADMIN",
+     "aliases": [
+      "ve_admin"
+     ]
+    },
+    {
+     "name": "CAP_VE_NET_ADMIN",
+     "aliases": [
+      "ve_net_admin"
+     ]
+    },
+    {
+     "name": "CAP_VE_SYS_ADMIN",
+     "aliases": [
+      "ve_sys_admin"
+     ]
+    },
+    {
+     "name": "CAP_SETVEID",
+     "aliases": [
+      "setveid"
+     ]
+    },
+    {
+     "name": "CAP_CONTEXT",
+     "aliases": [
+      "context"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OpenVZ/vzkernel",
+     "path": "include/uapi/linux/capability.h",
+     "why": "OpenVZ's patched capability header; older branches may hold more names"
+    }
+   ]
+  },
+  {
+   "kind": "Regular-privilege capabilities from the 2006 underprivileged-process patches",
+   "why": "David Madore's patch series made ordinary rights such as fork and exec into capabilities but was never merged, so no mainline header lists them.",
+   "answers": [
+    {
+     "name": "CAP_REG_FORK",
+     "aliases": [
+      "reg_fork"
+     ]
+    },
+    {
+     "name": "CAP_REG_OPEN",
+     "aliases": [
+      "reg_open"
+     ]
+    },
+    {
+     "name": "CAP_REG_EXEC",
+     "aliases": [
+      "reg_exec"
+     ]
+    },
+    {
+     "name": "CAP_REG_SXID",
+     "aliases": [
+      "reg_sxid"
+     ]
+    },
+    {
+     "name": "CAP_REG_WRITE",
+     "aliases": [
+      "reg_write"
+     ]
+    },
+    {
+     "name": "CAP_REG_PTRACE",
+     "aliases": [
+      "reg_ptrace"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://lore.kernel.org/all/?q=CAP_REG_FORK",
+     "path": "",
+     "why": "patch threads defining the CAP_REG_ names"
+    }
+   ]
+  },
+  {
+   "kind": "Hardening-patch capabilities (LIDS)",
+   "why": "The Linux Intrusion Detection System patch added its own CAP_ names outside mainline, in the 2.x kernel era.",
+   "answers": [
+    {
+     "name": "CAP_HIDDEN",
+     "aliases": [
+      "hidden"
+     ]
+    },
+    {
+     "name": "CAP_KILL_PROTECTED",
+     "aliases": [
+      "kill_protected"
+     ]
+    },
+    {
+     "name": "CAP_PROTECTED",
+     "aliases": [
+      "protected"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://lore.kernel.org/all/?q=CAP_KILL_PROTECTED",
+     "path": "",
+     "why": "archive search; LIDS's own docs would be the better list if a mirror is found"
+    }
+   ]
+  }
+ ]
+}

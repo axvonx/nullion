@@ -1,0 +1,440 @@
+{
+ "cid": "unix-signal",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "IBM AIX signals",
+   "why": "AIX is closed source, and the four harvested headers cover only Linux, FreeBSD, macOS and illumos.",
+   "answers": [
+    {
+     "name": "SIGDANGER",
+     "aliases": [
+      "DANGER"
+     ]
+    },
+    {
+     "name": "SIGMIGRATE",
+     "aliases": [
+      "MIGRATE"
+     ]
+    },
+    {
+     "name": "SIGMSG",
+     "aliases": [
+      "MSG"
+     ]
+    },
+    {
+     "name": "SIGPRE",
+     "aliases": [
+      "PRE"
+     ]
+    },
+    {
+     "name": "SIGVIRT",
+     "aliases": [
+      "VIRT"
+     ]
+    },
+    {
+     "name": "SIGGRANT",
+     "aliases": [
+      "GRANT",
+      "SIGKAP",
+      "KAP"
+     ]
+    },
+    {
+     "name": "SIGRETRACT",
+     "aliases": [
+      "RETRACT"
+     ]
+    },
+    {
+     "name": "SIGSOUND",
+     "aliases": [
+      "SOUND"
+     ]
+    },
+    {
+     "name": "SIGSAK",
+     "aliases": [
+      "SAK",
+      "secure attention key"
+     ]
+    },
+    {
+     "name": "SIGCPUFAIL",
+     "aliases": [
+      "CPUFAIL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/syscall/zerrors_aix_ppc64.go",
+     "why": "generated list of AIX signal constants"
+    },
+    {
+     "kind": "github",
+     "ref": "ruby/ruby",
+     "path": "signal.c",
+     "why": "signal name table with AIX entries"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "include/gdb/signals.def",
+     "why": "cross-platform signal table with AIX names"
+    }
+   ]
+  },
+  {
+   "kind": "HP-UX, Tru64, Apollo and AT&T workstation signals",
+   "why": "These proprietary System V and BSD derivatives are defunct or closed, so none of the open kernel headers define their vendor additions.",
+   "answers": [
+    {
+     "name": "SIGDIL",
+     "aliases": [
+      "DIL"
+     ]
+    },
+    {
+     "name": "SIGGFAULT",
+     "aliases": [
+      "GFAULT"
+     ]
+    },
+    {
+     "name": "SIGRESERVE",
+     "aliases": [
+      "RESERVE"
+     ]
+    },
+    {
+     "name": "SIGWINDOW",
+     "aliases": [
+      "WINDOW"
+     ]
+    },
+    {
+     "name": "SIGAPOLLO",
+     "aliases": [
+      "APOLLO"
+     ]
+    },
+    {
+     "name": "SIGPHONE",
+     "aliases": [
+      "PHONE"
+     ]
+    },
+    {
+     "name": "SIGWIND",
+     "aliases": [
+      "WIND"
+     ]
+    },
+    {
+     "name": "SIGRESV",
+     "aliases": [
+      "RESV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tcsh-org/tcsh",
+     "path": "init.c",
+     "why": "signal table with many vendor ifdefs"
+    },
+    {
+     "kind": "github",
+     "ref": "Perl/perl5",
+     "path": "Configure",
+     "why": "list of signal names probed across Unix systems"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/bash",
+     "path": "support/signames.c",
+     "why": "vendor signal names behind ifdefs"
+    }
+   ]
+  },
+  {
+   "kind": "Microkernel, RTOS and hobbyist Unix-like signals (MINIX 3, QNX, Haiku)",
+   "why": "The sources take one header each from four mainstream kernels and skip smaller Unix-like systems with their own signals.",
+   "answers": [
+    {
+     "name": "SIGKILLTHR",
+     "aliases": [
+      "KILLTHR"
+     ]
+    },
+    {
+     "name": "SIGKMEM",
+     "aliases": [
+      "KMEM"
+     ]
+    },
+    {
+     "name": "SIGKMESS",
+     "aliases": [
+      "KMESS"
+     ]
+    },
+    {
+     "name": "SIGKSIG",
+     "aliases": [
+      "KSIG"
+     ]
+    },
+    {
+     "name": "SIGKSIGSM",
+     "aliases": [
+      "KSIGSM"
+     ]
+    },
+    {
+     "name": "SIGSNDELAY",
+     "aliases": [
+      "SNDELAY"
+     ]
+    },
+    {
+     "name": "SIGSELECT",
+     "aliases": [
+      "SELECT"
+     ]
+    },
+    {
+     "name": "SIGPHOTON",
+     "aliases": [
+      "PHOTON"
+     ]
+    },
+    {
+     "name": "SIGDEADLK",
+     "aliases": [
+      "DEADLK"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Stichting-MINIX-Research-Foundation/minix",
+     "path": "sys/sys/signal.h",
+     "why": "MINIX 3 signal header"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-lang/libc",
+     "path": "src/unix/nto/mod.rs",
+     "why": "QNX Neutrino signal constants"
+    },
+    {
+     "kind": "github",
+     "ref": "haiku/haiku",
+     "path": "headers/posix/signal.h",
+     "why": "Haiku signal header"
+    }
+   ]
+  },
+  {
+   "kind": "Cray UNICOS supercomputer signals",
+   "why": "UNICOS was a proprietary supercomputer Unix whose hardware and accounting signals never entered the harvested open-source headers.",
+   "answers": [
+    {
+     "name": "SIGORE",
+     "aliases": [
+      "ORE",
+      "operand range error"
+     ]
+    },
+    {
+     "name": "SIGERR",
+     "aliases": [
+      "ERR"
+     ]
+    },
+    {
+     "name": "SIGMTKILL",
+     "aliases": [
+      "MTKILL"
+     ]
+    },
+    {
+     "name": "SIGBUFIO",
+     "aliases": [
+      "BUFIO"
+     ]
+    },
+    {
+     "name": "SIGRECOVERY",
+     "aliases": [
+      "RECOVERY"
+     ]
+    },
+    {
+     "name": "SIGCPULIM",
+     "aliases": [
+      "CPULIM"
+     ]
+    },
+    {
+     "name": "SIGSHUTDN",
+     "aliases": [
+      "SHUTDN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tcsh-org/tcsh",
+     "path": "init.c",
+     "why": "signal table with Cray entries"
+    }
+   ]
+  },
+  {
+   "kind": "SGI IRIX signals",
+   "why": "IRIX was closed source and is discontinued, so its checkpoint and pthread signals are absent from the four live kernel trees.",
+   "answers": [
+    {
+     "name": "SIGCKPT",
+     "aliases": [
+      "CKPT"
+     ]
+    },
+    {
+     "name": "SIGRESTART",
+     "aliases": [
+      "RESTART"
+     ]
+    },
+    {
+     "name": "SIGK32",
+     "aliases": [
+      "K32"
+     ]
+    },
+    {
+     "name": "SIGUME",
+     "aliases": [
+      "UME",
+      "uncorrectable memory error"
+     ]
+    },
+    {
+     "name": "SIGPTINTR",
+     "aliases": [
+      "PTINTR"
+     ]
+    },
+    {
+     "name": "SIGPTRESCHED",
+     "aliases": [
+      "PTRESCHED"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tcsh-org/tcsh",
+     "path": "init.c",
+     "why": "signal table with SGI entries"
+    },
+    {
+     "kind": "github",
+     "ref": "Perl/perl5",
+     "path": "Configure",
+     "why": "cross-Unix signal name list including CKPT"
+    }
+   ]
+  },
+  {
+   "kind": "Early Research Unix kernel spellings (V6 and V7), aliases of modern signals",
+   "why": "The harvested headers are current versions, which dropped the shorter names used in 1970s kernel param.h files.",
+   "answers": [
+    {
+     "name": "SIGQIT",
+     "aliases": [
+      "QIT",
+      "SIGQUIT"
+     ]
+    },
+    {
+     "name": "SIGINS",
+     "aliases": [
+      "INS",
+      "SIGILL"
+     ]
+    },
+    {
+     "name": "SIGTRC",
+     "aliases": [
+      "TRC",
+      "SIGTRAP"
+     ]
+    },
+    {
+     "name": "SIGFPT",
+     "aliases": [
+      "FPT",
+      "SIGFPE"
+     ]
+    },
+    {
+     "name": "SIGKIL",
+     "aliases": [
+      "KIL",
+      "SIGKILL"
+     ]
+    },
+    {
+     "name": "SIGSEG",
+     "aliases": [
+      "SEG",
+      "SIGSEGV"
+     ]
+    },
+    {
+     "name": "SIGCLK",
+     "aliases": [
+      "CLK",
+      "SIGALRM"
+     ]
+    },
+    {
+     "name": "SIGTRM",
+     "aliases": [
+      "TRM",
+      "SIGTERM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.tuhs.org/cgi-bin/utree.pl?file=V7/usr/sys/h/param.h",
+     "path": "",
+     "why": "V7 kernel signal defines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.tuhs.org/cgi-bin/utree.pl?file=V6/usr/sys/param.h",
+     "path": "",
+     "why": "V6 kernel signal defines"
+    }
+   ]
+  }
+ ]
+}

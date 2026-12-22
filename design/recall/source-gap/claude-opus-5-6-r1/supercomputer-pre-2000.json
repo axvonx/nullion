@@ -1,0 +1,664 @@
+{
+ "cid": "supercomputer-pre-2000",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Commercial parallel machines from defunct or non-Cray vendors (1985-1999)",
+   "why": "The Wikipedia categories list only machines with their own article, while many of these are covered only inside a company article or a TOP500 entry.",
+   "answers": [
+    {
+     "name": "Intel iPSC/860",
+     "aliases": [
+      "iPSC/860",
+      "iPSC 860",
+      "Intel iPSC"
+     ]
+    },
+    {
+     "name": "Intel iPSC/2",
+     "aliases": [
+      "iPSC/2",
+      "iPSC 2"
+     ]
+    },
+    {
+     "name": "KSR1",
+     "aliases": [
+      "KSR-1",
+      "Kendall Square Research KSR1"
+     ]
+    },
+    {
+     "name": "Meiko CS-2",
+     "aliases": [
+      "CS-2",
+      "Meiko Computing Surface 2"
+     ]
+    },
+    {
+     "name": "Meiko Computing Surface",
+     "aliases": [
+      "Computing Surface",
+      "Meiko CS-1"
+     ]
+    },
+    {
+     "name": "Parsytec GC",
+     "aliases": [
+      "Parsytec GigaCluster",
+      "GigaCluster"
+     ]
+    },
+    {
+     "name": "BBN Butterfly",
+     "aliases": [
+      "Butterfly",
+      "BBN Butterfly GP1000"
+     ]
+    },
+    {
+     "name": "BBN TC2000",
+     "aliases": [
+      "TC2000",
+      "TC-2000"
+     ]
+    },
+    {
+     "name": "Convex Exemplar",
+     "aliases": [
+      "Exemplar",
+      "Convex SPP-1000",
+      "SPP1000"
+     ]
+    },
+    {
+     "name": "SUPRENUM-1",
+     "aliases": [
+      "SUPRENUM",
+      "Suprenum 1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.top500.org/lists/top500/list/1993/06/",
+     "path": "",
+     "why": "first TOP500 list, names system models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.top500.org/lists/top500/list/1996/06/",
+     "path": "",
+     "why": "mid-1990s system models"
+    }
+   ]
+  },
+  {
+   "kind": "Minisupercomputers and Cray-compatible machines",
+   "why": "They are described under company articles or a minisupercomputer article, not filed one by one under the supercomputer categories.",
+   "answers": [
+    {
+     "name": "Convex C1",
+     "aliases": [
+      "C1",
+      "Convex C-1"
+     ]
+    },
+    {
+     "name": "Convex C2",
+     "aliases": [
+      "Convex C200 series",
+      "Convex C240"
+     ]
+    },
+    {
+     "name": "Convex C3",
+     "aliases": [
+      "Convex C3800",
+      "Convex C3 series"
+     ]
+    },
+    {
+     "name": "Convex C4",
+     "aliases": [
+      "Convex C4600",
+      "Convex C4 series"
+     ]
+    },
+    {
+     "name": "Alliant FX/8",
+     "aliases": [
+      "FX/8",
+      "Alliant FX8"
+     ]
+    },
+    {
+     "name": "Alliant FX/2800",
+     "aliases": [
+      "FX/2800",
+      "Alliant FX2800"
+     ]
+    },
+    {
+     "name": "Multiflow TRACE",
+     "aliases": [
+      "Multiflow Trace",
+      "TRACE 7/200"
+     ]
+    },
+    {
+     "name": "Cydra-5",
+     "aliases": [
+      "Cydrome Cydra 5",
+      "Cydra 5"
+     ]
+    },
+    {
+     "name": "SCS-40",
+     "aliases": [
+      "Scientific Computer Systems SCS-40"
+     ]
+    },
+    {
+     "name": "FPS T Series",
+     "aliases": [
+      "Floating Point Systems T Series",
+      "FPS T-Series"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Minisupercomputer",
+     "path": "",
+     "why": "lists minisupercomputer makers and machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Convex_Computer",
+     "path": "",
+     "why": "lists the Convex C series and Exemplar"
+    }
+   ]
+  },
+  {
+   "kind": "Hitachi, NEC and university-built Japanese machines",
+   "why": "The only Japanese vendor category harvested is Fujitsu's, so other makers' model generations and university machines fall through.",
+   "answers": [
+    {
+     "name": "Hitachi S-810",
+     "aliases": [
+      "HITAC S-810",
+      "S-810"
+     ]
+    },
+    {
+     "name": "Hitachi S-820",
+     "aliases": [
+      "HITAC S-820",
+      "S-820"
+     ]
+    },
+    {
+     "name": "NEC SX-2",
+     "aliases": [
+      "SX-2"
+     ]
+    },
+    {
+     "name": "NEC SX-3",
+     "aliases": [
+      "SX-3"
+     ]
+    },
+    {
+     "name": "NEC SX-5",
+     "aliases": [
+      "SX-5"
+     ]
+    },
+    {
+     "name": "NEC Cenju-3",
+     "aliases": [
+      "Cenju-3",
+      "Cenju"
+     ]
+    },
+    {
+     "name": "CP-PACS",
+     "aliases": [
+      "CP-PACS/2048",
+      "CP PACS"
+     ]
+    },
+    {
+     "name": "FACOM 230-75 APU",
+     "aliases": [
+      "FACOM 230-75 Array Processor",
+      "Fujitsu FACOM 230-75 APU"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://museum.ipsj.or.jp/en/computer/super/index.html",
+     "path": "",
+     "why": "IPSJ Computer Museum's Japanese supercomputer index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NEC_SX",
+     "path": "",
+     "why": "NEC SX generations"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet, Chinese and Indian national machines",
+   "why": "The sources are English-language and centred on US and Japanese vendors, so national-programme machines often lack a categorised article.",
+   "answers": [
+    {
+     "name": "PS-2000",
+     "aliases": [
+      "PS 2000",
+      "ПС-2000"
+     ]
+    },
+    {
+     "name": "M-10",
+     "aliases": [
+      "M-10 computer",
+      "М-10"
+     ]
+    },
+    {
+     "name": "M-13",
+     "aliases": [
+      "M-13 computer",
+      "М-13"
+     ]
+    },
+    {
+     "name": "MVS-100",
+     "aliases": [
+      "МВС-100"
+     ]
+    },
+    {
+     "name": "Yinhe-1",
+     "aliases": [
+      "Galaxy-1",
+      "Galaxy I",
+      "YH-1"
+     ]
+    },
+    {
+     "name": "Yinhe-2",
+     "aliases": [
+      "Galaxy-2",
+      "Galaxy II",
+      "YH-2"
+     ]
+    },
+    {
+     "name": "Dawning 1000",
+     "aliases": [
+      "Shuguang 1000",
+      "Dawning-1000"
+     ]
+    },
+    {
+     "name": "PARAM 8000",
+     "aliases": [
+      "PARAM",
+      "C-DAC PARAM 8000"
+     ]
+    },
+    {
+     "name": "PARAM 10000",
+     "aliases": [
+      "C-DAC PARAM 10000"
+     ]
+    },
+    {
+     "name": "Flosolver",
+     "aliases": [
+      "NAL Flosolver",
+      "Flosolver Mk1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Soviet computer systems",
+     "path": "",
+     "why": "Soviet machines by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Supercomputing_in_China",
+     "path": "",
+     "why": "Yinhe and Dawning history"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Supercomputing_in_India",
+     "path": "",
+     "why": "PARAM, Flosolver and other Indian machines"
+    }
+   ]
+  },
+  {
+   "kind": "University and laboratory parallel research prototypes",
+   "why": "These are known from architecture papers and project pages, and Wikipedia tends to file them as one-off computers or research projects.",
+   "answers": [
+    {
+     "name": "Stanford DASH",
+     "aliases": [
+      "DASH",
+      "DASH multiprocessor"
+     ]
+    },
+    {
+     "name": "MIT Alewife",
+     "aliases": [
+      "Alewife",
+      "Alewife machine"
+     ]
+    },
+    {
+     "name": "Cedar",
+     "aliases": [
+      "Illinois Cedar",
+      "Cedar multiprocessor"
+     ]
+    },
+    {
+     "name": "C.mmp",
+     "aliases": [
+      "Cmmp",
+      "CMU C.mmp"
+     ]
+    },
+    {
+     "name": "Cm*",
+     "aliases": [
+      "Cm star",
+      "CMU Cm*"
+     ]
+    },
+    {
+     "name": "IBM RP3",
+     "aliases": [
+      "RP3",
+      "Research Parallel Processor Prototype"
+     ]
+    },
+    {
+     "name": "Caltech Mark III",
+     "aliases": [
+      "Mark III Hypercube",
+      "Caltech/JPL Mark III"
+     ]
+    },
+    {
+     "name": "PASM",
+     "aliases": [
+      "Purdue PASM",
+      "PASM parallel processing system"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:One-of-a-kind computers",
+     "path": "",
+     "why": "files one-off research machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_shared_memory",
+     "path": "",
+     "why": "names shared-memory research machines"
+    }
+   ]
+  },
+  {
+   "kind": "Special-purpose scientific supercomputers",
+   "why": "Machines built for one problem, such as lattice QCD, N-body or chess, are filed under their science or application rather than as supercomputers.",
+   "answers": [
+    {
+     "name": "GRAPE-4",
+     "aliases": [
+      "Gravity Pipe 4",
+      "GRAPE 4"
+     ]
+    },
+    {
+     "name": "GRAPE-5",
+     "aliases": [
+      "Gravity Pipe 5",
+      "GRAPE 5"
+     ]
+    },
+    {
+     "name": "QCDSP",
+     "aliases": [
+      "QCD on DSPs",
+      "Columbia QCDSP"
+     ]
+    },
+    {
+     "name": "QCDPAX",
+     "aliases": [
+      "QCD-PAX"
+     ]
+    },
+    {
+     "name": "APE100",
+     "aliases": [
+      "APE-100",
+      "Quadrics APE100"
+     ]
+    },
+    {
+     "name": "GF11",
+     "aliases": [
+      "IBM GF11",
+      "GF-11"
+     ]
+    },
+    {
+     "name": "ACPMAPS",
+     "aliases": [
+      "Fermilab ACPMAPS"
+     ]
+    },
+    {
+     "name": "Deep Blue",
+     "aliases": [
+      "IBM Deep Blue"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Gravity_Pipe",
+     "path": "",
+     "why": "GRAPE family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/QCDOC",
+     "path": "",
+     "why": "covers the QCD machine lineage"
+    }
+   ]
+  },
+  {
+   "kind": "Commodity clusters and ASCI machines known by project name",
+   "why": "Late-1990s systems were named by labs rather than vendors, so model-based categories and most single-article listings omit them.",
+   "answers": [
+    {
+     "name": "ASCI Blue Pacific",
+     "aliases": [
+      "Blue Pacific",
+      "ASCI Blue-Pacific"
+     ]
+    },
+    {
+     "name": "ASCI Blue Mountain",
+     "aliases": [
+      "Blue Mountain"
+     ]
+    },
+    {
+     "name": "Loki",
+     "aliases": [
+      "Loki cluster",
+      "Los Alamos Loki"
+     ]
+    },
+    {
+     "name": "Hyglac",
+     "aliases": [
+      "Hyglac cluster"
+     ]
+    },
+    {
+     "name": "CPlant",
+     "aliases": [
+      "Computational Plant",
+      "Sandia CPlant"
+     ]
+    },
+    {
+     "name": "Stone Soupercomputer",
+     "aliases": [
+      "Stone SouperComputer",
+      "Oak Ridge Stone Soupercomputer"
+     ]
+    },
+    {
+     "name": "Chiba City",
+     "aliases": [
+      "Chiba City cluster",
+      "Argonne Chiba City"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.top500.org/lists/top500/list/1999/11/",
+     "path": "",
+     "why": "last pre-2000 list, includes ASCI systems and clusters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Advanced_Simulation_and_Computing_Program",
+     "path": "",
+     "why": "lists the ASCI machines"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-Cray fastest machines and early array processors",
+   "why": "Machines of the 1950s to 1970s are usually categorised as mainframes, vendor products or SIMD computers, outside the supercomputer categories.",
+   "answers": [
+    {
+     "name": "IBM 7030 Stretch",
+     "aliases": [
+      "IBM Stretch",
+      "Stretch",
+      "IBM 7030"
+     ]
+    },
+    {
+     "name": "UNIVAC LARC",
+     "aliases": [
+      "LARC",
+      "Livermore Advanced Research Computer"
+     ]
+    },
+    {
+     "name": "Atlas",
+     "aliases": [
+      "Ferranti Atlas",
+      "Manchester Atlas",
+      "Atlas Computer"
+     ]
+    },
+    {
+     "name": "IBM NORC",
+     "aliases": [
+      "NORC",
+      "Naval Ordnance Research Calculator"
+     ]
+    },
+    {
+     "name": "TI ASC",
+     "aliases": [
+      "Advanced Scientific Computer",
+      "Texas Instruments ASC"
+     ]
+    },
+    {
+     "name": "CDC Cyber 205",
+     "aliases": [
+      "Cyber 205",
+      "CYBER 205"
+     ]
+    },
+    {
+     "name": "CDC Cyber 203",
+     "aliases": [
+      "Cyber 203",
+      "CYBER 203"
+     ]
+    },
+    {
+     "name": "Goodyear STARAN",
+     "aliases": [
+      "STARAN"
+     ]
+    },
+    {
+     "name": "ICL DAP",
+     "aliases": [
+      "Distributed Array Processor",
+      "ICL Distributed Array Processor"
+     ]
+    },
+    {
+     "name": "PEPE",
+     "aliases": [
+      "Parallel Element Processing Ensemble",
+      "Burroughs PEPE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_supercomputing",
+     "path": "",
+     "why": "names the early machines in order"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transistorized computers",
+     "path": "",
+     "why": "files Stretch, LARC and Atlas era machines"
+    }
+   ]
+  }
+ ]
+}

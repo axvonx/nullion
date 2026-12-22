@@ -1,0 +1,472 @@
+{
+ "cid": "bus-standard",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Home computer and console expansion buses and ports",
+   "why": "Linux and FreeBSD drivers cover modern PC and server hardware, so the slot and port standards of 8- and 16-bit home micros never appear as driver directories.",
+   "answers": [
+    {
+     "name": "Commodore serial bus",
+     "aliases": [
+      "IEC bus",
+      "CBM-Bus",
+      "Commodore IEC"
+     ]
+    },
+    {
+     "name": "Atari SIO",
+     "aliases": [
+      "SIO",
+      "Serial Input/Output"
+     ]
+    },
+    {
+     "name": "Acorn Tube",
+     "aliases": [
+      "Tube"
+     ]
+    },
+    {
+     "name": "BBC 1MHz bus",
+     "aliases": [
+      "1MHz bus",
+      "One Megahertz Bus"
+     ]
+    },
+    {
+     "name": "Apple II peripheral slot",
+     "aliases": [
+      "Apple II slot",
+      "Apple II bus"
+     ]
+    },
+    {
+     "name": "MSX cartridge slot",
+     "aliases": [
+      "MSX slot",
+      "MSX bus"
+     ]
+    },
+    {
+     "name": "ECB bus",
+     "aliases": [
+      "Kontron ECB",
+      "Euro Card Bus"
+     ]
+    },
+    {
+     "name": "Commodore user port",
+     "aliases": [
+      "user port"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus",
+     "path": "",
+     "why": "MAME has one directory per emulated expansion bus"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "path": "",
+     "why": "broad bus listing"
+    }
+   ]
+  },
+  {
+   "kind": "Minicomputer and mainframe system buses and I/O channels",
+   "why": "Current kernels dropped or never had drivers for DEC, IBM and other pre-1990 vendor backplanes and channels.",
+   "answers": [
+    {
+     "name": "Unibus",
+     "aliases": [
+      "UNIBUS"
+     ]
+    },
+    {
+     "name": "Q-Bus",
+     "aliases": [
+      "Q-bus",
+      "QBus",
+      "LSI-11 bus"
+     ]
+    },
+    {
+     "name": "Massbus",
+     "aliases": [
+      "MASSBUS"
+     ]
+    },
+    {
+     "name": "VAXBI",
+     "aliases": [
+      "BI bus",
+      "VAX Bus Interconnect"
+     ]
+    },
+    {
+     "name": "XMI",
+     "aliases": [
+      "Extended Memory Interconnect"
+     ]
+    },
+    {
+     "name": "Omnibus",
+     "aliases": [
+      "PDP-8 Omnibus"
+     ]
+    },
+    {
+     "name": "Bus and Tag",
+     "aliases": [
+      "IBM channel",
+      "OEMI",
+      "Bus-and-Tag"
+     ]
+    },
+    {
+     "name": "ESCON",
+     "aliases": [
+      "Enterprise Systems Connection"
+     ]
+    },
+    {
+     "name": "S-100 bus",
+     "aliases": [
+      "S-100",
+      "IEEE 696",
+      "Altair bus"
+     ]
+    },
+    {
+     "name": "Multibus",
+     "aliases": [
+      "Intel Multibus",
+      "IEEE 796",
+      "Multibus II"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC defines old DEC and IBM buses"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "path": "",
+     "why": "includes historic backplanes"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus",
+     "path": "",
+     "why": "qbus, s100 and multibus directories"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial, instrumentation and physics backplanes",
+   "why": "Rack and test-equipment standards use embedded or vendor stacks, not mainline kernel driver trees.",
+   "answers": [
+    {
+     "name": "VXI",
+     "aliases": [
+      "VMEbus eXtensions for Instrumentation"
+     ]
+    },
+    {
+     "name": "PXI",
+     "aliases": [
+      "PCI eXtensions for Instrumentation",
+      "PXI Express"
+     ]
+    },
+    {
+     "name": "VPX",
+     "aliases": [
+      "VITA 46",
+      "OpenVPX"
+     ]
+    },
+    {
+     "name": "CAMAC",
+     "aliases": [
+      "IEEE 583"
+     ]
+    },
+    {
+     "name": "FASTBUS",
+     "aliases": [
+      "IEEE 960"
+     ]
+    },
+    {
+     "name": "STEbus",
+     "aliases": [
+      "IEEE 1000",
+      "STE bus"
+     ]
+    },
+    {
+     "name": "STD Bus",
+     "aliases": [
+      "STD-80",
+      "IEEE 961"
+     ]
+    },
+    {
+     "name": "Futurebus",
+     "aliases": [
+      "Futurebus+",
+      "IEEE 896"
+     ]
+    },
+    {
+     "name": "MicroTCA",
+     "aliases": [
+      "uTCA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "path": "",
+     "why": "lists industrial backplanes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bus_(computing)",
+     "path": "",
+     "why": "bus examples section"
+    }
+   ]
+  },
+  {
+   "kind": "On-chip SoC interconnect buses",
+   "why": "On-chip buses live in RTL and IP-vendor specs, and kernels rarely name them, apart from AMBA.",
+   "answers": [
+    {
+     "name": "Wishbone",
+     "aliases": [
+      "Wishbone bus"
+     ]
+    },
+    {
+     "name": "Avalon",
+     "aliases": [
+      "Avalon bus",
+      "Avalon-MM"
+     ]
+    },
+    {
+     "name": "CoreConnect",
+     "aliases": [
+      "IBM CoreConnect",
+      "PLB",
+      "OPB"
+     ]
+    },
+    {
+     "name": "TileLink",
+     "aliases": []
+    },
+    {
+     "name": "Advanced eXtensible Interface",
+     "aliases": [
+      "AXI",
+      "AXI4"
+     ]
+    },
+    {
+     "name": "Advanced High-performance Bus",
+     "aliases": [
+      "AHB"
+     ]
+    },
+    {
+     "name": "Advanced Peripheral Bus",
+     "aliases": [
+      "APB"
+     ]
+    },
+    {
+     "name": "Open Core Protocol",
+     "aliases": [
+      "OCP",
+      "OCP-IP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+     "path": "",
+     "why": "AXI, AHB and APB family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "path": "",
+     "why": "includes Wishbone and CoreConnect"
+    }
+   ]
+  },
+  {
+   "kind": "Recent chiplet and accelerator interconnects",
+   "why": "These are new or proprietary, so they have no upstream driver directory, or only patches that were never merged.",
+   "answers": [
+    {
+     "name": "UCIe",
+     "aliases": [
+      "Universal Chiplet Interconnect Express"
+     ]
+    },
+    {
+     "name": "UALink",
+     "aliases": [
+      "Ultra Accelerator Link"
+     ]
+    },
+    {
+     "name": "NVLink",
+     "aliases": [
+      "NVLink-C2C"
+     ]
+    },
+    {
+     "name": "Infinity Fabric",
+     "aliases": [
+      "AMD Infinity Fabric"
+     ]
+    },
+    {
+     "name": "CCIX",
+     "aliases": [
+      "Cache Coherent Interconnect for Accelerators"
+     ]
+    },
+    {
+     "name": "Gen-Z",
+     "aliases": [
+      "GenZ"
+     ]
+    },
+    {
+     "name": "OpenCAPI",
+     "aliases": [
+      "CAPI",
+      "Coherent Accelerator Processor Interface"
+     ]
+    },
+    {
+     "name": "Bunch of Wires",
+     "aliases": [
+      "BoW"
+     ]
+    },
+    {
+     "name": "Advanced Interface Bus",
+     "aliases": [
+      "AIB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/UCIe",
+     "path": "",
+     "why": "lists rival chiplet links"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "path": "",
+     "why": "includes CCIX, Gen-Z and OpenCAPI"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy disk and storage device interfaces",
+   "why": "Pre-SCSI and pre-ATA drive interfaces were removed from kernels or never had their own driver directories.",
+   "answers": [
+    {
+     "name": "ST-506",
+     "aliases": [
+      "ST-412",
+      "ST506"
+     ]
+    },
+    {
+     "name": "ESDI",
+     "aliases": [
+      "Enhanced Small Disk Interface"
+     ]
+    },
+    {
+     "name": "SMD",
+     "aliases": [
+      "Storage Module Device"
+     ]
+    },
+    {
+     "name": "IPI",
+     "aliases": [
+      "Intelligent Peripheral Interface"
+     ]
+    },
+    {
+     "name": "SASI",
+     "aliases": [
+      "Shugart Associates System Interface"
+     ]
+    },
+    {
+     "name": "Shugart bus",
+     "aliases": [
+      "SA-400 interface",
+      "Shugart interface"
+     ]
+    },
+    {
+     "name": "ACSI",
+     "aliases": [
+      "Atari Computer System Interface"
+     ]
+    },
+    {
+     "name": "HIPPI",
+     "aliases": [
+      "High Performance Parallel Interface"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines ST-506, ESDI, SMD and SASI"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+     "path": "",
+     "why": "enumerates drive interfaces"
+    }
+   ]
+  }
+ ]
+}

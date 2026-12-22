@@ -40,6 +40,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Described as a portable emulator and PC debugger; built-in debugger widely used."
+  },
+  {
+   "first_why": "Bochs is an emulator with built-in debugger; primarily an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "Described as a portable emulator and PC debugger; built-in debugger widely used."
   }
  ],
  "CDB": [
@@ -71,6 +81,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Memory scanner and debugger with breakpoints and stepping."
+  },
+  {
+   "first_why": "Cheat Engine is a memory scanner with a debugger; borderline kind.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "Memory scanner and debugger with breakpoints and stepping."
+  }
+ ],
+ "Chrome DevTools": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "Chrome DevTools includes a JavaScript debugger; a named suite, like Firebug, not an IDE."
   }
  ],
  "Chronon": [
@@ -80,6 +109,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Chronon was a real time-travel debugger for Java."
+  }
+ ],
+ "Firefox Developer Tools": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "Firefox Developer Tools includes a named JS debugger, Firebug/Venkman successor; browser debugger, not an IDE."
   }
  ],
  "IKARUS": [
@@ -197,6 +235,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "SID: Digital Research's Symbolic Instruction Debugger for CP/M"
+  },
+  {
+   "first_why": "SID exists as a Sun/Digital-era debugger name? Ambiguous; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "SID: Digital Research's Symbolic Instruction Debugger for CP/M"
   }
  ],
  "Script Debugger": [
@@ -218,6 +266,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): SID (SID (Symbolic Instruction Debugger) from Digital Research CP/M exists, but evidence shows only a disambiguation page and the name is ambiguous; rejected as unsure of the exact referent.)",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Late Night Software's AppleScript editor has breakpoints, stepping and variable inspection."
+  },
+  {
+   "first_why": "Script Debugger is a Mac AppleScript editor; Microsoft Script Debugger is a different real debugger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
    "why": "Late Night Software's AppleScript editor has breakpoints, stepping and variable inspection."
   }
  ],

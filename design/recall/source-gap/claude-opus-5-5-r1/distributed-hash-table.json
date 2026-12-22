@@ -1,0 +1,410 @@
+{
+ "cid": "distributed-hash-table",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Academic P2P overlay designs from research papers",
+   "why": "The plan reads Cassandra, kernel, postgres, redis and cpython code plus a hashing category, and none of these enumerate the 2000s DHT research literature.",
+   "answers": [
+    {
+     "name": "Symphony",
+     "aliases": [
+      "Symphony DHT"
+     ]
+    },
+    {
+     "name": "Kelips",
+     "aliases": []
+    },
+    {
+     "name": "P-Grid",
+     "aliases": [
+      "PGrid"
+     ]
+    },
+    {
+     "name": "Cycloid",
+     "aliases": []
+    },
+    {
+     "name": "Accordion",
+     "aliases": []
+    },
+    {
+     "name": "D1HT",
+     "aliases": []
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Mercury DHT"
+     ]
+    },
+    {
+     "name": "Canon",
+     "aliases": [
+      "Canon DHT",
+      "Crescendo"
+     ]
+    },
+    {
+     "name": "OneHop",
+     "aliases": [
+      "One-hop DHT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+     "path": "",
+     "why": "lists DHT protocols and implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed data storage",
+     "path": "",
+     "why": "articles on overlay designs"
+    }
+   ]
+  },
+  {
+   "kind": "Deployed file-sharing and anonymity network DHTs",
+   "why": "Consumer P2P networks such as eMule, Vuze, I2P and GNUnet are documented in protocol specs and wikis, not in database or OS source trees.",
+   "answers": [
+    {
+     "name": "Kad network",
+     "aliases": [
+      "Kad",
+      "KAD",
+      "eMule Kad"
+     ]
+    },
+    {
+     "name": "Overnet",
+     "aliases": []
+    },
+    {
+     "name": "Vuze DHT",
+     "aliases": [
+      "Azureus DHT"
+     ]
+    },
+    {
+     "name": "Mainline DHT",
+     "aliases": [
+      "BitTorrent DHT",
+      "MLDHT",
+      "BEP 5"
+     ]
+    },
+    {
+     "name": "R5N",
+     "aliases": [
+      "GNUnet R5N",
+      "GNUnet DHT"
+     ]
+    },
+    {
+     "name": "I2P NetDB",
+     "aliases": [
+      "I2P network database",
+      "floodfill NetDB"
+     ]
+    },
+    {
+     "name": "Tox DHT",
+     "aliases": []
+    },
+    {
+     "name": "Freenet",
+     "aliases": [
+      "Hyphanet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.bittorrent.org/beps/bep_0005.html",
+     "path": "",
+     "why": "Mainline DHT spec"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File sharing networks",
+     "path": "",
+     "why": "enumerates P2P networks with DHTs"
+    }
+   ]
+  },
+  {
+   "kind": "Web3 and libp2p-era DHTs and node discovery",
+   "why": "These are recent, and their specs live in blockchain and libp2p repositories that the plan never opens.",
+   "answers": [
+    {
+     "name": "libp2p Kad-DHT",
+     "aliases": [
+      "Kad-DHT",
+      "go-libp2p-kad-dht",
+      "IPFS DHT"
+     ]
+    },
+    {
+     "name": "discv4",
+     "aliases": [
+      "Ethereum Node Discovery v4"
+     ]
+    },
+    {
+     "name": "discv5",
+     "aliases": [
+      "Ethereum Node Discovery v5"
+     ]
+    },
+    {
+     "name": "Swarm",
+     "aliases": [
+      "Ethereum Swarm",
+      "Bzz"
+     ]
+    },
+    {
+     "name": "rrDHT",
+     "aliases": [
+      "Holochain DHT"
+     ]
+    },
+    {
+     "name": "HyperDHT",
+     "aliases": [
+      "Hyperswarm DHT"
+     ]
+    },
+    {
+     "name": "Pkarr",
+     "aliases": []
+    },
+    {
+     "name": "Storj Kademlia",
+     "aliases": [
+      "Storj DHT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ethereum/devp2p",
+     "path": "discv5",
+     "why": "discv5 specs"
+    },
+    {
+     "kind": "github",
+     "ref": "libp2p/specs",
+     "path": "kad-dht",
+     "why": "Kad-DHT spec"
+    },
+    {
+     "kind": "github",
+     "ref": "holepunchto/hyperdht",
+     "path": "README.md",
+     "why": "HyperDHT docs"
+    }
+   ]
+  },
+  {
+   "kind": "Named DHT implementations and toolkits",
+   "why": "Project names such as FreePastry and TomP2P appear on GitHub and SourceForge listings, not in the code trees or the hashing category that were harvested.",
+   "answers": [
+    {
+     "name": "FreePastry",
+     "aliases": []
+    },
+    {
+     "name": "Open Chord",
+     "aliases": [
+      "OpenChord"
+     ]
+    },
+    {
+     "name": "Bamboo",
+     "aliases": [
+      "Bamboo DHT"
+     ]
+    },
+    {
+     "name": "TomP2P",
+     "aliases": []
+    },
+    {
+     "name": "Overlay Weaver",
+     "aliases": []
+    },
+    {
+     "name": "Khashmir",
+     "aliases": []
+    },
+    {
+     "name": "Entangled",
+     "aliases": []
+    },
+    {
+     "name": "OpenDHT",
+     "aliases": []
+    },
+    {
+     "name": "OpenDHT (PlanetLab)",
+     "aliases": [
+      "OpenHash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/dht",
+     "path": "",
+     "why": "enumerates DHT projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+     "path": "",
+     "why": "implementations section"
+    }
+   ]
+  },
+  {
+   "kind": "Modern consistent-hashing and placement algorithms",
+   "why": "Recent load-balancer and storage placement schemes come from industry papers and proxy docs, not from the Wikipedia hashing category or the Cassandra partitioner files.",
+   "answers": [
+    {
+     "name": "Ketama",
+     "aliases": [
+      "libketama",
+      "ketama hashing"
+     ]
+    },
+    {
+     "name": "Multi-probe consistent hashing",
+     "aliases": [
+      "MPCH"
+     ]
+    },
+    {
+     "name": "Consistent hashing with bounded loads",
+     "aliases": [
+      "bounded-load consistent hashing"
+     ]
+    },
+    {
+     "name": "AnchorHash",
+     "aliases": []
+    },
+    {
+     "name": "DxHash",
+     "aliases": []
+    },
+    {
+     "name": "MementoHash",
+     "aliases": []
+    },
+    {
+     "name": "CRUSH",
+     "aliases": [
+      "Ceph CRUSH",
+      "Controlled Replication Under Scalable Hashing"
+     ]
+    },
+    {
+     "name": "Ring hash",
+     "aliases": [
+      "Envoy ring hash",
+      "ring_hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/load_balancers",
+     "path": "",
+     "why": "ring hash, Maglev"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Consistent_hashing",
+     "path": "",
+     "why": "variants and uses"
+    }
+   ]
+  },
+  {
+   "kind": "Hash-partitioned production data stores beyond Cassandra",
+   "why": "The only database listing is Cassandra's own dht package, so other vendors' Dynamo-style hash rings are not seen.",
+   "answers": [
+    {
+     "name": "ScyllaDB",
+     "aliases": [
+      "Scylla"
+     ]
+    },
+    {
+     "name": "Amazon DynamoDB",
+     "aliases": [
+      "DynamoDB"
+     ]
+    },
+    {
+     "name": "Project Voldemort",
+     "aliases": [
+      "Voldemort"
+     ]
+    },
+    {
+     "name": "Riak KV",
+     "aliases": [
+      "Riak"
+     ]
+    },
+    {
+     "name": "Aerospike",
+     "aliases": []
+    },
+    {
+     "name": "Infinispan",
+     "aliases": []
+    },
+    {
+     "name": "Hazelcast",
+     "aliases": [
+      "Hazelcast IMDG"
+     ]
+    },
+    {
+     "name": "Couchbase vBuckets",
+     "aliases": [
+      "vBucket"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed data stores",
+     "path": "",
+     "why": "enumerates distributed stores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dynamo_(storage_system)",
+     "path": "",
+     "why": "Dynamo-derived systems"
+    }
+   ]
+  }
+ ]
+}

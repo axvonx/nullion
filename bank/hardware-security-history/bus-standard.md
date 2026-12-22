@@ -7,6 +7,7 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - HDMI | High-Definition Multimedia Interface | HDMI 1.0 | HDMI 1.0 [ 64 ] | HDMI 1.3 | HDMI 1.3 [ 66 ] | HDMI 2.0 | HDMI 2.0 [ 67 ] | HDMI 2.1 | HDMI 2.1 [ 68 ] | HDMI 2.2 | HDMI 2.2 [ 70 ] (auto)
 - Lightning | Apple Lightning | Lightning connector | Lightning interface | 8 pin Lightning connector (auto)
 - VGA | Video Graphics Array | D-Sub 15 | IBM VGA | IBM Video Graphics Array (auto)
+- Bluetooth (auto)
 
 ## Null pointer exception
 - I2C | I²C | IIC | I2C bus | Inter-Integrated Circuit | i-squared-c | Philips I²C | Two-Wire Interface | Two-Wire Serial Interface (auto)
@@ -102,7 +103,7 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - UCIe | Universal Chiplet Interconnect Express (auto)
 - USB On-The-Go | OTG (auto)
 - AC'97 | Audio Codec 97 (auto)
-- Fibre Channel over Ethernet (auto)
+- Fibre Channel over Ethernet | FCoE (auto)
 - xHCI | Extensible Host Controller Interface (auto)
 
 ## Race condition
@@ -139,7 +140,7 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - HP-IL | Hewlett-Packard Interface Loop (auto)
 - HiSLIP | High Speed LAN Instrument Protocol (auto)
 - IPI (auto)
-- Infinity Fabric (auto)
+- Infinity Fabric | AMD Infinity Fabric (auto)
 - Intel High Definition Audio | Intel HD Audio (auto)
 - Intel Ultra Path Interconnect | UPI (auto)
 - Micro Channel Architecture (MCA) | MCA 32-bit/10 MHz (auto)
@@ -223,6 +224,7 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - General-Purpose Serial Interface | GPSI (auto)
 - PICMG 1.1 (auto)
 - PICMG 1.2 (auto)
+- Synchronous Serial Interface (auto)
 
 ## Heisenbug
 - IndustryPack | ipack (auto)
@@ -304,7 +306,7 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - BiSS interface (auto)
 - Bus SCS (auto)
 - byteflight (auto)
-- CNVi (auto)
+- CNVi | Connectivity Integration (auto)
 - CRUVI FPGA card (auto)
 - ccTalk (auto)
 - Channel Link (auto)
@@ -314,7 +316,7 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - Digital Control Bus (auto)
 - Digital Storage Systems Interconnect (auto)
 - EnergyBus (auto)
-- ExpEther (auto)
+- ExpEther | Expansion Ethernet (auto)
 - FMC | FPGA Mezzanine Card | FMC – FPGA Mezzanine Card (auto)
 - GeoPort (auto)
 - H.100 (auto)
@@ -337,7 +339,7 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - V-by-One US (auto)
 - VLYNQ | TI VLYNQ (auto)
 - VirtualLink (auto)
-- RSGMII (auto)
+- RSGMII | Reduced Serial Gigabit Media Independent Interface (auto)
 - IFSP (auto)
 - JESD204B (auto)
 - PICMG 2.11 (auto)
@@ -358,7 +360,6 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - Bluetooth 3.0 (suggested: race)
 - Bluetooth 4.0 (suggested: leak)
 - Bluetooth 5.0 (suggested: leak)
-- FCoE (suggested: leak)
 - IEEE 1394 (FireWire) | IEEE 1394 interface (suggested: npe)
 - LVDS Display Interface (suggested: heisenbug)
 - M-Bus (Meter-Bus) | Meter-Bus (suggested: race)
@@ -373,4 +374,3 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - MDB (Multi-Drop Bus) | Multi-Drop Bus / Internal Communication Protocol (suggested: race)
 - OPS (Open Pluggable Specification) | Open Pluggable Specification (suggested: heisenbug)
 - PMC (PCI Mezzanine Card) | PCI Mezzanine Card (suggested: leak)
-- Synchronous Serial Interface (suggested: race)

@@ -40,6 +40,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Named placement heuristic; Borg scores machines best-fit for cluster scheduling"
+  },
+  {
+   "first_why": "Bin-packing heuristic; scope names bin-packing as in Borg, but this is a generic algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:20 UTC",
+   "why": "Named placement heuristic; Borg scores machines best-fit for cluster scheduling"
   }
  ],
  "Bin-packing scheduling": [
@@ -62,6 +72,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Scope explicitly lists bin-packing as in Borg under cluster scheduling"
+  },
+  {
+   "first_why": "Scope lists bin-packing as in Borg; generic name, not a distinct named algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:20 UTC",
+   "why": "Scope explicitly lists bin-packing as in Borg under cluster scheduling"
   }
  ],
  "CapacityScheduler": [
@@ -71,6 +91,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Hadoop YARN CapacityScheduler is a named job scheduler implementation with a capacity algorithm."
+  },
+  {
+   "first_why": "Real Hadoop YARN scheduler policy, but may count as a product name under scope Out.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:20 UTC",
+   "why": "Hadoop YARN's pluggable capacity-queue policy: a named scheduler within a real system"
   }
  ],
  "Credit2": [

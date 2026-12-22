@@ -1,0 +1,571 @@
+{
+ "cid": "stream-processing-system",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Research prototypes from database and systems papers",
+   "why": "Wikipedia streaming categories and source trees do not list academic systems known mainly from SIGMOD, VLDB, SOSP or CIDR papers.",
+   "answers": [
+    {
+     "name": "NiagaraCQ",
+     "aliases": [
+      "Niagara"
+     ]
+    },
+    {
+     "name": "Cayuga",
+     "aliases": [
+      "Cornell Cayuga"
+     ]
+    },
+    {
+     "name": "SASE",
+     "aliases": [
+      "SASE+"
+     ]
+    },
+    {
+     "name": "SEEP",
+     "aliases": []
+    },
+    {
+     "name": "TimeStream",
+     "aliases": [
+      "Microsoft TimeStream"
+     ]
+    },
+    {
+     "name": "StreamScope",
+     "aliases": [
+      "StreamS"
+     ]
+    },
+    {
+     "name": "StreamBox",
+     "aliases": []
+    },
+    {
+     "name": "BriskStream",
+     "aliases": []
+    },
+    {
+     "name": "NebulaStream",
+     "aliases": [
+      "NES"
+     ]
+    },
+    {
+     "name": "Drizzle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2008.00842",
+     "path": "",
+     "why": "survey on the evolution of stream processing systems"
+    },
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "lists streaming engines and papers"
+    }
+   ]
+  },
+  {
+   "kind": "Recent open-source engines in Python, Rust and Go",
+   "why": "The sources are encyclopedic categories and old C-family trees, so recent GitHub-born projects outside the JVM are absent.",
+   "answers": [
+    {
+     "name": "Bytewax",
+     "aliases": []
+    },
+    {
+     "name": "Arroyo",
+     "aliases": [
+      "ArroyoSystems"
+     ]
+    },
+    {
+     "name": "Faust",
+     "aliases": [
+      "faust-streaming",
+      "Robinhood Faust"
+     ]
+    },
+    {
+     "name": "Quix Streams",
+     "aliases": [
+      "Quix",
+      "quixstreams"
+     ]
+    },
+    {
+     "name": "Pathway",
+     "aliases": []
+    },
+    {
+     "name": "Benthos",
+     "aliases": [
+      "Redpanda Connect"
+     ]
+    },
+    {
+     "name": "Numaflow",
+     "aliases": []
+    },
+    {
+     "name": "Goka",
+     "aliases": []
+    },
+    {
+     "name": "Wallaroo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "curated engine and library list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/stream-processing",
+     "path": "",
+     "why": "GitHub projects tagged stream-processing"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial complex event processing products",
+   "why": "Proprietary enterprise and finance products have no source in the listed trees and are filed under event processing, not streaming media.",
+   "answers": [
+    {
+     "name": "TIBCO StreamBase",
+     "aliases": [
+      "StreamBase",
+      "TIBCO Streaming"
+     ]
+    },
+    {
+     "name": "Apama",
+     "aliases": [
+      "Progress Apama",
+      "Software AG Apama"
+     ]
+    },
+    {
+     "name": "IBM InfoSphere Streams",
+     "aliases": [
+      "IBM Streams",
+      "System S"
+     ]
+    },
+    {
+     "name": "Microsoft StreamInsight",
+     "aliases": [
+      "StreamInsight"
+     ]
+    },
+    {
+     "name": "SAP Event Stream Processor",
+     "aliases": [
+      "Sybase ESP",
+      "SAP ESP"
+     ]
+    },
+    {
+     "name": "Coral8",
+     "aliases": []
+    },
+    {
+     "name": "SQLstream",
+     "aliases": [
+      "SQLstream Blaze"
+     ]
+    },
+    {
+     "name": "Oracle Event Processing",
+     "aliases": [
+      "Oracle CEP",
+      "Oracle Complex Event Processing"
+     ]
+    },
+    {
+     "name": "TIBCO BusinessEvents",
+     "aliases": [
+      "BusinessEvents"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Complex_event_processing",
+     "path": "",
+     "why": "covers CEP vendors and products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Event_stream_processing",
+     "path": "",
+     "why": "covers event stream processing products"
+    }
+   ]
+  },
+  {
+   "kind": "In-house systems at large internet companies",
+   "why": "These are described in company papers and engineering blogs, which none of the current sources index.",
+   "answers": [
+    {
+     "name": "Puma",
+     "aliases": [
+      "Facebook Puma"
+     ]
+    },
+    {
+     "name": "Stylus",
+     "aliases": [
+      "Facebook Stylus"
+     ]
+    },
+    {
+     "name": "Turbine",
+     "aliases": [
+      "Facebook Turbine"
+     ]
+    },
+    {
+     "name": "Photon",
+     "aliases": [
+      "Google Photon"
+     ]
+    },
+    {
+     "name": "Mantis",
+     "aliases": [
+      "Netflix Mantis"
+     ]
+    },
+    {
+     "name": "JStorm",
+     "aliases": [
+      "Alibaba JStorm"
+     ]
+    },
+    {
+     "name": "Blink",
+     "aliases": [
+      "Alibaba Blink"
+     ]
+    },
+    {
+     "name": "Muppet",
+     "aliases": [
+      "MUPD8",
+      "Mupd8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://research.facebook.com/publications/realtime-data-processing-at-facebook/",
+     "path": "",
+     "why": "describes Puma, Stylus and related systems"
+    },
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "includes company-released engines"
+    }
+   ]
+  },
+  {
+   "kind": "Streaming databases and incremental view engines",
+   "why": "They are classed as databases and are mostly recent startups or research, so streaming categories and the postgres and redis trees miss them.",
+   "answers": [
+    {
+     "name": "PipelineDB",
+     "aliases": []
+    },
+    {
+     "name": "Timeplus",
+     "aliases": [
+      "Timeplus Proton",
+      "Proton"
+     ]
+    },
+    {
+     "name": "Feldera",
+     "aliases": []
+    },
+    {
+     "name": "DBSP",
+     "aliases": []
+    },
+    {
+     "name": "Noria",
+     "aliases": []
+    },
+    {
+     "name": "ReadySet",
+     "aliases": []
+    },
+    {
+     "name": "DBToaster",
+     "aliases": []
+    },
+    {
+     "name": "HStreamDB",
+     "aliases": [
+      "HStream"
+     ]
+    },
+    {
+     "name": "Epsio",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "has streaming database entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/streaming-database",
+     "path": "",
+     "why": "projects tagged streaming-database"
+    }
+   ]
+  },
+  {
+   "kind": "In-process reactive and functional stream libraries",
+   "why": "They live in language package ecosystems such as Maven, Hex and Hackage, not in the C, C++ and Python trees harvested.",
+   "answers": [
+    {
+     "name": "RxJava",
+     "aliases": [
+      "ReactiveX",
+      "Rx"
+     ]
+    },
+    {
+     "name": "RxJS",
+     "aliases": []
+    },
+    {
+     "name": "FS2",
+     "aliases": [
+      "Functional Streams for Scala",
+      "scalaz-stream"
+     ]
+    },
+    {
+     "name": "ZIO Streams",
+     "aliases": [
+      "ZStream"
+     ]
+    },
+    {
+     "name": "Monix",
+     "aliases": []
+    },
+    {
+     "name": "Apache Pekko Streams",
+     "aliases": [
+      "Pekko Streams"
+     ]
+    },
+    {
+     "name": "Broadway",
+     "aliases": [
+      "Elixir Broadway"
+     ]
+    },
+    {
+     "name": "GenStage",
+     "aliases": [
+      "gen_stage"
+     ]
+    },
+    {
+     "name": "SmallRye Mutiny",
+     "aliases": [
+      "Mutiny"
+     ]
+    },
+    {
+     "name": "Streamz",
+     "aliases": [
+      "python-streamz"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://reactivex.io/languages.html",
+     "path": "",
+     "why": "enumerates the ReactiveX implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "lauris/awesome-scala",
+     "path": "README.md",
+     "why": "lists Scala streaming and reactive libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "has a streaming library section"
+    }
+   ]
+  },
+  {
+   "kind": "Managed cloud and vendor streaming platforms",
+   "why": "Hosted services are named in vendor docs and marketing pages, not in source trees or streaming media categories.",
+   "answers": [
+    {
+     "name": "Amazon Kinesis Data Analytics",
+     "aliases": [
+      "Kinesis Data Analytics",
+      "Kinesis Analytics"
+     ]
+    },
+    {
+     "name": "Ververica Platform",
+     "aliases": [
+      "Ververica",
+      "dA Platform"
+     ]
+    },
+    {
+     "name": "Confluent Cloud for Apache Flink",
+     "aliases": [
+      "Confluent Flink"
+     ]
+    },
+    {
+     "name": "Decodable",
+     "aliases": []
+    },
+    {
+     "name": "DeltaStream",
+     "aliases": []
+    },
+    {
+     "name": "Striim",
+     "aliases": []
+    },
+    {
+     "name": "Cloudera Streaming Analytics",
+     "aliases": [
+      "CSA"
+     ]
+    },
+    {
+     "name": "Delta Live Tables",
+     "aliases": [
+      "DLT",
+      "Databricks Delta Live Tables"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://flink.apache.org/what-is-flink/powered-by/",
+     "path": "",
+     "why": "lists vendors and users running Flink"
+    },
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "includes managed and commercial platforms"
+    }
+   ]
+  },
+  {
+   "kind": "IoT, edge and visual dataflow tools",
+   "why": "These are filed under IoT or data integration, so stream processing and streaming media headings do not reach them.",
+   "answers": [
+    {
+     "name": "eKuiper",
+     "aliases": [
+      "LF Edge eKuiper",
+      "EMQ X Kuiper",
+      "Kuiper"
+     ]
+    },
+    {
+     "name": "Apache Edgent",
+     "aliases": [
+      "Edgent",
+      "Apache Quarks"
+     ]
+    },
+    {
+     "name": "Apache NiFi",
+     "aliases": [
+      "NiFi"
+     ]
+    },
+    {
+     "name": "Apache MiNiFi",
+     "aliases": [
+      "MiNiFi"
+     ]
+    },
+    {
+     "name": "Apache StreamPipes",
+     "aliases": [
+      "StreamPipes"
+     ]
+    },
+    {
+     "name": "Node-RED",
+     "aliases": [
+      "NodeRED"
+     ]
+    },
+    {
+     "name": "TinyDB",
+     "aliases": []
+    },
+    {
+     "name": "Spring Cloud Data Flow",
+     "aliases": [
+      "SCDF",
+      "Spring XD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html?category",
+     "path": "",
+     "why": "Apache projects by category"
+    },
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "has IoT and data pipeline entries"
+    }
+   ]
+  }
+ ]
+}

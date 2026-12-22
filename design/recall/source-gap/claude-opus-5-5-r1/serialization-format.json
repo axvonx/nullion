@@ -1,0 +1,508 @@
+{
+ "cid": "serialization-format",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "newer config and human-friendly text formats",
+   "why": "The CPython, folly, abseil, rust and postgres trees and the Wikipedia comparison page favour established interchange formats over recent or ecosystem-specific configuration notations.",
+   "answers": [
+    {
+     "name": "HOCON",
+     "aliases": [
+      "Human-Optimized Config Object Notation"
+     ]
+    },
+    {
+     "name": "HCL",
+     "aliases": [
+      "HashiCorp Configuration Language"
+     ]
+    },
+    {
+     "name": "Hjson",
+     "aliases": [
+      "Human JSON"
+     ]
+    },
+    {
+     "name": "JSONC",
+     "aliases": [
+      "JSON with Comments"
+     ]
+    },
+    {
+     "name": "KDL",
+     "aliases": [
+      "KDL Document Language",
+      "Cuddly Data Language"
+     ]
+    },
+    {
+     "name": "RON",
+     "aliases": [
+      "Rusty Object Notation"
+     ]
+    },
+    {
+     "name": "NestedText",
+     "aliases": []
+    },
+    {
+     "name": "StrictYAML",
+     "aliases": []
+    },
+    {
+     "name": "SDLang",
+     "aliases": [
+      "Simple Declarative Language",
+      "SDL"
+     ]
+    },
+    {
+     "name": "OGDL",
+     "aliases": [
+      "Ordered Graph Data Language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists HOCON, HCL, JSON with Comments, KDL and similar data languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "enumerates many niche data notations"
+    }
+   ]
+  },
+  {
+   "kind": "columnar and scientific data file formats",
+   "why": "These are storage formats from big-data and science domains, which general serialization comparisons and the language and runtime source trees rarely mention.",
+   "answers": [
+    {
+     "name": "Apache Parquet",
+     "aliases": [
+      "Parquet"
+     ]
+    },
+    {
+     "name": "Apache ORC",
+     "aliases": [
+      "ORC",
+      "Optimized Row Columnar"
+     ]
+    },
+    {
+     "name": "Apache Arrow IPC",
+     "aliases": [
+      "Arrow IPC",
+      "Arrow"
+     ]
+    },
+    {
+     "name": "Feather",
+     "aliases": []
+    },
+    {
+     "name": "HDF5",
+     "aliases": [
+      "Hierarchical Data Format",
+      "HDF"
+     ]
+    },
+    {
+     "name": "NetCDF",
+     "aliases": [
+      "Network Common Data Form"
+     ]
+    },
+    {
+     "name": "FITS",
+     "aliases": [
+      "Flexible Image Transport System"
+     ]
+    },
+    {
+     "name": "Zarr",
+     "aliases": []
+    },
+    {
+     "name": "GRIB",
+     "aliases": [
+      "GRIdded Binary"
+     ]
+    },
+    {
+     "name": "Common Data Format",
+     "aliases": [
+      "CDF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.links.txt",
+     "path": "",
+     "why": "includes scientific data formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Earth sciences data formats",
+     "path": "",
+     "why": "NetCDF, GRIB, HDF and similar"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Software Foundation projects",
+     "path": "",
+     "why": "Parquet, ORC, Arrow"
+    }
+   ]
+  },
+  {
+   "kind": "RDF and linked-data serializations",
+   "why": "Semantic-web syntaxes are categorized under RDF rather than data serialization, and the code trees do not implement them.",
+   "answers": [
+    {
+     "name": "Turtle",
+     "aliases": [
+      "Terse RDF Triple Language",
+      "TTL"
+     ]
+    },
+    {
+     "name": "N-Triples",
+     "aliases": [
+      "NTriples"
+     ]
+    },
+    {
+     "name": "N-Quads",
+     "aliases": [
+      "NQuads"
+     ]
+    },
+    {
+     "name": "TriG",
+     "aliases": []
+    },
+    {
+     "name": "Notation3",
+     "aliases": [
+      "N3"
+     ]
+    },
+    {
+     "name": "JSON-LD",
+     "aliases": [
+      "JSON for Linking Data"
+     ]
+    },
+    {
+     "name": "RDFa",
+     "aliases": []
+    },
+    {
+     "name": "HDT",
+     "aliases": [
+      "Header Dictionary Triples"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Resource Description Framework",
+     "path": "",
+     "why": "lists RDF syntaxes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Turtle and JSON-LD entries"
+    }
+   ]
+  },
+  {
+   "kind": "geospatial encodings",
+   "why": "GIS formats sit under geography categories and outside the source trees.",
+   "answers": [
+    {
+     "name": "GeoJSON",
+     "aliases": []
+    },
+    {
+     "name": "TopoJSON",
+     "aliases": []
+    },
+    {
+     "name": "Well-known text",
+     "aliases": [
+      "WKT"
+     ]
+    },
+    {
+     "name": "Well-known binary",
+     "aliases": [
+      "WKB"
+     ]
+    },
+    {
+     "name": "GML",
+     "aliases": [
+      "Geography Markup Language"
+     ]
+    },
+    {
+     "name": "KML",
+     "aliases": [
+      "Keyhole Markup Language"
+     ]
+    },
+    {
+     "name": "FlatGeobuf",
+     "aliases": []
+    },
+    {
+     "name": "Geobuf",
+     "aliases": []
+    },
+    {
+     "name": "GPX",
+     "aliases": [
+      "GPS Exchange Format"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-geojson",
+     "path": "",
+     "why": "GeoJSON, TopoJSON, Geobuf and related formats"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-geospatial",
+     "path": "",
+     "why": "lists GIS data formats"
+    }
+   ]
+  },
+  {
+   "kind": "industry message and EDI formats",
+   "why": "Finance, health and trade standards belong to vertical domains that general computing sources do not cover.",
+   "answers": [
+    {
+     "name": "EDIFACT",
+     "aliases": [
+      "UN/EDIFACT"
+     ]
+    },
+    {
+     "name": "ANSI X12",
+     "aliases": [
+      "X12",
+      "ASC X12"
+     ]
+    },
+    {
+     "name": "HL7 v2",
+     "aliases": [
+      "HL7"
+     ]
+    },
+    {
+     "name": "FIX tagvalue",
+     "aliases": [
+      "FIX",
+      "Financial Information eXchange"
+     ]
+    },
+    {
+     "name": "FAST protocol",
+     "aliases": [
+      "FIX Adapted for STreaming",
+      "FAST"
+     ]
+    },
+    {
+     "name": "ISO 8583",
+     "aliases": []
+    },
+    {
+     "name": "SWIFT MT",
+     "aliases": [
+      "SWIFT MT messages"
+     ]
+    },
+    {
+     "name": "ISO 20022",
+     "aliases": [
+      "MX messages"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic data interchange",
+     "path": "",
+     "why": "EDIFACT, X12 and similar"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Electronic_data_interchange",
+     "path": "",
+     "why": "names the EDI standards"
+    }
+   ]
+  },
+  {
+   "kind": "blockchain and smart-contract encodings",
+   "why": "These recent formats are crypto-specific and appear only in blockchain project specs.",
+   "answers": [
+    {
+     "name": "RLP",
+     "aliases": [
+      "Recursive Length Prefix"
+     ]
+    },
+    {
+     "name": "SSZ",
+     "aliases": [
+      "SimpleSerialize",
+      "Simple Serialize"
+     ]
+    },
+    {
+     "name": "Borsh",
+     "aliases": [
+      "Binary Object Representation Serializer for Hashing"
+     ]
+    },
+    {
+     "name": "SCALE codec",
+     "aliases": [
+      "SCALE",
+      "Simple Concatenated Aggregate Little-Endian"
+     ]
+    },
+    {
+     "name": "Ethereum ABI encoding",
+     "aliases": [
+      "Contract ABI encoding",
+      "Solidity ABI"
+     ]
+    },
+    {
+     "name": "BCS",
+     "aliases": [
+      "Binary Canonical Serialization"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ethereum/consensus-specs",
+     "path": "ssz/simple-serialize.md",
+     "why": "SSZ spec"
+    },
+    {
+     "kind": "github",
+     "ref": "near/borsh",
+     "path": "README.md",
+     "why": "Borsh spec"
+    }
+   ]
+  },
+  {
+   "kind": "platform and app-specific wire formats",
+   "why": "Formats tied to a single platform, game or runtime are outside the five sampled trees and rarely make general comparisons.",
+   "answers": [
+    {
+     "name": "NBT",
+     "aliases": [
+      "Named Binary Tag"
+     ]
+    },
+    {
+     "name": "Valve KeyValues",
+     "aliases": [
+      "VDF",
+      "KeyValues"
+     ]
+    },
+    {
+     "name": "GVariant",
+     "aliases": []
+    },
+    {
+     "name": "D-Bus wire format",
+     "aliases": [
+      "D-Bus marshalling"
+     ]
+    },
+    {
+     "name": "Erlang External Term Format",
+     "aliases": [
+      "ETF",
+      "External Term Format"
+     ]
+    },
+    {
+     "name": "gob",
+     "aliases": [
+      "encoding/gob"
+     ]
+    },
+    {
+     "name": "Postcard",
+     "aliases": []
+    },
+    {
+     "name": "Binary plist",
+     "aliases": [
+      "bplist"
+     ]
+    },
+    {
+     "name": "OpenStep property list",
+     "aliases": [
+      "NeXTSTEP plist",
+      "ASCII plist"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/encoding/gob/doc.go",
+     "why": "gob format spec"
+    },
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "",
+     "why": "GVariant and D-Bus marshalling"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/libmagic",
+     "path": "magic/Magdir",
+     "why": "magic signatures for bplist, NBT and similar"
+    }
+   ]
+  }
+ ]
+}

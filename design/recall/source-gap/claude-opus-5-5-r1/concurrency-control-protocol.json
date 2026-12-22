@@ -1,0 +1,436 @@
+{
+ "cid": "concurrency-control-protocol",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "In-memory OLTP research protocols (2013 onward)",
+   "why": "The sources are production engine code and Wikipedia categories, so academic main-memory protocols that never got a wiki article or shipped in Postgres, RocksDB or CockroachDB are missed.",
+   "answers": [
+    {
+     "name": "TicToc",
+     "aliases": [
+      "TicToc OCC"
+     ]
+    },
+    {
+     "name": "Silo",
+     "aliases": [
+      "Silo OCC"
+     ]
+    },
+    {
+     "name": "Hekaton MVCC",
+     "aliases": [
+      "Hekaton",
+      "Hekaton optimistic MVCC"
+     ]
+    },
+    {
+     "name": "MOCC",
+     "aliases": [
+      "mostly-optimistic concurrency control"
+     ]
+    },
+    {
+     "name": "Cicada",
+     "aliases": [
+      "Cicada MVCC"
+     ]
+    },
+    {
+     "name": "ERMIA",
+     "aliases": []
+    },
+    {
+     "name": "BOHM",
+     "aliases": [
+      "Bohm"
+     ]
+    },
+    {
+     "name": "Very Lightweight Locking",
+     "aliases": [
+      "VLL"
+     ]
+    },
+    {
+     "name": "HyPer MVCC",
+     "aliases": [
+      "fast serializable MVCC",
+      "precision locking MVCC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "yxymit/DBx1000",
+     "path": "concurrency_control",
+     "why": "one file per protocol: silo, tictoc, hekaton, vll, occ, ts, mvcc"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency control algorithms",
+     "path": "",
+     "why": "cross-check which ones already have articles"
+    }
+   ]
+  },
+  {
+   "kind": "Software transactional memory algorithms",
+   "why": "GCC libitm only names its own internal methods (ml_wt, gl_wt, serial), and the wiki concurrency categories hardly cover the STM literature.",
+   "answers": [
+    {
+     "name": "TL2",
+     "aliases": [
+      "Transactional Locking II"
+     ]
+    },
+    {
+     "name": "NOrec",
+     "aliases": [
+      "no ownership records"
+     ]
+    },
+    {
+     "name": "SwissTM",
+     "aliases": []
+    },
+    {
+     "name": "TinySTM",
+     "aliases": []
+    },
+    {
+     "name": "DSTM",
+     "aliases": [
+      "Dynamic Software Transactional Memory"
+     ]
+    },
+    {
+     "name": "RSTM",
+     "aliases": [
+      "Rochester STM"
+     ]
+    },
+    {
+     "name": "LSA",
+     "aliases": [
+      "Lazy Snapshot Algorithm",
+      "LSA-STM"
+     ]
+    },
+    {
+     "name": "JVSTM",
+     "aliases": [
+      "Java Versioned STM"
+     ]
+    },
+    {
+     "name": "McRT-STM",
+     "aliases": [
+      "McRT STM"
+     ]
+    },
+    {
+     "name": "TML",
+     "aliases": [
+      "Transactional Mutex Locks"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Transactional memory",
+     "path": "",
+     "why": "enumerates STM implementations and algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+     "path": "",
+     "why": "implementations section lists named STMs"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed and deterministic transaction protocols",
+   "why": "CockroachDB's concurrency package covers only its own scheme, and the wiki categories omit most protocols from the distributed-database literature.",
+   "answers": [
+    {
+     "name": "Calvin",
+     "aliases": [
+      "Calvin deterministic"
+     ]
+    },
+    {
+     "name": "Percolator",
+     "aliases": [
+      "Percolator transactions"
+     ]
+    },
+    {
+     "name": "MaaT",
+     "aliases": [
+      "MaaT timestamp allocation"
+     ]
+    },
+    {
+     "name": "Sundial",
+     "aliases": []
+    },
+    {
+     "name": "TAPIR",
+     "aliases": [
+      "Transactional Application Protocol for Inconsistent Replication"
+     ]
+    },
+    {
+     "name": "Clock-SI",
+     "aliases": [
+      "Clock SI"
+     ]
+    },
+    {
+     "name": "Janus",
+     "aliases": []
+    },
+    {
+     "name": "Aria",
+     "aliases": [
+      "Aria deterministic"
+     ]
+    },
+    {
+     "name": "SLOG",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mitdbg/deneva",
+     "path": "concurrency_control",
+     "why": "implements calvin, maat, occ, mvcc, ts, twopl side by side"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency control algorithms",
+     "path": "",
+     "why": "check overlap"
+    }
+   ]
+  },
+  {
+   "kind": "Textbook 2PL, timestamp and deadlock-rule variants",
+   "why": "The sources work at article and code-module level, so named one-rule variants that live inside textbook sections or a single article are never listed as entries.",
+   "answers": [
+    {
+     "name": "strict two-phase locking",
+     "aliases": [
+      "strict 2PL",
+      "S2PL"
+     ]
+    },
+    {
+     "name": "strong strict two-phase locking",
+     "aliases": [
+      "SS2PL",
+      "rigorous two-phase locking",
+      "rigorous 2PL"
+     ]
+    },
+    {
+     "name": "conservative two-phase locking",
+     "aliases": [
+      "static 2PL",
+      "C2PL"
+     ]
+    },
+    {
+     "name": "two-version two-phase locking",
+     "aliases": [
+      "2V2PL"
+     ]
+    },
+    {
+     "name": "multiversion two-phase locking",
+     "aliases": [
+      "MV2PL"
+     ]
+    },
+    {
+     "name": "Thomas write rule",
+     "aliases": []
+    },
+    {
+     "name": "wait-die",
+     "aliases": [
+      "wait/die"
+     ]
+    },
+    {
+     "name": "wound-wait",
+     "aliases": [
+      "wound/wait"
+     ]
+    },
+    {
+     "name": "multiple granularity locking",
+     "aliases": [
+      "MGL",
+      "multigranularity locking",
+      "intention locking"
+     ]
+    },
+    {
+     "name": "serialization graph testing",
+     "aliases": [
+      "SGT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Two-phase_locking",
+     "path": "",
+     "why": "sections name strict, SS2PL, conservative variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Deadlock_prevention_algorithms",
+     "path": "",
+     "why": "names wait-die and wound-wait"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timestamp-based_concurrency_control",
+     "path": "",
+     "why": "Thomas write rule"
+    }
+   ]
+  },
+  {
+   "kind": "B-tree and index concurrency protocols",
+   "why": "The Postgres nbtree code names only the Lehman–Yao scheme it implements, and tree-locking papers are absent from the wiki categories.",
+   "answers": [
+    {
+     "name": "Lehman–Yao B-link protocol",
+     "aliases": [
+      "B-link tree",
+      "Lehman-Yao"
+     ]
+    },
+    {
+     "name": "Bayer–Schkolnick B-tree locking",
+     "aliases": [
+      "Bayer-Schkolnick"
+     ]
+    },
+    {
+     "name": "lock coupling",
+     "aliases": [
+      "latch crabbing",
+      "crabbing"
+     ]
+    },
+    {
+     "name": "optimistic lock coupling",
+     "aliases": [
+      "OLC"
+     ]
+    },
+    {
+     "name": "OLFIT",
+     "aliases": [
+      "optimistic latch-free index traversal"
+     ]
+    },
+    {
+     "name": "Lanin–Shasha",
+     "aliases": [
+      "Lanin-Shasha deletion"
+     ]
+    },
+    {
+     "name": "Silberschatz–Kedem tree locking",
+     "aliases": [
+      "tree protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "src/backend/access/nbtree/README",
+     "why": "cites Lehman-Yao and Lanin-Shasha"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/B-tree",
+     "path": "",
+     "why": "concurrent access section"
+    }
+   ]
+  },
+  {
+   "kind": "Predicate, key-range and escrow locking schemes",
+   "why": "These come from other vendors (InnoDB, SQL Server, IBM ARIES) and older papers that none of the listed repositories or categories cover.",
+   "answers": [
+    {
+     "name": "predicate locking",
+     "aliases": []
+    },
+    {
+     "name": "precision locking",
+     "aliases": []
+    },
+    {
+     "name": "next-key locking",
+     "aliases": [
+      "next key locking"
+     ]
+    },
+    {
+     "name": "key-range locking",
+     "aliases": [
+      "key range locking"
+     ]
+    },
+    {
+     "name": "ARIES/KVL",
+     "aliases": [
+      "key-value locking"
+     ]
+    },
+    {
+     "name": "ARIES/IM",
+     "aliases": []
+    },
+    {
+     "name": "escrow locking",
+     "aliases": [
+      "escrow transactional method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html",
+     "path": "",
+     "why": "next-key locking"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+     "path": "",
+     "why": "key-range locking"
+    }
+   ]
+  }
+ ]
+}

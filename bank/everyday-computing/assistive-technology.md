@@ -26,7 +26,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - speech-generating device | SGD | Voice output communication aid | VOCA (auto)
 - Voice Access | Android Voice Access (auto)
 - braille embosser | braille printer (auto)
-- Color Filters | Colour Filters (auto)
+- Color Filters | Colour Filters | Colorblind mode (auto)
 - Accessibility Keyboard (auto)
 - Ease of Access | Easy Access (auto)
 - AssistiveTouch (auto)

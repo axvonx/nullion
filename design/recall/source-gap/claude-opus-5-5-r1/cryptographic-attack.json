@@ -1,0 +1,559 @@
+{
+ "cid": "cryptographic-attack",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Block cipher cryptanalysis techniques beyond differential/linear",
+   "why": "Kernel hw-vuln docs and sslyze plugins cover CPU and TLS bugs, and Category:Cryptography is too broad to reach the academic technique names in its attack subcategory.",
+   "answers": [
+    {
+     "name": "impossible differential cryptanalysis",
+     "aliases": [
+      "impossible differential attack"
+     ]
+    },
+    {
+     "name": "boomerang attack",
+     "aliases": []
+    },
+    {
+     "name": "slide attack",
+     "aliases": []
+    },
+    {
+     "name": "integral cryptanalysis",
+     "aliases": [
+      "square attack",
+      "saturation attack"
+     ]
+    },
+    {
+     "name": "truncated differential cryptanalysis",
+     "aliases": []
+    },
+    {
+     "name": "higher-order differential cryptanalysis",
+     "aliases": []
+    },
+    {
+     "name": "interpolation attack",
+     "aliases": []
+    },
+    {
+     "name": "mod n cryptanalysis",
+     "aliases": []
+    },
+    {
+     "name": "biclique attack",
+     "aliases": []
+    },
+    {
+     "name": "XSL attack",
+     "aliases": [
+      "eXtended Sparse Linearization"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic attacks",
+     "path": "",
+     "why": "direct enumeration of named attack articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Block_cipher.links.txt",
+     "path": "",
+     "why": "block cipher article links its cryptanalysis methods"
+    }
+   ]
+  },
+  {
+   "kind": "Public-key and number-theoretic attacks",
+   "why": "None of the sources enumerate discrete-log, factoring or RSA/ECC math attacks, which live in number-theory papers rather than kernel or TLS tooling.",
+   "answers": [
+    {
+     "name": "Pohlig-Hellman algorithm",
+     "aliases": [
+      "Pohlig–Hellman attack"
+     ]
+    },
+    {
+     "name": "baby-step giant-step",
+     "aliases": [
+      "BSGS"
+     ]
+    },
+    {
+     "name": "Pollard's p - 1 algorithm",
+     "aliases": [
+      "Pollard p-1"
+     ]
+    },
+    {
+     "name": "general number field sieve",
+     "aliases": [
+      "GNFS",
+      "number field sieve"
+     ]
+    },
+    {
+     "name": "MOV attack",
+     "aliases": [
+      "Menezes-Okamoto-Vanstone attack"
+     ]
+    },
+    {
+     "name": "Smart's attack",
+     "aliases": [
+      "anomalous curve attack"
+     ]
+    },
+    {
+     "name": "Håstad's broadcast attack",
+     "aliases": [
+      "Hastad's broadcast attack"
+     ]
+    },
+    {
+     "name": "Franklin-Reiter related-message attack",
+     "aliases": []
+    },
+    {
+     "name": "small subgroup confinement attack",
+     "aliases": [
+      "small subgroup attack"
+     ]
+    },
+    {
+     "name": "Fermat factorization",
+     "aliases": [
+      "Fermat's factorization method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "lists factoring and discrete-log algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Integer factorization algorithms",
+     "path": "",
+     "why": "enumerates factoring attacks on RSA"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic attacks",
+     "path": "",
+     "why": "named RSA/ECC attacks"
+    }
+   ]
+  },
+  {
+   "kind": "Stream cipher and WEP/RC4 attacks",
+   "why": "sslyze checks only current TLS configs and the kernel lists CPU flaws, so stream-cipher cryptanalysis and legacy Wi-Fi key-recovery attacks never appear.",
+   "answers": [
+    {
+     "name": "correlation attack",
+     "aliases": []
+    },
+    {
+     "name": "fast correlation attack",
+     "aliases": []
+    },
+    {
+     "name": "algebraic attack",
+     "aliases": []
+    },
+    {
+     "name": "cube attack",
+     "aliases": []
+    },
+    {
+     "name": "Fluhrer, Mantin and Shamir attack",
+     "aliases": [
+      "FMS attack"
+     ]
+    },
+    {
+     "name": "PTW attack",
+     "aliases": [
+      "Pyshkin-Tews-Weinmann attack"
+     ]
+    },
+    {
+     "name": "bit-flipping attack",
+     "aliases": [
+      "bit flipping attack"
+     ]
+    },
+    {
+     "name": "stream cipher attacks",
+     "aliases": [
+      "reused key attack",
+      "keystream reuse"
+     ]
+    },
+    {
+     "name": "guess-and-determine attack",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Stream_cipher.links.txt",
+     "path": "",
+     "why": "stream cipher article links its attack types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic attacks",
+     "path": "",
+     "why": "FMS, bit-flipping, stream cipher attacks articles"
+    }
+   ]
+  },
+  {
+   "kind": "Hash function attack techniques",
+   "why": "No source covers hash cryptanalysis methods beyond the generic birthday and length extension attacks.",
+   "answers": [
+    {
+     "name": "preimage attack",
+     "aliases": [
+      "second preimage attack"
+     ]
+    },
+    {
+     "name": "collision attack",
+     "aliases": []
+    },
+    {
+     "name": "rebound attack",
+     "aliases": []
+    },
+    {
+     "name": "herding attack",
+     "aliases": [
+      "Nostradamus attack"
+     ]
+    },
+    {
+     "name": "Joux multicollision attack",
+     "aliases": [
+      "multicollision attack"
+     ]
+    },
+    {
+     "name": "neutral bits",
+     "aliases": [
+      "neutral bits technique"
+     ]
+    },
+    {
+     "name": "message modification",
+     "aliases": [
+      "Wang's message modification"
+     ]
+    },
+    {
+     "name": "long message second preimage attack",
+     "aliases": [
+      "Kelsey-Schneier attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt",
+     "path": "",
+     "why": "links collision/preimage attack articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic attacks",
+     "path": "",
+     "why": "preimage, collision, rebound articles"
+    }
+   ]
+  },
+  {
+   "kind": "Non-CPU side-channel and fault attacks",
+   "why": "The kernel hw-vuln docs list only CPU transient-execution flaws, which misses physical, acoustic, EM and fault-injection attacks on keys.",
+   "answers": [
+    {
+     "name": "acoustic cryptanalysis",
+     "aliases": []
+    },
+    {
+     "name": "Van Eck phreaking",
+     "aliases": [
+      "TEMPEST",
+      "electromagnetic attack"
+     ]
+    },
+    {
+     "name": "differential fault analysis",
+     "aliases": [
+      "DFA"
+     ]
+    },
+    {
+     "name": "Bellcore attack",
+     "aliases": [
+      "RSA-CRT fault attack"
+     ]
+    },
+    {
+     "name": "glitch attack",
+     "aliases": [
+      "clock glitching",
+      "voltage glitching"
+     ]
+    },
+    {
+     "name": "Plundervolt",
+     "aliases": []
+    },
+    {
+     "name": "Hertzbleed",
+     "aliases": []
+    },
+    {
+     "name": "PortSmash",
+     "aliases": []
+    },
+    {
+     "name": "Minerva",
+     "aliases": []
+    },
+    {
+     "name": "TPM-Fail",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Side-channel attacks",
+     "path": "",
+     "why": "direct enumeration of side-channel attacks"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Transient_execution_CPU_vulnerability.links.txt",
+     "path": "",
+     "why": "links related power/frequency side channels"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and non-scanner TLS/SSH/Wi-Fi protocol attacks",
+   "why": "sslyze only names attacks it can actively probe on a server, so compression, handshake, SSH and Wi-Fi protocol attacks and post-2020 names are missing.",
+   "answers": [
+    {
+     "name": "DROWN",
+     "aliases": []
+    },
+    {
+     "name": "BREACH",
+     "aliases": []
+    },
+    {
+     "name": "TIME",
+     "aliases": []
+    },
+    {
+     "name": "Triple Handshake",
+     "aliases": [
+      "3SHAKE"
+     ]
+    },
+    {
+     "name": "SLOTH",
+     "aliases": []
+    },
+    {
+     "name": "Raccoon attack",
+     "aliases": []
+    },
+    {
+     "name": "ALPACA",
+     "aliases": []
+    },
+    {
+     "name": "Terrapin attack",
+     "aliases": []
+    },
+    {
+     "name": "KRACK",
+     "aliases": [
+      "key reinstallation attack"
+     ]
+    },
+    {
+     "name": "Dragonblood",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc7457.txt",
+     "path": "",
+     "why": "RFC summarizing known TLS attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+     "path": "",
+     "why": "Security section lists named TLS attacks"
+    }
+   ]
+  },
+  {
+   "kind": "Classical and wartime cryptanalysis methods",
+   "why": "Modern kernel and TLS sources do not reach pre-computer cipher-breaking techniques, and Category:Cryptography only touches them through deep subcategories.",
+   "answers": [
+    {
+     "name": "index of coincidence",
+     "aliases": [
+      "Friedman test",
+      "kappa test"
+     ]
+    },
+    {
+     "name": "Banburismus",
+     "aliases": []
+    },
+    {
+     "name": "crib",
+     "aliases": [
+      "crib-dragging",
+      "known-plaintext crib"
+     ]
+    },
+    {
+     "name": "Herivel tip",
+     "aliases": []
+    },
+    {
+     "name": "rodding",
+     "aliases": []
+    },
+    {
+     "name": "Kasiski examination",
+     "aliases": [
+      "Kasiski test"
+     ]
+    },
+    {
+     "name": "gardening",
+     "aliases": []
+    },
+    {
+     "name": "ciphertext-only attack",
+     "aliases": []
+    },
+    {
+     "name": "chosen-ciphertext attack",
+     "aliases": [
+      "CCA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic attacks",
+     "path": "",
+     "why": "attack models and classical methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptanalytic algorithms",
+     "path": "",
+     "why": "Kasiski, index of coincidence and similar methods"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "links historical cryptanalysis methods"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum and post-quantum cryptanalysis",
+   "why": "The sources predate the PQC and quantum literature or sit outside it, so lattice, code-based and isogeny attacks are absent.",
+   "answers": [
+    {
+     "name": "Shor's algorithm",
+     "aliases": []
+    },
+    {
+     "name": "Grover's algorithm",
+     "aliases": []
+    },
+    {
+     "name": "lattice reduction",
+     "aliases": [
+      "LLL",
+      "Lenstra-Lenstra-Lovász"
+     ]
+    },
+    {
+     "name": "BKZ",
+     "aliases": [
+      "block Korkine-Zolotarev"
+     ]
+    },
+    {
+     "name": "information set decoding",
+     "aliases": [
+      "ISD"
+     ]
+    },
+    {
+     "name": "Castryck-Decru attack",
+     "aliases": [
+      "SIDH key recovery attack"
+     ]
+    },
+    {
+     "name": "harvest now, decrypt later",
+     "aliases": [
+      "store now, decrypt later"
+     ]
+    },
+    {
+     "name": "Beullens' attack",
+     "aliases": [
+      "Rainbow break"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.links.txt",
+     "path": "",
+     "why": "PQC article links attacks and algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Quantum algorithms",
+     "path": "",
+     "why": "Shor and Grover"
+    }
+   ]
+  }
+ ]
+}

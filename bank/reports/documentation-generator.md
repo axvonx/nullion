@@ -234,3 +234,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/documentation-generator.md: 1.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:05 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): API Documenter, API Extractor, AutoGSDoc, DelphiCodeToDoc, Dgeni, DocFlex/Javadoc, Doctave, Docz, Literate.jl, Marginalia, React Styleguidist, Rocco, SassDoc, Shocco, Spectacle, Sphinx-Gallery, ansible-doctor, dumi, Handsdown, helm-docs, jsdoc-to-markdown, lazydocs, pkgdown, Portray, shdoc, terraform-docs.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/documentation-generator.md: 1.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

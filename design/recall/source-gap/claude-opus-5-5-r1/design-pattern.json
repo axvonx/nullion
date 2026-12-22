@@ -1,0 +1,402 @@
+{
+ "cid": "design-pattern",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Fowler PoEAA enterprise application patterns",
+   "why": "The harvested repos implement runnable GoF-style examples, so they skip the many object-relational mapping, locking and web-presentation patterns in Fowler's catalogue that are hard to demo on their own.",
+   "answers": [
+    {
+     "name": "Table Data Gateway",
+     "aliases": []
+    },
+    {
+     "name": "Row Data Gateway",
+     "aliases": []
+    },
+    {
+     "name": "Identity Map",
+     "aliases": []
+    },
+    {
+     "name": "Optimistic Offline Lock",
+     "aliases": []
+    },
+    {
+     "name": "Pessimistic Offline Lock",
+     "aliases": []
+    },
+    {
+     "name": "Single Table Inheritance",
+     "aliases": [
+      "STI"
+     ]
+    },
+    {
+     "name": "Class Table Inheritance",
+     "aliases": []
+    },
+    {
+     "name": "Two Step View",
+     "aliases": []
+    },
+    {
+     "name": "Transaction Script",
+     "aliases": []
+    },
+    {
+     "name": "Layer Supertype",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/eaaCatalog/",
+     "path": "",
+     "why": "full PoEAA pattern index"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise Integration Patterns (messaging)",
+   "why": "The sources are object-level pattern repos, so they skip the Hohpe/Woolf messaging pattern language for routing, channels and endpoints.",
+   "answers": [
+    {
+     "name": "Content-Based Router",
+     "aliases": []
+    },
+    {
+     "name": "Dead Letter Channel",
+     "aliases": [
+      "Dead Letter Queue"
+     ]
+    },
+    {
+     "name": "Wire Tap",
+     "aliases": []
+    },
+    {
+     "name": "Scatter-Gather",
+     "aliases": []
+    },
+    {
+     "name": "Message Translator",
+     "aliases": []
+    },
+    {
+     "name": "Idempotent Receiver",
+     "aliases": [
+      "Idempotent Consumer"
+     ]
+    },
+    {
+     "name": "Recipient List",
+     "aliases": []
+    },
+    {
+     "name": "Routing Slip",
+     "aliases": []
+    },
+    {
+     "name": "Guaranteed Delivery",
+     "aliases": []
+    },
+    {
+     "name": "Message Filter",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+     "path": "",
+     "why": "complete EIP table of contents"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud design patterns (Azure catalogue)",
+   "why": "These are recent, vendor-published architecture patterns, and the code-example repos cover only the best-known ones.",
+   "answers": [
+    {
+     "name": "Valet Key",
+     "aliases": []
+    },
+    {
+     "name": "Gatekeeper",
+     "aliases": []
+    },
+    {
+     "name": "Queue-Based Load Leveling",
+     "aliases": []
+    },
+    {
+     "name": "Scheduler Agent Supervisor",
+     "aliases": []
+    },
+    {
+     "name": "Deployment Stamps",
+     "aliases": []
+    },
+    {
+     "name": "Geode",
+     "aliases": []
+    },
+    {
+     "name": "Gateway Offloading",
+     "aliases": []
+    },
+    {
+     "name": "Compensating Transaction",
+     "aliases": []
+    },
+    {
+     "name": "Competing Consumers",
+     "aliases": []
+    },
+    {
+     "name": "Backends for Frontends",
+     "aliases": [
+      "BFF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+     "path": "",
+     "why": "Azure cloud pattern catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://microservices.io/patterns/index.html",
+     "path": "",
+     "why": "Richardson microservice pattern language"
+    }
+   ]
+  },
+  {
+   "kind": "POSA architectural and networked-concurrency patterns",
+   "why": "The POSA volumes are 1990s book-only pattern languages for distributed and concurrent systems, and the example repos reproduce only a few of them, such as Reactor.",
+   "answers": [
+    {
+     "name": "Broker",
+     "aliases": []
+    },
+    {
+     "name": "Blackboard",
+     "aliases": []
+    },
+    {
+     "name": "Microkernel",
+     "aliases": []
+    },
+    {
+     "name": "Presentation-Abstraction-Control",
+     "aliases": [
+      "PAC"
+     ]
+    },
+    {
+     "name": "Forwarder-Receiver",
+     "aliases": []
+    },
+    {
+     "name": "Acceptor-Connector",
+     "aliases": []
+    },
+    {
+     "name": "Asynchronous Completion Token",
+     "aliases": [
+      "ACT"
+     ]
+    },
+    {
+     "name": "Thread-Specific Storage",
+     "aliases": []
+    },
+    {
+     "name": "Scoped Locking",
+     "aliases": []
+    },
+    {
+     "name": "Wrapper Facade",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pattern-Oriented_Software_Architecture",
+     "path": "",
+     "why": "lists POSA volume patterns"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software design patterns",
+     "path": "",
+     "why": "Wikipedia pattern articles"
+    }
+   ]
+  },
+  {
+   "kind": "xUnit test patterns",
+   "why": "This is a testing-specific pattern language (Meszaros), and the design-pattern repos never treat it as part of their domain.",
+   "answers": [
+    {
+     "name": "Test Double",
+     "aliases": []
+    },
+    {
+     "name": "Test Spy",
+     "aliases": []
+    },
+    {
+     "name": "Fake Object",
+     "aliases": []
+    },
+    {
+     "name": "Humble Object",
+     "aliases": []
+    },
+    {
+     "name": "Four-Phase Test",
+     "aliases": []
+    },
+    {
+     "name": "Fresh Fixture",
+     "aliases": []
+    },
+    {
+     "name": "Shared Fixture",
+     "aliases": []
+    },
+    {
+     "name": "Object Mother",
+     "aliases": []
+    },
+    {
+     "name": "Test Data Builder",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://xunitpatterns.com/",
+     "path": "",
+     "why": "Meszaros pattern catalogue"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/xunit-test-smells.html",
+     "path": "",
+     "why": "same site; may link the patterns"
+    }
+   ]
+  },
+  {
+   "kind": "GRASP responsibility-assignment patterns",
+   "why": "Larman's GRASP are named at the principle level, with no code to implement, so example repos omit them.",
+   "answers": [
+    {
+     "name": "Information Expert",
+     "aliases": [
+      "Expert"
+     ]
+    },
+    {
+     "name": "Creator",
+     "aliases": []
+    },
+    {
+     "name": "Pure Fabrication",
+     "aliases": []
+    },
+    {
+     "name": "Protected Variations",
+     "aliases": []
+    },
+    {
+     "name": "Indirection",
+     "aliases": []
+    },
+    {
+     "name": "Low Coupling",
+     "aliases": []
+    },
+    {
+     "name": "High Cohesion",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
+     "path": "",
+     "why": "lists all nine GRASP patterns"
+    }
+   ]
+  },
+  {
+   "kind": "Language-specific idioms (C++)",
+   "why": "Idioms tied to one language sit at a lower naming level, and the Java and Python repos cannot express them.",
+   "answers": [
+    {
+     "name": "RAII",
+     "aliases": [
+      "Resource Acquisition Is Initialization"
+     ]
+    },
+    {
+     "name": "Pimpl",
+     "aliases": [
+      "Pointer to implementation",
+      "Opaque pointer"
+     ]
+    },
+    {
+     "name": "Curiously Recurring Template Pattern",
+     "aliases": [
+      "CRTP"
+     ]
+    },
+    {
+     "name": "Copy-and-swap",
+     "aliases": []
+    },
+    {
+     "name": "Non-Virtual Interface",
+     "aliases": [
+      "NVI"
+     ]
+    },
+    {
+     "name": "Barton–Nackman trick",
+     "aliases": []
+    },
+    {
+     "name": "Attorney-Client",
+     "aliases": []
+    },
+    {
+     "name": "Execute-Around Pointer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms",
+     "path": "",
+     "why": "enumerates C++ idioms"
+    }
+   ]
+  }
+ ]
+}

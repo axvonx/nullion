@@ -1,0 +1,454 @@
+{
+ "cid": "cryptographic-hardness-assumption",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "NIST additional-signature and recent post-quantum assumptions",
+   "why": "Kernel and OpenSSL crypto trees only list deployed primitives, and the wiki categories trail the 2023+ NIST signature on-ramp, so newer named PQC problems are absent.",
+   "answers": [
+    {
+     "name": "MinRank problem",
+     "aliases": [
+      "MinRank"
+     ]
+    },
+    {
+     "name": "permuted kernel problem",
+     "aliases": [
+      "PKP"
+     ]
+    },
+    {
+     "name": "rank syndrome decoding",
+     "aliases": [
+      "RSD",
+      "rank decoding problem"
+     ]
+    },
+    {
+     "name": "regular syndrome decoding",
+     "aliases": [
+      "RSD",
+      "regular SD"
+     ]
+    },
+    {
+     "name": "code equivalence problem",
+     "aliases": [
+      "linear code equivalence",
+      "LEP"
+     ]
+    },
+    {
+     "name": "lattice isomorphism problem",
+     "aliases": [
+      "LIP"
+     ]
+    },
+    {
+     "name": "Module-SIS",
+     "aliases": [
+      "M-SIS",
+      "MSIS"
+     ]
+    },
+    {
+     "name": "Learning With Rounding",
+     "aliases": [
+      "LWR"
+     ]
+    },
+    {
+     "name": "Legendre PRF assumption",
+     "aliases": [
+      "Legendre symbol PRF"
+     ]
+    },
+    {
+     "name": "Unbalanced Oil and Vinegar problem",
+     "aliases": [
+      "UOV problem",
+      "oil and vinegar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/pqc-dig-sig/round-2-additional-signatures",
+     "path": "",
+     "why": "lists on-ramp schemes and their underlying problems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "path": "",
+     "why": "PQC families and named problems"
+    }
+   ]
+  },
+  {
+   "kind": "discrete-log and pairing variants named in papers",
+   "why": "Library sources expose curves and functions, not the paper-level assumption variants that proofs cite.",
+   "answers": [
+    {
+     "name": "one-more discrete logarithm",
+     "aliases": [
+      "OMDL",
+      "one-more DL"
+     ]
+    },
+    {
+     "name": "q-strong Diffie-Hellman",
+     "aliases": [
+      "q-SDH",
+      "strong Diffie-Hellman"
+     ]
+    },
+    {
+     "name": "q-bilinear Diffie-Hellman exponent",
+     "aliases": [
+      "q-BDHE",
+      "BDHE"
+     ]
+    },
+    {
+     "name": "decisional bilinear Diffie-Hellman",
+     "aliases": [
+      "DBDH"
+     ]
+    },
+    {
+     "name": "bilinear Diffie-Hellman inversion",
+     "aliases": [
+      "BDHI",
+      "q-BDHI"
+     ]
+    },
+    {
+     "name": "external Diffie-Hellman",
+     "aliases": [
+      "XDH"
+     ]
+    },
+    {
+     "name": "symmetric external Diffie-Hellman",
+     "aliases": [
+      "SXDH"
+     ]
+    },
+    {
+     "name": "square Diffie-Hellman",
+     "aliases": [
+      "squaring DH",
+      "square CDH"
+     ]
+    },
+    {
+     "name": "inverse computational Diffie-Hellman",
+     "aliases": [
+      "inverse CDH",
+      "q-DHI",
+      "Diffie-Hellman inversion"
+     ]
+    },
+    {
+     "name": "uber assumption",
+     "aliases": [
+      "Boyen uber assumption"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computational_hardness_assumption",
+     "path": "",
+     "why": "enumerates named DH and pairing variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/XDH_assumption",
+     "path": "",
+     "why": "XDH/SXDH"
+    }
+   ]
+  },
+  {
+   "kind": "isogeny problems",
+   "why": "No isogeny code ships in Linux or OpenSSL and the wiki categories used don't cover isogeny-based cryptography.",
+   "answers": [
+    {
+     "name": "supersingular isogeny path problem",
+     "aliases": [
+      "isogeny path problem"
+     ]
+    },
+    {
+     "name": "computational supersingular isogeny problem",
+     "aliases": [
+      "CSSI"
+     ]
+    },
+    {
+     "name": "supersingular decisional Diffie-Hellman",
+     "aliases": [
+      "SSDDH"
+     ]
+    },
+    {
+     "name": "supersingular computational Diffie-Hellman",
+     "aliases": [
+      "SSCDH"
+     ]
+    },
+    {
+     "name": "endomorphism ring problem",
+     "aliases": [
+      "EndRing"
+     ]
+    },
+    {
+     "name": "group action inverse problem",
+     "aliases": [
+      "GAIP",
+      "vectorization problem"
+     ]
+    },
+    {
+     "name": "parallelization problem",
+     "aliases": [
+      "group action CDH"
+     ]
+    },
+    {
+     "name": "CSIDH group action problem",
+     "aliases": [
+      "CSIDH problem"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Supersingular_isogeny_key_exchange",
+     "path": "",
+     "why": "names SIDH assumptions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Supersingular_isogeny_graph",
+     "path": "",
+     "why": "path and endomorphism problems"
+    }
+   ]
+  },
+  {
+   "kind": "factoring-family and hidden-order group variants",
+   "why": "Libraries implement RSA but don't name the proof variants used for VDFs, accumulators and Paillier-like schemes.",
+   "answers": [
+    {
+     "name": "phi-hiding assumption",
+     "aliases": [
+      "Φ-hiding",
+      "phi hiding"
+     ]
+    },
+    {
+     "name": "one-more RSA inversion",
+     "aliases": [
+      "one-more RSA"
+     ]
+    },
+    {
+     "name": "higher residuosity problem",
+     "aliases": [
+      "higher residuosity"
+     ]
+    },
+    {
+     "name": "adaptive root assumption",
+     "aliases": [
+      "adaptive root"
+     ]
+    },
+    {
+     "name": "low order assumption",
+     "aliases": [
+      "low-order assumption"
+     ]
+    },
+    {
+     "name": "repeated squaring assumption",
+     "aliases": [
+      "sequential squaring",
+      "time-lock puzzle assumption"
+     ]
+    },
+    {
+     "name": "dependent RSA",
+     "aliases": [
+      "DRSA"
+     ]
+    },
+    {
+     "name": "composite residuosity problem",
+     "aliases": [
+      "DCR",
+      "decisional composite residuosity"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computational_hardness_assumption",
+     "path": "",
+     "why": "lists RSA, phi-hiding, residuosity variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Higher_residuosity_problem",
+     "path": "",
+     "why": "residuosity family"
+    }
+   ]
+  },
+  {
+   "kind": "FHE, obfuscation and theory-crypto assumptions",
+   "why": "Production code doesn't implement FHE or iO, so assumptions from that research line never appear in these trees.",
+   "answers": [
+    {
+     "name": "approximate GCD problem",
+     "aliases": [
+      "AGCD",
+      "approximate common divisor"
+     ]
+    },
+    {
+     "name": "circular security assumption",
+     "aliases": [
+      "circular security",
+      "KDM security assumption"
+     ]
+    },
+    {
+     "name": "Goldreich's one-way function",
+     "aliases": [
+      "Goldreich PRG assumption",
+      "local PRG assumption"
+     ]
+    },
+    {
+     "name": "sparse LPN",
+     "aliases": [
+      "sparse learning parity with noise"
+     ]
+    },
+    {
+     "name": "planted clique",
+     "aliases": [
+      "hidden clique"
+     ]
+    },
+    {
+     "name": "Ring Learning With Rounding",
+     "aliases": [
+      "Ring-LWR",
+      "RLWR"
+     ]
+    },
+    {
+     "name": "NTRU assumption",
+     "aliases": [
+      "NTRU problem"
+     ]
+    },
+    {
+     "name": "Ring-SIS",
+     "aliases": [
+      "R-SIS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computational_hardness_assumption",
+     "path": "",
+     "why": "lists planted clique, LWE variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Learning_with_errors",
+     "path": "",
+     "why": "LWE/LWR variants"
+    }
+   ]
+  },
+  {
+   "kind": "multivariate and code-based problem variants",
+   "why": "Lattice theory and EC categories skip multivariate and coding problems, and no such code is in the listed trees.",
+   "answers": [
+    {
+     "name": "MQ problem",
+     "aliases": [
+      "multivariate quadratic problem"
+     ]
+    },
+    {
+     "name": "isomorphism of polynomials",
+     "aliases": [
+      "IP problem"
+     ]
+    },
+    {
+     "name": "hidden field equations problem",
+     "aliases": [
+      "HFE problem"
+     ]
+    },
+    {
+     "name": "Goppa code distinguishing problem",
+     "aliases": [
+      "Goppa distinguishing"
+     ]
+    },
+    {
+     "name": "quasi-cyclic syndrome decoding",
+     "aliases": [
+      "QCSD",
+      "QC-MDPC problem"
+     ]
+    },
+    {
+     "name": "Learning Parity with Noise",
+     "aliases": [
+      "LPN"
+     ]
+    },
+    {
+     "name": "Ring-LPN",
+     "aliases": [
+      "ring learning parity with noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multivariate_cryptography",
+     "path": "",
+     "why": "MQ, HFE, IP"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/McEliece_cryptosystem",
+     "path": "",
+     "why": "Goppa/syndrome assumptions"
+    }
+   ]
+  }
+ ]
+}

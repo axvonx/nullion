@@ -1,0 +1,494 @@
+{
+ "cid": "javascript-engine",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Small embeddable C and C++ engines",
+   "why": "Wikipedia only lists notable engines and the repology javascript sections hold JS libraries, so little C interpreters for apps and microcontrollers are missed.",
+   "answers": [
+    {
+     "name": "MuJS",
+     "aliases": [
+      "mu js"
+     ]
+    },
+    {
+     "name": "mJS",
+     "aliases": [
+      "Mongoose JS",
+      "Cesanta mJS"
+     ]
+    },
+    {
+     "name": "Elk",
+     "aliases": [
+      "Cesanta Elk"
+     ]
+    },
+    {
+     "name": "V7",
+     "aliases": [
+      "Cesanta V7"
+     ]
+    },
+    {
+     "name": "njs",
+     "aliases": [
+      "nginx JavaScript",
+      "NGINX njs"
+     ]
+    },
+    {
+     "name": "TinyJS",
+     "aliases": [
+      "tiny-js"
+     ]
+    },
+    {
+     "name": "Jsish",
+     "aliases": [
+      "Jsi"
+     ]
+    },
+    {
+     "name": "Escargot",
+     "aliases": [
+      "Samsung Escargot"
+     ]
+    },
+    {
+     "name": "MicroQuickJS",
+     "aliases": [
+      "mquickjs",
+      "MQuickJS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "README.md",
+     "why": "broad catalogue of JS engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "path": "",
+     "why": "list article, includes engines without their own page"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/javascript-engine",
+     "path": "",
+     "why": "engine repos by topic"
+    }
+   ]
+  },
+  {
+   "kind": "New independent engines of the 2020s",
+   "why": "They are too recent for a Wikipedia article or a distro package, and are tracked mainly by test262 dashboards.",
+   "answers": [
+    {
+     "name": "LibJS",
+     "aliases": [
+      "Ladybird LibJS",
+      "SerenityOS LibJS"
+     ]
+    },
+    {
+     "name": "Nova",
+     "aliases": [
+      "Nova JS",
+      "trynova"
+     ]
+    },
+    {
+     "name": "Porffor",
+     "aliases": []
+    },
+    {
+     "name": "Brimstone",
+     "aliases": []
+    },
+    {
+     "name": "QuickJS-NG",
+     "aliases": [
+      "quickjs-ng",
+      "QuickJS Next Generation"
+     ]
+    },
+    {
+     "name": "Yavashark",
+     "aliases": []
+    },
+    {
+     "name": "Sobek",
+     "aliases": [
+      "Grafana Sobek"
+     ]
+    },
+    {
+     "name": "Starlight",
+     "aliases": [
+      "Starlight JS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://test262.fyi",
+     "path": "",
+     "why": "conformance results per engine"
+    },
+    {
+     "kind": "github",
+     "ref": "CanadaHonk/test262.fyi",
+     "path": "README.md",
+     "why": "repo behind the dashboard"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "README.md",
+     "why": "includes recent engines"
+    }
+   ]
+  },
+  {
+   "kind": "Engines for .NET and the JVM",
+   "why": "The OpenJDK tree shows only the JDK's own engine and the win32 docs only Microsoft's, while third-party managed engines ship through NuGet and Maven.",
+   "answers": [
+    {
+     "name": "Jurassic",
+     "aliases": []
+    },
+    {
+     "name": "NiL.JS",
+     "aliases": [
+      "NiL JS",
+      "NiLJS"
+     ]
+    },
+    {
+     "name": "YantraJS",
+     "aliases": [
+      "Yantra"
+     ]
+    },
+    {
+     "name": "IronJS",
+     "aliases": [
+      "Iron JS"
+     ]
+    },
+    {
+     "name": "JScript .NET",
+     "aliases": [
+      "JScript.NET"
+     ]
+    },
+    {
+     "name": "DynJS",
+     "aliases": [
+      "dyn.js"
+     ]
+    },
+    {
+     "name": "es6draft",
+     "aliases": [
+      "ES6 Draft"
+     ]
+    },
+    {
+     "name": "FESI",
+     "aliases": [
+      "Free EcmaScript Interpreter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "path": "",
+     "why": "covers managed-runtime engines"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "README.md",
+     "why": "covers Java and .NET engines"
+    },
+    {
+     "kind": "github",
+     "ref": "sebastienros/jint",
+     "path": "README.md",
+     "why": "compares .NET engines"
+    }
+   ]
+  },
+  {
+   "kind": "Engines written in scripting languages or in JavaScript itself",
+   "why": "They are published on npm, PyPI or CPAN as sandboxes and interpreters, which neither Wikipedia categories nor these distro sections label as engines.",
+   "answers": [
+    {
+     "name": "JS-Interpreter",
+     "aliases": [
+      "JS Interpreter",
+      "Neil Fraser's JS-Interpreter"
+     ]
+    },
+    {
+     "name": "Narcissus",
+     "aliases": [
+      "Mozilla Narcissus"
+     ]
+    },
+    {
+     "name": "Js2Py",
+     "aliases": [
+      "js2py"
+     ]
+    },
+    {
+     "name": "Sval",
+     "aliases": []
+    },
+    {
+     "name": "eval5",
+     "aliases": []
+    },
+    {
+     "name": "sablejs",
+     "aliases": [
+      "sable.js"
+     ]
+    },
+    {
+     "name": "JE",
+     "aliases": [
+      "JE Perl",
+      "JavaScript::Engine JE"
+     ]
+    },
+    {
+     "name": "Continuum",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/javascript-interpreter",
+     "path": "",
+     "why": "interpreter repos by topic"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "README.md",
+     "why": "includes self-hosted engines"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor and application scripting engines",
+   "why": "They ship inside a commercial product, toolkit or mobile platform and are documented there under the vendor's name, not in JavaScript categories.",
+   "answers": [
+    {
+     "name": "ExtendScript",
+     "aliases": [
+      "Adobe ExtendScript"
+     ]
+    },
+    {
+     "name": "V4",
+     "aliases": [
+      "QV4",
+      "Qt V4",
+      "QML V4 engine"
+     ]
+    },
+    {
+     "name": "QtScript",
+     "aliases": [
+      "Qt Script"
+     ]
+    },
+    {
+     "name": "ScriptEase",
+     "aliases": [
+      "Nombas ScriptEase"
+     ]
+    },
+    {
+     "name": "Ejscript",
+     "aliases": [
+      "Embedthis Ejscript"
+     ]
+    },
+    {
+     "name": "DMDScript",
+     "aliases": [
+      "Digital Mars DMDScript"
+     ]
+    },
+    {
+     "name": "PrimJS",
+     "aliases": [
+      "Lynx PrimJS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "path": "",
+     "why": "lists vendor engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ECMAScript",
+     "path": "",
+     "why": "links to implementations and dialects"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "README.md",
+     "why": "includes vendor engines"
+    }
+   ]
+  },
+  {
+   "kind": "Early and defunct engines, 1995 to 2010",
+   "why": "They predate GitHub and current package repositories, and Wikipedia mentions them only inside browser or vendor articles.",
+   "answers": [
+    {
+     "name": "Mocha",
+     "aliases": [
+      "Netscape Mocha"
+     ]
+    },
+    {
+     "name": "Linear A",
+     "aliases": [
+      "Opera Linear A"
+     ]
+    },
+    {
+     "name": "Linear B",
+     "aliases": [
+      "Opera Linear B"
+     ]
+    },
+    {
+     "name": "InScript",
+     "aliases": [
+      "iCab InScript"
+     ]
+    },
+    {
+     "name": "NJS",
+     "aliases": [
+      "NGS JavaScript Interpreter",
+      "NGS JS"
+     ]
+    },
+    {
+     "name": "SEE",
+     "aliases": [
+      "Simple ECMAScript Engine",
+      "libsee"
+     ]
+    },
+    {
+     "name": "BESEN",
+     "aliases": [
+      "Bero's EcmaScript Engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "path": "",
+     "why": "includes discontinued engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Presto_(browser_engine)",
+     "path": "",
+     "why": "history of Opera's engines"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "README.md",
+     "why": "includes historical engines"
+    }
+   ]
+  },
+  {
+   "kind": "Academic engines and executable semantics",
+   "why": "They are named in papers and university repositories, which none of the current sources index.",
+   "answers": [
+    {
+     "name": "Higgs",
+     "aliases": [
+      "Higgs JS",
+      "Higgs VM"
+     ]
+    },
+    {
+     "name": "Tachyon",
+     "aliases": [
+      "Tachyon JS"
+     ]
+    },
+    {
+     "name": "Photon",
+     "aliases": [
+      "Photon JS"
+     ]
+    },
+    {
+     "name": "JSRef",
+     "aliases": [
+      "JSCert JSRef"
+     ]
+    },
+    {
+     "name": "LambdaJS",
+     "aliases": [
+      "λJS",
+      "Lambda JS"
+     ]
+    },
+    {
+     "name": "ESMeta",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=javascript%20semantics",
+     "path": "",
+     "why": "papers that name these implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "README.md",
+     "why": "includes research engines"
+    }
+   ]
+  }
+ ]
+}

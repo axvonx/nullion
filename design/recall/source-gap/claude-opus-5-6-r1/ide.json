@@ -1,0 +1,633 @@
+{
+ "cid": "ide",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Embedded and microcontroller vendor IDEs",
+   "why": "Chip vendors ship these as proprietary, often Windows-only downloads, so Unix package trees never carry them.",
+   "answers": [
+    {
+     "name": "STM32CubeIDE",
+     "aliases": [
+      "STM32 Cube IDE",
+      "CubeIDE"
+     ]
+    },
+    {
+     "name": "Code Composer Studio",
+     "aliases": [
+      "CCS",
+      "TI Code Composer Studio",
+      "CCStudio"
+     ]
+    },
+    {
+     "name": "IAR Embedded Workbench",
+     "aliases": [
+      "IAR",
+      "IAR Workbench",
+      "EWARM"
+     ]
+    },
+    {
+     "name": "Atmel Studio",
+     "aliases": [
+      "AVR Studio",
+      "Microchip Studio"
+     ]
+    },
+    {
+     "name": "MCUXpresso IDE",
+     "aliases": [
+      "MCUXpresso"
+     ]
+    },
+    {
+     "name": "Simplicity Studio",
+     "aliases": [
+      "Silicon Labs Simplicity Studio"
+     ]
+    },
+    {
+     "name": "e² studio",
+     "aliases": [
+      "e2 studio",
+      "e2studio",
+      "Renesas e2 studio"
+     ]
+    },
+    {
+     "name": "PSoC Creator",
+     "aliases": [
+      "Cypress PSoC Creator"
+     ]
+    },
+    {
+     "name": "SEGGER Embedded Studio",
+     "aliases": [
+      "Embedded Studio"
+     ]
+    },
+    {
+     "name": "CrossWorks",
+     "aliases": [
+      "Rowley CrossWorks",
+      "CrossStudio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Integrated development environments",
+     "path": "",
+     "why": "main IDE category, includes embedded products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ARM_Cortex-M_development_tools",
+     "path": "",
+     "why": "lists ARM microcontroller IDEs and toolchains"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments",
+     "path": "",
+     "why": "IDE comparison tables by language"
+    }
+   ]
+  },
+  {
+   "kind": "DOS, classic Mac and early Windows commercial IDEs",
+   "why": "They were discontinued boxed products, gone before the package repositories sampled here could carry them.",
+   "answers": [
+    {
+     "name": "QuickBASIC",
+     "aliases": [
+      "Microsoft QuickBASIC",
+      "QB45"
+     ]
+    },
+    {
+     "name": "QuickC",
+     "aliases": [
+      "Microsoft QuickC",
+      "Quick C"
+     ]
+    },
+    {
+     "name": "Turbo Basic",
+     "aliases": [
+      "Borland Turbo Basic"
+     ]
+    },
+    {
+     "name": "Turbo C++",
+     "aliases": [
+      "Borland Turbo C++"
+     ]
+    },
+    {
+     "name": "Macintosh Programmer's Workshop",
+     "aliases": [
+      "MPW"
+     ]
+    },
+    {
+     "name": "Think Pascal",
+     "aliases": [
+      "Lightspeed Pascal"
+     ]
+    },
+    {
+     "name": "Visual Basic",
+     "aliases": [
+      "VB6",
+      "Visual Basic 6",
+      "Microsoft Visual Basic"
+     ]
+    },
+    {
+     "name": "Symantec C++",
+     "aliases": [
+      "Symantec C++ for Macintosh"
+     ]
+    },
+    {
+     "name": "Turbo Prolog",
+     "aliases": [
+      "Borland Turbo Prolog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Borland software",
+     "path": "",
+     "why": "lists the Turbo and Borland products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Microsoft development tools",
+     "path": "",
+     "why": "old Microsoft development products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS programming tools",
+     "path": "",
+     "why": "classic Mac development environments"
+    }
+   ]
+  },
+  {
+   "kind": "Browser and cloud IDEs",
+   "why": "They are hosted services with nothing to install, so ports and distribution packages do not list them.",
+   "answers": [
+    {
+     "name": "GitHub Codespaces",
+     "aliases": [
+      "Codespaces"
+     ]
+    },
+    {
+     "name": "Gitpod",
+     "aliases": []
+    },
+    {
+     "name": "CodeSandbox",
+     "aliases": [
+      "Code Sandbox"
+     ]
+    },
+    {
+     "name": "StackBlitz",
+     "aliases": [
+      "Stack Blitz"
+     ]
+    },
+    {
+     "name": "Eclipse Che",
+     "aliases": [
+      "Che"
+     ]
+    },
+    {
+     "name": "Codeanywhere",
+     "aliases": [
+      "Code Anywhere"
+     ]
+    },
+    {
+     "name": "Firebase Studio",
+     "aliases": [
+      "Project IDX",
+      "IDX"
+     ]
+    },
+    {
+     "name": "Koding",
+     "aliases": []
+    },
+    {
+     "name": "Codenvy",
+     "aliases": []
+    },
+    {
+     "name": "Glitch",
+     "aliases": [
+      "Glitch.com"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online integrated development environments",
+     "path": "",
+     "why": "category for browser IDEs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_source_code_playgrounds",
+     "path": "",
+     "why": "table of online coding environments"
+    },
+    {
+     "kind": "github",
+     "ref": "ripienaar/free-for-dev",
+     "path": "README.md",
+     "why": "has a section on web IDEs"
+    }
+   ]
+  },
+  {
+   "kind": "AI-native IDEs",
+   "why": "They are recent proprietary products, newer than the older distribution snapshots and seldom filed under a harvested IDE heading.",
+   "answers": [
+    {
+     "name": "Cursor",
+     "aliases": [
+      "Cursor IDE",
+      "Cursor AI"
+     ]
+    },
+    {
+     "name": "Windsurf",
+     "aliases": [
+      "Windsurf Editor",
+      "Codeium Windsurf"
+     ]
+    },
+    {
+     "name": "Kiro",
+     "aliases": [
+      "AWS Kiro",
+      "Amazon Kiro"
+     ]
+    },
+    {
+     "name": "Trae",
+     "aliases": [
+      "Trae IDE",
+      "ByteDance Trae"
+     ]
+    },
+    {
+     "name": "Google Antigravity",
+     "aliases": [
+      "Antigravity"
+     ]
+    },
+    {
+     "name": "Void",
+     "aliases": [
+      "Void Editor"
+     ]
+    },
+    {
+     "name": "PearAI",
+     "aliases": [
+      "Pear AI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sourcegraph/awesome-code-ai",
+     "path": "README.md",
+     "why": "lists AI coding tools and editors"
+    },
+    {
+     "kind": "github",
+     "ref": "jamesmurdza/awesome-ai-devtools",
+     "path": "README.md",
+     "why": "has a section on AI IDEs"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary enterprise, database and RAD IDEs",
+   "why": "They are licensed commercial suites for Windows or business platforms, outside open-source package collections.",
+   "answers": [
+    {
+     "name": "PowerBuilder",
+     "aliases": [
+      "Sybase PowerBuilder",
+      "Appeon PowerBuilder"
+     ]
+    },
+    {
+     "name": "JDeveloper",
+     "aliases": [
+      "Oracle JDeveloper"
+     ]
+    },
+    {
+     "name": "JBuilder",
+     "aliases": [
+      "Borland JBuilder"
+     ]
+    },
+    {
+     "name": "Rational Application Developer",
+     "aliases": [
+      "IBM Rational Application Developer",
+      "RAD"
+     ]
+    },
+    {
+     "name": "WebSphere Studio Application Developer",
+     "aliases": [
+      "WSAD"
+     ]
+    },
+    {
+     "name": "Visual FoxPro",
+     "aliases": [
+      "FoxPro",
+      "VFP"
+     ]
+    },
+    {
+     "name": "WinDev",
+     "aliases": [
+      "PC SOFT WinDev"
+     ]
+    },
+    {
+     "name": "Clarion",
+     "aliases": [
+      "SoftVelocity Clarion"
+     ]
+    },
+    {
+     "name": "MyEclipse",
+     "aliases": [
+      "My Eclipse"
+     ]
+    },
+    {
+     "name": "PL/SQL Developer",
+     "aliases": [
+      "PLSQL Developer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Integrated development environments",
+     "path": "",
+     "why": "covers commercial IDEs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments",
+     "path": "",
+     "why": "tables include commercial Java and other IDEs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_rapid_application_development_tools",
+     "path": "",
+     "why": "enumerates RAD environments"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial, measurement and hardware design IDEs",
+   "why": "Automation, test and FPGA vendors distribute them under licence to engineers, not through software package trees.",
+   "answers": [
+    {
+     "name": "CODESYS",
+     "aliases": [
+      "CoDeSys",
+      "CODESYS Development System"
+     ]
+    },
+    {
+     "name": "TwinCAT",
+     "aliases": [
+      "Beckhoff TwinCAT",
+      "TwinCAT 3"
+     ]
+    },
+    {
+     "name": "TIA Portal",
+     "aliases": [
+      "Siemens TIA Portal",
+      "Totally Integrated Automation Portal"
+     ]
+    },
+    {
+     "name": "Studio 5000",
+     "aliases": [
+      "Studio 5000 Logix Designer",
+      "RSLogix 5000"
+     ]
+    },
+    {
+     "name": "LabVIEW",
+     "aliases": [
+      "NI LabVIEW"
+     ]
+    },
+    {
+     "name": "LabWindows/CVI",
+     "aliases": [
+      "LabWindows",
+      "LabWindows CVI"
+     ]
+    },
+    {
+     "name": "Vivado",
+     "aliases": [
+      "Xilinx Vivado",
+      "Vivado Design Suite"
+     ]
+    },
+    {
+     "name": "Quartus Prime",
+     "aliases": [
+      "Quartus",
+      "Quartus II",
+      "Intel Quartus Prime"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programmable logic controllers",
+     "path": "",
+     "why": "covers PLC products and programming tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic design automation software",
+     "path": "",
+     "why": "lists FPGA design suites"
+    }
+   ]
+  },
+  {
+   "kind": "Educational and beginner IDEs",
+   "why": "They come from universities and schools as direct downloads, and packaged ones often sit in education sections not sampled here.",
+   "answers": [
+    {
+     "name": "BlueJ",
+     "aliases": [
+      "Blue J"
+     ]
+    },
+    {
+     "name": "Greenfoot",
+     "aliases": []
+    },
+    {
+     "name": "DrJava",
+     "aliases": [
+      "Dr Java"
+     ]
+    },
+    {
+     "name": "jGRASP",
+     "aliases": [
+      "GRASP"
+     ]
+    },
+    {
+     "name": "Small Basic",
+     "aliases": [
+      "Microsoft Small Basic"
+     ]
+    },
+    {
+     "name": "Mu",
+     "aliases": [
+      "Mu Editor"
+     ]
+    },
+    {
+     "name": "KTurtle",
+     "aliases": []
+    },
+    {
+     "name": "Alice",
+     "aliases": [
+      "Alice 3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational programming languages",
+     "path": "",
+     "why": "includes beginner languages with their environments"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Integrated development environments",
+     "path": "",
+     "why": "includes the teaching IDEs"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile, console and device platform SDK IDEs",
+   "why": "Platform owners ship them with their own SDKs, and many died with the platform.",
+   "answers": [
+    {
+     "name": "DevEco Studio",
+     "aliases": [
+      "Huawei DevEco Studio"
+     ]
+    },
+    {
+     "name": "Tizen Studio",
+     "aliases": [
+      "Samsung Tizen Studio"
+     ]
+    },
+    {
+     "name": "Momentics",
+     "aliases": [
+      "QNX Momentics",
+      "Momentics IDE"
+     ]
+    },
+    {
+     "name": "Carbide.c++",
+     "aliases": [
+      "Carbide",
+      "Nokia Carbide.c++"
+     ]
+    },
+    {
+     "name": "AIDE",
+     "aliases": [
+      "Android IDE"
+     ]
+    },
+    {
+     "name": "Swift Playgrounds",
+     "aliases": [
+      "Swift Playground"
+     ]
+    },
+    {
+     "name": "WeChat DevTools",
+     "aliases": [
+      "WeChat Developer Tools"
+     ]
+    },
+    {
+     "name": "Wind River Workbench",
+     "aliases": [
+      "Workbench",
+      "VxWorks Workbench"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile software programming tools",
+     "path": "",
+     "why": "collects mobile platform development tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mobile_app_development",
+     "path": "",
+     "why": "tables of mobile platforms and their IDEs"
+    }
+   ]
+  }
+ ]
+}

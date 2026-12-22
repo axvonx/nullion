@@ -8,6 +8,16 @@
    "why": "Named in scope: AT&T long-distance crash (1990)."
   }
  ],
+ "AWS S3 outage 2017": [
+  {
+   "of": "2017 AWS S3 outage",
+   "outcome": "aliased to 2017 AWS S3 outage",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Same incident as the bank's 2017 AWS S3 outage, with different word order."
+  }
+ ],
  "Amazon Prime Day 2018": [
   {
    "outcome": "accepted",
@@ -36,6 +46,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
+   "why": "Ransomware took city services down; listed among 2010s internet outages"
+  },
+  {
+   "first_why": "Ransomware knocked city services down; remembered for attack, borderline under malware-out rule",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
    "why": "Ransomware took city services down; listed among 2010s internet outages"
   }
  ],
@@ -67,6 +87,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
+   "why": "2010 Bank of Queensland EFTPOS date bug took card terminals down"
+  },
+  {
+   "first_why": "Bank of Queensland incident unclear (outage vs bug); needs checking",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
    "why": "2010 Bank of Queensland EFTPOS date bug took card terminals down"
   }
  ],
@@ -120,6 +150,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "2025 MUSE check-in outage disrupted European airports; outage remembered"
+  },
+  {
+   "first_why": "2025 Collins Aerospace MUSE ransomware disrupted airports; remembered as attack, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "2025 MUSE check-in outage disrupted European airports; outage remembered"
   }
  ],
  "Colonial Pipeline ransomware attack (2021)": [
@@ -141,6 +181,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
+   "why": "Ransomware shut the pipeline down; the shutdown is what people remember"
+  },
+  {
+   "first_why": "Ransomware shut pipeline; remembered for attack and fuel shortage, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
    "why": "Ransomware shut the pipeline down; the shutdown is what people remember"
   }
  ],
@@ -258,6 +308,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Cyberattack shut down JLR's systems and production for weeks"
+  },
+  {
+   "first_why": "Cyberattack halted production; remembered as attack, not clear service outage",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Cyberattack shut down JLR's systems and production for weeks"
   }
  ],
  "Microsoft 365 outage 2023": [
@@ -279,6 +339,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Aug 2023 NATS flight plan system failure caused UK air chaos."
+  }
+ ],
+ "Pakistan YouTube BGP hijack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "The 2008 Pakistan BGP hijack took YouTube down worldwide, which is an operator mistake."
   }
  ],
  "Pinterest": [
@@ -352,6 +421,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:35 UTC",
    "why": "Same incident as scope's Target Cyber Monday 2015."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Target's Cyber Monday 2015 site crash is listed in the scope's launch and sale overloads."
   }
  ],
  "United Airlines": [
@@ -373,6 +449,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
+   "why": "United Airlines system outages (2015 ground stop) are famous; bare name fits"
+  },
+  {
+   "first_why": "United had several outages (2015, 2019, 2025); bare name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
    "why": "United Airlines system outages (2015 ground stop) are famous; bare name fits"
   }
  ],
@@ -435,6 +521,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Wikipedia's 2019 DDoS outage is its famous incident; bare name fits"
+  },
+  {
+   "first_why": "Wikipedia outages exist but no single famous incident named; bare company",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Wikipedia's 2019 DDoS outage is its famous incident; bare name fits"
   }
  ],
  "Wix": [
@@ -456,6 +552,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 05:35 UTC",
+   "why": "Bare company name; cannot identify a specific famous Wix outage"
+  },
+  {
+   "first_why": "Wix outage unclear which incident; bare company name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:09 UTC",
    "why": "Bare company name; cannot identify a specific famous Wix outage"
   }
  ],
@@ -480,6 +586,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:35 UTC",
    "why": "Same incident as scope's 2014 Christmas DDoS."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "The 2014 Xbox Live and PSN Christmas DDoS is named in the scope's gaming networks."
   }
  ],
  "YouTube": [
@@ -501,6 +614,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
+   "why": "YouTube's 2018 global outage is famous; bare name fits"
+  },
+  {
+   "first_why": "YouTube 2018 outage famous but bare name; possibly alias of a YouTube outage",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
    "why": "YouTube's 2018 global outage is famous; bare name fits"
   }
  ],

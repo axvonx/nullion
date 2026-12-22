@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Simple Sensor Interface (SSI) | Simple Sensor Interface protocol (suggested: race) — Application-layer sensor protocol, not a bus standard
 - Synchronous Serial Port (suggested: heisenbug) — Generic serial controller term, not a specific standard
 - Vehicle Area Network (suggested: race) — Vehicle Area Network is a generic network term, not a bus or peripheral standard
+
+## 2026-12-22
+
+- FCoE (suggested: leak) — Network storage protocol over Ethernet, not a bus or peripheral interface

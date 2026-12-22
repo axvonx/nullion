@@ -1,0 +1,566 @@
+{
+ "cid": "socket-address-family",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Early BSD and ARPANET-era research families",
+   "why": "The Linux net/ and uapi listings only show stacks Linux implemented, and these constants survive as one-line defines in BSD-derived socket headers.",
+   "answers": [
+    {
+     "name": "AF_IMPLINK",
+     "aliases": [
+      "PF_IMPLINK",
+      "IMPLINK",
+      "ARPANET IMP"
+     ]
+    },
+    {
+     "name": "AF_PUP",
+     "aliases": [
+      "PF_PUP",
+      "PUP",
+      "PARC Universal Packet"
+     ]
+    },
+    {
+     "name": "AF_CHAOS",
+     "aliases": [
+      "PF_CHAOS",
+      "Chaosnet",
+      "CHAOS"
+     ]
+    },
+    {
+     "name": "AF_NS",
+     "aliases": [
+      "PF_NS",
+      "Xerox NS",
+      "XNS"
+     ]
+    },
+    {
+     "name": "AF_ISO",
+     "aliases": [
+      "PF_ISO",
+      "AF_OSI",
+      "PF_OSI",
+      "OSI"
+     ]
+    },
+    {
+     "name": "AF_ECMA",
+     "aliases": [
+      "PF_ECMA",
+      "ECMA"
+     ]
+    },
+    {
+     "name": "AF_DATAKIT",
+     "aliases": [
+      "PF_DATAKIT",
+      "Datakit"
+     ]
+    },
+    {
+     "name": "AF_CCITT",
+     "aliases": [
+      "PF_CCITT",
+      "CCITT"
+     ]
+    },
+    {
+     "name": "AF_HYLINK",
+     "aliases": [
+      "PF_HYLINK",
+      "HYLINK",
+      "NSC Hyperchannel"
+     ]
+    },
+    {
+     "name": "AF_LAT",
+     "aliases": [
+      "PF_LAT",
+      "LAT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/sys/socket.h",
+     "path": "",
+     "why": "Defines the inherited 4.xBSD AF_ list"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "sys/sys/socket.h",
+     "why": "Same header upstream"
+    }
+   ]
+  },
+  {
+   "kind": "Windows Winsock families",
+   "why": "Winsock defines its own AF_ numbers in SDK headers, while the win32 corpus is prose documentation that mentions only the common ones.",
+   "answers": [
+    {
+     "name": "AF_HYPERV",
+     "aliases": [
+      "PF_HYPERV",
+      "Hyper-V sockets",
+      "hvsocket"
+     ]
+    },
+    {
+     "name": "AF_BTH",
+     "aliases": [
+      "PF_BTH",
+      "Windows Bluetooth"
+     ]
+    },
+    {
+     "name": "AF_NETBIOS",
+     "aliases": [
+      "PF_NETBIOS",
+      "NetBIOS"
+     ]
+    },
+    {
+     "name": "AF_VOICEVIEW",
+     "aliases": [
+      "PF_VOICEVIEW",
+      "VoiceView"
+     ]
+    },
+    {
+     "name": "AF_FIREFOX",
+     "aliases": [
+      "PF_FIREFOX",
+      "Firefox"
+     ]
+    },
+    {
+     "name": "AF_BAN",
+     "aliases": [
+      "PF_BAN",
+      "Banyan"
+     ]
+    },
+    {
+     "name": "AF_CLUSTER",
+     "aliases": [
+      "Microsoft cluster"
+     ]
+    },
+    {
+     "name": "AF_12844",
+     "aliases": [
+      "IEEE 1284.4"
+     ]
+    },
+    {
+     "name": "AF_NETDES",
+     "aliases": [
+      "Network Designers OSI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Net.Primitives/src/System/Net/Sockets/AddressFamily.cs",
+     "why": "Enum mirroring Winsock families, in .NET spelling"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket",
+     "path": "",
+     "why": "Documents the supported af values"
+    }
+   ]
+  },
+  {
+   "kind": "Linux families known only by a header constant (reserved, removed or without their own socket directory)",
+   "why": "The listings cover net/ and include/uapi/linux, but the AF_ table is in include/linux/socket.h, so numbers with no current net/ directory are easily missed.",
+   "answers": [
+    {
+     "name": "AF_ASH",
+     "aliases": [
+      "PF_ASH",
+      "Ash"
+     ]
+    },
+    {
+     "name": "AF_SECURITY",
+     "aliases": [
+      "PF_SECURITY"
+     ]
+    },
+    {
+     "name": "AF_NETBEUI",
+     "aliases": [
+      "PF_NETBEUI",
+      "NetBEUI"
+     ]
+    },
+    {
+     "name": "AF_WANPIPE",
+     "aliases": [
+      "PF_WANPIPE",
+      "Wanpipe"
+     ]
+    },
+    {
+     "name": "AF_ECONET",
+     "aliases": [
+      "PF_ECONET",
+      "Econet",
+      "Acorn Econet"
+     ]
+    },
+    {
+     "name": "AF_IB",
+     "aliases": [
+      "PF_IB",
+      "InfiniBand"
+     ]
+    },
+    {
+     "name": "AF_ATMPVC",
+     "aliases": [
+      "PF_ATMPVC",
+      "ATM PVC"
+     ]
+    },
+    {
+     "name": "AF_ATMSVC",
+     "aliases": [
+      "PF_ATMSVC",
+      "ATM SVC"
+     ]
+    },
+    {
+     "name": "AF_PPPOX",
+     "aliases": [
+      "PF_PPPOX",
+      "PPPoX"
+     ]
+    },
+    {
+     "name": "AF_BRIDGE",
+     "aliases": [
+      "PF_BRIDGE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/include/linux/socket.h",
+     "path": "",
+     "why": "The complete Linux AF_ table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/linux/socket.h",
+     "why": "Same table upstream"
+    }
+   ]
+  },
+  {
+   "kind": "Solaris and illumos families",
+   "why": "These are Sun-specific defines in one system header, which directory listings and the words domain and family do not reach.",
+   "answers": [
+    {
+     "name": "AF_NCA",
+     "aliases": [
+      "PF_NCA",
+      "Network Cache and Accelerator"
+     ]
+    },
+    {
+     "name": "AF_POLICY",
+     "aliases": [
+      "PF_POLICY"
+     ]
+    },
+    {
+     "name": "AF_NIT",
+     "aliases": [
+      "PF_NIT",
+      "Network Interface Tap"
+     ]
+    },
+    {
+     "name": "AF_802",
+     "aliases": [
+      "PF_802",
+      "IEEE 802.2"
+     ]
+    },
+    {
+     "name": "AF_OSINET",
+     "aliases": [
+      "PF_OSINET"
+     ]
+    },
+    {
+     "name": "AF_GOSIP",
+     "aliases": [
+      "PF_GOSIP",
+      "GOSIP"
+     ]
+    },
+    {
+     "name": "AF_TRILL",
+     "aliases": [
+      "PF_TRILL",
+      "TRILL"
+     ]
+    },
+    {
+     "name": "AF_INET_OFFLOAD",
+     "aliases": [
+      "PF_INET_OFFLOAD"
+     ]
+    },
+    {
+     "name": "AF_NBS",
+     "aliases": [
+      "PF_NBS",
+      "NBS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/uts/common/sys/socket.h",
+     "path": "",
+     "why": "Defines the Solaris AF_ list"
+    },
+    {
+     "kind": "github",
+     "ref": "illumos/illumos-gate",
+     "path": "usr/src/uts/common/sys/socket.h",
+     "why": "Same header upstream"
+    }
+   ]
+  },
+  {
+   "kind": "Apple Darwin and macOS families",
+   "why": "Apple-only families are defined in XNU headers, some of them private, and never appear in Linux listings or the wiki category.",
+   "answers": [
+    {
+     "name": "AF_SYSTEM",
+     "aliases": [
+      "PF_SYSTEM",
+      "kernel event sockets"
+     ]
+    },
+    {
+     "name": "AF_NDRV",
+     "aliases": [
+      "PF_NDRV",
+      "Network Driver"
+     ]
+    },
+    {
+     "name": "AF_PPP",
+     "aliases": [
+      "PF_PPP",
+      "PPP"
+     ]
+    },
+    {
+     "name": "AF_MULTIPATH",
+     "aliases": [
+      "PF_MULTIPATH",
+      "multipath"
+     ]
+    },
+    {
+     "name": "AF_UTUN",
+     "aliases": [
+      "PF_UTUN",
+      "utun"
+     ]
+    },
+    {
+     "name": "AF_IEEE80211",
+     "aliases": [
+      "AF_80211",
+      "IEEE 802.11"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/xnu/bsd/sys/socket.h",
+     "path": "",
+     "why": "Defines the public and private Darwin families"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/xnu",
+     "path": "bsd/sys/socket.h",
+     "why": "Same header upstream"
+    }
+   ]
+  },
+  {
+   "kind": "Later families specific to FreeBSD, NetBSD or OpenBSD",
+   "why": "Each BSD added its own numbers after the split, and only FreeBSD is in the corpora, with no listing aimed at its socket header.",
+   "answers": [
+    {
+     "name": "AF_NETGRAPH",
+     "aliases": [
+      "PF_NETGRAPH",
+      "netgraph"
+     ]
+    },
+    {
+     "name": "AF_ARP",
+     "aliases": [
+      "PF_ARP",
+      "ARP"
+     ]
+    },
+    {
+     "name": "AF_SLOW",
+     "aliases": [
+      "PF_SLOW",
+      "802.3ad slow protocols"
+     ]
+    },
+    {
+     "name": "AF_SCLUSTER",
+     "aliases": [
+      "PF_SCLUSTER",
+      "Sitara cluster"
+     ]
+    },
+    {
+     "name": "AF_INET_SDP",
+     "aliases": [
+      "PF_INET_SDP",
+      "Sockets Direct Protocol"
+     ]
+    },
+    {
+     "name": "AF_INET6_SDP",
+     "aliases": [
+      "PF_INET6_SDP"
+     ]
+    },
+    {
+     "name": "AF_NATM",
+     "aliases": [
+      "PF_NATM",
+      "native ATM"
+     ]
+    },
+    {
+     "name": "AF_E164",
+     "aliases": [
+      "E.164"
+     ]
+    },
+    {
+     "name": "AF_ENCAP",
+     "aliases": [
+      "PF_ENCAP"
+     ]
+    },
+    {
+     "name": "AF_OROUTE",
+     "aliases": [
+      "PF_OROUTE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/sys/socket.h",
+     "path": "",
+     "why": "FreeBSD additions"
+    },
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "sys/sys/socket.h",
+     "why": "OpenBSD additions such as AF_ENCAP"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/sys/socket.h",
+     "why": "NetBSD additions such as AF_OROUTE"
+    }
+   ]
+  },
+  {
+   "kind": "IBM and SGI proprietary system families (AIX, IBM i, IRIX)",
+   "why": "These systems are closed source, so no kernel tree in the corpora carries their socket headers.",
+   "answers": [
+    {
+     "name": "AF_NDD",
+     "aliases": [
+      "PF_NDD",
+      "AIX network device driver"
+     ]
+    },
+    {
+     "name": "AF_INTF",
+     "aliases": [
+      "PF_INTF"
+     ]
+    },
+    {
+     "name": "AF_RIF",
+     "aliases": [
+      "PF_RIF"
+     ]
+    },
+    {
+     "name": "AF_TELEPHONY",
+     "aliases": [
+      "PF_TELEPHONY"
+     ]
+    },
+    {
+     "name": "AF_UNIX_CCSID",
+     "aliases": [
+      "PF_UNIX_CCSID"
+     ]
+    },
+    {
+     "name": "AF_RAW",
+     "aliases": [
+      "PF_RAW",
+      "IRIX raw"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/src/syscall/zerrors_aix_ppc64.go",
+     "path": "",
+     "why": "Go's generated AIX constants include the AF_ list"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/syscall/zerrors_aix_ppc64.go",
+     "why": "Same file upstream"
+    }
+   ]
+  }
+ ]
+}

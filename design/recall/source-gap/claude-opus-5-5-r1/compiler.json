@@ -1,0 +1,437 @@
+{
+ "cid": "compiler",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "compile-to-JavaScript transpilers",
+   "why": "Most are web-tooling projects without their own Wikipedia article and are not packaged under nixpkgs' compilers directory (they live in node-packages or per-language dirs).",
+   "answers": [
+    {
+     "name": "Babel",
+     "aliases": [
+      "babeljs",
+      "6to5"
+     ]
+    },
+    {
+     "name": "SWC",
+     "aliases": [
+      "Speedy Web Compiler"
+     ]
+    },
+    {
+     "name": "Sucrase",
+     "aliases": []
+    },
+    {
+     "name": "js_of_ocaml",
+     "aliases": [
+      "jsoo"
+     ]
+    },
+    {
+     "name": "GopherJS",
+     "aliases": []
+    },
+    {
+     "name": "Fable",
+     "aliases": []
+    },
+    {
+     "name": "Scala.js",
+     "aliases": [
+      "scalajs"
+     ]
+    },
+    {
+     "name": "dart2js",
+     "aliases": []
+    },
+    {
+     "name": "ReScript",
+     "aliases": [
+      "BuckleScript",
+      "bsc"
+     ]
+    },
+    {
+     "name": "Melange",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS",
+     "path": "",
+     "why": "canonical list of compile-to-JS languages and their compilers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "README.md",
+     "why": "transpiler and compiler sections"
+    }
+   ]
+  },
+  {
+   "kind": "compilers for recent languages (2015+)",
+   "why": "Young language toolchains often lack a Wikipedia article or list entry, and nixpkgs files many under their language name rather than as compilers.",
+   "answers": [
+    {
+     "name": "harec",
+     "aliases": [
+      "Hare compiler"
+     ]
+    },
+    {
+     "name": "Odin",
+     "aliases": [
+      "odin compiler"
+     ]
+    },
+    {
+     "name": "c3c",
+     "aliases": [
+      "C3 compiler"
+     ]
+    },
+    {
+     "name": "Jakt",
+     "aliases": []
+    },
+    {
+     "name": "Roc",
+     "aliases": [
+      "roc compiler"
+     ]
+    },
+    {
+     "name": "Gleam",
+     "aliases": [
+      "gleam compiler"
+     ]
+    },
+    {
+     "name": "V",
+     "aliases": [
+      "vlang",
+      "v compiler"
+     ]
+    },
+    {
+     "name": "Vale",
+     "aliases": [
+      "valestrom"
+     ]
+    },
+    {
+     "name": "Lobster",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aalhour/awesome-compilers",
+     "path": "README.md",
+     "why": "curated compiler projects by language"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "enumerates new languages with their compilers"
+    }
+   ]
+  },
+  {
+   "kind": "small and hobby C compilers",
+   "why": "Single-author teaching or minimal C compilers rarely meet Wikipedia notability and seldom get packaged.",
+   "answers": [
+    {
+     "name": "chibicc",
+     "aliases": []
+    },
+    {
+     "name": "8cc",
+     "aliases": []
+    },
+    {
+     "name": "cproc",
+     "aliases": []
+    },
+    {
+     "name": "lacc",
+     "aliases": []
+    },
+    {
+     "name": "SubC",
+     "aliases": []
+    },
+    {
+     "name": "Smaller C",
+     "aliases": [
+      "smlrc"
+     ]
+    },
+    {
+     "name": "kefir",
+     "aliases": []
+    },
+    {
+     "name": "slimcc",
+     "aliases": []
+    },
+    {
+     "name": "Small-C",
+     "aliases": [
+      "Small C"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:C (programming language) compilers",
+     "path": "",
+     "why": "subcategory not covered by the flat Category:Compilers listing"
+    },
+    {
+     "kind": "github",
+     "ref": "aalhour/awesome-compilers",
+     "path": "README.md",
+     "why": "lists educational and minimal C compilers"
+    }
+   ]
+  },
+  {
+   "kind": "retro 8-bit and microcontroller cross compilers",
+   "why": "Homebrew-retro and vendor embedded toolchains sit outside mainstream lists and are mostly proprietary or niche, so nixpkgs and Wikipedia skip them.",
+   "answers": [
+    {
+     "name": "z88dk",
+     "aliases": []
+    },
+    {
+     "name": "SDCC",
+     "aliases": [
+      "Small Device C Compiler"
+     ]
+    },
+    {
+     "name": "KickC",
+     "aliases": []
+    },
+    {
+     "name": "Oscar64",
+     "aliases": []
+    },
+    {
+     "name": "llvm-mos",
+     "aliases": []
+    },
+    {
+     "name": "GBDK",
+     "aliases": [
+      "Game Boy Developers Kit",
+      "GBDK-2020"
+     ]
+    },
+    {
+     "name": "Keil C51",
+     "aliases": [
+      "C51"
+     ]
+    },
+    {
+     "name": "HI-TECH C",
+     "aliases": []
+    },
+    {
+     "name": "MPLAB XC8",
+     "aliases": [
+      "XC8"
+     ]
+    },
+    {
+     "name": "Cosmic C",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.nesdev.org/wiki/Tools",
+     "path": "",
+     "why": "enumerates 6502 compilers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:C (programming language) compilers",
+     "path": "",
+     "why": "embedded vendor C compilers"
+    }
+   ]
+  },
+  {
+   "kind": "GPU shader and kernel compilers",
+   "why": "Shader compilers are filed under graphics SDKs and shading languages, not under compilers, in both Wikipedia and nixpkgs.",
+   "answers": [
+    {
+     "name": "glslang",
+     "aliases": [
+      "glslangValidator"
+     ]
+    },
+    {
+     "name": "glslc",
+     "aliases": [
+      "shaderc"
+     ]
+    },
+    {
+     "name": "DXC",
+     "aliases": [
+      "DirectX Shader Compiler"
+     ]
+    },
+    {
+     "name": "FXC",
+     "aliases": [
+      "fxc.exe"
+     ]
+    },
+    {
+     "name": "nvcc",
+     "aliases": [
+      "NVIDIA CUDA Compiler"
+     ]
+    },
+    {
+     "name": "Slang",
+     "aliases": [
+      "slangc"
+     ]
+    },
+    {
+     "name": "naga",
+     "aliases": []
+    },
+    {
+     "name": "Tint",
+     "aliases": []
+    },
+    {
+     "name": "hipcc",
+     "aliases": []
+    },
+    {
+     "name": "SPIRV-Cross",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.khronos.org/spir/",
+     "path": "",
+     "why": "SPIR-V ecosystem lists front-end compilers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Shading languages",
+     "path": "",
+     "why": "language pages name their compilers"
+    }
+   ]
+  },
+  {
+   "kind": "Python ahead-of-time compilers and transpilers",
+   "why": "Most are PyPI packages without Wikipedia articles and are packaged under python-modules, not compilers.",
+   "answers": [
+    {
+     "name": "mypyc",
+     "aliases": []
+    },
+    {
+     "name": "Codon",
+     "aliases": []
+    },
+    {
+     "name": "Shed Skin",
+     "aliases": [
+      "shedskin"
+     ]
+    },
+    {
+     "name": "Pythran",
+     "aliases": []
+    },
+    {
+     "name": "Transcrypt",
+     "aliases": []
+    },
+    {
+     "name": "Pyccel",
+     "aliases": []
+    },
+    {
+     "name": "Brython",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pfalcon/awesome-python-compilers",
+     "path": "README.md",
+     "why": "enumerates Python compilers"
+    }
+   ]
+  },
+  {
+   "kind": "WebAssembly-targeting compilers",
+   "why": "WebAssembly is recent, and its toolchains are too new or too niche for the Wikipedia list and the nixpkgs compilers directory.",
+   "answers": [
+    {
+     "name": "AssemblyScript",
+     "aliases": [
+      "asc"
+     ]
+    },
+    {
+     "name": "TinyGo",
+     "aliases": []
+    },
+    {
+     "name": "Grain",
+     "aliases": []
+    },
+    {
+     "name": "Cheerp",
+     "aliases": []
+    },
+    {
+     "name": "Walt",
+     "aliases": []
+    },
+    {
+     "name": "MoonBit",
+     "aliases": [
+      "moonc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "appcypher/awesome-wasm-langs",
+     "path": "README.md",
+     "why": "lists languages and compilers targeting wasm"
+    }
+   ]
+  }
+ ]
+}

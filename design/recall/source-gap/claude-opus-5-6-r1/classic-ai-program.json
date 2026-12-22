@@ -1,0 +1,619 @@
+{
+ "cid": "classic-ai-program",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chess, Go, checkers and other board-game engines",
+   "why": "The game AI category holds techniques and a few famous machines, while individual engines sit in separate per-game categories that were not harvested.",
+   "answers": [
+    {
+     "name": "Crafty",
+     "aliases": [
+      "Crafty chess"
+     ]
+    },
+    {
+     "name": "GNU Chess",
+     "aliases": [
+      "gnuchess"
+     ]
+    },
+    {
+     "name": "Rybka",
+     "aliases": []
+    },
+    {
+     "name": "Houdini",
+     "aliases": [
+      "Houdini chess"
+     ]
+    },
+    {
+     "name": "HIARCS",
+     "aliases": []
+    },
+    {
+     "name": "Belle",
+     "aliases": [
+      "Belle chess machine"
+     ]
+    },
+    {
+     "name": "Cray Blitz",
+     "aliases": [
+      "Blitz"
+     ]
+    },
+    {
+     "name": "GNU Go",
+     "aliases": [
+      "gnugo"
+     ]
+    },
+    {
+     "name": "MoGo",
+     "aliases": []
+    },
+    {
+     "name": "GNU Backgammon",
+     "aliases": [
+      "gnubg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chess engines",
+     "path": "",
+     "why": "lists chess engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Go engines",
+     "path": "",
+     "why": "lists Go programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Category:Chess_Program",
+     "path": "",
+     "why": "very wide list of historic chess programs"
+    }
+   ]
+  },
+  {
+   "kind": "Named research prototypes of the 1960s to 1980s (story understanding, language, discovery, learning)",
+   "why": "Most have no Wikipedia article of their own and survive only in papers, theses and AI handbooks.",
+   "answers": [
+    {
+     "name": "STUDENT",
+     "aliases": [
+      "Bobrow's STUDENT"
+     ]
+    },
+    {
+     "name": "SAINT",
+     "aliases": [
+      "Symbolic Automatic INTegrator"
+     ]
+    },
+    {
+     "name": "Automated Mathematician",
+     "aliases": [
+      "AM"
+     ]
+    },
+    {
+     "name": "EURISKO",
+     "aliases": []
+    },
+    {
+     "name": "LUNAR",
+     "aliases": [
+      "LSNLIS"
+     ]
+    },
+    {
+     "name": "SAM",
+     "aliases": [
+      "Script Applier Mechanism"
+     ]
+    },
+    {
+     "name": "PAM",
+     "aliases": [
+      "Plan Applier Mechanism"
+     ]
+    },
+    {
+     "name": "TALE-SPIN",
+     "aliases": [
+      "Talespin"
+     ]
+    },
+    {
+     "name": "BACON",
+     "aliases": []
+    },
+    {
+     "name": "Copycat",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence",
+     "path": "",
+     "why": "names early systems by year"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+     "path": "",
+     "why": "table of early language systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "period dictionary with AI system entries"
+    }
+   ]
+  },
+  {
+   "kind": "SAT, SMT, constraint and answer set solvers",
+   "why": "The sources cover proof assistants and free theorem provers, while solvers are filed under satisfiability and constraint programming.",
+   "answers": [
+    {
+     "name": "MiniSat",
+     "aliases": [
+      "Mini Sat"
+     ]
+    },
+    {
+     "name": "Chaff",
+     "aliases": [
+      "zChaff",
+      "mChaff"
+     ]
+    },
+    {
+     "name": "GRASP",
+     "aliases": [
+      "GRASP SAT solver"
+     ]
+    },
+    {
+     "name": "WalkSAT",
+     "aliases": []
+    },
+    {
+     "name": "Z3",
+     "aliases": [
+      "Z3 Theorem Prover"
+     ]
+    },
+    {
+     "name": "Yices",
+     "aliases": []
+    },
+    {
+     "name": "Gecode",
+     "aliases": []
+    },
+    {
+     "name": "Smodels",
+     "aliases": []
+    },
+    {
+     "name": "clasp",
+     "aliases": [
+      "clasp ASP solver"
+     ]
+    },
+    {
+     "name": "DLV",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:SMT solvers",
+     "path": "",
+     "why": "lists SMT solvers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Constraint programming",
+     "path": "",
+     "why": "lists constraint systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Answer_set_programming",
+     "path": "",
+     "why": "comparison table of ASP solvers"
+    }
+   ]
+  },
+  {
+   "kind": "Automated planners",
+   "why": "No planning category was harvested, and most planners are known from papers and planning competitions.",
+   "answers": [
+    {
+     "name": "NOAH",
+     "aliases": [
+      "Nets of Action Hierarchies"
+     ]
+    },
+    {
+     "name": "NONLIN",
+     "aliases": []
+    },
+    {
+     "name": "ABSTRIPS",
+     "aliases": []
+    },
+    {
+     "name": "O-Plan",
+     "aliases": [
+      "OPlan"
+     ]
+    },
+    {
+     "name": "SIPE",
+     "aliases": [
+      "SIPE-2"
+     ]
+    },
+    {
+     "name": "UCPOP",
+     "aliases": []
+    },
+    {
+     "name": "Blackbox",
+     "aliases": [
+      "Blackbox planner"
+     ]
+    },
+    {
+     "name": "SATPLAN",
+     "aliases": [
+      "SATPlan04"
+     ]
+    },
+    {
+     "name": "Fast Downward",
+     "aliases": []
+    },
+    {
+     "name": "LAMA",
+     "aliases": [
+      "LAMA planner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Automated planning and scheduling",
+     "path": "",
+     "why": "planning topics and systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.icaps-conference.org/competitions/",
+     "path": "",
+     "why": "index of planning competitions and entrants"
+    }
+   ]
+  },
+  {
+   "kind": "Machine translation and NLP toolkits",
+   "why": "The language sources cover only chatbots and speech recognition, so translation systems and text-processing toolkits fall outside them.",
+   "answers": [
+    {
+     "name": "SYSTRAN",
+     "aliases": []
+    },
+    {
+     "name": "METEO",
+     "aliases": [
+      "METEO System",
+      "TAUM-METEO"
+     ]
+    },
+    {
+     "name": "Moses",
+     "aliases": [
+      "Moses SMT"
+     ]
+    },
+    {
+     "name": "GIZA++",
+     "aliases": [
+      "GIZA"
+     ]
+    },
+    {
+     "name": "Apertium",
+     "aliases": []
+    },
+    {
+     "name": "Google Translate",
+     "aliases": []
+    },
+    {
+     "name": "NLTK",
+     "aliases": [
+      "Natural Language Toolkit"
+     ]
+    },
+    {
+     "name": "GATE",
+     "aliases": [
+      "General Architecture for Text Engineering"
+     ]
+    },
+    {
+     "name": "OpenNLP",
+     "aliases": [
+      "Apache OpenNLP"
+     ]
+    },
+    {
+     "name": "MALLET",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine translation software",
+     "path": "",
+     "why": "lists translation systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language processing toolkits",
+     "path": "",
+     "why": "lists NLP toolkits"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_machine_translation_applications",
+     "path": "",
+     "why": "comparison table"
+    }
+   ]
+  },
+  {
+   "kind": "Robots' control software and autonomous vehicles",
+   "why": "Robotics is a separate Wikipedia tree, and control systems are often described only under the robot's or vehicle's name.",
+   "answers": [
+    {
+     "name": "ALVINN",
+     "aliases": [
+      "Autonomous Land Vehicle in a Neural Network"
+     ]
+    },
+    {
+     "name": "Stanley",
+     "aliases": [
+      "Stanford Stanley"
+     ]
+    },
+    {
+     "name": "Boss",
+     "aliases": [
+      "CMU Boss"
+     ]
+    },
+    {
+     "name": "Remote Agent",
+     "aliases": [
+      "RAX",
+      "Remote Agent Experiment"
+     ]
+    },
+    {
+     "name": "Player/Stage",
+     "aliases": [
+      "Player Project",
+      "Player"
+     ]
+    },
+    {
+     "name": "CARMEN",
+     "aliases": [
+      "Carnegie Mellon Robot Navigation Toolkit"
+     ]
+    },
+    {
+     "name": "ROS",
+     "aliases": [
+      "Robot Operating System"
+     ]
+    },
+    {
+     "name": "Freddy",
+     "aliases": [
+      "Freddy II",
+      "Freddy robot"
+     ]
+    },
+    {
+     "name": "Kismet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Robotics software",
+     "path": "",
+     "why": "lists robot frameworks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge",
+     "path": "",
+     "why": "names vehicles and teams"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Robots",
+     "path": "",
+     "why": "parent of historic robot categories"
+    }
+   ]
+  },
+  {
+   "kind": "Computer vision, face and character recognition systems",
+   "why": "No vision or OCR category was harvested, only speech recognition and general machine learning.",
+   "answers": [
+    {
+     "name": "OpenCV",
+     "aliases": [
+      "Open Source Computer Vision Library"
+     ]
+    },
+    {
+     "name": "Tesseract",
+     "aliases": [
+      "Tesseract OCR"
+     ]
+    },
+    {
+     "name": "OCRopus",
+     "aliases": []
+    },
+    {
+     "name": "CuneiForm",
+     "aliases": [
+      "Cuneiform OCR"
+     ]
+    },
+    {
+     "name": "GOCR",
+     "aliases": [
+      "JOCR"
+     ]
+    },
+    {
+     "name": "ACRONYM",
+     "aliases": [
+      "Brooks's ACRONYM"
+     ]
+    },
+    {
+     "name": "VISIONS",
+     "aliases": [
+      "VISIONS image understanding system"
+     ]
+    },
+    {
+     "name": "WISARD",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Optical character recognition software",
+     "path": "",
+     "why": "lists OCR programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer vision software",
+     "path": "",
+     "why": "lists vision software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_optical_character_recognition_software",
+     "path": "",
+     "why": "table with release years"
+    }
+   ]
+  },
+  {
+   "kind": "Creative and generative AI programs (art, music, humour, stories)",
+   "why": "These are filed under computer art, algorithmic composition and computational creativity, not under the harvested AI categories.",
+   "answers": [
+    {
+     "name": "AARON",
+     "aliases": [
+      "Harold Cohen's AARON"
+     ]
+    },
+    {
+     "name": "Experiments in Musical Intelligence",
+     "aliases": [
+      "EMI",
+      "Emmy"
+     ]
+    },
+    {
+     "name": "Emily Howell",
+     "aliases": []
+    },
+    {
+     "name": "Racter",
+     "aliases": []
+    },
+    {
+     "name": "The Painting Fool",
+     "aliases": [
+      "Painting Fool"
+     ]
+    },
+    {
+     "name": "JAPE",
+     "aliases": [
+      "Joke Analysis and Production Engine"
+     ]
+    },
+    {
+     "name": "MINSTREL",
+     "aliases": []
+    },
+    {
+     "name": "MEXICA",
+     "aliases": []
+    },
+    {
+     "name": "CHORAL",
+     "aliases": [
+      "Ebcioglu's CHORAL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computational_creativity",
+     "path": "",
+     "why": "names systems by creative field"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computational creativity",
+     "path": "",
+     "why": "lists creative systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Algorithmic_composition",
+     "path": "",
+     "why": "names music systems"
+    }
+   ]
+  }
+ ]
+}

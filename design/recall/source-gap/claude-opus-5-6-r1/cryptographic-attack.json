@@ -1,0 +1,674 @@
+{
+ "cid": "cryptographic-attack",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Advanced block, stream and hash cryptanalysis techniques",
+   "why": "The kernel tree and sslyze name ciphers and flaws in deployed systems, not the academic methods used against cipher designs, and the broad wiki category keeps these in an attack subcategory.",
+   "answers": [
+    {
+     "name": "boomerang attack",
+     "aliases": [
+      "boomerang"
+     ]
+    },
+    {
+     "name": "impossible differential cryptanalysis",
+     "aliases": [
+      "impossible differential attack",
+      "impossible differential"
+     ]
+    },
+    {
+     "name": "integral cryptanalysis",
+     "aliases": [
+      "square attack",
+      "integral attack",
+      "saturation attack"
+     ]
+    },
+    {
+     "name": "slide attack",
+     "aliases": [
+      "sliding attack"
+     ]
+    },
+    {
+     "name": "cube attack",
+     "aliases": [
+      "cube attacks"
+     ]
+    },
+    {
+     "name": "biclique attack",
+     "aliases": [
+      "biclique cryptanalysis"
+     ]
+    },
+    {
+     "name": "interpolation attack",
+     "aliases": [
+      "interpolation cryptanalysis"
+     ]
+    },
+    {
+     "name": "XSL attack",
+     "aliases": [
+      "extended sparse linearization",
+      "XSL"
+     ]
+    },
+    {
+     "name": "rebound attack",
+     "aliases": [
+      "rebound"
+     ]
+    },
+    {
+     "name": "truncated differential cryptanalysis",
+     "aliases": [
+      "truncated differential attack",
+      "truncated differentials"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic attacks",
+     "path": "",
+     "why": "one article per named technique"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Cryptography_block",
+     "path": "",
+     "why": "navbox lists block cipher attacks"
+    }
+   ]
+  },
+  {
+   "kind": "Mathematical attacks on RSA, discrete log and elliptic curves",
+   "why": "The sources cover protocol configuration and kernel code, while these number-theoretic attacks live in survey papers and CTF attack libraries.",
+   "answers": [
+    {
+     "name": "Boneh-Durfee attack",
+     "aliases": [
+      "Boneh Durfee",
+      "Boneh–Durfee"
+     ]
+    },
+    {
+     "name": "Håstad's broadcast attack",
+     "aliases": [
+      "Hastad's broadcast attack",
+      "Hastad attack",
+      "broadcast attack"
+     ]
+    },
+    {
+     "name": "Franklin-Reiter related-message attack",
+     "aliases": [
+      "Franklin-Reiter attack",
+      "related message attack"
+     ]
+    },
+    {
+     "name": "Pohlig-Hellman algorithm",
+     "aliases": [
+      "Pohlig-Hellman",
+      "Pohlig-Hellman attack"
+     ]
+    },
+    {
+     "name": "MOV attack",
+     "aliases": [
+      "Menezes-Okamoto-Vanstone attack",
+      "MOV reduction"
+     ]
+    },
+    {
+     "name": "Smart's attack",
+     "aliases": [
+      "Smart attack",
+      "anomalous curve attack"
+     ]
+    },
+    {
+     "name": "small subgroup confinement attack",
+     "aliases": [
+      "small subgroup attack",
+      "subgroup confinement attack"
+     ]
+    },
+    {
+     "name": "baby-step giant-step",
+     "aliases": [
+      "BSGS",
+      "baby step giant step"
+     ]
+    },
+    {
+     "name": "common modulus attack",
+     "aliases": [
+      "RSA common modulus attack"
+     ]
+    },
+    {
+     "name": "ROCA",
+     "aliases": [
+      "ROCA attack",
+      "Return of Coppersmith's attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jvdsn/crypto-attacks",
+     "path": "attacks",
+     "why": "directories organised by scheme, files by attack"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf",
+     "path": "",
+     "why": "Boneh's survey of RSA attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Discrete_logarithm",
+     "path": "",
+     "why": "lists discrete log algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Wireless, messaging and non-TLS protocol attacks",
+   "why": "The only protocol source is a TLS scanner, so attacks on Wi-Fi, Bluetooth, SSH and email encryption have no listing.",
+   "answers": [
+    {
+     "name": "KRACK",
+     "aliases": [
+      "key reinstallation attack",
+      "KRACK attack"
+     ]
+    },
+    {
+     "name": "Fluhrer-Mantin-Shamir attack",
+     "aliases": [
+      "FMS attack",
+      "FMS",
+      "Fluhrer, Mantin and Shamir attack"
+     ]
+    },
+    {
+     "name": "chopchop attack",
+     "aliases": [
+      "chopchop",
+      "KoreK chopchop"
+     ]
+    },
+    {
+     "name": "PTW attack",
+     "aliases": [
+      "Pyshkin-Tews-Weinmann attack",
+      "PTW"
+     ]
+    },
+    {
+     "name": "Dragonblood",
+     "aliases": [
+      "Dragonblood attack"
+     ]
+    },
+    {
+     "name": "KNOB attack",
+     "aliases": [
+      "KNOB",
+      "Key Negotiation of Bluetooth"
+     ]
+    },
+    {
+     "name": "BIAS",
+     "aliases": [
+      "BIAS attack",
+      "Bluetooth Impersonation AttackS"
+     ]
+    },
+    {
+     "name": "BLUFFS",
+     "aliases": [
+      "BLUFFS attack"
+     ]
+    },
+    {
+     "name": "Terrapin attack",
+     "aliases": [
+      "Terrapin"
+     ]
+    },
+    {
+     "name": "EFAIL",
+     "aliases": [
+      "EFAIL attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.aircrack-ng.org/doku.php?id=links",
+     "path": "",
+     "why": "indexes papers on Wi-Fi attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wired_Equivalent_Privacy",
+     "path": "",
+     "why": "covers the WEP attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access",
+     "path": "",
+     "why": "security section covers WPA attacks"
+    }
+   ]
+  },
+  {
+   "kind": "Fault-injection attacks",
+   "why": "The hw-vuln docs list CPU flaws that the kernel mitigates, not the smartcard and embedded fault methods from the hardware security literature.",
+   "answers": [
+    {
+     "name": "differential fault analysis",
+     "aliases": [
+      "DFA",
+      "differential fault attack"
+     ]
+    },
+    {
+     "name": "Bellcore attack",
+     "aliases": [
+      "Boneh-DeMillo-Lipton attack",
+      "RSA-CRT fault attack"
+     ]
+    },
+    {
+     "name": "statistical ineffective fault attack",
+     "aliases": [
+      "SIFA",
+      "statistical ineffective fault analysis"
+     ]
+    },
+    {
+     "name": "ineffective fault attack",
+     "aliases": [
+      "IFA",
+      "ineffective fault analysis"
+     ]
+    },
+    {
+     "name": "safe-error attack",
+     "aliases": [
+      "safe error attack"
+     ]
+    },
+    {
+     "name": "persistent fault analysis",
+     "aliases": [
+      "PFA",
+      "persistent fault attack"
+     ]
+    },
+    {
+     "name": "fault sensitivity analysis",
+     "aliases": [
+      "FSA"
+     ]
+    },
+    {
+     "name": "Plundervolt",
+     "aliases": [
+      "Plundervolt attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "newaetech/chipwhisperer-jupyter",
+     "path": "",
+     "why": "fault and power analysis course notebooks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Side-channel attacks",
+     "path": "",
+     "why": "groups physical and fault attacks"
+    }
+   ]
+  },
+  {
+   "kind": "Academic side channels on crypto code and devices",
+   "why": "The kernel documents only flaws it mitigates, so cache techniques, physical channels and library-specific key-recovery attacks are absent.",
+   "answers": [
+    {
+     "name": "Evict+Time",
+     "aliases": [
+      "Evict and Time"
+     ]
+    },
+    {
+     "name": "Flush+Flush",
+     "aliases": [
+      "Flush and Flush"
+     ]
+    },
+    {
+     "name": "Evict+Reload",
+     "aliases": [
+      "Evict and Reload"
+     ]
+    },
+    {
+     "name": "correlation power analysis",
+     "aliases": [
+      "CPA",
+      "correlation power attack"
+     ]
+    },
+    {
+     "name": "template attack",
+     "aliases": [
+      "template attacks"
+     ]
+    },
+    {
+     "name": "acoustic cryptanalysis",
+     "aliases": [
+      "acoustic attack",
+      "acoustic side-channel attack"
+     ]
+    },
+    {
+     "name": "Hertzbleed",
+     "aliases": [
+      "Hertzbleed attack"
+     ]
+    },
+    {
+     "name": "GoFetch",
+     "aliases": [
+      "GoFetch attack"
+     ]
+    },
+    {
+     "name": "Minerva",
+     "aliases": [
+      "Minerva attack"
+     ]
+    },
+    {
+     "name": "LadderLeak",
+     "aliases": [
+      "LadderLeak attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Side-channel attacks",
+     "path": "",
+     "why": "lists named side-channel attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Side-channel_attack",
+     "path": "",
+     "why": "enumerates side-channel classes"
+    }
+   ]
+  },
+  {
+   "kind": "Hand and wartime cipher-breaking methods",
+   "why": "The code sources are all modern, and wartime methods are filed under Enigma and Bletchley Park history instead of general cryptography.",
+   "answers": [
+    {
+     "name": "Banburismus",
+     "aliases": []
+    },
+    {
+     "name": "crib-dragging",
+     "aliases": [
+      "crib dragging",
+      "crib drag"
+     ]
+    },
+    {
+     "name": "Friedman test",
+     "aliases": [
+      "kappa test",
+      "index of coincidence"
+     ]
+    },
+    {
+     "name": "grill method",
+     "aliases": [
+      "grille method"
+     ]
+    },
+    {
+     "name": "clock method",
+     "aliases": [
+      "Rozycki's clock method"
+     ]
+    },
+    {
+     "name": "Zygalski sheets",
+     "aliases": [
+      "perforated sheets",
+      "Zygalski sheet method"
+     ]
+    },
+    {
+     "name": "Turingery",
+     "aliases": [
+      "Turing's method",
+      "Turingismus"
+     ]
+    },
+    {
+     "name": "gardening",
+     "aliases": [
+      "gardening (cryptanalysis)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma",
+     "path": "",
+     "why": "describes the Polish and British methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bletchley Park",
+     "path": "",
+     "why": "articles on wartime methods"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum and post-quantum attacks",
+   "why": "The deployed-software sources mostly predate post-quantum schemes, and quantum attacks are categorised as quantum algorithms instead of cryptography.",
+   "answers": [
+    {
+     "name": "Shor's algorithm",
+     "aliases": [
+      "Shor",
+      "Shor's attack"
+     ]
+    },
+    {
+     "name": "Grover's algorithm",
+     "aliases": [
+      "Grover",
+      "Grover search"
+     ]
+    },
+    {
+     "name": "harvest now, decrypt later",
+     "aliases": [
+      "HNDL",
+      "store now, decrypt later",
+      "SNDL"
+     ]
+    },
+    {
+     "name": "Castryck-Decru attack",
+     "aliases": [
+      "Castryck-Decru",
+      "SIDH attack"
+     ]
+    },
+    {
+     "name": "information set decoding",
+     "aliases": [
+      "ISD",
+      "information-set decoding"
+     ]
+    },
+    {
+     "name": "KyberSlash",
+     "aliases": [
+      "KyberSlash attack"
+     ]
+    },
+    {
+     "name": "primal attack",
+     "aliases": [
+      "primal lattice attack",
+      "primal uSVP attack"
+     ]
+    },
+    {
+     "name": "dual attack",
+     "aliases": [
+      "dual lattice attack"
+     ]
+    },
+    {
+     "name": "BHT algorithm",
+     "aliases": [
+      "Brassard-Høyer-Tapp algorithm",
+      "BHT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "malb/lattice-estimator",
+     "path": "estimator",
+     "why": "implements cost models per lattice attack"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Quantum algorithms",
+     "path": "",
+     "why": "lists Shor, Grover and BHT"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.links.txt",
+     "path": "",
+     "why": "links from the post-quantum overview"
+    }
+   ]
+  },
+  {
+   "kind": "Generic attacks on hash constructions, MACs and AEAD modes",
+   "why": "These target constructions and modes in theory papers, so neither a TLS scanner nor kernel documentation has a reason to name them.",
+   "answers": [
+    {
+     "name": "Joux multicollision attack",
+     "aliases": [
+      "multicollision attack",
+      "multicollision",
+      "Joux's attack"
+     ]
+    },
+    {
+     "name": "herding attack",
+     "aliases": [
+      "Nostradamus attack"
+     ]
+    },
+    {
+     "name": "preimage attack",
+     "aliases": [
+      "first preimage attack",
+      "pre-image attack"
+     ]
+    },
+    {
+     "name": "second-preimage attack",
+     "aliases": [
+      "second preimage attack",
+      "2nd preimage attack"
+     ]
+    },
+    {
+     "name": "forbidden attack",
+     "aliases": [
+      "GCM nonce reuse attack",
+      "Joux's forbidden attack"
+     ]
+    },
+    {
+     "name": "partitioning oracle attack",
+     "aliases": [
+      "partitioning oracle"
+     ]
+    },
+    {
+     "name": "invisible salamanders",
+     "aliases": [
+      "invisible salamander attack"
+     ]
+    },
+    {
+     "name": "bit-flipping attack",
+     "aliases": [
+      "bit flipping attack",
+      "CBC bit-flipping"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Merkle%E2%80%93Damg%C3%A5rd_construction",
+     "path": "",
+     "why": "lists generic attacks on the construction"
+    },
+    {
+     "kind": "github",
+     "ref": "jvdsn/crypto-attacks",
+     "path": "attacks",
+     "why": "has CBC and GCM attack directories"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic attacks",
+     "path": "",
+     "why": "includes hash attack articles"
+    }
+   ]
+  }
+ ]
+}

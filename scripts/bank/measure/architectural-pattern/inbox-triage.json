@@ -207,6 +207,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "Named data-flow architecture style; data flow sub-kind"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Dataflow architecture is a recognised architectural style in the literature, covering data-flow systems."
   }
  ],
  "Distributed Data Management Architecture": [
@@ -399,6 +406,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "Distributed data-processing architecture pattern widely catalogued, beyond Google's implementation"
+  },
+  {
+   "first_why": "Programming model/framework; arguably a pattern but product-linked",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Distributed data-processing architecture pattern widely catalogued, beyond Google's implementation"
   }
  ],
  "Medallion architecture": [
@@ -477,6 +494,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Named software architecture; Wikipedia categorises it under software architecture."
+  }
+ ],
+ "Pipeline": [
+  {
+   "of": "pipe and filter",
+   "outcome": "aliased to pipe and filter",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 19:00 UTC",
+   "why": "Pipeline is a common alias for pipe and filter; Unix pipeline is in scope."
   }
  ],
  "Polyglot persistence": [

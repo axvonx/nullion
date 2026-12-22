@@ -176,6 +176,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 19:08 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Javier Soltero.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## hispanic-latino-computing-pioneer
 _Name a Hispanic or Latino computing pioneer_
 

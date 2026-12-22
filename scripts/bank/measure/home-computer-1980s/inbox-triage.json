@@ -377,6 +377,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:31 UTC",
    "why": "Later model in the Dismac D-8000 line."
+  },
+  {
+   "first_why": "Related Dismac model named only in passing.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dismac D-8000",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Later model in the Dismac D-8000 line."
   }
  ],
  "Dismac D-8002": [
@@ -400,6 +411,17 @@
    "run": "precision check 6/6",
    "verdict": "alias",
    "when": "2026-12-22 05:31 UTC",
+   "why": "Later model in the Dismac D-8000 line."
+  },
+  {
+   "first_why": "Related Dismac model named only in passing.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dismac D-8000",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:09 UTC",
    "why": "Later model in the Dismac D-8000 line."
   }
  ],
@@ -466,6 +488,16 @@
    "run": "precision check 6/6",
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
+   "why": "Real 1980s home computer on Wikipedia's home computer list; the pair are rebadges."
+  },
+  {
+   "first_why": "Slash-joined obscure listing; unclear single machine name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
    "why": "Real 1980s home computer on Wikipedia's home computer list; the pair are rebadges."
   }
  ],
@@ -812,6 +844,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "Amstrad PCW, 1985 home and office machine, on the home computers list"
+  },
+  {
+   "first_why": "Amstrad PCW is real, but the bare 'PCW' is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Amstrad PCW, 1985 home and office machine, on the home computers list"
   }
  ],
  "Panasonic JR-800": [
@@ -924,6 +966,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:31 UTC",
    "why": "Revision of the CP 400 Color."
+  },
+  {
+   "first_why": "Revision of CP 400 Color; unclear if counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Prológica CP 400 Color",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Revision of the CP 400 Color."
   }
  ],
  "SAPI-1": [
@@ -976,6 +1029,16 @@
    "run": "precision check 6/6",
    "verdict": "unsure",
    "when": "2026-12-22 05:31 UTC",
+   "why": "Source calls it an 8088 laptop; home marketing and release year unclear"
+  },
+  {
+   "first_why": "MZ-100 is a real 1986 Sharp 8-bit home micro, but listing text is garbled.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:09 UTC",
    "why": "Source calls it an 8088 laptop; home marketing and release year unclear"
   }
  ],

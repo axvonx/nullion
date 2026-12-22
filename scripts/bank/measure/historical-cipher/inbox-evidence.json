@@ -1,10 +1,38 @@
 {
+ "5-UCO": [
+  {
+   "source": "wiki:Category:Encryption devices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:5-UCO",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 5UCO, BID/30",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "A-21": [
   {
    "source": "https://ciphermachinesandcryptology.com/en/timeline.htm",
    "text": "A-21",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "ACA SWAG": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "ACA SWAG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AFSAM-7": [
@@ -31,12 +59,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Acéré Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Acéré Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Affine cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Multiplicative Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Albam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Albam cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Alberti cipher disc": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "Alberti Disc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Alphamo": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Alphamo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atbash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atbah cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "B-211": [
@@ -99,6 +167,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Ballet Alphabet": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Ballet Alphabet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bazeries Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Bazeries Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Beaufort cipher": [
   {
    "source": "model memory",
@@ -113,6 +197,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Blossom": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Blossom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "C 3": [
@@ -183,6 +275,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CC Disk": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "CC Disk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CCD-8045": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -211,6 +311,44 @@
    "text": "CD-57",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CDS-501": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "CDS-501",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CK-42": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "CK-42",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CONDI": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "CONDI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CORAL": [
+  {
+   "source": "wiki:CORAL",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called Japanese CORAL machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CRYPTOMATIC": [
@@ -243,6 +381,12 @@
    "text": "CVAS III",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "CVAS III",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CX-52": [
@@ -261,12 +405,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Cadenus": [
+  {
+   "source": "url:https://www.cryptogram.org/resource-area/cipher-types/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Cadenus cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "CADENUS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cadenus Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Cadenus Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Caesar cipher": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "Shift cipher",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Progressive Caesar Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "ROT Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Carpentier": [
@@ -285,6 +469,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Cipher Disk": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Cipher Disk/Wheel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cipher runes": [
   {
    "source": "https://en.wikipedia.org/wiki/Cipher_runes",
@@ -299,6 +491,28 @@
    "text": "Colex",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Collon Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Collon Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Columnar transposition": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Caesar Box Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "INCOMPLETE COLUMNAR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Commercial Enigma": [
@@ -547,12 +761,78 @@
    "when": "2026-12-06"
   }
  ],
+ "Friderici Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Friderici Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Front-Chiffriergerät": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "Front-Chiffriergerät",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Giddings Field Message-Book": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "Giddings Field Message-Book",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grandpré": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "GRANDPRÉ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grandpré cipher": [
+  {
+   "source": "url:https://www.dcode.fr/tools-list",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Grandpre, Grandpre cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Grandpré Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gromark": [
+  {
+   "source": "url:https://www.cryptogram.org/resource-area/cipher-types/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Gromark cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gromark cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Gromark Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HC-9": [
@@ -585,6 +865,14 @@
    "text": "The Hebern Code Machine",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Interrupted Key": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "INTERRUPTED KEY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JADE": [
@@ -625,6 +913,46 @@
    "text": "K-37",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "KG-13": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NSA_encryption_systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:National Security Agency encryption devices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:KG-13",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called KG13, PONTUS, TSEC/KG-13",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KG-40": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "KG-40",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "KL-43": [
@@ -675,12 +1003,116 @@
    "when": "2026-12-21"
   }
  ],
+ "KW-26 Romulus": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "KW-26 Romulus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "KW-37": [
   {
    "source": "https://en.wikipedia.org/wiki/KW-37",
    "text": "KW-37",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "KW-7": [
+  {
+   "source": "url:https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called KW7, ORESTES, TSEC/KW-7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "KW-7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KW-7 Orestes": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "KW-7 ORESTES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KW-9": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "KW-9",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KY-28": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KY-3": [
+  {
+   "source": "wiki:Category:National Security Agency encryption devices",
+   "text": "KY 3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KY-3 Troilus": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "KY-3 TROILUS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KY-8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called NESTOR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KY-9": [
+  {
+   "source": "url:https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "KY-9",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KY-9 Theseus": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "KY-9 THESEUS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Koch rotor machine": [
@@ -815,12 +1247,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Malespin": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Malespin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mary Stuart Code": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Mary Stuart Code",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "McCormick Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "McCormick Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mexican Army Cipher Wheel": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Mexican Army Cipher Wheel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mexican Army cipher disk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mexican Army cipher wheel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Miniflex": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "Miniflex",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Monome-Dinome": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "MONOME-DINOME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Monome-dinome cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Monome-Dinome Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Morbit cipher": [
@@ -839,12 +1327,62 @@
    "when": "2026-12-07"
   }
  ],
+ "NESTOR": [
+  {
+   "source": "wiki:Category:National Security Agency encryption devices",
+   "text": "NESTOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "NESTOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Naval Cypher No. 3": [
   {
    "source": "https://Www.Wikipedia.org/wiki/Topics_in_cryptography",
    "text": "Naval Cypher 3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nicodemus": [
+  {
+   "source": "url:https://www.cryptogram.org/resource-area/cipher-types/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Nicodemus cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "NICODEMUS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Night writing": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Night Writing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nihilist cipher": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "NIHILIST SUBSTITUTION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Nihilist transposition": [
@@ -855,12 +1393,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Nomenclator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nomenclator cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Nomenclator Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Noreen": [
   {
    "source": "https://en.wikipedia.org/wiki/Noreen_%28cipher_machine%29",
    "text": "Cipher machine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Numbered key": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "NUMBERED KEY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nyctography Lewis Carroll": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Nyctography Lewis Carroll",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OMI-Nistri": [
@@ -895,6 +1465,14 @@
    "when": "2026-12-07"
   }
  ],
+ "PORTAX": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "PORTAX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PRM-4515": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -925,12 +1503,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Periodic Gromark": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "PERIODIC GROMARK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Phillips cipher": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Phillips-RC": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "PHILLIPS-RC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Picoflex": [
@@ -947,6 +1541,132 @@
    "text": "Cipher used by the UK in World War II",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Pollux Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Pollux Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Progressive Key": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "PROGRESSIVE KEY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quagmire": [
+  {
+   "source": "url:https://www.cryptogram.org/resource-area/cipher-types/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Quagmire III, Quagmire cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quagmire I": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "QUAGMIRE I",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quagmire II": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "QUAGMIRE II",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quagmire III": [
+  {
+   "source": "url:https://www.cryptogram.org/resource-area/cipher-types/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quagmire 3, Quagmire III cipher, Quagmire cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "QUAGMIRE III",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quagmire IV": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "QUAGMIRE IV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quagmire cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Quagmire Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAILMAN U-AXM": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "RAILMAN U-AXM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "REDEFENCE": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "REDEFENCE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RS-804": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "RS-804",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ragbaby": [
+  {
+   "source": "url:https://www.cryptogram.org/resource-area/cipher-types/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Ragbaby cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "RAGBABY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rail fence cipher": [
@@ -971,6 +1691,14 @@
    "text": "Cipher machine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rozier Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Rozier Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SA 5030": [
@@ -1033,6 +1761,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SIGABA (ECM Mark II)": [
+  {
+   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+   "text": "SIGABA ECM Mark II",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SIGJINGS": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1057,6 +1793,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Saint-Cyr slide": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Saint-Cyr cipher slide, St. Cyr slide",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Satcolex": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1079,6 +1823,14 @@
    "text": "Sentyron",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Seriated Playfair": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "SERIATED PLAYFAIR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Short Weather Cipher": [
@@ -1215,6 +1967,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Swagman": [
+  {
+   "source": "url:https://www.cryptogram.org/resource-area/cipher-types/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Swagman cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "SWAGMAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Swagman cipher": [
+  {
+   "source": "url:https://www.dcode.fr/tools-list",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Swagman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Swagman Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Swiss-K Enigma": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1309,6 +2101,14 @@
    "text": "TP-845-A",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "TRIDIGITAL": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "TRIDIGITAL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TS-21 BLACKJACK": [
@@ -1407,6 +2207,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Three-Square Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Three Squares Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Transpositeur": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1415,12 +2223,76 @@
    "when": "2026-12-07"
   }
  ],
+ "Trevanion Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Trevanion Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tri-square cipher": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Trifid cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Delastelle Trifid Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Triliteral Cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Triliteral Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trithemius Ave Maria cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Trithemius Ave Maria",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Turning grille": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Turning Grille",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Twin Bifid": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "TWIN BIFID",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Twin Trifid": [
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "TWIN TRIFID",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Type 97 (Purple)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Type B Cipher Machine": [
@@ -1499,6 +2371,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Wolseley cipher": [
+  {
+   "source": "https://www.dcode.fr/tools-list",
+   "text": "Wolseley Cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "X System": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1521,6 +2401,14 @@
    "text": "Zählwerk Enigma",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pigpen cipher": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Knights Templar cipher, Templars cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Übchi": [

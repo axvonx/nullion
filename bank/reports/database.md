@@ -248,3 +248,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/database.md: 0.
 - Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:05 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (2 more, 0 more flagged); flagged (stayed in the Inbox): DataStax (A company; its product is Astra DB / DataStax Enterprise. The bare company name is not a DBMS name, so not a member.); Couchbase Lite (Embedded client-side database edition of Couchbase; a named embedded DB product, but evidence is only a namesake article about Couchbase Server. It is a variant/edition of Couchbase rather than a separate entry; reject as alias-like.); Isar (I am not sure Isar is a database. The Wikipedia article is likely a namesake (Isar river or the Isabelle proof language). There is no source line, so I am rejecting it.); WatermelonDB (WatermelonDB is a client-side reactive data layer for React Native that sits on top of SQLite. It is more a library over a database than a DBMS itself, so it falls outside the scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Bank Street Filer, Cardbox, DB Master, DMS-1100, Dameng, HighGo, IDS/II, PFS:File, Postgres Pro, RapidFile, ScarletDME, ShenTong, System 1022, VAX DBMS, VP-Info, Zilliz Cloud, Marqo, EDB Postgres Distributed (PGD).
+- Folded into an existing answer as an alias (1): Redis Stack -> Redis.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/database.md: 3.
+- Left for you in the Inbox: 16 (16 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

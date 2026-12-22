@@ -1,0 +1,438 @@
+{
+ "cid": "intel-microarchitecture",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recent P-core, E-core and hybrid client/server generations",
+   "why": "New generations often sit in sections or redirects of a parent article, so article-title categories lag behind or omit the separate core names.",
+   "answers": [
+    {
+     "name": "Lion Cove",
+     "aliases": [
+      "LionCove"
+     ]
+    },
+    {
+     "name": "Skymont",
+     "aliases": []
+    },
+    {
+     "name": "Redwood Cove",
+     "aliases": [
+      "RedwoodCove"
+     ]
+    },
+    {
+     "name": "Crestmont",
+     "aliases": []
+    },
+    {
+     "name": "Raptor Cove",
+     "aliases": [
+      "RaptorCove"
+     ]
+    },
+    {
+     "name": "Cougar Cove",
+     "aliases": [
+      "CougarCove"
+     ]
+    },
+    {
+     "name": "Darkmont",
+     "aliases": []
+    },
+    {
+     "name": "Panther Lake",
+     "aliases": [
+      "PantherLake",
+      "PTL"
+     ]
+    },
+    {
+     "name": "Clearwater Forest",
+     "aliases": [
+      "ClearwaterForest",
+      "CWF"
+     ]
+    },
+    {
+     "name": "Granite Rapids",
+     "aliases": [
+      "GraniteRapids",
+      "GNR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/intel-family.h",
+     "why": "model list with core names in comments"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
+     "path": "",
+     "why": "lists generations including recent cores"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/TargetParser/Host.cpp",
+     "why": "CPU detection by generation name"
+    }
+   ]
+  },
+  {
+   "kind": "Xeon server core codenames, NetBurst to Nehalem",
+   "why": "Wikipedia mostly covers these inside Xeon list articles, so they rarely appear as titles in the microarchitecture category.",
+   "answers": [
+    {
+     "name": "Nocona",
+     "aliases": []
+    },
+    {
+     "name": "Irwindale",
+     "aliases": []
+    },
+    {
+     "name": "Gallatin",
+     "aliases": []
+    },
+    {
+     "name": "Paxville",
+     "aliases": []
+    },
+    {
+     "name": "Dempsey",
+     "aliases": []
+    },
+    {
+     "name": "Tulsa",
+     "aliases": []
+    },
+    {
+     "name": "Woodcrest",
+     "aliases": []
+    },
+    {
+     "name": "Clovertown",
+     "aliases": []
+    },
+    {
+     "name": "Harpertown",
+     "aliases": []
+    },
+    {
+     "name": "Dunnington",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Xeon_processors",
+     "path": "",
+     "why": "Xeon lists by codename"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
+     "path": "",
+     "why": "broad codename table"
+    }
+   ]
+  },
+  {
+   "kind": "Desktop and mobile core codenames, Core 2 to first Core i",
+   "why": "The category works at family level (Core, Penryn, Nehalem), while the individual core names sit in processor lists or separate processor categories.",
+   "answers": [
+    {
+     "name": "Conroe",
+     "aliases": []
+    },
+    {
+     "name": "Allendale",
+     "aliases": []
+    },
+    {
+     "name": "Merom",
+     "aliases": []
+    },
+    {
+     "name": "Kentsfield",
+     "aliases": []
+    },
+    {
+     "name": "Wolfdale",
+     "aliases": []
+    },
+    {
+     "name": "Yorkfield",
+     "aliases": []
+    },
+    {
+     "name": "Bloomfield",
+     "aliases": []
+    },
+    {
+     "name": "Lynnfield",
+     "aliases": []
+    },
+    {
+     "name": "Clarkdale",
+     "aliases": []
+    },
+    {
+     "name": "Arrandale",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
+     "path": "",
+     "why": "Core processors grouped by codename"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
+     "path": "",
+     "why": "broad codename table"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Intel microprocessors",
+     "path": "",
+     "why": "processor and core articles outside the microarchitecture category"
+    }
+   ]
+  },
+  {
+   "kind": "Atom chip codenames",
+   "why": "The category lists the Atom core families such as Bonnell and Silvermont, not the chip-level codenames built from them.",
+   "answers": [
+    {
+     "name": "Silverthorne",
+     "aliases": []
+    },
+    {
+     "name": "Diamondville",
+     "aliases": []
+    },
+    {
+     "name": "Pineview",
+     "aliases": []
+    },
+    {
+     "name": "Cedarview",
+     "aliases": []
+    },
+    {
+     "name": "Lincroft",
+     "aliases": []
+    },
+    {
+     "name": "Penwell",
+     "aliases": []
+    },
+    {
+     "name": "Cloverview",
+     "aliases": []
+    },
+    {
+     "name": "Avoton",
+     "aliases": []
+    },
+    {
+     "name": "Denverton",
+     "aliases": []
+    },
+    {
+     "name": "Gemini Lake",
+     "aliases": [
+      "GeminiLake"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Atom_processors",
+     "path": "",
+     "why": "Atom models grouped by codename"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/intel-family.h",
+     "why": "Atom section names chips in comments"
+    }
+   ]
+  },
+  {
+   "kind": "Itanium generations",
+   "why": "IA-64 cores are mostly described within the Itanium articles, so an article-title harvest sees few of the individual generations.",
+   "answers": [
+    {
+     "name": "Madison",
+     "aliases": [
+      "Itanium 2 Madison"
+     ]
+    },
+    {
+     "name": "Deerfield",
+     "aliases": []
+    },
+    {
+     "name": "Fanwood",
+     "aliases": []
+    },
+    {
+     "name": "Montecito",
+     "aliases": []
+    },
+    {
+     "name": "Montvale",
+     "aliases": []
+    },
+    {
+     "name": "Tukwila",
+     "aliases": []
+    },
+    {
+     "name": "Kittson",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Itanium_processors",
+     "path": "",
+     "why": "Itanium models by core"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Itanium",
+     "path": "",
+     "why": "covers every generation"
+    }
+   ]
+  },
+  {
+   "kind": "1990s Pentium, Celeron and Xeon core variants",
+   "why": "These P5 and P6 derivatives are covered in sections of brand articles, and the category stops at the parent P5 and P6 names.",
+   "answers": [
+    {
+     "name": "P54C",
+     "aliases": []
+    },
+    {
+     "name": "P55C",
+     "aliases": [
+      "Pentium MMX core"
+     ]
+    },
+    {
+     "name": "Tillamook",
+     "aliases": []
+    },
+    {
+     "name": "Covington",
+     "aliases": []
+    },
+    {
+     "name": "Mendocino",
+     "aliases": []
+    },
+    {
+     "name": "Dixon",
+     "aliases": []
+    },
+    {
+     "name": "Drake",
+     "aliases": []
+    },
+    {
+     "name": "Tanner",
+     "aliases": []
+    },
+    {
+     "name": "Cascades",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
+     "path": "",
+     "why": "includes 1990s core codenames"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Celeron_processors",
+     "path": "",
+     "why": "Celeron models by core"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Pentium_processors",
+     "path": "",
+     "why": "Pentium models by core"
+    }
+   ]
+  },
+  {
+   "kind": "Cancelled processor designs",
+   "why": "Designs that never shipped often lack their own article or are filed under cancelled products instead of microarchitectures.",
+   "answers": [
+    {
+     "name": "Timna",
+     "aliases": []
+    },
+    {
+     "name": "Jayhawk",
+     "aliases": []
+    },
+    {
+     "name": "Whitefield",
+     "aliases": []
+    },
+    {
+     "name": "Tanglewood",
+     "aliases": []
+    },
+    {
+     "name": "Larrabee",
+     "aliases": []
+    },
+    {
+     "name": "Knights Hill",
+     "aliases": [
+      "KnightsHill"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
+     "path": "",
+     "why": "includes cancelled projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Xeon_Phi",
+     "path": "",
+     "why": "covers Larrabee and Knights Hill"
+    }
+   ]
+  }
+ ]
+}

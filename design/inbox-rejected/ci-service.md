@@ -15,3 +15,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - SourceHut (suggested: race) — Forge platform; its CI counts only as builds.sr.ht.
 - CloudBees (suggested: race) — CloudBees is a company; its products (CloudBees CI) are the CI answers, not the vendor.
 - FinalBuilder (suggested: race) — FinalBuilder is a build automation tool, not a CI server; scope excludes build tools.
+
+## 2026-12-22
+
+- Duty (suggested: heisenbug) — Duty is a Python task runner, a build tool, not CI.
+- Yandex Cloud CI (suggested: race) — No product by that name; describes Yandex Cloud CI/CD tooling.
+- buildbot-nix (suggested: heisenbug) — Nix plugin and configuration for Buildbot, not a separate CI service.
+- openQA (suggested: race) — Automated OS testing framework, not a CI service.

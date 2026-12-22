@@ -186,3 +186,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/column-encoding-scheme.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:04 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 0/4; flagged (stayed in the Inbox): Compressed common delta (No source; I don't know this as a named column encoding. Looks like an invented or descriptive phrase.); Compressed delta range (No source; not a known named scheme, a generic description. Its alias 'delta range compression' is likewise unattested.); Block dictionary (No source line; not a recognised distinct scheme name, likely a descriptive variant of dictionary encoding (alias). Not certain it exists as a named kind.); Delta value encoding (No source; a generic description or variant of delta encoding, which is already an entry (alias, not a new entry).))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/column-encoding-scheme.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

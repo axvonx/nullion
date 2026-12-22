@@ -1,0 +1,534 @@
+{
+ "cid": "wiki",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Small and historical wiki engines without Wikipedia articles",
+   "why": "Category:Wiki software only holds engines notable enough for an article, so the many small Perl, Ruby and PHP engines from the c2 era, and those known mainly in Japan, are absent.",
+   "answers": [
+    {
+     "name": "Oddmuse",
+     "aliases": []
+    },
+    {
+     "name": "Kwiki",
+     "aliases": []
+    },
+    {
+     "name": "PhpWiki",
+     "aliases": [
+      "phpwiki"
+     ]
+    },
+    {
+     "name": "ikiwiki",
+     "aliases": [
+      "Ikiwiki"
+     ]
+    },
+    {
+     "name": "WakkaWiki",
+     "aliases": [
+      "Wakka"
+     ]
+    },
+    {
+     "name": "Instiki",
+     "aliases": []
+    },
+    {
+     "name": "CLiki",
+     "aliases": []
+    },
+    {
+     "name": "YukiWiki",
+     "aliases": []
+    },
+    {
+     "name": "Hiki",
+     "aliases": []
+    },
+    {
+     "name": "ProWiki",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+     "path": "",
+     "why": "table of engines, including minor ones"
+    },
+    {
+     "kind": "url",
+     "ref": "http://wiki.c2.com/?WikiEngines",
+     "path": "",
+     "why": "the original wiki's engine roll-call"
+    }
+   ]
+  },
+  {
+   "kind": "New self-hosted wiki engines",
+   "why": "Engines released or popular in the 2020s mostly have no Wikipedia article yet, so the category harvest and the OS source trees never see them.",
+   "answers": [
+    {
+     "name": "Docmost",
+     "aliases": []
+    },
+    {
+     "name": "Otter Wiki",
+     "aliases": [
+      "An Otter Wiki"
+     ]
+    },
+    {
+     "name": "Wikmd",
+     "aliases": []
+    },
+    {
+     "name": "Raneto",
+     "aliases": []
+    },
+    {
+     "name": "django-wiki",
+     "aliases": [
+      "Django Wiki"
+     ]
+    },
+    {
+     "name": "Outline",
+     "aliases": [
+      "Outline Wiki"
+     ]
+    },
+    {
+     "name": "Wiki.js",
+     "aliases": [
+      "WikiJS",
+      "Wikijs"
+     ]
+    },
+    {
+     "name": "Feather Wiki",
+     "aliases": [
+      "FeatherWiki"
+     ]
+    },
+    {
+     "name": "Federated Wiki",
+     "aliases": [
+      "Smallest Federated Wiki",
+      "Fedwiki"
+     ]
+    },
+    {
+     "name": "Gollum",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "has a Wikis section of self-hosted engines"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "one YAML file per project, tagged Wikis"
+    }
+   ]
+  },
+  {
+   "kind": "Personal knowledge bases with linked pages",
+   "why": "These are filed as note-taking or personal knowledge management software, not under Category:Wiki software, so the wiki categories skip them.",
+   "answers": [
+    {
+     "name": "Obsidian",
+     "aliases": [
+      "Obsidian.md"
+     ]
+    },
+    {
+     "name": "Logseq",
+     "aliases": []
+    },
+    {
+     "name": "Roam Research",
+     "aliases": [
+      "Roam"
+     ]
+    },
+    {
+     "name": "Foam",
+     "aliases": []
+    },
+    {
+     "name": "Dendron",
+     "aliases": []
+    },
+    {
+     "name": "Trilium Notes",
+     "aliases": [
+      "Trilium",
+      "TriliumNext"
+     ]
+    },
+    {
+     "name": "SiYuan",
+     "aliases": [
+      "SiYuan Note"
+     ]
+    },
+    {
+     "name": "Athens Research",
+     "aliases": [
+      "Athens"
+     ]
+    },
+    {
+     "name": "Zim",
+     "aliases": [
+      "Zim Desktop Wiki"
+     ]
+    },
+    {
+     "name": "VimWiki",
+     "aliases": [
+      "vimwiki"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "brettkromkamp/awesome-knowledge-management",
+     "path": "README.md",
+     "why": "lists personal knowledge base tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Personal_knowledge_base",
+     "path": "",
+     "why": "names PKB software"
+    }
+   ]
+  },
+  {
+   "kind": "Hosted team wikis (SaaS knowledge bases)",
+   "why": "Commercial SaaS products are categorized as collaborative or business software, and many have no article at all, so the wiki categories miss them.",
+   "answers": [
+    {
+     "name": "Notion",
+     "aliases": []
+    },
+    {
+     "name": "Slite",
+     "aliases": []
+    },
+    {
+     "name": "Nuclino",
+     "aliases": []
+    },
+    {
+     "name": "Tettra",
+     "aliases": []
+    },
+    {
+     "name": "Slab",
+     "aliases": []
+    },
+    {
+     "name": "Guru",
+     "aliases": [
+      "GetGuru"
+     ]
+    },
+    {
+     "name": "Document360",
+     "aliases": []
+    },
+    {
+     "name": "GitBook",
+     "aliases": []
+    },
+    {
+     "name": "Helpjuice",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Collaborative software",
+     "path": "",
+     "why": "where SaaS team tools are filed"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/confluence/",
+     "path": "",
+     "why": "enumerates hosted Confluence-like wikis"
+    }
+   ]
+  },
+  {
+   "kind": "Wikis built into code forges and project trackers",
+   "why": "Forge wikis are a feature of a forge or tracker, which Wikipedia files under source-code hosting, and the kernel and source trees do not name them.",
+   "answers": [
+    {
+     "name": "GitHub Wiki",
+     "aliases": [
+      "GitHub wikis"
+     ]
+    },
+    {
+     "name": "GitLab Wiki",
+     "aliases": []
+    },
+    {
+     "name": "Gitea Wiki",
+     "aliases": []
+    },
+    {
+     "name": "Forgejo Wiki",
+     "aliases": []
+    },
+    {
+     "name": "Azure DevOps Wiki",
+     "aliases": [
+      "Azure Wiki"
+     ]
+    },
+    {
+     "name": "Bitbucket Wiki",
+     "aliases": []
+    },
+    {
+     "name": "Redmine",
+     "aliases": []
+    },
+    {
+     "name": "Trac",
+     "aliases": []
+    },
+    {
+     "name": "Fossil",
+     "aliases": [
+      "Fossil wiki"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+     "path": "",
+     "why": "has a wiki feature column per forge"
+    }
+   ]
+  },
+  {
+   "kind": "Non-English wiki encyclopedias and sites",
+   "why": "English Category:Wikis underrepresents Chinese, Korean, Japanese and Russian wiki sites, which are often filed under online encyclopedias by country.",
+   "answers": [
+    {
+     "name": "Baidu Baike",
+     "aliases": [
+      "Baike"
+     ]
+    },
+    {
+     "name": "Baike.com",
+     "aliases": [
+      "Hudong",
+      "Hudong Baike"
+     ]
+    },
+    {
+     "name": "Namuwiki",
+     "aliases": [
+      "Namu Wiki",
+      "NamuWiki"
+     ]
+    },
+    {
+     "name": "Moegirlpedia",
+     "aliases": [
+      "Moegirl"
+     ]
+    },
+    {
+     "name": "Lurkmore",
+     "aliases": [
+      "Lurkmore.to"
+     ]
+    },
+    {
+     "name": "Pixiv Encyclopedia",
+     "aliases": [
+      "Pixiv Hyakka Jiten",
+      "Pixiv Dic"
+     ]
+    },
+    {
+     "name": "Nico Nico Pedia",
+     "aliases": [
+      "Nicopedia",
+      "Niconico Daihyakka"
+     ]
+    },
+    {
+     "name": "Ruwiki",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_online_encyclopedias",
+     "path": "",
+     "why": "lists wiki encyclopedias by language"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chinese online encyclopedias",
+     "path": "",
+     "why": "Baidu Baike, Baike.com"
+    }
+   ]
+  },
+  {
+   "kind": "Wikimedia sister projects and editions",
+   "why": "Wikimedia projects sit in their own subcategory (Category:Wikimedia projects), not directly in Category:Wikis, so a flat harvest misses most of them.",
+   "answers": [
+    {
+     "name": "Wikivoyage",
+     "aliases": []
+    },
+    {
+     "name": "Wikiquote",
+     "aliases": []
+    },
+    {
+     "name": "Wikinews",
+     "aliases": []
+    },
+    {
+     "name": "Wikiversity",
+     "aliases": []
+    },
+    {
+     "name": "Wikispecies",
+     "aliases": []
+    },
+    {
+     "name": "Wikifunctions",
+     "aliases": []
+    },
+    {
+     "name": "Meta-Wiki",
+     "aliases": [
+      "Meta"
+     ]
+    },
+    {
+     "name": "Simple English Wikipedia",
+     "aliases": [
+      "Simple Wikipedia"
+     ]
+    },
+    {
+     "name": "Wikitravel",
+     "aliases": []
+    },
+    {
+     "name": "wikiHow",
+     "aliases": [
+      "WikiHow"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wikimedia projects",
+     "path": "",
+     "why": "all sister projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://meta.wikimedia.org/wiki/Wikimedia_projects",
+     "path": "",
+     "why": "official project list"
+    }
+   ]
+  },
+  {
+   "kind": "Famous computing community wikis",
+   "why": "Distro and programming wikis are filed under their projects or under MediaWiki websites, not under fan wikis or wiki farms, and the source trees only link to them by URL.",
+   "answers": [
+    {
+     "name": "ArchWiki",
+     "aliases": [
+      "Arch Wiki",
+      "Arch Linux Wiki"
+     ]
+    },
+    {
+     "name": "Gentoo Wiki",
+     "aliases": []
+    },
+    {
+     "name": "Rosetta Code",
+     "aliases": []
+    },
+    {
+     "name": "Esolang wiki",
+     "aliases": [
+      "Esolangs",
+      "esolangs.org"
+     ]
+    },
+    {
+     "name": "OSDev Wiki",
+     "aliases": [
+      "OSDev.org"
+     ]
+    },
+    {
+     "name": "NixOS Wiki",
+     "aliases": []
+    },
+    {
+     "name": "Debian Wiki",
+     "aliases": []
+    },
+    {
+     "name": "OpenStreetMap Wiki",
+     "aliases": [
+      "OSM Wiki"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MediaWiki websites",
+     "path": "",
+     "why": "named sites running MediaWiki"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "Documentation",
+     "why": "kernel docs link distro and dev wikis"
+    }
+   ]
+  }
+ ]
+}

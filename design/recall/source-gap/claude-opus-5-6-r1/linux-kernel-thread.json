@@ -1,0 +1,575 @@
+{
+ "cid": "linux-kernel-thread",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Filesystem threads outside jbd2",
+   "why": "Only fs/jbd2 is listed under fs/, so threads created by XFS, Btrfs, F2FS, JFS, GFS2 and flash filesystems never appear.",
+   "answers": [
+    {
+     "name": "xfsaild",
+     "aliases": [
+      "xfs ail daemon"
+     ]
+    },
+    {
+     "name": "btrfs-cleaner",
+     "aliases": [
+      "btrfs cleaner"
+     ]
+    },
+    {
+     "name": "btrfs-transaction",
+     "aliases": [
+      "btrfs-transacti",
+      "btrfs transaction"
+     ]
+    },
+    {
+     "name": "ext4lazyinit",
+     "aliases": [
+      "ext4 lazy init"
+     ]
+    },
+    {
+     "name": "f2fs_gc",
+     "aliases": [
+      "f2fs gc"
+     ]
+    },
+    {
+     "name": "f2fs_discard",
+     "aliases": [
+      "f2fs discard"
+     ]
+    },
+    {
+     "name": "jfsCommit",
+     "aliases": [
+      "jfs commit"
+     ]
+    },
+    {
+     "name": "jfsSync",
+     "aliases": [
+      "jfs sync"
+     ]
+    },
+    {
+     "name": "gfs2_logd",
+     "aliases": [
+      "gfs2 logd"
+     ]
+    },
+    {
+     "name": "jffs2_gcd_mtd",
+     "aliases": [
+      "jffs2_gcd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "fs",
+     "why": "search for kthread_run, kthread_create and alloc_workqueue"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/btrfs/disk-io.c",
+     "why": "names the Btrfs threads"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/jfs",
+     "why": "names the JFS threads"
+    }
+   ]
+  },
+  {
+   "kind": "Storage and block driver threads",
+   "why": "Nothing under drivers/ is listed, so SCSI, MD, device-mapper, bcache and UBI threads are missed.",
+   "answers": [
+    {
+     "name": "scsi_eh",
+     "aliases": [
+      "scsi error handler",
+      "scsi_error_handler"
+     ]
+    },
+    {
+     "name": "usb-storage",
+     "aliases": [
+      "usb storage"
+     ]
+    },
+    {
+     "name": "mmcqd",
+     "aliases": [
+      "mmc queue daemon"
+     ]
+    },
+    {
+     "name": "kmpathd",
+     "aliases": [
+      "multipath daemon"
+     ]
+    },
+    {
+     "name": "kcopyd",
+     "aliases": [
+      "dm-kcopyd"
+     ]
+    },
+    {
+     "name": "kmirrord",
+     "aliases": [
+      "dm mirror daemon"
+     ]
+    },
+    {
+     "name": "bcache_gc",
+     "aliases": [
+      "bcache gc"
+     ]
+    },
+    {
+     "name": "bcache_allocator",
+     "aliases": [
+      "bcache allocator"
+     ]
+    },
+    {
+     "name": "ubi_bgt",
+     "aliases": [
+      "ubi background thread"
+     ]
+    },
+    {
+     "name": "dmcrypt_write",
+     "aliases": [
+      "dm-crypt write"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "drivers/md",
+     "why": "MD, device-mapper and bcache thread names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/scsi/hosts.c",
+     "why": "names the SCSI error handler thread"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/mtd/ubi",
+     "why": "names the UBI background thread"
+    }
+   ]
+  },
+  {
+   "kind": "Networking and network filesystem threads",
+   "why": "The net/ tree and the NFS, SMB and lock manager directories are not listed, so their service threads are absent.",
+   "answers": [
+    {
+     "name": "nfsd",
+     "aliases": [
+      "nfs daemon"
+     ]
+    },
+    {
+     "name": "lockd",
+     "aliases": [
+      "nfs lock daemon"
+     ]
+    },
+    {
+     "name": "rpciod",
+     "aliases": [
+      "rpc io daemon"
+     ]
+    },
+    {
+     "name": "nfsiod",
+     "aliases": [
+      "nfs io daemon"
+     ]
+    },
+    {
+     "name": "cifsd",
+     "aliases": [
+      "cifs daemon"
+     ]
+    },
+    {
+     "name": "krfcommd",
+     "aliases": [
+      "rfcomm daemon"
+     ]
+    },
+    {
+     "name": "kbnepd",
+     "aliases": [
+      "bnep daemon"
+     ]
+    },
+    {
+     "name": "khidpd",
+     "aliases": [
+      "hidp daemon"
+     ]
+    },
+    {
+     "name": "kpktgend",
+     "aliases": [
+      "pktgen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "net",
+     "why": "search for kthread_run and alloc_workqueue"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/bluetooth",
+     "why": "names the Bluetooth protocol threads"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/lockd/svc.c",
+     "why": "starts the lockd thread"
+    }
+   ]
+  },
+  {
+   "kind": "Retired 2.4 and 2.6 era threads",
+   "why": "The sources describe the current tree, where these names were removed or renamed.",
+   "answers": [
+    {
+     "name": "keventd",
+     "aliases": [
+      "events",
+      "events thread"
+     ]
+    },
+    {
+     "name": "khubd",
+     "aliases": [
+      "usb hub daemon"
+     ]
+    },
+    {
+     "name": "khelper",
+     "aliases": [
+      "kernel helper"
+     ]
+    },
+    {
+     "name": "kapmd",
+     "aliases": [
+      "kapm-idled",
+      "apm daemon"
+     ]
+    },
+    {
+     "name": "kseriod",
+     "aliases": [
+      "serio daemon"
+     ]
+    },
+    {
+     "name": "kreclaimd",
+     "aliases": [
+      "reclaim daemon"
+     ]
+    },
+    {
+     "name": "kirqd",
+     "aliases": [
+      "irq balance thread"
+     ]
+    },
+    {
+     "name": "sync_supers",
+     "aliases": [
+      "sync supers"
+     ]
+    },
+    {
+     "name": "kslowd",
+     "aliases": [
+      "slow work thread"
+     ]
+    },
+    {
+     "name": "knodemgrd",
+     "aliases": [
+      "ieee1394 node manager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/drivers/usb/core/hub.c",
+     "path": "",
+     "why": "2.6 source that starts khubd"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/kernel/workqueue.c",
+     "path": "",
+     "why": "2.6 source that creates the events workqueue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/drivers/input/serio/serio.c",
+     "path": "",
+     "why": "2.6 source that starts kseriod"
+    }
+   ]
+  },
+  {
+   "kind": "RCU, scheduler and tracing threads in kernel/ subdirectories",
+   "why": "A file listing of kernel/ stops at the top level and gives file names, not thread names set in kernel/rcu, kernel/sched and kernel/trace.",
+   "answers": [
+    {
+     "name": "rcub",
+     "aliases": [
+      "rcu boost thread"
+     ]
+    },
+    {
+     "name": "rcuc",
+     "aliases": [
+      "rcu per-cpu kthread"
+     ]
+    },
+    {
+     "name": "rcuog",
+     "aliases": [
+      "rcuo",
+      "rcu nocb gp thread"
+     ]
+    },
+    {
+     "name": "rcuop",
+     "aliases": [
+      "rcuos",
+      "rcu callback offload thread"
+     ]
+    },
+    {
+     "name": "rcu_tasks_kthread",
+     "aliases": [
+      "rcu_tasks"
+     ]
+    },
+    {
+     "name": "sugov",
+     "aliases": [
+      "schedutil governor thread"
+     ]
+    },
+    {
+     "name": "psimon",
+     "aliases": [
+      "psi monitor"
+     ]
+    },
+    {
+     "name": "cpuhp",
+     "aliases": [
+      "cpu hotplug thread"
+     ]
+    },
+    {
+     "name": "hwlatd",
+     "aliases": [
+      "hwlat detector thread"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/admin-guide/kernel-per-CPU-kthreads.rst",
+     "why": "lists per-CPU kthreads by name"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "kernel/rcu",
+     "why": "RCU thread names"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "kernel/sched",
+     "why": "sugov and psimon names"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware, bus and power management driver threads",
+   "why": "ACPI, PCMCIA, USB, console and hardware-monitoring workers are named in drivers/, which no source covers.",
+   "answers": [
+    {
+     "name": "kacpid",
+     "aliases": [
+      "acpi daemon"
+     ]
+    },
+    {
+     "name": "kacpi_notify",
+     "aliases": [
+      "acpi notify"
+     ]
+    },
+    {
+     "name": "kacpi_hotplug",
+     "aliases": [
+      "acpi hotplug"
+     ]
+    },
+    {
+     "name": "pccardd",
+     "aliases": [
+      "pcmcia card daemon"
+     ]
+    },
+    {
+     "name": "khvcd",
+     "aliases": [
+      "hypervisor console daemon"
+     ]
+    },
+    {
+     "name": "hwrng",
+     "aliases": [
+      "hwrng_fillfn"
+     ]
+    },
+    {
+     "name": "edac-poller",
+     "aliases": [
+      "edac poller"
+     ]
+    },
+    {
+     "name": "idle_inject",
+     "aliases": [
+      "idle injection thread"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/acpi/osl.c",
+     "why": "creates the three ACPI workqueues"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/pcmcia/cs.c",
+     "why": "starts pccardd"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "drivers",
+     "why": "search for kthread_run and alloc_workqueue"
+    }
+   ]
+  },
+  {
+   "kind": "Virtualization and hypervisor threads",
+   "why": "KVM, vhost and Xen threads live in arch/, virt/ and drivers/, outside the listed directories.",
+   "answers": [
+    {
+     "name": "vhost",
+     "aliases": [
+      "vhost worker",
+      "vhost-net thread"
+     ]
+    },
+    {
+     "name": "kvm-pit",
+     "aliases": [
+      "kvm pit"
+     ]
+    },
+    {
+     "name": "kvm-nx-lpage-recovery",
+     "aliases": [
+      "kvm-nx-lpage-re",
+      "nx huge page recovery"
+     ]
+    },
+    {
+     "name": "kvm-irqfd-cleanup",
+     "aliases": [
+      "kvm irqfd cleanup"
+     ]
+    },
+    {
+     "name": "xenwatch",
+     "aliases": [
+      "xen watch"
+     ]
+    },
+    {
+     "name": "xenbus",
+     "aliases": [
+      "xenbus thread"
+     ]
+    },
+    {
+     "name": "xen-balloon",
+     "aliases": [
+      "xen balloon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "drivers/xen",
+     "why": "Xen thread names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/vhost/vhost.c",
+     "why": "names the vhost worker"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/kvm",
+     "why": "names the KVM helper threads"
+    }
+   ]
+  }
+ ]
+}

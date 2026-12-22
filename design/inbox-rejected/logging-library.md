@@ -33,3 +33,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - slog-loki (suggested: heisenbug) — slog-loki is a handler sending logs to Loki, a sink adapter.
 - slog-sentry (suggested: heisenbug) — slog-sentry is a handler sending logs to Sentry, a sink adapter.
 - slog-slack (suggested: heisenbug) — slog-slack is a handler sending logs to Slack, a sink adapter.
+
+## 2026-12-22
+
+- Analog (suggested: heisenbug) — Analog is a web log analyzer program, not a logging library.
+- log-reload (suggested: heisenbug) — Helper that makes another Rust logger reloadable; writes nothing itself.
+- log_err (suggested: heisenbug) — Helper adding log-on-unwrap methods, not a logging library.
+- log documentation (suggested: heisenbug) — Documentation link text for the log crate, not a library name
+- logcontrol-log (suggested: heisenbug) — Utility for controlling log levels over D-Bus, not a logging library.
+- grpclog (suggested: race) — Internal logging package of grpc-go, not a standalone logging library.

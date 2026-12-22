@@ -10,7 +10,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - Fail Whale | Twitter Fail Whale | Twitter outage | Twitter over capacity | X | X x (auto)
 
 ## Null pointer exception
-- 2017 AWS S3 outage | AWS S3 outage | S3 outage | AWS outage | Amazon S3 outage (auto)
+- 2017 AWS S3 outage | AWS S3 outage | S3 outage | AWS outage | Amazon S3 outage | AWS S3 outage 2017 (auto)
 - Fastly outage | Fastly | Fastly 2021 | 2021 Fastly outage (auto)
 - Healthcare.gov launch | Healthcare.gov | healthcare.gov outage | Obamacare website launch | Healthcare.gov crash | Obamacare website (auto)
 - PlayStation Network outage | 2011 PlayStation Network outage | PSN outage | PSN | 2011 PSN Hack | PSN Hack | 80710A06 | PlayStation Network April 2011 outage | April 2011 PlayStation Network Outages | PlayStation Network shutdown | PSN breach | PlayStation Network hack (auto)
@@ -52,12 +52,12 @@ id: it-outage · domain: everyday-computing · status: approved
 - Cloudflare outage 2025 (auto)
 - Google Cloud outage 2025 | Google Cloud Service Control outage (auto)
 - Shopify Cyber Monday outage 2021 | Shopify 2021 (auto)
-- Microsoft 365 outage 2023 (auto)
+- Microsoft 365 outage 2023 | Office 365 outage 2023 (auto)
 
 ## Memory leak
 - AT&T long-distance crash 1990 | AT&T crash 1990 (auto)
-- Australian Census 2016 (auto)
-- CenturyLink Level 3 outage 2020 (auto)
+- Australian Census 2016 | CensusFail (auto)
+- CenturyLink Level 3 outage 2020 | Level 3 outage 2020 (auto)
 - FAA NOTAM outage 2023 (auto)
 - Facebook outage 2010 (auto)
 - Facebook outage 2019 | Facebook outage March 2019 (auto)
@@ -82,6 +82,8 @@ id: it-outage · domain: everyday-computing · status: approved
 - Google BGP leak 2018 | Google route leak 2018 (auto)
 - Rackspace Exchange outage 2022 (auto)
 - Salesforce outage 2019 (auto)
+- Xbox Live and PSN Christmas DDoS 2014 (auto)
+- Pakistan YouTube BGP hijack | Pakistan Telecom YouTube hijack (auto)
 
 ## Heisenbug
 - 2021 Roblox outage | Roblox outage (auto)
@@ -117,9 +119,10 @@ id: it-outage · domain: everyday-computing · status: approved
 - AS 7007 incident (auto)
 - Collins Aerospace cyberattack (2025) | Collins Aerospace cyberattack (auto)
 - Amazon Prime Day 2018 (auto)
-- DBS outage 2023 (auto)
+- DBS outage 2023 | Development Bank of Singapore outage 2023 (auto)
 - Reddit Pi Day outage 2023 (auto)
 - Symantec Norton update bricks Chinese Windows XP 2007 (auto)
+- Target Cyber Monday 2015 (auto)
 
 ## Bit Flip
 - ARPANET routing collapse | ARPANET collapse | ARPANET collapse 1980 | 1980 ARPANET collapse
@@ -135,5 +138,3 @@ id: it-outage · domain: everyday-computing · status: approved
 - Atlanta ransomware attack (2018) | Atlanta government ransomware attack (suggested: heisenbug)
 - Colonial Pipeline ransomware attack (2021) | Colonial Pipeline ransomware attack (suggested: race)
 - Jaguar Land Rover cyberattack (2025) | Jaguar Land Rover cyberattack (suggested: race)
-- Target Cyber Monday 2015 (suggested: heisenbug)
-- Xbox Live and PSN Christmas DDoS 2014 (suggested: race)

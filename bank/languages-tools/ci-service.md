@@ -43,6 +43,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Azure DevOps Server (auto)
 - Jenkins X (auto)
 - Xcode Server (auto)
+- OpenShift Pipelines (auto)
 
 ## Race condition
 - buddybuild (auto)
@@ -62,6 +63,22 @@ id: ci-service · domain: languages-tools · status: approved
 - Expo Application Services | EAS (auto)
 - KernelCI (auto)
 - LUCI (auto)
+- 0-day CI (auto)
+- Alibaba Cloud Flow (auto)
+- BK-CI | BlueKing CI (auto)
+- BuildHive (auto)
+- CKI (auto)
+- CODING CI (auto)
+- CruiseControl.rb (auto)
+- Gitee Go (auto)
+- Harbormaster (auto)
+- IBM Cloud Continuous Delivery (auto)
+- JetBrains Space Automation (auto)
+- Kokoro (auto)
+- Launchpad build farm (auto)
+- PHP Censor (auto)
+- Unity Build Automation | Unity Cloud Build (auto)
+- debci (auto)
 
 ## Heisenbug
 - Apache Continuum (auto)
@@ -107,7 +124,23 @@ id: ci-service · domain: languages-tools · status: approved
 - Hercules CI (auto)
 - Ionic Appflow | Appflow (auto)
 - OneDev (auto)
+- Cuirass (auto)
+- Draco.NET (auto)
+- ElectricCommander (auto)
+- Gaia (auto)
+- Garnix (auto)
+- Luntbuild (auto)
+- OCI DevOps Build (auto)
+- OCaml-CI (auto)
+- OfBorg (auto)
+- Parabuild (auto)
+- PostgreSQL Buildfarm (auto)
+- Radicle CI (auto)
 
 ## Bit Flip
 - Tinderbox
   note: Mozilla's Tinderbox, built at Netscape in the late 1990s, was one of the earliest continuous integration systems, and its colour-coded status page gave rise to 'the tree is burning' and closing the tree to check-ins when the build broke.
+
+## Inbox
+- 0-day kernel test robot (suggested: race)
+- PHPCI (suggested: race)

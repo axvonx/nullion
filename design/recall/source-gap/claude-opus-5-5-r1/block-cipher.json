@@ -1,0 +1,331 @@
+{
+ "cid": "block-cipher",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "lightweight block ciphers for IoT and RFID",
+   "why": "Wikipedia covers only the few famous lightweight designs (PRESENT, Simon, Speck), and Linux and OpenSSL ship almost none of the dozens published at CHES, FSE and in ISO/IEC 29192.",
+   "answers": [
+    {
+     "name": "GIFT",
+     "aliases": [
+      "GIFT-64",
+      "GIFT-128"
+     ]
+    },
+    {
+     "name": "LED",
+     "aliases": [
+      "LED cipher"
+     ]
+    },
+    {
+     "name": "Piccolo",
+     "aliases": []
+    },
+    {
+     "name": "TWINE",
+     "aliases": []
+    },
+    {
+     "name": "KLEIN",
+     "aliases": []
+    },
+    {
+     "name": "RECTANGLE",
+     "aliases": []
+    },
+    {
+     "name": "LBlock",
+     "aliases": []
+    },
+    {
+     "name": "SIMECK",
+     "aliases": []
+    },
+    {
+     "name": "CHAM",
+     "aliases": []
+    },
+    {
+     "name": "SPARX",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cryptolux.org/index.php/Lightweight_Block_Ciphers",
+     "path": "",
+     "why": "CryptoLUX table of lightweight block ciphers"
+    },
+    {
+     "kind": "github",
+     "ref": "weidai11/cryptopp",
+     "path": "",
+     "why": "Crypto++ has flat files simeck.cpp, cham.cpp, lea.cpp, hight.cpp"
+    }
+   ]
+  },
+  {
+   "kind": "low-latency and tweakable research ciphers (post-2012)",
+   "why": "These are recent designs from papers, and most have no Wikipedia article and no kernel or OpenSSL implementation.",
+   "answers": [
+    {
+     "name": "PRINCE",
+     "aliases": [
+      "PRINCEv2"
+     ]
+    },
+    {
+     "name": "MANTIS",
+     "aliases": []
+    },
+    {
+     "name": "QARMA",
+     "aliases": [
+      "QARMA-64",
+      "QARMA-128"
+     ]
+    },
+    {
+     "name": "Midori",
+     "aliases": []
+    },
+    {
+     "name": "CRAFT",
+     "aliases": []
+    },
+    {
+     "name": "SCARF",
+     "aliases": []
+    },
+    {
+     "name": "Deoxys-BC",
+     "aliases": [
+      "Deoxys-TBC"
+     ]
+    },
+    {
+     "name": "Pyjamask",
+     "aliases": []
+    },
+    {
+     "name": "Saturnin",
+     "aliases": []
+    },
+    {
+     "name": "Clyde-128",
+     "aliases": [
+      "Clyde"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/lightweight-cryptography/round-2-candidates",
+     "path": "",
+     "why": "NIST LWC round-2 specs name their underlying block ciphers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptolux.org/index.php/Lightweight_Block_Ciphers",
+     "path": "",
+     "why": "includes the low-latency designs"
+    }
+   ]
+  },
+  {
+   "kind": "non-Western national standards and CRYPTREC submissions",
+   "why": "Linux and OpenSSL implement only the widely deployed national ciphers (SM4, ARIA, SEED, Camellia), and Wikipedia's list is thin on Ukrainian, Belarusian and Japanese CRYPTREC designs.",
+   "answers": [
+    {
+     "name": "Kalyna",
+     "aliases": [
+      "DSTU 7624:2014"
+     ]
+    },
+    {
+     "name": "BelT",
+     "aliases": [
+      "STB 34.101.31"
+     ]
+    },
+    {
+     "name": "Magma",
+     "aliases": [
+      "GOST R 34.12-2015 64-bit"
+     ]
+    },
+    {
+     "name": "CLEFIA",
+     "aliases": []
+    },
+    {
+     "name": "Hierocrypt-3",
+     "aliases": [
+      "Hierocrypt"
+     ]
+    },
+    {
+     "name": "Hierocrypt-L1",
+     "aliases": []
+    },
+    {
+     "name": "CIPHERUNICORN-A",
+     "aliases": []
+    },
+    {
+     "name": "CIPHERUNICORN-E",
+     "aliases": []
+    },
+    {
+     "name": "SC2000",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cryptrec.go.jp/en/list.html",
+     "path": "",
+     "why": "CRYPTREC cipher list"
+    },
+    {
+     "kind": "github",
+     "ref": "weidai11/cryptopp",
+     "path": "",
+     "why": "Crypto++ has kalyna.cpp"
+    }
+   ]
+  },
+  {
+   "kind": "NESSIE and AES-round-1 losing candidates",
+   "why": "Losing competition entries are absent from kernels and libraries, and many are missing from Wikipedia's link list.",
+   "answers": [
+    {
+     "name": "Khazad",
+     "aliases": []
+    },
+    {
+     "name": "Anubis",
+     "aliases": []
+    },
+    {
+     "name": "Nimbus",
+     "aliases": []
+    },
+    {
+     "name": "Grand Cru",
+     "aliases": []
+    },
+    {
+     "name": "Q",
+     "aliases": [
+      "Q cipher"
+     ]
+    },
+    {
+     "name": "SHACAL-2",
+     "aliases": [
+      "SHACAL"
+     ]
+    },
+    {
+     "name": "CS-Cipher",
+     "aliases": []
+    },
+    {
+     "name": "CRYPTON",
+     "aliases": []
+    },
+    {
+     "name": "DFC",
+     "aliases": [
+      "Decorrelated Fast Cipher"
+     ]
+    },
+    {
+     "name": "FROG",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NESSIE",
+     "path": "",
+     "why": "lists all NESSIE block cipher submissions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard_process",
+     "path": "",
+     "why": "lists all 15 AES candidates"
+    },
+    {
+     "kind": "github",
+     "ref": "libtom/libtomcrypt",
+     "path": "src/ciphers",
+     "why": "has anubis.c and khazad.c"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary vendor ciphers in broadcast, telecom and hardware",
+   "why": "These were built into pay-TV, phones, car keys and DRM rather than general-purpose software, so the kernel and OpenSSL trees never carry them.",
+   "answers": [
+    {
+     "name": "MULTI2",
+     "aliases": []
+    },
+    {
+     "name": "M6",
+     "aliases": []
+    },
+    {
+     "name": "CMEA",
+     "aliases": [
+      "Cellular Message Encryption Algorithm"
+     ]
+    },
+    {
+     "name": "Cryptomeria",
+     "aliases": [
+      "C2"
+     ]
+    },
+    {
+     "name": "DST40",
+     "aliases": []
+    },
+    {
+     "name": "KeeLoq",
+     "aliases": []
+    },
+    {
+     "name": "KASUMI",
+     "aliases": [
+      "A5/3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libtom/libtomcrypt",
+     "path": "src/ciphers",
+     "why": "has multi2.c and kasumi.c"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Category:Broken_block_ciphers",
+     "path": "",
+     "why": "covers reverse-engineered proprietary ciphers"
+    }
+   ]
+  }
+ ]
+}

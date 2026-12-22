@@ -1,0 +1,593 @@
+{
+ "cid": "floating-point-format",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Low-precision machine learning formats",
+   "why": "Most appeared after 2017 in papers, accelerator documents and ML libraries, while the sources are Wikipedia categories and general systems or language code trees.",
+   "answers": [
+    {
+     "name": "FP8 E4M3",
+     "aliases": [
+      "E4M3",
+      "float8 E4M3",
+      "HFP8 E4M3"
+     ]
+    },
+    {
+     "name": "FP8 E5M2",
+     "aliases": [
+      "E5M2",
+      "float8 E5M2",
+      "HFP8 E5M2"
+     ]
+    },
+    {
+     "name": "NF4",
+     "aliases": [
+      "NormalFloat4",
+      "4-bit NormalFloat",
+      "NormalFloat"
+     ]
+    },
+    {
+     "name": "NVFP4",
+     "aliases": [
+      "NVIDIA FP4"
+     ]
+    },
+    {
+     "name": "MXFP8",
+     "aliases": [
+      "MX FP8",
+      "Microscaling FP8"
+     ]
+    },
+    {
+     "name": "MXFP4",
+     "aliases": [
+      "MX FP4",
+      "Microscaling FP4"
+     ]
+    },
+    {
+     "name": "FP4 E2M1",
+     "aliases": [
+      "E2M1",
+      "float4 E2M1",
+      "FP4"
+     ]
+    },
+    {
+     "name": "DLFloat",
+     "aliases": [
+      "DLFloat16",
+      "IBM DLFloat"
+     ]
+    },
+    {
+     "name": "Flexpoint",
+     "aliases": [
+      "Intel Flexpoint",
+      "Nervana Flexpoint",
+      "flex16+5"
+     ]
+    },
+    {
+     "name": "HiFloat8",
+     "aliases": [
+      "HiF8",
+      "Huawei HiFloat8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jax-ml/ml_dtypes",
+     "path": "README.md",
+     "why": "lists the FP8, FP6 and FP4 variants with their layouts"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/include/llvm/ADT/APFloat.h",
+     "why": "semantics enum covers the FP8, FP6, FP4 and TF32 formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2310.10537",
+     "path": "",
+     "why": "Microscaling (MX) data formats paper"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe, minicomputer and supercomputer formats",
+   "why": "These pre-IEEE formats are described inside architecture manuals and machine articles, not as Wikipedia pages of their own or in modern code trees.",
+   "answers": [
+    {
+     "name": "VAX D_floating",
+     "aliases": [
+      "D_floating",
+      "D_float",
+      "VAX D"
+     ]
+    },
+    {
+     "name": "VAX H_floating",
+     "aliases": [
+      "H_floating",
+      "H_float",
+      "VAX H"
+     ]
+    },
+    {
+     "name": "VAX G_floating",
+     "aliases": [
+      "G_floating",
+      "G_float",
+      "VAX G"
+     ]
+    },
+    {
+     "name": "VAX F_floating",
+     "aliases": [
+      "F_floating",
+      "F_float",
+      "VAX F"
+     ]
+    },
+    {
+     "name": "Cray floating point",
+     "aliases": [
+      "Cray-1 floating point",
+      "Cray format",
+      "Cray 64-bit float"
+     ]
+    },
+    {
+     "name": "CDC 6600 floating point",
+     "aliases": [
+      "CDC 60-bit floating point",
+      "CDC 6000 series floating point"
+     ]
+    },
+    {
+     "name": "PDP-10 floating point",
+     "aliases": [
+      "PDP-10 36-bit float",
+      "DECsystem-10 floating point"
+     ]
+    },
+    {
+     "name": "PDP-11 floating point",
+     "aliases": [
+      "PDP-11 float",
+      "FP11 format"
+     ]
+    },
+    {
+     "name": "UNIVAC 1100 floating point",
+     "aliases": [
+      "UNIVAC 1108 floating point",
+      "UNIVAC 36-bit float"
+     ]
+    },
+    {
+     "name": "IBM 704 floating point",
+     "aliases": [
+      "IBM 7090 floating point",
+      "IBM 36-bit floating point"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.quadibloc.com/comp/cp0201.htm",
+     "path": "",
+     "why": "surveys floating-point layouts across historical computers"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/real.cc",
+     "why": "defines VAX, IBM, Motorola and other target formats"
+    }
+   ]
+  },
+  {
+   "kind": "Home computer, BASIC and early Pascal software formats",
+   "why": "They lived in 8-bit ROMs and proprietary language runtimes, which the modern compiler, kernel and library trees do not contain.",
+   "answers": [
+    {
+     "name": "Microsoft Binary Format",
+     "aliases": [
+      "MBF",
+      "Microsoft BASIC floating point"
+     ]
+    },
+    {
+     "name": "Turbo Pascal Real48",
+     "aliases": [
+      "Real48",
+      "Turbo Pascal real",
+      "Borland 6-byte real",
+      "Pascal Real48"
+     ]
+    },
+    {
+     "name": "Applesoft BASIC floating point",
+     "aliases": [
+      "Applesoft float",
+      "Applesoft 5-byte float"
+     ]
+    },
+    {
+     "name": "Commodore BASIC floating point",
+     "aliases": [
+      "C64 floating point",
+      "Commodore 64 5-byte float"
+     ]
+    },
+    {
+     "name": "Sinclair ZX Spectrum floating point",
+     "aliases": [
+      "ZX Spectrum 5-byte float",
+      "Sinclair BASIC floating point"
+     ]
+    },
+    {
+     "name": "BBC BASIC floating point",
+     "aliases": [
+      "BBC BASIC 5-byte float",
+      "Acorn 5-byte float"
+     ]
+    },
+    {
+     "name": "Atari BCD floating point",
+     "aliases": [
+      "Atari 8-bit floating point",
+      "Atari 6-byte BCD float"
+     ]
+    },
+    {
+     "name": "TI-99/4A radix-100 floating point",
+     "aliases": [
+      "TI radix 100",
+      "TI-99/4A floating point"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Binary_Format",
+     "path": "",
+     "why": "covers MBF and the BASICs that used it"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.quadibloc.com/comp/cp0201.htm",
+     "path": "",
+     "why": "survey includes microcomputer-era layouts"
+    }
+   ]
+  },
+  {
+   "kind": "Packed graphics, HDR and depth-buffer formats",
+   "why": "They are named in graphics API specs, image file formats and GPU documents, outside the floating-point categories and mostly outside general systems code.",
+   "answers": [
+    {
+     "name": "R11G11B10F",
+     "aliases": [
+      "R11F_G11F_B10F",
+      "R11G11B10_FLOAT",
+      "B10G11R11_UFLOAT",
+      "RG11B10Float"
+     ]
+    },
+    {
+     "name": "RGB9E5",
+     "aliases": [
+      "R9G9B9E5",
+      "R9G9B9E5_SHAREDEXP",
+      "E5B9G9R9",
+      "shared exponent RGB"
+     ]
+    },
+    {
+     "name": "Radiance RGBE",
+     "aliases": [
+      "RGBE",
+      "RGBE8",
+      "Radiance HDR format"
+     ]
+    },
+    {
+     "name": "Radiance XYZE",
+     "aliases": [
+      "XYZE"
+     ]
+    },
+    {
+     "name": "Unsigned 11-bit float",
+     "aliases": [
+      "float11",
+      "UF11",
+      "11-bit float"
+     ]
+    },
+    {
+     "name": "Unsigned 10-bit float",
+     "aliases": [
+      "float10",
+      "UF10",
+      "10-bit float"
+     ]
+    },
+    {
+     "name": "Xbox 360 7e3 float",
+     "aliases": [
+      "7e3",
+      "7e3 float",
+      "FP10 7e3"
+     ]
+    },
+    {
+     "name": "20e4 depth float",
+     "aliases": [
+      "20e4",
+      "D24FS8",
+      "Xbox 360 24-bit float depth"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.khronos.org/opengl/wiki/Small_Float_Formats",
+     "path": "",
+     "why": "describes the 11-bit, 10-bit and shared-exponent formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://registry.khronos.org/DataFormat/specs/1.3/dataformat.1.3.html",
+     "path": "",
+     "why": "Khronos spec with sections on small and shared-exponent floats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/win32/api/dxgiformat/ne-dxgiformat-dxgi_format",
+     "path": "",
+     "why": "enumerates the DXGI float formats"
+    }
+   ]
+  },
+  {
+   "kind": "DSP, coprocessor, military and embedded formats",
+   "why": "These are specified in chip datasheets and military standards for hardware that the mainstream OS and compiler trees rarely target.",
+   "answers": [
+    {
+     "name": "MIL-STD-1750A 32-bit floating point",
+     "aliases": [
+      "MIL-STD-1750A",
+      "1750A float",
+      "MIL-STD-1750A floating point"
+     ]
+    },
+    {
+     "name": "MIL-STD-1750A 48-bit extended",
+     "aliases": [
+      "1750A extended precision",
+      "1750A 48-bit float"
+     ]
+    },
+    {
+     "name": "TMS320C3x floating point",
+     "aliases": [
+      "TI C3x float",
+      "TMS320C30 floating point",
+      "TMS320C4x floating point"
+     ]
+    },
+    {
+     "name": "SHARC 40-bit extended precision",
+     "aliases": [
+      "ADSP-21000 40-bit float",
+      "SHARC 40-bit float"
+     ]
+    },
+    {
+     "name": "Motorola 68881 extended precision",
+     "aliases": [
+      "68881 extended",
+      "m68k 96-bit extended",
+      "Motorola 68k extended"
+     ]
+    },
+    {
+     "name": "Motorola 68881 packed decimal real",
+     "aliases": [
+      "68881 packed decimal",
+      "m68k packed decimal"
+     ]
+    },
+    {
+     "name": "AMD Am9511 floating point",
+     "aliases": [
+      "Am9511 format",
+      "Intel 8231 floating point"
+     ]
+    },
+    {
+     "name": "ATI FP24",
+     "aliases": [
+      "FP24",
+      "24-bit float",
+      "R300 24-bit float"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MIL-STD-1750A",
+     "path": "",
+     "why": "covers the 1750A architecture and its number formats"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/real.cc",
+     "why": "defines Motorola extended and other embedded target formats"
+    }
+   ]
+  },
+  {
+   "kind": "Alternative real-number systems from research",
+   "why": "They come from papers and specialist libraries, and Wikipedia folds the variants into one or two articles.",
+   "answers": [
+    {
+     "name": "posit8",
+     "aliases": [
+      "8-bit posit",
+      "posit<8,2>"
+     ]
+    },
+    {
+     "name": "posit16",
+     "aliases": [
+      "16-bit posit",
+      "posit<16,2>"
+     ]
+    },
+    {
+     "name": "posit32",
+     "aliases": [
+      "32-bit posit",
+      "posit<32,2>"
+     ]
+    },
+    {
+     "name": "posit64",
+     "aliases": [
+      "64-bit posit",
+      "posit<64,2>"
+     ]
+    },
+    {
+     "name": "Type I unum",
+     "aliases": [
+      "unum 1.0",
+      "unum type 1",
+      "unum"
+     ]
+    },
+    {
+     "name": "Type II unum",
+     "aliases": [
+      "unum 2.0",
+      "unum type 2"
+     ]
+    },
+    {
+     "name": "takum",
+     "aliases": [
+      "takum arithmetic",
+      "takum format"
+     ]
+    },
+    {
+     "name": "Tapered floating point",
+     "aliases": [
+      "tapered float",
+      "Morris tapered floating point"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "stillwater-sc/universal",
+     "path": "README.md",
+     "why": "library listing posits, takums, unums and other number systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Unum_(number_format)",
+     "path": "",
+     "why": "covers the unum types and standard posit sizes"
+    }
+   ]
+  },
+  {
+   "kind": "Multi-component and wider-than-quad formats",
+   "why": "They are software constructions named in numerical papers and libraries such as QD, so type-oriented code trees show them only as long double or not at all.",
+   "answers": [
+    {
+     "name": "double-double",
+     "aliases": [
+      "double double",
+      "DD arithmetic",
+      "dd_real"
+     ]
+    },
+    {
+     "name": "quad-double",
+     "aliases": [
+      "quad double",
+      "QD",
+      "qd_real"
+     ]
+    },
+    {
+     "name": "triple-double",
+     "aliases": [
+      "triple double"
+     ]
+    },
+    {
+     "name": "float-float",
+     "aliases": [
+      "double-single",
+      "df64",
+      "single-single"
+     ]
+    },
+    {
+     "name": "IBM extended double-double",
+     "aliases": [
+      "IBM long double",
+      "PowerPC double-double",
+      "ibm128"
+     ]
+    },
+    {
+     "name": "binary256",
+     "aliases": [
+      "octuple precision",
+      "octuple",
+      "256-bit float"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "stillwater-sc/universal",
+     "path": "README.md",
+     "why": "lists double-double and quad-double number systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quadruple-precision_floating-point_format",
+     "path": "",
+     "why": "has a section on double-double and related arithmetic"
+    }
+   ]
+  }
+ ]
+}

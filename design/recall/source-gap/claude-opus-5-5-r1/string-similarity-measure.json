@@ -1,0 +1,419 @@
+{
+ "cid": "string-similarity-measure",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "binary/set association coefficients applied to q-gram sets",
+   "why": "RapidFuzz implements only edit and Jaro-style measures, and the code trees have no record-linkage libraries, so the large family of ecology and statistics coefficients that string libraries apply to token or q-gram sets is never listed.",
+   "answers": [
+    {
+     "name": "Kulczynski coefficient",
+     "aliases": [
+      "Kulczynski similarity",
+      "Kulczynski II"
+     ]
+    },
+    {
+     "name": "Russell-Rao coefficient",
+     "aliases": [
+      "Russell-Rao similarity"
+     ]
+    },
+    {
+     "name": "Sokal-Michener coefficient",
+     "aliases": [
+      "simple matching coefficient",
+      "SMC"
+     ]
+    },
+    {
+     "name": "Rogers-Tanimoto coefficient",
+     "aliases": [
+      "Rogers-Tanimoto similarity"
+     ]
+    },
+    {
+     "name": "Braun-Blanquet coefficient",
+     "aliases": [
+      "Braun-Blanquet similarity"
+     ]
+    },
+    {
+     "name": "Simpson coefficient",
+     "aliases": [
+      "Simpson similarity",
+      "Szymkiewicz-Simpson"
+     ]
+    },
+    {
+     "name": "Ochiai coefficient",
+     "aliases": [
+      "Otsuka-Ochiai",
+      "Ochiai similarity"
+     ]
+    },
+    {
+     "name": "Tversky index",
+     "aliases": [
+      "Tversky similarity"
+     ]
+    },
+    {
+     "name": "Sokal-Sneath coefficient",
+     "aliases": [
+      "Sokal-Sneath similarity"
+     ]
+    },
+    {
+     "name": "Yule's Q",
+     "aliases": [
+      "Yule Q coefficient",
+      "Yule similarity"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance",
+     "why": "one module per coefficient, hundreds of named string-applied measures"
+    },
+    {
+     "kind": "github",
+     "ref": "life4/textdistance",
+     "path": "textdistance/algorithms/token_based.py",
+     "why": "token-based measures: Tversky, overlap, Sorensen, Bag, MongeElkan"
+    }
+   ]
+  },
+  {
+   "kind": "text-generation evaluation metrics (MT/ASR)",
+   "why": "These metrics live in NLP evaluation toolkits and papers, not in a fuzzy-matching library, the compiler or database trees, or the similarity-measure wiki categories.",
+   "answers": [
+    {
+     "name": "BLEU",
+     "aliases": [
+      "bilingual evaluation understudy",
+      "BLEU score"
+     ]
+    },
+    {
+     "name": "chrF",
+     "aliases": [
+      "chrF++",
+      "character n-gram F-score"
+     ]
+    },
+    {
+     "name": "METEOR",
+     "aliases": [
+      "METEOR score"
+     ]
+    },
+    {
+     "name": "ROUGE",
+     "aliases": [
+      "ROUGE-L",
+      "ROUGE-N",
+      "ROUGE score"
+     ]
+    },
+    {
+     "name": "Translation edit rate",
+     "aliases": [
+      "TER",
+      "translation error rate"
+     ]
+    },
+    {
+     "name": "Word error rate",
+     "aliases": [
+      "WER"
+     ]
+    },
+    {
+     "name": "Character error rate",
+     "aliases": [
+      "CER"
+     ]
+    },
+    {
+     "name": "BERTScore",
+     "aliases": [
+      "BERT score"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "huggingface/evaluate",
+     "path": "metrics",
+     "why": "one directory per metric: bleu, chrf, meteor, rouge, ter, wer, cer, bertscore"
+    },
+    {
+     "kind": "github",
+     "ref": "jitsi/jiwer",
+     "path": "src/jiwer/measures.py",
+     "why": "WER, CER, MER, WIL definitions"
+    }
+   ]
+  },
+  {
+   "kind": "record-linkage and name-matching measures",
+   "why": "Census and entity-resolution measures come from record-linkage research libraries, not RapidFuzz's distance module or general code trees.",
+   "answers": [
+    {
+     "name": "Monge-Elkan",
+     "aliases": [
+      "Monge-Elkan similarity"
+     ]
+    },
+    {
+     "name": "Soft TF-IDF",
+     "aliases": [
+      "SoftTFIDF",
+      "soft TFIDF"
+     ]
+    },
+    {
+     "name": "Generalized Jaccard",
+     "aliases": [
+      "generalised Jaccard"
+     ]
+    },
+    {
+     "name": "Bag distance",
+     "aliases": [
+      "bag similarity"
+     ]
+    },
+    {
+     "name": "Typo distance",
+     "aliases": [
+      "keyboard typo distance"
+     ]
+    },
+    {
+     "name": "MLIPNS",
+     "aliases": [
+      "Modified Language-Independent Product Name Search"
+     ]
+    },
+    {
+     "name": "Baystat",
+     "aliases": [
+      "Baystat similarity"
+     ]
+    },
+    {
+     "name": "Match Rating Approach comparison",
+     "aliases": [
+      "MRA comparison",
+      "match rating comparison"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "anhaidgroup/py_stringmatching",
+     "path": "py_stringmatching/similarity_measure",
+     "why": "one file per entity-matching measure incl. monge_elkan, soft_tfidf, generalized_jaccard, bag_distance"
+    },
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance",
+     "why": "typo, mlipns, baystat, mra modules"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:String metrics",
+     "path": "",
+     "why": "Wikipedia's own enumeration of string metrics, absent from the plan"
+    }
+   ]
+  },
+  {
+   "kind": "compression-based distances",
+   "why": "Category:Data compression lists compressors, not the distances built on them, and RapidFuzz has no compression measures.",
+   "answers": [
+    {
+     "name": "Normalized compression distance",
+     "aliases": [
+      "NCD"
+     ]
+    },
+    {
+     "name": "Compression-based dissimilarity measure",
+     "aliases": [
+      "CDM"
+     ]
+    },
+    {
+     "name": "Lempel-Ziv Jaccard distance",
+     "aliases": [
+      "LZJD"
+     ]
+    },
+    {
+     "name": "Normalized information distance",
+     "aliases": [
+      "NID"
+     ]
+    },
+    {
+     "name": "Entropy NCD",
+     "aliases": [
+      "entropy normalized compression distance"
+     ]
+    },
+    {
+     "name": "BWT-RLE NCD",
+     "aliases": [
+      "BWT RLE normalized compression distance"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "life4/textdistance",
+     "path": "textdistance/algorithms/compression_based.py",
+     "why": "NCD variants: arithmetic, RLE, BWT-RLE, sqrt, entropy, bz2, LZMA, zlib"
+    },
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance",
+     "why": "ncd_* modules"
+    }
+   ]
+  },
+  {
+   "kind": "phonetic and linguistic alignment distances",
+   "why": "These come from historical-linguistics and phonetics papers, which neither a fuzzy-matching library nor systems code trees cover.",
+   "answers": [
+    {
+     "name": "Editex",
+     "aliases": [
+      "Editex distance"
+     ]
+    },
+    {
+     "name": "ALINE",
+     "aliases": [
+      "Kondrak ALINE"
+     ]
+    },
+    {
+     "name": "Covington distance",
+     "aliases": [
+      "Covington alignment"
+     ]
+    },
+    {
+     "name": "Phonetic edit distance",
+     "aliases": [
+      "phonetic Levenshtein"
+     ]
+    },
+    {
+     "name": "SAPS",
+     "aliases": [
+      "Syllable Alignment Pattern Searching"
+     ]
+    },
+    {
+     "name": "Eudex distance",
+     "aliases": [
+      "Eudex"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance",
+     "why": "aline, covington, editex, phonetic_edit_distance, saps, eudex modules"
+    },
+    {
+     "kind": "github",
+     "ref": "life4/textdistance",
+     "path": "textdistance/algorithms/phonetic.py",
+     "why": "Editex and MRA"
+    }
+   ]
+  },
+  {
+   "kind": "bioinformatics sequence alignment scores",
+   "why": "Biology alignment measures sit in bioinformatics literature and libraries; the plan's code trees and RapidFuzz carry none.",
+   "answers": [
+    {
+     "name": "Needleman-Wunsch",
+     "aliases": [
+      "Needleman-Wunsch score",
+      "global alignment score"
+     ]
+    },
+    {
+     "name": "Smith-Waterman",
+     "aliases": [
+      "Smith-Waterman score",
+      "local alignment score"
+     ]
+    },
+    {
+     "name": "Gotoh",
+     "aliases": [
+      "affine gap distance",
+      "Gotoh distance"
+     ]
+    },
+    {
+     "name": "Waterman-Smith-Beyer",
+     "aliases": [
+      "WSB"
+     ]
+    },
+    {
+     "name": "Smith-Waterman-Gotoh",
+     "aliases": [
+      "SWG"
+     ]
+    },
+    {
+     "name": "Longest common substring distance",
+     "aliases": [
+      "LCSstr",
+      "longest common substring similarity"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "life4/textdistance",
+     "path": "textdistance/algorithms/edit_based.py",
+     "why": "NeedlemanWunsch, SmithWaterman, Gotoh classes"
+    },
+    {
+     "kind": "github",
+     "ref": "life4/textdistance",
+     "path": "textdistance/algorithms/sequence_based.py",
+     "why": "LCSStr, LCSSeq, RatcliffObershelp"
+    },
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance",
+     "why": "waterman_smith_beyer, gotoh, smith_waterman modules"
+    }
+   ]
+  }
+ ]
+}

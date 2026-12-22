@@ -1,0 +1,404 @@
+{
+ "cid": "parser-generator",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Ecosystem-package generators (Rust, Go, JS, Python)",
+   "why": "Recent generators ship as crates, npm or Go modules and rarely get a Wikipedia category page, and none appear in the kernel, bison, cpython, postgres or llvm trees.",
+   "answers": [
+    {
+     "name": "LALRPOP",
+     "aliases": [
+      "lalrpop"
+     ]
+    },
+    {
+     "name": "rust-peg",
+     "aliases": [
+      "peg (Rust)"
+     ]
+    },
+    {
+     "name": "goyacc",
+     "aliases": [
+      "go tool yacc"
+     ]
+    },
+    {
+     "name": "pigeon",
+     "aliases": [
+      "pigeon (Go PEG)"
+     ]
+    },
+    {
+     "name": "gocc",
+     "aliases": []
+    },
+    {
+     "name": "Jison",
+     "aliases": [
+      "jison"
+     ]
+    },
+    {
+     "name": "Lezer",
+     "aliases": [
+      "@lezer/generator",
+      "lezer-generator"
+     ]
+    },
+    {
+     "name": "TatSu",
+     "aliases": [
+      "Tatsu",
+      "Grako"
+     ]
+    },
+    {
+     "name": "Waxeye",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "Tables enumerate generators by language and algorithm."
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Parsing section lists Rust generators."
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "Parsing section lists JS generators."
+    }
+   ]
+  },
+  {
+   "kind": "Functional-language generators beyond Menhir and Happy",
+   "why": "Tools for SML, Erlang, F#, Scheme and Racket live in language distributions and package indexes that none of the harvested trees touch.",
+   "answers": [
+    {
+     "name": "ML-Yacc",
+     "aliases": [
+      "mlyacc"
+     ]
+    },
+    {
+     "name": "yecc",
+     "aliases": []
+    },
+    {
+     "name": "Neotoma",
+     "aliases": []
+    },
+    {
+     "name": "FsYacc",
+     "aliases": [
+      "fsyacc",
+      "FsLexYacc"
+     ]
+    },
+    {
+     "name": "Dypgen",
+     "aliases": [
+      "dypgen"
+     ]
+    },
+    {
+     "name": "Frown",
+     "aliases": []
+    },
+    {
+     "name": "BNFC",
+     "aliases": [
+      "BNF Converter"
+     ]
+    },
+    {
+     "name": "lalr-scm",
+     "aliases": []
+    },
+    {
+     "name": "brag",
+     "aliases": [
+      "ragg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "Lists generators for ML, Erlang, Haskell and Scheme."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB has entries for many grammar tools."
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and proprietary generators",
+   "why": "Vendor tools from the 1980s and 1990s were sold, not packaged in open-source trees, and many lack category-tagged articles.",
+   "answers": [
+    {
+     "name": "AnaGram",
+     "aliases": []
+    },
+    {
+     "name": "Visual Parse++",
+     "aliases": [
+      "Visual Parse"
+     ]
+    },
+    {
+     "name": "Yacc++",
+     "aliases": [
+      "YACC++"
+     ]
+    },
+    {
+     "name": "PCYACC",
+     "aliases": [
+      "PC-YACC"
+     ]
+    },
+    {
+     "name": "MKS Yacc",
+     "aliases": [
+      "MKS Lex & Yacc"
+     ]
+    },
+    {
+     "name": "LRSTAR",
+     "aliases": []
+    },
+    {
+     "name": "DMS Software Reengineering Toolkit",
+     "aliases": [
+      "DMS"
+     ]
+    },
+    {
+     "name": "ProGrammar",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "Includes proprietary-licence rows."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC has entries for vendor compiler tools."
+    }
+   ]
+  },
+  {
+   "kind": "Historical compiler-compilers, 1960s to 1980s",
+   "why": "Pre-Unix systems survive mostly in papers and dictionaries, not in source trees or a modern category.",
+   "answers": [
+    {
+     "name": "Tree-Meta",
+     "aliases": [
+      "TREE-META",
+      "TREEMETA"
+     ]
+    },
+    {
+     "name": "CWIC",
+     "aliases": [
+      "Compiler for Writing and Implementing Compilers"
+     ]
+    },
+    {
+     "name": "Brooker-Morris Compiler Compiler",
+     "aliases": [
+      "Atlas Compiler Compiler",
+      "BMCC"
+     ]
+    },
+    {
+     "name": "META 5",
+     "aliases": [
+      "META5"
+     ]
+    },
+    {
+     "name": "XPL ANALYZER",
+     "aliases": [
+      "ANALYZER"
+     ]
+    },
+    {
+     "name": "PQCC",
+     "aliases": [
+      "Production Quality Compiler-Compiler"
+     ]
+    },
+    {
+     "name": "TP Yacc",
+     "aliases": [
+      "TP Lex/Yacc",
+      "Turbo Pascal Yacc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Compiler-compiler",
+     "path": "",
+     "why": "The history section enumerates early systems."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "Has old compiler-compiler entries."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File mentions historical tools."
+    }
+   ]
+  },
+  {
+   "kind": "Attribute-grammar and compiler-construction toolkits",
+   "why": "Academic toolkits bundle parser generation inside larger systems and are filed as compiler tools, not parser generators.",
+   "answers": [
+    {
+     "name": "Eli",
+     "aliases": []
+    },
+    {
+     "name": "Cocktail",
+     "aliases": [
+      "Karlsruhe Cocktail toolbox"
+     ]
+    },
+    {
+     "name": "Gentle",
+     "aliases": []
+    },
+    {
+     "name": "Copper",
+     "aliases": []
+    },
+    {
+     "name": "Ox",
+     "aliases": []
+    },
+    {
+     "name": "LISA",
+     "aliases": []
+    },
+    {
+     "name": "Elegant",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "Lists attribute-grammar-based generators."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "Compiler-construction venues name these toolkits."
+    }
+   ]
+  },
+  {
+   "kind": "JVM and .NET generators beyond JavaCC and CUP",
+   "why": "JVM and .NET tools sit outside the C-centric trees, and only the best-known ones are category-tagged.",
+   "answers": [
+    {
+     "name": "Beaver",
+     "aliases": []
+    },
+    {
+     "name": "Grammatica",
+     "aliases": []
+    },
+    {
+     "name": "Rats!",
+     "aliases": [
+      "Rats",
+      "xtc Rats!"
+     ]
+    },
+    {
+     "name": "Mouse",
+     "aliases": [
+      "Mouse PEG"
+     ]
+    },
+    {
+     "name": "jacc",
+     "aliases": []
+    },
+    {
+     "name": "BYACC/J",
+     "aliases": [
+      "byaccj"
+     ]
+    },
+    {
+     "name": "Jay",
+     "aliases": [
+      "jay (Mono)"
+     ]
+    },
+    {
+     "name": "Hime",
+     "aliases": [
+      "Hime Parser Generator"
+     ]
+    },
+    {
+     "name": "LLLPG",
+     "aliases": [
+      "Loyc LL(k) Parser Generator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "Has Java and C# output-language columns."
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk",
+     "path": "",
+     "why": "May reference JVM grammar tools."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "cid": "named-graph",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "named graph classes defined by a structural property",
+   "why": "Generator libraries only build concrete graphs, and the crawled Wikipedia categories hold families and specific graphs, so classes under perfect-graph, intersection-class and planar subcategories are never listed.",
+   "answers": [
+    {
+     "name": "threshold graph",
+     "aliases": []
+    },
+    {
+     "name": "trivially perfect graph",
+     "aliases": [
+      "comparability graph of a rooted forest"
+     ]
+    },
+    {
+     "name": "distance-hereditary graph",
+     "aliases": [
+      "completely separable graph"
+     ]
+    },
+    {
+     "name": "strongly chordal graph",
+     "aliases": []
+    },
+    {
+     "name": "Meyniel graph",
+     "aliases": [
+      "very strongly perfect graph"
+     ]
+    },
+    {
+     "name": "circle graph",
+     "aliases": []
+    },
+    {
+     "name": "outerplanar graph",
+     "aliases": []
+    },
+    {
+     "name": "apex graph",
+     "aliases": []
+    },
+    {
+     "name": "cactus graph",
+     "aliases": [
+      "cactus",
+      "Husimi tree"
+     ]
+    },
+    {
+     "name": "Ptolemaic graph",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Perfect graphs",
+     "path": "",
+     "why": "enumerates perfect graph classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Intersection classes of graphs",
+     "path": "",
+     "why": "interval, circle and string graph classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Planar graphs",
+     "path": "",
+     "why": "outerplanar, apex and other planar classes"
+    }
+   ]
+  },
+  {
+   "kind": "data-structure trees and diagrams",
+   "why": "Graph-generator code and graph-family categories treat search trees and decision diagrams as data structures, not as graphs, so none of them get harvested.",
+   "answers": [
+    {
+     "name": "suffix tree",
+     "aliases": [
+      "PAT tree"
+     ]
+    },
+    {
+     "name": "radix tree",
+     "aliases": [
+      "Patricia tree",
+      "compact prefix tree"
+     ]
+    },
+    {
+     "name": "k-d tree",
+     "aliases": [
+      "kd-tree"
+     ]
+    },
+    {
+     "name": "quadtree",
+     "aliases": [
+      "quad tree"
+     ]
+    },
+    {
+     "name": "segment tree",
+     "aliases": []
+    },
+    {
+     "name": "Fenwick tree",
+     "aliases": [
+      "binary indexed tree"
+     ]
+    },
+    {
+     "name": "binary decision diagram",
+     "aliases": [
+      "BDD",
+      "ROBDD"
+     ]
+    },
+    {
+     "name": "BK-tree",
+     "aliases": [
+      "Burkhard-Keller tree"
+     ]
+    },
+    {
+     "name": "red-black tree",
+     "aliases": [
+      "RB tree"
+     ]
+    },
+    {
+     "name": "Merkle tree",
+     "aliases": [
+      "hash tree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.links.txt",
+     "path": "",
+     "why": "lists tree and graph data structures"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Trees (data structures)",
+     "path": "",
+     "why": "enumerates named tree structures"
+    }
+   ]
+  },
+  {
+   "kind": "geometric and proximity graphs",
+   "why": "These come from computational geometry, not graph-family catalogues, and NetworkX and Sage mostly lack generators for them.",
+   "answers": [
+    {
+     "name": "Gabriel graph",
+     "aliases": []
+    },
+    {
+     "name": "relative neighborhood graph",
+     "aliases": [
+      "RNG"
+     ]
+    },
+    {
+     "name": "Urquhart graph",
+     "aliases": []
+    },
+    {
+     "name": "Yao graph",
+     "aliases": [
+      "theta graph"
+     ]
+    },
+    {
+     "name": "beta-skeleton",
+     "aliases": [
+      "β-skeleton"
+     ]
+    },
+    {
+     "name": "unit disk graph",
+     "aliases": [
+      "UDG"
+     ]
+    },
+    {
+     "name": "visibility graph",
+     "aliases": []
+    },
+    {
+     "name": "nearest neighbor graph",
+     "aliases": [
+      "k-nearest neighbor graph",
+      "kNN graph"
+     ]
+    },
+    {
+     "name": "Euclidean minimum spanning tree",
+     "aliases": [
+      "EMST"
+     ]
+    },
+    {
+     "name": "Delaunay triangulation",
+     "aliases": [
+      "Delaunay graph"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Geometric graphs",
+     "path": "",
+     "why": "enumerates proximity and geometric graph kinds"
+    }
+   ]
+  },
+  {
+   "kind": "application graphs from compilers and systems",
+   "why": "Source trees name these only as identifiers like CallGraph or DomTree, which the head-word filter misreads, and no listed category collects them.",
+   "answers": [
+    {
+     "name": "control-flow graph",
+     "aliases": [
+      "CFG",
+      "flow graph"
+     ]
+    },
+    {
+     "name": "dominator tree",
+     "aliases": []
+    },
+    {
+     "name": "program dependence graph",
+     "aliases": [
+      "PDG"
+     ]
+    },
+    {
+     "name": "interference graph",
+     "aliases": [
+      "register interference graph"
+     ]
+    },
+    {
+     "name": "wait-for graph",
+     "aliases": []
+    },
+    {
+     "name": "sea of nodes",
+     "aliases": [
+      "sea-of-nodes graph"
+     ]
+    },
+    {
+     "name": "e-graph",
+     "aliases": [
+      "equality graph"
+     ]
+    },
+    {
+     "name": "data-flow graph",
+     "aliases": [
+      "DFG",
+      "dataflow graph"
+     ]
+    },
+    {
+     "name": "points-to graph",
+     "aliases": []
+    },
+    {
+     "name": "scene graph",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Application-specific graphs",
+     "path": "",
+     "why": "collects named application graphs"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/docs",
+     "why": "names CFG, dominator tree, call graph"
+    }
+   ]
+  },
+  {
+   "kind": "probabilistic and coding graphical models",
+   "why": "These graphs are named in statistics and coding theory literature, outside graph-theory catalogues and generator code.",
+   "answers": [
+    {
+     "name": "Bayesian network",
+     "aliases": [
+      "belief network",
+      "Bayes net"
+     ]
+    },
+    {
+     "name": "Markov random field",
+     "aliases": [
+      "MRF",
+      "Markov network"
+     ]
+    },
+    {
+     "name": "factor graph",
+     "aliases": []
+    },
+    {
+     "name": "Tanner graph",
+     "aliases": []
+    },
+    {
+     "name": "conditional random field",
+     "aliases": [
+      "CRF"
+     ]
+    },
+    {
+     "name": "trellis",
+     "aliases": [
+      "trellis diagram"
+     ]
+    },
+    {
+     "name": "junction tree",
+     "aliases": [
+      "clique tree",
+      "join tree"
+     ]
+    },
+    {
+     "name": "moral graph",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical models",
+     "path": "",
+     "why": "enumerates graphical model kinds"
+    }
+   ]
+  },
+  {
+   "kind": "random and generative network models beyond library generators",
+   "why": "NetworkX ships only classic models, so newer and benchmark models named in network-science papers are missed.",
+   "answers": [
+    {
+     "name": "Kronecker graph",
+     "aliases": [
+      "stochastic Kronecker graph"
+     ]
+    },
+    {
+     "name": "R-MAT",
+     "aliases": [
+      "recursive matrix graph"
+     ]
+    },
+    {
+     "name": "exponential random graph model",
+     "aliases": [
+      "ERGM",
+      "p* model"
+     ]
+    },
+    {
+     "name": "Chung–Lu model",
+     "aliases": [
+      "Chung-Lu graph",
+      "expected degree graph"
+     ]
+    },
+    {
+     "name": "Price's model",
+     "aliases": []
+    },
+    {
+     "name": "Bianconi–Barabási model",
+     "aliases": [
+      "fitness model"
+     ]
+    },
+    {
+     "name": "hyperbolic geometric graph",
+     "aliases": [
+      "random hyperbolic graph"
+     ]
+    },
+    {
+     "name": "Graph500 graph",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Random graphs",
+     "path": "",
+     "why": "enumerates random graph models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Networks",
+     "path": "",
+     "why": "network science models"
+    }
+   ]
+  },
+  {
+   "kind": "datacenter and HPC interconnection topologies",
+   "why": "Network topologies sit in networking and supercomputing literature, outside the graph categories and generators that were crawled, and many are recent.",
+   "answers": [
+    {
+     "name": "dragonfly",
+     "aliases": [
+      "dragonfly topology",
+      "Dragonfly+"
+     ]
+    },
+    {
+     "name": "Slim Fly",
+     "aliases": []
+    },
+    {
+     "name": "HyperX",
+     "aliases": []
+    },
+    {
+     "name": "Jellyfish",
+     "aliases": [
+      "Jellyfish topology"
+     ]
+    },
+    {
+     "name": "Clos network",
+     "aliases": [
+      "leaf-spine",
+      "folded Clos"
+     ]
+    },
+    {
+     "name": "flattened butterfly",
+     "aliases": []
+    },
+    {
+     "name": "BCube",
+     "aliases": []
+    },
+    {
+     "name": "DCell",
+     "aliases": []
+    },
+    {
+     "name": "Omega network",
+     "aliases": []
+    },
+    {
+     "name": "Beneš network",
+     "aliases": [
+      "Benes network"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Network topology",
+     "path": "",
+     "why": "lists named topologies"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "HPC and networking venues naming topologies"
+    }
+   ]
+  },
+  {
+   "kind": "named real-world network datasets",
+   "why": "NetworkX bundles only a few classic datasets, and benchmark graphs from SNAP and KONECT are named in papers but not in the crawled categories.",
+   "answers": [
+    {
+     "name": "Lusseau's dolphin network",
+     "aliases": [
+      "dolphins network",
+      "dolphin social network"
+     ]
+    },
+    {
+     "name": "Enron email network",
+     "aliases": [
+      "Enron graph"
+     ]
+    },
+    {
+     "name": "Erdős collaboration graph",
+     "aliases": [
+      "Erdős number graph"
+     ]
+    },
+    {
+     "name": "C. elegans connectome",
+     "aliases": [
+      "C. elegans neural network"
+     ]
+    },
+    {
+     "name": "Western US power grid network",
+     "aliases": [
+      "power grid network"
+     ]
+    },
+    {
+     "name": "Hollywood graph",
+     "aliases": [
+      "Kevin Bacon graph",
+      "actor collaboration network"
+     ]
+    },
+    {
+     "name": "Zachary's karate club",
+     "aliases": [
+      "karate club graph"
+     ]
+    },
+    {
+     "name": "American college football network",
+     "aliases": [
+      "football network"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://snap.stanford.edu/data/index.html",
+     "path": "",
+     "why": "enumerates named network datasets"
+    },
+    {
+     "kind": "url",
+     "ref": "http://konect.cc/networks/",
+     "path": "",
+     "why": "catalogue of named networks"
+    }
+   ]
+  }
+ ]
+}

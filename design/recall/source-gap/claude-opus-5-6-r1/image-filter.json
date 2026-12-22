@@ -1,0 +1,727 @@
+{
+ "cid": "image-filter",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Dithering and halftoning methods",
+   "why": "OpenCV imgproc and kornia filters work on continuous-tone images for vision, so palette-reduction and print halftoning algorithms have no files there.",
+   "answers": [
+    {
+     "name": "Sierra dithering",
+     "aliases": [
+      "Sierra",
+      "Sierra-3",
+      "Frankie Sierra dithering"
+     ]
+    },
+    {
+     "name": "Sierra Lite",
+     "aliases": [
+      "Sierra-2-4A",
+      "Filter Lite"
+     ]
+    },
+    {
+     "name": "Burkes dithering",
+     "aliases": [
+      "Burkes"
+     ]
+    },
+    {
+     "name": "Stucki dithering",
+     "aliases": [
+      "Stucki"
+     ]
+    },
+    {
+     "name": "Jarvis-Judice-Ninke",
+     "aliases": [
+      "JJN",
+      "Jarvis, Judice, and Ninke dithering",
+      "Jarvis dithering"
+     ]
+    },
+    {
+     "name": "Riemersma dithering",
+     "aliases": [
+      "Riemersma",
+      "Hilbert curve dithering"
+     ]
+    },
+    {
+     "name": "Blue noise dithering",
+     "aliases": [
+      "blue-noise dither",
+      "blue noise mask"
+     ]
+    },
+    {
+     "name": "Void-and-cluster",
+     "aliases": [
+      "void and cluster dithering",
+      "Ulichney void-and-cluster"
+     ]
+    },
+    {
+     "name": "Clustered-dot dithering",
+     "aliases": [
+      "clustered dot halftone",
+      "clustered-dot ordered dithering"
+     ]
+    },
+    {
+     "name": "Direct binary search",
+     "aliases": [
+      "DBS",
+      "DBS halftoning"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dithering",
+     "path": "",
+     "why": "dithering articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dither",
+     "path": "",
+     "why": "lists the error-diffusion and ordered algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "makew0rld/dither",
+     "path": "error_diffusers.go",
+     "why": "named error-diffusion matrices"
+    }
+   ]
+  },
+  {
+   "kind": "Pixel-art scalers and emulator upscalers",
+   "why": "They come from emulator and game communities, not from computer-vision libraries or general graphics packages.",
+   "answers": [
+    {
+     "name": "Scale2x",
+     "aliases": [
+      "AdvMAME2x",
+      "Scale2x/EPX"
+     ]
+    },
+    {
+     "name": "EPX",
+     "aliases": [
+      "Eric's Pixel Expansion"
+     ]
+    },
+    {
+     "name": "Eagle",
+     "aliases": [
+      "Eagle 2x",
+      "Eagle scaler"
+     ]
+    },
+    {
+     "name": "2xSaI",
+     "aliases": [
+      "2x Scale and Interpolation"
+     ]
+    },
+    {
+     "name": "Super Eagle",
+     "aliases": [
+      "SuperEagle"
+     ]
+    },
+    {
+     "name": "hq3x",
+     "aliases": [
+      "hqx",
+      "hq3x filter"
+     ]
+    },
+    {
+     "name": "xBRZ",
+     "aliases": [
+      "xBRZ scaler"
+     ]
+    },
+    {
+     "name": "Super xBR",
+     "aliases": [
+      "super-xbr"
+     ]
+    },
+    {
+     "name": "RotSprite",
+     "aliases": [
+      "Rot Sprite"
+     ]
+    },
+    {
+     "name": "ScaleFX",
+     "aliases": [
+      "Scale FX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+     "path": "",
+     "why": "enumerates the family"
+    },
+    {
+     "kind": "github",
+     "ref": "libretro/slang-shaders",
+     "path": "edge-smoothing",
+     "why": "one directory per scaler"
+    }
+   ]
+  },
+  {
+   "kind": "Named resampling kernels and window functions",
+   "why": "OpenCV keeps a few interpolation modes inside one resize file, so file listings never name the wider set of resampling kernels.",
+   "answers": [
+    {
+     "name": "Catmull-Rom",
+     "aliases": [
+      "Catrom",
+      "Catmull-Rom spline"
+     ]
+    },
+    {
+     "name": "Mitchell-Netravali",
+     "aliases": [
+      "Mitchell",
+      "Mitchell filter"
+     ]
+    },
+    {
+     "name": "Hermite",
+     "aliases": [
+      "Hermite filter",
+      "Hermite interpolation"
+     ]
+    },
+    {
+     "name": "Robidoux",
+     "aliases": [
+      "Robidoux filter"
+     ]
+    },
+    {
+     "name": "RobidouxSharp",
+     "aliases": [
+      "Robidoux Sharp"
+     ]
+    },
+    {
+     "name": "Jinc",
+     "aliases": [
+      "jinc filter",
+      "EWA Lanczos"
+     ]
+    },
+    {
+     "name": "Blackman",
+     "aliases": [
+      "Blackman window",
+      "Blackman filter"
+     ]
+    },
+    {
+     "name": "Hann",
+     "aliases": [
+      "Hanning",
+      "Hann window"
+     ]
+    },
+    {
+     "name": "Kaiser",
+     "aliases": [
+      "Kaiser window",
+      "Kaiser-Bessel"
+     ]
+    },
+    {
+     "name": "Spline36",
+     "aliases": [
+      "Spline 36"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ImageMagick/ImageMagick",
+     "path": "MagickCore/resize.c",
+     "why": "table of named resize filters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://imagemagick.org/script/command-line-options.php",
+     "path": "",
+     "why": "documents the -filter choices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://legacy.imagemagick.org/Usage/filter/",
+     "path": "",
+     "why": "explains each resampling filter"
+    }
+   ]
+  },
+  {
+   "kind": "Artistic and photo-editor effects",
+   "why": "The code sources are vision libraries, and the package listings name whole programs, not the effects in their filter menus.",
+   "answers": [
+    {
+     "name": "Oilify",
+     "aliases": [
+      "oil paint",
+      "oil painting effect"
+     ]
+    },
+    {
+     "name": "Cartoon",
+     "aliases": [
+      "cartoon filter",
+      "toon effect"
+     ]
+    },
+    {
+     "name": "Softglow",
+     "aliases": [
+      "soft glow"
+     ]
+    },
+    {
+     "name": "Photocopy",
+     "aliases": [
+      "photocopy effect"
+     ]
+    },
+    {
+     "name": "Cubism",
+     "aliases": [
+      "cubism filter"
+     ]
+    },
+    {
+     "name": "Charcoal",
+     "aliases": [
+      "charcoal effect",
+      "charcoal sketch"
+     ]
+    },
+    {
+     "name": "Crystallize",
+     "aliases": [
+      "crystallise"
+     ]
+    },
+    {
+     "name": "Pointillize",
+     "aliases": [
+      "pointillise",
+      "pointillism filter"
+     ]
+    },
+    {
+     "name": "Bump map",
+     "aliases": [
+      "bump mapping filter",
+      "bumpmap"
+     ]
+    },
+    {
+     "name": "Newsprint",
+     "aliases": [
+      "newsprint filter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GNOME/gegl",
+     "path": "operations/common",
+     "why": "one file per GIMP effect"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.gimp.org/2.10/en/filters.html",
+     "path": "",
+     "why": "GIMP filter menu index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://helpx.adobe.com/photoshop/using/filter-effects-reference.html",
+     "path": "",
+     "why": "Photoshop filter reference"
+    }
+   ]
+  },
+  {
+   "kind": "Thresholding and binarisation algorithms",
+   "why": "OpenCV puts its few methods in one threshold file, while the document-analysis and microscopy methods live in other toolkits.",
+   "answers": [
+    {
+     "name": "Otsu's method",
+     "aliases": [
+      "Otsu",
+      "Otsu thresholding"
+     ]
+    },
+    {
+     "name": "Niblack",
+     "aliases": [
+      "Niblack thresholding",
+      "Niblack binarization"
+     ]
+    },
+    {
+     "name": "Sauvola",
+     "aliases": [
+      "Sauvola thresholding",
+      "Sauvola binarization"
+     ]
+    },
+    {
+     "name": "Bernsen",
+     "aliases": [
+      "Bernsen thresholding"
+     ]
+    },
+    {
+     "name": "Phansalkar",
+     "aliases": [
+      "Phansalkar thresholding"
+     ]
+    },
+    {
+     "name": "Triangle threshold",
+     "aliases": [
+      "triangle method",
+      "Zack's triangle algorithm"
+     ]
+    },
+    {
+     "name": "Kapur",
+     "aliases": [
+      "maximum entropy thresholding",
+      "Kapur-Sahoo-Wong"
+     ]
+    },
+    {
+     "name": "Li thresholding",
+     "aliases": [
+      "Li's minimum cross entropy",
+      "minimum cross entropy thresholding"
+     ]
+    },
+    {
+     "name": "Yen thresholding",
+     "aliases": [
+      "Yen's method"
+     ]
+    },
+    {
+     "name": "ISODATA",
+     "aliases": [
+      "Ridler-Calvard",
+      "IsoData threshold"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-image/scikit-image",
+     "path": "skimage/filters/thresholding.py",
+     "why": "many named threshold functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://imagej.net/plugins/auto-threshold",
+     "path": "",
+     "why": "global methods list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://imagej.net/plugins/auto-local-threshold",
+     "path": "",
+     "why": "local methods list"
+    }
+   ]
+  },
+  {
+   "kind": "Restoration, deconvolution and advanced denoising",
+   "why": "These come from astronomy, microscopy and signal-processing papers, and OpenCV keeps its denoisers in modules outside imgproc.",
+   "answers": [
+    {
+     "name": "Richardson-Lucy deconvolution",
+     "aliases": [
+      "Richardson-Lucy",
+      "Lucy-Richardson"
+     ]
+    },
+    {
+     "name": "Wiener filter",
+     "aliases": [
+      "Wiener deconvolution",
+      "Wiener"
+     ]
+    },
+    {
+     "name": "BM3D",
+     "aliases": [
+      "block-matching and 3D filtering"
+     ]
+    },
+    {
+     "name": "Total variation denoising",
+     "aliases": [
+      "TV denoising",
+      "Rudin-Osher-Fatemi",
+      "ROF"
+     ]
+    },
+    {
+     "name": "Non-local means",
+     "aliases": [
+      "NLM",
+      "NL-means"
+     ]
+    },
+    {
+     "name": "Lee filter",
+     "aliases": [
+      "Lee speckle filter"
+     ]
+    },
+    {
+     "name": "Frost filter",
+     "aliases": [
+      "Frost speckle filter"
+     ]
+    },
+    {
+     "name": "Kuan filter",
+     "aliases": [
+      "Kuan"
+     ]
+    },
+    {
+     "name": "BayesShrink",
+     "aliases": [
+      "Bayes Shrink"
+     ]
+    },
+    {
+     "name": "VisuShrink",
+     "aliases": [
+      "Visu Shrink"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Image noise reduction techniques",
+     "path": "",
+     "why": "denoising articles"
+    },
+    {
+     "kind": "github",
+     "ref": "scikit-image/scikit-image",
+     "path": "skimage/restoration",
+     "why": "restoration and denoising modules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Speckle_(interference)",
+     "path": "",
+     "why": "speckle reduction background"
+    }
+   ]
+  },
+  {
+   "kind": "Ridge, vessel and texture filters",
+   "why": "They belong to medical imaging and texture analysis, which general vision filter directories mostly leave out.",
+   "answers": [
+    {
+     "name": "Frangi filter",
+     "aliases": [
+      "Frangi",
+      "Frangi vesselness"
+     ]
+    },
+    {
+     "name": "Sato filter",
+     "aliases": [
+      "Sato",
+      "Sato tubeness"
+     ]
+    },
+    {
+     "name": "Meijering filter",
+     "aliases": [
+      "Meijering",
+      "Meijering neuriteness"
+     ]
+    },
+    {
+     "name": "Gabor filter",
+     "aliases": [
+      "Gabor"
+     ]
+    },
+    {
+     "name": "Log-Gabor filter",
+     "aliases": [
+      "log Gabor"
+     ]
+    },
+    {
+     "name": "Difference of Gaussians",
+     "aliases": [
+      "DoG"
+     ]
+    },
+    {
+     "name": "Kirsch operator",
+     "aliases": [
+      "Kirsch",
+      "Kirsch compass"
+     ]
+    },
+    {
+     "name": "Robinson compass mask",
+     "aliases": [
+      "Robinson",
+      "Robinson operator"
+     ]
+    },
+    {
+     "name": "Frei-Chen",
+     "aliases": [
+      "Frei-Chen edge detector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-image/scikit-image",
+     "path": "skimage/filters/ridges.py",
+     "why": "named ridge filters"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Feature detection (computer vision)",
+     "path": "",
+     "why": "edge and feature operators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Edge_detection",
+     "path": "",
+     "why": "names the classic operators"
+    }
+   ]
+  },
+  {
+   "kind": "Real-time shader and post-processing filters",
+   "why": "GPU anti-aliasing, upscaling and tone-mapping filters ship in game engines and vendor SDKs, often recently, not in image libraries.",
+   "answers": [
+    {
+     "name": "FXAA",
+     "aliases": [
+      "fast approximate anti-aliasing"
+     ]
+    },
+    {
+     "name": "SMAA",
+     "aliases": [
+      "subpixel morphological anti-aliasing",
+      "enhanced subpixel morphological antialiasing"
+     ]
+    },
+    {
+     "name": "MLAA",
+     "aliases": [
+      "morphological antialiasing"
+     ]
+    },
+    {
+     "name": "Kawase blur",
+     "aliases": [
+      "dual Kawase blur",
+      "dual Kawase"
+     ]
+    },
+    {
+     "name": "Bloom",
+     "aliases": [
+      "bloom effect",
+      "light bloom"
+     ]
+    },
+    {
+     "name": "Contrast Adaptive Sharpening",
+     "aliases": [
+      "CAS",
+      "AMD CAS",
+      "FidelityFX CAS"
+     ]
+    },
+    {
+     "name": "FidelityFX Super Resolution 1",
+     "aliases": [
+      "FSR 1",
+      "FSR1",
+      "EASU"
+     ]
+    },
+    {
+     "name": "Anime4K",
+     "aliases": [
+      "Anime 4K"
+     ]
+    },
+    {
+     "name": "Reinhard tone mapping",
+     "aliases": [
+      "Reinhard",
+      "Reinhard operator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "crosire/reshade-shaders",
+     "path": "Shaders",
+     "why": "one file per post-process effect"
+    },
+    {
+     "kind": "github",
+     "ref": "libretro/slang-shaders",
+     "path": "",
+     "why": "shader families by directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Tone_mapping",
+     "path": "",
+     "why": "tone-mapping operators"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "cid": "media-player",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "proprietary Windows freeware players",
+   "why": "Repology harvests only Linux, F-Droid and AmigaOS repos, which cannot package closed-source Windows-only players, and the wiki categories tag them inconsistently.",
+   "answers": [
+    {
+     "name": "PotPlayer",
+     "aliases": [
+      "Daum PotPlayer"
+     ]
+    },
+    {
+     "name": "KMPlayer",
+     "aliases": [
+      "The KMPlayer",
+      "KMP"
+     ]
+    },
+    {
+     "name": "GOM Player",
+     "aliases": [
+      "GOM"
+     ]
+    },
+    {
+     "name": "AIMP",
+     "aliases": []
+    },
+    {
+     "name": "MusicBee",
+     "aliases": []
+    },
+    {
+     "name": "MediaMonkey",
+     "aliases": []
+    },
+    {
+     "name": "Zoom Player",
+     "aliases": []
+    },
+    {
+     "name": "BSPlayer",
+     "aliases": [
+      "BS.Player"
+     ]
+    },
+    {
+     "name": "Light Alloy",
+     "aliases": []
+    },
+    {
+     "name": "MPC-BE",
+     "aliases": [
+      "Media Player Classic Black Edition"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
+     "path": "",
+     "why": "table rows list Windows players"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
+     "path": "",
+     "why": "table rows list Windows audio players"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary Android players",
+   "why": "The only Android source is F-Droid, which carries free software alone, so commercial Play Store players are absent.",
+   "answers": [
+    {
+     "name": "MX Player",
+     "aliases": []
+    },
+    {
+     "name": "Poweramp",
+     "aliases": []
+    },
+    {
+     "name": "Musicolet",
+     "aliases": []
+    },
+    {
+     "name": "jetAudio",
+     "aliases": []
+    },
+    {
+     "name": "PlayerPro",
+     "aliases": [
+      "PlayerPro Music Player"
+     ]
+    },
+    {
+     "name": "Neutron Music Player",
+     "aliases": [
+      "Neutron"
+     ]
+    },
+    {
+     "name": "GoneMAD Music Player",
+     "aliases": [
+      "GoneMAD"
+     ]
+    },
+    {
+     "name": "Pulsar Music Player",
+     "aliases": [
+      "Pulsar"
+     ]
+    },
+    {
+     "name": "BlackPlayer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Android (operating system) software",
+     "path": "",
+     "why": "lists Android apps, including players"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
+     "path": "",
+     "why": "includes mobile players"
+    }
+   ]
+  },
+  {
+   "kind": "macOS and iOS native players",
+   "why": "No Apple app store or Mac software index is among the sources, and Linux repos do not carry Mac-only apps.",
+   "answers": [
+    {
+     "name": "IINA",
+     "aliases": []
+    },
+    {
+     "name": "VOX",
+     "aliases": [
+      "Vox Player"
+     ]
+    },
+    {
+     "name": "Swinsian",
+     "aliases": []
+    },
+    {
+     "name": "Elmedia Player",
+     "aliases": [
+      "Elmedia"
+     ]
+    },
+    {
+     "name": "Movist",
+     "aliases": [
+      "Movist Pro"
+     ]
+    },
+    {
+     "name": "Infuse",
+     "aliases": []
+    },
+    {
+     "name": "Cog",
+     "aliases": []
+    },
+    {
+     "name": "nPlayer",
+     "aliases": []
+    },
+    {
+     "name": "Doppler",
+     "aliases": []
+    },
+    {
+     "name": "Marvis Pro",
+     "aliases": [
+      "Marvis"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/awesome-mac",
+     "path": "README.md",
+     "why": "music and video player sections"
+    },
+    {
+     "kind": "github",
+     "ref": "serhii-londar/open-source-mac-os-apps",
+     "path": "README.md",
+     "why": "audio and video sections"
+    }
+   ]
+  },
+  {
+   "kind": "historical 1990s-2000s desktop players",
+   "why": "Distro repos list only currently packaged software, so discontinued players from the MP3 era fall out.",
+   "answers": [
+    {
+     "name": "WinPlay3",
+     "aliases": []
+    },
+    {
+     "name": "Sonique",
+     "aliases": []
+    },
+    {
+     "name": "K-Jöfol",
+     "aliases": [
+      "K-Jofol"
+     ]
+    },
+    {
+     "name": "Quintessential Player",
+     "aliases": [
+      "QCD",
+      "Quintessential Media Player"
+     ]
+    },
+    {
+     "name": "Musicmatch Jukebox",
+     "aliases": [
+      "MusicMatch"
+     ]
+    },
+    {
+     "name": "RealJukebox",
+     "aliases": []
+    },
+    {
+     "name": "FreeAmp",
+     "aliases": [
+      "Zinf"
+     ]
+    },
+    {
+     "name": "MacAmp",
+     "aliases": []
+    },
+    {
+     "name": "SoundJam MP",
+     "aliases": [
+      "SoundJam"
+     ]
+    },
+    {
+     "name": "Audion",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
+     "path": "",
+     "why": "includes discontinued players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued software",
+     "path": "",
+     "why": "lists dead players"
+    }
+   ]
+  },
+  {
+   "kind": "module and chiptune players",
+   "why": "Tracker-module and SID players sit under emulation or tracker categories, and the DOS and classic-Amiga eras have no repo in the plan.",
+   "answers": [
+    {
+     "name": "XMPlay",
+     "aliases": []
+    },
+    {
+     "name": "ModPlug Player",
+     "aliases": []
+    },
+    {
+     "name": "Open Cubic Player",
+     "aliases": [
+      "Cubic Player",
+      "OCP"
+     ]
+    },
+    {
+     "name": "SIDPlay",
+     "aliases": [
+      "sidplay2",
+      "sidplayfp"
+     ]
+    },
+    {
+     "name": "JSIDPlay2",
+     "aliases": []
+    },
+    {
+     "name": "DeliTracker",
+     "aliases": []
+    },
+    {
+     "name": "EaglePlayer",
+     "aliases": []
+    },
+    {
+     "name": "UADE",
+     "aliases": [
+      "Unix Amiga Delitracker Emulator"
+     ]
+    },
+    {
+     "name": "xmp",
+     "aliases": [
+      "Extended Module Player"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Module_file",
+     "path": "",
+     "why": "names module players"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aminet.net/mus/play",
+     "path": "",
+     "why": "Amiga player archive"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese and Korean regional players",
+   "why": "English-language wiki categories and Western repos underrepresent players popular mainly in China and Korea.",
+   "answers": [
+    {
+     "name": "QQPlayer",
+     "aliases": [
+      "QQ影音"
+     ]
+    },
+    {
+     "name": "Baofeng",
+     "aliases": [
+      "Storm Player",
+      "暴风影音"
+     ]
+    },
+    {
+     "name": "KMPlayer",
+     "aliases": []
+    },
+    {
+     "name": "GOM Player",
+     "aliases": []
+    },
+    {
+     "name": "ALLPlayer",
+     "aliases": []
+    },
+    {
+     "name": "5KPlayer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/Category:媒体播放器",
+     "path": "",
+     "why": "Chinese wiki player category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ko.wikipedia.org/wiki/분류:미디어_플레이어",
+     "path": "",
+     "why": "Korean wiki player category"
+    }
+   ]
+  }
+ ]
+}

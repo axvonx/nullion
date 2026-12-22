@@ -1,0 +1,591 @@
+{
+ "cid": "debugger",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language-specific debuggers shipped through package managers (PyPI, RubyGems, npm, CPAN, LuaRocks)",
+   "why": "Distro debugger sections and the Wikipedia category favour native C/C++ tools, while these are filed under each language's libraries or modules.",
+   "answers": [
+    {
+     "name": "ipdb",
+     "aliases": [
+      "IPython debugger"
+     ]
+    },
+    {
+     "name": "PuDB",
+     "aliases": [
+      "pudb"
+     ]
+    },
+    {
+     "name": "pdb++",
+     "aliases": [
+      "pdbpp"
+     ]
+    },
+    {
+     "name": "debugpy",
+     "aliases": [
+      "ptvsd"
+     ]
+    },
+    {
+     "name": "Byebug",
+     "aliases": [
+      "pry-byebug"
+     ]
+    },
+    {
+     "name": "ruby-debug",
+     "aliases": [
+      "rdebug"
+     ]
+    },
+    {
+     "name": "node-inspector",
+     "aliases": [
+      "Node Inspector"
+     ]
+    },
+    {
+     "name": "MobDebug",
+     "aliases": [
+      "mobdebug"
+     ]
+    },
+    {
+     "name": "phpdbg",
+     "aliases": []
+    },
+    {
+     "name": "Devel::ptkdb",
+     "aliases": [
+      "ptkdb"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "has a Python debugging tools section"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "has a Ruby debugging section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.python.org/moin/PythonDebuggingTools",
+     "path": "",
+     "why": "lists Python debuggers"
+    }
+   ]
+  },
+  {
+   "kind": "DOS, CP/M and home-computer debuggers and machine-code monitors",
+   "why": "They predate Linux packaging and many lack their own Wikipedia article, so neither the repositories nor the category lists them.",
+   "answers": [
+    {
+     "name": "DEBUG",
+     "aliases": [
+      "DEBUG.COM",
+      "DEBUG.EXE",
+      "MS-DOS DEBUG"
+     ]
+    },
+    {
+     "name": "SYMDEB",
+     "aliases": [
+      "Microsoft Symbolic Debugger"
+     ]
+    },
+    {
+     "name": "CodeView",
+     "aliases": [
+      "Microsoft CodeView",
+      "CV"
+     ]
+    },
+    {
+     "name": "SID",
+     "aliases": [
+      "Symbolic Instruction Debugger"
+     ]
+    },
+    {
+     "name": "ZSID",
+     "aliases": [
+      "Z80 Symbolic Instruction Debugger"
+     ]
+    },
+    {
+     "name": "TMON",
+     "aliases": [
+      "TMON Professional"
+     ]
+    },
+    {
+     "name": "Periscope",
+     "aliases": [
+      "Periscope debugger"
+     ]
+    },
+    {
+     "name": "MonAm",
+     "aliases": [
+      "Devpac MonAm"
+     ]
+    },
+    {
+     "name": "Supermon",
+     "aliases": [
+      "Supermon 64",
+      "Supermon+64"
+     ]
+    },
+    {
+     "name": "Micromon",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Machine_code_monitor",
+     "path": "",
+     "why": "covers home-computer monitors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Debug_(command)",
+     "path": "",
+     "why": "DOS DEBUG, its CP/M ancestors and successors"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded, probe-based and console or emulator debuggers",
+   "why": "They come from chip and toolchain vendors or from emulator communities, which distro debugger sections and the Wikipedia category rarely cover.",
+   "answers": [
+    {
+     "name": "Ozone",
+     "aliases": [
+      "SEGGER Ozone",
+      "J-Link Debugger"
+     ]
+    },
+    {
+     "name": "C-SPY",
+     "aliases": [
+      "IAR C-SPY",
+      "CSPY"
+     ]
+    },
+    {
+     "name": "MULTI",
+     "aliases": [
+      "Green Hills MULTI",
+      "MULTI Debugger"
+     ]
+    },
+    {
+     "name": "probe-rs",
+     "aliases": [
+      "probe-run"
+     ]
+    },
+    {
+     "name": "CrossView Pro",
+     "aliases": [
+      "TASKING CrossView Pro"
+     ]
+    },
+    {
+     "name": "BGB",
+     "aliases": [
+      "bgb Game Boy debugger"
+     ]
+    },
+    {
+     "name": "Emulicious",
+     "aliases": [
+      "Emulicious Debugger"
+     ]
+    },
+    {
+     "name": "No$gba",
+     "aliases": [
+      "no$gba debugger",
+      "nocash gba"
+     ]
+    },
+    {
+     "name": "ProDG",
+     "aliases": [
+      "SN Systems ProDG",
+      "ProDG Debugger"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gbdev/awesome-gbdev",
+     "path": "README.md",
+     "why": "lists Game Boy emulators with debuggers"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-embedded/awesome-embedded-rust",
+     "path": "README.md",
+     "why": "lists embedded debugging tools"
+    }
+   ]
+  },
+  {
+   "kind": "Reverse-engineering and hypervisor-level debuggers, mostly for Windows",
+   "why": "These are Windows-only or security-scene tools, outside Linux repositories and often without a Wikipedia article.",
+   "answers": [
+    {
+     "name": "HyperDbg",
+     "aliases": [
+      "HyperDbg Debugger"
+     ]
+    },
+    {
+     "name": "Syser",
+     "aliases": [
+      "Syser Debugger",
+      "Syser Kernel Debugger"
+     ]
+    },
+    {
+     "name": "Rasta Ring 0 Debugger",
+     "aliases": [
+      "RR0D"
+     ]
+    },
+    {
+     "name": "dnSpy",
+     "aliases": [
+      "dnSpyEx"
+     ]
+    },
+    {
+     "name": "Cheat Engine",
+     "aliases": [
+      "CE"
+     ]
+    },
+    {
+     "name": "edb",
+     "aliases": [
+      "edb-debugger",
+      "Evan's Debugger"
+     ]
+    },
+    {
+     "name": "radare2",
+     "aliases": [
+      "r2"
+     ]
+    },
+    {
+     "name": "Time Travel Debugging",
+     "aliases": [
+      "TTD",
+      "WinDbg TTD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "has a debuggers section"
+    },
+    {
+     "kind": "github",
+     "ref": "tylerha97/awesome-reversing",
+     "path": "README.md",
+     "why": "lists reversing tools including debuggers"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe and minicomputer debuggers",
+   "why": "They were bundled with proprietary systems or sold to enterprises, so package repositories never carried them and the category seldom names them.",
+   "answers": [
+    {
+     "name": "DDT",
+     "aliases": [
+      "Dynamic Debugging Technique",
+      "DEC Debugging Tape"
+     ]
+    },
+    {
+     "name": "ODT",
+     "aliases": [
+      "On-line Debugging Tool",
+      "Octal Debugging Technique"
+     ]
+    },
+    {
+     "name": "FLIT",
+     "aliases": [
+      "FLexowriter Interrogation Tape"
+     ]
+    },
+    {
+     "name": "IBM Debug Tool",
+     "aliases": [
+      "Debug Tool for z/OS"
+     ]
+    },
+    {
+     "name": "IBM z/OS Debugger",
+     "aliases": [
+      "z/OS Debugger"
+     ]
+    },
+    {
+     "name": "Xpediter",
+     "aliases": [
+      "Compuware Xpediter",
+      "Abend-AID Xpediter",
+      "BMC AMI DevX Code Debug"
+     ]
+    },
+    {
+     "name": "InterTest",
+     "aliases": [
+      "CA InterTest",
+      "InterTest for CICS"
+     ]
+    },
+    {
+     "name": "CEDF",
+     "aliases": [
+      "Execution Diagnostic Facility",
+      "EDF"
+     ]
+    },
+    {
+     "name": "XDELTA",
+     "aliases": [
+      "DELTA/XDELTA",
+      "VMS XDelta"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dynamic_debugging_technique",
+     "path": "",
+     "why": "names DDT, its predecessors and descendants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines historical debuggers such as DDT and ODT"
+    }
+   ]
+  },
+  {
+   "kind": "GDB, LLDB and WinDbg extensions with their own names",
+   "why": "They are GitHub-distributed scripts loaded into a host debugger, so they are seldom packaged as debuggers or given articles.",
+   "answers": [
+    {
+     "name": "pwndbg",
+     "aliases": []
+    },
+    {
+     "name": "GEF",
+     "aliases": [
+      "GDB Enhanced Features"
+     ]
+    },
+    {
+     "name": "PEDA",
+     "aliases": [
+      "Python Exploit Development Assistance",
+      "gdb-peda"
+     ]
+    },
+    {
+     "name": "GDB dashboard",
+     "aliases": [
+      "gdb-dashboard"
+     ]
+    },
+    {
+     "name": "Voltron",
+     "aliases": [
+      "voltron debugger UI"
+     ]
+    },
+    {
+     "name": "Chisel",
+     "aliases": [
+      "Facebook Chisel"
+     ]
+    },
+    {
+     "name": "PyKD",
+     "aliases": [
+      "pykd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apsdehal/awesome-ctf",
+     "path": "README.md",
+     "why": "lists CTF debugging tools and GDB plugins"
+    },
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "lists debugger tools and add-ons"
+    }
+   ]
+  },
+  {
+   "kind": "Recent independent native debuggers and GDB front ends",
+   "why": "They are new, commercial or small GitHub projects that older distro snapshots and the Wikipedia category do not include.",
+   "answers": [
+    {
+     "name": "RAD Debugger",
+     "aliases": [
+      "raddbg",
+      "The RAD Debugger"
+     ]
+    },
+    {
+     "name": "RemedyBG",
+     "aliases": [
+      "Remedy BG"
+     ]
+    },
+    {
+     "name": "gdbgui",
+     "aliases": []
+    },
+    {
+     "name": "Seer",
+     "aliases": [
+      "seergdb"
+     ]
+    },
+    {
+     "name": "gf",
+     "aliases": [
+      "gf2"
+     ]
+    },
+    {
+     "name": "Affinic Debugger",
+     "aliases": [
+      "ADG",
+      "Affinic Debugger GUI"
+     ]
+    },
+    {
+     "name": "BugStalker",
+     "aliases": [
+      "bs"
+     ]
+    },
+    {
+     "name": "xxgdb",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sourceware.org/gdb/wiki/GDB%20Front%20Ends",
+     "path": "",
+     "why": "GDB project's list of front ends"
+    }
+   ]
+  },
+  {
+   "kind": "GPU, shader and graphics debuggers",
+   "why": "They come from GPU vendors and game development and are classed as graphics or SDK tools rather than debuggers.",
+   "answers": [
+    {
+     "name": "CUDA-GDB",
+     "aliases": [
+      "cuda-gdb"
+     ]
+    },
+    {
+     "name": "ROCgdb",
+     "aliases": [
+      "ROCm Debugger",
+      "rocgdb"
+     ]
+    },
+    {
+     "name": "RenderDoc",
+     "aliases": [
+      "renderdoc"
+     ]
+    },
+    {
+     "name": "NVIDIA Nsight",
+     "aliases": [
+      "Nsight",
+      "Nsight Graphics",
+      "Parallel Nsight"
+     ]
+    },
+    {
+     "name": "PIX",
+     "aliases": [
+      "PIX for Windows",
+      "Microsoft PIX"
+     ]
+    },
+    {
+     "name": "gDEBugger",
+     "aliases": [
+      "Graphic Remedy gDEBugger"
+     ]
+    },
+    {
+     "name": "CodeXL",
+     "aliases": [
+      "AMD CodeXL"
+     ]
+    },
+    {
+     "name": "GLSL-Debugger",
+     "aliases": [
+      "glslDevil"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.khronos.org/opengl/wiki/Debugging_Tools",
+     "path": "",
+     "why": "lists OpenGL debugging tools"
+    }
+   ]
+  }
+ ]
+}

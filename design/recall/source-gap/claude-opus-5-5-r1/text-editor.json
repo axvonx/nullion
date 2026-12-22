@@ -1,0 +1,492 @@
+{
+ "cid": "text-editor",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Japanese and East Asian editors",
+   "why": "The English Wikipedia lists and the Unix ports trees barely cover Windows and Mac editors made for the Japanese market, which have their own Japanese Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Hidemaru",
+     "aliases": [
+      "Hidemaru Editor",
+      "秀丸",
+      "秀丸エディタ"
+     ]
+    },
+    {
+     "name": "Sakura Editor",
+     "aliases": [
+      "サクラエディタ",
+      "sakura"
+     ]
+    },
+    {
+     "name": "EmEditor",
+     "aliases": []
+    },
+    {
+     "name": "TeraPad",
+     "aliases": []
+    },
+    {
+     "name": "Mery",
+     "aliases": []
+    },
+    {
+     "name": "xyzzy",
+     "aliases": []
+    },
+    {
+     "name": "mi",
+     "aliases": [
+      "mimikaki"
+     ]
+    },
+    {
+     "name": "Jedit X",
+     "aliases": [
+      "Jedit Ω",
+      "Jedit Omega"
+     ]
+    },
+    {
+     "name": "K2Editor",
+     "aliases": []
+    },
+    {
+     "name": "Meadow",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+     "path": "",
+     "why": "Japanese Wikipedia category of text editors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/テキストエディタ",
+     "path": "",
+     "why": "Japanese article enumerating editors by platform"
+    }
+   ]
+  },
+  {
+   "kind": "Windows shareware and freeware GUI editors",
+   "why": "The ports trees and nixpkgs package Unix software only, so Windows-only closed or freeware editors appear only when English Wikipedia happens to list them.",
+   "answers": [
+    {
+     "name": "EditPlus",
+     "aliases": []
+    },
+    {
+     "name": "TextPad",
+     "aliases": []
+    },
+    {
+     "name": "PSPad",
+     "aliases": []
+    },
+    {
+     "name": "Notepad2",
+     "aliases": []
+    },
+    {
+     "name": "Notepad3",
+     "aliases": []
+    },
+    {
+     "name": "Programmer's Notepad",
+     "aliases": [
+      "PN",
+      "pnotepad"
+     ]
+    },
+    {
+     "name": "metapad",
+     "aliases": []
+    },
+    {
+     "name": "Crimson Editor",
+     "aliases": [
+      "Emerald Editor"
+     ]
+    },
+    {
+     "name": "NoteTab",
+     "aliases": []
+    },
+    {
+     "name": "ConTEXT",
+     "aliases": [
+      "ConTEXT Editor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ScoopInstaller/Extras",
+     "path": "bucket",
+     "why": "Windows app manifests, many of them editors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows text editors",
+     "path": "",
+     "why": "Wikipedia category of Windows text editors"
+    }
+   ]
+  },
+  {
+   "kind": "Mac-only GUI editors, classic and modern",
+   "why": "Unix ports trees skip proprietary and App Store macOS apps and classic Mac OS software.",
+   "answers": [
+    {
+     "name": "CotEditor",
+     "aliases": []
+    },
+    {
+     "name": "Nova",
+     "aliases": [
+      "Panic Nova"
+     ]
+    },
+    {
+     "name": "Coda",
+     "aliases": [
+      "Panic Coda"
+     ]
+    },
+    {
+     "name": "SubEthaEdit",
+     "aliases": [
+      "Hydra"
+     ]
+    },
+    {
+     "name": "Smultron",
+     "aliases": [
+      "Fraise"
+     ]
+    },
+    {
+     "name": "TextWrangler",
+     "aliases": [
+      "BBEdit Lite"
+     ]
+    },
+    {
+     "name": "Chocolat",
+     "aliases": []
+    },
+    {
+     "name": "SimpleText",
+     "aliases": [
+      "TeachText"
+     ]
+    },
+    {
+     "name": "Alpha",
+     "aliases": [
+      "Alphatk",
+      "AlphaX"
+     ]
+    },
+    {
+     "name": "Tex-Edit Plus",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Homebrew/homebrew-cask",
+     "path": "Casks",
+     "why": "macOS GUI app casks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS text editors",
+     "path": "",
+     "why": "Wikipedia category of macOS text editors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS software",
+     "path": "",
+     "why": "classic Mac editors"
+    }
+   ]
+  },
+  {
+   "kind": "DOS-era commercial and shareware editors",
+   "why": "These were sold or distributed as DOS shareware and never packaged in the Unix ports trees, and the Wikipedia lists name only a few of them.",
+   "answers": [
+    {
+     "name": "QEdit",
+     "aliases": [
+      "The SemWare Editor",
+      "TSE"
+     ]
+    },
+    {
+     "name": "Brief",
+     "aliases": []
+    },
+    {
+     "name": "Multi-Edit",
+     "aliases": []
+    },
+    {
+     "name": "KEDIT",
+     "aliases": []
+    },
+    {
+     "name": "MS-DOS Editor",
+     "aliases": [
+      "EDIT.COM",
+      "edit"
+     ]
+    },
+    {
+     "name": "Norton Editor",
+     "aliases": []
+    },
+    {
+     "name": "Personal Editor",
+     "aliases": [
+      "PE",
+      "PE2"
+     ]
+    },
+    {
+     "name": "Vedit",
+     "aliases": []
+    },
+    {
+     "name": "Boxer",
+     "aliases": [
+      "Boxer Text Editor"
+     ]
+    },
+    {
+     "name": "Aurora",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS text editors",
+     "path": "",
+     "why": "Wikipedia category of DOS editors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "has entries for old editors"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe and minicomputer vendor editors",
+   "why": "These are proprietary DEC, IBM and university editors from before open-source packaging, so they reach the bank only through scattered wiki links.",
+   "answers": [
+    {
+     "name": "EDT",
+     "aliases": []
+    },
+    {
+     "name": "EVE",
+     "aliases": [
+      "Extensible Versatile Editor"
+     ]
+    },
+    {
+     "name": "TPU",
+     "aliases": [
+      "Text Processing Utility",
+      "DECTPU"
+     ]
+    },
+    {
+     "name": "ISPF editor",
+     "aliases": [
+      "ISPF",
+      "ISPF/PDF",
+      "SPF"
+     ]
+    },
+    {
+     "name": "Wylbur",
+     "aliases": [
+      "WYLBUR"
+     ]
+    },
+    {
+     "name": "LSE",
+     "aliases": [
+      "Language-Sensitive Editor"
+     ]
+    },
+    {
+     "name": "SPF/PC",
+     "aliases": []
+    },
+    {
+     "name": "KED",
+     "aliases": [
+      "Keypad Editor"
+     ]
+    },
+    {
+     "name": "ECCE",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "hacker lore names old editors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "historical editor entries"
+    }
+   ]
+  },
+  {
+   "kind": "Recent terminal editors (2020s, Rust/Go/Zig)",
+   "why": "These are too new or too niche for Wikipedia articles, and many are not packaged in the ports trees yet.",
+   "answers": [
+    {
+     "name": "Lapce",
+     "aliases": []
+    },
+    {
+     "name": "Ox",
+     "aliases": []
+    },
+    {
+     "name": "Amp",
+     "aliases": []
+    },
+    {
+     "name": "kibi",
+     "aliases": []
+    },
+    {
+     "name": "hecto",
+     "aliases": []
+    },
+    {
+     "name": "Ki",
+     "aliases": [
+      "Ki Editor"
+     ]
+    },
+    {
+     "name": "Flow Control",
+     "aliases": [
+      "flow"
+     ]
+    },
+    {
+     "name": "Pragtical",
+     "aliases": []
+    },
+    {
+     "name": "xi-editor",
+     "aliases": [
+      "xi"
+     ]
+    },
+    {
+     "name": "iota",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rothgar/awesome-tuis",
+     "path": "README.md",
+     "why": "Editors section lists TUI editors"
+    },
+    {
+     "kind": "github",
+     "ref": "topics/text-editor",
+     "path": "",
+     "why": "GitHub topic page for text editors"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile editors (Android, iOS)",
+   "why": "Neither the Unix ports trees nor the Wikipedia lists cover editors distributed through app stores.",
+   "answers": [
+    {
+     "name": "Textastic",
+     "aliases": []
+    },
+    {
+     "name": "Buffer Editor",
+     "aliases": []
+    },
+    {
+     "name": "Acode",
+     "aliases": []
+    },
+    {
+     "name": "Jota Text Editor",
+     "aliases": [
+      "Jota",
+      "Jota+"
+     ]
+    },
+    {
+     "name": "QuickEdit",
+     "aliases": [
+      "QuickEdit Text Editor"
+     ]
+    },
+    {
+     "name": "Turbo Editor",
+     "aliases": []
+    },
+    {
+     "name": "Squircle CE",
+     "aliases": [
+      "Squircle IDE"
+     ]
+    },
+    {
+     "name": "Runestone",
+     "aliases": []
+    },
+    {
+     "name": "Markor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://f-droid.org/en/categories/text-editor/",
+     "path": "",
+     "why": "F-Droid text editor category"
+    }
+   ]
+  }
+ ]
+}

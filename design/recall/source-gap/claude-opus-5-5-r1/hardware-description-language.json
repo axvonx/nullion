@@ -1,0 +1,370 @@
+{
+ "cid": "hardware-description-language",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Python, Scala, Java and other embedded hardware construction libraries",
+   "why": "Linguist only lists languages with their own file extensions, and Wikipedia's HDL category rarely has articles for host-language DSLs, so libraries written as .py, .scala or .java files go unlisted.",
+   "answers": [
+    {
+     "name": "PyRTL",
+     "aliases": []
+    },
+    {
+     "name": "PyMTL",
+     "aliases": [
+      "PyMTL3"
+     ]
+    },
+    {
+     "name": "Migen",
+     "aliases": []
+    },
+    {
+     "name": "Magma",
+     "aliases": []
+    },
+    {
+     "name": "Veriloggen",
+     "aliases": []
+    },
+    {
+     "name": "PyGears",
+     "aliases": []
+    },
+    {
+     "name": "DFiant",
+     "aliases": [
+      "DFHDL"
+     ]
+    },
+    {
+     "name": "ROHD",
+     "aliases": [
+      "Rapid Open Hardware Development"
+     ]
+    },
+    {
+     "name": "JHDL",
+     "aliases": [
+      "Just-Another HDL"
+     ]
+    },
+    {
+     "name": "Kami",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "README.md",
+     "why": "curated list of HDLs and hardware construction DSLs by host language"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB tags many hardware DSLs as languages"
+    }
+   ]
+  },
+  {
+   "kind": "Recent typed or high-level HDLs (2018 onward)",
+   "why": "New research and startup languages have no Wikipedia article yet and often no Linguist entry or samples.",
+   "answers": [
+    {
+     "name": "Veryl",
+     "aliases": []
+    },
+    {
+     "name": "Spade",
+     "aliases": []
+    },
+    {
+     "name": "Filament",
+     "aliases": []
+    },
+    {
+     "name": "PipelineC",
+     "aliases": []
+    },
+    {
+     "name": "DSLX",
+     "aliases": [
+      "XLS DSLX"
+     ]
+    },
+    {
+     "name": "TL-Verilog",
+     "aliases": [
+      "Transaction-Level Verilog"
+     ]
+    },
+    {
+     "name": "Anvil",
+     "aliases": []
+    },
+    {
+     "name": "Kôika",
+     "aliases": [
+      "Koika"
+     ]
+    },
+    {
+     "name": "Silice",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "README.md",
+     "why": "lists new HDLs alongside the established ones"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB tracks recent research languages"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and non-US academic HDLs (1960s to 1990s)",
+   "why": "Pre-web and European or Japanese research languages have no source code on GitHub and few Wikipedia articles.",
+   "answers": [
+    {
+     "name": "ISPS",
+     "aliases": [
+      "ISP"
+     ]
+    },
+    {
+     "name": "AHPL",
+     "aliases": []
+    },
+    {
+     "name": "CDL",
+     "aliases": [
+      "Computer Design Language"
+     ]
+    },
+    {
+     "name": "DDL",
+     "aliases": [
+      "Digital Design Language"
+     ]
+    },
+    {
+     "name": "KARL",
+     "aliases": []
+    },
+    {
+     "name": "CONLAN",
+     "aliases": []
+    },
+    {
+     "name": "ELLA",
+     "aliases": []
+    },
+    {
+     "name": "HILO",
+     "aliases": []
+    },
+    {
+     "name": "SFL",
+     "aliases": [
+      "Structured Function description Language"
+     ]
+    },
+    {
+     "name": "Lola",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC defines many old hardware description languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB includes historical languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hardware_description_language",
+     "path": "",
+     "why": "history section names early HDLs"
+    }
+   ]
+  },
+  {
+   "kind": "Analog and mixed-signal HDLs beyond Verilog-A",
+   "why": "Proprietary simulator languages have no GitHub sample files, and the HDL category barely covers analog.",
+   "answers": [
+    {
+     "name": "Verilog-AMS",
+     "aliases": []
+    },
+    {
+     "name": "VHDL-AMS",
+     "aliases": []
+    },
+    {
+     "name": "MAST",
+     "aliases": []
+    },
+    {
+     "name": "SpectreHDL",
+     "aliases": [
+      "AHDL (Spectre)"
+     ]
+    },
+    {
+     "name": "HDL-A",
+     "aliases": []
+    },
+    {
+     "name": "SystemC AMS",
+     "aliases": [
+      "SystemC-AMS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Verilog-AMS",
+     "path": "",
+     "why": "names the analog HDLs it builds on and competes with"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "may list analog modelling languages"
+    }
+   ]
+  },
+  {
+   "kind": "C-based hardware and system-level languages",
+   "why": "C dialects for hardware use .c-style files, so Linguist folds them into C, and Wikipedia files many under high-level synthesis rather than HDLs.",
+   "answers": [
+    {
+     "name": "Handel-C",
+     "aliases": []
+    },
+    {
+     "name": "SpecC",
+     "aliases": []
+    },
+    {
+     "name": "HardwareC",
+     "aliases": []
+    },
+    {
+     "name": "Impulse C",
+     "aliases": []
+    },
+    {
+     "name": "Streams-C",
+     "aliases": []
+    },
+    {
+     "name": "Mitrion-C",
+     "aliases": []
+    },
+    {
+     "name": "Bach C",
+     "aliases": []
+    },
+    {
+     "name": "SA-C",
+     "aliases": [
+      "Single Assignment C"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/C_to_HDL",
+     "path": "",
+     "why": "enumerates C-derived hardware languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/High-level_synthesis",
+     "path": "",
+     "why": "lists C-based design languages"
+    }
+   ]
+  },
+  {
+   "kind": "Functional HDLs and hardware algebras",
+   "why": "Academic functional HDLs live in papers and Haskell or ML packages, not in Linguist or the HDL category.",
+   "answers": [
+    {
+     "name": "Lava",
+     "aliases": [
+      "Chalmers Lava",
+      "Xilinx Lava"
+     ]
+    },
+    {
+     "name": "Ruby",
+     "aliases": [
+      "Ruby (hardware)"
+     ]
+    },
+    {
+     "name": "muFP",
+     "aliases": [
+      "μFP"
+     ]
+    },
+    {
+     "name": "Hydra",
+     "aliases": []
+    },
+    {
+     "name": "ForSyDe",
+     "aliases": []
+    },
+    {
+     "name": "Clash",
+     "aliases": [
+      "CλaSH"
+     ]
+    },
+    {
+     "name": "Hardcaml",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "README.md",
+     "why": "lists functional HDLs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "covers academic functional languages"
+    }
+   ]
+  }
+ ]
+}

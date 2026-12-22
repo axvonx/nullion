@@ -20,7 +20,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - model–view–presenter | MVP (auto)
 - model–view–viewmodel | MVVM (auto)
 - publish–subscribe | Publish–subscribe pattern | Publisher-Subscriber | Pub-Sub | publish and subscribe | Publish and subscribe messaging (auto)
-- pipe and filter | Pipes and Filters | pipes and filters design pattern | Filters and pipes | Pipe and Filter Architecture (auto)
+- pipe and filter | Pipes and Filters | pipes and filters design pattern | Filters and pipes | Pipe and Filter Architecture | Pipeline (auto)
 - CQRS | command query responsibility segregation (auto)
 - Clean architecture (auto)
 - event sourcing (auto)
@@ -56,6 +56,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Bulkhead (auto)
 - Sharding (auto)
 - Component-based architecture (auto)
+- Dataflow architecture (auto)
 
 ## Memory leak
 - passive view | Passive View pattern (auto)
@@ -65,7 +66,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Remote Procedure Invocation (auto)
 - Server-side discovery (auto)
 - Serverless deployment (auto)
-- Shared database (auto)
+- Shared database | Integration database (auto)
 - Saga (auto)
 - Sidecar (auto)
 - Claim Check (auto)
@@ -182,5 +183,4 @@ id: architectural-pattern · domain: languages-tools · status: approved
   note: Tuple spaces were introduced in David Gelernter's Linda coordination language at Yale, and Gelernter was badly injured by a Unabomber mail bomb in 1993.
 
 ## Inbox
-- Dataflow architecture (suggested: npe)
 - MapReduce (suggested: npe)

@@ -386,6 +386,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: The scope lists Smalltalk-80 and Squeak/Pharo (Cog) as in-scope, but the bank lacks them or an alias.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "Solana sBPF": [

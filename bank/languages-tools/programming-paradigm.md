@@ -25,7 +25,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - event-driven programming | event driven | Event-based programming (auto)
 - metaprogramming (auto)
 - modular programming | Modular program (auto)
-- concurrent programming (auto)
+- concurrent programming | Concurrent (auto)
 - parallel programming (auto)
 
 ## Memory leak

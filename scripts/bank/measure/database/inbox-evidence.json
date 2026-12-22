@@ -500,6 +500,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Bank Street Filer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Barrel": [
   {
    "source": "unknown",
@@ -701,6 +709,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cardbox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cardbox-Plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CaskDB": [
@@ -935,6 +951,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Couchbase Lite": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CovenantSQL": [
   {
    "source": "unknown",
@@ -1006,6 +1030,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DB Master": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DBMaster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DBISAM": [
   {
    "source": "unknown",
@@ -1061,6 +1093,20 @@
    "when": "2026-12-06"
   }
  ],
+ "DMS-1100": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/CODASYL",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DMS-1100, Univac DMS 1100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DMSII": [
   {
    "source": "https://dbdb.io/browse",
@@ -1085,6 +1131,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Dameng": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DM, DM Database, DM8, DMDBMS, Dameng Database",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DataBlitz": [
   {
    "source": "https://dbdb.io/browse",
@@ -1099,6 +1153,14 @@
    "text": "DataScript",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DataStax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vector_database",
+   "text": "DataStax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DataStax Enterprise": [
@@ -1259,6 +1321,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EDB Postgres Distributed (PGD)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vector_database",
+   "text": "PGD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EJDB": [
@@ -2117,6 +2187,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HighGo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HighGo DB, HighGo Database",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HollowDB": [
   {
    "source": "https://dbdb.io/browse",
@@ -2241,6 +2319,14 @@
    "when": "2026-12-07"
   }
  ],
+ "IDS/II": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IDS II, IDS-II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ITTIA DB": [
   {
    "source": "unknown",
@@ -2349,6 +2435,14 @@
    "text": "Irmin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Isar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Isar Database",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "JaguarDB": [
@@ -2821,6 +2915,14 @@
    "text": "Mariposa",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Marqo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vector_database",
+   "text": "Marqo [ 43 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Materialize": [
@@ -3376,6 +3478,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PFS:File": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called PFS File, Professional File, pfs File",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PNUTS": [
   {
    "source": "https://dbdb.io/browse",
@@ -3560,6 +3670,14 @@
    "text": "PosDB",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Postgres Pro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PostgresPro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PouchDB": [
@@ -3786,6 +3904,14 @@
    "when": "2026-12-06"
   }
  ],
+ "RapidFile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rapid File",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RaptorDB": [
   {
    "source": "unknown",
@@ -3823,6 +3949,14 @@
    "text": "Redict",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Redis": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vector_database",
+   "text": "Redis Stack [ 67 ] [ 68 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RedisGraph": [
@@ -4118,6 +4252,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ScarletDME": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SchoonerSQL": [
   {
    "source": "https://dbdb.io/browse",
@@ -4171,6 +4313,14 @@
    "text": "ShardingSphere",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ShenTong": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Oscar, 神通数据库",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Shore": [
@@ -4401,6 +4551,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "System 1022": [
+  {
+   "source": "url:https://dbdb.io/browse",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1022",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "System R": [
@@ -4903,12 +5067,34 @@
    "when": "2026-12-06"
   }
  ],
+ "VAX DBMS": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEC DBMS, Oracle CODASYL DBMS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VMDS": [
   {
    "source": "https://en.wikipedia.org/wiki/VMDS",
    "text": "Relational database technology",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "VP-Info": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VP Info",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Vald": [
@@ -5114,6 +5300,14 @@
    "when": "2026-12-06"
   }
  ],
+ "WatermelonDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Weaviate": [
   {
    "source": "unknown",
@@ -5217,6 +5411,14 @@
    "text": "ZeptoDB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zilliz Cloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Zilliz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ZippyDB": [

@@ -1,0 +1,607 @@
+{
+ "cid": "rust-crate",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Game development and graphics crates",
+   "why": "Linux distributions package Rust libraries only as build dependencies of shipped applications, and almost no packaged application is built on a Rust game engine.",
+   "answers": [
+    {
+     "name": "bevy",
+     "aliases": [
+      "bevy engine"
+     ]
+    },
+    {
+     "name": "ggez",
+     "aliases": []
+    },
+    {
+     "name": "macroquad",
+     "aliases": []
+    },
+    {
+     "name": "miniquad",
+     "aliases": []
+    },
+    {
+     "name": "amethyst",
+     "aliases": []
+    },
+    {
+     "name": "piston",
+     "aliases": [
+      "piston_window"
+     ]
+    },
+    {
+     "name": "fyrox",
+     "aliases": [
+      "rg3d"
+     ]
+    },
+    {
+     "name": "rapier3d",
+     "aliases": [
+      "rapier",
+      "rapier2d"
+     ]
+    },
+    {
+     "name": "specs",
+     "aliases": []
+    },
+    {
+     "name": "hecs",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-gamedev/arewegameyet",
+     "path": "content",
+     "why": "Are We Game Yet crate listings by category"
+    },
+    {
+     "kind": "github",
+     "ref": "bevyengine/bevy",
+     "path": "crates",
+     "why": "Bevy sub-crates"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "game development and graphics sections"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded and no_std crates",
+   "why": "Firmware crates target microcontrollers, so desktop and server distributions have no program that pulls them in.",
+   "answers": [
+    {
+     "name": "embedded-hal",
+     "aliases": [
+      "embedded_hal"
+     ]
+    },
+    {
+     "name": "cortex-m",
+     "aliases": [
+      "cortex_m"
+     ]
+    },
+    {
+     "name": "cortex-m-rt",
+     "aliases": [
+      "cortex_m_rt"
+     ]
+    },
+    {
+     "name": "embassy-executor",
+     "aliases": [
+      "embassy"
+     ]
+    },
+    {
+     "name": "rtic",
+     "aliases": [
+      "cortex-m-rtic"
+     ]
+    },
+    {
+     "name": "defmt",
+     "aliases": []
+    },
+    {
+     "name": "esp-hal",
+     "aliases": [
+      "esp_hal"
+     ]
+    },
+    {
+     "name": "rp2040-hal",
+     "aliases": [
+      "rp2040_hal"
+     ]
+    },
+    {
+     "name": "stm32f4xx-hal",
+     "aliases": [
+      "stm32f4xx_hal"
+     ]
+    },
+    {
+     "name": "panic-halt",
+     "aliases": [
+      "panic_halt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-embedded/awesome-embedded-rust",
+     "path": "README.md",
+     "why": "curated list of HALs, drivers and runtimes"
+    },
+    {
+     "kind": "github",
+     "ref": "embassy-rs/embassy",
+     "path": "",
+     "why": "Embassy sub-crates as top-level directories"
+    }
+   ]
+  },
+  {
+   "kind": "Web backend frameworks, ORMs and database clients",
+   "why": "Server applications are deployed from cargo or containers rather than distribution packages, so their frameworks and drivers are thinly packaged.",
+   "answers": [
+    {
+     "name": "actix-web",
+     "aliases": [
+      "actix",
+      "actix_web"
+     ]
+    },
+    {
+     "name": "rocket",
+     "aliases": [
+      "rocket.rs"
+     ]
+    },
+    {
+     "name": "poem",
+     "aliases": []
+    },
+    {
+     "name": "salvo",
+     "aliases": []
+    },
+    {
+     "name": "tide",
+     "aliases": []
+    },
+    {
+     "name": "sea-orm",
+     "aliases": [
+      "seaorm",
+      "sea_orm"
+     ]
+    },
+    {
+     "name": "sqlx",
+     "aliases": []
+    },
+    {
+     "name": "diesel",
+     "aliases": []
+    },
+    {
+     "name": "mongodb",
+     "aliases": []
+    },
+    {
+     "name": "loco-rs",
+     "aliases": [
+      "loco"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "web programming and database sections"
+    },
+    {
+     "kind": "github",
+     "ref": "flosse/rust-web-framework-comparison",
+     "path": "README.md",
+     "why": "compares server and client frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "WebAssembly frontend and desktop GUI frameworks",
+   "why": "Browser-targeted crates never enter a distribution archive, and Rust GUI toolkits are usually vendored inside the application.",
+   "answers": [
+    {
+     "name": "yew",
+     "aliases": []
+    },
+    {
+     "name": "leptos",
+     "aliases": []
+    },
+    {
+     "name": "dioxus",
+     "aliases": []
+    },
+    {
+     "name": "sycamore",
+     "aliases": []
+    },
+    {
+     "name": "tauri",
+     "aliases": []
+    },
+    {
+     "name": "iced",
+     "aliases": []
+    },
+    {
+     "name": "egui",
+     "aliases": [
+      "eframe"
+     ]
+    },
+    {
+     "name": "slint",
+     "aliases": [
+      "sixtyfps"
+     ]
+    },
+    {
+     "name": "druid",
+     "aliases": []
+    },
+    {
+     "name": "gloo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "flosse/rust-web-framework-comparison",
+     "path": "README.md",
+     "why": "frontend WebAssembly framework tables"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "GUI and web sections"
+    },
+    {
+     "kind": "github",
+     "ref": "DioxusLabs/dioxus",
+     "path": "packages",
+     "why": "Dioxus sub-crates"
+    }
+   ]
+  },
+  {
+   "kind": "Machine learning, data and scientific crates",
+   "why": "These stacks are fast-moving and consumed straight from crates.io or through Python wheels, so distributions rarely split them into packages.",
+   "answers": [
+    {
+     "name": "polars",
+     "aliases": []
+    },
+    {
+     "name": "burn",
+     "aliases": []
+    },
+    {
+     "name": "candle-core",
+     "aliases": [
+      "candle"
+     ]
+    },
+    {
+     "name": "tch",
+     "aliases": [
+      "tch-rs"
+     ]
+    },
+    {
+     "name": "linfa",
+     "aliases": []
+    },
+    {
+     "name": "smartcore",
+     "aliases": []
+    },
+    {
+     "name": "datafusion",
+     "aliases": [
+      "apache datafusion"
+     ]
+    },
+    {
+     "name": "tokenizers",
+     "aliases": []
+    },
+    {
+     "name": "ort",
+     "aliases": []
+    },
+    {
+     "name": "safetensors",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vaaaaanquish/Awesome-Rust-MachineLearning",
+     "path": "README.md",
+     "why": "curated list of Rust machine learning crates"
+    },
+    {
+     "kind": "github",
+     "ref": "pola-rs/polars",
+     "path": "crates",
+     "why": "Polars sub-crates"
+    },
+    {
+     "kind": "github",
+     "ref": "tracel-ai/burn",
+     "path": "crates",
+     "why": "Burn sub-crates"
+    }
+   ]
+  },
+  {
+   "kind": "Blockchain and zero-knowledge crates",
+   "why": "Blockchain projects ship their own binaries and SDKs outside distributions, so their crates are absent from distribution categories.",
+   "answers": [
+    {
+     "name": "solana-program",
+     "aliases": [
+      "solana_program"
+     ]
+    },
+    {
+     "name": "solana-sdk",
+     "aliases": [
+      "solana_sdk"
+     ]
+    },
+    {
+     "name": "anchor-lang",
+     "aliases": [
+      "anchor",
+      "anchor_lang"
+     ]
+    },
+    {
+     "name": "ethers",
+     "aliases": [
+      "ethers-rs"
+     ]
+    },
+    {
+     "name": "alloy",
+     "aliases": []
+    },
+    {
+     "name": "revm",
+     "aliases": []
+    },
+    {
+     "name": "libp2p",
+     "aliases": [
+      "rust-libp2p"
+     ]
+    },
+    {
+     "name": "bitcoin",
+     "aliases": [
+      "rust-bitcoin"
+     ]
+    },
+    {
+     "name": "ink",
+     "aliases": [
+      "ink!"
+     ]
+    },
+    {
+     "name": "halo2_proofs",
+     "aliases": [
+      "halo2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "alloy-rs/alloy",
+     "path": "crates",
+     "why": "Alloy sub-crates"
+    },
+    {
+     "kind": "github",
+     "ref": "paritytech/polkadot-sdk",
+     "path": "substrate/primitives",
+     "why": "Substrate primitive crates"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "blockchain section"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud SDK, messaging and hosted-service client crates",
+   "why": "Vendor SDK crates are generated in bulk and used by private services, so no packaged open-source program requires them.",
+   "answers": [
+    {
+     "name": "aws-sdk-s3",
+     "aliases": [
+      "aws_sdk_s3"
+     ]
+    },
+    {
+     "name": "aws-config",
+     "aliases": [
+      "aws_config"
+     ]
+    },
+    {
+     "name": "lambda_runtime",
+     "aliases": [
+      "lambda-runtime"
+     ]
+    },
+    {
+     "name": "rusoto_core",
+     "aliases": [
+      "rusoto"
+     ]
+    },
+    {
+     "name": "rdkafka",
+     "aliases": [
+      "rust-rdkafka"
+     ]
+    },
+    {
+     "name": "lapin",
+     "aliases": []
+    },
+    {
+     "name": "kube",
+     "aliases": [
+      "kube-rs"
+     ]
+    },
+    {
+     "name": "async-stripe",
+     "aliases": [
+      "async_stripe"
+     ]
+    },
+    {
+     "name": "serenity",
+     "aliases": []
+    },
+    {
+     "name": "teloxide",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awslabs/aws-sdk-rust",
+     "path": "sdk",
+     "why": "one directory per AWS SDK crate"
+    },
+    {
+     "kind": "github",
+     "ref": "rusoto/rusoto",
+     "path": "rusoto/services",
+     "why": "one directory per retired Rusoto service crate"
+    },
+    {
+     "kind": "github",
+     "ref": "Azure/azure-sdk-for-rust",
+     "path": "sdk",
+     "why": "Azure SDK crates"
+    }
+   ]
+  },
+  {
+   "kind": "Retired and superseded early-era crates",
+   "why": "Current distribution snapshots drop crates once nothing depends on them, so abandoned pre-2020 names disappear.",
+   "answers": [
+    {
+     "name": "rustc-serialize",
+     "aliases": [
+      "rustc_serialize"
+     ]
+    },
+    {
+     "name": "error-chain",
+     "aliases": [
+      "error_chain"
+     ]
+    },
+    {
+     "name": "failure",
+     "aliases": []
+    },
+    {
+     "name": "iron",
+     "aliases": []
+    },
+    {
+     "name": "nickel",
+     "aliases": [
+      "nickel.rs"
+     ]
+    },
+    {
+     "name": "gotham",
+     "aliases": []
+    },
+    {
+     "name": "tokio-core",
+     "aliases": [
+      "tokio_core"
+     ]
+    },
+    {
+     "name": "quick-error",
+     "aliases": [
+      "quick_error"
+     ]
+    },
+    {
+     "name": "conrod",
+     "aliases": [
+      "conrod_core"
+     ]
+    },
+    {
+     "name": "tempdir",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rustsec/advisory-db",
+     "path": "crates",
+     "why": "one directory per crate with an advisory, including many unmaintained ones"
+    },
+    {
+     "kind": "github",
+     "ref": "flosse/rust-web-framework-comparison",
+     "path": "README.md",
+     "why": "lists outdated web frameworks"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "cid": "spreadsheet-function",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Excel 365 dynamic-array, lambda and array-shaping functions",
+   "why": "Apache POI's evaluator lags Excel's 2019+ releases, so the dynamic-array, LAMBDA-helper and 2022 array-shaping functions have no implementing class in its functions directory.",
+   "answers": [
+    {
+     "name": "FILTER",
+     "aliases": []
+    },
+    {
+     "name": "SORTBY",
+     "aliases": []
+    },
+    {
+     "name": "UNIQUE",
+     "aliases": []
+    },
+    {
+     "name": "RANDARRAY",
+     "aliases": []
+    },
+    {
+     "name": "LAMBDA",
+     "aliases": []
+    },
+    {
+     "name": "BYROW",
+     "aliases": []
+    },
+    {
+     "name": "MAKEARRAY",
+     "aliases": []
+    },
+    {
+     "name": "VSTACK",
+     "aliases": []
+    },
+    {
+     "name": "TEXTSPLIT",
+     "aliases": []
+    },
+    {
+     "name": "CHOOSECOLS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "path": "",
+     "why": "Microsoft's full alphabetical list of Excel functions, including 365-only ones"
+    },
+    {
+     "kind": "github",
+     "ref": "handsontable/hyperformula",
+     "path": "src/i18n/languages/enGB.ts",
+     "why": "Function-name table of a modern Excel-compatible engine"
+    }
+   ]
+  },
+  {
+   "kind": "Google Sheets-only functions",
+   "why": "POI implements only Excel's file-format functions, so Sheets' web-import, Google-service and regex functions fall outside its vendor scope.",
+   "answers": [
+    {
+     "name": "IMPORTRANGE",
+     "aliases": []
+    },
+    {
+     "name": "IMPORTXML",
+     "aliases": []
+    },
+    {
+     "name": "IMPORTHTML",
+     "aliases": []
+    },
+    {
+     "name": "IMPORTDATA",
+     "aliases": []
+    },
+    {
+     "name": "GOOGLEFINANCE",
+     "aliases": []
+    },
+    {
+     "name": "GOOGLETRANSLATE",
+     "aliases": []
+    },
+    {
+     "name": "SPARKLINE",
+     "aliases": []
+    },
+    {
+     "name": "REGEXMATCH",
+     "aliases": []
+    },
+    {
+     "name": "ARRAYFORMULA",
+     "aliases": []
+    },
+    {
+     "name": "SPLIT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "path": "",
+     "why": "Google Sheets function list"
+    }
+   ]
+  },
+  {
+   "kind": "LibreOffice Calc-only functions",
+   "why": "POI follows Excel's function set, so functions that only Calc ships, often named in its own style, never appear in it.",
+   "answers": [
+    {
+     "name": "EASTERSUNDAY",
+     "aliases": []
+    },
+    {
+     "name": "DAYSINMONTH",
+     "aliases": []
+    },
+    {
+     "name": "DAYSINYEAR",
+     "aliases": []
+    },
+    {
+     "name": "ISLEAPYEAR",
+     "aliases": []
+    },
+    {
+     "name": "WEEKSINYEAR",
+     "aliases": []
+    },
+    {
+     "name": "MONTHS",
+     "aliases": []
+    },
+    {
+     "name": "YEARS",
+     "aliases": []
+    },
+    {
+     "name": "ROT13",
+     "aliases": []
+    },
+    {
+     "name": "CURRENT",
+     "aliases": []
+    },
+    {
+     "name": "STYLE",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "LibreOffice/core",
+     "path": "formula/inc/core_resource.hrc",
+     "why": "Calc's English function-name resource list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://help.libreoffice.org/latest/en-US/text/scalc/01/04060100.html",
+     "path": "",
+     "why": "Calc's functions-by-category help pages"
+    }
+   ]
+  },
+  {
+   "kind": "Excel cube and web functions",
+   "why": "POI evaluates workbooks offline and has no OLAP or HTTP back end, so it leaves out the cube and web function families.",
+   "answers": [
+    {
+     "name": "CUBEVALUE",
+     "aliases": []
+    },
+    {
+     "name": "CUBEMEMBER",
+     "aliases": []
+    },
+    {
+     "name": "CUBESET",
+     "aliases": []
+    },
+    {
+     "name": "CUBESETCOUNT",
+     "aliases": []
+    },
+    {
+     "name": "CUBERANKEDMEMBER",
+     "aliases": []
+    },
+    {
+     "name": "CUBEMEMBERPROPERTY",
+     "aliases": []
+    },
+    {
+     "name": "CUBEKPIMEMBER",
+     "aliases": []
+    },
+    {
+     "name": "WEBSERVICE",
+     "aliases": []
+    },
+    {
+     "name": "FILTERXML",
+     "aliases": []
+    },
+    {
+     "name": "ENCODEURL",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb",
+     "path": "",
+     "why": "Lists the Cube and Web categories"
+    }
+   ]
+  },
+  {
+   "kind": "Excel 2010+ dotted statistical functions",
+   "why": "POI's class names drop the dots and cover mostly the pre-2010 compatibility forms, so the dotted 2010 renames rarely appear.",
+   "answers": [
+    {
+     "name": "NORM.S.DIST",
+     "aliases": []
+    },
+    {
+     "name": "T.TEST",
+     "aliases": []
+    },
+    {
+     "name": "F.DIST.RT",
+     "aliases": []
+    },
+    {
+     "name": "CHISQ.TEST",
+     "aliases": []
+    },
+    {
+     "name": "GAMMA.INV",
+     "aliases": []
+    },
+    {
+     "name": "CONFIDENCE.T",
+     "aliases": []
+    },
+    {
+     "name": "PERCENTILE.EXC",
+     "aliases": []
+    },
+    {
+     "name": "QUARTILE.EXC",
+     "aliases": []
+    },
+    {
+     "name": "MODE.MULT",
+     "aliases": []
+    },
+    {
+     "name": "BETA.DIST",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/statistical-functions-reference-624dac86-a375-4435-bc25-76d659719ffd",
+     "path": "",
+     "why": "Excel's statistical function reference"
+    }
+   ]
+  },
+  {
+   "kind": "Former Analysis ToolPak functions now built in",
+   "why": "POI keeps these in its separate atp package, which the harvested functions directory does not cover.",
+   "answers": [
+    {
+     "name": "WORKDAY",
+     "aliases": []
+    },
+    {
+     "name": "WORKDAY.INTL",
+     "aliases": []
+    },
+    {
+     "name": "NETWORKDAYS",
+     "aliases": []
+    },
+    {
+     "name": "YEARFRAC",
+     "aliases": []
+    },
+    {
+     "name": "RANDBETWEEN",
+     "aliases": []
+    },
+    {
+     "name": "MROUND",
+     "aliases": []
+    },
+    {
+     "name": "XIRR",
+     "aliases": []
+    },
+    {
+     "name": "XNPV",
+     "aliases": []
+    },
+    {
+     "name": "CONVERT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/atp",
+     "why": "POI's ATP function implementations"
+    }
+   ]
+  }
+ ]
+}

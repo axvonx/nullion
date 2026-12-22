@@ -1,0 +1,564 @@
+{
+ "cid": "cms",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Hosted no-code website builders",
+   "why": "The Wikipedia categories cover free and self-hosted software, so commercial SaaS builders that are sold as services rarely appear in them.",
+   "answers": [
+    {
+     "name": "Carrd",
+     "aliases": []
+    },
+    {
+     "name": "Framer",
+     "aliases": [
+      "Framer Sites"
+     ]
+    },
+    {
+     "name": "Duda",
+     "aliases": []
+    },
+    {
+     "name": "Strikingly",
+     "aliases": []
+    },
+    {
+     "name": "Tilda",
+     "aliases": [
+      "Tilda Publishing"
+     ]
+    },
+    {
+     "name": "Site123",
+     "aliases": [
+      "SITE123"
+     ]
+    },
+    {
+     "name": "Webnode",
+     "aliases": []
+    },
+    {
+     "name": "Zyro",
+     "aliases": [
+      "Hostinger Website Builder"
+     ]
+    },
+    {
+     "name": "Mobirise",
+     "aliases": []
+    },
+    {
+     "name": "Softr",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Website_builder",
+     "path": "",
+     "why": "lists hosted and offline builders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Website builders",
+     "path": "",
+     "why": "category for builder products"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial headless and API-first CMS SaaS",
+   "why": "Recent proprietary SaaS products have thin Wikipedia coverage and are absent from the free-software categories.",
+   "answers": [
+    {
+     "name": "Hygraph",
+     "aliases": [
+      "GraphCMS"
+     ]
+    },
+    {
+     "name": "DatoCMS",
+     "aliases": []
+    },
+    {
+     "name": "Storyblok",
+     "aliases": []
+    },
+    {
+     "name": "Builder.io",
+     "aliases": [
+      "Builder"
+     ]
+    },
+    {
+     "name": "Contentstack",
+     "aliases": []
+    },
+    {
+     "name": "Kontent.ai",
+     "aliases": [
+      "Kentico Kontent",
+      "Kentico Cloud"
+     ]
+    },
+    {
+     "name": "ButterCMS",
+     "aliases": []
+    },
+    {
+     "name": "Agility CMS",
+     "aliases": []
+    },
+    {
+     "name": "Cosmic",
+     "aliases": [
+      "Cosmic JS"
+     ]
+    },
+    {
+     "name": "Prismic",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jamstack/jamstack.org",
+     "path": "src/site/headless-cms",
+     "why": "one file per headless CMS"
+    },
+    {
+     "kind": "github",
+     "ref": "postlight/awesome-cms",
+     "path": "README.md",
+     "why": "curated list incl. SaaS/API-first"
+    }
+   ]
+  },
+  {
+   "kind": "Non-English regional CMSs",
+   "why": "English Wikipedia categories under-list CMSs that are popular mainly in Russia, China, Japan or Central Europe.",
+   "answers": [
+    {
+     "name": "1C-Bitrix",
+     "aliases": [
+      "Bitrix",
+      "Bitrix Site Manager"
+     ]
+    },
+    {
+     "name": "UMI.CMS",
+     "aliases": [
+      "UMI CMS"
+     ]
+    },
+    {
+     "name": "NetCat",
+     "aliases": []
+    },
+    {
+     "name": "MODX",
+     "aliases": [
+      "MODx"
+     ]
+    },
+    {
+     "name": "DedeCMS",
+     "aliases": [
+      "织梦"
+     ]
+    },
+    {
+     "name": "PHPCMS",
+     "aliases": []
+    },
+    {
+     "name": "EmpireCMS",
+     "aliases": [
+      "帝国CMS"
+     ]
+    },
+    {
+     "name": "Discuz!",
+     "aliases": [
+      "Discuz"
+     ]
+    },
+    {
+     "name": "a-blog cms",
+     "aliases": []
+    },
+    {
+     "name": "Contao",
+     "aliases": [
+      "TYPOlight"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Системы_управления_содержимым",
+     "path": "",
+     "why": "Russian CMS category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/Category:内容管理系统",
+     "path": "",
+     "why": "Chinese CMS category"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary enterprise CMS and DXP, past and present",
+   "why": "Closed-source enterprise suites, and especially discontinued ones, fall outside the free-CMS and web-development categories.",
+   "answers": [
+    {
+     "name": "Vignette",
+     "aliases": [
+      "Vignette StoryServer"
+     ]
+    },
+    {
+     "name": "Ektron",
+     "aliases": []
+    },
+    {
+     "name": "Crownpeak",
+     "aliases": []
+    },
+    {
+     "name": "OpenText TeamSite",
+     "aliases": [
+      "Interwoven TeamSite",
+      "TeamSite"
+     ]
+    },
+    {
+     "name": "Bloomreach",
+     "aliases": [
+      "Hippo CMS"
+     ]
+    },
+    {
+     "name": "CoreMedia",
+     "aliases": []
+    },
+    {
+     "name": "FirstSpirit",
+     "aliases": [
+      "e-Spirit"
+     ]
+    },
+    {
+     "name": "Jahia",
+     "aliases": []
+    },
+    {
+     "name": "Percussion",
+     "aliases": [
+      "Percussion CMS",
+      "Rhythmyx"
+     ]
+    },
+    {
+     "name": "dotCMS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
+     "path": "",
+     "why": "proprietary section enumerates vendors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Proprietary content management systems",
+     "path": "",
+     "why": "if present, enterprise CMS subset"
+    }
+   ]
+  },
+  {
+   "kind": "Hosted blogging and newsletter platforms",
+   "why": "Blog-software categories list installable engines, not hosted services, and the newer newsletter services postdate those lists.",
+   "answers": [
+    {
+     "name": "Medium",
+     "aliases": []
+    },
+    {
+     "name": "Substack",
+     "aliases": []
+    },
+    {
+     "name": "Tumblr",
+     "aliases": []
+    },
+    {
+     "name": "LiveJournal",
+     "aliases": [
+      "LJ"
+     ]
+    },
+    {
+     "name": "Typepad",
+     "aliases": [
+      "TypePad"
+     ]
+    },
+    {
+     "name": "Xanga",
+     "aliases": []
+    },
+    {
+     "name": "Posterous",
+     "aliases": []
+    },
+    {
+     "name": "Hashnode",
+     "aliases": []
+    },
+    {
+     "name": "beehiiv",
+     "aliases": [
+      "Beehiiv"
+     ]
+    },
+    {
+     "name": "Micro.blog",
+     "aliases": [
+      "microblog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Blog hosting services",
+     "path": "",
+     "why": "hosted blog services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Blogging platforms",
+     "path": "",
+     "why": "if present, platform list"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary SaaS e-commerce store builders",
+   "why": "The source lists only free e-commerce software, which leaves out hosted commercial storefront builders.",
+   "answers": [
+    {
+     "name": "Ecwid",
+     "aliases": []
+    },
+    {
+     "name": "Volusion",
+     "aliases": []
+    },
+    {
+     "name": "Big Cartel",
+     "aliases": [
+      "BigCartel"
+     ]
+    },
+    {
+     "name": "Shift4Shop",
+     "aliases": [
+      "3dcart"
+     ]
+    },
+    {
+     "name": "Salesforce Commerce Cloud",
+     "aliases": [
+      "Demandware"
+     ]
+    },
+    {
+     "name": "commercetools",
+     "aliases": []
+    },
+    {
+     "name": "Shopware",
+     "aliases": []
+    },
+    {
+     "name": "Yahoo! Store",
+     "aliases": [
+      "Viaweb",
+      "Yahoo Store"
+     ]
+    },
+    {
+     "name": "Squarespace Commerce",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_shopping_cart_software",
+     "path": "",
+     "why": "includes hosted proprietary carts"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:E-commerce software",
+     "path": "",
+     "why": "broader than free-only"
+    }
+   ]
+  },
+  {
+   "kind": "Flat-file and Git-based CMSs",
+   "why": "These small or recent projects rarely meet Wikipedia notability, so they are missing from its categories.",
+   "answers": [
+    {
+     "name": "Grav",
+     "aliases": []
+    },
+    {
+     "name": "Kirby",
+     "aliases": [
+      "Kirby CMS"
+     ]
+    },
+    {
+     "name": "Bludit",
+     "aliases": []
+    },
+    {
+     "name": "WonderCMS",
+     "aliases": []
+    },
+    {
+     "name": "Pico",
+     "aliases": [
+      "Pico CMS"
+     ]
+    },
+    {
+     "name": "Decap CMS",
+     "aliases": [
+      "Netlify CMS"
+     ]
+    },
+    {
+     "name": "TinaCMS",
+     "aliases": [
+      "Tina"
+     ]
+    },
+    {
+     "name": "Keystatic",
+     "aliases": []
+    },
+    {
+     "name": "CloudCannon",
+     "aliases": []
+    },
+    {
+     "name": "GetSimple CMS",
+     "aliases": [
+      "GetSimple"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "postlight/awesome-cms",
+     "path": "README.md",
+     "why": "flat-file and git-based sections"
+    },
+    {
+     "kind": "github",
+     "ref": "jamstack/jamstack.org",
+     "path": "src/site/headless-cms",
+     "why": "git-based CMS entries"
+    }
+   ]
+  },
+  {
+   "kind": "Hosted and proprietary forum platforms",
+   "why": "The forum categories favour installable and free software over hosted or commercial community services.",
+   "answers": [
+    {
+     "name": "Invision Community",
+     "aliases": [
+      "Invision Power Board",
+      "IPB",
+      "IP.Board"
+     ]
+    },
+    {
+     "name": "Vanilla Forums",
+     "aliases": [
+      "Vanilla"
+     ]
+    },
+    {
+     "name": "ProBoards",
+     "aliases": []
+    },
+    {
+     "name": "Forumotion",
+     "aliases": [
+      "Forumactif"
+     ]
+    },
+    {
+     "name": "ZetaBoards",
+     "aliases": []
+    },
+    {
+     "name": "Circle",
+     "aliases": [
+      "Circle.so"
+     ]
+    },
+    {
+     "name": "Khoros",
+     "aliases": [
+      "Lithium"
+     ]
+    },
+    {
+     "name": "UBB.threads",
+     "aliases": [
+      "UBB"
+     ]
+    },
+    {
+     "name": "Website Toolbox",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_Internet_forum_software",
+     "path": "",
+     "why": "lists commercial and hosted forums"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet forum hosting",
+     "path": "",
+     "why": "hosted forum services"
+    }
+   ]
+  }
+ ]
+}

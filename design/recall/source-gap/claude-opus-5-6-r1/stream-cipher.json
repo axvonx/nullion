@@ -1,0 +1,538 @@
+{
+ "cid": "stream-cipher",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "eSTREAM candidates that were not selected",
+   "why": "Wikipedia gives articles mostly to the portfolio winners, and crypto libraries never shipped the eliminated submissions.",
+   "answers": [
+    {
+     "name": "POMARANCH",
+     "aliases": [
+      "Cascade Jump Controlled Sequence Generator",
+      "CJCSG"
+     ]
+    },
+    {
+     "name": "Dragon",
+     "aliases": [
+      "Dragon-128",
+      "Dragon-256"
+     ]
+    },
+    {
+     "name": "LEX",
+     "aliases": [
+      "LEX stream cipher"
+     ]
+    },
+    {
+     "name": "MOUSTIQUE",
+     "aliases": [
+      "MOSQUITO"
+     ]
+    },
+    {
+     "name": "Hermes8",
+     "aliases": [
+      "Hermes8F"
+     ]
+    },
+    {
+     "name": "Polar Bear",
+     "aliases": [
+      "PolarBear"
+     ]
+    },
+    {
+     "name": "SFINKS",
+     "aliases": []
+    },
+    {
+     "name": "TSC-3",
+     "aliases": [
+      "TSC-4"
+     ]
+    },
+    {
+     "name": "Yamb",
+     "aliases": []
+    },
+    {
+     "name": "ZK-Crypt",
+     "aliases": [
+      "ZKCrypt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ESTREAM",
+     "path": "",
+     "why": "lists portfolio and eliminated candidates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ecrypt.eu.org/stream/",
+     "path": "",
+     "why": "official project site with candidate list"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary ciphers in radio, RFID and media products",
+   "why": "They were secret and reverse engineered, so they are absent from open crypto libraries and often covered only inside an article on the parent product.",
+   "answers": [
+    {
+     "name": "TEA1",
+     "aliases": [
+      "TETRA Encryption Algorithm 1"
+     ]
+    },
+    {
+     "name": "TEA2",
+     "aliases": [
+      "TETRA Encryption Algorithm 2"
+     ]
+    },
+    {
+     "name": "TEA3",
+     "aliases": [
+      "TETRA Encryption Algorithm 3"
+     ]
+    },
+    {
+     "name": "GEA-1",
+     "aliases": [
+      "GEA1",
+      "GPRS Encryption Algorithm 1"
+     ]
+    },
+    {
+     "name": "GEA-2",
+     "aliases": [
+      "GEA2",
+      "GPRS Encryption Algorithm 2"
+     ]
+    },
+    {
+     "name": "DECT Standard Cipher",
+     "aliases": [
+      "DSC"
+     ]
+    },
+    {
+     "name": "Hitag2",
+     "aliases": [
+      "Hitag 2"
+     ]
+    },
+    {
+     "name": "A5-GMR-1",
+     "aliases": [
+      "GMR-1 cipher"
+     ]
+    },
+    {
+     "name": "A5-GMR-2",
+     "aliases": [
+      "GMR-2 cipher"
+     ]
+    },
+    {
+     "name": "ZipCrypto",
+     "aliases": [
+      "PKZIP cipher",
+      "PKZIP stream cipher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MidnightBlueLabs/TETRA_crypto",
+     "path": "",
+     "why": "TETRA TEA cipher implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "RfidResearchGroup/proxmark3",
+     "path": "armsrc",
+     "why": "RFID cipher implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Terrestrial_Trunked_Radio",
+     "path": "",
+     "why": "names the TEA family"
+    }
+   ]
+  },
+  {
+   "kind": "lightweight and small-state academic designs after eSTREAM",
+   "why": "They exist mainly in research papers from about 2010 on, with no library implementation and rarely a Wikipedia article.",
+   "answers": [
+    {
+     "name": "Sprout",
+     "aliases": []
+    },
+    {
+     "name": "Plantlet",
+     "aliases": []
+    },
+    {
+     "name": "Lizard",
+     "aliases": [
+      "LIZARD"
+     ]
+    },
+    {
+     "name": "Fruit",
+     "aliases": [
+      "Fruit-80",
+      "Fruit-v2"
+     ]
+    },
+    {
+     "name": "Espresso",
+     "aliases": []
+    },
+    {
+     "name": "A2U2",
+     "aliases": []
+    },
+    {
+     "name": "BEAN",
+     "aliases": []
+    },
+    {
+     "name": "WG-7",
+     "aliases": [
+      "WG-8",
+      "Welch-Gong"
+     ]
+    },
+    {
+     "name": "Atom",
+     "aliases": []
+    },
+    {
+     "name": "DRACO",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2017/511.pdf",
+     "path": "",
+     "why": "survey of lightweight symmetric primitives with a stream cipher table"
+    }
+   ]
+  },
+  {
+   "kind": "historical cipher machines with a keystream",
+   "why": "The sources are organised around algorithms and software, while machines are filed under encryption devices or military equipment.",
+   "answers": [
+    {
+     "name": "Siemens T52",
+     "aliases": [
+      "T52",
+      "Sturgeon",
+      "Siemens and Halske T52"
+     ]
+    },
+    {
+     "name": "Siemens T43",
+     "aliases": [
+      "T43",
+      "Thrasher"
+     ]
+    },
+    {
+     "name": "SZ42",
+     "aliases": [
+      "Tunny",
+      "Schlüsselzusatz"
+     ]
+    },
+    {
+     "name": "KW-26",
+     "aliases": [
+      "TSEC/KW-26",
+      "ROMULUS"
+     ]
+    },
+    {
+     "name": "KW-37",
+     "aliases": [
+      "JASON"
+     ]
+    },
+    {
+     "name": "KG-84",
+     "aliases": [
+      "TSEC/KG-84"
+     ]
+    },
+    {
+     "name": "Hagelin C-36",
+     "aliases": [
+      "C-36"
+     ]
+    },
+    {
+     "name": "Hagelin C-38",
+     "aliases": [
+      "C-38"
+     ]
+    },
+    {
+     "name": "Hagelin C-52",
+     "aliases": [
+      "C-52",
+      "CX-52"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Encryption devices",
+     "path": "",
+     "why": "cipher machine articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:National Security Agency encryption devices",
+     "path": "",
+     "why": "KW and KG series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptomuseum.com/crypto/index.htm",
+     "path": "",
+     "why": "index of cipher machines by maker"
+    }
+   ]
+  },
+  {
+   "kind": "national standards and NESSIE or CRYPTREC submissions",
+   "why": "Regional standards and older evaluation projects are documented in their own reports, not in Western general-purpose libraries.",
+   "answers": [
+    {
+     "name": "Strumok",
+     "aliases": [
+      "DSTU 8845:2019"
+     ]
+    },
+    {
+     "name": "Enocoro",
+     "aliases": [
+      "Enocoro-80",
+      "Enocoro-128v2"
+     ]
+    },
+    {
+     "name": "ZUC-256",
+     "aliases": []
+    },
+    {
+     "name": "SNOW-V",
+     "aliases": [
+      "SNOW-Vi"
+     ]
+    },
+    {
+     "name": "KCipher-2",
+     "aliases": [
+      "K2"
+     ]
+    },
+    {
+     "name": "MULTI-S01",
+     "aliases": []
+    },
+    {
+     "name": "BMGL",
+     "aliases": []
+    },
+    {
+     "name": "LEVIATHAN",
+     "aliases": []
+    },
+    {
+     "name": "SOBER-t32",
+     "aliases": [
+      "SOBER-t16"
+     ]
+    },
+    {
+     "name": "Toyocrypt",
+     "aliases": [
+      "TOYOCRYPT-HS1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NESSIE",
+     "path": "",
+     "why": "names the stream cipher submissions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CRYPTREC",
+     "path": "",
+     "why": "Japanese recommended and candidate ciphers"
+    }
+   ]
+  },
+  {
+   "kind": "named variants of well-known families",
+   "why": "Wikipedia folds variants into the parent article and the link harvest keeps only article titles, so variant names never surface.",
+   "answers": [
+    {
+     "name": "XSalsa20",
+     "aliases": []
+    },
+    {
+     "name": "XChaCha20",
+     "aliases": [
+      "XChaCha"
+     ]
+    },
+    {
+     "name": "ChaCha8",
+     "aliases": [
+      "ChaCha20/8"
+     ]
+    },
+    {
+     "name": "ChaCha12",
+     "aliases": [
+      "ChaCha20/12"
+     ]
+    },
+    {
+     "name": "Salsa20/12",
+     "aliases": [
+      "Salsa12"
+     ]
+    },
+    {
+     "name": "Salsa20/8",
+     "aliases": [
+      "Salsa8"
+     ]
+    },
+    {
+     "name": "HC-128",
+     "aliases": [
+      "HC128"
+     ]
+    },
+    {
+     "name": "Spritz",
+     "aliases": []
+    },
+    {
+     "name": "RC4A",
+     "aliases": []
+    },
+    {
+     "name": "RC4+",
+     "aliases": [
+      "RC4 plus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "RustCrypto/stream-ciphers",
+     "path": "",
+     "why": "one crate per cipher, with variants"
+    },
+    {
+     "kind": "github",
+     "ref": "weidai11/cryptopp",
+     "path": "",
+     "why": "broad cipher library with variant classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/RC4",
+     "path": "",
+     "why": "section on RC4 variants"
+    }
+   ]
+  },
+  {
+   "kind": "ciphers designed for homomorphic encryption",
+   "why": "This research line dates from about 2015 and lives in papers and research code, not in production libraries or encyclopedia categories.",
+   "answers": [
+    {
+     "name": "Kreyvium",
+     "aliases": []
+    },
+    {
+     "name": "FLIP",
+     "aliases": []
+    },
+    {
+     "name": "FiLIP",
+     "aliases": []
+    },
+    {
+     "name": "Rasta",
+     "aliases": []
+    },
+    {
+     "name": "Dasta",
+     "aliases": []
+    },
+    {
+     "name": "Fasta",
+     "aliases": []
+    },
+    {
+     "name": "Masta",
+     "aliases": []
+    },
+    {
+     "name": "Pasta",
+     "aliases": [
+      "PASTA-3",
+      "PASTA-4"
+     ]
+    },
+    {
+     "name": "HERA",
+     "aliases": []
+    },
+    {
+     "name": "Rubato",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "isec-tugraz/hybrid-HE-framework",
+     "path": "ciphers",
+     "why": "one directory per HE-friendly cipher"
+    },
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2021/731.pdf",
+     "path": "",
+     "why": "Pasta paper comparing HE-friendly ciphers"
+    }
+   ]
+  }
+ ]
+}

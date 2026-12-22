@@ -1,0 +1,446 @@
+{
+ "cid": "apple-macintosh-model",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "PowerPC-era numbered Power Macintosh desktops",
+   "why": "MAME emulates mostly 68k Macs, and the kernel trees name PowerPC machines by board identifiers (PowerMac3,1), not by Apple's numbered model names.",
+   "answers": [
+    {
+     "name": "Power Macintosh 7200",
+     "aliases": [
+      "Power Mac 7200"
+     ]
+    },
+    {
+     "name": "Power Macintosh 8500",
+     "aliases": [
+      "Power Mac 8500"
+     ]
+    },
+    {
+     "name": "Power Macintosh 9500",
+     "aliases": [
+      "Power Mac 9500"
+     ]
+    },
+    {
+     "name": "Power Macintosh 7300",
+     "aliases": [
+      "Power Mac 7300"
+     ]
+    },
+    {
+     "name": "Power Macintosh 9600",
+     "aliases": [
+      "Power Mac 9600"
+     ]
+    },
+    {
+     "name": "Power Macintosh 8600",
+     "aliases": [
+      "Power Mac 8600"
+     ]
+    },
+    {
+     "name": "Power Macintosh 4400",
+     "aliases": [
+      "Power Mac 4400"
+     ]
+    },
+    {
+     "name": "Power Macintosh 5500",
+     "aliases": [
+      "Power Mac 5500"
+     ]
+    },
+    {
+     "name": "Power Macintosh 7100",
+     "aliases": [
+      "Power Mac 7100"
+     ]
+    },
+    {
+     "name": "Power Macintosh 8100",
+     "aliases": [
+      "Power Mac 8100"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Power_Macintosh",
+     "path": "",
+     "why": "lists every Power Macintosh model"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+     "path": "",
+     "why": "full Apple model list"
+    }
+   ]
+  },
+  {
+   "kind": "PowerPC-era portables (PowerBook and iBook models)",
+   "why": "The Portable computers category is generic and MAME covers mainly 68k PowerBooks, so the PowerPC PowerBooks and iBooks are missed.",
+   "answers": [
+    {
+     "name": "PowerBook 5300",
+     "aliases": [
+      "PowerBook 5300c"
+     ]
+    },
+    {
+     "name": "PowerBook 1400",
+     "aliases": [
+      "PowerBook 1400c"
+     ]
+    },
+    {
+     "name": "PowerBook 2400c",
+     "aliases": [
+      "PowerBook 2400"
+     ]
+    },
+    {
+     "name": "PowerBook 3400c",
+     "aliases": [
+      "PowerBook 3400"
+     ]
+    },
+    {
+     "name": "PowerBook G3",
+     "aliases": [
+      "PowerBook G3 Wallstreet",
+      "Wallstreet"
+     ]
+    },
+    {
+     "name": "PowerBook Duo 2300c",
+     "aliases": [
+      "Duo 2300c"
+     ]
+    },
+    {
+     "name": "iBook G4",
+     "aliases": []
+    },
+    {
+     "name": "PowerBook G4 Aluminum",
+     "aliases": [
+      "Aluminum PowerBook G4"
+     ]
+    },
+    {
+     "name": "PowerBook G3 Pismo",
+     "aliases": [
+      "Pismo"
+     ]
+    },
+    {
+     "name": "PowerBook G3 Lombard",
+     "aliases": [
+      "Lombard"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PowerBook",
+     "path": "",
+     "why": "lists all PowerBook models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBook",
+     "path": "",
+     "why": "lists iBook models"
+    }
+   ]
+  },
+  {
+   "kind": "Performa, LC and education variants",
+   "why": "Consumer and education rebadges were sold under separate model numbers that emulators and kernels rarely distinguish.",
+   "answers": [
+    {
+     "name": "Macintosh Performa 5200",
+     "aliases": [
+      "Performa 5200"
+     ]
+    },
+    {
+     "name": "Macintosh Performa 6200",
+     "aliases": [
+      "Performa 6200"
+     ]
+    },
+    {
+     "name": "Macintosh Performa 630",
+     "aliases": [
+      "Performa 630"
+     ]
+    },
+    {
+     "name": "Macintosh LC 575",
+     "aliases": [
+      "LC 575"
+     ]
+    },
+    {
+     "name": "Macintosh LC 580",
+     "aliases": [
+      "LC 580"
+     ]
+    },
+    {
+     "name": "Macintosh LC 630",
+     "aliases": [
+      "LC 630"
+     ]
+    },
+    {
+     "name": "Macintosh LC 5200",
+     "aliases": [
+      "LC 5200"
+     ]
+    },
+    {
+     "name": "Macintosh Performa 5400",
+     "aliases": [
+      "Performa 5400"
+     ]
+    },
+    {
+     "name": "Twentieth Anniversary Macintosh",
+     "aliases": [
+      "TAM",
+      "Spartacus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+     "path": "",
+     "why": "lists every Performa model"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Macintosh_LC_family",
+     "path": "",
+     "why": "lists the LC models"
+    }
+   ]
+  },
+  {
+   "kind": "Intel-era and recent Apple silicon models",
+   "why": "The Asahi device trees name only M1/M2 boards by codename (j274 and so on), and the heads miss machines released after them or Intel models outside the listings.",
+   "answers": [
+    {
+     "name": "iMac Pro",
+     "aliases": []
+    },
+    {
+     "name": "Mac Studio",
+     "aliases": []
+    },
+    {
+     "name": "MacBook",
+     "aliases": [
+      "MacBook 12-inch",
+      "white MacBook"
+     ]
+    },
+    {
+     "name": "Mac Pro (Late 2013)",
+     "aliases": [
+      "trash can Mac Pro",
+      "cylinder Mac Pro"
+     ]
+    },
+    {
+     "name": "iMac G5",
+     "aliases": []
+    },
+    {
+     "name": "iMac G4",
+     "aliases": [
+      "sunflower iMac",
+      "lamp iMac"
+     ]
+    },
+    {
+     "name": "MacBook Pro (M4)",
+     "aliases": [
+      "M4 MacBook Pro"
+     ]
+    },
+    {
+     "name": "Mac mini (M4)",
+     "aliases": [
+      "M4 Mac mini"
+     ]
+    },
+    {
+     "name": "MacBook Air (M3)",
+     "aliases": [
+      "M3 MacBook Air"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+     "path": "",
+     "why": "lists the current and Intel models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models",
+     "path": "",
+     "why": "lists models chronologically up to the present"
+    }
+   ]
+  },
+  {
+   "kind": "Servers and workgroup machines",
+   "why": "Servers are neither compact nor portable, and they rarely appear as emulated or Asahi-supported hardware.",
+   "answers": [
+    {
+     "name": "Workgroup Server 6150",
+     "aliases": [
+      "Apple Workgroup Server 6150"
+     ]
+    },
+    {
+     "name": "Workgroup Server 8150",
+     "aliases": [
+      "Apple Workgroup Server 8150"
+     ]
+    },
+    {
+     "name": "Workgroup Server 9150",
+     "aliases": [
+      "Apple Workgroup Server 9150"
+     ]
+    },
+    {
+     "name": "Workgroup Server 60",
+     "aliases": [
+      "Apple Workgroup Server 60"
+     ]
+    },
+    {
+     "name": "Workgroup Server 80",
+     "aliases": [
+      "Apple Workgroup Server 80"
+     ]
+    },
+    {
+     "name": "Macintosh Server G3",
+     "aliases": []
+    },
+    {
+     "name": "Xserve G5",
+     "aliases": []
+    },
+    {
+     "name": "Mac mini Server",
+     "aliases": []
+    },
+    {
+     "name": "Mac Pro Server",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_Workgroup_Server",
+     "path": "",
+     "why": "lists the Workgroup Server models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Xserve",
+     "path": "",
+     "why": "lists the Xserve models"
+    }
+   ]
+  },
+  {
+   "kind": "Quadra and Centris numbered models",
+   "why": "MAME emulates only a handful of Quadras, so the numbered Quadra and Centris desktops beyond them are missed.",
+   "answers": [
+    {
+     "name": "Macintosh Quadra 605",
+     "aliases": [
+      "Quadra 605"
+     ]
+    },
+    {
+     "name": "Macintosh Quadra 610",
+     "aliases": [
+      "Quadra 610"
+     ]
+    },
+    {
+     "name": "Macintosh Quadra 630",
+     "aliases": [
+      "Quadra 630"
+     ]
+    },
+    {
+     "name": "Macintosh Quadra 840AV",
+     "aliases": [
+      "Quadra 840AV"
+     ]
+    },
+    {
+     "name": "Macintosh Quadra 900",
+     "aliases": [
+      "Quadra 900"
+     ]
+    },
+    {
+     "name": "Macintosh Centris 610",
+     "aliases": [
+      "Centris 610"
+     ]
+    },
+    {
+     "name": "Macintosh Centris 650",
+     "aliases": [
+      "Centris 650"
+     ]
+    },
+    {
+     "name": "Macintosh Quadra 800",
+     "aliases": [
+      "Quadra 800"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Macintosh_Quadra",
+     "path": "",
+     "why": "lists the Quadra models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Macintosh_Centris",
+     "path": "",
+     "why": "lists the Centris models"
+    }
+   ]
+  }
+ ]
+}

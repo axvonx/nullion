@@ -1,0 +1,660 @@
+{
+ "cid": "gpu-microarchitecture",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Licensed mobile and embedded GPU IP (Arm, Imagination, Broadcom, Vivante)",
+   "why": "The listings cover only the radeon, nouveau and adreno drivers, and the wiki categories only AMD, Intel and Nvidia, so other mobile vendors have no enumerating source.",
+   "answers": [
+    {
+     "name": "Utgard",
+     "aliases": [
+      "Mali Utgard",
+      "Arm Utgard"
+     ]
+    },
+    {
+     "name": "Midgard",
+     "aliases": [
+      "Mali Midgard",
+      "Arm Midgard"
+     ]
+    },
+    {
+     "name": "Bifrost",
+     "aliases": [
+      "Mali Bifrost",
+      "Arm Bifrost"
+     ]
+    },
+    {
+     "name": "Valhall",
+     "aliases": [
+      "Mali Valhall",
+      "Arm Valhall"
+     ]
+    },
+    {
+     "name": "PowerVR SGX",
+     "aliases": [
+      "SGX",
+      "PowerVR Series5"
+     ]
+    },
+    {
+     "name": "PowerVR Rogue",
+     "aliases": [
+      "Rogue",
+      "PowerVR Series6"
+     ]
+    },
+    {
+     "name": "PowerVR Furian",
+     "aliases": [
+      "Furian",
+      "PowerVR Series8XT"
+     ]
+    },
+    {
+     "name": "VideoCore IV",
+     "aliases": [
+      "VideoCore 4",
+      "VC4"
+     ]
+    },
+    {
+     "name": "VideoCore VI",
+     "aliases": [
+      "VideoCore 6"
+     ]
+    },
+    {
+     "name": "Vivante",
+     "aliases": [
+      "Vivante GC",
+      "Vivante GCCORE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mali_(processor)",
+     "path": "",
+     "why": "tables group Mali GPUs by architecture"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PowerVR",
+     "path": "",
+     "why": "lists every PowerVR series and architecture"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/VideoCore",
+     "path": "",
+     "why": "lists VideoCore generations"
+    }
+   ]
+  },
+  {
+   "kind": "1990s and early 2000s PC graphics designs from defunct or minor vendors",
+   "why": "The sources start at the modern shader era and at surviving vendors, so 3dfx, S3, Rendition, 3Dlabs and early ATI designs fall outside them.",
+   "answers": [
+    {
+     "name": "Voodoo",
+     "aliases": [
+      "3dfx Voodoo",
+      "Voodoo Graphics",
+      "SST-1"
+     ]
+    },
+    {
+     "name": "VSA-100",
+     "aliases": [
+      "3dfx VSA-100",
+      "Napalm"
+     ]
+    },
+    {
+     "name": "Rage",
+     "aliases": [
+      "ATI Rage",
+      "3D Rage"
+     ]
+    },
+    {
+     "name": "Rage 128",
+     "aliases": [
+      "ATI Rage 128"
+     ]
+    },
+    {
+     "name": "ViRGE",
+     "aliases": [
+      "S3 ViRGE"
+     ]
+    },
+    {
+     "name": "Savage",
+     "aliases": [
+      "S3 Savage",
+      "Savage3D"
+     ]
+    },
+    {
+     "name": "Vérité",
+     "aliases": [
+      "Verite",
+      "Rendition Verite"
+     ]
+    },
+    {
+     "name": "Permedia",
+     "aliases": [
+      "3Dlabs Permedia"
+     ]
+    },
+    {
+     "name": "GLINT",
+     "aliases": [
+      "3Dlabs GLINT"
+     ]
+    },
+    {
+     "name": "Chrome",
+     "aliases": [
+      "S3 Chrome"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/video/fbdev",
+     "why": "one driver per legacy graphics family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics cards",
+     "path": "",
+     "why": "articles on legacy card families"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/3dfx",
+     "path": "",
+     "why": "covers the 3dfx designs"
+    }
+   ]
+  },
+  {
+   "kind": "Game console graphics processors",
+   "why": "Console GPUs have their own names and mostly no mainline PC graphics driver, so driver listings and vendor microarchitecture categories skip them.",
+   "answers": [
+    {
+     "name": "Xenos",
+     "aliases": [
+      "Xbox 360 GPU",
+      "ATI Xenos"
+     ]
+    },
+    {
+     "name": "RSX",
+     "aliases": [
+      "RSX Reality Synthesizer",
+      "Reality Synthesizer"
+     ]
+    },
+    {
+     "name": "Latte",
+     "aliases": [
+      "Wii U GPU",
+      "GX2"
+     ]
+    },
+    {
+     "name": "Hollywood",
+     "aliases": [
+      "Wii GPU",
+      "ATI Hollywood"
+     ]
+    },
+    {
+     "name": "Flipper",
+     "aliases": [
+      "GameCube GPU",
+      "ATI Flipper"
+     ]
+    },
+    {
+     "name": "Graphics Synthesizer",
+     "aliases": [
+      "PS2 GPU",
+      "Emotion Engine GS"
+     ]
+    },
+    {
+     "name": "Reality Coprocessor",
+     "aliases": [
+      "RCP",
+      "N64 RCP"
+     ]
+    },
+    {
+     "name": "PICA200",
+     "aliases": [
+      "DMP PICA200",
+      "3DS GPU"
+     ]
+    },
+    {
+     "name": "PowerVR2",
+     "aliases": [
+      "PowerVR Series2",
+      "CLX2",
+      "Dreamcast GPU"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/video",
+     "why": "emulated graphics devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Xenos_(graphics_chip)",
+     "path": "",
+     "why": "Xbox 360 GPU and related console chips"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics chips",
+     "path": "",
+     "why": "graphics chips by name"
+    }
+   ]
+  },
+  {
+   "kind": "AI accelerator architectures outside the GPU vendors",
+   "why": "These parts are not graphics devices, so they sit outside drivers/gpu/drm and outside the graphics microarchitecture categories.",
+   "answers": [
+    {
+     "name": "Graphcore IPU",
+     "aliases": [
+      "IPU",
+      "Intelligence Processing Unit",
+      "Colossus"
+     ]
+    },
+    {
+     "name": "Cerebras WSE",
+     "aliases": [
+      "Wafer Scale Engine",
+      "WSE"
+     ]
+    },
+    {
+     "name": "Cerebras WSE-2",
+     "aliases": [
+      "WSE-2",
+      "Wafer Scale Engine 2"
+     ]
+    },
+    {
+     "name": "Cerebras WSE-3",
+     "aliases": [
+      "WSE-3",
+      "Wafer Scale Engine 3"
+     ]
+    },
+    {
+     "name": "Da Vinci",
+     "aliases": [
+      "Huawei Da Vinci",
+      "DaVinci",
+      "Ascend Da Vinci"
+     ]
+    },
+    {
+     "name": "Tensix",
+     "aliases": [
+      "Tenstorrent Tensix"
+     ]
+    },
+    {
+     "name": "Groq TSP",
+     "aliases": [
+      "Tensor Streaming Processor",
+      "Groq LPU",
+      "LPU"
+     ]
+    },
+    {
+     "name": "SambaNova RDU",
+     "aliases": [
+      "Reconfigurable Dataflow Unit",
+      "RDU"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AI accelerators",
+     "path": "",
+     "why": "articles on accelerator families"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Neural_processing_unit",
+     "path": "",
+     "why": "surveys accelerator designs"
+    }
+   ]
+  },
+  {
+   "kind": "Apple GPU families",
+   "why": "Apple's GPU driver is not among the listed driver paths, and Apple publishes family numbers in Metal documents rather than microarchitecture articles.",
+   "answers": [
+    {
+     "name": "G13",
+     "aliases": [
+      "Apple G13",
+      "AGX G13",
+      "Apple7",
+      "M1 GPU"
+     ]
+    },
+    {
+     "name": "G14",
+     "aliases": [
+      "Apple G14",
+      "AGX G14",
+      "Apple8",
+      "M2 GPU"
+     ]
+    },
+    {
+     "name": "G15",
+     "aliases": [
+      "Apple G15",
+      "AGX G15",
+      "M3 GPU"
+     ]
+    },
+    {
+     "name": "G16",
+     "aliases": [
+      "Apple G16",
+      "AGX G16",
+      "M4 GPU"
+     ]
+    },
+    {
+     "name": "Apple9",
+     "aliases": [
+      "Apple family 9",
+      "Apple GPU family 9"
+     ]
+    },
+    {
+     "name": "Apple6",
+     "aliases": [
+      "Apple family 6",
+      "Apple GPU family 6"
+     ]
+    },
+    {
+     "name": "AGX",
+     "aliases": [
+      "Apple AGX",
+      "Apple GPU"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "AsahiLinux/linux",
+     "path": "drivers/gpu/drm/asahi",
+     "why": "driver code split by G13, G14 generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/metal/Metal-Feature-Set-Tables.pdf",
+     "path": "",
+     "why": "official list of Apple GPU families"
+    }
+   ]
+  },
+  {
+   "kind": "Newest and announced generations",
+   "why": "The listed driver directories cover older or already supported hardware, and category pages lag behind roadmap announcements.",
+   "answers": [
+    {
+     "name": "Rubin",
+     "aliases": [
+      "Nvidia Rubin",
+      "Vera Rubin"
+     ]
+    },
+    {
+     "name": "Feynman",
+     "aliases": [
+      "Nvidia Feynman"
+     ]
+    },
+    {
+     "name": "Xe3",
+     "aliases": [
+      "Intel Xe3",
+      "Xe3-LPG"
+     ]
+    },
+    {
+     "name": "Xe3P",
+     "aliases": [
+      "Intel Xe3P"
+     ]
+    },
+    {
+     "name": "RDNA 4",
+     "aliases": [
+      "RDNA4"
+     ]
+    },
+    {
+     "name": "CDNA 4",
+     "aliases": [
+      "CDNA4"
+     ]
+    },
+    {
+     "name": "UDNA",
+     "aliases": [
+      "AMD UDNA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/xe/xe_pci.c",
+     "why": "names each Intel Xe graphics IP"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Intel_Xe",
+     "path": "",
+     "why": "lists Xe generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+     "path": "",
+     "why": "groups products by architecture"
+    }
+   ]
+  },
+  {
+   "kind": "Research and open-source GPU designs",
+   "why": "They come from papers and RTL repositories, with no commercial product, vendor category or mainline kernel driver.",
+   "answers": [
+    {
+     "name": "Larrabee",
+     "aliases": [
+      "Intel Larrabee"
+     ]
+    },
+    {
+     "name": "MIAOW",
+     "aliases": [
+      "MIAOW GPU",
+      "Many-core Integrated Accelerator of Wisconsin"
+     ]
+    },
+    {
+     "name": "Nyuzi",
+     "aliases": [
+      "Nyuzi Processor",
+      "NyuziProcessor"
+     ]
+    },
+    {
+     "name": "Vortex",
+     "aliases": [
+      "Vortex GPGPU",
+      "Vortex RISC-V GPU"
+     ]
+    },
+    {
+     "name": "Ventus",
+     "aliases": [
+      "Ventus GPGPU"
+     ]
+    },
+    {
+     "name": "FlexGrip",
+     "aliases": [
+      "FlexGripPlus"
+     ]
+    },
+    {
+     "name": "Simty",
+     "aliases": [
+      "Simty core"
+     ]
+    },
+    {
+     "name": "Pixel-Planes",
+     "aliases": [
+      "Pixel-Planes 5",
+      "Pixel Planes"
+     ]
+    },
+    {
+     "name": "PixelFlow",
+     "aliases": [
+      "UNC PixelFlow"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aolofsson/awesome-opensource-hardware",
+     "path": "README.md",
+     "why": "curated list of open hardware, including GPUs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/gpgpu",
+     "path": "",
+     "why": "repositories tagged GPGPU"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese GPU vendors' architectures",
+   "why": "These vendors ship out-of-tree drivers and document mainly in Chinese, so Linux listings and English vendor categories omit them.",
+   "answers": [
+    {
+     "name": "MUSA",
+     "aliases": [
+      "Moore Threads MUSA",
+      "Moore Threads Unified System Architecture"
+     ]
+    },
+    {
+     "name": "Chunxiao",
+     "aliases": [
+      "Moore Threads Chunxiao",
+      "Chun Xiao"
+     ]
+    },
+    {
+     "name": "Sudi",
+     "aliases": [
+      "Moore Threads Sudi",
+      "Su Di"
+     ]
+    },
+    {
+     "name": "Quyuan",
+     "aliases": [
+      "Moore Threads Quyuan",
+      "Qu Yuan"
+     ]
+    },
+    {
+     "name": "Pinghu",
+     "aliases": [
+      "Moore Threads Pinghu",
+      "Ping Hu"
+     ]
+    },
+    {
+     "name": "Huagang",
+     "aliases": [
+      "Moore Threads Huagang",
+      "Hua Gang"
+     ]
+    },
+    {
+     "name": "TrueGPU",
+     "aliases": [
+      "Lisuan TrueGPU"
+     ]
+    },
+    {
+     "name": "Maleoon",
+     "aliases": [
+      "Huawei Maleoon",
+      "HiSilicon Maleoon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Moore_Threads",
+     "path": "",
+     "why": "lists Moore Threads GPU generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/摩尔线程",
+     "path": "",
+     "why": "Chinese article with generation names"
+    }
+   ]
+  }
+ ]
+}

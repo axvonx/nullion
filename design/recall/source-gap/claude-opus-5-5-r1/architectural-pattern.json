@@ -1,0 +1,595 @@
+{
+ "cid": "architectural-pattern",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Cloud design patterns from vendor catalogues",
+   "why": "The harvest is one Wikipedia category plus C system source trees, so the cloud-era patterns named in Azure, AWS and Google architecture centres never appear.",
+   "answers": [
+    {
+     "name": "strangler fig",
+     "aliases": [
+      "strangler fig pattern",
+      "strangler pattern",
+      "strangler application"
+     ]
+    },
+    {
+     "name": "sidecar",
+     "aliases": [
+      "sidecar pattern"
+     ]
+    },
+    {
+     "name": "ambassador",
+     "aliases": [
+      "ambassador pattern"
+     ]
+    },
+    {
+     "name": "bulkhead",
+     "aliases": [
+      "bulkhead pattern"
+     ]
+    },
+    {
+     "name": "anti-corruption layer",
+     "aliases": [
+      "anticorruption layer",
+      "ACL pattern"
+     ]
+    },
+    {
+     "name": "backends for frontends",
+     "aliases": [
+      "BFF",
+      "backend for frontend"
+     ]
+    },
+    {
+     "name": "gateway aggregation",
+     "aliases": [
+      "gateway aggregation pattern"
+     ]
+    },
+    {
+     "name": "competing consumers",
+     "aliases": [
+      "competing consumers pattern"
+     ]
+    },
+    {
+     "name": "valet key",
+     "aliases": [
+      "valet key pattern"
+     ]
+    },
+    {
+     "name": "deployment stamps",
+     "aliases": [
+      "deployment stamp",
+      "stamp pattern"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/architecture-center",
+     "path": "docs/patterns",
+     "why": "Azure cloud design patterns catalogue, one file per pattern"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+     "path": "",
+     "why": "index of the same catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html",
+     "path": "",
+     "why": "AWS cloud design patterns list"
+    }
+   ]
+  },
+  {
+   "kind": "Microservice architecture patterns",
+   "why": "The microservices pattern language lives on practitioner sites and books, not in a Wikipedia category or in kernel/database source trees.",
+   "answers": [
+    {
+     "name": "API gateway",
+     "aliases": [
+      "API gateway pattern"
+     ]
+    },
+    {
+     "name": "saga",
+     "aliases": [
+      "saga pattern"
+     ]
+    },
+    {
+     "name": "database per service",
+     "aliases": [
+      "database-per-service"
+     ]
+    },
+    {
+     "name": "transactional outbox",
+     "aliases": [
+      "outbox pattern",
+      "outbox"
+     ]
+    },
+    {
+     "name": "service mesh",
+     "aliases": []
+    },
+    {
+     "name": "service registry",
+     "aliases": [
+      "service discovery"
+     ]
+    },
+    {
+     "name": "modular monolith",
+     "aliases": [
+      "modulith"
+     ]
+    },
+    {
+     "name": "shared database",
+     "aliases": [
+      "shared database pattern",
+      "integration database"
+     ]
+    },
+    {
+     "name": "self-contained system",
+     "aliases": [
+      "SCS",
+      "self-contained systems"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://microservices.io/patterns/index.html",
+     "path": "",
+     "why": "Richardson's microservice pattern language index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://scs-architecture.org/",
+     "path": "",
+     "why": "defines self-contained systems"
+    }
+   ]
+  },
+  {
+   "kind": "POSA networked and concurrent object patterns",
+   "why": "POSA volumes 2 to 4 are books, and only a handful of their patterns have Wikipedia articles in the harvested category.",
+   "answers": [
+    {
+     "name": "proactor",
+     "aliases": [
+      "proactor pattern"
+     ]
+    },
+    {
+     "name": "half-sync/half-async",
+     "aliases": [
+      "half-sync half-async"
+     ]
+    },
+    {
+     "name": "active object",
+     "aliases": [
+      "active object pattern",
+      "actor-object"
+     ]
+    },
+    {
+     "name": "acceptor-connector",
+     "aliases": [
+      "acceptor connector"
+     ]
+    },
+    {
+     "name": "broker",
+     "aliases": [
+      "broker pattern",
+      "broker architecture"
+     ]
+    },
+    {
+     "name": "presentation-abstraction-control",
+     "aliases": [
+      "PAC",
+      "presentation abstraction control"
+     ]
+    },
+    {
+     "name": "reflection",
+     "aliases": [
+      "reflection pattern",
+      "meta-level architecture"
+     ]
+    },
+    {
+     "name": "interceptor",
+     "aliases": [
+      "interceptor pattern"
+     ]
+    },
+    {
+     "name": "monitor object",
+     "aliases": [
+      "monitor object pattern"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software design patterns",
+     "path": "",
+     "why": "holds proactor, active object and PAC articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pattern-Oriented_Software_Architecture",
+     "path": "",
+     "why": "lists POSA volumes and their patterns"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+     "path": "",
+     "why": "Schmidt's POSA2 pattern pages"
+    }
+   ]
+  },
+  {
+   "kind": "Front-end and mobile UI architectures",
+   "why": "UI architectures come from web, mobile and framework communities, and none of the C source trees or the single category covers them.",
+   "answers": [
+    {
+     "name": "Flux",
+     "aliases": [
+      "Flux architecture"
+     ]
+    },
+    {
+     "name": "The Elm Architecture",
+     "aliases": [
+      "TEA",
+      "Elm architecture"
+     ]
+    },
+    {
+     "name": "micro-frontends",
+     "aliases": [
+      "micro frontends",
+      "microfrontends"
+     ]
+    },
+    {
+     "name": "islands architecture",
+     "aliases": [
+      "component islands",
+      "islands"
+     ]
+    },
+    {
+     "name": "Jamstack",
+     "aliases": [
+      "JAMstack"
+     ]
+    },
+    {
+     "name": "VIPER",
+     "aliases": []
+    },
+    {
+     "name": "model-view-intent",
+     "aliases": [
+      "MVI"
+     ]
+    },
+    {
+     "name": "presentation model",
+     "aliases": []
+    },
+    {
+     "name": "BLoC",
+     "aliases": [
+      "business logic component"
+     ]
+    },
+    {
+     "name": "hierarchical model-view-controller",
+     "aliases": [
+      "HMVC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/eaaDev/uiArchs.html",
+     "path": "",
+     "why": "Fowler's survey of GUI architectures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/articles/micro-frontends.html",
+     "path": "",
+     "why": "names micro-frontends"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "",
+     "why": "names Flux and related architectures"
+    }
+   ]
+  },
+  {
+   "kind": "Data platform architectures",
+   "why": "Recent data-engineering architectures are named in vendor and practitioner writing, which a 2000s-era category and system source code do not reach.",
+   "answers": [
+    {
+     "name": "data mesh",
+     "aliases": []
+    },
+    {
+     "name": "data lakehouse",
+     "aliases": [
+      "lakehouse"
+     ]
+    },
+    {
+     "name": "medallion architecture",
+     "aliases": [
+      "bronze silver gold",
+      "multi-hop architecture"
+     ]
+    },
+    {
+     "name": "data vault",
+     "aliases": [
+      "data vault modeling",
+      "data vault 2.0"
+     ]
+    },
+    {
+     "name": "data fabric",
+     "aliases": []
+    },
+    {
+     "name": "zeta architecture",
+     "aliases": []
+    },
+    {
+     "name": "delta architecture",
+     "aliases": []
+    },
+    {
+     "name": "hub and spoke data warehouse",
+     "aliases": [
+      "Inmon architecture",
+      "corporate information factory"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/articles/data-mesh-principles.html",
+     "path": "",
+     "why": "defines data mesh"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/",
+     "path": "",
+     "why": "Azure data architecture guide names data styles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.databricks.com/glossary/medallion-architecture",
+     "path": "",
+     "why": "defines medallion and lakehouse"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise application and DDD structural patterns",
+   "why": "Fowler's PoEAA and the domain-driven design literature are book catalogues, so their system-shape patterns are missing from the category and the code trees.",
+   "answers": [
+    {
+     "name": "domain model",
+     "aliases": [
+      "domain model pattern"
+     ]
+    },
+    {
+     "name": "transaction script",
+     "aliases": []
+    },
+    {
+     "name": "table module",
+     "aliases": []
+    },
+    {
+     "name": "service layer",
+     "aliases": []
+    },
+    {
+     "name": "vertical slice architecture",
+     "aliases": [
+      "vertical slices"
+     ]
+    },
+    {
+     "name": "functional core, imperative shell",
+     "aliases": [
+      "functional core imperative shell"
+     ]
+    },
+    {
+     "name": "data, context and interaction",
+     "aliases": [
+      "DCI"
+     ]
+    },
+    {
+     "name": "naked objects",
+     "aliases": [
+      "naked objects pattern"
+     ]
+    },
+    {
+     "name": "bounded context",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/eaaCatalog/",
+     "path": "",
+     "why": "PoEAA catalogue index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.domainlanguage.com/ddd/reference/",
+     "path": "",
+     "why": "Evans's DDD pattern reference"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise integration architectures",
+   "why": "Hohpe and Woolf's integration catalogue and ESB-era vendor material sit outside Wikipedia's pattern category and outside systems code.",
+   "answers": [
+    {
+     "name": "enterprise service bus",
+     "aliases": [
+      "ESB"
+     ]
+    },
+    {
+     "name": "message bus",
+     "aliases": []
+    },
+    {
+     "name": "hub and spoke",
+     "aliases": [
+      "hub-and-spoke"
+     ]
+    },
+    {
+     "name": "point-to-point integration",
+     "aliases": [
+      "point-to-point"
+     ]
+    },
+    {
+     "name": "process manager",
+     "aliases": []
+    },
+    {
+     "name": "canonical data model",
+     "aliases": [
+      "CDM"
+     ]
+    },
+    {
+     "name": "message broker",
+     "aliases": []
+    },
+    {
+     "name": "event-carried state transfer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/",
+     "path": "",
+     "why": "EIP catalogue index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/articles/201701-event-driven.html",
+     "path": "",
+     "why": "names event-carried state transfer"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed-systems replication patterns",
+   "why": "These patterns are documented as named patterns only in recent practitioner catalogues; the kernel and database trees implement them without listing them by name.",
+   "answers": [
+    {
+     "name": "replicated log",
+     "aliases": []
+    },
+    {
+     "name": "write-ahead log",
+     "aliases": [
+      "WAL"
+     ]
+    },
+    {
+     "name": "gossip dissemination",
+     "aliases": [
+      "gossip protocol"
+     ]
+    },
+    {
+     "name": "consistent core",
+     "aliases": []
+    },
+    {
+     "name": "state machine replication",
+     "aliases": [
+      "replicated state machine"
+     ]
+    },
+    {
+     "name": "primary-backup",
+     "aliases": [
+      "primary-backup replication",
+      "active-passive"
+     ]
+    },
+    {
+     "name": "sharding",
+     "aliases": [
+      "fixed partitions",
+      "partitioning"
+     ]
+    },
+    {
+     "name": "quorum",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+     "path": "",
+     "why": "Joshi's catalogue of distributed-systems patterns"
+    }
+   ]
+  }
+ ]
+}

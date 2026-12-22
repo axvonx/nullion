@@ -1,0 +1,576 @@
+{
+ "cid": "x86-instruction",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Condition-code expansions of Jcc, SETcc, CMOVcc, FCMOVcc",
+   "why": "The SDM index lists these families once, as generic 'cc' entries, so the concrete mnemonics players actually type are never listed.",
+   "answers": [
+    {
+     "name": "JNZ",
+     "aliases": [
+      "jnz"
+     ]
+    },
+    {
+     "name": "JNE",
+     "aliases": [
+      "jne"
+     ]
+    },
+    {
+     "name": "JGE",
+     "aliases": [
+      "jge"
+     ]
+    },
+    {
+     "name": "JNAE",
+     "aliases": [
+      "jnae"
+     ]
+    },
+    {
+     "name": "SETNZ",
+     "aliases": [
+      "setnz"
+     ]
+    },
+    {
+     "name": "SETBE",
+     "aliases": [
+      "setbe"
+     ]
+    },
+    {
+     "name": "CMOVNE",
+     "aliases": [
+      "cmovne"
+     ]
+    },
+    {
+     "name": "CMOVGE",
+     "aliases": [
+      "cmovge"
+     ]
+    },
+    {
+     "name": "FCMOVNBE",
+     "aliases": [
+      "fcmovnbe"
+     ]
+    },
+    {
+     "name": "JRCXZ",
+     "aliases": [
+      "jrcxz"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch",
+     "path": "x86/x86.csv",
+     "why": "one row per concrete mnemonic"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.felixcloutier.com/x86/jcc",
+     "path": "",
+     "why": "Jcc page lists every condition mnemonic"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/uops-instructions.xml",
+     "path": "",
+     "why": "per-mnemonic instruction entries"
+    }
+   ]
+  },
+  {
+   "kind": "AMD-only extensions (3DNow!, SSE4a, XOP, FMA4, TBM, SVM, SEV-SNP)",
+   "why": "The source is Intel's SDM, which omits instructions that only AMD defined.",
+   "answers": [
+    {
+     "name": "FEMMS",
+     "aliases": [
+      "femms"
+     ]
+    },
+    {
+     "name": "PFADD",
+     "aliases": [
+      "pfadd"
+     ]
+    },
+    {
+     "name": "EXTRQ",
+     "aliases": [
+      "extrq"
+     ]
+    },
+    {
+     "name": "INSERTQ",
+     "aliases": [
+      "insertq"
+     ]
+    },
+    {
+     "name": "VPPERM",
+     "aliases": [
+      "vpperm"
+     ]
+    },
+    {
+     "name": "VFMADDPS",
+     "aliases": [
+      "vfmaddps"
+     ]
+    },
+    {
+     "name": "BLCFILL",
+     "aliases": [
+      "blcfill"
+     ]
+    },
+    {
+     "name": "VMRUN",
+     "aliases": [
+      "vmrun"
+     ]
+    },
+    {
+     "name": "CLZERO",
+     "aliases": [
+      "clzero"
+     ]
+    },
+    {
+     "name": "PVALIDATE",
+     "aliases": [
+      "pvalidate"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/nasm",
+     "path": "x86/insns.dat",
+     "why": "NASM instruction table includes AMD extensions"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/X86/X86Instr3DNow.td",
+     "why": "3DNow! definitions"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/X86/X86InstrXOP.td",
+     "why": "XOP and FMA4 definitions"
+    }
+   ]
+  },
+  {
+   "kind": "Members folded into slash-combined SDM headings",
+   "why": "SDM index entries like 'VPBROADCASTB/W/D/Q' or 'VPERMI2B/W/D/Q/PS/PD' are captured as a single string, so the expanded sibling mnemonics are lost.",
+   "answers": [
+    {
+     "name": "VPBROADCASTW",
+     "aliases": [
+      "vpbroadcastw"
+     ]
+    },
+    {
+     "name": "VPERMI2W",
+     "aliases": [
+      "vpermi2w"
+     ]
+    },
+    {
+     "name": "VPERMT2PD",
+     "aliases": [
+      "vpermt2pd"
+     ]
+    },
+    {
+     "name": "VPMOVQB",
+     "aliases": [
+      "vpmovqb"
+     ]
+    },
+    {
+     "name": "VPSRAVW",
+     "aliases": [
+      "vpsravw"
+     ]
+    },
+    {
+     "name": "STOSQ",
+     "aliases": [
+      "stosq"
+     ]
+    },
+    {
+     "name": "LODSW",
+     "aliases": [
+      "lodsw"
+     ]
+    },
+    {
+     "name": "SCASB",
+     "aliases": [
+      "scasb"
+     ]
+    },
+    {
+     "name": "VPCMPUQ",
+     "aliases": [
+      "vpcmpuq"
+     ]
+    },
+    {
+     "name": "KANDNW",
+     "aliases": [
+      "kandnw"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/uops-instructions.xml",
+     "path": "",
+     "why": "lists each expanded mnemonic separately"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang-arch",
+     "path": "x86/x86.csv",
+     "why": "one mnemonic per row"
+    }
+   ]
+  },
+  {
+   "kind": "Third-party and undocumented x86 instructions (VIA PadLock, Cyrix, hidden opcodes)",
+   "why": "Intel's SDM documents neither other vendors' extensions nor Intel's own undocumented opcodes.",
+   "answers": [
+    {
+     "name": "SALC",
+     "aliases": [
+      "setalc",
+      "salc"
+     ]
+    },
+    {
+     "name": "ICEBP",
+     "aliases": [
+      "icebp"
+     ]
+    },
+    {
+     "name": "LOADALL",
+     "aliases": [
+      "loadall"
+     ]
+    },
+    {
+     "name": "UMOV",
+     "aliases": [
+      "umov"
+     ]
+    },
+    {
+     "name": "XSTORE",
+     "aliases": [
+      "xstore",
+      "xstorerng"
+     ]
+    },
+    {
+     "name": "XCRYPTCBC",
+     "aliases": [
+      "xcryptcbc"
+     ]
+    },
+    {
+     "name": "XSHA256",
+     "aliases": [
+      "xsha256"
+     ]
+    },
+    {
+     "name": "MONTMUL",
+     "aliases": [
+      "montmul"
+     ]
+    },
+    {
+     "name": "SMINT",
+     "aliases": [
+      "smint"
+     ]
+    },
+    {
+     "name": "RDSHR",
+     "aliases": [
+      "rdshr"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/nasm",
+     "path": "x86/insns.dat",
+     "why": "lists PadLock, Cyrix and undocumented opcodes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sandpile.org/x86/opc_1.htm",
+     "path": "",
+     "why": "opcode map including undocumented entries"
+    }
+   ]
+  },
+  {
+   "kind": "Removed Intel extensions (MPX, Xeon Phi AVX-512ER/PF/4FMAPS)",
+   "why": "Current SDM editions dropped MPX and the Knights-only AVX-512 subsets, so a present-day index omits them.",
+   "answers": [
+    {
+     "name": "BNDMK",
+     "aliases": [
+      "bndmk"
+     ]
+    },
+    {
+     "name": "BNDCL",
+     "aliases": [
+      "bndcl"
+     ]
+    },
+    {
+     "name": "BNDLDX",
+     "aliases": [
+      "bndldx"
+     ]
+    },
+    {
+     "name": "BNDSTX",
+     "aliases": [
+      "bndstx"
+     ]
+    },
+    {
+     "name": "VEXP2PD",
+     "aliases": [
+      "vexp2pd"
+     ]
+    },
+    {
+     "name": "VRCP28PS",
+     "aliases": [
+      "vrcp28ps"
+     ]
+    },
+    {
+     "name": "VRSQRT28PD",
+     "aliases": [
+      "vrsqrt28pd"
+     ]
+    },
+    {
+     "name": "VGATHERPF0DPS",
+     "aliases": [
+      "vgatherpf0dps"
+     ]
+    },
+    {
+     "name": "V4FMADDPS",
+     "aliases": [
+      "v4fmaddps"
+     ]
+    },
+    {
+     "name": "PREFETCHWT1",
+     "aliases": [
+      "prefetchwt1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/nasm",
+     "path": "x86/insns.dat",
+     "why": "retains MPX and AVX512ER/PF/4FMAPS entries"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/X86/X86InstrAVX512.td",
+     "why": "ER/PF/4FMAPS definitions"
+    }
+   ]
+  },
+  {
+   "kind": "AT&T/GNU assembler spellings",
+   "why": "The SDM uses only Intel syntax, so suffixed GAS forms that many programmers type are never listed.",
+   "answers": [
+    {
+     "name": "CLTQ",
+     "aliases": [
+      "cltq"
+     ]
+    },
+    {
+     "name": "CQTO",
+     "aliases": [
+      "cqto"
+     ]
+    },
+    {
+     "name": "CWTL",
+     "aliases": [
+      "cwtl"
+     ]
+    },
+    {
+     "name": "CLTD",
+     "aliases": [
+      "cltd"
+     ]
+    },
+    {
+     "name": "CBTW",
+     "aliases": [
+      "cbtw"
+     ]
+    },
+    {
+     "name": "MOVZBL",
+     "aliases": [
+      "movzbl"
+     ]
+    },
+    {
+     "name": "MOVSLQ",
+     "aliases": [
+      "movslq"
+     ]
+    },
+    {
+     "name": "MOVABSQ",
+     "aliases": [
+      "movabs",
+      "movabsq"
+     ]
+    },
+    {
+     "name": "MOVL",
+     "aliases": [
+      "movl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch",
+     "path": "x86/x86.csv",
+     "why": "has a GNU-syntax mnemonic column"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/test/MC/X86",
+     "why": "AT&T-syntax assembler tests"
+    }
+   ]
+  },
+  {
+   "kind": "Recent extensions not yet in the SDM (APX, AVX10.2, MSR-list instructions)",
+   "why": "New instructions first appear in Intel's separate future-extensions and APX specs, before they are merged into the SDM.",
+   "answers": [
+    {
+     "name": "PUSH2",
+     "aliases": [
+      "push2"
+     ]
+    },
+    {
+     "name": "POP2",
+     "aliases": [
+      "pop2"
+     ]
+    },
+    {
+     "name": "PUSHP",
+     "aliases": [
+      "pushp"
+     ]
+    },
+    {
+     "name": "POPP",
+     "aliases": [
+      "popp"
+     ]
+    },
+    {
+     "name": "JMPABS",
+     "aliases": [
+      "jmpabs"
+     ]
+    },
+    {
+     "name": "URDMSR",
+     "aliases": [
+      "urdmsr"
+     ]
+    },
+    {
+     "name": "UWRMSR",
+     "aliases": [
+      "uwrmsr"
+     ]
+    },
+    {
+     "name": "VMINMAXPS",
+     "aliases": [
+      "vminmaxps"
+     ]
+    },
+    {
+     "name": "VCVTTPS2IBS",
+     "aliases": [
+      "vcvttps2ibs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/test/MC/X86/apx",
+     "why": "APX assembler tests"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/X86/X86InstrAVX10.td",
+     "why": "AVX10.2 definitions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.intel.com/content/www/us/en/developer/articles/technical/advanced-performance-extensions-apx.html",
+     "path": "",
+     "why": "APX specification"
+    }
+   ]
+  }
+ ]
+}

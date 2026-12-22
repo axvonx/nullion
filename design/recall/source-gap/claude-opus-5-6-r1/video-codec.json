@@ -1,0 +1,522 @@
+{
+ "cid": "video-codec",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Broadcast, camera and mezzanine codecs known by brand name",
+   "why": "FFmpeg and VLC name files after the underlying bitstream (dv, mpeg2, h264, dnxhd), so vendor tape and camera brand names and undecoded camera raw formats never appear.",
+   "answers": [
+    {
+     "name": "XAVC",
+     "aliases": [
+      "Sony XAVC",
+      "XAVC S",
+      "XAVC-S"
+     ]
+    },
+    {
+     "name": "XDCAM HD422",
+     "aliases": [
+      "XDCAM",
+      "XDCAM HD",
+      "XDCAM EX"
+     ]
+    },
+    {
+     "name": "AVC-Intra",
+     "aliases": [
+      "AVC Intra",
+      "AVCIntra",
+      "AVC-Intra 100"
+     ]
+    },
+    {
+     "name": "DVCPRO HD",
+     "aliases": [
+      "DVCPRO",
+      "DVCPRO50",
+      "DVCPROHD"
+     ]
+    },
+    {
+     "name": "HDCAM",
+     "aliases": [
+      "HDCAM SR",
+      "Sony HDCAM"
+     ]
+    },
+    {
+     "name": "Blackmagic RAW",
+     "aliases": [
+      "BRAW",
+      "Blackmagic Raw"
+     ]
+    },
+    {
+     "name": "REDCODE",
+     "aliases": [
+      "REDCODE RAW",
+      "R3D",
+      "Redcode"
+     ]
+    },
+    {
+     "name": "Digital Betacam",
+     "aliases": [
+      "Digibeta",
+      "DigiBeta"
+     ]
+    },
+    {
+     "name": "AVCHD",
+     "aliases": [
+      "Advanced Video Coding High Definition"
+     ]
+    },
+    {
+     "name": "Canon Cinema RAW Light",
+     "aliases": [
+      "Cinema RAW Light",
+      "CRM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video codecs",
+     "path": "",
+     "why": "codec articles including production brands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "lists video codecs by family and vendor"
+    },
+    {
+     "kind": "github",
+     "ref": "MediaArea/MediaInfoLib",
+     "path": "Source/Resource/Text/DataBase/CodecID_Video_Mpeg4.csv",
+     "why": "maps MP4/MOV codec IDs to commercial names"
+    }
+   ]
+  },
+  {
+   "kind": "Encoder products and implementations",
+   "why": "The listings are file names of decoders and wrappers, so only encoders that FFmpeg or VLC link to can appear, not standalone or commercial encoder products.",
+   "answers": [
+    {
+     "name": "SVT-HEVC",
+     "aliases": [
+      "Scalable Video Technology for HEVC"
+     ]
+    },
+    {
+     "name": "SVT-VP9",
+     "aliases": [
+      "Scalable Video Technology for VP9"
+     ]
+    },
+    {
+     "name": "VVenC",
+     "aliases": [
+      "Fraunhofer VVenC",
+      "Fraunhofer Versatile Video Encoder"
+     ]
+    },
+    {
+     "name": "uvg266",
+     "aliases": [
+      "uvg 266"
+     ]
+    },
+    {
+     "name": "Turing codec",
+     "aliases": [
+      "BBC Turing codec",
+      "Turing"
+     ]
+    },
+    {
+     "name": "MainConcept",
+     "aliases": [
+      "MainConcept H.264",
+      "MainConcept HEVC"
+     ]
+    },
+    {
+     "name": "CoreAVC",
+     "aliases": [
+      "Core AVC"
+     ]
+    },
+    {
+     "name": "Nero Digital",
+     "aliases": [
+      "Nero Digital Video"
+     ]
+    },
+    {
+     "name": "3ivx",
+     "aliases": [
+      "3ivx MPEG-4"
+     ]
+    },
+    {
+     "name": "Beamr 5",
+     "aliases": [
+      "Beamr",
+      "Beamr5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+     "path": "",
+     "why": "table of codec implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
+     "path": "",
+     "why": "HEVC encoder and decoder products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video codecs",
+     "path": "",
+     "why": "articles on codec software"
+    }
+   ]
+  },
+  {
+   "kind": "Windows VfW-era codecs with no open decoder",
+   "why": "FFmpeg only has a file where someone reverse-engineered or was given the format, so closed AVI codecs with only a binary driver are absent.",
+   "answers": [
+    {
+     "name": "MSU Lossless Video Codec",
+     "aliases": [
+      "MSU Lossless",
+      "MSU codec"
+     ]
+    },
+    {
+     "name": "CorePNG",
+     "aliases": [
+      "Core PNG"
+     ]
+    },
+    {
+     "name": "SheerVideo",
+     "aliases": [
+      "Sheer Video",
+      "BitJazz SheerVideo"
+     ]
+    },
+    {
+     "name": "VDOWave",
+     "aliases": [
+      "VDOLive",
+      "VDOnet VDOWave"
+     ]
+    },
+    {
+     "name": "ClearVideo",
+     "aliases": [
+      "Iterated Systems ClearVideo",
+      "Clear Video"
+     ]
+    },
+    {
+     "name": "Alparysoft Lossless Video Codec",
+     "aliases": [
+      "Alparysoft",
+      "Alpary"
+     ]
+    },
+    {
+     "name": "PICVideo MJPEG",
+     "aliases": [
+      "PICVideo",
+      "Pegasus PICVideo"
+     ]
+    },
+    {
+     "name": "YULS",
+     "aliases": [
+      "YUV Lossless"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.multimedia.cx/index.php/Category:Video_Codecs",
+     "path": "",
+     "why": "MultimediaWiki index including undecoded codecs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://fourcc.org/codecs.php",
+     "path": "",
+     "why": "registry of FourCC codes with vendors"
+    },
+    {
+     "kind": "github",
+     "ref": "MediaArea/MediaInfoLib",
+     "path": "Source/Resource/Text/DataBase/CodecID_Video_Riff.csv",
+     "why": "AVI FourCC to codec name table"
+    }
+   ]
+  },
+  {
+   "kind": "National, regional and royalty-free standards under their formal names",
+   "why": "Source files use short project names, so formal standard numbers and standards without a decoder in either project are not listed.",
+   "answers": [
+    {
+     "name": "MPEG-5 Part 2",
+     "aliases": [
+      "LCEVC",
+      "Low Complexity Enhancement Video Coding"
+     ]
+    },
+    {
+     "name": "Internet Video Coding",
+     "aliases": [
+      "IVC",
+      "MPEG-4 Part 33"
+     ]
+    },
+    {
+     "name": "Web Video Coding",
+     "aliases": [
+      "WVC",
+      "WebVC",
+      "MPEG-4 Part 29"
+     ]
+    },
+    {
+     "name": "SVAC",
+     "aliases": [
+      "Surveillance Video and Audio Coding",
+      "GB/T 25724"
+     ]
+    },
+    {
+     "name": "H.120",
+     "aliases": [
+      "ITU-T H.120",
+      "CCITT H.120"
+     ]
+    },
+    {
+     "name": "VC-2",
+     "aliases": [
+      "SMPTE VC-2",
+      "SMPTE ST 2042",
+      "Dirac Pro"
+     ]
+    },
+    {
+     "name": "VC-5",
+     "aliases": [
+      "SMPTE VC-5",
+      "SMPTE ST 2073"
+     ]
+    },
+    {
+     "name": "VC-6",
+     "aliases": [
+      "SMPTE VC-6",
+      "SMPTE ST 2117"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Video_coding_format",
+     "path": "",
+     "why": "tables of video coding standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video compression",
+     "path": "",
+     "why": "standards and format articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "groups codecs by standards body"
+    }
+   ]
+  },
+  {
+   "kind": "Extensions and profiles of standards with their own names",
+   "why": "Scalable, multiview, screen-content and vendor variants are handled inside the parent decoder or ignored, so they get no file of their own.",
+   "answers": [
+    {
+     "name": "Scalable Video Coding",
+     "aliases": [
+      "SVC",
+      "H.264/SVC",
+      "H.264 SVC"
+     ]
+    },
+    {
+     "name": "Multiview Video Coding",
+     "aliases": [
+      "MVC",
+      "H.264/MVC",
+      "MPEG-4 MVC"
+     ]
+    },
+    {
+     "name": "MV-HEVC",
+     "aliases": [
+      "Multiview HEVC",
+      "Multi-view HEVC"
+     ]
+    },
+    {
+     "name": "SHVC",
+     "aliases": [
+      "Scalable HEVC",
+      "Scalable High Efficiency Video Coding"
+     ]
+    },
+    {
+     "name": "3D-HEVC",
+     "aliases": [
+      "3D HEVC"
+     ]
+    },
+    {
+     "name": "HEVC-SCC",
+     "aliases": [
+      "HEVC Screen Content Coding",
+      "SCC"
+     ]
+    },
+    {
+     "name": "X-H264UC",
+     "aliases": [
+      "H.264 UC",
+      "H264UC"
+     ]
+    },
+    {
+     "name": "MPEG Immersive Video",
+     "aliases": [
+      "MIV",
+      "MPEG-I Part 12"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video compression",
+     "path": "",
+     "why": "includes extension articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+     "path": "",
+     "why": "sections on the HEVC extensions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Advanced_Video_Coding",
+     "path": "",
+     "why": "covers SVC, MVC and the profiles"
+    }
+   ]
+  },
+  {
+   "kind": "Recent, experimental and neural codecs",
+   "why": "Research codecs and new formats have no stable decoder in FFmpeg or VLC, and learned codecs live in separate research repositories.",
+   "answers": [
+    {
+     "name": "AV2",
+     "aliases": [
+      "AOMedia Video 2"
+     ]
+    },
+    {
+     "name": "Daala",
+     "aliases": [
+      "Xiph Daala"
+     ]
+    },
+    {
+     "name": "Thor",
+     "aliases": [
+      "Cisco Thor",
+      "Thor video codec"
+     ]
+    },
+    {
+     "name": "VP10",
+     "aliases": [
+      "Google VP10"
+     ]
+    },
+    {
+     "name": "Enhanced Compression Model",
+     "aliases": [
+      "ECM"
+     ]
+    },
+    {
+     "name": "DCVC",
+     "aliases": [
+      "Deep Contextual Video Compression",
+      "DCVC-DC",
+      "DCVC-FM",
+      "DCVC-RT"
+     ]
+    },
+    {
+     "name": "DVC",
+     "aliases": [
+      "Deep Video Compression"
+     ]
+    },
+    {
+     "name": "NeRV",
+     "aliases": [
+      "Neural Representations for Videos"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AV1",
+     "path": "",
+     "why": "history names Daala, Thor, VP10 and AV2"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/DCVC",
+     "path": "README.md",
+     "why": "lists the DCVC family of neural codecs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Open formats",
+     "path": "",
+     "why": "includes royalty-free video formats"
+    }
+   ]
+  }
+ ]
+}

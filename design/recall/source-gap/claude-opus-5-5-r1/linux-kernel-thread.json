@@ -1,0 +1,393 @@
+{
+ "cid": "linux-kernel-thread",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "device-driver and subsystem workers",
+   "why": "The plan lists only mm, fs/jbd2 and the top level of kernel, so thread names created under drivers/ (SCSI, ACPI, USB, ATA, NVMe, input, crypto, char) are never scanned.",
+   "answers": [
+    {
+     "name": "scsi_eh",
+     "aliases": [
+      "scsi error handler"
+     ]
+    },
+    {
+     "name": "kacpid",
+     "aliases": []
+    },
+    {
+     "name": "kacpi_notify",
+     "aliases": []
+    },
+    {
+     "name": "kacpi_hotplug",
+     "aliases": []
+    },
+    {
+     "name": "ata_sff",
+     "aliases": []
+    },
+    {
+     "name": "nvme-wq",
+     "aliases": [
+      "nvme_wq"
+     ]
+    },
+    {
+     "name": "usb-storage",
+     "aliases": [
+      "usb_storage"
+     ]
+    },
+    {
+     "name": "kaluad",
+     "aliases": []
+    },
+    {
+     "name": "hwrng",
+     "aliases": [
+      "khwrngd"
+     ]
+    },
+    {
+     "name": "khvcd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/scsi",
+     "why": "scsi_eh and kaluad thread or workqueue names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/acpi",
+     "why": "kacpid, kacpi_notify, kacpi_hotplug workqueues"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/drivers",
+     "path": "",
+     "why": "grep kthread_run and alloc_workqueue name strings across all drivers"
+    }
+   ]
+  },
+  {
+   "kind": "filesystem and network-filesystem threads",
+   "why": "Only fs/jbd2 is listed, so threads in ext4, xfs, btrfs, gfs2, nfs and sunrpc are missed.",
+   "answers": [
+    {
+     "name": "nfsd",
+     "aliases": []
+    },
+    {
+     "name": "lockd",
+     "aliases": []
+    },
+    {
+     "name": "rpciod",
+     "aliases": []
+    },
+    {
+     "name": "xfsaild",
+     "aliases": []
+    },
+    {
+     "name": "ext4lazyinit",
+     "aliases": []
+    },
+    {
+     "name": "kmmpd",
+     "aliases": []
+    },
+    {
+     "name": "btrfs-cleaner",
+     "aliases": []
+    },
+    {
+     "name": "btrfs-transaction",
+     "aliases": []
+    },
+    {
+     "name": "gfs2_logd",
+     "aliases": []
+    },
+    {
+     "name": "gfs2_quotad",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs",
+     "why": "kthread_run names in ext4, xfs, btrfs, gfs2, nfsd, lockd"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/sunrpc",
+     "why": "rpciod workqueue"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/fs",
+     "path": "",
+     "why": "grep thread and workqueue name strings"
+    }
+   ]
+  },
+  {
+   "kind": "historical 2.2–2.6 era threads",
+   "why": "The plan reads only the current tree, so threads removed before today's source (pre-git or long-deleted subsystems) are not present.",
+   "answers": [
+    {
+     "name": "keventd",
+     "aliases": [
+      "events"
+     ]
+    },
+    {
+     "name": "khubd",
+     "aliases": []
+    },
+    {
+     "name": "khelper",
+     "aliases": []
+    },
+    {
+     "name": "kapmd",
+     "aliases": []
+    },
+    {
+     "name": "kseriod",
+     "aliases": []
+    },
+    {
+     "name": "kflushd",
+     "aliases": []
+    },
+    {
+     "name": "aio",
+     "aliases": []
+    },
+    {
+     "name": "kondemand",
+     "aliases": []
+    },
+    {
+     "name": "knodemgrd",
+     "aliases": []
+    },
+    {
+     "name": "khpsbpkt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://git.kernel.org/pub/scm/linux/kernel/git/tglx/history.git",
+     "path": "",
+     "why": "full pre-2.6.12 history tree containing these thread names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation",
+     "why": "older docs and changelogs mention removed threads"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "",
+     "why": "man pages reference historical daemons such as bdflush and kflushd"
+    }
+   ]
+  },
+  {
+   "kind": "RCU variants and newer core threads",
+   "why": "The kernel listing is type file (top level only), so the kernel/rcu, kernel/sched and kernel/printk subdirectories and recent additions are missed.",
+   "answers": [
+    {
+     "name": "rcu_tasks_kthread",
+     "aliases": []
+    },
+    {
+     "name": "rcu_tasks_rude_kthread",
+     "aliases": []
+    },
+    {
+     "name": "rcu_tasks_trace_kthread",
+     "aliases": []
+    },
+    {
+     "name": "rcuc",
+     "aliases": []
+    },
+    {
+     "name": "rcuog",
+     "aliases": []
+    },
+    {
+     "name": "rcuop",
+     "aliases": []
+    },
+    {
+     "name": "rcub",
+     "aliases": []
+    },
+    {
+     "name": "rcu_bh",
+     "aliases": []
+    },
+    {
+     "name": "cpuhp",
+     "aliases": []
+    },
+    {
+     "name": "psimon",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/rcu",
+     "why": "rcu_tasks, rcuc, rcuog, rcuop, rcub thread names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/sched/psi.c",
+     "why": "psimon thread"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/RCU",
+     "why": "docs naming RCU kthreads"
+    }
+   ]
+  },
+  {
+   "kind": "device-mapper and RAID threads",
+   "why": "drivers/md is outside the listed paths, so dm and md workers never appear.",
+   "answers": [
+    {
+     "name": "kcopyd",
+     "aliases": []
+    },
+    {
+     "name": "kdmflush",
+     "aliases": []
+    },
+    {
+     "name": "kmirrord",
+     "aliases": []
+    },
+    {
+     "name": "kmpathd",
+     "aliases": []
+    },
+    {
+     "name": "kmpath_handlerd",
+     "aliases": []
+    },
+    {
+     "name": "ksnapd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/md",
+     "why": "dm-kcopyd, dm-raid1, dm-mpath workqueue names"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/drivers/md",
+     "path": "",
+     "why": "grep alloc_workqueue names"
+    }
+   ]
+  },
+  {
+   "kind": "virtualization and networking threads",
+   "why": "virt/, drivers/vhost, drivers/xen and net/ are not in the plan.",
+   "answers": [
+    {
+     "name": "vhost",
+     "aliases": []
+    },
+    {
+     "name": "kvm-nx-lpage-recovery",
+     "aliases": []
+    },
+    {
+     "name": "kvm-pit",
+     "aliases": []
+    },
+    {
+     "name": "kvm-irqfd-cleanup",
+     "aliases": []
+    },
+    {
+     "name": "xenwatch",
+     "aliases": []
+    },
+    {
+     "name": "xenbus",
+     "aliases": []
+    },
+    {
+     "name": "napi",
+     "aliases": [
+      "threaded napi"
+     ]
+    },
+    {
+     "name": "ipv6_addrconf",
+     "aliases": []
+    },
+    {
+     "name": "kstrp",
+     "aliases": []
+    },
+    {
+     "name": "krdsd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/kvm",
+     "why": "kvm-nx-lpage-recovery and kvm-pit"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/xen",
+     "why": "xenwatch and xenbus threads"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net",
+     "why": "napi, ipv6_addrconf, kstrp, krdsd names"
+    }
+   ]
+  }
+ ]
+}

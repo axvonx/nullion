@@ -1,4 +1,12 @@
 {
+ "3Dc+": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 3Dc plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AFRC": [
   {
    "source": "model memory",
@@ -231,6 +239,28 @@
    "when": "2026-12-21"
   }
  ],
+ "BCPack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Xbox BCPack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BTC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Texture_compression",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Block Truncation Coding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Block Truncation Coding": [
   {
    "source": "model memory",
@@ -239,12 +269,40 @@
    "when": "2026-12-21"
   }
  ],
+ "CCS": [
+  {
+   "source": "github:torvalds/linux include/uapi/drm/drm_fourcc.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CCS_E, Color Control Surface, Intel CCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CMPR": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CTX1": [
+  {
+   "source": "github:xenia-project/xenia src/xenia/gpu/xenos.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Xbox 360 CTX1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Color Cell Compression": [
@@ -281,6 +339,20 @@
    "when": "2026-12-07"
   }
  ],
+ "DCC": [
+  {
+   "source": "github:torvalds/linux include/uapi/drm/drm_fourcc.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD DCC, Delta Color Compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DXT1": [
   {
    "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
@@ -301,12 +373,40 @@
    "when": "2026-12-07"
   }
  ],
+ "DXT3A": [
+  {
+   "source": "github:xenia-project/xenia src/xenia/gpu/xenos.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Xbox 360 DXT3A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DXT5 YCoCg": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DXV": [
+  {
+   "source": "github:FFmpeg/FFmpeg libavcodec/codec_desc.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DXV3, Resolume DXV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Dreamcast VQ": [
@@ -355,6 +455,18 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://www.3dbrew.org/wiki/GPU/Internal_Registers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 3DS ETC1A4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ETC2": [
@@ -409,12 +521,84 @@
    "when": "2026-12-07"
   }
  ],
+ "GST": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Texture_compression",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GPU-decodable Supercompressed Textures",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hap": [
+  {
+   "source": "github:FFmpeg/FFmpeg libavcodec/codec_desc.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:Vidvox/hap documentation/HapVideoDRAFT.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HAP codec, Vidvox Hap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Narrow Channel Compression": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3dfx NCC, NCC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Neural Texture Block Compression": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NTBC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NotchLC": [
+  {
+   "source": "github:FFmpeg/FFmpeg libavcodec/codec_desc.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Notch LC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PACKMAN": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "PVRIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PVRIC4, PowerVR Image Compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PVRTC": [
@@ -431,12 +615,82 @@
    "when": "2026-12-21"
   }
  ],
+ "PowerVR VQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dreamcast VQ, VQ texture compression, Vector quantization texture compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RGBD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RGBD encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RXGB": [
+  {
+   "source": "github:FFmpeg/FFmpeg libavcodec/dds.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Doom 3 RXGB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TREC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Talisman TREC, Texture and Rendering Engine Compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tex4x4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 4x4-texel compressed texture, Nintendo DS 4x4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Texture Set Neural Compression": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intel TSNC, TSNC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UASTC HDR": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "UBWC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Qualcomm UBWC, Universal Bandwidth Compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called vector quantization texture compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VQ texture": [
@@ -447,12 +701,34 @@
    "when": "2026-12-06"
   }
  ],
+ "VTC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NV_texture_compression_vtc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "XUASTC": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "XUASTC LDR": [
+  {
+   "source": "github:BinomialLLC/basis_universal README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XUASTC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Xbox 360 CTX1": [

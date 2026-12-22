@@ -1,0 +1,587 @@
+{
+ "cid": "bootloader",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Microcontroller and IoT bootloaders",
+   "why": "Linux distro boot categories package PC and server loaders, not firmware-level loaders flashed onto MCUs.",
+   "answers": [
+    {
+     "name": "MCUboot",
+     "aliases": [
+      "mcu boot"
+     ]
+    },
+    {
+     "name": "Optiboot",
+     "aliases": [
+      "opti boot",
+      "Arduino bootloader"
+     ]
+    },
+    {
+     "name": "TinyUF2",
+     "aliases": [
+      "tiny uf2"
+     ]
+    },
+    {
+     "name": "Micronucleus",
+     "aliases": [
+      "micronucleus bootloader"
+     ]
+    },
+    {
+     "name": "Caterina",
+     "aliases": [
+      "Arduino Leonardo bootloader"
+     ]
+    },
+    {
+     "name": "wolfBoot",
+     "aliases": [
+      "wolf boot"
+     ]
+    },
+    {
+     "name": "OpenBLT",
+     "aliases": [
+      "open blt"
+     ]
+    },
+    {
+     "name": "Katapult",
+     "aliases": [
+      "CanBoot"
+     ]
+    },
+    {
+     "name": "USBaspLoader",
+     "aliases": [
+      "usbasp loader"
+     ]
+    },
+    {
+     "name": "HID Bootloader",
+     "aliases": [
+      "STM32 HID Bootloader"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.platformio.org/en/latest/platforms/atmelavr.html",
+     "path": "",
+     "why": "lists AVR bootloaders"
+    },
+    {
+     "kind": "github",
+     "ref": "MCUdude/MiniCore",
+     "path": "README.md",
+     "why": "AVR core naming its bootloaders"
+    },
+    {
+     "kind": "github",
+     "ref": "qmk/qmk_firmware",
+     "path": "docs/flashing.md",
+     "why": "enumerates keyboard MCU bootloaders"
+    }
+   ]
+  },
+  {
+   "kind": "Phone and tablet bootloaders",
+   "why": "Handset loaders ship inside vendor images or Android trees, never as distro packages.",
+   "answers": [
+    {
+     "name": "Little Kernel",
+     "aliases": [
+      "LK",
+      "lk bootloader"
+     ]
+    },
+    {
+     "name": "ABL",
+     "aliases": [
+      "Android Bootloader",
+      "Qualcomm ABL"
+     ]
+    },
+    {
+     "name": "iBoot",
+     "aliases": [
+      "Apple iBoot"
+     ]
+    },
+    {
+     "name": "LLB",
+     "aliases": [
+      "Low-Level Bootloader",
+      "Low Level Bootloader"
+     ]
+    },
+    {
+     "name": "HBOOT",
+     "aliases": [
+      "HTC HBOOT"
+     ]
+    },
+    {
+     "name": "S-Boot",
+     "aliases": [
+      "SBOOT",
+      "Samsung S-Boot"
+     ]
+    },
+    {
+     "name": "lk2nd",
+     "aliases": [
+      "lk 2nd"
+     ]
+    },
+    {
+     "name": "EFIDroid",
+     "aliases": [
+      "efi droid"
+     ]
+    },
+    {
+     "name": "openiBoot",
+     "aliases": [
+      "open iboot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.postmarketos.org/wiki/Category:Bootloader",
+     "path": "",
+     "why": "phone loader pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.theiphonewiki.com/wiki/Bootchain",
+     "path": "",
+     "why": "Apple boot stages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Boot loaders",
+     "path": "",
+     "why": "includes mobile loaders"
+    }
+   ]
+  },
+  {
+   "kind": "DOS and Windows-era third-party boot managers",
+   "why": "Shareware, freeware and commercial PC tools were never packaged by Linux distros.",
+   "answers": [
+    {
+     "name": "BootMagic",
+     "aliases": [
+      "PowerQuest BootMagic",
+      "Boot Magic"
+     ]
+    },
+    {
+     "name": "System Commander",
+     "aliases": [
+      "V Communications System Commander"
+     ]
+    },
+    {
+     "name": "GRUB4DOS",
+     "aliases": [
+      "grub for dos",
+      "grldr"
+     ]
+    },
+    {
+     "name": "GAG",
+     "aliases": [
+      "Graphical Boot Manager",
+      "Gestor de Arranque Grafico"
+     ]
+    },
+    {
+     "name": "XOSL",
+     "aliases": [
+      "Extended Operating System Loader"
+     ]
+    },
+    {
+     "name": "BootIt Next Generation",
+     "aliases": [
+      "BootIt",
+      "BootIt NG",
+      "BootIt Bare Metal"
+     ]
+    },
+    {
+     "name": "Plop Boot Manager",
+     "aliases": [
+      "PLoP",
+      "plpbt"
+     ]
+    },
+    {
+     "name": "Smart Boot Manager",
+     "aliases": [
+      "SBM",
+      "btmgr"
+     ]
+    },
+    {
+     "name": "OS/2 Boot Manager",
+     "aliases": [
+      "IBM Boot Manager"
+     ]
+    },
+    {
+     "name": "Air-Boot",
+     "aliases": [
+      "AiR-BOOT",
+      "airboot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
+     "path": "",
+     "why": "table includes proprietary and DOS-era loaders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Boot loaders",
+     "path": "",
+     "why": "articles on individual managers"
+    }
+   ]
+  },
+  {
+   "kind": "Console and homebrew loaders",
+   "why": "Console scene projects live on GitHub and hobby wikis, outside distro repositories and kernel trees.",
+   "answers": [
+    {
+     "name": "Hekate",
+     "aliases": [
+      "hekate ipl"
+     ]
+    },
+    {
+     "name": "BootMii",
+     "aliases": [
+      "boot mii"
+     ]
+    },
+    {
+     "name": "Luma3DS",
+     "aliases": [
+      "Luma",
+      "AuReiNand"
+     ]
+    },
+    {
+     "name": "fusee",
+     "aliases": [
+      "fusée",
+      "fusee-primary"
+     ]
+    },
+    {
+     "name": "Cromwell",
+     "aliases": [
+      "Xbox Linux Cromwell"
+     ]
+    },
+    {
+     "name": "XeLL",
+     "aliases": [
+      "XeLL Reloaded",
+      "Xenon Linux Loader"
+     ]
+    },
+    {
+     "name": "kboot",
+     "aliases": [
+      "PS3 kboot"
+     ]
+    },
+    {
+     "name": "Gumboot",
+     "aliases": [
+      "gumboot wii"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiibrew.org/wiki/BootMii",
+     "path": "",
+     "why": "Wii loader and related projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://switchbrew.org/wiki/Homebrew_applications",
+     "path": "",
+     "why": "Switch homebrew list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://free60.org/",
+     "path": "",
+     "why": "Xbox 360 Linux loaders"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary Unix, mainframe and workstation loaders",
+   "why": "The only Unix trees used are FreeBSD, illumos and XNU, so loaders of closed or dead systems are absent.",
+   "answers": [
+    {
+     "name": "sash",
+     "aliases": [
+      "IRIX standalone shell",
+      "SGI sash"
+     ]
+    },
+    {
+     "name": "ISL",
+     "aliases": [
+      "Initial System Loader",
+      "HP-UX ISL"
+     ]
+    },
+    {
+     "name": "hpux.efi",
+     "aliases": [
+      "HP-UX boot loader"
+     ]
+    },
+    {
+     "name": "VMB",
+     "aliases": [
+      "VAX primary bootstrap"
+     ]
+    },
+    {
+     "name": "APB",
+     "aliases": [
+      "Alpha Primary Bootstrap",
+      "APB.EXE"
+     ]
+    },
+    {
+     "name": "SYSBOOT",
+     "aliases": [
+      "SYSBOOT.EXE"
+     ]
+    },
+    {
+     "name": "zipl",
+     "aliases": [
+      "z/IPL",
+      "zIPL"
+     ]
+    },
+    {
+     "name": "PALO",
+     "aliases": [
+      "PA-RISC Linux loader"
+     ]
+    },
+    {
+     "name": "ARCLoad",
+     "aliases": [
+      "arc load"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
+     "path": "",
+     "why": "covers non-x86 loaders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.gentoo.org/wiki/Bootloader",
+     "path": "",
+     "why": "lists loaders by architecture"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "historical bootstrap terms"
+    }
+   ]
+  },
+  {
+   "kind": "New UEFI, Rust and hobby-OS loaders",
+   "why": "Recent or niche GitHub projects are often unpackaged, or absent from the older distro snapshots used.",
+   "answers": [
+    {
+     "name": "ZFSBootMenu",
+     "aliases": [
+      "zbm",
+      "zfs boot menu"
+     ]
+    },
+    {
+     "name": "BOOTBOOT",
+     "aliases": [
+      "bootboot loader"
+     ]
+    },
+    {
+     "name": "Lanzaboote",
+     "aliases": [
+      "lanza boote"
+     ]
+    },
+    {
+     "name": "Hyper",
+     "aliases": [
+      "Hyper bootloader",
+      "UltraOS Hyper"
+     ]
+    },
+    {
+     "name": "Easyboot",
+     "aliases": [
+      "easy boot"
+     ]
+    },
+    {
+     "name": "Sprout",
+     "aliases": [
+      "Edera Sprout"
+     ]
+    },
+    {
+     "name": "TomatBoot",
+     "aliases": [
+      "tomat boot"
+     ]
+    },
+    {
+     "name": "m1n1",
+     "aliases": [
+      "Asahi Linux m1n1"
+     ]
+    },
+    {
+     "name": "Simpleboot",
+     "aliases": [
+      "simple boot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.osdev.org/Bootloader",
+     "path": "",
+     "why": "hobby-OS loader overview"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Arch_boot_process",
+     "path": "",
+     "why": "loader comparison table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/bootloader",
+     "path": "",
+     "why": "recent projects by topic"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor SoC and board boot stages",
+   "why": "Silicon vendors ship these in board support packages, and kernel docs mention them only in passing.",
+   "answers": [
+    {
+     "name": "AT91Bootstrap",
+     "aliases": [
+      "at91 bootstrap"
+     ]
+    },
+    {
+     "name": "X-Loader",
+     "aliases": [
+      "xloader",
+      "OMAP X-Loader",
+      "MLO"
+     ]
+    },
+    {
+     "name": "CFE",
+     "aliases": [
+      "Common Firmware Environment",
+      "Broadcom CFE"
+     ]
+    },
+    {
+     "name": "MiniLoader",
+     "aliases": [
+      "Rockchip miniloader"
+     ]
+    },
+    {
+     "name": "FSBL",
+     "aliases": [
+      "First Stage Boot Loader",
+      "Zynq FSBL"
+     ]
+    },
+    {
+     "name": "CBoot",
+     "aliases": [
+      "NVIDIA CBoot"
+     ]
+    },
+    {
+     "name": "nvtboot",
+     "aliases": [
+      "Tegra nvtboot"
+     ]
+    },
+    {
+     "name": "PMON",
+     "aliases": [
+      "PMON2000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "buildroot/buildroot",
+     "path": "boot",
+     "why": "one directory per embedded loader"
+    },
+    {
+     "kind": "url",
+     "ref": "https://openwrt.org/docs/techref/bootloader",
+     "path": "",
+     "why": "lists router bootloaders"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/arch",
+     "path": "",
+     "why": "per-architecture boot notes"
+    }
+   ]
+  }
+ ]
+}

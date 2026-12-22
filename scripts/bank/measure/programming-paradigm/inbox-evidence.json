@@ -516,6 +516,14 @@
    "when": "2026-12-06"
   }
  ],
+ "concurrent programming": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: The bank has 'concurrent programming', and 'concurrent' alone is a standard short form of a paradigm the scope includes (concurrent and message-passing), so the matcher should accept it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
  "constraint imperative programming": [
   {
    "source": "model memory",

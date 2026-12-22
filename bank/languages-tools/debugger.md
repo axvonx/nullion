@@ -23,6 +23,7 @@ id: debugger · domain: languages-tools · status: approved
 - CodeView | Microsoft CodeView | MS CodeView (auto)
 - ADB (auto)
 - crash (auto)
+- Chrome DevTools | Chrome Developer Tools (auto)
 
 ## Memory leak
 - cgdb (auto)
@@ -44,6 +45,7 @@ id: debugger · domain: languages-tools · status: approved
 - Dr. Watson | drwtsn32 | Doctor Watson | Dr.watson postmortem debugger | Drwtsn32.exe | Dwwin.exe | Drwatson.exe | Dwwin (auto)
 - Java Platform Debugger Architecture | JPDA (auto)
 - debugpy (auto)
+- Firefox Developer Tools | Firefox DevTools (auto)
 
 ## Race condition
 - KDbg (auto)

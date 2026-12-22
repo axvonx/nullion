@@ -1,0 +1,735 @@
+{
+ "cid": "character-encoding",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Home computer, console and calculator character sets",
+   "why": "The sources are OS, language-runtime and database conversion tables, which ship no mappings for 8-bit micros or calculators.",
+   "answers": [
+    {
+     "name": "PETSCII",
+     "aliases": [
+      "PET ASCII",
+      "CBM ASCII",
+      "Commodore ASCII"
+     ]
+    },
+    {
+     "name": "ATASCII",
+     "aliases": [
+      "Atari ASCII",
+      "ATARI Standard Code for Information Interchange"
+     ]
+    },
+    {
+     "name": "ZX Spectrum character set",
+     "aliases": [
+      "Spectrum character set",
+      "Sinclair ASCII"
+     ]
+    },
+    {
+     "name": "ZX81 character set",
+     "aliases": [
+      "Sinclair ZX81 character set"
+     ]
+    },
+    {
+     "name": "Amstrad CPC character set",
+     "aliases": [
+      "CPC character set"
+     ]
+    },
+    {
+     "name": "MSX character set",
+     "aliases": [
+      "MSX charset"
+     ]
+    },
+    {
+     "name": "Atari ST character set",
+     "aliases": [
+      "AtariST encoding",
+      "Atari ST charset"
+     ]
+    },
+    {
+     "name": "RISC OS character set",
+     "aliases": [
+      "Acorn RISC OS Latin-1",
+      "RISC OS Latin-1"
+     ]
+    },
+    {
+     "name": "Sharp MZ character set",
+     "aliases": [
+      "SharpSCII"
+     ]
+    },
+    {
+     "name": "TI calculator character sets",
+     "aliases": [
+      "TI-83 character set",
+      "TI-84 character set"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Character sets",
+     "path": "",
+     "why": "articles on individual platform sets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Calculator character sets",
+     "path": "",
+     "why": "calculator sets by vendor"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.kreativekorp.com/charset/",
+     "path": "",
+     "why": "catalogue of legacy platform charsets"
+    }
+   ]
+  },
+  {
+   "kind": "Punched-card, six-bit and early mainframe codes",
+   "why": "These codes predate byte-oriented systems, so modern converter tables have no reason to include them.",
+   "answers": [
+    {
+     "name": "Hollerith code",
+     "aliases": [
+      "Hollerith",
+      "Hollerith card code"
+     ]
+    },
+    {
+     "name": "BCDIC",
+     "aliases": [
+      "BCD (character encoding)",
+      "Binary-Coded Decimal Interchange Code",
+      "IBM BCD code"
+     ]
+    },
+    {
+     "name": "FIELDATA",
+     "aliases": [
+      "Fieldata code"
+     ]
+    },
+    {
+     "name": "CDC display code",
+     "aliases": [
+      "Display code",
+      "CDC 6-bit display code"
+     ]
+    },
+    {
+     "name": "DEC SIXBIT",
+     "aliases": [
+      "SIXBIT",
+      "DEC six-bit code"
+     ]
+    },
+    {
+     "name": "DEC RADIX 50",
+     "aliases": [
+      "RADIX-50",
+      "RAD50",
+      "SQUOZE"
+     ]
+    },
+    {
+     "name": "Six-bit Transcode",
+     "aliases": [
+      "Transcode",
+      "SBT"
+     ]
+    },
+    {
+     "name": "GOST 10859",
+     "aliases": [
+      "GOST 10859-64"
+     ]
+    },
+    {
+     "name": "IBM 026 card code",
+     "aliases": [
+      "026 punch code",
+      "IBM 026"
+     ]
+    },
+    {
+     "name": "IBM 029 card code",
+     "aliases": [
+      "029 punch code",
+      "IBM 029"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+     "path": "",
+     "why": "lists six-bit codes with tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/BCD_(character_encoding)",
+     "path": "",
+     "why": "BCDIC variants and card codes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "historical computing terms"
+    }
+   ]
+  },
+  {
+   "kind": "Local pre-Unicode sets for national scripts",
+   "why": "Grassroots and small-vendor sets were often spread through fonts or DOS drivers and never got into mainstream converter libraries.",
+   "answers": [
+    {
+     "name": "VNI",
+     "aliases": [
+      "VNI encoding",
+      "VNI character set"
+     ]
+    },
+    {
+     "name": "VPS",
+     "aliases": [
+      "VPS encoding",
+      "Vietnamese Professionals Society encoding"
+     ]
+    },
+    {
+     "name": "VIQR",
+     "aliases": [
+      "Vietnamese Quoted-Readable"
+     ]
+    },
+    {
+     "name": "Mazovia encoding",
+     "aliases": [
+      "Mazovia",
+      "CP667",
+      "CP790"
+     ]
+    },
+    {
+     "name": "Kamenický encoding",
+     "aliases": [
+      "Kamenicky encoding",
+      "KEYBCS2",
+      "CP895"
+     ]
+    },
+    {
+     "name": "CWI-2",
+     "aliases": [
+      "CWI encoding",
+      "CWI"
+     ]
+    },
+    {
+     "name": "YUSCII",
+     "aliases": [
+      "JUS I.B1.002",
+      "CROSCII"
+     ]
+    },
+    {
+     "name": "Iran System encoding",
+     "aliases": [
+      "Iran System"
+     ]
+    },
+    {
+     "name": "PASCII",
+     "aliases": [
+      "Perso-Arabic Script Code for Information Interchange"
+     ]
+    },
+    {
+     "name": "Zawgyi",
+     "aliases": [
+      "Zawgyi-One encoding",
+      "Zawgyi encoding"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Character sets",
+     "path": "",
+     "why": "national and regional set articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS code pages",
+     "path": "",
+     "why": "regional DOS sets such as Mazovia and Kamenický"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Character_encodings",
+     "path": "",
+     "why": "navigation list grouped by script and country"
+    }
+   ]
+  },
+  {
+   "kind": "Telegraph and teleprinter codes",
+   "why": "They are electromechanical signalling codes from before computers, outside both software codec tables and most charset documentation.",
+   "answers": [
+    {
+     "name": "Morse code",
+     "aliases": [
+      "International Morse code",
+      "Morse"
+     ]
+    },
+    {
+     "name": "American Morse code",
+     "aliases": [
+      "Railroad Morse"
+     ]
+    },
+    {
+     "name": "Wabun code",
+     "aliases": [
+      "Japanese Morse code",
+      "Wabun Morse"
+     ]
+    },
+    {
+     "name": "Baudot code",
+     "aliases": [
+      "Baudot",
+      "ITA1",
+      "International Telegraph Alphabet No. 1"
+     ]
+    },
+    {
+     "name": "Murray code",
+     "aliases": [
+      "Baudot-Murray code"
+     ]
+    },
+    {
+     "name": "ITA2",
+     "aliases": [
+      "International Telegraph Alphabet No. 2",
+      "CCITT-2"
+     ]
+    },
+    {
+     "name": "ITA3",
+     "aliases": [
+      "International Telegraph Alphabet No. 3",
+      "Van Duuren code"
+     ]
+    },
+    {
+     "name": "Chinese telegraph code",
+     "aliases": [
+      "Chinese commercial code",
+      "CTC"
+     ]
+    },
+    {
+     "name": "SKATS",
+     "aliases": [
+      "Standard Korean Alphabet Transliteration System",
+      "Korean Morse equivalents"
+     ]
+    },
+    {
+     "name": "Russian Morse code",
+     "aliases": [
+      "Cyrillic Morse code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Morse code",
+     "path": "",
+     "why": "Morse variants by language"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Telegraph_code",
+     "path": "",
+     "why": "surveys telegraph codes by era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Baudot_code",
+     "path": "",
+     "why": "Baudot, Murray, ITA1 and ITA2"
+    }
+   ]
+  },
+  {
+   "kind": "Telecom, teletext and broadcast character sets",
+   "why": "They are defined in ETSI, ITU, ARIB and EBU specifications for phones and televisions, not in operating-system charset tables.",
+   "answers": [
+    {
+     "name": "GSM 03.38",
+     "aliases": [
+      "GSM 7-bit",
+      "GSM-7",
+      "3GPP 23.038",
+      "GSM 7-bit default alphabet"
+     ]
+    },
+    {
+     "name": "ITU T.61",
+     "aliases": [
+      "T.61",
+      "Teletex character set",
+      "TeletexString encoding"
+     ]
+    },
+    {
+     "name": "ISO/IEC 6937",
+     "aliases": [
+      "ISO 6937",
+      "ITU T.51",
+      "T.51"
+     ]
+    },
+    {
+     "name": "Teletext character set",
+     "aliases": [
+      "ETS 300 706",
+      "World System Teletext character set"
+     ]
+    },
+    {
+     "name": "ARIB STD-B24 character set",
+     "aliases": [
+      "ARIB STD-B24",
+      "ARIB B24"
+     ]
+    },
+    {
+     "name": "EBU Latin",
+     "aliases": [
+      "RDS character set",
+      "EBU Latin character set"
+     ]
+    },
+    {
+     "name": "CEA-608 character set",
+     "aliases": [
+      "EIA-608 character set",
+      "Line 21 caption character set"
+     ]
+    },
+    {
+     "name": "IA5",
+     "aliases": [
+      "International Alphabet No. 5",
+      "ITU T.50",
+      "International Reference Alphabet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Character sets",
+     "path": "",
+     "why": "includes telecom and broadcast sets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Teletext",
+     "path": "",
+     "why": "teletext standards and sets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+     "path": "",
+     "why": "registered names for telecom-related sets"
+    }
+   ]
+  },
+  {
+   "kind": "Typesetting, PostScript and PDF encodings",
+   "why": "TeX and Adobe encodings live in font and document tooling, not in the text-conversion libraries harvested.",
+   "answers": [
+    {
+     "name": "Cork encoding",
+     "aliases": [
+      "T1 encoding",
+      "TeX T1",
+      "EC encoding"
+     ]
+    },
+    {
+     "name": "OT1",
+     "aliases": [
+      "OT1 encoding",
+      "TeX text encoding",
+      "Computer Modern encoding"
+     ]
+    },
+    {
+     "name": "LY1",
+     "aliases": [
+      "LY1 encoding",
+      "TeX'n'ANSI",
+      "texnansi"
+     ]
+    },
+    {
+     "name": "T2A",
+     "aliases": [
+      "T2A encoding",
+      "TeX Cyrillic encoding"
+     ]
+    },
+    {
+     "name": "TS1",
+     "aliases": [
+      "TS1 encoding",
+      "Text Companion encoding"
+     ]
+    },
+    {
+     "name": "OML encoding",
+     "aliases": [
+      "OML",
+      "TeX math italic encoding"
+     ]
+    },
+    {
+     "name": "Adobe Standard Encoding",
+     "aliases": [
+      "StandardEncoding",
+      "PostScript Standard Encoding"
+     ]
+    },
+    {
+     "name": "PDFDocEncoding",
+     "aliases": [
+      "PDF Doc Encoding"
+     ]
+    },
+    {
+     "name": "PostScript Latin 1 Encoding",
+     "aliases": [
+      "ISOLatin1Encoding"
+     ]
+    },
+    {
+     "name": "MacExpertEncoding",
+     "aliases": [
+      "Mac Expert encoding"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ctan.org/pkg/encguide",
+     "path": "",
+     "why": "guide to LaTeX font encodings"
+    },
+    {
+     "kind": "github",
+     "ref": "latex3/latex2e",
+     "path": "base",
+     "why": "encoding definition sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PostScript_Standard_Encoding",
+     "path": "",
+     "why": "Adobe encoding table and related sets"
+    }
+   ]
+  },
+  {
+   "kind": "Proposed, niche and joke Unicode encoding forms",
+   "why": "Converter tables carry the deployed UTFs, while these exist mainly in RFCs, drafts, technical reports and runtime internals.",
+   "answers": [
+    {
+     "name": "UTF-1",
+     "aliases": [
+      "ISO-10646-UTF-1"
+     ]
+    },
+    {
+     "name": "UTF-5",
+     "aliases": [
+      "UTF5"
+     ]
+    },
+    {
+     "name": "UTF-6",
+     "aliases": [
+      "UTF6"
+     ]
+    },
+    {
+     "name": "UTF-9",
+     "aliases": [
+      "UTF9"
+     ]
+    },
+    {
+     "name": "UTF-18",
+     "aliases": [
+      "UTF18"
+     ]
+    },
+    {
+     "name": "UTF-EBCDIC",
+     "aliases": [
+      "UTFE"
+     ]
+    },
+    {
+     "name": "WTF-8",
+     "aliases": [
+      "Wobbly Transformation Format"
+     ]
+    },
+    {
+     "name": "Modified UTF-8",
+     "aliases": [
+      "MUTF-8",
+      "Java modified UTF-8"
+     ]
+    },
+    {
+     "name": "BOCU-1",
+     "aliases": [
+      "BOCU",
+      "Binary Ordered Compression for Unicode"
+     ]
+    },
+    {
+     "name": "SCSU",
+     "aliases": [
+      "Standard Compression Scheme for Unicode"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unicode Transformation Formats",
+     "path": "",
+     "why": "enumerates UTFs including obscure ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
+     "path": "",
+     "why": "compares deployed and historical forms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "titles of UTF-related RFCs"
+    }
+   ]
+  },
+  {
+   "kind": "Library and bibliographic character sets",
+   "why": "They come from library cataloguing standards and MARC records, a field that operating-system and database converters rarely cover.",
+   "answers": [
+    {
+     "name": "MARC-8",
+     "aliases": [
+      "MARC8",
+      "MARC-8 encoding"
+     ]
+    },
+    {
+     "name": "ANSEL",
+     "aliases": [
+      "ANSI/NISO Z39.47",
+      "Z39.47",
+      "American National Standard for Extended Latin"
+     ]
+    },
+    {
+     "name": "ISO 5426",
+     "aliases": [
+      "ISO 5426:1983"
+     ]
+    },
+    {
+     "name": "ISO 5427",
+     "aliases": [
+      "ISO 5427 Cyrillic"
+     ]
+    },
+    {
+     "name": "ISO 5428",
+     "aliases": [
+      "ISO 5428 Greek"
+     ]
+    },
+    {
+     "name": "ISO 6438",
+     "aliases": [
+      "African coded character set"
+     ]
+    },
+    {
+     "name": "EACC",
+     "aliases": [
+      "East Asian Character Code",
+      "ANSI/NISO Z39.64",
+      "REACC"
+     ]
+    },
+    {
+     "name": "CCCII",
+     "aliases": [
+      "Chinese Character Code for Information Interchange"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.loc.gov/marc/specifications/speccharmarc8.html",
+     "path": "",
+     "why": "MARC-8 component sets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc1345.txt",
+     "path": "",
+     "why": "tables of ISO-registered bibliographic sets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Character sets",
+     "path": "",
+     "why": "articles on library sets"
+    }
+   ]
+  }
+ ]
+}

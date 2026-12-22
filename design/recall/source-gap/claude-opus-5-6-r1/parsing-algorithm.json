@@ -1,0 +1,519 @@
+{
+ "cid": "parsing-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Dependency parsing algorithms from NLP",
+   "why": "The sources cover compiler tools and phrase-structure parsing, while these algorithms build head-dependent trees and are published in computational linguistics.",
+   "answers": [
+    {
+     "name": "Eisner's algorithm",
+     "aliases": [
+      "Eisner algorithm",
+      "Eisner parsing"
+     ]
+    },
+    {
+     "name": "Arc-standard parsing",
+     "aliases": [
+      "arc-standard",
+      "arc-standard transition system"
+     ]
+    },
+    {
+     "name": "Arc-eager parsing",
+     "aliases": [
+      "arc-eager",
+      "Nivre's algorithm",
+      "Nivre arc-eager"
+     ]
+    },
+    {
+     "name": "Arc-hybrid parsing",
+     "aliases": [
+      "arc-hybrid",
+      "arc-hybrid transition system"
+     ]
+    },
+    {
+     "name": "Covington's algorithm",
+     "aliases": [
+      "Covington parsing",
+      "Covington's dependency parsing algorithm"
+     ]
+    },
+    {
+     "name": "Chu-Liu/Edmonds algorithm",
+     "aliases": [
+      "Chu-Liu-Edmonds",
+      "Edmonds' algorithm",
+      "maximum spanning tree parsing",
+      "MST parsing"
+     ]
+    },
+    {
+     "name": "Easy-first parsing",
+     "aliases": [
+      "easy-first",
+      "easy-first dependency parsing"
+     ]
+    },
+    {
+     "name": "Deep biaffine parsing",
+     "aliases": [
+      "biaffine parser",
+      "biaffine dependency parsing",
+      "Dozat-Manning parser"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nltk/nltk",
+     "path": "nltk/parse",
+     "why": "projective, nonprojective and transition parsers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.stanford.edu/~jurafsky/slp3/19.pdf",
+     "path": "",
+     "why": "textbook chapter on dependency parsing"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language parsing",
+     "path": "",
+     "why": "NLP parsing articles"
+    }
+   ]
+  },
+  {
+   "kind": "Modern generalized parsing variants from research papers",
+   "why": "The Wikipedia categories and Bison's docs stop at basic GLR, while the later GLL and GLR refinements live in papers and research tools.",
+   "answers": [
+    {
+     "name": "GLL parsing",
+     "aliases": [
+      "GLL",
+      "generalized LL",
+      "generalised LL parsing"
+     ]
+    },
+    {
+     "name": "RNGLR",
+     "aliases": [
+      "right nulled GLR",
+      "right-nulled generalized LR"
+     ]
+    },
+    {
+     "name": "BRNGLR",
+     "aliases": [
+      "binary right nulled GLR"
+     ]
+    },
+    {
+     "name": "SGLR",
+     "aliases": [
+      "scannerless GLR",
+      "scannerless generalized LR"
+     ]
+    },
+    {
+     "name": "RIGLR",
+     "aliases": [
+      "reduction incorporated GLR",
+      "reduction incorporated generalized LR"
+     ]
+    },
+    {
+     "name": "SRNGLR",
+     "aliases": [
+      "scannerless right nulled GLR"
+     ]
+    },
+    {
+     "name": "ALL(*)",
+     "aliases": [
+      "adaptive LL(*)",
+      "adaptive LL",
+      "ALL star"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "algorithm column per generator"
+    },
+    {
+     "kind": "url",
+     "ref": "https://jeffreykegler.github.io/personal/timeline_v3",
+     "path": "",
+     "why": "annotated history of parsing algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Statistical and weighted parsing algorithms",
+   "why": "The sources treat parsing as exact recognition for programming languages, so probabilistic and best-parse search methods fall outside them.",
+   "answers": [
+    {
+     "name": "Probabilistic CYK",
+     "aliases": [
+      "PCKY",
+      "probabilistic CKY",
+      "Viterbi CKY",
+      "weighted CYK"
+     ]
+    },
+    {
+     "name": "Inside-outside algorithm",
+     "aliases": [
+      "inside-outside",
+      "inside algorithm"
+     ]
+    },
+    {
+     "name": "A* parsing",
+     "aliases": [
+      "A star parsing",
+      "A* chart parsing"
+     ]
+    },
+    {
+     "name": "Stolcke's algorithm",
+     "aliases": [
+      "probabilistic Earley",
+      "Stolcke parser",
+      "Earley-Stolcke"
+     ]
+    },
+    {
+     "name": "Coarse-to-fine parsing",
+     "aliases": [
+      "coarse-to-fine",
+      "coarse-to-fine chart parsing"
+     ]
+    },
+    {
+     "name": "Best-first chart parsing",
+     "aliases": [
+      "best-first parsing"
+     ]
+    },
+    {
+     "name": "Beam search parsing",
+     "aliases": [
+      "beam parsing",
+      "beam-search parser"
+     ]
+    },
+    {
+     "name": "K-best parsing",
+     "aliases": [
+      "n-best parsing",
+      "Huang-Chiang algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nltk/nltk",
+     "path": "nltk/parse",
+     "why": "Viterbi and probabilistic chart parsers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Statistical_parsing",
+     "path": "",
+     "why": "overview of statistical parsing methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language parsing",
+     "path": "",
+     "why": "NLP parsing articles"
+    }
+   ]
+  },
+  {
+   "kind": "LR table-construction and state-minimizing variants",
+   "why": "Tool listings name only the mainstream LR classes, while these variants are named after authors or appear in the docs of individual generators.",
+   "answers": [
+    {
+     "name": "Pager's algorithm",
+     "aliases": [
+      "Pager's method",
+      "PGM",
+      "practical general method",
+      "minimal LR(1)"
+     ]
+    },
+    {
+     "name": "IELR(1)",
+     "aliases": [
+      "IELR",
+      "inadequacy elimination LR"
+     ]
+    },
+    {
+     "name": "Lane tracing",
+     "aliases": [
+      "lane-tracing algorithm",
+      "lane table algorithm"
+     ]
+    },
+    {
+     "name": "DeRemer-Pennello algorithm",
+     "aliases": [
+      "DeRemer and Pennello",
+      "DeRemer-Pennello LALR"
+     ]
+    },
+    {
+     "name": "NQLALR",
+     "aliases": [
+      "not quite LALR",
+      "NQLALR(1)"
+     ]
+    },
+    {
+     "name": "LALR(k)",
+     "aliases": [
+      "LALR k"
+     ]
+    },
+    {
+     "name": "SLR(k)",
+     "aliases": [
+      "SLR k"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/bison/doc",
+     "path": "",
+     "why": "manual covers IELR and LR table construction"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LR_parser",
+     "path": "",
+     "why": "LR variants and references"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "names LR variants per tool"
+    }
+   ]
+  },
+  {
+   "kind": "1960s-70s precedence and bounded-context methods",
+   "why": "These methods predate yacc and survive mainly in old papers and textbooks, not in current repositories or package lists.",
+   "answers": [
+    {
+     "name": "Simple precedence parsing",
+     "aliases": [
+      "simple precedence",
+      "Wirth-Weber precedence",
+      "simple precedence parser"
+     ]
+    },
+    {
+     "name": "Weak precedence parsing",
+     "aliases": [
+      "weak precedence"
+     ]
+    },
+    {
+     "name": "Mixed-strategy precedence",
+     "aliases": [
+      "mixed strategy precedence parsing",
+      "MSP parsing"
+     ]
+    },
+    {
+     "name": "Bounded-context parsing",
+     "aliases": [
+      "bounded context",
+      "bounded-context analysis"
+     ]
+    },
+    {
+     "name": "Bounded right context parsing",
+     "aliases": [
+      "BRC parsing",
+      "BRC",
+      "bounded-right-context"
+     ]
+    },
+    {
+     "name": "Floyd-Evans productions",
+     "aliases": [
+      "Floyd productions",
+      "Floyd-Evans production language",
+      "production language parsing"
+     ]
+    },
+    {
+     "name": "Transition matrix parsing",
+     "aliases": [
+      "transition matrices",
+      "transition matrix method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dickgrune.com/Books/PTAPG_2nd_Edition/",
+     "path": "",
+     "why": "Parsing Techniques book site with annotated literature"
+    },
+    {
+     "kind": "url",
+     "ref": "https://jeffreykegler.github.io/personal/timeline_v3",
+     "path": "",
+     "why": "history covering the 1960s methods"
+    }
+   ]
+  },
+  {
+   "kind": "Functional-programming and derivative-based parsing",
+   "why": "The Hackage listing gives package names rather than the techniques they implement, and the derivative methods come from recent papers.",
+   "answers": [
+    {
+     "name": "Parsing with derivatives",
+     "aliases": [
+      "derivative parsing",
+      "Brzozowski derivative parsing",
+      "PWD"
+     ]
+    },
+    {
+     "name": "Parsing with zippers",
+     "aliases": [
+      "zipper parsing",
+      "PwZ"
+     ]
+    },
+    {
+     "name": "Parser combinators",
+     "aliases": [
+      "combinator parsing",
+      "parser combinator"
+     ]
+    },
+    {
+     "name": "Monadic parsing",
+     "aliases": [
+      "monadic parser combinators"
+     ]
+    },
+    {
+     "name": "GLL combinators",
+     "aliases": [
+      "generalized parser combinators",
+      "GLL parser combinators"
+     ]
+    },
+    {
+     "name": "Precedence climbing",
+     "aliases": [
+      "precedence climbing method",
+      "precedence-climbing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Parser_combinator",
+     "path": "",
+     "why": "combinator techniques and references"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Operator-precedence_parser",
+     "path": "",
+     "why": "describes precedence climbing and relatives"
+    },
+    {
+     "kind": "url",
+     "ref": "https://matt.might.net/articles/parsing-with-derivatives/",
+     "path": "",
+     "why": "derivative parsing overview"
+    }
+   ]
+  },
+  {
+   "kind": "Parsing for mildly context-sensitive grammars",
+   "why": "The sources stop at context-free grammars, while these methods parse the richer formalisms used in linguistics.",
+   "answers": [
+    {
+     "name": "TAG parsing",
+     "aliases": [
+      "tree-adjoining grammar parsing",
+      "Vijay-Shanker and Joshi algorithm"
+     ]
+    },
+    {
+     "name": "CCG parsing",
+     "aliases": [
+      "combinatory categorial grammar parsing",
+      "CCG CKY"
+     ]
+    },
+    {
+     "name": "LCFRS parsing",
+     "aliases": [
+      "linear context-free rewriting system parsing"
+     ]
+    },
+    {
+     "name": "MCFG parsing",
+     "aliases": [
+      "multiple context-free grammar parsing"
+     ]
+    },
+    {
+     "name": "PMCFG parsing",
+     "aliases": [
+      "parallel multiple context-free grammar parsing"
+     ]
+    },
+    {
+     "name": "Range concatenation grammar parsing",
+     "aliases": [
+      "RCG parsing",
+      "Boullier's algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mildly_context-sensitive_grammar_formalism",
+     "path": "",
+     "why": "lists the formalisms and their parsing"
+    },
+    {
+     "kind": "github",
+     "ref": "nltk/nltk",
+     "path": "nltk/ccg",
+     "why": "CCG chart parser"
+    }
+   ]
+  }
+ ]
+}

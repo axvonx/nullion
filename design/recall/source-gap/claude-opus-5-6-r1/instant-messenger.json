@@ -1,0 +1,663 @@
+{
+ "cid": "instant-messenger",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Proprietary mass-market consumer messaging services",
+   "why": "Linux and F-Droid package repos list only installable, mostly open-source clients, and the wiki categories cover XMPP, IRC and IMS, so closed hosted networks are absent.",
+   "answers": [
+    {
+     "name": "WhatsApp",
+     "aliases": [
+      "WhatsApp Messenger",
+      "Whats App"
+     ]
+    },
+    {
+     "name": "Facebook Messenger",
+     "aliases": [
+      "Messenger",
+      "FB Messenger"
+     ]
+    },
+    {
+     "name": "Viber",
+     "aliases": [
+      "Rakuten Viber"
+     ]
+    },
+    {
+     "name": "Snapchat",
+     "aliases": [
+      "Snap"
+     ]
+    },
+    {
+     "name": "Kik",
+     "aliases": [
+      "Kik Messenger"
+     ]
+    },
+    {
+     "name": "iMessage",
+     "aliases": [
+      "Apple Messages",
+      "Messages"
+     ]
+    },
+    {
+     "name": "Google Hangouts",
+     "aliases": [
+      "Hangouts"
+     ]
+    },
+    {
+     "name": "Google Allo",
+     "aliases": [
+      "Allo"
+     ]
+    },
+    {
+     "name": "GroupMe",
+     "aliases": [
+      "Group Me"
+     ]
+    },
+    {
+     "name": "Skype",
+     "aliases": [
+      "Microsoft Skype"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Instant messaging clients",
+     "path": "",
+     "why": "main category of messenger apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
+     "path": "",
+     "why": "table of major current messengers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
+     "path": "",
+     "why": "table of consumer messaging platforms"
+    }
+   ]
+  },
+  {
+   "kind": "Defunct desktop-era networks and their official clients",
+   "why": "The package repos carry only software still built for Linux or Android, so shut-down 1990s and 2000s Windows and phone services drop out.",
+   "answers": [
+    {
+     "name": "AIM",
+     "aliases": [
+      "AOL Instant Messenger"
+     ]
+    },
+    {
+     "name": "MSN Messenger",
+     "aliases": [
+      "Windows Live Messenger",
+      "MSN",
+      "WLM"
+     ]
+    },
+    {
+     "name": "Yahoo! Messenger",
+     "aliases": [
+      "Yahoo Messenger",
+      "YIM",
+      "Yahoo Pager"
+     ]
+    },
+    {
+     "name": "ICQ",
+     "aliases": [
+      "I Seek You"
+     ]
+    },
+    {
+     "name": "Google Talk",
+     "aliases": [
+      "GTalk",
+      "Gchat"
+     ]
+    },
+    {
+     "name": "BlackBerry Messenger",
+     "aliases": [
+      "BBM"
+     ]
+    },
+    {
+     "name": "Windows Messenger",
+     "aliases": []
+    },
+    {
+     "name": "PowWow",
+     "aliases": [
+      "Tribal Voice PowWow"
+     ]
+    },
+    {
+     "name": "Xfire",
+     "aliases": [
+      "X-Fire"
+     ]
+    },
+    {
+     "name": "MySpaceIM",
+     "aliases": [
+      "MySpace IM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct instant messaging clients",
+     "path": "",
+     "why": "discontinued messengers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
+     "path": "",
+     "why": "lists historical networks and protocols"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AOL",
+     "path": "",
+     "why": "AIM and ICQ era products"
+    }
+   ]
+  },
+  {
+   "kind": "Regional messengers from Asia, Russia, the Middle East and Europe",
+   "why": "The sources are Western open-source repos and English protocol categories, which skip nationally dominant proprietary apps.",
+   "answers": [
+    {
+     "name": "WeChat",
+     "aliases": [
+      "Weixin"
+     ]
+    },
+    {
+     "name": "Tencent QQ",
+     "aliases": [
+      "QQ",
+      "OICQ"
+     ]
+    },
+    {
+     "name": "LINE",
+     "aliases": [
+      "Line Messenger"
+     ]
+    },
+    {
+     "name": "KakaoTalk",
+     "aliases": [
+      "Kakao Talk",
+      "Kakao"
+     ]
+    },
+    {
+     "name": "Zalo",
+     "aliases": []
+    },
+    {
+     "name": "imo",
+     "aliases": [
+      "imo.im",
+      "imo messenger"
+     ]
+    },
+    {
+     "name": "Hike",
+     "aliases": [
+      "Hike Messenger"
+     ]
+    },
+    {
+     "name": "Mail.Ru Agent",
+     "aliases": [
+      "Mail.ru Agent",
+      "MRA"
+     ]
+    },
+    {
+     "name": "NateOn",
+     "aliases": [
+      "Nate On"
+     ]
+    },
+    {
+     "name": "BiP",
+     "aliases": [
+      "BiP Messenger",
+      "Turkcell BiP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Instant_messaging",
+     "path": "",
+     "why": "covers messengers by country and user base"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
+     "path": "",
+     "why": "includes the large Asian apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Instant messaging clients",
+     "path": "",
+     "why": "includes regional apps"
+    }
+   ]
+  },
+  {
+   "kind": "Workplace and team chat apps",
+   "why": "Commercial SaaS and enterprise products are not packaged by these distros and are not filed under XMPP, IRC or IMS.",
+   "answers": [
+    {
+     "name": "Slack",
+     "aliases": []
+    },
+    {
+     "name": "Microsoft Teams",
+     "aliases": [
+      "Teams",
+      "MS Teams"
+     ]
+    },
+    {
+     "name": "Microsoft Lync",
+     "aliases": [
+      "Lync",
+      "Skype for Business",
+      "Office Communicator"
+     ]
+    },
+    {
+     "name": "IBM Sametime",
+     "aliases": [
+      "Sametime",
+      "Lotus Sametime",
+      "HCL Sametime"
+     ]
+    },
+    {
+     "name": "HipChat",
+     "aliases": [
+      "Atlassian HipChat"
+     ]
+    },
+    {
+     "name": "Google Chat",
+     "aliases": [
+      "Hangouts Chat"
+     ]
+    },
+    {
+     "name": "Campfire",
+     "aliases": [
+      "37signals Campfire"
+     ]
+    },
+    {
+     "name": "Yammer",
+     "aliases": [
+      "Viva Engage"
+     ]
+    },
+    {
+     "name": "Lark",
+     "aliases": [
+      "Feishu"
+     ]
+    },
+    {
+     "name": "DingTalk",
+     "aliases": [
+      "Ding Talk"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_collaborative_software",
+     "path": "",
+     "why": "lists team collaboration and chat products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Collaborative software",
+     "path": "",
+     "why": "groups workplace tools"
+    }
+   ]
+  },
+  {
+   "kind": "IM wire protocols outside XMPP and IRC",
+   "why": "The repos list packages rather than protocols, and the only protocol category harvested is for VoIP.",
+   "answers": [
+    {
+     "name": "OSCAR",
+     "aliases": [
+      "Open System for CommunicAtion in Realtime"
+     ]
+    },
+    {
+     "name": "TOC",
+     "aliases": [
+      "TOC protocol",
+      "Talk to OSCAR"
+     ]
+    },
+    {
+     "name": "MSNP",
+     "aliases": [
+      "Microsoft Notification Protocol",
+      "Mobile Status Notification Protocol"
+     ]
+    },
+    {
+     "name": "YMSG",
+     "aliases": [
+      "Yahoo! Messenger Protocol"
+     ]
+    },
+    {
+     "name": "Matrix",
+     "aliases": [
+      "Matrix protocol"
+     ]
+    },
+    {
+     "name": "MTProto",
+     "aliases": [
+      "Telegram protocol"
+     ]
+    },
+    {
+     "name": "Zephyr",
+     "aliases": [
+      "Zephyr Notification Service"
+     ]
+    },
+    {
+     "name": "SIMPLE",
+     "aliases": [
+      "SIP for Instant Messaging and Presence Leveraging Extensions"
+     ]
+    },
+    {
+     "name": "Signal Protocol",
+     "aliases": [
+      "Axolotl",
+      "TextSecure Protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Instant messaging protocols",
+     "path": "",
+     "why": "direct enumeration of IM protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
+     "path": "",
+     "why": "protocol comparison table"
+    }
+   ]
+  },
+  {
+   "kind": "Windows and Mac multi-network desktop clients",
+   "why": "Linux distro repos and F-Droid exclude programs that ran only on Windows or macOS.",
+   "answers": [
+    {
+     "name": "Trillian",
+     "aliases": [
+      "Cerulean Trillian"
+     ]
+    },
+    {
+     "name": "Adium",
+     "aliases": [
+      "AdiumX"
+     ]
+    },
+    {
+     "name": "Miranda IM",
+     "aliases": [
+      "Miranda"
+     ]
+    },
+    {
+     "name": "Miranda NG",
+     "aliases": []
+    },
+    {
+     "name": "Digsby",
+     "aliases": []
+    },
+    {
+     "name": "iChat",
+     "aliases": [
+      "Apple iChat"
+     ]
+    },
+    {
+     "name": "Fire",
+     "aliases": [
+      "Fire.app"
+     ]
+    },
+    {
+     "name": "Proteus",
+     "aliases": []
+    },
+    {
+     "name": "Meebo",
+     "aliases": []
+    },
+    {
+     "name": "QIP",
+     "aliases": [
+      "Quiet Internet Pager",
+      "QIP Infium"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
+     "path": "",
+     "why": "multi-protocol client tables"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows instant messaging clients",
+     "path": "",
+     "why": "Windows-only clients"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS instant messaging clients",
+     "path": "",
+     "why": "Mac-only clients"
+    }
+   ]
+  },
+  {
+   "kind": "Privacy-focused encrypted messengers distributed through app stores or their own sites",
+   "why": "Many ship outside the main F-Droid repo and old distro snapshots, and they use their own protocols rather than XMPP or IRC.",
+   "answers": [
+    {
+     "name": "Signal",
+     "aliases": [
+      "Signal Messenger",
+      "TextSecure"
+     ]
+    },
+    {
+     "name": "Threema",
+     "aliases": []
+    },
+    {
+     "name": "Wire",
+     "aliases": [
+      "Wire Messenger"
+     ]
+    },
+    {
+     "name": "Session",
+     "aliases": [
+      "Session Messenger"
+     ]
+    },
+    {
+     "name": "Wickr",
+     "aliases": [
+      "Wickr Me"
+     ]
+    },
+    {
+     "name": "Confide",
+     "aliases": []
+    },
+    {
+     "name": "Cryptocat",
+     "aliases": [
+      "Crypto.cat"
+     ]
+    },
+    {
+     "name": "Olvid",
+     "aliases": []
+    },
+    {
+     "name": "SimpleX Chat",
+     "aliases": [
+      "SimpleX"
+     ]
+    },
+    {
+     "name": "Keybase",
+     "aliases": [
+      "Keybase Chat"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Secure communication",
+     "path": "",
+     "why": "groups encrypted communication tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
+     "path": "",
+     "why": "has security comparison of these apps"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-internet and terminal-era chat programs",
+   "why": "Host-based and LAN messaging tools came with operating systems or time-sharing machines, so no package category or XMPP/IRC list names them.",
+   "answers": [
+    {
+     "name": "talk",
+     "aliases": [
+      "Unix talk"
+     ]
+    },
+    {
+     "name": "ntalk",
+     "aliases": [
+      "new talk"
+     ]
+    },
+    {
+     "name": "ytalk",
+     "aliases": [
+      "YTalk"
+     ]
+    },
+    {
+     "name": "write",
+     "aliases": [
+      "Unix write"
+     ]
+    },
+    {
+     "name": "Talkomatic",
+     "aliases": [
+      "PLATO Talkomatic"
+     ]
+    },
+    {
+     "name": "TERM-talk",
+     "aliases": [
+      "PLATO term-talk"
+     ]
+    },
+    {
+     "name": "BITNET Relay",
+     "aliases": [
+      "Bitnet Relay Chat",
+      "Relay"
+     ]
+    },
+    {
+     "name": "WinPopup",
+     "aliases": [
+      "Win Popup"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Instant_messaging",
+     "path": "",
+     "why": "history section names early systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Talk_(software)",
+     "path": "",
+     "why": "covers talk and its variants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines early chat programs"
+    }
+   ]
+  }
+ ]
+}

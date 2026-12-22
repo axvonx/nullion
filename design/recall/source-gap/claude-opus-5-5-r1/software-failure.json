@@ -1,0 +1,477 @@
+{
+ "cid": "software-failure",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Named software security bugs",
+   "why": "Failure and engineering-failure categories hold accidents and disasters, not named vulnerabilities whose story is a software defect.",
+   "answers": [
+    {
+     "name": "Shellshock",
+     "aliases": [
+      "Bashdoor",
+      "CVE-2014-6271"
+     ]
+    },
+    {
+     "name": "Log4Shell",
+     "aliases": [
+      "CVE-2021-44228",
+      "Log4j vulnerability"
+     ]
+    },
+    {
+     "name": "goto fail",
+     "aliases": [
+      "Apple goto fail bug",
+      "CVE-2014-1266"
+     ]
+    },
+    {
+     "name": "Debian OpenSSL predictable random number generator",
+     "aliases": [
+      "Debian OpenSSL bug",
+      "CVE-2008-0166"
+     ]
+    },
+    {
+     "name": "Stagefright",
+     "aliases": [
+      "Stagefright bug"
+     ]
+    },
+    {
+     "name": "Dirty COW",
+     "aliases": [
+      "CVE-2016-5195"
+     ]
+    },
+    {
+     "name": "POODLE",
+     "aliases": [
+      "CVE-2014-3566"
+     ]
+    },
+    {
+     "name": "ROCA vulnerability",
+     "aliases": [
+      "ROCA",
+      "Return of Coppersmith's Attack"
+     ]
+    },
+    {
+     "name": "Zerologon",
+     "aliases": [
+      "CVE-2020-1472"
+     ]
+    },
+    {
+     "name": "Cloudbleed",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security exploits",
+     "path": "",
+     "why": "named exploits and vulnerabilities"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software bugs",
+     "path": "",
+     "why": "named software defects"
+    }
+   ]
+  },
+  {
+   "kind": "Named CPU and hardware flaws",
+   "why": "Hardware errata and side-channel flaws are filed under processor and security categories, not under failures.",
+   "answers": [
+    {
+     "name": "Meltdown",
+     "aliases": [
+      "CVE-2017-5754"
+     ]
+    },
+    {
+     "name": "Spectre",
+     "aliases": [
+      "CVE-2017-5753"
+     ]
+    },
+    {
+     "name": "Pentium F00F bug",
+     "aliases": [
+      "F00F bug",
+      "F0 0F C7 C8"
+     ]
+    },
+    {
+     "name": "Cyrix coma bug",
+     "aliases": [
+      "coma bug"
+     ]
+    },
+    {
+     "name": "Rowhammer",
+     "aliases": [
+      "row hammer"
+     ]
+    },
+    {
+     "name": "Foreshadow",
+     "aliases": [
+      "L1 Terminal Fault",
+      "L1TF"
+     ]
+    },
+    {
+     "name": "Zenbleed",
+     "aliases": [
+      "CVE-2023-20593"
+     ]
+    },
+    {
+     "name": "Downfall",
+     "aliases": [
+      "Gather Data Sampling",
+      "GDS"
+     ]
+    },
+    {
+     "name": "Microarchitectural Data Sampling",
+     "aliases": [
+      "MDS",
+      "ZombieLoad",
+      "RIDL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Transient_execution_CPU_vulnerability.links.txt",
+     "path": "",
+     "why": "lists named transient-execution flaws"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hardware bugs",
+     "path": "",
+     "why": "named hardware defects"
+    }
+   ]
+  },
+  {
+   "kind": "Named time and date bugs",
+   "why": "Date-rollover bugs are a separate time-storage category, and most never caused a disaster that would put them under failures.",
+   "answers": [
+    {
+     "name": "Year 2038 problem",
+     "aliases": [
+      "Y2038",
+      "Epochalypse",
+      "Unix Millennium Bug"
+     ]
+    },
+    {
+     "name": "GPS week number rollover",
+     "aliases": [
+      "GPS rollover"
+     ]
+    },
+    {
+     "name": "Zune leap year bug",
+     "aliases": [
+      "Zune 30 freeze",
+      "Z2K8"
+     ]
+    },
+    {
+     "name": "Y2K22 bug",
+     "aliases": [
+      "Microsoft Exchange Y2K22 bug"
+     ]
+    },
+    {
+     "name": "Year 2010 problem",
+     "aliases": [
+      "Y2K10"
+     ]
+    },
+    {
+     "name": "Year 1900 problem",
+     "aliases": [
+      "Excel 1900 leap year bug"
+     ]
+    },
+    {
+     "name": "Year 10,000 problem",
+     "aliases": [
+      "Y10K"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Time formatting and storage bugs",
+     "path": "",
+     "why": "enumerates named date bugs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "article listing each date bug"
+    }
+   ]
+  },
+  {
+   "kind": "Named software failures in transport, medical and government systems",
+   "why": "Many software-caused accidents and scandals are filed by domain (aviation, legal, automotive) rather than under engineering failures.",
+   "answers": [
+    {
+     "name": "British Post Office Horizon scandal",
+     "aliases": [
+      "Horizon IT scandal",
+      "Post Office scandal"
+     ]
+    },
+    {
+     "name": "Boeing 737 MAX MCAS",
+     "aliases": [
+      "MCAS",
+      "737 MAX groundings"
+     ]
+    },
+    {
+     "name": "Qantas Flight 72",
+     "aliases": [
+      "QF72"
+     ]
+    },
+    {
+     "name": "Toyota unintended acceleration",
+     "aliases": [
+      "Toyota sudden unintended acceleration"
+     ]
+    },
+    {
+     "name": "Airbus A400M Seville crash",
+     "aliases": [
+      "A400M crash"
+     ]
+    },
+    {
+     "name": "Patriot missile failure at Dhahran",
+     "aliases": [
+      "Dhahran Patriot failure"
+     ]
+    },
+    {
+     "name": "1982 Soviet gas pipeline explosion",
+     "aliases": [
+      "Siberian pipeline sabotage"
+     ]
+    },
+    {
+     "name": "Sheffield HMS Exocet failure",
+     "aliases": []
+    },
+    {
+     "name": "Healthcare.gov launch failure",
+     "aliases": [
+      "HealthCare.gov launch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+     "path": "",
+     "why": "named bugs grouped by domain"
+    }
+   ]
+  },
+  {
+   "kind": "Spacecraft lost or crippled by software",
+   "why": "Spacecraft losses sit under spaceflight categories, and only a few famous ones reach the engineering-failure category.",
+   "answers": [
+    {
+     "name": "Mariner 1",
+     "aliases": [
+      "Mariner 1 hyphen bug"
+     ]
+    },
+    {
+     "name": "Phobos 1",
+     "aliases": []
+    },
+    {
+     "name": "Mars Polar Lander",
+     "aliases": []
+    },
+    {
+     "name": "Schiaparelli EDM lander",
+     "aliases": [
+      "Schiaparelli crash"
+     ]
+    },
+    {
+     "name": "Hitomi",
+     "aliases": [
+      "ASTRO-H"
+     ]
+    },
+    {
+     "name": "Boeing Orbital Flight Test",
+     "aliases": [
+      "Starliner OFT",
+      "Starliner clock bug"
+     ]
+    },
+    {
+     "name": "Spirit rover flash memory anomaly",
+     "aliases": [
+      "Spirit sol 18 anomaly"
+     ]
+    },
+    {
+     "name": "Mars Global Surveyor loss",
+     "aliases": []
+    },
+    {
+     "name": "Beresheet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+     "path": "",
+     "why": "space section lists software losses"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Space accidents and incidents",
+     "path": "",
+     "why": "spaceflight mishaps"
+    }
+   ]
+  },
+  {
+   "kind": "Recent internet incidents with a traced software bug",
+   "why": "Post-2010 web incidents are written up in company postmortems and rarely reach Wikipedia failure categories.",
+   "answers": [
+    {
+     "name": "Cloudflare July 2019 outage",
+     "aliases": [
+      "Cloudflare regex outage"
+     ]
+    },
+    {
+     "name": "Fastly 2021 outage",
+     "aliases": [
+      "Fastly outage"
+     ]
+    },
+    {
+     "name": "Cloudflare leap second bug",
+     "aliases": [
+      "Cloudflare 2017 leap second outage"
+     ]
+    },
+    {
+     "name": "Google 2020 authentication outage",
+     "aliases": [
+      "Google December 2020 outage"
+     ]
+    },
+    {
+     "name": "2020 Microsoft Teams certificate outage",
+     "aliases": []
+    },
+    {
+     "name": "Slack January 2021 outage",
+     "aliases": []
+    },
+    {
+     "name": "GitHub 2018 outage",
+     "aliases": [
+      "GitHub October 2018 outage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/post-mortems",
+     "path": "",
+     "why": "danluu post-mortem collection"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "path": "",
+     "why": "postmortem index"
+    }
+   ]
+  },
+  {
+   "kind": "Famous video game bugs",
+   "why": "Game glitches are filed under video-game categories, which are never linked from failure categories.",
+   "answers": [
+    {
+     "name": "MissingNo.",
+     "aliases": [
+      "MissingNo",
+      "Missingno"
+     ]
+    },
+    {
+     "name": "Minus World",
+     "aliases": [
+      "World -1"
+     ]
+    },
+    {
+     "name": "Pac-Man kill screen",
+     "aliases": [
+      "Level 256",
+      "split-screen level"
+     ]
+    },
+    {
+     "name": "Corrupted Blood incident",
+     "aliases": [
+      "Corrupted Blood"
+     ]
+    },
+    {
+     "name": "Donkey Kong kill screen",
+     "aliases": [
+      "level 22 kill screen"
+     ]
+    },
+    {
+     "name": "Space Invaders speed-up bug",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game bugs",
+     "path": "",
+     "why": "named game glitches"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "cid": "consensus-protocol",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "DAG-based BFT protocols",
+   "why": "They date mostly from 2018 onward and live in arXiv papers and blockchain codebases, while the sources are a TLA+ example set and general head-noun matches.",
+   "answers": [
+    {
+     "name": "DAG-Rider",
+     "aliases": [
+      "DAGRider"
+     ]
+    },
+    {
+     "name": "Bullshark",
+     "aliases": []
+    },
+    {
+     "name": "Tusk",
+     "aliases": [
+      "Narwhal and Tusk",
+      "Narwhal-Tusk"
+     ]
+    },
+    {
+     "name": "Mysticeti",
+     "aliases": [
+      "Mysticeti-C"
+     ]
+    },
+    {
+     "name": "Shoal",
+     "aliases": []
+    },
+    {
+     "name": "Shoal++",
+     "aliases": [
+      "Shoal plus plus"
+     ]
+    },
+    {
+     "name": "Sailfish",
+     "aliases": []
+    },
+    {
+     "name": "Cordial Miners",
+     "aliases": []
+    },
+    {
+     "name": "Lachesis",
+     "aliases": [
+      "Fantom Lachesis"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2411.10026",
+     "path": "",
+     "why": "SoK on DAG-based consensus protocols; full text is in the PDF"
+    },
+    {
+     "kind": "url",
+     "ref": "https://decentralizedthoughts.github.io/2022-06-28-DAG-meets-BFT/",
+     "path": "",
+     "why": "survey post on DAG BFT"
+    }
+   ]
+  },
+  {
+   "kind": "Protocols named by a single blockchain project",
+   "why": "Their names appear in vendor docs and client code, often without the words 'consensus protocol' attached, and no listed source covers blockchain clients.",
+   "answers": [
+    {
+     "name": "GRANDPA",
+     "aliases": [
+      "GHOST-based Recursive Ancestor Deriving Prefix Agreement"
+     ]
+    },
+    {
+     "name": "BABE",
+     "aliases": [
+      "Blind Assignment for Blockchain Extension"
+     ]
+    },
+    {
+     "name": "Tower BFT",
+     "aliases": [
+      "TowerBFT"
+     ]
+    },
+    {
+     "name": "Alpenglow",
+     "aliases": [
+      "Solana Alpenglow"
+     ]
+    },
+    {
+     "name": "IBFT",
+     "aliases": [
+      "Istanbul BFT",
+      "Istanbul Byzantine Fault Tolerance",
+      "IBFT 2.0"
+     ]
+    },
+    {
+     "name": "QBFT",
+     "aliases": [
+      "Quorum BFT"
+     ]
+    },
+    {
+     "name": "Clique",
+     "aliases": [
+      "Clique PoA"
+     ]
+    },
+    {
+     "name": "Stellar Consensus Protocol",
+     "aliases": [
+      "SCP"
+     ]
+    },
+    {
+     "name": "XRP Ledger Consensus Protocol",
+     "aliases": [
+      "Ripple Protocol Consensus Algorithm",
+      "RPCA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://besu.hyperledger.org/private-networks/concepts/poa",
+     "path": "",
+     "why": "lists QBFT, IBFT 2.0 and Clique"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+     "path": "",
+     "why": "overview naming many deployed protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Academic Paxos variants",
+   "why": "The TLA+ examples hold only the few variants someone modelled, and most others are known by a coined paper title.",
+   "answers": [
+    {
+     "name": "Flexible Paxos",
+     "aliases": [
+      "FPaxos"
+     ]
+    },
+    {
+     "name": "Cheap Paxos",
+     "aliases": []
+    },
+    {
+     "name": "Vertical Paxos",
+     "aliases": []
+    },
+    {
+     "name": "Generalized Paxos",
+     "aliases": [
+      "Generalised Paxos"
+     ]
+    },
+    {
+     "name": "Ring Paxos",
+     "aliases": []
+    },
+    {
+     "name": "Stoppable Paxos",
+     "aliases": []
+    },
+    {
+     "name": "CASPaxos",
+     "aliases": [
+      "CAS Paxos"
+     ]
+    },
+    {
+     "name": "WPaxos",
+     "aliases": [
+      "Wide Area Paxos"
+     ]
+    },
+    {
+     "name": "NOPaxos",
+     "aliases": [
+      "Network-Ordered Paxos"
+     ]
+    },
+    {
+     "name": "Speculative Paxos",
+     "aliases": [
+      "SpecPaxos"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "heidihoward/distributed-consensus-reading-list",
+     "path": "README.md",
+     "why": "reading list of consensus papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+     "path": "",
+     "why": "sections on the main variants"
+    },
+    {
+     "kind": "github",
+     "ref": "ailidani/paxi",
+     "path": "README.md",
+     "why": "framework listing implemented Paxos variants"
+    }
+   ]
+  },
+  {
+   "kind": "Classic and hybrid BFT after PBFT",
+   "why": "These are systems-conference protocols of roughly 2005 to 2022 with coined names, outside both the TLA+ examples and the C source trees.",
+   "answers": [
+    {
+     "name": "Zyzzyva",
+     "aliases": []
+    },
+    {
+     "name": "SBFT",
+     "aliases": [
+      "Scalable BFT"
+     ]
+    },
+    {
+     "name": "Aardvark",
+     "aliases": []
+    },
+    {
+     "name": "RBFT",
+     "aliases": [
+      "Redundant BFT",
+      "Redundant Byzantine Fault Tolerance"
+     ]
+    },
+    {
+     "name": "HQ Replication",
+     "aliases": [
+      "HQ",
+      "Hybrid Quorum"
+     ]
+    },
+    {
+     "name": "MinBFT",
+     "aliases": []
+    },
+    {
+     "name": "CheapBFT",
+     "aliases": []
+    },
+    {
+     "name": "FaB Paxos",
+     "aliases": [
+      "Fast Byzantine Paxos",
+      "FaB"
+     ]
+    },
+    {
+     "name": "Damysus",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2205.04534",
+     "path": "",
+     "why": "Bedrock paper comparing the BFT design space; names are in the PDF"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Byzantine_fault",
+     "path": "",
+     "why": "history section names PBFT successors"
+    }
+   ]
+  },
+  {
+   "kind": "HotStuff descendants and streamlined BFT",
+   "why": "They are recent refinements published as preprints and research code, too new and too narrow for the current sources.",
+   "answers": [
+    {
+     "name": "Jolteon",
+     "aliases": []
+    },
+    {
+     "name": "Ditto",
+     "aliases": []
+    },
+    {
+     "name": "HotStuff-2",
+     "aliases": [
+      "HotStuff 2",
+      "HotStuff2"
+     ]
+    },
+    {
+     "name": "Fast-HotStuff",
+     "aliases": [
+      "Fast HotStuff"
+     ]
+    },
+    {
+     "name": "Streamlet",
+     "aliases": []
+    },
+    {
+     "name": "PaLa",
+     "aliases": []
+    },
+    {
+     "name": "MonadBFT",
+     "aliases": [
+      "Monad BFT"
+     ]
+    },
+    {
+     "name": "Simplex",
+     "aliases": [
+      "Simplex consensus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gitferry/bamboo",
+     "path": "README.md",
+     "why": "framework listing chained BFT protocols"
+    },
+    {
+     "kind": "github",
+     "ref": "relab/hotstuff",
+     "path": "README.md",
+     "why": "implements several HotStuff variants"
+    }
+   ]
+  },
+  {
+   "kind": "Longest-chain and proof-of-stake research protocols",
+   "why": "They come from cryptography venues and are usually described as blockchain or ledger protocols, so the consensus head nouns miss them.",
+   "answers": [
+    {
+     "name": "Ouroboros Praos",
+     "aliases": [
+      "Praos"
+     ]
+    },
+    {
+     "name": "Ouroboros Genesis",
+     "aliases": []
+    },
+    {
+     "name": "Snow White",
+     "aliases": [
+      "SnowWhite"
+     ]
+    },
+    {
+     "name": "Bitcoin-NG",
+     "aliases": [
+      "Bitcoin NG"
+     ]
+    },
+    {
+     "name": "FruitChains",
+     "aliases": [
+      "FruitChain"
+     ]
+    },
+    {
+     "name": "GHOSTDAG",
+     "aliases": [
+      "PHANTOM GHOSTDAG"
+     ]
+    },
+    {
+     "name": "SPECTRE",
+     "aliases": []
+    },
+    {
+     "name": "Prism",
+     "aliases": []
+    },
+    {
+     "name": "Conflux",
+     "aliases": [
+      "Tree-Graph"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1711.03936",
+     "path": "",
+     "why": "SoK: Consensus in the Age of Blockchains; names are in the PDF"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ouroboros_(protocol)",
+     "path": "",
+     "why": "covers the Ouroboros family"
+    }
+   ]
+  },
+  {
+   "kind": "Leaderless, geo-replicated and Raft-derived crash-fault protocols",
+   "why": "They are database and systems-paper designs with one-word names, and the only databases in the sources, Postgres and Redis, do not use them.",
+   "answers": [
+    {
+     "name": "Atlas",
+     "aliases": []
+    },
+    {
+     "name": "Tempo",
+     "aliases": []
+    },
+    {
+     "name": "Caesar",
+     "aliases": [
+      "CAESAR"
+     ]
+    },
+    {
+     "name": "Accord",
+     "aliases": [
+      "Cassandra Accord"
+     ]
+    },
+    {
+     "name": "Rabia",
+     "aliases": []
+    },
+    {
+     "name": "KRaft",
+     "aliases": [
+      "Kafka Raft"
+     ]
+    },
+    {
+     "name": "CRaft",
+     "aliases": [
+      "Coded Raft"
+     ]
+    },
+    {
+     "name": "ParallelRaft",
+     "aliases": [
+      "Parallel Raft"
+     ]
+    },
+    {
+     "name": "HovercRaft",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vitorenesduarte/fantoch",
+     "path": "README.md",
+     "why": "framework implementing leaderless protocols such as Atlas and Tempo"
+    },
+    {
+     "kind": "github",
+     "ref": "heidihoward/distributed-consensus-reading-list",
+     "path": "README.md",
+     "why": "reading list of crash-fault consensus papers"
+    }
+   ]
+  },
+  {
+   "kind": "Asynchronous randomized Byzantine agreement",
+   "why": "These are theory and cryptography results, often known by author names or labelled 'Byzantine agreement', and rarely written up as TLA+ examples.",
+   "answers": [
+    {
+     "name": "Dumbo",
+     "aliases": [
+      "Dumbo BFT",
+      "DumboBFT"
+     ]
+    },
+    {
+     "name": "Speeding Dumbo",
+     "aliases": [
+      "sDumbo"
+     ]
+    },
+    {
+     "name": "Dumbo-NG",
+     "aliases": [
+      "Dumbo NG"
+     ]
+    },
+    {
+     "name": "BEAT",
+     "aliases": []
+    },
+    {
+     "name": "VABA",
+     "aliases": [
+      "Validated Asynchronous Byzantine Agreement"
+     ]
+    },
+    {
+     "name": "Rabin's algorithm",
+     "aliases": [
+      "Rabin",
+      "Rabin's randomized Byzantine generals"
+     ]
+    },
+    {
+     "name": "Feldman-Micali",
+     "aliases": [
+      "Feldman-Micali algorithm"
+     ]
+    },
+    {
+     "name": "SINTRA",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "yylluu/dumbo",
+     "path": "README.md",
+     "why": "asynchronous BFT implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "fascy/Dumbo_NG",
+     "path": "README.md",
+     "why": "Dumbo-NG with related asynchronous protocols"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "cid": "video-codec",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Cinema camera RAW codecs",
+   "why": "These are closed vendor formats decoded only through proprietary SDKs, so FFmpeg and VLC have no decoder files or modules for them.",
+   "answers": [
+    {
+     "name": "Blackmagic RAW",
+     "aliases": [
+      "BRAW"
+     ]
+    },
+    {
+     "name": "REDCODE RAW",
+     "aliases": [
+      "REDCODE",
+      "R3D"
+     ]
+    },
+    {
+     "name": "ARRIRAW",
+     "aliases": [
+      "ARRI RAW"
+     ]
+    },
+    {
+     "name": "Canon Cinema RAW Light",
+     "aliases": [
+      "Cinema RAW Light",
+      "CRM"
+     ]
+    },
+    {
+     "name": "Sony X-OCN",
+     "aliases": [
+      "X-OCN"
+     ]
+    },
+    {
+     "name": "Nikon N-RAW",
+     "aliases": [
+      "N-RAW"
+     ]
+    },
+    {
+     "name": "ZRAW",
+     "aliases": [
+      "Z CAM ZRAW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "video codecs section lists camera RAW formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "format registry includes R3D, ARRIRAW, BRAW"
+    }
+   ]
+  },
+  {
+   "kind": "Camera and broadcast recording format brands",
+   "why": "FFmpeg and VLC name files by the underlying bitstream (h264, mpeg2, dnxhd), not by the vendor trade names and profiles people actually type.",
+   "answers": [
+    {
+     "name": "XAVC",
+     "aliases": [
+      "XAVC S",
+      "XAVC Intra"
+     ]
+    },
+    {
+     "name": "AVC-Intra",
+     "aliases": [
+      "AVC Intra",
+      "AVCI"
+     ]
+    },
+    {
+     "name": "AVC-Ultra",
+     "aliases": []
+    },
+    {
+     "name": "AVCHD",
+     "aliases": []
+    },
+    {
+     "name": "HDV",
+     "aliases": []
+    },
+    {
+     "name": "XDCAM",
+     "aliases": [
+      "XDCAM HD422",
+      "MPEG HD422"
+     ]
+    },
+    {
+     "name": "DNxHR",
+     "aliases": [
+      "Avid DNxHR"
+     ]
+    },
+    {
+     "name": "HDCAM SR",
+     "aliases": [
+      "SStP"
+     ]
+    },
+    {
+     "name": "XF-AVC",
+     "aliases": [
+      "Canon XF-AVC"
+     ]
+    },
+    {
+     "name": "XF-HEVC",
+     "aliases": [
+      "Canon XF-HEVC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video codecs",
+     "path": "",
+     "why": "has articles for XAVC, AVC-Intra, AVCHD, HDV, XDCAM"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "lists vendor video formats"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and IP-production mezzanine codecs",
+   "why": "These codecs are newer than the open-source decoders, or are licensed broadcast-IP codecs that FFmpeg and VLC have not yet implemented.",
+   "answers": [
+    {
+     "name": "AV2",
+     "aliases": [
+      "AOMedia Video 2"
+     ]
+    },
+    {
+     "name": "LCEVC",
+     "aliases": [
+      "MPEG-5 Part 2",
+      "MPEG-5 LCEVC"
+     ]
+    },
+    {
+     "name": "SMPTE VC-6",
+     "aliases": [
+      "VC-6",
+      "ST 2117"
+     ]
+    },
+    {
+     "name": "JPEG XS",
+     "aliases": [
+      "ISO/IEC 21122"
+     ]
+    },
+    {
+     "name": "TICO",
+     "aliases": [
+      "intoPIX TICO"
+     ]
+    },
+    {
+     "name": "Daniel2",
+     "aliases": [
+      "Cinegy Daniel2"
+     ]
+    },
+    {
+     "name": "HTJ2K",
+     "aliases": [
+      "High Throughput JPEG 2000",
+      "JPEG 2000 Part 15"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "lists current video compression standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video compression",
+     "path": "",
+     "why": "articles for LCEVC, JPEG XS, VC-6"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial encoder products and SDK brands",
+   "why": "FFmpeg holds format decoders and a few open-library wrappers, so it misses the commercial implementations sold under their own codec names.",
+   "answers": [
+    {
+     "name": "DivX",
+     "aliases": [
+      "DivX Pro"
+     ]
+    },
+    {
+     "name": "3ivx",
+     "aliases": []
+    },
+    {
+     "name": "Nero Digital",
+     "aliases": []
+    },
+    {
+     "name": "HDX4",
+     "aliases": []
+    },
+    {
+     "name": "MainConcept",
+     "aliases": [
+      "MainConcept codec"
+     ]
+    },
+    {
+     "name": "Elecard",
+     "aliases": []
+    },
+    {
+     "name": "x262",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video codecs",
+     "path": "",
+     "why": "articles for DivX, 3ivx, Nero Digital"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "lists MPEG-4 ASP and AVC implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Experimental, abandoned and pre-standard codecs",
+   "why": "These codecs never shipped a maintained decoder or predate digital players, so codec source trees have no entries for them.",
+   "answers": [
+    {
+     "name": "Daala",
+     "aliases": []
+    },
+    {
+     "name": "Thor",
+     "aliases": [
+      "Cisco Thor"
+     ]
+    },
+    {
+     "name": "Tarkin",
+     "aliases": []
+    },
+    {
+     "name": "OMS Video",
+     "aliases": [
+      "Open Media Stream"
+     ]
+    },
+    {
+     "name": "VP10",
+     "aliases": []
+    },
+    {
+     "name": "H.120",
+     "aliases": []
+    },
+    {
+     "name": "H.26L",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free video codecs",
+     "path": "",
+     "why": "Daala, Thor, Tarkin, OMS Video"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.multimedia.cx/index.php/Category:Video_Codecs",
+     "path": "",
+     "why": "enumerates obscure and historical codecs"
+    }
+   ]
+  },
+  {
+   "kind": "Windows VfW lossless and capture codecs",
+   "why": "These closed-source Video for Windows codecs were never reverse-engineered into FFmpeg or VLC.",
+   "answers": [
+    {
+     "name": "MSU Lossless Video Codec",
+     "aliases": [
+      "MSU Lossless"
+     ]
+    },
+    {
+     "name": "MSU Screen Capture Lossless Codec",
+     "aliases": [
+      "MSU SCLC"
+     ]
+    },
+    {
+     "name": "YULS",
+     "aliases": []
+    },
+    {
+     "name": "Alparysoft Lossless Video Codec",
+     "aliases": [
+      "Alparysoft Lossless"
+     ]
+    },
+    {
+     "name": "CorePNG",
+     "aliases": []
+    },
+    {
+     "name": "ArithYuv",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "lossless video codecs section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.multimedia.cx/index.php/Category:Video_Codecs",
+     "path": "",
+     "why": "documents VfW capture codecs"
+    }
+   ]
+  }
+ ]
+}

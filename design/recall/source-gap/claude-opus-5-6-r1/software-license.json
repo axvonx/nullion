@@ -1,0 +1,445 @@
+{
+ "cid": "software-license",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "AI model and RAIL licenses",
+   "why": "SPDX and the Wikipedia FOSS comparison centre on conventional software licenses and mostly omit use-restricted model licenses, which appeared from 2022 on.",
+   "answers": [
+    {
+     "name": "CreativeML Open RAIL-M",
+     "aliases": [
+      "CreativeML OpenRAIL-M",
+      "Stable Diffusion license"
+     ]
+    },
+    {
+     "name": "BigScience RAIL License",
+     "aliases": [
+      "BigScience BLOOM RAIL 1.0",
+      "BLOOM RAIL"
+     ]
+    },
+    {
+     "name": "BigCode OpenRAIL-M",
+     "aliases": [
+      "BigCode Open RAIL-M",
+      "StarCoder license"
+     ]
+    },
+    {
+     "name": "Llama 2 Community License",
+     "aliases": [
+      "Llama 2 license",
+      "llama2"
+     ]
+    },
+    {
+     "name": "Llama 3 Community License",
+     "aliases": [
+      "Meta Llama 3 Community License",
+      "Llama 3 license"
+     ]
+    },
+    {
+     "name": "Mistral AI Research License",
+     "aliases": [
+      "Mistral Research License",
+      "MRL"
+     ]
+    },
+    {
+     "name": "NVIDIA Open Model License",
+     "aliases": [
+      "NVIDIA Open Model License Agreement"
+     ]
+    },
+    {
+     "name": "Tongyi Qianwen License Agreement",
+     "aliases": [
+      "Qwen License",
+      "Tongyi Qianwen License"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://huggingface.co/docs/hub/repositories-licenses",
+     "path": "",
+     "why": "table of model license names and identifiers"
+    },
+    {
+     "kind": "github",
+     "ref": "aboutcode-org/scancode-toolkit",
+     "path": "src/licensedcode/data/licenses",
+     "why": "one file per license, including model licenses"
+    }
+   ]
+  },
+  {
+   "kind": "Source-available and fair-source vendor licenses",
+   "why": "SPDX favours open licenses and carries only some source-available ones, while the Wikipedia comparison covers only free and open-source licenses.",
+   "answers": [
+    {
+     "name": "Functional Source License",
+     "aliases": [
+      "FSL",
+      "FSL-1.1"
+     ]
+    },
+    {
+     "name": "Fair Core License",
+     "aliases": [
+      "FCL",
+      "FCL-1.0"
+     ]
+    },
+    {
+     "name": "Sustainable Use License",
+     "aliases": [
+      "n8n Sustainable Use License",
+      "SUL"
+     ]
+    },
+    {
+     "name": "Redis Source Available License",
+     "aliases": [
+      "RSAL",
+      "RSALv2"
+     ]
+    },
+    {
+     "name": "Confluent Community License",
+     "aliases": [
+      "Confluent Community License Agreement"
+     ]
+    },
+    {
+     "name": "Timescale License",
+     "aliases": [
+      "TSL",
+      "Timescale License Agreement"
+     ]
+    },
+    {
+     "name": "PolyForm Shield License",
+     "aliases": [
+      "PolyForm Shield",
+      "PolyForm-Shield-1.0.0"
+     ]
+    },
+    {
+     "name": "PolyForm Perimeter License",
+     "aliases": [
+      "PolyForm Perimeter",
+      "PolyForm-Perimeter-1.0.0"
+     ]
+    },
+    {
+     "name": "PolyForm Strict License",
+     "aliases": [
+      "PolyForm Strict",
+      "PolyForm-Strict-1.0.0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aboutcode-org/scancode-toolkit",
+     "path": "src/licensedcode/data/licenses",
+     "why": "tracks source-available licenses by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://polyformproject.org/licenses/",
+     "path": "",
+     "why": "lists the whole PolyForm set"
+    },
+    {
+     "kind": "url",
+     "ref": "https://fair.io/licenses/",
+     "path": "",
+     "why": "lists fair-source licenses"
+    }
+   ]
+  },
+  {
+   "kind": "Historical vendor and project licenses judged non-free",
+   "why": "Many 1990s and 2000s source licenses failed the free-software or OSI tests and faded before SPDX began, so neither source systematically records them.",
+   "answers": [
+    {
+     "name": "Sun Community Source License",
+     "aliases": [
+      "SCSL"
+     ]
+    },
+    {
+     "name": "Java Research License",
+     "aliases": [
+      "JRL",
+      "Sun Java Research License"
+     ]
+    },
+    {
+     "name": "Microsoft Reference Source License",
+     "aliases": [
+      "Ms-RSL",
+      "Microsoft Reference License"
+     ]
+    },
+    {
+     "name": "Microsoft Limited Reciprocal License",
+     "aliases": [
+      "Ms-LRL"
+     ]
+    },
+    {
+     "name": "YaST License",
+     "aliases": [
+      "SuSE YaST License"
+     ]
+    },
+    {
+     "name": "Pine License",
+     "aliases": [
+      "University of Washington Pine License"
+     ]
+    },
+    {
+     "name": "Hacktivismo Enhanced-Source Software License Agreement",
+     "aliases": [
+      "HESSLA"
+     ]
+    },
+    {
+     "name": "Jahia Community Source License",
+     "aliases": [
+      "JCSL"
+     ]
+    },
+    {
+     "name": "University of Utah Public License",
+     "aliases": [
+      "Utah Public License"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.gnu.org/licenses/license-list.html",
+     "path": "",
+     "why": "FSF list with a long section of non-free licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "aboutcode-org/scancode-toolkit",
+     "path": "src/licensedcode/data/licenses",
+     "why": "includes old vendor source licenses"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software licenses",
+     "path": "",
+     "why": "articles on historical and vendor licenses"
+    }
+   ]
+  },
+  {
+   "kind": "Ethical, activist and cooperative licenses",
+   "why": "Limits on who may use the software or for what fail the open-source definition, so the FOSS comparison skips them and SPDX holds only a few.",
+   "answers": [
+    {
+     "name": "Anti-996 License",
+     "aliases": [
+      "996.ICU License",
+      "Anti 996"
+     ]
+    },
+    {
+     "name": "Anti-Capitalist Software License",
+     "aliases": [
+      "ACSL"
+     ]
+    },
+    {
+     "name": "Peer Production License",
+     "aliases": [
+      "PPL"
+     ]
+    },
+    {
+     "name": "Cooperative Software License",
+     "aliases": [
+      "CSL"
+     ]
+    },
+    {
+     "name": "Do No Harm License",
+     "aliases": [
+      "NoHarm License",
+      "NoHarm"
+     ]
+    },
+    {
+     "name": "Nonviolent Public License",
+     "aliases": [
+      "Non-Violent Public License",
+      "NVPL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ethicalsource.dev/licenses/",
+     "path": "",
+     "why": "lists ethical source licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "aboutcode-org/scancode-toolkit",
+     "path": "src/licensedcode/data/licenses",
+     "why": "includes several ethical licenses"
+    }
+   ]
+  },
+  {
+   "kind": "Joke and novelty licenses",
+   "why": "They spread through personal sites and GitHub repos, and few authors submit them to SPDX or earn a Wikipedia comparison row.",
+   "answers": [
+    {
+     "name": "Don't Be a Dick Public License",
+     "aliases": [
+      "DBAD",
+      "DBAD Public License"
+     ]
+    },
+    {
+     "name": "Chicken Dance License",
+     "aliases": [
+      "CDL",
+      "Chicken Dance License v0.2"
+     ]
+    },
+    {
+     "name": "Death and Repudiation License",
+     "aliases": [
+      "D&R License",
+      "Death and Repudiation"
+     ]
+    },
+    {
+     "name": "Star And Thank Author License",
+     "aliases": [
+      "SATA License",
+      "SATA"
+     ]
+    },
+    {
+     "name": "Hot Potato License",
+     "aliases": [
+      "HPL"
+     ]
+    },
+    {
+     "name": "Anyone But Richard M Stallman License",
+     "aliases": [
+      "ABRMS",
+      "Anyone But Stallman license"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ErikMcClure/bad-licenses",
+     "path": "",
+     "why": "collection of joke and absurd licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "aboutcode-org/scancode-toolkit",
+     "path": "src/licensedcode/data/licenses",
+     "why": "includes novelty licenses found in real code"
+    }
+   ]
+  },
+  {
+   "kind": "Open content, game and media licenses",
+   "why": "SPDX is driven by software packages and the Wikipedia page compares software licenses, so many licenses written for books, music, art and games are missed.",
+   "answers": [
+    {
+     "name": "Open Game License",
+     "aliases": [
+      "OGL",
+      "OGL 1.0a"
+     ]
+    },
+    {
+     "name": "ORC License",
+     "aliases": [
+      "Open RPG Creative License",
+      "ORC"
+     ]
+    },
+    {
+     "name": "Open Content License",
+     "aliases": [
+      "OpenContent License"
+     ]
+    },
+    {
+     "name": "Design Science License",
+     "aliases": [
+      "DSL"
+     ]
+    },
+    {
+     "name": "EFF Open Audio License",
+     "aliases": [
+      "Open Audio License",
+      "OAL"
+     ]
+    },
+    {
+     "name": "Against DRM License",
+     "aliases": [
+      "Against DRM",
+      "Against DRM 2.0"
+     ]
+    },
+    {
+     "name": "OGA-BY",
+     "aliases": [
+      "OpenGameArt Attribution License",
+      "OGA-BY 3.0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Open content licenses",
+     "path": "",
+     "why": "groups content license articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.gnu.org/licenses/license-list.html",
+     "path": "",
+     "why": "has sections for documentation and other works"
+    },
+    {
+     "kind": "url",
+     "ref": "https://opengameart.org/content/faq",
+     "path": "",
+     "why": "lists licenses accepted for game assets"
+    }
+   ]
+  }
+ ]
+}

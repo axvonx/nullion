@@ -45,6 +45,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Affinity scheduling (auto)
 - SCHED_BATCH (auto)
 - Work sharing (auto)
+- CapacityScheduler (auto)
 
 ## Race condition
 - scx_rusty (auto)
@@ -178,4 +179,3 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 ## Inbox
 - Best-fit bin packing (suggested: race)
 - Bin-packing scheduling (suggested: race)
-- CapacityScheduler (suggested: leak)

@@ -1,0 +1,468 @@
+{
+ "cid": "sorting-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "modern standard-library sorts (2014 onward)",
+   "why": "Wikipedia's list and categories trail recent language runtimes, so the sorts now shipped in Rust, Python, Java and SIMD libraries mostly have no article to link.",
+   "answers": [
+    {
+     "name": "powersort",
+     "aliases": [
+      "power sort",
+      "Powersort"
+     ]
+    },
+    {
+     "name": "driftsort",
+     "aliases": [
+      "drift sort"
+     ]
+    },
+    {
+     "name": "ipnsort",
+     "aliases": [
+      "ipn sort"
+     ]
+    },
+    {
+     "name": "glidesort",
+     "aliases": [
+      "glide sort"
+     ]
+    },
+    {
+     "name": "fluxsort",
+     "aliases": [
+      "flux sort"
+     ]
+    },
+    {
+     "name": "quadsort",
+     "aliases": [
+      "quad sort"
+     ]
+    },
+    {
+     "name": "crumsort",
+     "aliases": [
+      "crum sort"
+     ]
+    },
+    {
+     "name": "dual-pivot quicksort",
+     "aliases": [
+      "dual pivot quicksort",
+      "Yaroslavskiy quicksort",
+      "DualPivotQuicksort"
+     ]
+    },
+    {
+     "name": "vqsort",
+     "aliases": [
+      "VQSort",
+      "vectorized quicksort"
+     ]
+    },
+    {
+     "name": "BlockQuicksort",
+     "aliases": [
+      "block quicksort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/rust",
+     "path": "library/core/src/slice/sort",
+     "why": "driftsort and ipnsort implementations"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython",
+     "path": "Objects/listsort.txt",
+     "why": "powersort merge policy"
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk",
+     "path": "src/java.base/share/classes/java/util/DualPivotQuicksort.java",
+     "why": "dual-pivot quicksort"
+    }
+   ]
+  },
+  {
+   "kind": "C++ sort-library sorts",
+   "why": "Sorts that live in Boost.Sort, cpp-sort and GitHub projects are named in code and READMEs, not in Wikipedia articles or categories.",
+   "answers": [
+    {
+     "name": "WikiSort",
+     "aliases": [
+      "wiki sort"
+     ]
+    },
+    {
+     "name": "GrailSort",
+     "aliases": [
+      "grail sort"
+     ]
+    },
+    {
+     "name": "spinsort",
+     "aliases": [
+      "spin sort"
+     ]
+    },
+    {
+     "name": "flat_stable_sort",
+     "aliases": [
+      "flat stable sort"
+     ]
+    },
+    {
+     "name": "spreadsort",
+     "aliases": [
+      "spread sort"
+     ]
+    },
+    {
+     "name": "vergesort",
+     "aliases": [
+      "verge sort"
+     ]
+    },
+    {
+     "name": "drop-merge sort",
+     "aliases": [
+      "drop merge sort",
+      "dropmergesort"
+     ]
+    },
+    {
+     "name": "ska_sort",
+     "aliases": [
+      "ska sort"
+     ]
+    },
+    {
+     "name": "poplar sort",
+     "aliases": [
+      "poplarsort"
+     ]
+    },
+    {
+     "name": "block_indirect_sort",
+     "aliases": [
+      "block indirect sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "boostorg/sort",
+     "path": "include/boost/sort",
+     "why": "spreadsort, spinsort, flat_stable_sort, block_indirect_sort"
+    },
+    {
+     "kind": "github",
+     "ref": "Morwenn/cpp-sort",
+     "path": "docs",
+     "why": "catalogue of many named sorters"
+    }
+   ]
+  },
+  {
+   "kind": "presortedness-adaptive research sorts",
+   "why": "Adaptive merge policies and sorts tuned to presorted input appear in papers (arXiv, ESA, SODA) that Wikipedia rarely gives articles.",
+   "answers": [
+    {
+     "name": "peeksort",
+     "aliases": [
+      "peek sort"
+     ]
+    },
+    {
+     "name": "ShiversSort",
+     "aliases": [
+      "Shivers sort"
+     ]
+    },
+    {
+     "name": "adaptive ShiversSort",
+     "aliases": [
+      "adaptive Shivers sort"
+     ]
+    },
+    {
+     "name": "α-merge sort",
+     "aliases": [
+      "alpha-merge sort",
+      "alpha merge sort"
+     ]
+    },
+    {
+     "name": "2-merge sort",
+     "aliases": [
+      "two-merge sort"
+     ]
+    },
+    {
+     "name": "natural merge sort",
+     "aliases": [
+      "natural mergesort"
+     ]
+    },
+    {
+     "name": "melsort",
+     "aliases": [
+      "mel sort",
+      "encroaching lists sort"
+     ]
+    },
+    {
+     "name": "splaysort",
+     "aliases": [
+      "splay sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1805.04154",
+     "path": "",
+     "why": "peeksort and powersort paper surveying merge policies"
+    },
+    {
+     "kind": "github",
+     "ref": "Morwenn/cpp-sort",
+     "path": "docs",
+     "why": "melsort, splaysort, adaptive ShiversSort"
+    }
+   ]
+  },
+  {
+   "kind": "internet meme and joke sorts",
+   "why": "Meme sorts spread through forums, xkcd and esolang pages, which have no encyclopedic coverage, so few reach Wikipedia.",
+   "answers": [
+    {
+     "name": "Stalin sort",
+     "aliases": [
+      "stalinsort"
+     ]
+    },
+    {
+     "name": "miracle sort",
+     "aliases": [
+      "miraclesort"
+     ]
+    },
+    {
+     "name": "Thanos sort",
+     "aliases": [
+      "thanossort"
+     ]
+    },
+    {
+     "name": "intelligent design sort",
+     "aliases": []
+    },
+    {
+     "name": "quantum bogosort",
+     "aliases": [
+      "quantum bogo sort"
+     ]
+    },
+    {
+     "name": "bogobogosort",
+     "aliases": [
+      "bogo bogo sort"
+     ]
+    },
+    {
+     "name": "StackSort",
+     "aliases": [
+      "stack sort"
+     ]
+    },
+    {
+     "name": "dropsort",
+     "aliases": [
+      "drop sort"
+     ]
+    },
+    {
+     "name": "slowsort",
+     "aliases": [
+      "slow sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.dangermouse.net/esoteric/",
+     "path": "",
+     "why": "bogobogosort, dropsort, intelligent design sort"
+    },
+    {
+     "kind": "github",
+     "ref": "gustavo-depaula/stalin-sort",
+     "path": "",
+     "why": "Stalin sort in many languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://rosettacode.org/wiki/Category:Sorting_Algorithms",
+     "path": "",
+     "why": "broad list including joke sorts"
+    }
+   ]
+  },
+  {
+   "kind": "parallel, mesh and GPU sorts",
+   "why": "HPC and GPU sorts are named in papers and vendor code (CUB, IPS4o), outside Wikipedia's sorting pages.",
+   "answers": [
+    {
+     "name": "IPS4o",
+     "aliases": [
+      "in-place parallel super scalar samplesort"
+     ]
+    },
+    {
+     "name": "parallel sorting by regular sampling",
+     "aliases": [
+      "PSRS"
+     ]
+    },
+    {
+     "name": "hyperquicksort",
+     "aliases": [
+      "hyper quicksort"
+     ]
+    },
+    {
+     "name": "columnsort",
+     "aliases": [
+      "column sort"
+     ]
+    },
+    {
+     "name": "shearsort",
+     "aliases": [
+      "shear sort"
+     ]
+    },
+    {
+     "name": "rotatesort",
+     "aliases": [
+      "rotate sort"
+     ]
+    },
+    {
+     "name": "Onesweep",
+     "aliases": [
+      "onesweep radix sort"
+     ]
+    },
+    {
+     "name": "AA-sort",
+     "aliases": [
+      "AA sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ips4o/ips4o",
+     "path": "",
+     "why": "IPS4o"
+    },
+    {
+     "kind": "github",
+     "ref": "NVIDIA/cccl",
+     "path": "cub/cub/agent",
+     "why": "Onesweep radix sort agent"
+    }
+   ]
+  },
+  {
+   "kind": "Knuth and NIST dictionary-level variant names",
+   "why": "Older textbook names for sort variants sit in TAOCP and dictionaries like NIST DADS and FOLDOC, not in Wikipedia's link list.",
+   "answers": [
+    {
+     "name": "binary insertion sort",
+     "aliases": [
+      "binary insertion"
+     ]
+    },
+    {
+     "name": "radix exchange sort",
+     "aliases": [
+      "radix exchange"
+     ]
+    },
+    {
+     "name": "multikey quicksort",
+     "aliases": [
+      "three-way radix quicksort"
+     ]
+    },
+    {
+     "name": "J sort",
+     "aliases": [
+      "Jsort"
+     ]
+    },
+    {
+     "name": "address calculation sort",
+     "aliases": [
+      "address calculation sorting"
+     ]
+    },
+    {
+     "name": "list insertion sort",
+     "aliases": [
+      "list insertion"
+     ]
+    },
+    {
+     "name": "tree selection sort",
+     "aliases": [
+      "tree selection"
+     ]
+    },
+    {
+     "name": "k-way merge sort",
+     "aliases": [
+      "multiway merge sort"
+     ]
+    },
+    {
+     "name": "balanced merge sort",
+     "aliases": [
+      "balanced k-way merge sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST DADS sort entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC sort entries"
+    }
+   ]
+  }
+ ]
+}

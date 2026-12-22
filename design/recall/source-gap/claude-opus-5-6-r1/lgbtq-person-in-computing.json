@@ -1,0 +1,361 @@
+{
+ "cid": "lgbtq-person-in-computing",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "video game designers and programmers",
+   "why": "A list built around computer scientists and programmers leaves out people Wikipedia files under video game occupations.",
+   "answers": [
+    {
+     "name": "Danielle Bunten Berry",
+     "aliases": [
+      "Dani Bunten",
+      "Dan Bunten",
+      "Danielle Berry"
+     ]
+    },
+    {
+     "name": "Rebecca Heineman",
+     "aliases": [
+      "Rebecca Ann Heineman",
+      "Burger Becky"
+     ]
+    },
+    {
+     "name": "Jennell Jaquays",
+     "aliases": [
+      "Jaquays"
+     ]
+    },
+    {
+     "name": "Tim Cain",
+     "aliases": [
+      "Timothy Cain"
+     ]
+    },
+    {
+     "name": "Maddy Thorson",
+     "aliases": [
+      "Madeline Thorson"
+     ]
+    },
+    {
+     "name": "Anna Anthropy",
+     "aliases": [
+      "Auntie Pixelante"
+     ]
+    },
+    {
+     "name": "Robert Yang",
+     "aliases": []
+    },
+    {
+     "name": "David Gaider",
+     "aliases": []
+    },
+    {
+     "name": "Christine Love",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ video game developers",
+     "path": "",
+     "why": "direct occupation category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transgender video game developers",
+     "path": "",
+     "why": "possible narrower category"
+    }
+   ]
+  },
+  {
+   "kind": "technology founders, executives and investors",
+   "why": "Business figures are classified as businesspeople rather than computer scientists or programmers, so computing-occupation lists skip them.",
+   "answers": [
+    {
+     "name": "Sam Altman",
+     "aliases": [
+      "Samuel Altman"
+     ]
+    },
+    {
+     "name": "Peter Thiel",
+     "aliases": [
+      "Thiel"
+     ]
+    },
+    {
+     "name": "Chris Hughes",
+     "aliases": []
+    },
+    {
+     "name": "Tim Gill",
+     "aliases": []
+    },
+    {
+     "name": "David Bohnett",
+     "aliases": []
+    },
+    {
+     "name": "Joel Simkhai",
+     "aliases": []
+    },
+    {
+     "name": "Martine Rothblatt",
+     "aliases": []
+    },
+    {
+     "name": "Megan Smith",
+     "aliases": [
+      "Megan J. Smith"
+     ]
+    },
+    {
+     "name": "Keith Rabois",
+     "aliases": []
+    },
+    {
+     "name": "Arlan Hamilton",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American LGBTQ businesspeople",
+     "path": "",
+     "why": "covers US founders and executives"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ businesspeople",
+     "path": "",
+     "why": "parent category across countries"
+    }
+   ]
+  },
+  {
+   "kind": "open-source and free software developers",
+   "why": "Contributors known through projects and communities are often missing from academic or general LGBTQ+ people lists.",
+   "answers": [
+    {
+     "name": "Jon Hall",
+     "aliases": [
+      "maddog",
+      "Jon maddog Hall"
+     ]
+    },
+    {
+     "name": "Audrey Tang",
+     "aliases": [
+      "Tang Feng"
+     ]
+    },
+    {
+     "name": "Coraline Ada Ehmke",
+     "aliases": [
+      "Coraline Ehmke"
+     ]
+    },
+    {
+     "name": "Sage Sharp",
+     "aliases": []
+    },
+    {
+     "name": "Justine Tunney",
+     "aliases": []
+    },
+    {
+     "name": "Danielle Foré",
+     "aliases": [
+      "Danielle Fore"
+     ]
+    },
+    {
+     "name": "Leah Rowe",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "path": "",
+     "why": "lists the people, but needs an LGBTQ+ cross-check"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transgender computer programmers",
+     "path": "",
+     "why": "possible intersection category"
+    }
+   ]
+  },
+  {
+   "kind": "Unix, Usenet and early network pioneers",
+   "why": "Their fame rests on systems such as sendmail, BSD and FidoNet, so short lists of famous names pass over them.",
+   "answers": [
+    {
+     "name": "Eric Allman",
+     "aliases": [
+      "Eric Paul Allman"
+     ]
+    },
+    {
+     "name": "Marshall Kirk McKusick",
+     "aliases": [
+      "Kirk McKusick"
+     ]
+    },
+    {
+     "name": "Mary Ann Horton",
+     "aliases": [
+      "Mark Horton"
+     ]
+    },
+    {
+     "name": "Tom Jennings",
+     "aliases": []
+    },
+    {
+     "name": "Edith Windsor",
+     "aliases": [
+      "Edie Windsor"
+     ]
+    },
+    {
+     "name": "Jamie Faye Fenton",
+     "aliases": [
+      "Jamie Fenton",
+      "Jay Fenton"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix people",
+     "path": "",
+     "why": "lists Unix figures, but needs an LGBTQ+ cross-check"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ computer scientists",
+     "path": "",
+     "why": "possible direct intersection"
+    }
+   ]
+  },
+  {
+   "kind": "hackers, security figures and leakers",
+   "why": "They are usually classified as hackers, activists or whistleblowers rather than computing professionals.",
+   "answers": [
+    {
+     "name": "Chelsea Manning",
+     "aliases": [
+      "Chelsea Elizabeth Manning"
+     ]
+    },
+    {
+     "name": "maia arson crimew",
+     "aliases": [
+      "Tillie Kottmann",
+      "maia crimew"
+     ]
+    },
+    {
+     "name": "Adrian Lamo",
+     "aliases": []
+    },
+    {
+     "name": "Kristin Paget",
+     "aliases": [
+      "Chris Paget"
+     ]
+    },
+    {
+     "name": "Emily Gorcenski",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hackers",
+     "path": "",
+     "why": "lists hackers, but needs an LGBTQ+ cross-check"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transgender women",
+     "path": "",
+     "why": "broad identity category to intersect with computing"
+    }
+   ]
+  },
+  {
+   "kind": "academics in theory, AI, data and technology studies",
+   "why": "Researchers in adjacent disciplines are filed as sociologists, neuroscientists or media theorists, and lesser-known theorists miss general lists.",
+   "answers": [
+    {
+     "name": "Peter Landin",
+     "aliases": [
+      "Peter J. Landin",
+      "P. J. Landin"
+     ]
+    },
+    {
+     "name": "Vivienne Ming",
+     "aliases": []
+    },
+    {
+     "name": "Alex Hanna",
+     "aliases": []
+    },
+    {
+     "name": "danah boyd",
+     "aliases": [
+      "Danah Michele Boyd"
+     ]
+    },
+    {
+     "name": "Sandy Stone",
+     "aliases": [
+      "Allucquère Rosanne Stone",
+      "Allucquere Rosanne Stone"
+     ]
+    },
+    {
+     "name": "Os Keyes",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ scientists",
+     "path": "",
+     "why": "parent for scientist categories"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ academics",
+     "path": "",
+     "why": "covers researchers outside computer science"
+    },
+    {
+     "kind": "url",
+     "ref": "https://500queerscientists.com/",
+     "path": "",
+     "why": "self-submitted profiles of LGBTQ+ STEM people"
+    }
+   ]
+  }
+ ]
+}

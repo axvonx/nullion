@@ -1,0 +1,497 @@
+{
+ "cid": "markup-language",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Scientific and industry XML vocabularies",
+   "why": "Domain XML formats are filed under their field's Wikipedia categories (bioinformatics, finance, chemistry), not the markup categories, and pandoc ignores them.",
+   "answers": [
+    {
+     "name": "SBML",
+     "aliases": [
+      "Systems Biology Markup Language"
+     ]
+    },
+    {
+     "name": "CellML",
+     "aliases": []
+    },
+    {
+     "name": "Chemical Markup Language",
+     "aliases": [
+      "CML",
+      "ChemML"
+     ]
+    },
+    {
+     "name": "PMML",
+     "aliases": [
+      "Predictive Model Markup Language"
+     ]
+    },
+    {
+     "name": "XBRL",
+     "aliases": [
+      "eXtensible Business Reporting Language"
+     ]
+    },
+    {
+     "name": "FpML",
+     "aliases": [
+      "Financial products Markup Language"
+     ]
+    },
+    {
+     "name": "mzML",
+     "aliases": []
+    },
+    {
+     "name": "NeuroML",
+     "aliases": []
+    },
+    {
+     "name": "PhyloXML",
+     "aliases": []
+    },
+    {
+     "name": "NeXML",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB lists many XML formats as entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:XML-based standards",
+     "path": "",
+     "why": "cross-domain XML standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bioinformatics",
+     "path": "",
+     "why": "biology XML formats"
+    }
+   ]
+  },
+  {
+   "kind": "Voice, telephony and timed-media XML (W3C)",
+   "why": "These W3C dialogue, speech and caption languages are filed as W3C standards or subtitle formats rather than as markup languages.",
+   "answers": [
+    {
+     "name": "VoiceXML",
+     "aliases": [
+      "VXML"
+     ]
+    },
+    {
+     "name": "SSML",
+     "aliases": [
+      "Speech Synthesis Markup Language"
+     ]
+    },
+    {
+     "name": "CCXML",
+     "aliases": [
+      "Call Control XML"
+     ]
+    },
+    {
+     "name": "SRGS",
+     "aliases": [
+      "Speech Recognition Grammar Specification",
+      "GRXML"
+     ]
+    },
+    {
+     "name": "SCXML",
+     "aliases": [
+      "State Chart XML"
+     ]
+    },
+    {
+     "name": "EMMA",
+     "aliases": [
+      "Extensible MultiModal Annotation"
+     ]
+    },
+    {
+     "name": "TTML",
+     "aliases": [
+      "Timed Text Markup Language",
+      "DFXP"
+     ]
+    },
+    {
+     "name": "SAMI",
+     "aliases": [
+      "Synchronized Accessible Media Interchange"
+     ]
+    },
+    {
+     "name": "Pronunciation Lexicon Specification",
+     "aliases": [
+      "PLS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:World Wide Web Consortium standards",
+     "path": "",
+     "why": "enumerates W3C languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/TR/",
+     "path": "",
+     "why": "W3C technical reports index"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Subtitle file formats",
+     "path": "",
+     "why": "caption markup"
+    }
+   ]
+  },
+  {
+   "kind": "User interface and mobile-web markup",
+   "why": "UI layout languages and WAP-era mobile markup are categorised as UI or mobile technology, and pandoc has no readers for them.",
+   "answers": [
+    {
+     "name": "XUL",
+     "aliases": [
+      "XML User Interface Language"
+     ]
+    },
+    {
+     "name": "MXML",
+     "aliases": []
+    },
+    {
+     "name": "FXML",
+     "aliases": []
+    },
+    {
+     "name": "UIML",
+     "aliases": [
+      "User Interface Markup Language"
+     ]
+    },
+    {
+     "name": "XForms",
+     "aliases": []
+    },
+    {
+     "name": "WML",
+     "aliases": [
+      "Wireless Markup Language"
+     ]
+    },
+    {
+     "name": "HDML",
+     "aliases": [
+      "Handheld Device Markup Language"
+     ]
+    },
+    {
+     "name": "Blueprint",
+     "aliases": [
+      "GTK Blueprint"
+     ]
+    },
+    {
+     "name": "XAL",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:User interface markup languages",
+     "path": "",
+     "why": "enumerates UI markup"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB lists XUL, MXML and others"
+    }
+   ]
+  },
+  {
+   "kind": "In-source documentation comment markup",
+   "why": "Doc-comment syntaxes are treated as features of documentation generators, so neither the markup categories nor pandoc list them.",
+   "answers": [
+    {
+     "name": "Javadoc",
+     "aliases": []
+    },
+    {
+     "name": "JSDoc",
+     "aliases": []
+    },
+    {
+     "name": "RDoc",
+     "aliases": []
+    },
+    {
+     "name": "YARD",
+     "aliases": []
+    },
+    {
+     "name": "PHPDoc",
+     "aliases": []
+    },
+    {
+     "name": "TSDoc",
+     "aliases": []
+    },
+    {
+     "name": "KDoc",
+     "aliases": []
+    },
+    {
+     "name": "Doxygen markup",
+     "aliases": [
+      "Doxygen"
+     ]
+    },
+    {
+     "name": "XML documentation comments",
+     "aliases": [
+      "C# XML doc comments"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists RDoc, Pod, Pod 6"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Documentation generators",
+     "path": "",
+     "why": "each generator names its markup"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and vendor formatting and help markup",
+   "why": "Mainframe, minicomputer and help-system markup comes before pandoc and is rarely filed under the modern markup categories.",
+   "answers": [
+    {
+     "name": "IBM Generalized Markup Language",
+     "aliases": [
+      "GML"
+     ]
+    },
+    {
+     "name": "SCRIPT/VS",
+     "aliases": [
+      "Waterloo SCRIPT",
+      "IBM SCRIPT"
+     ]
+    },
+    {
+     "name": "BookMaster",
+     "aliases": []
+    },
+    {
+     "name": "IPF",
+     "aliases": [
+      "Information Presentation Facility"
+     ]
+    },
+    {
+     "name": "DSR",
+     "aliases": [
+      "DEC Standard Runoff",
+      "Digital Standard Runoff"
+     ]
+    },
+    {
+     "name": "PUB",
+     "aliases": []
+    },
+    {
+     "name": "AmigaGuide",
+     "aliases": []
+    },
+    {
+     "name": "QuickHelp",
+     "aliases": []
+    },
+    {
+     "name": "Rich Text Format",
+     "aliases": [
+      "RTF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "historical computing terms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "era-specific markup mentions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online help",
+     "path": "",
+     "why": "help-file formats"
+    }
+   ]
+  },
+  {
+   "kind": "Wiki-engine dialects beyond pandoc's readers",
+   "why": "Pandoc reads only a few wiki dialects, and the markup categories rarely give each engine's syntax its own entry.",
+   "answers": [
+    {
+     "name": "MoinMoin markup",
+     "aliases": [
+      "MoinMoin"
+     ]
+    },
+    {
+     "name": "PmWiki markup",
+     "aliases": [
+      "PmWiki"
+     ]
+    },
+    {
+     "name": "Trac WikiFormatting",
+     "aliases": [
+      "Trac wiki"
+     ]
+    },
+    {
+     "name": "Wikidot syntax",
+     "aliases": [
+      "Wikidot"
+     ]
+    },
+    {
+     "name": "TiddlyWiki WikiText",
+     "aliases": [
+      "WikiText"
+     ]
+    },
+    {
+     "name": "Zim wiki markup",
+     "aliases": [
+      "Zim"
+     ]
+    },
+    {
+     "name": "UseModWiki markup",
+     "aliases": [
+      "UseMod"
+     ]
+    },
+    {
+     "name": "Wakka markup",
+     "aliases": [
+      "WikkaWiki",
+      "Wakka"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free wiki software",
+     "path": "",
+     "why": "one engine, one dialect"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.wikicreole.org/wiki/Wiki%20Engines",
+     "path": "",
+     "why": "compares engine markups"
+    }
+   ]
+  },
+  {
+   "kind": "Niche and recent document-preparation markup",
+   "why": "Small or new projects fall outside pandoc's formats and are seldom given markup categories on Wikipedia.",
+   "answers": [
+    {
+     "name": "Gemtext",
+     "aliases": [
+      "text/gemini"
+     ]
+    },
+    {
+     "name": "Norg",
+     "aliases": [
+      "Neorg"
+     ]
+    },
+    {
+     "name": "Setext",
+     "aliases": []
+    },
+    {
+     "name": "Halibut",
+     "aliases": []
+    },
+    {
+     "name": "Yodl",
+     "aliases": []
+    },
+    {
+     "name": "Mallard",
+     "aliases": []
+    },
+    {
+     "name": "Scribble",
+     "aliases": []
+    },
+    {
+     "name": "SILE",
+     "aliases": []
+    },
+    {
+     "name": "Skribilo",
+     "aliases": [
+      "Skribe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "broad notation listing"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "markup-type languages"
+    }
+   ]
+  }
+ ]
+}

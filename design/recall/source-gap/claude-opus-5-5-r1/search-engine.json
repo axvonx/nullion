@@ -1,0 +1,432 @@
+{
+ "cid": "search-engine",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Defunct and early web search engines",
+   "why": "The searx engine listing holds only engines that are live and scrapeable today, and the wiki categories cover metasearch, software and niche verticals, so pre-2010 web indexes are absent.",
+   "answers": [
+    {
+     "name": "AltaVista",
+     "aliases": [
+      "Alta Vista"
+     ]
+    },
+    {
+     "name": "Lycos",
+     "aliases": []
+    },
+    {
+     "name": "Excite",
+     "aliases": []
+    },
+    {
+     "name": "Infoseek",
+     "aliases": []
+    },
+    {
+     "name": "HotBot",
+     "aliases": []
+    },
+    {
+     "name": "Northern Light",
+     "aliases": []
+    },
+    {
+     "name": "Aliweb",
+     "aliases": [
+      "ALIWEB"
+     ]
+    },
+    {
+     "name": "JumpStation",
+     "aliases": [
+      "Jumpstation"
+     ]
+    },
+    {
+     "name": "Teoma",
+     "aliases": []
+    },
+    {
+     "name": "Cuil",
+     "aliases": [
+      "Cuill"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct internet search engines",
+     "path": "",
+     "why": "enumerates dead web engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_web_search_engines",
+     "path": "",
+     "why": "chronological list of early engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "has a defunct section"
+    }
+   ]
+  },
+  {
+   "kind": "Regional and national-language web engines",
+   "why": "searx targets mostly Western engines, and none of the wiki categories is organised by country or language.",
+   "answers": [
+    {
+     "name": "Naver",
+     "aliases": []
+    },
+    {
+     "name": "Daum",
+     "aliases": []
+    },
+    {
+     "name": "Seznam",
+     "aliases": [
+      "Seznam.cz"
+     ]
+    },
+    {
+     "name": "Sogou",
+     "aliases": []
+    },
+    {
+     "name": "360 Search",
+     "aliases": [
+      "so.com",
+      "Haosou"
+     ]
+    },
+    {
+     "name": "Rambler",
+     "aliases": []
+    },
+    {
+     "name": "Goo",
+     "aliases": [
+      "goo.ne.jp"
+     ]
+    },
+    {
+     "name": "Shenma",
+     "aliases": []
+    },
+    {
+     "name": "Youdao",
+     "aliases": []
+    },
+    {
+     "name": "search.ch",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "has a by-country/regional section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet search engines",
+     "path": "",
+     "why": "parent category with regional members"
+    }
+   ]
+  },
+  {
+   "kind": "Academic and scholarly search engines",
+   "why": "searx carries only a few scholarly engines it can scrape, and no scholarly category is in the plan.",
+   "answers": [
+    {
+     "name": "CiteSeerX",
+     "aliases": [
+      "CiteSeer"
+     ]
+    },
+    {
+     "name": "Microsoft Academic",
+     "aliases": [
+      "Microsoft Academic Search"
+     ]
+    },
+    {
+     "name": "Scirus",
+     "aliases": []
+    },
+    {
+     "name": "Scopus",
+     "aliases": []
+    },
+    {
+     "name": "Web of Science",
+     "aliases": []
+    },
+    {
+     "name": "Dimensions",
+     "aliases": []
+    },
+    {
+     "name": "The Lens",
+     "aliases": [
+      "Lens.org"
+     ]
+    },
+    {
+     "name": "CORE",
+     "aliases": []
+    },
+    {
+     "name": "Elicit",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_academic_databases_and_search_engines",
+     "path": "",
+     "why": "table enumerating scholarly engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Scholarly search services",
+     "path": "",
+     "why": "category of academic search services"
+    }
+   ]
+  },
+  {
+   "kind": "AI answer engines with live web search",
+   "why": "These appeared after 2022, too recent for the old searx repo and outside the planned categories.",
+   "answers": [
+    {
+     "name": "Perplexity",
+     "aliases": [
+      "Perplexity AI"
+     ]
+    },
+    {
+     "name": "You.com",
+     "aliases": []
+    },
+    {
+     "name": "Phind",
+     "aliases": []
+    },
+    {
+     "name": "Neeva",
+     "aliases": []
+    },
+    {
+     "name": "Andi",
+     "aliases": []
+    },
+    {
+     "name": "Exa",
+     "aliases": [
+      "Metaphor"
+     ]
+    },
+    {
+     "name": "SearchGPT",
+     "aliases": [
+      "ChatGPT search"
+     ]
+    },
+    {
+     "name": "Komo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "lists current general engines including AI-based ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet search engines",
+     "path": "",
+     "why": "parent category"
+    }
+   ]
+  },
+  {
+   "kind": "Independent and privacy-focused small engines",
+   "why": "Small independent indexes are often missing from searx and are general engines, not metasearch or software, so no planned category holds them.",
+   "answers": [
+    {
+     "name": "Marginalia",
+     "aliases": [
+      "Marginalia Search"
+     ]
+    },
+    {
+     "name": "Wiby",
+     "aliases": []
+    },
+    {
+     "name": "Gigablast",
+     "aliases": []
+    },
+    {
+     "name": "Stract",
+     "aliases": []
+    },
+    {
+     "name": "Kagi",
+     "aliases": []
+    },
+    {
+     "name": "Ecosia",
+     "aliases": []
+    },
+    {
+     "name": "Swisscows",
+     "aliases": []
+    },
+    {
+     "name": "Mojeek",
+     "aliases": []
+    },
+    {
+     "name": "Brave Search",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "general-engine section"
+    },
+    {
+     "kind": "github",
+     "ref": "searxng/searxng",
+     "path": "searx/engines",
+     "why": "fork with newer engine modules"
+    }
+   ]
+  },
+  {
+   "kind": "Job, people and travel search engines",
+   "why": "Commercial vertical aggregators are neither scrapeable by searx nor in the code, blog or music categories.",
+   "answers": [
+    {
+     "name": "Indeed",
+     "aliases": []
+    },
+    {
+     "name": "SimplyHired",
+     "aliases": [
+      "Simply Hired"
+     ]
+    },
+    {
+     "name": "Adzuna",
+     "aliases": []
+    },
+    {
+     "name": "Jooble",
+     "aliases": []
+    },
+    {
+     "name": "Pipl",
+     "aliases": []
+    },
+    {
+     "name": "Spokeo",
+     "aliases": []
+    },
+    {
+     "name": "ZabaSearch",
+     "aliases": []
+    },
+    {
+     "name": "Kayak",
+     "aliases": []
+    },
+    {
+     "name": "Skyscanner",
+     "aliases": []
+    },
+    {
+     "name": "Momondo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Job search engines",
+     "path": "",
+     "why": "enumerates job engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "job, people and travel sections"
+    }
+   ]
+  },
+  {
+   "kind": "Dark web and Tor search engines",
+   "why": "Onion engines are outside the clearnet listing and the planned categories.",
+   "answers": [
+    {
+     "name": "Ahmia",
+     "aliases": []
+    },
+    {
+     "name": "Torch",
+     "aliases": []
+    },
+    {
+     "name": "Grams",
+     "aliases": []
+    },
+    {
+     "name": "Haystak",
+     "aliases": []
+    },
+    {
+     "name": "Not Evil",
+     "aliases": []
+    },
+    {
+     "name": "Candle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dark_web",
+     "path": "",
+     "why": "mentions dark-web search engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "may list Tor engines"
+    }
+   ]
+  }
+ ]
+}

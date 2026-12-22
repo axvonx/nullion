@@ -1,0 +1,381 @@
+{
+ "cid": "riscv-extension",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "S-prefixed names coined by the profiles for supervisor and hypervisor behaviours",
+   "why": "The RVA profiles documents gave these existing privileged options their names, while the ISA manual mostly describes the behaviour without the name.",
+   "answers": [
+    {
+     "name": "Ssccptr",
+     "aliases": []
+    },
+    {
+     "name": "Sstvecd",
+     "aliases": []
+    },
+    {
+     "name": "Sstvala",
+     "aliases": []
+    },
+    {
+     "name": "Sscounterenw",
+     "aliases": []
+    },
+    {
+     "name": "Svbare",
+     "aliases": []
+    },
+    {
+     "name": "Ssu64xl",
+     "aliases": []
+    },
+    {
+     "name": "Ssstrict",
+     "aliases": []
+    },
+    {
+     "name": "Shcounterenw",
+     "aliases": []
+    },
+    {
+     "name": "Shvstvecd",
+     "aliases": []
+    },
+    {
+     "name": "Shgatpa",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-profiles",
+     "path": "src",
+     "why": "profile texts define and list these names"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/RISCV/RISCVFeatures.td",
+     "why": "one definition per extension"
+    }
+   ]
+  },
+  {
+   "kind": "Z-prefixed names coined by the profiles for memory and cache guarantees",
+   "why": "These name main-memory attributes, reservation-set sizes and cache block size, and were defined in the profiles repository rather than as ISA manual chapters.",
+   "answers": [
+    {
+     "name": "Ziccif",
+     "aliases": []
+    },
+    {
+     "name": "Ziccrse",
+     "aliases": []
+    },
+    {
+     "name": "Ziccamoa",
+     "aliases": []
+    },
+    {
+     "name": "Ziccamoc",
+     "aliases": []
+    },
+    {
+     "name": "Zicclsm",
+     "aliases": []
+    },
+    {
+     "name": "Za64rs",
+     "aliases": []
+    },
+    {
+     "name": "Za128rs",
+     "aliases": []
+    },
+    {
+     "name": "Zic64b",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-profiles",
+     "path": "src",
+     "why": "defines these names in the profile lists"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/RISCV/RISCVFeatures.td",
+     "why": "one definition per extension"
+    }
+   ]
+  },
+  {
+   "kind": "Extensions from standalone specifications (debug, interrupts, QoS, counters)",
+   "why": "These were written in their own specification repositories, and some, such as debug and AIA, are still published apart from the ISA manual.",
+   "answers": [
+    {
+     "name": "Sdext",
+     "aliases": [
+      "External Debug"
+     ]
+    },
+    {
+     "name": "Sdtrig",
+     "aliases": [
+      "Trigger Module"
+     ]
+    },
+    {
+     "name": "Smaia",
+     "aliases": [
+      "Advanced Interrupt Architecture"
+     ]
+    },
+    {
+     "name": "Ssaia",
+     "aliases": []
+    },
+    {
+     "name": "Ssqosid",
+     "aliases": [
+      "Quality-of-Service Identifiers"
+     ]
+    },
+    {
+     "name": "Smcdeleg",
+     "aliases": [
+      "Counter Delegation"
+     ]
+    },
+    {
+     "name": "Ssccfg",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-debug-spec",
+     "path": "",
+     "why": "defines Sdext and Sdtrig"
+    },
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-aia",
+     "path": "src",
+     "why": "defines Smaia and Ssaia"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/devicetree/bindings/riscv/extensions.yaml",
+     "why": "lists extensions across many specifications"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and in-progress fast-track extensions",
+   "why": "New extensions are developed in separate repositories or pull requests, so a manual snapshot can lag behind them.",
+   "answers": [
+    {
+     "name": "Zalasr",
+     "aliases": [
+      "Load-Acquire Store-Release"
+     ]
+    },
+    {
+     "name": "Svrsw60t59b",
+     "aliases": []
+    },
+    {
+     "name": "Zvqdotq",
+     "aliases": []
+    },
+    {
+     "name": "Zibi",
+     "aliases": [
+      "Branch with Immediate"
+     ]
+    },
+    {
+     "name": "Zvfbfa",
+     "aliases": []
+    },
+    {
+     "name": "Zvfofp8min",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/RISCV/RISCVFeatures.td",
+     "why": "includes experimental extensions"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/docs/RISCVUsage.rst",
+     "why": "lists ratified and experimental support"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/riscv-opcodes",
+     "path": "extensions",
+     "why": "one file per extension, including unratified"
+    }
+   ]
+  },
+  {
+   "kind": "Reserved or withdrawn extensions from older ISA manuals",
+   "why": "The source is the current manual tree, so placeholder chapters and letters dropped or renamed since older editions are absent.",
+   "answers": [
+    {
+     "name": "L",
+     "aliases": [
+      "Decimal Floating-Point"
+     ]
+    },
+    {
+     "name": "J",
+     "aliases": [
+      "Dynamically Translated Languages"
+     ]
+    },
+    {
+     "name": "T",
+     "aliases": [
+      "Transactional Memory"
+     ]
+    },
+    {
+     "name": "N",
+     "aliases": [
+      "User-Level Interrupts"
+     ]
+    },
+    {
+     "name": "P",
+     "aliases": [
+      "Packed-SIMD"
+     ]
+    },
+    {
+     "name": "Zam",
+     "aliases": [
+      "Misaligned Atomics"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://riscv.org/wp-content/uploads/2017/05/riscv-spec-v2.2.pdf",
+     "path": "",
+     "why": "2017 manual with chapters for the lettered placeholders"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/RISC-V.json",
+     "path": "",
+     "why": "extension table includes older letters"
+    }
+   ]
+  },
+  {
+   "kind": "Large minimum vector length extensions (Zvl*b)",
+   "why": "The manual defines Zvl*b as a pattern and tabulates only the smaller lengths, so larger power-of-two members are not spelled out.",
+   "answers": [
+    {
+     "name": "Zvl2048b",
+     "aliases": []
+    },
+    {
+     "name": "Zvl4096b",
+     "aliases": []
+    },
+    {
+     "name": "Zvl8192b",
+     "aliases": []
+    },
+    {
+     "name": "Zvl16384b",
+     "aliases": []
+    },
+    {
+     "name": "Zvl32768b",
+     "aliases": []
+    },
+    {
+     "name": "Zvl65536b",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/riscv",
+     "why": "extension definitions spell out each length"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/docs/RISCVUsage.rst",
+     "why": "extension table names the supported lengths"
+    }
+   ]
+  },
+  {
+   "kind": "Versioned privileged architecture names",
+   "why": "The manual presents these as the machine and supervisor ISA versions, while the compact versioned names are used mainly by profiles and toolchains.",
+   "answers": [
+    {
+     "name": "Sm1p11",
+     "aliases": []
+    },
+    {
+     "name": "Sm1p12",
+     "aliases": []
+    },
+    {
+     "name": "Sm1p13",
+     "aliases": []
+    },
+    {
+     "name": "Ss1p11",
+     "aliases": []
+    },
+    {
+     "name": "Ss1p12",
+     "aliases": []
+    },
+    {
+     "name": "Ss1p13",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-profiles",
+     "path": "src",
+     "why": "profiles mandate the Ss1pXX names"
+    },
+    {
+     "kind": "github",
+     "ref": "riscv-non-isa/riscv-toolchain-conventions",
+     "path": "",
+     "why": "toolchain naming conventions for extensions"
+    }
+   ]
+  }
+ ]
+}

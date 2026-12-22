@@ -1,0 +1,402 @@
+{
+ "cid": "kubernetes-resource-kind",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Authentication and authorization review kinds",
+   "why": "The listings cover rbac and certificates but skip the authentication.k8s.io and authorization.k8s.io directories, whose create-only kinds are never stored as objects.",
+   "answers": [
+    {
+     "name": "TokenReview",
+     "aliases": [
+      "token review"
+     ]
+    },
+    {
+     "name": "SelfSubjectReview",
+     "aliases": [
+      "self subject review"
+     ]
+    },
+    {
+     "name": "SubjectAccessReview",
+     "aliases": [
+      "subject access review",
+      "SAR"
+     ]
+    },
+    {
+     "name": "SelfSubjectAccessReview",
+     "aliases": [
+      "self subject access review",
+      "SSAR"
+     ]
+    },
+    {
+     "name": "LocalSubjectAccessReview",
+     "aliases": [
+      "local subject access review",
+      "LSAR"
+     ]
+    },
+    {
+     "name": "SelfSubjectRulesReview",
+     "aliases": [
+      "self subject rules review",
+      "SSRR"
+     ]
+    },
+    {
+     "name": "TokenRequest",
+     "aliases": [
+      "token request"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/kubernetes-swagger.json",
+     "path": "",
+     "why": "OpenAPI spec defines every review kind"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/api",
+     "path": "authorization/v1/types.go",
+     "why": "all access review types"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/api",
+     "path": "authentication/v1/types.go",
+     "why": "TokenReview, TokenRequest, SelfSubjectReview"
+    }
+   ]
+  },
+  {
+   "kind": "Built-in kinds removed or renamed in older releases",
+   "why": "The website reference documents only the current release, so built-in kinds that were later dropped or renamed vanish from it.",
+   "answers": [
+    {
+     "name": "PodSecurityPolicy",
+     "aliases": [
+      "PSP",
+      "pod security policy"
+     ]
+    },
+    {
+     "name": "PodPreset",
+     "aliases": [
+      "pod preset"
+     ]
+    },
+    {
+     "name": "ThirdPartyResource",
+     "aliases": [
+      "TPR",
+      "third party resource"
+     ]
+    },
+    {
+     "name": "PetSet",
+     "aliases": [
+      "pet set"
+     ]
+    },
+    {
+     "name": "ScheduledJob",
+     "aliases": [
+      "scheduled job"
+     ]
+    },
+    {
+     "name": "InitializerConfiguration",
+     "aliases": [
+      "initializer configuration"
+     ]
+    },
+    {
+     "name": "ExternalAdmissionHookConfiguration",
+     "aliases": [
+      "external admission hook configuration"
+     ]
+    },
+    {
+     "name": "AuditSink",
+     "aliases": [
+      "audit sink"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/kubernetes/kubernetes/v1.7.0/api/openapi-spec/swagger.json",
+     "path": "",
+     "why": "1.7 spec: PodPreset, ThirdPartyResource, initializer and hook kinds"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/kubernetes/kubernetes/v1.4.0/api/openapi-spec/swagger.json",
+     "path": "",
+     "why": "1.4 spec: PetSet, ScheduledJob"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/kubernetes/kubernetes/v1.18.0/api/openapi-spec/swagger.json",
+     "path": "",
+     "why": "1.18 spec: AuditSink, PodSecurityPolicy, PodPreset"
+    }
+   ]
+  },
+  {
+   "kind": "New alpha and beta kinds",
+   "why": "Kinds that are recent, off by default or in unlisted groups such as storagemigration.k8s.io and internal.apiserver.k8s.io can be absent from per-group reference pages.",
+   "answers": [
+    {
+     "name": "StorageVersionMigration",
+     "aliases": [
+      "storage version migration"
+     ]
+    },
+    {
+     "name": "StorageVersion",
+     "aliases": [
+      "storage version"
+     ]
+    },
+    {
+     "name": "PodCertificateRequest",
+     "aliases": [
+      "pod certificate request"
+     ]
+    },
+    {
+     "name": "ClusterTrustBundle",
+     "aliases": [
+      "cluster trust bundle"
+     ]
+    },
+    {
+     "name": "LeaseCandidate",
+     "aliases": [
+      "lease candidate"
+     ]
+    },
+    {
+     "name": "DeviceTaintRule",
+     "aliases": [
+      "device taint rule"
+     ]
+    },
+    {
+     "name": "MutatingAdmissionPolicy",
+     "aliases": [
+      "mutating admission policy",
+      "MAP"
+     ]
+    },
+    {
+     "name": "MutatingAdmissionPolicyBinding",
+     "aliases": [
+      "mutating admission policy binding"
+     ]
+    },
+    {
+     "name": "Workload",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/kubernetes/kubernetes/master/api/openapi-spec/swagger.json",
+     "path": "",
+     "why": "latest spec, includes alpha and beta groups"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/kubernetes-swagger.json",
+     "path": "",
+     "why": "local copy of the full spec"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/kubernetes/kubernetes/v1.35.0/api/openapi-spec/swagger.json",
+     "path": "",
+     "why": "pinned 1.35 spec, includes Workload"
+    }
+   ]
+  },
+  {
+   "kind": "Withdrawn alpha kinds from dynamic resource allocation and networking",
+   "why": "These existed only in alpha versions around 1.26 to 1.31 and were redesigned away, so the current resource and networking pages omit them.",
+   "answers": [
+    {
+     "name": "ResourceClass",
+     "aliases": [
+      "resource class"
+     ]
+    },
+    {
+     "name": "PodSchedulingContext",
+     "aliases": [
+      "pod scheduling context"
+     ]
+    },
+    {
+     "name": "PodScheduling",
+     "aliases": [
+      "pod scheduling"
+     ]
+    },
+    {
+     "name": "ResourceClaimParameters",
+     "aliases": [
+      "resource claim parameters"
+     ]
+    },
+    {
+     "name": "ResourceClassParameters",
+     "aliases": [
+      "resource class parameters"
+     ]
+    },
+    {
+     "name": "ClusterCIDR",
+     "aliases": [
+      "cluster CIDR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/kubernetes/kubernetes/v1.30.0/api/openapi-spec/swagger.json",
+     "path": "",
+     "why": "1.30 spec: PodSchedulingContext and the parameters kinds"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/kubernetes/kubernetes/v1.26.0/api/openapi-spec/swagger.json",
+     "path": "",
+     "why": "1.26 spec: PodScheduling, ResourceClass, ClusterCIDR"
+    }
+   ]
+  },
+  {
+   "kind": "Aggregated metrics API kinds",
+   "why": "The metrics.k8s.io family is served through API aggregation and defined in a separate repo, so the core API reference directories do not cover it.",
+   "answers": [
+    {
+     "name": "NodeMetrics",
+     "aliases": [
+      "node metrics"
+     ]
+    },
+    {
+     "name": "PodMetrics",
+     "aliases": [
+      "pod metrics"
+     ]
+    },
+    {
+     "name": "MetricValue",
+     "aliases": [
+      "MetricValueList",
+      "metric value"
+     ]
+    },
+    {
+     "name": "ExternalMetricValue",
+     "aliases": [
+      "ExternalMetricValueList",
+      "external metric value"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/metrics",
+     "path": "pkg/apis/metrics/v1beta1/types.go",
+     "why": "NodeMetrics and PodMetrics"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/metrics",
+     "path": "pkg/apis/custom_metrics/v1beta2/types.go",
+     "why": "MetricValue"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/metrics",
+     "path": "pkg/apis/external_metrics/v1beta1/types.go",
+     "why": "ExternalMetricValue"
+    }
+   ]
+  },
+  {
+   "kind": "Action and connect kinds sent to subresource endpoints",
+   "why": "These kinds are request bodies or options rather than stored objects, so reference pages organised by resource fold them into the parent's operations.",
+   "answers": [
+    {
+     "name": "Binding",
+     "aliases": [
+      "pod binding"
+     ]
+    },
+    {
+     "name": "Eviction",
+     "aliases": [
+      "pod eviction"
+     ]
+    },
+    {
+     "name": "Scale",
+     "aliases": []
+    },
+    {
+     "name": "PodExecOptions",
+     "aliases": [
+      "pod exec options"
+     ]
+    },
+    {
+     "name": "PodAttachOptions",
+     "aliases": [
+      "pod attach options"
+     ]
+    },
+    {
+     "name": "PodPortForwardOptions",
+     "aliases": [
+      "pod port forward options"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/kubernetes-swagger.json",
+     "path": "",
+     "why": "x-kubernetes-group-version-kind names each one"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/api",
+     "path": "core/v1/register.go",
+     "why": "registers Binding and the pod options kinds"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/api",
+     "path": "policy/v1/types.go",
+     "why": "Eviction"
+    }
+   ]
+  }
+ ]
+}

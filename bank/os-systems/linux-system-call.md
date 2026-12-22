@@ -125,7 +125,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - sigprocmask | rt_sigprocmask (auto)
 - sysinfo (auto)
 - fallocate (auto)
-- userfaultfd (auto)
+- userfaultfd | UFFD (auto)
 - madvise1 | madvise (auto)
 - eventfd (auto)
 - fdatasync (auto)
@@ -558,6 +558,18 @@ id: linux-system-call · domain: os-systems · status: approved
 - ftime (auto)
 - lock (auto)
 - ulimit (auto)
+- kern_features (auto)
+- old_adjtimex (auto)
+- osf_getdirentries (auto)
+- osf_getsysinfo (auto)
+- osf_mount (auto)
+- osf_select (auto)
+- osf_setsysinfo (auto)
+- osf_sigprocmask (auto)
+- osf_statfs (auto)
+- osf_usleep_thread (auto)
+- osf_utsname (auto)
+- riscv_hwprobe (auto)
 
 ## Bit Flip
 - tuxcall

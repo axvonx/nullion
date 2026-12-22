@@ -1,0 +1,684 @@
+{
+ "cid": "web-framework",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Server-side PHP and Ruby frameworks",
+   "why": "The only server-side listings are the Python and Java directories, so the two other classic web scripting ecosystems are absent.",
+   "answers": [
+    {
+     "name": "CodeIgniter",
+     "aliases": [
+      "Code Igniter",
+      "CI4"
+     ]
+    },
+    {
+     "name": "CakePHP",
+     "aliases": [
+      "Cake PHP",
+      "Cake"
+     ]
+    },
+    {
+     "name": "Yii",
+     "aliases": [
+      "Yii2",
+      "Yii Framework"
+     ]
+    },
+    {
+     "name": "Laminas",
+     "aliases": [
+      "Zend Framework",
+      "Zend"
+     ]
+    },
+    {
+     "name": "Fat-Free Framework",
+     "aliases": [
+      "F3",
+      "Fat Free",
+      "FatFree"
+     ]
+    },
+    {
+     "name": "Phalcon",
+     "aliases": [
+      "PhalconPHP"
+     ]
+    },
+    {
+     "name": "Sinatra",
+     "aliases": [
+      "Sinatra.rb"
+     ]
+    },
+    {
+     "name": "Hanami",
+     "aliases": [
+      "Lotus"
+     ]
+    },
+    {
+     "name": "Padrino",
+     "aliases": [
+      "Padrino Framework"
+     ]
+    },
+    {
+     "name": "Roda",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/PHP",
+     "why": "one directory per PHP framework"
+    },
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/Ruby",
+     "why": "one directory per Ruby framework"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
+     "path": "",
+     "why": "tables by language, including PHP and Ruby"
+    }
+   ]
+  },
+  {
+   "kind": "Node.js, Deno and Bun server frameworks",
+   "why": "TodoMVC lists only browser-side JavaScript, and the server listings cover only Python and Java.",
+   "answers": [
+    {
+     "name": "Express",
+     "aliases": [
+      "Express.js",
+      "ExpressJS"
+     ]
+    },
+    {
+     "name": "Koa",
+     "aliases": [
+      "Koa.js",
+      "KoaJS"
+     ]
+    },
+    {
+     "name": "Fastify",
+     "aliases": []
+    },
+    {
+     "name": "hapi",
+     "aliases": [
+      "hapi.js",
+      "hapijs"
+     ]
+    },
+    {
+     "name": "NestJS",
+     "aliases": [
+      "Nest",
+      "Nest.js"
+     ]
+    },
+    {
+     "name": "AdonisJS",
+     "aliases": [
+      "Adonis",
+      "Adonis.js"
+     ]
+    },
+    {
+     "name": "Sails.js",
+     "aliases": [
+      "Sails",
+      "SailsJS"
+     ]
+    },
+    {
+     "name": "Hono",
+     "aliases": [
+      "HonoJS"
+     ]
+    },
+    {
+     "name": "Elysia",
+     "aliases": [
+      "ElysiaJS"
+     ]
+    },
+    {
+     "name": "Oak",
+     "aliases": [
+      "Deno Oak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/JavaScript",
+     "why": "one directory per JavaScript server framework"
+    },
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/TypeScript",
+     "why": "one directory per TypeScript server framework"
+    },
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome-nodejs",
+     "path": "readme.md",
+     "why": "has a web frameworks section"
+    }
+   ]
+  },
+  {
+   "kind": "Go, Rust and C/C++ frameworks",
+   "why": "Compiled systems languages have their own benchmark directories, and none of them were harvested.",
+   "answers": [
+    {
+     "name": "Gin",
+     "aliases": [
+      "gin-gonic"
+     ]
+    },
+    {
+     "name": "Echo",
+     "aliases": [
+      "labstack echo"
+     ]
+    },
+    {
+     "name": "Beego",
+     "aliases": []
+    },
+    {
+     "name": "Revel",
+     "aliases": []
+    },
+    {
+     "name": "Actix Web",
+     "aliases": [
+      "Actix",
+      "actix-web"
+     ]
+    },
+    {
+     "name": "Axum",
+     "aliases": []
+    },
+    {
+     "name": "Rocket",
+     "aliases": [
+      "Rocket.rs"
+     ]
+    },
+    {
+     "name": "Drogon",
+     "aliases": []
+    },
+    {
+     "name": "CppCMS",
+     "aliases": []
+    },
+    {
+     "name": "Wt",
+     "aliases": [
+      "Witty",
+      "Web Toolkit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "web frameworks section"
+    },
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/Rust",
+     "why": "one directory per Rust framework"
+    },
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/C++",
+     "why": "one directory per C++ framework"
+    }
+   ]
+  },
+  {
+   "kind": "Full-stack meta-frameworks and static-first site frameworks",
+   "why": "TodoMVC compares view-layer libraries on a client-only app, so the newer routing and server-rendering layers built on them have no entry.",
+   "answers": [
+    {
+     "name": "Next.js",
+     "aliases": [
+      "Next",
+      "NextJS"
+     ]
+    },
+    {
+     "name": "Nuxt",
+     "aliases": [
+      "Nuxt.js",
+      "NuxtJS"
+     ]
+    },
+    {
+     "name": "SvelteKit",
+     "aliases": [
+      "Svelte Kit"
+     ]
+    },
+    {
+     "name": "Remix",
+     "aliases": [
+      "Remix Run"
+     ]
+    },
+    {
+     "name": "Astro",
+     "aliases": [
+      "Astro.build"
+     ]
+    },
+    {
+     "name": "Gatsby",
+     "aliases": [
+      "Gatsby.js",
+      "GatsbyJS"
+     ]
+    },
+    {
+     "name": "SolidStart",
+     "aliases": [
+      "Solid Start"
+     ]
+    },
+    {
+     "name": "Qwik City",
+     "aliases": [
+      "QwikCity"
+     ]
+    },
+    {
+     "name": "RedwoodJS",
+     "aliases": [
+      "Redwood"
+     ]
+    },
+    {
+     "name": "Analog",
+     "aliases": [
+      "AnalogJS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "README.md",
+     "why": "lists React-based frameworks"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue",
+     "path": "README.md",
+     "why": "lists Vue-based frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:JavaScript web frameworks",
+     "path": "",
+     "why": "enumerates notable JavaScript frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Functional, BEAM and Lisp-family frameworks",
+   "why": "Haskell, Elixir, Erlang, Clojure, OCaml and Lisp sit outside the Python, Java and browser JavaScript listings.",
+   "answers": [
+    {
+     "name": "Phoenix",
+     "aliases": [
+      "Phoenix Framework"
+     ]
+    },
+    {
+     "name": "Yesod",
+     "aliases": []
+    },
+    {
+     "name": "Servant",
+     "aliases": [
+      "haskell-servant"
+     ]
+    },
+    {
+     "name": "Scotty",
+     "aliases": []
+    },
+    {
+     "name": "Snap",
+     "aliases": [
+      "Snap Framework"
+     ]
+    },
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "Nitrogen Web Framework"
+     ]
+    },
+    {
+     "name": "Luminus",
+     "aliases": []
+    },
+    {
+     "name": "Ocsigen",
+     "aliases": [
+      "Eliom"
+     ]
+    },
+    {
+     "name": "Caveman2",
+     "aliases": [
+      "Caveman"
+     ]
+    },
+    {
+     "name": "Seaside",
+     "aliases": [
+      "Seaside Smalltalk"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/Haskell",
+     "why": "one directory per Haskell framework"
+    },
+    {
+     "kind": "github",
+     "ref": "h4cc/awesome-elixir",
+     "path": "README.md",
+     "why": "frameworks section"
+    },
+    {
+     "kind": "github",
+     "ref": "CodyReichert/awesome-cl",
+     "path": "README.md",
+     "why": "Common Lisp web frameworks section"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy and enterprise Java web frameworks",
+   "why": "The benchmark's Java directory favours maintained, speed-oriented HTTP stacks, not 2000s component and MVC frameworks.",
+   "answers": [
+    {
+     "name": "Apache Struts",
+     "aliases": [
+      "Struts",
+      "Struts 2"
+     ]
+    },
+    {
+     "name": "JavaServer Faces",
+     "aliases": [
+      "JSF",
+      "Jakarta Faces"
+     ]
+    },
+    {
+     "name": "Google Web Toolkit",
+     "aliases": [
+      "GWT"
+     ]
+    },
+    {
+     "name": "Vaadin",
+     "aliases": []
+    },
+    {
+     "name": "Apache Click",
+     "aliases": [
+      "Click Framework"
+     ]
+    },
+    {
+     "name": "Apache Cocoon",
+     "aliases": [
+      "Cocoon"
+     ]
+    },
+    {
+     "name": "Stripes",
+     "aliases": [
+      "Stripes Framework"
+     ]
+    },
+    {
+     "name": "JBoss Seam",
+     "aliases": [
+      "Seam"
+     ]
+    },
+    {
+     "name": "ZK",
+     "aliases": [
+      "ZK Framework"
+     ]
+    },
+    {
+     "name": "WebWork",
+     "aliases": [
+      "OpenSymphony WebWork"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
+     "path": "",
+     "why": "Java table includes older frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Web frameworks",
+     "path": "",
+     "why": "covers old and discontinued frameworks"
+    }
+   ]
+  },
+  {
+   "kind": ".NET and Microsoft web frameworks",
+   "why": "C# and F# have separate benchmark directories, and neither Java, Python nor TodoMVC listings cover Microsoft's stack.",
+   "answers": [
+    {
+     "name": "ASP.NET Core",
+     "aliases": [
+      "ASP.NET",
+      "aspnetcore"
+     ]
+    },
+    {
+     "name": "ASP.NET MVC",
+     "aliases": [
+      "ASP.NET MVC Framework"
+     ]
+    },
+    {
+     "name": "ASP.NET Web Forms",
+     "aliases": [
+      "Web Forms",
+      "WebForms"
+     ]
+    },
+    {
+     "name": "Blazor",
+     "aliases": [
+      "Blazor WebAssembly",
+      "Blazor Server"
+     ]
+    },
+    {
+     "name": "Nancy",
+     "aliases": [
+      "NancyFx"
+     ]
+    },
+    {
+     "name": "ServiceStack",
+     "aliases": [
+      "Service Stack"
+     ]
+    },
+    {
+     "name": "Giraffe",
+     "aliases": []
+    },
+    {
+     "name": "Suave",
+     "aliases": [
+      "Suave.io"
+     ]
+    },
+    {
+     "name": "MonoRail",
+     "aliases": [
+      "Castle MonoRail"
+     ]
+    },
+    {
+     "name": "FastEndpoints",
+     "aliases": [
+      "Fast Endpoints"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/CSharp",
+     "why": "one directory per C# framework"
+    },
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/FSharp",
+     "why": "one directory per F# framework"
+    },
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "web framework sections"
+    }
+   ]
+  },
+  {
+   "kind": "Perl, Lua, Swift, Kotlin, Scala and other smaller-language frameworks",
+   "why": "Each of these languages has its own ecosystem and benchmark directory, which a Python and Java harvest skips.",
+   "answers": [
+    {
+     "name": "Catalyst",
+     "aliases": [
+      "Catalyst Framework"
+     ]
+    },
+    {
+     "name": "Mojolicious",
+     "aliases": [
+      "Mojo"
+     ]
+    },
+    {
+     "name": "Dancer",
+     "aliases": [
+      "Dancer2",
+      "Perl Dancer"
+     ]
+    },
+    {
+     "name": "Lapis",
+     "aliases": []
+    },
+    {
+     "name": "Vapor",
+     "aliases": [
+      "Swift Vapor"
+     ]
+    },
+    {
+     "name": "Kitura",
+     "aliases": [
+      "IBM Kitura"
+     ]
+    },
+    {
+     "name": "Ktor",
+     "aliases": []
+    },
+    {
+     "name": "Lift",
+     "aliases": [
+      "Liftweb"
+     ]
+    },
+    {
+     "name": "Kemal",
+     "aliases": [
+      "Kemal Crystal"
+     ]
+    },
+    {
+     "name": "Jester",
+     "aliases": [
+      "Nim Jester"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/Perl",
+     "why": "one directory per Perl framework"
+    },
+    {
+     "kind": "github",
+     "ref": "TechEmpower/FrameworkBenchmarks",
+     "path": "frameworks/Swift",
+     "why": "one directory per Swift framework"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
+     "path": "",
+     "why": "tables cover Perl, Scala and other languages"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "cid": "process-vm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Embeddable scripting-language VMs from small projects",
+   "why": "Wikipedia's interpreter categories and the local source trees mostly cover languages with encyclopedia articles, so many GitHub-native embeddable languages with their own bytecode VMs are missing.",
+   "answers": [
+    {
+     "name": "mruby",
+     "aliases": [
+      "RiteVM",
+      "mruby VM"
+     ]
+    },
+    {
+     "name": "Berry",
+     "aliases": [
+      "Berry VM"
+     ]
+    },
+    {
+     "name": "Janet",
+     "aliases": [
+      "Janet VM"
+     ]
+    },
+    {
+     "name": "Gravity",
+     "aliases": [
+      "Gravity VM"
+     ]
+    },
+    {
+     "name": "AngelScript",
+     "aliases": [
+      "AngelScript VM"
+     ]
+    },
+    {
+     "name": "Neko VM",
+     "aliases": [
+      "NekoVM",
+      "Neko"
+     ]
+    },
+    {
+     "name": "HashLink",
+     "aliases": [
+      "HashLink VM",
+      "HL"
+     ]
+    },
+    {
+     "name": "Wren",
+     "aliases": [
+      "Wren VM"
+     ]
+    },
+    {
+     "name": "Squirrel",
+     "aliases": [
+      "Squirrel VM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dbohdan/embedded-scripting-languages",
+     "path": "README.md",
+     "why": "curated list of embeddable languages and their implementations"
+    }
+   ]
+  },
+  {
+   "kind": "WebAssembly runtimes",
+   "why": "Most Wasm runtimes are recent, live on GitHub and fall under none of the listed Wikipedia categories or source trees.",
+   "answers": [
+    {
+     "name": "Wasmtime",
+     "aliases": [
+      "wasmtime"
+     ]
+    },
+    {
+     "name": "Wasmer",
+     "aliases": [
+      "wasmer"
+     ]
+    },
+    {
+     "name": "WasmEdge",
+     "aliases": [
+      "SSVM",
+      "Second State VM"
+     ]
+    },
+    {
+     "name": "wazero",
+     "aliases": []
+    },
+    {
+     "name": "WAMR",
+     "aliases": [
+      "WebAssembly Micro Runtime",
+      "iwasm"
+     ]
+    },
+    {
+     "name": "wasm3",
+     "aliases": []
+    },
+    {
+     "name": "wasmi",
+     "aliases": []
+    },
+    {
+     "name": "WAVM",
+     "aliases": [
+      "WebAssembly Virtual Machine"
+     ]
+    },
+    {
+     "name": "Lucet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "appcypher/awesome-wasm-runtimes",
+     "path": "README.md",
+     "why": "enumerates Wasm runtimes"
+    },
+    {
+     "kind": "github",
+     "ref": "mbasso/awesome-wasm",
+     "path": "README.md",
+     "why": "runtimes section"
+    }
+   ]
+  },
+  {
+   "kind": "Smart-contract and blockchain VMs",
+   "why": "Blockchain VMs are documented in project specs and crypto sites, not in Wikipedia's VM categories or in OS and compiler source trees.",
+   "answers": [
+    {
+     "name": "EVM",
+     "aliases": [
+      "Ethereum Virtual Machine"
+     ]
+    },
+    {
+     "name": "Move VM",
+     "aliases": [
+      "MoveVM"
+     ]
+    },
+    {
+     "name": "TVM",
+     "aliases": [
+      "TON Virtual Machine"
+     ]
+    },
+    {
+     "name": "NeoVM",
+     "aliases": [
+      "Neo Virtual Machine"
+     ]
+    },
+    {
+     "name": "FuelVM",
+     "aliases": [
+      "Fuel VM"
+     ]
+    },
+    {
+     "name": "Cairo VM",
+     "aliases": [
+      "CairoVM"
+     ]
+    },
+    {
+     "name": "AVM",
+     "aliases": [
+      "Algorand Virtual Machine"
+     ]
+    },
+    {
+     "name": "Solana sBPF",
+     "aliases": [
+      "sBPF",
+      "Solana BPF",
+      "rbpf"
+     ]
+    },
+    {
+     "name": "EraVM",
+     "aliases": [
+      "zkSync EraVM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smart_contract",
+     "path": "",
+     "why": "names smart-contract platforms and their VMs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Blockchains",
+     "path": "",
+     "why": "platform pages each describe their VM"
+    }
+   ]
+  },
+  {
+   "kind": "Game-engine script VMs",
+   "why": "Game scripting VMs live inside engines and are documented by fan and preservation projects, while the Wikipedia picks cover only interactive-fiction engines.",
+   "answers": [
+    {
+     "name": "SCUMM",
+     "aliases": [
+      "Script Creation Utility for Maniac Mansion"
+     ]
+    },
+    {
+     "name": "SCI",
+     "aliases": [
+      "Sierra Creative Interpreter"
+     ]
+    },
+    {
+     "name": "AGI",
+     "aliases": [
+      "Adventure Game Interpreter"
+     ]
+    },
+    {
+     "name": "QuakeC VM",
+     "aliases": [
+      "QCVM",
+      "progs.dat VM"
+     ]
+    },
+    {
+     "name": "Quake 3 VM",
+     "aliases": [
+      "Q3VM",
+      "QVM"
+     ]
+    },
+    {
+     "name": "Another World VM",
+     "aliases": [
+      "Out of This World VM"
+     ]
+    },
+    {
+     "name": "AMX",
+     "aliases": [
+      "Pawn abstract machine",
+      "Pawn VM"
+     ]
+    },
+    {
+     "name": "UnrealScript VM",
+     "aliases": [
+      "Unreal VM"
+     ]
+    },
+    {
+     "name": "Papyrus VM",
+     "aliases": [
+      "Papyrus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scummvm/scummvm",
+     "path": "engines",
+     "why": "one directory per game script engine"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake",
+     "path": "",
+     "why": "QuakeC VM in pr_exec.c"
+    }
+   ]
+  },
+  {
+   "kind": "Bytecode engines hidden inside non-language software",
+   "why": "Interpreters for firmware, fonts, databases and packet filtering are not called 'virtual machine' in their own names or categories, so head-word searches miss them.",
+   "answers": [
+    {
+     "name": "SQLite VDBE",
+     "aliases": [
+      "VDBE",
+      "Virtual Database Engine"
+     ]
+    },
+    {
+     "name": "ACPI AML interpreter",
+     "aliases": [
+      "ACPICA",
+      "AML interpreter"
+     ]
+    },
+    {
+     "name": "EFI Byte Code",
+     "aliases": [
+      "EBC",
+      "EBC VM"
+     ]
+    },
+    {
+     "name": "Open Firmware FCode",
+     "aliases": [
+      "FCode"
+     ]
+    },
+    {
+     "name": "TrueType bytecode interpreter",
+     "aliases": [
+      "TrueType hinting VM",
+      "TrueType instruction interpreter"
+     ]
+    },
+    {
+     "name": "nftables VM",
+     "aliases": [
+      "nftables"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/acpica",
+     "path": "",
+     "why": "AML interpreter source"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "net/netfilter",
+     "why": "nftables register VM"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sqlite.org/opcode.html",
+     "path": "",
+     "why": "documents the VDBE"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and academic named abstract machines",
+   "why": "Pre-1990 and research machines appear in textbooks and dictionaries rather than in modern VM categories or current code.",
+   "answers": [
+    {
+     "name": "Warren Abstract Machine",
+     "aliases": [
+      "WAM"
+     ]
+    },
+    {
+     "name": "SECD machine",
+     "aliases": [
+      "SECD"
+     ]
+    },
+    {
+     "name": "G-machine",
+     "aliases": []
+    },
+    {
+     "name": "Categorical Abstract Machine",
+     "aliases": [
+      "CAM"
+     ]
+    },
+    {
+     "name": "ZINC machine",
+     "aliases": [
+      "ZINC"
+     ]
+    },
+    {
+     "name": "O-code machine",
+     "aliases": [
+      "O-code",
+      "BCPL O-code"
+     ]
+    },
+    {
+     "name": "INTCODE",
+     "aliases": []
+    },
+    {
+     "name": "SWEET16",
+     "aliases": [
+      "Sweet 16"
+     ]
+    },
+    {
+     "name": "p-code machine",
+     "aliases": [
+      "P-machine",
+      "UCSD p-machine",
+      "Pascal-P"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines classic abstract machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Abstract_machine",
+     "path": "",
+     "why": "lists named abstract machines"
+    }
+   ]
+  },
+  {
+   "kind": "Recent or niche JavaScript engines with bytecode interpreters",
+   "why": "Category:JavaScript engines lags behind newer projects and IoT-focused engines.",
+   "answers": [
+    {
+     "name": "Boa",
+     "aliases": [
+      "boa_engine"
+     ]
+    },
+    {
+     "name": "LibJS",
+     "aliases": [
+      "Ladybird LibJS",
+      "SerenityOS LibJS"
+     ]
+    },
+    {
+     "name": "JerryScript",
+     "aliases": []
+    },
+    {
+     "name": "XS",
+     "aliases": [
+      "Moddable XS",
+      "XS engine"
+     ]
+    },
+    {
+     "name": "QuickJS-NG",
+     "aliases": [
+      "quickjs-ng"
+     ]
+    },
+    {
+     "name": "Escargot",
+     "aliases": []
+    },
+    {
+     "name": "Kiesel",
+     "aliases": []
+    },
+    {
+     "name": "Nova",
+     "aliases": [
+      "Nova JavaScript engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "path": "",
+     "why": "broader list of engines than the category"
+    }
+   ]
+  }
+ ]
+}

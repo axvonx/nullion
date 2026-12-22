@@ -1,0 +1,458 @@
+{
+ "cid": "dns-record-type",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Types registered by expert-review template or expired draft, without a published RFC",
+   "why": "Wikipedia links mostly RFC-backed or widely deployed types, and dnspython adds a module only when it implements the rdata format.",
+   "answers": [
+    {
+     "name": "EID",
+     "aliases": [
+      "Endpoint Identifier",
+      "EID record"
+     ]
+    },
+    {
+     "name": "NIMLOC",
+     "aliases": [
+      "Nimrod Locator",
+      "NIMLOC record"
+     ]
+    },
+    {
+     "name": "ATMA",
+     "aliases": [
+      "ATM Address",
+      "ATMA record"
+     ]
+    },
+    {
+     "name": "SINK",
+     "aliases": [
+      "Kitchen Sink",
+      "kitchen sink record"
+     ]
+    },
+    {
+     "name": "TALINK",
+     "aliases": [
+      "Trust Anchor Link",
+      "Trust Anchor LINK"
+     ]
+    },
+    {
+     "name": "RKEY",
+     "aliases": [
+      "RKEY record"
+     ]
+    },
+    {
+     "name": "NINFO",
+     "aliases": [
+      "NINFO record",
+      "zone status information"
+     ]
+    },
+    {
+     "name": "DOA",
+     "aliases": [
+      "Digital Object Architecture",
+      "DOA record"
+     ]
+    },
+    {
+     "name": "AVC",
+     "aliases": [
+      "Application Visibility and Control",
+      "AVC record"
+     ]
+    },
+    {
+     "name": "TA",
+     "aliases": [
+      "DNSSEC Trust Authorities",
+      "TA record"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "full IANA TYPE registry, including template-only types"
+    },
+    {
+     "kind": "github",
+     "ref": "miekg/dns",
+     "path": "types.go",
+     "why": "TYPE constants for nearly every registered type"
+    },
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdatatype.py",
+     "why": "type enum, wider than the rdata modules"
+    }
+   ]
+  },
+  {
+   "kind": "Early mailbox types and reserved user-database types",
+   "why": "dnspython has no rdata modules for these dead types, and Wikipedia puts them in obsolete-type notes rather than linked entries.",
+   "answers": [
+    {
+     "name": "MB",
+     "aliases": [
+      "Mailbox record",
+      "mailbox domain name"
+     ]
+    },
+    {
+     "name": "MG",
+     "aliases": [
+      "Mail Group",
+      "mail group member"
+     ]
+    },
+    {
+     "name": "MR",
+     "aliases": [
+      "Mail Rename",
+      "mail rename domain name"
+     ]
+    },
+    {
+     "name": "MINFO",
+     "aliases": [
+      "Mailbox Information",
+      "mail list information"
+     ]
+    },
+    {
+     "name": "MD",
+     "aliases": [
+      "Mail Destination"
+     ]
+    },
+    {
+     "name": "MF",
+     "aliases": [
+      "Mail Forwarder"
+     ]
+    },
+    {
+     "name": "UINFO",
+     "aliases": [
+      "User Information",
+      "UINFO record"
+     ]
+    },
+    {
+     "name": "UID",
+     "aliases": [
+      "User ID record",
+      "UID record"
+     ]
+    },
+    {
+     "name": "GID",
+     "aliases": [
+      "Group ID record",
+      "GID record"
+     ]
+    },
+    {
+     "name": "UNSPEC",
+     "aliases": [
+      "Unspecified record",
+      "UNSPEC record"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "lists types 3-14 and 100-103"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc1035.txt",
+     "path": "",
+     "why": "defines the original mailbox types"
+    },
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdatatype.py",
+     "why": "enum includes many types without modules"
+    }
+   ]
+  },
+  {
+   "kind": "Recently registered types",
+   "why": "New assignments reach the IANA registry before Wikipedia's list or a library's rdata modules catch up.",
+   "answers": [
+    {
+     "name": "HHIT",
+     "aliases": [
+      "Hierarchical Host Identity Tag",
+      "HHIT record"
+     ]
+    },
+    {
+     "name": "BRID",
+     "aliases": [
+      "Broadcast Remote Identification",
+      "UAS Broadcast Remote Identification",
+      "BRID record"
+     ]
+    },
+    {
+     "name": "CLA",
+     "aliases": [
+      "Convergence Layer Adapter",
+      "CLA record"
+     ]
+    },
+    {
+     "name": "IPN",
+     "aliases": [
+      "Bundle Protocol Node Number",
+      "BP Node Number",
+      "IPN record"
+     ]
+    },
+    {
+     "name": "NXNAME",
+     "aliases": [
+      "NXDOMAIN indicator for Compact Denial of Existence",
+      "NXNAME type"
+     ]
+    },
+    {
+     "name": "DSYNC",
+     "aliases": [
+      "Delegation Synchronization",
+      "DSYNC record"
+     ]
+    },
+    {
+     "name": "RESINFO",
+     "aliases": [
+      "Resolver Information",
+      "RESINFO record"
+     ]
+    },
+    {
+     "name": "WALLET",
+     "aliases": [
+      "Wallet record",
+      "public wallet address"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+     "path": "",
+     "why": "live registry with registration dates"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "local copy of the registry"
+    },
+    {
+     "kind": "github",
+     "ref": "miekg/dns",
+     "path": "types.go",
+     "why": "adds new type codes"
+    }
+   ]
+  },
+  {
+   "kind": "Spoken full names of classic types",
+   "why": "File names give only mnemonics and Wikipedia link titles often name the related protocol, so the expansions people type are missed.",
+   "answers": [
+    {
+     "name": "Mail exchanger record",
+     "aliases": [
+      "MX",
+      "mail exchange record"
+     ]
+    },
+    {
+     "name": "Canonical name record",
+     "aliases": [
+      "CNAME",
+      "alias record"
+     ]
+    },
+    {
+     "name": "Start of authority record",
+     "aliases": [
+      "SOA",
+      "start of authority"
+     ]
+    },
+    {
+     "name": "Name server record",
+     "aliases": [
+      "NS",
+      "nameserver record"
+     ]
+    },
+    {
+     "name": "Pointer record",
+     "aliases": [
+      "PTR",
+      "reverse DNS record"
+     ]
+    },
+    {
+     "name": "Service locator",
+     "aliases": [
+      "SRV",
+      "service record"
+     ]
+    },
+    {
+     "name": "Naming Authority Pointer",
+     "aliases": [
+      "NAPTR"
+     ]
+    },
+    {
+     "name": "Well-known services",
+     "aliases": [
+      "WKS",
+      "well known service record"
+     ]
+    },
+    {
+     "name": "Host information",
+     "aliases": [
+      "HINFO",
+      "host info record"
+     ]
+    },
+    {
+     "name": "Responsible person",
+     "aliases": [
+      "RP",
+      "responsible person record"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "Meaning column gives expansions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+     "path": "",
+     "why": "description column gives full names"
+    }
+   ]
+  },
+  {
+   "kind": "Spoken full names of security and key types",
+   "why": "The sources list these by mnemonic or by the wider protocol article, not by the record's own expanded name.",
+   "answers": [
+    {
+     "name": "Delegation signer",
+     "aliases": [
+      "DS",
+      "delegation signer record"
+     ]
+    },
+    {
+     "name": "Certification Authority Authorization",
+     "aliases": [
+      "CAA",
+      "certificate authority authorization"
+     ]
+    },
+    {
+     "name": "Next Secure record",
+     "aliases": [
+      "NSEC",
+      "next secure"
+     ]
+    },
+    {
+     "name": "SSH public key fingerprint",
+     "aliases": [
+      "SSHFP",
+      "SSH fingerprint record"
+     ]
+    },
+    {
+     "name": "DNS public key record",
+     "aliases": [
+      "DNSKEY",
+      "DNS key record"
+     ]
+    },
+    {
+     "name": "Resource record signature",
+     "aliases": [
+      "RRSIG",
+      "DNSSEC signature"
+     ]
+    },
+    {
+     "name": "Transaction signature",
+     "aliases": [
+      "TSIG"
+     ]
+    },
+    {
+     "name": "Transaction key",
+     "aliases": [
+      "TKEY",
+      "transaction key record"
+     ]
+    },
+    {
+     "name": "DNSSEC lookaside validation",
+     "aliases": [
+      "DLV",
+      "DLV record"
+     ]
+    },
+    {
+     "name": "Child DS",
+     "aliases": [
+      "CDS",
+      "child delegation signer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+     "path": "",
+     "why": "description column names each type in full"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "Meaning column gives some expansions"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,560 @@
+{
+ "cid": "garbage-collection-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "academic research collectors (MMTk and Jikes RVM lineage)",
+   "why": "The sources are the HotSpot and LLVM trees, which hold shipped production code, not collectors built in research VMs and published as papers.",
+   "answers": [
+    {
+     "name": "LXR",
+     "aliases": [
+      "LXR garbage collector",
+      "Latency-critical Immix with Reference counting"
+     ]
+    },
+    {
+     "name": "Sticky Immix",
+     "aliases": [
+      "StickyImmix",
+      "sticky mark bits Immix"
+     ]
+    },
+    {
+     "name": "RC Immix",
+     "aliases": [
+      "RCImmix",
+      "reference counting Immix"
+     ]
+    },
+    {
+     "name": "Generational Immix",
+     "aliases": [
+      "GenImmix",
+      "Gen Immix"
+     ]
+    },
+    {
+     "name": "Mark-Copy",
+     "aliases": [
+      "mark-copy collector",
+      "MC"
+     ]
+    },
+    {
+     "name": "MC²",
+     "aliases": [
+      "MC2",
+      "Memory-Constrained Copying"
+     ]
+    },
+    {
+     "name": "Ulterior reference counting",
+     "aliases": [
+      "ulterior RC",
+      "BG-RC"
+     ]
+    },
+    {
+     "name": "Older-first",
+     "aliases": [
+      "older-first collection",
+      "older-first garbage collection"
+     ]
+    },
+    {
+     "name": "Appel-style generational collector",
+     "aliases": [
+      "Appel collector",
+      "Appel's generational collector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mmtk/mmtk-core",
+     "path": "src/plan",
+     "why": "one directory per collector plan"
+    },
+    {
+     "kind": "github",
+     "ref": "JikesRVM/JikesRVM",
+     "path": "MMTk/src/org/mmtk/plan",
+     "why": "older research plans"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gchandbook.org/contents.html",
+     "path": "",
+     "why": "GC Handbook contents by algorithm"
+    }
+   ]
+  },
+  {
+   "kind": "collectors of non-JVM language runtimes",
+   "why": "The only runtime source is OpenJDK, so collectors named by JavaScript, .NET, Ruby, Haskell and C/C++ runtimes are absent.",
+   "answers": [
+    {
+     "name": "Orinoco",
+     "aliases": [
+      "V8 Orinoco",
+      "Orinoco GC"
+     ]
+    },
+    {
+     "name": "Oilpan",
+     "aliases": [
+      "cppgc",
+      "Blink GC"
+     ]
+    },
+    {
+     "name": "Riptide",
+     "aliases": [
+      "Riptide GC",
+      "WebKit Riptide"
+     ]
+    },
+    {
+     "name": "SGen",
+     "aliases": [
+      "Mono SGen",
+      "Simple Generational GC"
+     ]
+    },
+    {
+     "name": "Boehm GC",
+     "aliases": [
+      "Boehm-Demers-Weiser garbage collector",
+      "bdwgc",
+      "Boehm collector"
+     ]
+    },
+    {
+     "name": "RGenGC",
+     "aliases": [
+      "Ruby generational GC",
+      "restricted generational GC"
+     ]
+    },
+    {
+     "name": "RIncGC",
+     "aliases": [
+      "Ruby incremental GC",
+      "restricted incremental GC"
+     ]
+    },
+    {
+     "name": "GHC nonmoving collector",
+     "aliases": [
+      "GHC non-moving GC",
+      "nonmoving GC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://v8.dev/blog/trash-talk",
+     "path": "",
+     "why": "V8's collectors under Orinoco"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mono-project.com/docs/advanced/garbage-collector/sgen/",
+     "path": "",
+     "why": "Mono's SGen and Boehm"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Automatic memory management",
+     "path": "",
+     "why": "lists collectors across languages"
+    }
+   ]
+  },
+  {
+   "kind": "real-time and concurrent collectors from the literature",
+   "why": "HotSpot names only its own concurrent collectors, not the earlier or lock-free designs known by author or paper name.",
+   "answers": [
+    {
+     "name": "Dijkstra's on-the-fly collector",
+     "aliases": [
+      "on-the-fly garbage collection",
+      "Dijkstra's algorithm for GC"
+     ]
+    },
+    {
+     "name": "Doligez-Leroy-Gonthier",
+     "aliases": [
+      "DLG collector",
+      "Doligez-Leroy",
+      "Doligez-Gonthier"
+     ]
+    },
+    {
+     "name": "Yuasa's snapshot-at-the-beginning collector",
+     "aliases": [
+      "Yuasa's algorithm",
+      "snapshot-at-the-beginning",
+      "SATB"
+     ]
+    },
+    {
+     "name": "Appel-Ellis-Li",
+     "aliases": [
+      "Appel-Ellis-Li collector"
+     ]
+    },
+    {
+     "name": "Mostly parallel garbage collection",
+     "aliases": [
+      "Boehm-Demers-Shenker",
+      "mostly-concurrent collection"
+     ]
+    },
+    {
+     "name": "Brooks's collector",
+     "aliases": [
+      "Brooks collector",
+      "Brooks incremental copying"
+     ]
+    },
+    {
+     "name": "Sapphire",
+     "aliases": [
+      "Sapphire collector"
+     ]
+    },
+    {
+     "name": "Stopless",
+     "aliases": [
+      "STOPLESS collector"
+     ]
+    },
+    {
+     "name": "Schism",
+     "aliases": [
+      "Schism collector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.memorymanagement.org/bib.html",
+     "path": "",
+     "why": "annotated GC bibliography"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gchandbook.org/contents.html",
+     "path": "",
+     "why": "concurrent and real-time chapters"
+    }
+   ]
+  },
+  {
+   "kind": "reference counting and cycle-collection variants",
+   "why": "HotSpot is purely a tracing design, so its tree has no reason to name reference-counting schemes.",
+   "answers": [
+    {
+     "name": "Trial deletion",
+     "aliases": [
+      "partial tracing",
+      "local mark-scan"
+     ]
+    },
+    {
+     "name": "Bacon-Rajan cycle collection",
+     "aliases": [
+      "Bacon and Rajan",
+      "Recycler",
+      "synchronous cycle collection",
+      "concurrent cycle collection"
+     ]
+    },
+    {
+     "name": "Coalesced reference counting",
+     "aliases": [
+      "coalescing reference counting",
+      "Levanoni-Petrank",
+      "sliding views"
+     ]
+    },
+    {
+     "name": "Deutsch-Bobrow",
+     "aliases": [
+      "Deutsch-Bobrow deferred reference counting"
+     ]
+    },
+    {
+     "name": "Lazy reference counting",
+     "aliases": [
+      "Weizenbaum's lazy reference counting"
+     ]
+    },
+    {
+     "name": "One-bit reference counting",
+     "aliases": [
+      "1-bit reference counting",
+      "single-bit reference counting"
+     ]
+    },
+    {
+     "name": "Perceus",
+     "aliases": [
+      "Perceus reference counting",
+      "Koka reference counting"
+     ]
+    },
+    {
+     "name": "Biased reference counting",
+     "aliases": [
+      "BRC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Automatic memory management",
+     "path": "",
+     "why": "covers reference counting articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.memorymanagement.org/glossary/r.html",
+     "path": "",
+     "why": "reference counting terms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gchandbook.org/contents.html",
+     "path": "",
+     "why": "reference counting chapter"
+    }
+   ]
+  },
+  {
+   "kind": "collectors of JVMs outside OpenJDK",
+   "why": "The listing reads only OpenJDK's HotSpot directory, so policies from IBM, Azul, BEA and Android virtual machines never appear.",
+   "answers": [
+    {
+     "name": "C4",
+     "aliases": [
+      "Continuously Concurrent Compacting Collector",
+      "Azul C4"
+     ]
+    },
+    {
+     "name": "Pauseless GC",
+     "aliases": [
+      "Azul Pauseless",
+      "Pauseless GC algorithm"
+     ]
+    },
+    {
+     "name": "Gencon",
+     "aliases": [
+      "OpenJ9 gencon",
+      "generational concurrent"
+     ]
+    },
+    {
+     "name": "Balanced GC",
+     "aliases": [
+      "OpenJ9 balanced",
+      "balanced policy"
+     ]
+    },
+    {
+     "name": "Metronome",
+     "aliases": [
+      "Metronome GC",
+      "IBM Metronome"
+     ]
+    },
+    {
+     "name": "optthruput",
+     "aliases": [
+      "optimize for throughput"
+     ]
+    },
+    {
+     "name": "optavgpause",
+     "aliases": [
+      "optimize for pause time"
+     ]
+    },
+    {
+     "name": "ART Concurrent Copying",
+     "aliases": [
+      "Android concurrent copying",
+      "CC collector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://eclipse.dev/openj9/docs/gc/",
+     "path": "",
+     "why": "enumerates OpenJ9 GC policies"
+    },
+    {
+     "kind": "github",
+     "ref": "eclipse-openj9/openj9-docs",
+     "path": "docs/gc.md",
+     "why": "source of the policy page"
+    },
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/core/runtime/gc-debug",
+     "path": "",
+     "why": "lists ART GC plans"
+    }
+   ]
+  },
+  {
+   "kind": "classic marking and compaction algorithms named after authors",
+   "why": "Production source trees name collectors by product or phase, not by the 1960s to 1980s papers behind them.",
+   "answers": [
+    {
+     "name": "Schorr-Waite",
+     "aliases": [
+      "Deutsch-Schorr-Waite",
+      "pointer reversal",
+      "Schorr-Waite graph marking"
+     ]
+    },
+    {
+     "name": "Two-finger compaction",
+     "aliases": [
+      "Edwards's algorithm",
+      "two-finger algorithm"
+     ]
+    },
+    {
+     "name": "Jonkers's compaction",
+     "aliases": [
+      "Jonkers threaded compaction",
+      "Jonkers's algorithm"
+     ]
+    },
+    {
+     "name": "Haddon-Waite",
+     "aliases": [
+      "break table compaction",
+      "Haddon-Waite compaction",
+      "table-based compaction"
+     ]
+    },
+    {
+     "name": "The Compressor",
+     "aliases": [
+      "Compressor",
+      "Kermany-Petrank"
+     ]
+    },
+    {
+     "name": "Fenichel-Yochelson",
+     "aliases": [
+      "Fenichel-Yochelson collector"
+     ]
+    },
+    {
+     "name": "Minsky's copying collector",
+     "aliases": [
+      "Minsky's garbage collector",
+      "Minsky's algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.memorymanagement.org/bib.html",
+     "path": "",
+     "why": "lists the original papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gchandbook.org/contents.html",
+     "path": "",
+     "why": "mark-compact chapter sections"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Automatic memory management",
+     "path": "",
+     "why": "includes compaction and copying articles"
+    }
+   ]
+  },
+  {
+   "kind": "distributed garbage collection algorithms",
+   "why": "The sources manage a single process heap, so schemes that reclaim objects referenced across machines fall outside them.",
+   "answers": [
+    {
+     "name": "Weighted reference counting",
+     "aliases": [
+      "WRC",
+      "Bevan's algorithm",
+      "Watson and Watson"
+     ]
+    },
+    {
+     "name": "Indirect reference counting",
+     "aliases": [
+      "IRC",
+      "Piquer's algorithm"
+     ]
+    },
+    {
+     "name": "Reference listing",
+     "aliases": [
+      "distributed reference listing"
+     ]
+    },
+    {
+     "name": "Lease-based garbage collection",
+     "aliases": [
+      "leasing",
+      "lease-based distributed GC",
+      "RMI distributed garbage collection"
+     ]
+    },
+    {
+     "name": "Hughes's algorithm",
+     "aliases": [
+      "Hughes's distributed garbage collection",
+      "timestamp-based distributed GC"
+     ]
+    },
+    {
+     "name": "Lermen-Maurer",
+     "aliases": [
+      "Lermen-Maurer reference counting"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_garbage_collection",
+     "path": "",
+     "why": "overview of distributed schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.memorymanagement.org/bib.html",
+     "path": "",
+     "why": "includes distributed GC papers"
+    }
+   ]
+  }
+ ]
+}

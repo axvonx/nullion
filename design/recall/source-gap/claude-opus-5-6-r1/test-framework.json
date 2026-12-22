@@ -1,0 +1,557 @@
+{
+ "cid": "test-framework",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript and TypeScript runners from npm",
+   "why": "The only package source is Hackage and the code trees are systems projects, so npm's test tools appear only by passing mention.",
+   "answers": [
+    {
+     "name": "Vitest",
+     "aliases": []
+    },
+    {
+     "name": "AVA",
+     "aliases": [
+      "avajs"
+     ]
+    },
+    {
+     "name": "Jasmine",
+     "aliases": [
+      "jasmine-core"
+     ]
+    },
+    {
+     "name": "QUnit",
+     "aliases": []
+    },
+    {
+     "name": "tape",
+     "aliases": [
+      "tape.js"
+     ]
+    },
+    {
+     "name": "node-tap",
+     "aliases": [
+      "tapjs"
+     ]
+    },
+    {
+     "name": "uvu",
+     "aliases": []
+    },
+    {
+     "name": "TestCafe",
+     "aliases": []
+    },
+    {
+     "name": "Nightwatch.js",
+     "aliases": [
+      "Nightwatch"
+     ]
+    },
+    {
+     "name": "Karma",
+     "aliases": [
+      "Karma test runner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript/README.md",
+     "path": "",
+     "why": "testing frameworks section"
+    },
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome-nodejs",
+     "path": "readme.md",
+     "why": "testing section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+     "path": "",
+     "why": "JavaScript table"
+    }
+   ]
+  },
+  {
+   "kind": "JVM and .NET alternatives to JUnit and NUnit",
+   "why": "No Maven or NuGet listing is harvested, and the OpenJDK tree mostly names the harnesses it uses itself.",
+   "answers": [
+    {
+     "name": "Spock",
+     "aliases": [
+      "Spock Framework"
+     ]
+    },
+    {
+     "name": "Kotest",
+     "aliases": [
+      "KotlinTest"
+     ]
+    },
+    {
+     "name": "specs2",
+     "aliases": []
+    },
+    {
+     "name": "jqwik",
+     "aliases": []
+    },
+    {
+     "name": "JBehave",
+     "aliases": []
+    },
+    {
+     "name": "TUnit",
+     "aliases": []
+    },
+    {
+     "name": "Fixie",
+     "aliases": []
+    },
+    {
+     "name": "MbUnit",
+     "aliases": [
+      "Gallio"
+     ]
+    },
+    {
+     "name": "Expecto",
+     "aliases": []
+    },
+    {
+     "name": "Reqnroll",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Java testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": ".NET testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "lauris/awesome-scala",
+     "path": "README.md",
+     "why": "Scala testing section"
+    }
+   ]
+  },
+  {
+   "kind": "PHP, Ruby, Perl and Python community frameworks",
+   "why": "Packagist, RubyGems, CPAN and PyPI are not harvested, and the CPython tree mainly covers its own unittest.",
+   "answers": [
+    {
+     "name": "PHPUnit",
+     "aliases": []
+    },
+    {
+     "name": "Pest",
+     "aliases": [
+      "PestPHP"
+     ]
+    },
+    {
+     "name": "Codeception",
+     "aliases": []
+    },
+    {
+     "name": "Behat",
+     "aliases": []
+    },
+    {
+     "name": "phpspec",
+     "aliases": []
+    },
+    {
+     "name": "atoum",
+     "aliases": []
+    },
+    {
+     "name": "minitest",
+     "aliases": []
+    },
+    {
+     "name": "test-unit",
+     "aliases": [
+      "Test::Unit"
+     ]
+    },
+    {
+     "name": "Test::More",
+     "aliases": []
+    },
+    {
+     "name": "nose2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "PHP testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "Ruby testing section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+     "path": "",
+     "why": "PHP, Ruby, Perl and Python tables"
+    }
+   ]
+  },
+  {
+   "kind": "Functional and smaller-language frameworks outside Haskell",
+   "why": "Hackage covers Haskell only, so Erlang, Elixir, OCaml, Lisp, Clojure, Lua and R tools have no listing.",
+   "answers": [
+    {
+     "name": "EUnit",
+     "aliases": []
+    },
+    {
+     "name": "Common Test",
+     "aliases": [
+      "common_test"
+     ]
+    },
+    {
+     "name": "ExUnit",
+     "aliases": []
+    },
+    {
+     "name": "PropEr",
+     "aliases": []
+    },
+    {
+     "name": "OUnit",
+     "aliases": [
+      "OUnit2"
+     ]
+    },
+    {
+     "name": "Alcotest",
+     "aliases": []
+    },
+    {
+     "name": "FiveAM",
+     "aliases": [
+      "5am"
+     ]
+    },
+    {
+     "name": "Midje",
+     "aliases": []
+    },
+    {
+     "name": "busted",
+     "aliases": []
+    },
+    {
+     "name": "testthat",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+     "path": "",
+     "why": "tables per language"
+    },
+    {
+     "kind": "github",
+     "ref": "h4cc/awesome-elixir",
+     "path": "README.md",
+     "why": "Elixir testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "CodyReichert/awesome-cl",
+     "path": "README.md",
+     "why": "Common Lisp unit testing section"
+    }
+   ]
+  },
+  {
+   "kind": "Apple and Android mobile app frameworks",
+   "why": "The sources hold no mobile SDK or app ecosystem, only kernels, servers and toolchains.",
+   "answers": [
+    {
+     "name": "XCTest",
+     "aliases": [
+      "XCUITest"
+     ]
+    },
+    {
+     "name": "Swift Testing",
+     "aliases": [
+      "swift-testing"
+     ]
+    },
+    {
+     "name": "Espresso",
+     "aliases": [
+      "Android Espresso"
+     ]
+    },
+    {
+     "name": "Robolectric",
+     "aliases": []
+    },
+    {
+     "name": "Robotium",
+     "aliases": []
+    },
+    {
+     "name": "Quick",
+     "aliases": []
+    },
+    {
+     "name": "KIF",
+     "aliases": [
+      "Keep It Functional"
+     ]
+    },
+    {
+     "name": "EarlGrey",
+     "aliases": []
+    },
+    {
+     "name": "Detox",
+     "aliases": []
+    },
+    {
+     "name": "Maestro",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "iOS testing section"
+    },
+    {
+     "kind": "github",
+     "ref": "TheJambo/awesome-testing",
+     "path": "README.md",
+     "why": "general testing tools list"
+    }
+   ]
+  },
+  {
+   "kind": "Database, enterprise and legacy-language frameworks",
+   "why": "SQL, ABAP, Delphi, Fortran and COBOL tools live in vendor ecosystems that no harvested tree or category covers.",
+   "answers": [
+    {
+     "name": "utPLSQL",
+     "aliases": []
+    },
+    {
+     "name": "tSQLt",
+     "aliases": []
+    },
+    {
+     "name": "pgTAP",
+     "aliases": []
+    },
+    {
+     "name": "ABAP Unit",
+     "aliases": [
+      "ABAPUnit"
+     ]
+    },
+    {
+     "name": "DUnit",
+     "aliases": []
+    },
+    {
+     "name": "DUnitX",
+     "aliases": []
+    },
+    {
+     "name": "FPCUnit",
+     "aliases": []
+    },
+    {
+     "name": "pFUnit",
+     "aliases": []
+    },
+    {
+     "name": "COBOL Check",
+     "aliases": [
+      "cobol-check"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+     "path": "",
+     "why": "SQL, ABAP, Delphi, Fortran and COBOL tables"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Unit testing frameworks",
+     "path": "",
+     "why": "category members across languages"
+    }
+   ]
+  },
+  {
+   "kind": "Infrastructure and configuration test frameworks",
+   "why": "DevOps tools test servers, containers and cloud resources, an area outside the harvested categories and system source trees.",
+   "answers": [
+    {
+     "name": "Terratest",
+     "aliases": []
+    },
+    {
+     "name": "Serverspec",
+     "aliases": []
+    },
+    {
+     "name": "Chef InSpec",
+     "aliases": [
+      "InSpec"
+     ]
+    },
+    {
+     "name": "Testinfra",
+     "aliases": [
+      "pytest-testinfra"
+     ]
+    },
+    {
+     "name": "Test Kitchen",
+     "aliases": [
+      "kitchen-ci"
+     ]
+    },
+    {
+     "name": "Molecule",
+     "aliases": [
+      "Ansible Molecule"
+     ]
+    },
+    {
+     "name": "Goss",
+     "aliases": []
+    },
+    {
+     "name": "Pester",
+     "aliases": []
+    },
+    {
+     "name": "KUTTL",
+     "aliases": [
+      "Kubernetes Test TooL"
+     ]
+    },
+    {
+     "name": "rspec-puppet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "shuaibiyy/awesome-terraform",
+     "path": "README.md",
+     "why": "Terraform testing tools"
+    },
+    {
+     "kind": "github",
+     "ref": "TheJambo/awesome-testing",
+     "path": "README.md",
+     "why": "general testing tools list"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware description and PLC verification frameworks",
+   "why": "HDL and industrial control testing belongs to electronics, which none of the software categories or trees list.",
+   "answers": [
+    {
+     "name": "cocotb",
+     "aliases": []
+    },
+    {
+     "name": "VUnit",
+     "aliases": []
+    },
+    {
+     "name": "UVM",
+     "aliases": [
+      "Universal Verification Methodology"
+     ]
+    },
+    {
+     "name": "OVM",
+     "aliases": [
+      "Open Verification Methodology"
+     ]
+    },
+    {
+     "name": "OSVVM",
+     "aliases": [
+      "Open Source VHDL Verification Methodology"
+     ]
+    },
+    {
+     "name": "UVVM",
+     "aliases": [
+      "Universal VHDL Verification Methodology"
+     ]
+    },
+    {
+     "name": "SVUnit",
+     "aliases": []
+    },
+    {
+     "name": "TcUnit",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ben-marshall/awesome-open-hardware-verification",
+     "path": "README.md",
+     "why": "lists HDL verification frameworks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+     "path": "",
+     "why": "VHDL, SystemVerilog and PLC entries"
+    }
+   ]
+  }
+ ]
+}

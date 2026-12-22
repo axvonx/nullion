@@ -1,0 +1,568 @@
+{
+ "cid": "x86-cpu-feature-flag",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Legacy CPUID leaf 1 and 0x80000001 short kernel names",
+   "why": "The wiki categories and head-noun harvest pick up prose-named extensions, but the terse cpuinfo tokens for the original Pentium-era EDX bits never appear near phrases like \"feature flag\".",
+   "answers": [
+    {
+     "name": "fxsr",
+     "aliases": [
+      "FXSAVE/FXRSTOR",
+      "FXSR"
+     ]
+    },
+    {
+     "name": "pge",
+     "aliases": [
+      "PGE",
+      "page global enable"
+     ]
+    },
+    {
+     "name": "mtrr",
+     "aliases": [
+      "MTRR",
+      "memory type range registers"
+     ]
+    },
+    {
+     "name": "cmov",
+     "aliases": [
+      "CMOV",
+      "conditional move"
+     ]
+    },
+    {
+     "name": "cx8",
+     "aliases": [
+      "CMPXCHG8B",
+      "CX8"
+     ]
+    },
+    {
+     "name": "sep",
+     "aliases": [
+      "SYSENTER/SYSEXIT",
+      "SEP"
+     ]
+    },
+    {
+     "name": "mca",
+     "aliases": [
+      "MCA",
+      "machine check architecture"
+     ]
+    },
+    {
+     "name": "vme",
+     "aliases": [
+      "VME",
+      "virtual 8086 mode extensions"
+     ]
+    },
+    {
+     "name": "pat",
+     "aliases": [
+      "PAT",
+      "page attribute table"
+     ]
+    },
+    {
+     "name": "pbe",
+     "aliases": [
+      "PBE",
+      "pending break enable"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "every X86_FEATURE bit with its cpuinfo name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPUID",
+     "path": "",
+     "why": "tables of EAX=1 and 0x80000001 bits"
+    }
+   ]
+  },
+  {
+   "kind": "Virtualization sub-capability flags (vmx flags, SVM bits)",
+   "why": "The sources name only family-level VT-x and AMD-V, while the per-capability bits sit in a separate vmx-flags line and in AMD SVM leaf 0x8000000A, which the wiki categories never enumerate.",
+   "answers": [
+    {
+     "name": "vpid",
+     "aliases": [
+      "VPID"
+     ]
+    },
+    {
+     "name": "flexpriority",
+     "aliases": [
+      "FlexPriority"
+     ]
+    },
+    {
+     "name": "tpr_shadow",
+     "aliases": [
+      "TPR shadow"
+     ]
+    },
+    {
+     "name": "vnmi",
+     "aliases": [
+      "virtual NMI"
+     ]
+    },
+    {
+     "name": "ept_ad",
+     "aliases": [
+      "EPT A/D bits"
+     ]
+    },
+    {
+     "name": "unrestricted_guest",
+     "aliases": [
+      "unrestricted guest"
+     ]
+    },
+    {
+     "name": "nrip_save",
+     "aliases": [
+      "NRIPS",
+      "next RIP save"
+     ]
+    },
+    {
+     "name": "vmcb_clean",
+     "aliases": [
+      "VMCB clean bits"
+     ]
+    },
+    {
+     "name": "decodeassists",
+     "aliases": [
+      "decode assists"
+     ]
+    },
+    {
+     "name": "avic",
+     "aliases": [
+      "AVIC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/include/asm/vmxfeatures.h",
+     "path": "",
+     "why": "VMX capability names printed in cpuinfo"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "SVM leaf 0x8000000A word"
+    }
+   ]
+  },
+  {
+   "kind": "Power, thermal and frequency-control flags",
+   "why": "The thermal and power-management bits from CPUID leaf 6 and leaf 1 ECX belong to no x86 instruction or microarchitecture wiki category.",
+   "answers": [
+    {
+     "name": "est",
+     "aliases": [
+      "EIST",
+      "Enhanced SpeedStep"
+     ]
+    },
+    {
+     "name": "tm2",
+     "aliases": [
+      "Thermal Monitor 2"
+     ]
+    },
+    {
+     "name": "dtherm",
+     "aliases": [
+      "digital thermal sensor",
+      "DTS"
+     ]
+    },
+    {
+     "name": "ida",
+     "aliases": [
+      "Intel Dynamic Acceleration"
+     ]
+    },
+    {
+     "name": "arat",
+     "aliases": [
+      "always running APIC timer",
+      "ARAT"
+     ]
+    },
+    {
+     "name": "pln",
+     "aliases": [
+      "power limit notification"
+     ]
+    },
+    {
+     "name": "pts",
+     "aliases": [
+      "package thermal status"
+     ]
+    },
+    {
+     "name": "hwp",
+     "aliases": [
+      "Speed Shift",
+      "hardware P-states"
+     ]
+    },
+    {
+     "name": "hwp_epp",
+     "aliases": [
+      "energy performance preference"
+     ]
+    },
+    {
+     "name": "hfi",
+     "aliases": [
+      "Hardware Feedback Interface"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "thermal and power word, CPUID 6 EAX"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPUID",
+     "path": "",
+     "why": "leaf 6 table"
+    }
+   ]
+  },
+  {
+   "kind": "Performance monitoring and Resource Director flags",
+   "why": "Perfmon, tracing and cache-QoS bits are named only in kernel headers and vendor manuals, never as wiki articles or instruction pages.",
+   "answers": [
+    {
+     "name": "pebs",
+     "aliases": [
+      "PEBS"
+     ]
+    },
+    {
+     "name": "bts",
+     "aliases": [
+      "branch trace store"
+     ]
+    },
+    {
+     "name": "ds_cpl",
+     "aliases": [
+      "DS-CPL"
+     ]
+    },
+    {
+     "name": "pdcm",
+     "aliases": [
+      "perfmon and debug capability"
+     ]
+    },
+    {
+     "name": "arch_perfmon",
+     "aliases": [
+      "architectural perfmon"
+     ]
+    },
+    {
+     "name": "intel_pt",
+     "aliases": [
+      "Processor Trace",
+      "PT"
+     ]
+    },
+    {
+     "name": "arch_lbr",
+     "aliases": [
+      "architectural LBR"
+     ]
+    },
+    {
+     "name": "cqm",
+     "aliases": [
+      "CMT",
+      "cache QoS monitoring"
+     ]
+    },
+    {
+     "name": "cat_l3",
+     "aliases": [
+      "CAT",
+      "L3 cache allocation"
+     ]
+    },
+    {
+     "name": "mba",
+     "aliases": [
+      "memory bandwidth allocation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "perfmon and RDT X86_FEATURE names"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/uts/intel/sys/x86_archext.h",
+     "path": "",
+     "why": "independent CPUID bit list"
+    }
+   ]
+  },
+  {
+   "kind": "Recent ISA extensions (2023-2026)",
+   "why": "These are too new to have their own wiki articles or category membership, and older snapshots of the trees lack them.",
+   "answers": [
+    {
+     "name": "avx_vnni_int8",
+     "aliases": [
+      "AVX-VNNI-INT8"
+     ]
+    },
+    {
+     "name": "avx_ifma",
+     "aliases": [
+      "AVX-IFMA"
+     ]
+    },
+    {
+     "name": "avx_ne_convert",
+     "aliases": [
+      "AVX-NE-CONVERT"
+     ]
+    },
+    {
+     "name": "cmpccxadd",
+     "aliases": [
+      "CMPCCXADD"
+     ]
+    },
+    {
+     "name": "amx_fp16",
+     "aliases": [
+      "AMX-FP16"
+     ]
+    },
+    {
+     "name": "amx_complex",
+     "aliases": [
+      "AMX-COMPLEX"
+     ]
+    },
+    {
+     "name": "prefetchi",
+     "aliases": [
+      "PREFETCHI"
+     ]
+    },
+    {
+     "name": "lam",
+     "aliases": [
+      "Linear Address Masking",
+      "LAM"
+     ]
+    },
+    {
+     "name": "fred",
+     "aliases": [
+      "FRED",
+      "Flexible Return and Event Delivery"
+     ]
+    },
+    {
+     "name": "user_shstk",
+     "aliases": [
+      "CET shadow stack",
+      "SHSTK"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/x86-extensions.tsv",
+     "path": "",
+     "why": "extension list including newest ISA sets"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/include/llvm/TargetParser/X86TargetParser.def",
+     "path": "",
+     "why": "LLVM feature names for current ISA"
+    }
+   ]
+  },
+  {
+   "kind": "Confidential computing and memory-encryption flags",
+   "why": "Only SGX and TME are family names in the harvested categories; the per-capability AMD SEV and Intel TDX bits live in leaf 0x8000001F and in kernel synthetic words.",
+   "answers": [
+    {
+     "name": "sme",
+     "aliases": [
+      "Secure Memory Encryption",
+      "SME"
+     ]
+    },
+    {
+     "name": "sev",
+     "aliases": [
+      "SEV",
+      "Secure Encrypted Virtualization"
+     ]
+    },
+    {
+     "name": "sev_es",
+     "aliases": [
+      "SEV-ES"
+     ]
+    },
+    {
+     "name": "sev_snp",
+     "aliases": [
+      "SEV-SNP"
+     ]
+    },
+    {
+     "name": "vm_page_flush",
+     "aliases": [
+      "VM page flush MSR"
+     ]
+    },
+    {
+     "name": "sme_coherent",
+     "aliases": [
+      "SME coherent"
+     ]
+    },
+    {
+     "name": "sgx_lc",
+     "aliases": [
+      "SGX launch control",
+      "FLC"
+     ]
+    },
+    {
+     "name": "tdx_guest",
+     "aliases": [
+      "TDX guest",
+      "Intel TDX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "AMD memory encryption word and synthetic bits"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPUID",
+     "path": "",
+     "why": "leaf 0x8000001F table"
+    }
+   ]
+  },
+  {
+   "kind": "Minor-vendor flags (VIA/Centaur PadLock, Transmeta, Cyrix)",
+   "why": "The harvest centres on Intel and AMD, so flags from small x86 vendors with their own CPUID leaves have no wiki category behind them.",
+   "answers": [
+    {
+     "name": "xstore",
+     "aliases": [
+      "PadLock RNG"
+     ]
+    },
+    {
+     "name": "xcrypt",
+     "aliases": [
+      "PadLock ACE"
+     ]
+    },
+    {
+     "name": "ace2",
+     "aliases": [
+      "PadLock ACE2"
+     ]
+    },
+    {
+     "name": "phe",
+     "aliases": [
+      "PadLock Hash Engine"
+     ]
+    },
+    {
+     "name": "pmm",
+     "aliases": [
+      "PadLock Montgomery Multiplier"
+     ]
+    },
+    {
+     "name": "longrun",
+     "aliases": [
+      "LongRun"
+     ]
+    },
+    {
+     "name": "lrti",
+     "aliases": [
+      "LongRun table interface"
+     ]
+    },
+    {
+     "name": "cxmmx",
+     "aliases": [
+      "Cyrix MMX extensions"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "VIA/Centaur and Transmeta words"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/x86/include/specialreg.h",
+     "path": "",
+     "why": "VIA PadLock and Transmeta CPUID bits"
+    }
+   ]
+  }
+ ]
+}

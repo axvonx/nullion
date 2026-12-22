@@ -1,0 +1,427 @@
+{
+ "cid": "post-quantum-signature-scheme",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "NIST additional-signature onramp candidates (2023 to present)",
+   "why": "liboqs only ships a handful of onramp candidates, and the Wikipedia category has articles for almost none of the roughly 40 round 1 and round 2 submissions.",
+   "answers": [
+    {
+     "name": "SNOVA",
+     "aliases": []
+    },
+    {
+     "name": "QR-UOV",
+     "aliases": [
+      "QRUOV"
+     ]
+    },
+    {
+     "name": "MEDS",
+     "aliases": [
+      "Matrix Equivalence Digital Signature"
+     ]
+    },
+    {
+     "name": "SDitH",
+     "aliases": [
+      "Syndrome Decoding in the Head"
+     ]
+    },
+    {
+     "name": "RYDE",
+     "aliases": []
+    },
+    {
+     "name": "PERK",
+     "aliases": []
+    },
+    {
+     "name": "MQOM",
+     "aliases": []
+    },
+    {
+     "name": "Mirath",
+     "aliases": [
+      "MiRitH"
+     ]
+    },
+    {
+     "name": "FuLeeca",
+     "aliases": []
+    },
+    {
+     "name": "Raccoon",
+     "aliases": [
+      "RaCCoon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/pqc-dig-sig/round-1-additional-signatures",
+     "path": "",
+     "why": "official round 1 submission list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/pqc-dig-sig/round-2-additional-signatures",
+     "path": "",
+     "why": "official round 2 list"
+    },
+    {
+     "kind": "github",
+     "ref": "PQShield/nist-sigs-zoo",
+     "path": "",
+     "why": "community table of all onramp signatures"
+    }
+   ]
+  },
+  {
+   "kind": "Withdrawn or broken 2017 NIST PQC round 1 signatures",
+   "why": "liboqs dropped broken and eliminated schemes, and most never got Wikipedia articles, so the current sources reflect only the survivors.",
+   "answers": [
+    {
+     "name": "qTESLA",
+     "aliases": []
+    },
+    {
+     "name": "MQDSS",
+     "aliases": []
+    },
+    {
+     "name": "LUOV",
+     "aliases": [
+      "Lifted UOV"
+     ]
+    },
+    {
+     "name": "pqNTRUSign",
+     "aliases": []
+    },
+    {
+     "name": "WalnutDSA",
+     "aliases": [
+      "Walnut DSA"
+     ]
+    },
+    {
+     "name": "Gui",
+     "aliases": []
+    },
+    {
+     "name": "DualModeMS",
+     "aliases": []
+    },
+    {
+     "name": "Gravity-SPHINCS",
+     "aliases": []
+    },
+    {
+     "name": "RaCoSS",
+     "aliases": []
+    },
+    {
+     "name": "DRS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization/round-1-submissions",
+     "path": "",
+     "why": "full 2017 submission table"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "path": "",
+     "why": "article text names many early schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-NIST academic lattice signatures",
+   "why": "These paper-era schemes predate the NIST process, so they are absent from the liboqs implementations and mostly lack category articles.",
+   "answers": [
+    {
+     "name": "BLISS",
+     "aliases": [
+      "Bimodal Lattice Signature Scheme"
+     ]
+    },
+    {
+     "name": "BLISS-B",
+     "aliases": []
+    },
+    {
+     "name": "GPV",
+     "aliases": [
+      "GPV signature",
+      "Gentry-Peikert-Vaikuntanathan"
+     ]
+    },
+    {
+     "name": "GLP",
+     "aliases": [
+      "Güneysu-Lyubashevsky-Pöppelmann"
+     ]
+    },
+    {
+     "name": "TESLA",
+     "aliases": []
+    },
+    {
+     "name": "Ring-TESLA",
+     "aliases": []
+    },
+    {
+     "name": "NTRUSign",
+     "aliases": []
+    },
+    {
+     "name": "GGH signature",
+     "aliases": [
+      "GGH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ring_learning_with_errors_signature",
+     "path": "",
+     "why": "surveys the RLWE signature lineage"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NTRUSign",
+     "path": "",
+     "why": "NTRU signature history"
+    }
+   ]
+  },
+  {
+   "kind": "Hash-based building blocks and older variants",
+   "why": "liboqs exposes only SPHINCS+ (and sometimes XMSS/LMS), while the one-time and few-time primitives sit in papers and are not standalone category members.",
+   "answers": [
+    {
+     "name": "Lamport signature",
+     "aliases": [
+      "Lamport one-time signature",
+      "Lamport OTS"
+     ]
+    },
+    {
+     "name": "Winternitz one-time signature",
+     "aliases": [
+      "WOTS",
+      "Winternitz OTS"
+     ]
+    },
+    {
+     "name": "WOTS+",
+     "aliases": [
+      "WOTS plus"
+     ]
+    },
+    {
+     "name": "Merkle signature scheme",
+     "aliases": [
+      "MSS"
+     ]
+    },
+    {
+     "name": "HORS",
+     "aliases": []
+    },
+    {
+     "name": "HORST",
+     "aliases": []
+    },
+    {
+     "name": "GMSS",
+     "aliases": []
+    },
+    {
+     "name": "XMSS^MT",
+     "aliases": [
+      "XMSS-MT",
+      "multi-tree XMSS"
+     ]
+    },
+    {
+     "name": "SPHINCS",
+     "aliases": []
+    },
+    {
+     "name": "SPHINCS-alpha",
+     "aliases": [
+      "SPHINCS-α"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hash-based_cryptography",
+     "path": "",
+     "why": "lists the OTS and many-time schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Merkle_signature_scheme",
+     "path": "",
+     "why": "Merkle and Lamport lineage"
+    }
+   ]
+  },
+  {
+   "kind": "Korean KpqC competition signatures",
+   "why": "This is a national competition outside NIST whose schemes are absent from liboqs and English Wikipedia.",
+   "answers": [
+    {
+     "name": "AIMer",
+     "aliases": []
+    },
+    {
+     "name": "HAETAE",
+     "aliases": []
+    },
+    {
+     "name": "SOLMAE",
+     "aliases": []
+    },
+    {
+     "name": "NCC-Sign",
+     "aliases": []
+    },
+    {
+     "name": "MQ-Sign",
+     "aliases": []
+    },
+    {
+     "name": "GCKSign",
+     "aliases": []
+    },
+    {
+     "name": "Peregrine",
+     "aliases": []
+    },
+    {
+     "name": "FIBS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://kpqc.or.kr/competition.html",
+     "path": "",
+     "why": "official KpqC candidate list"
+    }
+   ]
+  },
+  {
+   "kind": "MPC-in-the-head and symmetric-primitive ZK signatures",
+   "why": "These are research-paper Picnic successors that neither liboqs nor the category enumerates.",
+   "answers": [
+    {
+     "name": "Banquet",
+     "aliases": []
+    },
+    {
+     "name": "BBQ",
+     "aliases": []
+    },
+    {
+     "name": "Rainier",
+     "aliases": []
+    },
+    {
+     "name": "LegRoast",
+     "aliases": []
+    },
+    {
+     "name": "PorcRoast",
+     "aliases": []
+    },
+    {
+     "name": "Helium",
+     "aliases": []
+    },
+    {
+     "name": "Loquat",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/search?q=MPC-in-the-head+signature",
+     "path": "",
+     "why": "papers naming these schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Isogeny and Falcon-family research variants",
+   "why": "These are recent paper-only variants that postdate or bypass the liboqs and category coverage.",
+   "answers": [
+    {
+     "name": "SQIsign2D-West",
+     "aliases": []
+    },
+    {
+     "name": "SQIsignHD",
+     "aliases": [
+      "SQIsign-HD"
+     ]
+    },
+    {
+     "name": "SQIsign2D-East",
+     "aliases": []
+    },
+    {
+     "name": "SQIPrime",
+     "aliases": []
+    },
+    {
+     "name": "GPS signature",
+     "aliases": [
+      "Galbraith-Petit-Silva"
+     ]
+    },
+    {
+     "name": "Mitaka",
+     "aliases": []
+    },
+    {
+     "name": "Antrag",
+     "aliases": []
+    },
+    {
+     "name": "HuFu",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sqisign.org",
+     "path": "",
+     "why": "SQIsign variants and papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/search?q=isogeny+signature",
+     "path": "",
+     "why": "isogeny signature papers"
+    }
+   ]
+  }
+ ]
+}

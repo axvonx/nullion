@@ -1,0 +1,538 @@
+{
+ "cid": "filesystem",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Linux kernel pseudo and in-memory filesystems",
+   "why": "The Wikipedia lists and categories focus on storage formats and name only a few famous pseudo filesystems, while most have no article and exist only as registered types in the kernel source.",
+   "answers": [
+    {
+     "name": "securityfs",
+     "aliases": []
+    },
+    {
+     "name": "tracefs",
+     "aliases": []
+    },
+    {
+     "name": "efivarfs",
+     "aliases": [
+      "efivars"
+     ]
+    },
+    {
+     "name": "hugetlbfs",
+     "aliases": [
+      "hugetlb"
+     ]
+    },
+    {
+     "name": "devpts",
+     "aliases": [
+      "devptsfs"
+     ]
+    },
+    {
+     "name": "pstore",
+     "aliases": [
+      "pstorefs"
+     ]
+    },
+    {
+     "name": "bpffs",
+     "aliases": [
+      "bpf",
+      "bpf filesystem"
+     ]
+    },
+    {
+     "name": "selinuxfs",
+     "aliases": []
+    },
+    {
+     "name": "cgroup2",
+     "aliases": [
+      "cgroupfs",
+      "cgroup2fs",
+      "cgroup"
+     ]
+    },
+    {
+     "name": "binderfs",
+     "aliases": [
+      "binder"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/uapi/linux/magic.h",
+     "why": "superblock magic for each filesystem"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages/man/man2/statfs.2",
+     "path": "",
+     "why": "lists filesystem type constants"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs",
+     "why": "one directory per filesystem"
+    }
+   ]
+  },
+  {
+   "kind": "BSD and Solaris/illumos kernel pseudo filesystems",
+   "why": "The sources are Wikipedia pages weighted to disk formats and Linux, so mountable kernel trees documented only in BSD and illumos source or man pages are missed.",
+   "answers": [
+    {
+     "name": "fdescfs",
+     "aliases": [
+      "fdesc"
+     ]
+    },
+    {
+     "name": "linprocfs",
+     "aliases": []
+    },
+    {
+     "name": "linsysfs",
+     "aliases": []
+    },
+    {
+     "name": "ptyfs",
+     "aliases": [
+      "mount_ptyfs"
+     ]
+    },
+    {
+     "name": "kernfs",
+     "aliases": []
+    },
+    {
+     "name": "ctfs",
+     "aliases": [
+      "contract filesystem"
+     ]
+    },
+    {
+     "name": "objfs",
+     "aliases": [
+      "kernel object filesystem"
+     ]
+    },
+    {
+     "name": "mntfs",
+     "aliases": []
+    },
+    {
+     "name": "sharefs",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "illumos/illumos-gate",
+     "path": "usr/src/uts/common/fs",
+     "why": "one directory per illumos filesystem"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "sys/fs",
+     "why": "one directory per FreeBSD filesystem"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/miscfs",
+     "why": "NetBSD miscellaneous filesystems"
+    }
+   ]
+  },
+  {
+   "kind": "Retro home computer and minicomputer disk filesystems",
+   "why": "These formats were usually named after their DOS or host system, so Wikipedia covers them inside operating system or machine articles instead of listing them as filesystems.",
+   "answers": [
+    {
+     "name": "RBF",
+     "aliases": [
+      "OS-9 RBF",
+      "Random Block File",
+      "OS-9 filesystem"
+     ]
+    },
+    {
+     "name": "HP LIF",
+     "aliases": [
+      "LIF",
+      "Logical Interchange Format"
+     ]
+    },
+    {
+     "name": "RS-DOS",
+     "aliases": [
+      "RSDOS",
+      "CoCo Disk BASIC",
+      "Disk Extended Color BASIC"
+     ]
+    },
+    {
+     "name": "TR-DOS",
+     "aliases": [
+      "TRDOS",
+      "Beta Disk"
+     ]
+    },
+    {
+     "name": "RT-11 filesystem",
+     "aliases": [
+      "RT-11",
+      "RT11"
+     ]
+    },
+    {
+     "name": "ISIS-II filesystem",
+     "aliases": [
+      "ISIS",
+      "ISIS-II"
+     ]
+    },
+    {
+     "name": "Atari DOS filesystem",
+     "aliases": [
+      "Atari DOS",
+      "Atari DOS 2"
+     ]
+    },
+    {
+     "name": "UCSD p-System filesystem",
+     "aliases": [
+      "UCSD Pascal filesystem",
+      "Apple Pascal filesystem"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/lib/formats",
+     "why": "fs_* files implement vintage filesystems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk operating systems",
+     "path": "",
+     "why": "DOSes that define their own disk filesystems"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded and RTOS filesystems",
+   "why": "They ship as microcontroller libraries or RTOS components documented in vendor manuals and repositories, and few have their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "SPIFFS",
+     "aliases": [
+      "SPI Flash File System"
+     ]
+    },
+    {
+     "name": "FatFs",
+     "aliases": [
+      "ChaN FatFs",
+      "elm-chan FatFs"
+     ]
+    },
+    {
+     "name": "NXFFS",
+     "aliases": [
+      "NuttX Flash File System"
+     ]
+    },
+    {
+     "name": "SmartFS",
+     "aliases": [
+      "NuttX SmartFS"
+     ]
+    },
+    {
+     "name": "HRFS",
+     "aliases": [
+      "Highly Reliable File System"
+     ]
+    },
+    {
+     "name": "dosFs",
+     "aliases": [
+      "VxWorks dosFs"
+     ]
+    },
+    {
+     "name": "Reliance Edge",
+     "aliases": [
+      "RedFS"
+     ]
+    },
+    {
+     "name": "FileX",
+     "aliases": [
+      "Azure RTOS FileX",
+      "Eclipse ThreadX FileX"
+     ]
+    },
+    {
+     "name": "emFile",
+     "aliases": [
+      "SEGGER emFile"
+     ]
+    },
+    {
+     "name": "Coffee",
+     "aliases": [
+      "Coffee File System",
+      "Contiki Coffee",
+      "CFS Coffee"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/nuttx",
+     "path": "fs",
+     "why": "one directory per NuttX filesystem"
+    },
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "subsys/fs",
+     "why": "Zephyr filesystem backends"
+    }
+   ]
+  },
+  {
+   "kind": "Game console filesystems",
+   "why": "They are proprietary and were documented by homebrew and reverse-engineering wikis, so general Wikipedia filesystem lists cover them thinly.",
+   "answers": [
+    {
+     "name": "XDVDFS",
+     "aliases": [
+      "GDFX",
+      "Xbox DVD filesystem",
+      "XISO"
+     ]
+    },
+    {
+     "name": "STFS",
+     "aliases": [
+      "Secure Transacted File System"
+     ]
+    },
+    {
+     "name": "FATX",
+     "aliases": [
+      "Xbox FATX"
+     ]
+    },
+    {
+     "name": "WBFS",
+     "aliases": [
+      "Wii Backup File System"
+     ]
+    },
+    {
+     "name": "NitroFS",
+     "aliases": [
+      "NitroROM filesystem",
+      "NDS filesystem"
+     ]
+    },
+    {
+     "name": "RomFS",
+     "aliases": [
+      "3DS RomFS",
+      "Switch RomFS"
+     ]
+    },
+    {
+     "name": "PFS0",
+     "aliases": [
+      "PartitionFS",
+      "Partition FS"
+     ]
+    },
+    {
+     "name": "HFS0",
+     "aliases": [
+      "Hashed FS0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://switchbrew.org/wiki/NCA",
+     "path": "",
+     "why": "Switch content filesystem formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.3dbrew.org/wiki/RomFS",
+     "path": "",
+     "why": "3DS read-only filesystem"
+    },
+    {
+     "kind": "url",
+     "ref": "https://free60.org/System-Software/Formats/STFS/",
+     "path": "",
+     "why": "Xbox 360 formats"
+    }
+   ]
+  },
+  {
+   "kind": "Plan 9, Fuchsia and hobby OS native filesystems",
+   "why": "The lists favour mainstream Unix, Windows and Mac systems, so filesystems native to small or research operating systems appear only in their own source trees.",
+   "answers": [
+    {
+     "name": "Fxfs",
+     "aliases": [
+      "Fuchsia filesystem"
+     ]
+    },
+    {
+     "name": "MinFS",
+     "aliases": [
+      "Fuchsia MinFS"
+     ]
+    },
+    {
+     "name": "BlobFS",
+     "aliases": [
+      "Fuchsia BlobFS"
+     ]
+    },
+    {
+     "name": "RedoxFS",
+     "aliases": [
+      "Redox filesystem"
+     ]
+    },
+    {
+     "name": "cwfs",
+     "aliases": [
+      "cwfs64x",
+      "cached WORM filesystem"
+     ]
+    },
+    {
+     "name": "hjfs",
+     "aliases": []
+    },
+    {
+     "name": "gefs",
+     "aliases": [
+      "Good Enough File System"
+     ]
+    },
+    {
+     "name": "echfs",
+     "aliases": [
+      "echidnaFS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://fuchsia.dev/fuchsia-src/concepts/filesystems/filesystems",
+     "path": "",
+     "why": "describes Fuchsia filesystems"
+    },
+    {
+     "kind": "github",
+     "ref": "9front/9front",
+     "path": "sys/src/cmd",
+     "why": "holds cwfs, hjfs and gefs sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.osdev.org/File_Systems",
+     "path": "",
+     "why": "filesystem list for hobby OS developers"
+    }
+   ]
+  },
+  {
+   "kind": "Research and persistent-memory filesystems",
+   "why": "They were published as papers with out-of-tree prototype code, so they rarely gain a Wikipedia article or a row in the comparison table.",
+   "answers": [
+    {
+     "name": "PMFS",
+     "aliases": [
+      "Persistent Memory File System"
+     ]
+    },
+    {
+     "name": "BetrFS",
+     "aliases": []
+    },
+    {
+     "name": "SplitFS",
+     "aliases": []
+    },
+    {
+     "name": "WineFS",
+     "aliases": []
+    },
+    {
+     "name": "BPFS",
+     "aliases": [
+      "Byte-addressable Persistent File System"
+     ]
+    },
+    {
+     "name": "Strata",
+     "aliases": [
+      "Strata filesystem"
+     ]
+    },
+    {
+     "name": "ScaleFS",
+     "aliases": []
+    },
+    {
+     "name": "SSDFS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "utsaslab/WineFS",
+     "path": "README.md",
+     "why": "persistent-memory filesystem research code"
+    },
+    {
+     "kind": "github",
+     "ref": "utsaslab/SplitFS",
+     "path": "README.md",
+     "why": "persistent-memory filesystem research code"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.betrfs.org/",
+     "path": "",
+     "why": "BetrFS project and papers"
+    }
+   ]
+  }
+ ]
+}

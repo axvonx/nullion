@@ -255,9 +255,10 @@ id: rust-crate · domain: languages-tools · status: approved
 - mac_address (auto)
 - gix | gitoxide (auto)
 - Polars (auto)
-- Borsh (auto)
+- Borsh | Binary Object Representation Serializer for Hashing (auto)
 - failure (auto)
 - Tide (auto)
+- cortex-m (auto)
 
 ## Race condition
 - resvg (auto)
@@ -303,6 +304,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - Poem (auto)
 - rmp-serde (auto)
 - ureq (auto)
+- embedded-hal (auto)
 
 ## Heisenbug
 - wit-dylib (auto)
@@ -940,6 +942,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - Glommio (auto)
 - Monoio (auto)
 - pico-args (auto)
+- ggez (auto)
 
 ## Bit Flip
 - wycheproof

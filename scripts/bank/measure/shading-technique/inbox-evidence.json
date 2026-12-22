@@ -1,10 +1,26 @@
 {
+ "Anisotropic shading": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "text": "anisotropic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Bidirectional texture function": [
   {
    "source": "https://en.wikipedia.org/wiki/Bidirectional_texture_function",
    "text": "Bidirectional texture function",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Blinn–Phong model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "text": "Blinn–Phong model",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cascaded shadow maps": [
@@ -27,6 +43,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Christensen-Burley": [
+  {
+   "source": "url:https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sss.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Burley subsurface scattering, normalized diffusion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Contact shadows": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called screen-space shadows",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cook–Torrance model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "text": "Cook–Torrance model",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cube mapping": [
   {
    "source": "https://en.wikipedia.org/wiki/Cube_mapping",
@@ -35,12 +81,150 @@
    "when": "2026-12-07"
   }
  ],
+ "Decoupled shading": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deep Adaptive Shadow Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "DASM \"Deep Adaptive\"",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deferred texturing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called deferred material shading",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dipole approximation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BSSRDF dipole, Jensen dipole",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dipole diffusion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jensen dipole, dipole approximation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Distance field ambient occlusion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DFAO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dual scattering": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dual scattering approximation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dynamic diffuse global illumination": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Global_illumination",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DDGI, RTXGI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Dynamic Diffuse Global Illumination",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Energy redistribution path tracing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ERPT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exponential shadow maps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ESM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exponential variance shadow maps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EVSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fast Phong shading": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Forward shadow mapping": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "Forward shadow mapping",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Global Illumination Based on Surfels": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Global Illumination Based on Surfels",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gradient-domain path tracing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called G-PT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ground-truth ambient occlusion": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ambient_occlusion",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GTAO, XeGTAO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hanrahan–Krueger": [
@@ -65,6 +249,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Hapke scattering model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "text": "Hapke scattering model",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hardware shadow mapping": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "Hardware Shadow Mapping [ link removed ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Inferred lighting": [
   {
    "source": "model memory",
@@ -87,12 +287,158 @@
    "when": "2026-12-21"
   }
  ],
+ "Irradiance volumes": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Global_illumination",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called irradiance probes, irradiance volume, light probes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Irradiance volumes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Light space perspective shadow maps": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Shadow_mapping",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LSPSM, LiSPSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "Light Space Perspective Shadow Maps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+   "text": "Light Space Perspective Shadow Maps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lightcuts": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Lightcuts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Line-sweep ambient obscurance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LSAO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Logarithmic Perspective Shadow Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "LPSM \"Logarithmic\" http://gamma.cs.unc.edu/LOGSM/",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lumen": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Lumen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Manifold exploration": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MEMLT, manifold exploration Metropolis light transport",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Marschner hair model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Marschner model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Microfacet BRDF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "microfacet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "text": "microfacet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Microfacet model": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
    "text": "microfacets",
    "via": "authority-finds.py (shading-technique.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Moment shadow mapping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MSM, moment shadow maps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multi-resolution screen-space ambient occlusion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MSSAO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multi-scale volumetric obscurance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MSVO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Oren–Nayar model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "text": "Oren–Nayar model",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Per-vertex lighting": [
@@ -137,12 +483,174 @@
    "when": "2026-12-21"
   }
  ],
+ "Perspective shadow maps": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Shadow_mapping",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+   "text": "Perspective Shadow Maps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "Perspective shadow maps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Phong reflectance model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "text": "Phong reflectance model",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Photon beam diffusion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PBD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Point-based global illumination": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Point based global illumination",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pre-integrated skin shading": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called preintegrated skin shading",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Primary sample space Metropolis light transport": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PSSMLT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Progressive photon mapping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PPM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Radiance cascades": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ramp shading": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gradient ramp shading, toon ramp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Random walk subsurface scattering": [
+  {
+   "source": "url:https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sss.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called random walk SSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ray casting": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Ray casting",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "Ray casting",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ray marching": [
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Ray-traced shadows": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ReSTIR GI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ReSTIR global illumination",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scalable ambient obscurance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SAO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scanline rendering": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Scanline",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "Scanline",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Schlick's approximation": [
@@ -153,12 +661,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Screen-space subsurface scattering": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SSSSS, separable subsurface scattering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shader lamps": [
   {
    "source": "https://en.wikipedia.org/wiki/Shader_lamps",
    "text": "Computer graphic technique",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Signed distance field global illumination": [
+  {
+   "source": "url:https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/introduction_to_global_illumination.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SDFGI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Spectral rendering": [
@@ -177,6 +707,96 @@
    "when": "2026-12-07"
   }
  ],
+ "Spherical harmonics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "spherical harmonics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stippling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called stipple rendering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stochastic progressive photon mapping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPPM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Surfel global illumination": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GIBS, global illumination based on surfels, surfel GI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Surfels": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "surfels",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Texture-space diffusion": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Subsurface_scattering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Torrance-Sparrow model": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trapezoid shadow maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "TSM \"Trapezoid\" http://www.comp.nus.edu.sg/~tants/tsm.html",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trapezoidal shadow maps": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Shadow_mapping",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Variance shadow maps": [
   {
    "source": "model memory",
@@ -191,6 +811,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Vertex connection and merging": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VCM, unified path sampling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Volume rendering": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Volume rendering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
+   "text": "Volume rendering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Voxel ambient occlusion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VXAO, voxel accelerated ambient occlusion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ward anisotropic model": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
@@ -203,6 +853,34 @@
    "text": "Ward anisotropic",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ward model": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ward anisotropic BRDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+   "text": "Ward model",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "X-Toon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called X-Toon shading, extended toon shading",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

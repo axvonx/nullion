@@ -1,0 +1,468 @@
+{
+ "cid": "bluetooth-profile",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "LE GATT health, fitness and sensor profiles",
+   "why": "BlueZ's audio directory, the kernel tree and the Bluetooth Wikipedia categories cover Classic audio and core stack code, not the SIG's many LE GATT application profiles, which live mostly in embedded SDKs.",
+   "answers": [
+    {
+     "name": "HRP",
+     "aliases": [
+      "Heart Rate Profile"
+     ]
+    },
+    {
+     "name": "BLP",
+     "aliases": [
+      "Blood Pressure Profile"
+     ]
+    },
+    {
+     "name": "GLP",
+     "aliases": [
+      "Glucose Profile"
+     ]
+    },
+    {
+     "name": "HTP",
+     "aliases": [
+      "Health Thermometer Profile"
+     ]
+    },
+    {
+     "name": "CSCP",
+     "aliases": [
+      "Cycling Speed and Cadence Profile"
+     ]
+    },
+    {
+     "name": "CPP",
+     "aliases": [
+      "Cycling Power Profile"
+     ]
+    },
+    {
+     "name": "RSCP",
+     "aliases": [
+      "Running Speed and Cadence Profile"
+     ]
+    },
+    {
+     "name": "WSP",
+     "aliases": [
+      "Weight Scale Profile"
+     ]
+    },
+    {
+     "name": "CGMP",
+     "aliases": [
+      "Continuous Glucose Monitoring Profile"
+     ]
+    },
+    {
+     "name": "PLXP",
+     "aliases": [
+      "Pulse Oximeter Profile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles",
+     "path": "",
+     "why": "lists LE profiles by name and abbreviation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.bluetooth.com/specifications/specs/",
+     "path": "",
+     "why": "SIG spec index naming every profile"
+    }
+   ]
+  },
+  {
+   "kind": "LE Audio profiles beyond the BlueZ audio set",
+   "why": "LE Audio was adopted in 2022 and later, and its profiles are built in Zephyr and Android more than in BlueZ's profiles/audio listing.",
+   "answers": [
+    {
+     "name": "CSIP",
+     "aliases": [
+      "Coordinated Set Identification Profile"
+     ]
+    },
+    {
+     "name": "MCP",
+     "aliases": [
+      "Media Control Profile"
+     ]
+    },
+    {
+     "name": "MICP",
+     "aliases": [
+      "Microphone Control Profile"
+     ]
+    },
+    {
+     "name": "GMAP",
+     "aliases": [
+      "Gaming Audio Profile"
+     ]
+    },
+    {
+     "name": "TMAP",
+     "aliases": [
+      "Telephony and Media Audio Profile"
+     ]
+    },
+    {
+     "name": "HAP",
+     "aliases": [
+      "Hearing Access Profile"
+     ]
+    },
+    {
+     "name": "PBP",
+     "aliases": [
+      "Public Broadcast Profile"
+     ]
+    },
+    {
+     "name": "CCP",
+     "aliases": [
+      "Call Control Profile"
+     ]
+    },
+    {
+     "name": "VCP",
+     "aliases": [
+      "Volume Control Profile"
+     ]
+    },
+    {
+     "name": "CAP",
+     "aliases": [
+      "Common Audio Profile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "subsys/bluetooth/audio",
+     "why": "one source file per LE Audio profile"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.bluetooth.com/specifications/specs/",
+     "path": "",
+     "why": "SIG spec index"
+    }
+   ]
+  },
+  {
+   "kind": "LE proximity, alert and utility profiles",
+   "why": "Small single-purpose LE profiles from the Bluetooth 4.0 era seldom get Wikipedia articles or kernel code, so neither source tree lists them.",
+   "answers": [
+    {
+     "name": "PXP",
+     "aliases": [
+      "Proximity Profile"
+     ]
+    },
+    {
+     "name": "FMP",
+     "aliases": [
+      "Find Me Profile"
+     ]
+    },
+    {
+     "name": "ANP",
+     "aliases": [
+      "Alert Notification Profile"
+     ]
+    },
+    {
+     "name": "PASP",
+     "aliases": [
+      "Phone Alert Status Profile"
+     ]
+    },
+    {
+     "name": "TIP",
+     "aliases": [
+      "Time Profile"
+     ]
+    },
+    {
+     "name": "ScPP",
+     "aliases": [
+      "Scan Parameters Profile"
+     ]
+    },
+    {
+     "name": "IPSP",
+     "aliases": [
+      "Internet Protocol Support Profile"
+     ]
+    },
+    {
+     "name": "OTP",
+     "aliases": [
+      "Object Transfer Profile"
+     ]
+    },
+    {
+     "name": "AIOP",
+     "aliases": [
+      "Automation IO Profile"
+     ]
+    },
+    {
+     "name": "ESP",
+     "aliases": [
+      "Environmental Sensing Profile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles",
+     "path": "",
+     "why": "lists LE profiles"
+    },
+    {
+     "kind": "github",
+     "ref": "bluez/bluez",
+     "path": "profiles",
+     "why": "scanparam and other LE profile dirs"
+    }
+   ]
+  },
+  {
+   "kind": "Withdrawn and legacy Classic profiles",
+   "why": "Profiles withdrawn before current stacks existed have no code in BlueZ or Linux and are only mentioned in historical spec lists.",
+   "answers": [
+    {
+     "name": "ICP",
+     "aliases": [
+      "Intercom Profile"
+     ]
+    },
+    {
+     "name": "CTP",
+     "aliases": [
+      "Cordless Telephony Profile"
+     ]
+    },
+    {
+     "name": "VDP",
+     "aliases": [
+      "Video Distribution Profile"
+     ]
+    },
+    {
+     "name": "FAX",
+     "aliases": [
+      "Fax Profile",
+      "FaxP"
+     ]
+    },
+    {
+     "name": "SYNC",
+     "aliases": [
+      "Synchronization Profile",
+      "SYNCH"
+     ]
+    },
+    {
+     "name": "GOEP",
+     "aliases": [
+      "Generic Object Exchange Profile"
+     ]
+    },
+    {
+     "name": "ESDP",
+     "aliases": [
+      "Extended Service Discovery Profile"
+     ]
+    },
+    {
+     "name": "UDI",
+     "aliases": [
+      "Unrestricted Digital Information Profile"
+     ]
+    },
+    {
+     "name": "WAPB",
+     "aliases": [
+      "Wireless Application Protocol Bearer"
+     ]
+    },
+    {
+     "name": "GAVDP",
+     "aliases": [
+      "Generic Audio/Video Distribution Profile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles",
+     "path": "",
+     "why": "includes withdrawn profiles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/bluetooth",
+     "path": "assigned_numbers/uuids/service_class.yaml",
+     "why": "service class UUIDs named after legacy profiles"
+    }
+   ]
+  },
+  {
+   "kind": "Non-audio Classic profiles outside profiles/audio",
+   "why": "The harvest listed only BlueZ's audio directory, so telephony-data, imaging, printing and device-info profiles in other directories or in obexd were never enumerated.",
+   "answers": [
+    {
+     "name": "MAP",
+     "aliases": [
+      "Message Access Profile"
+     ]
+    },
+    {
+     "name": "PBAP",
+     "aliases": [
+      "Phone Book Access Profile"
+     ]
+    },
+    {
+     "name": "SAP",
+     "aliases": [
+      "SIM Access Profile",
+      "rSAP"
+     ]
+    },
+    {
+     "name": "BIP",
+     "aliases": [
+      "Basic Imaging Profile"
+     ]
+    },
+    {
+     "name": "BPP",
+     "aliases": [
+      "Basic Printing Profile"
+     ]
+    },
+    {
+     "name": "HCRP",
+     "aliases": [
+      "Hardcopy Cable Replacement Profile"
+     ]
+    },
+    {
+     "name": "DUN",
+     "aliases": [
+      "Dial-up Networking Profile"
+     ]
+    },
+    {
+     "name": "HDP",
+     "aliases": [
+      "Health Device Profile"
+     ]
+    },
+    {
+     "name": "DI",
+     "aliases": [
+      "Device ID Profile",
+      "DID"
+     ]
+    },
+    {
+     "name": "CTN",
+     "aliases": [
+      "Calendar, Task and Notes Profile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bluez/bluez",
+     "path": "profiles",
+     "why": "sap, health, network, input, deviceinfo dirs"
+    },
+    {
+     "kind": "github",
+     "ref": "bluez/bluez",
+     "path": "obexd/plugins",
+     "why": "pbap, map, opp, ftp plugins"
+    }
+   ]
+  },
+  {
+   "kind": "Niche and specialty Classic profiles",
+   "why": "Specialty profiles for 3D glasses, GNSS and multi-profile coordination have no Linux implementation and no Wikipedia category membership.",
+   "answers": [
+    {
+     "name": "3DSP",
+     "aliases": [
+      "3D Synchronization Profile"
+     ]
+    },
+    {
+     "name": "GNSS",
+     "aliases": [
+      "Global Navigation Satellite System Profile",
+      "GNSSP"
+     ]
+    },
+    {
+     "name": "MPS",
+     "aliases": [
+      "Multi Profile Specification"
+     ]
+    },
+    {
+     "name": "MCAP",
+     "aliases": [
+      "Multi-Channel Adaptation Protocol"
+     ]
+    },
+    {
+     "name": "HFP",
+     "aliases": [
+      "Hands-Free Profile"
+     ]
+    },
+    {
+     "name": "VDP",
+     "aliases": [
+      "Video Distribution Profile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/bluetooth",
+     "path": "assigned_numbers/uuids/service_class.yaml",
+     "why": "UUIDs for 3DSP, GNSS, MPS"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.bluetooth.com/specifications/specs/",
+     "path": "",
+     "why": "SIG spec index"
+    }
+   ]
+  }
+ ]
+}

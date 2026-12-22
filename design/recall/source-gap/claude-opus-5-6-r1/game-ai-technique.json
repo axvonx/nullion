@@ -1,0 +1,645 @@
+{
+ "cid": "game-ai-technique",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Game-tree search enhancements from chess and board-game programming",
+   "why": "Wikipedia's game AI category has articles for only the main search algorithms, while most pruning, extension and ordering techniques are documented on the chess programming wiki.",
+   "answers": [
+    {
+     "name": "Null-move pruning",
+     "aliases": [
+      "null move heuristic",
+      "null move"
+     ]
+    },
+    {
+     "name": "Late move reductions",
+     "aliases": [
+      "LMR",
+      "late move reduction"
+     ]
+    },
+    {
+     "name": "Futility pruning",
+     "aliases": [
+      "futility"
+     ]
+    },
+    {
+     "name": "Quiescence search",
+     "aliases": [
+      "qsearch",
+      "quiescence"
+     ]
+    },
+    {
+     "name": "Aspiration windows",
+     "aliases": [
+      "aspiration window",
+      "aspiration search"
+     ]
+    },
+    {
+     "name": "Principal variation search",
+     "aliases": [
+      "PVS",
+      "NegaScout"
+     ]
+    },
+    {
+     "name": "Killer heuristic",
+     "aliases": [
+      "killer moves",
+      "killer move heuristic"
+     ]
+    },
+    {
+     "name": "History heuristic",
+     "aliases": [
+      "history tables"
+     ]
+    },
+    {
+     "name": "Singular extensions",
+     "aliases": [
+      "singular extension"
+     ]
+    },
+    {
+     "name": "ProbCut",
+     "aliases": [
+      "Multi-ProbCut",
+      "prob cut"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Search",
+     "path": "",
+     "why": "index of search algorithms and enhancements"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Selectivity",
+     "path": "",
+     "why": "lists pruning, reductions and extensions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Move_Ordering",
+     "path": "",
+     "why": "lists move-ordering heuristics"
+    }
+   ]
+  },
+  {
+   "kind": "Deep reinforcement learning algorithms used for game agents",
+   "why": "Wikipedia files these under machine learning rather than game AI or path planning, and many have no article of their own.",
+   "answers": [
+    {
+     "name": "Deep Q-network",
+     "aliases": [
+      "DQN",
+      "deep Q-learning"
+     ]
+    },
+    {
+     "name": "Proximal policy optimization",
+     "aliases": [
+      "PPO"
+     ]
+    },
+    {
+     "name": "Soft actor-critic",
+     "aliases": [
+      "SAC"
+     ]
+    },
+    {
+     "name": "MuZero",
+     "aliases": [
+      "Mu Zero"
+     ]
+    },
+    {
+     "name": "Rainbow DQN",
+     "aliases": [
+      "Rainbow"
+     ]
+    },
+    {
+     "name": "Double DQN",
+     "aliases": [
+      "DDQN",
+      "double deep Q-network"
+     ]
+    },
+    {
+     "name": "Asynchronous advantage actor-critic",
+     "aliases": [
+      "A3C"
+     ]
+    },
+    {
+     "name": "Generative adversarial imitation learning",
+     "aliases": [
+      "GAIL"
+     ]
+    },
+    {
+     "name": "Random network distillation",
+     "aliases": [
+      "RND"
+     ]
+    },
+    {
+     "name": "MA-POCA",
+     "aliases": [
+      "POCA",
+      "multi-agent posthumous credit assignment"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Unity-Technologies/ml-agents",
+     "path": "docs",
+     "why": "game-engine docs naming PPO, SAC, GAIL, RND and MA-POCA"
+    },
+    {
+     "kind": "github",
+     "ref": "google-deepmind/open_spiel",
+     "path": "docs/algorithms.md",
+     "why": "table of algorithms for game research"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Reinforcement learning",
+     "path": "",
+     "why": "reinforcement learning articles"
+    }
+   ]
+  },
+  {
+   "kind": "Individual steering behaviours",
+   "why": "Wikipedia covers flocking as a whole, and Detour's headers cover navmesh queries and not Reynolds-style behaviours.",
+   "answers": [
+    {
+     "name": "Seek",
+     "aliases": [
+      "seek behaviour",
+      "seek steering"
+     ]
+    },
+    {
+     "name": "Flee",
+     "aliases": [
+      "flee behaviour",
+      "flee steering"
+     ]
+    },
+    {
+     "name": "Arrive",
+     "aliases": [
+      "arrival",
+      "arrive behaviour"
+     ]
+    },
+    {
+     "name": "Pursuit",
+     "aliases": [
+      "pursue",
+      "pursuit steering"
+     ]
+    },
+    {
+     "name": "Evade",
+     "aliases": [
+      "evasion",
+      "evade behaviour"
+     ]
+    },
+    {
+     "name": "Wander",
+     "aliases": [
+      "wander behaviour",
+      "wander steering"
+     ]
+    },
+    {
+     "name": "Path following",
+     "aliases": [
+      "follow path",
+      "path following behaviour"
+     ]
+    },
+    {
+     "name": "Leader following",
+     "aliases": [
+      "follow the leader",
+      "leader follow"
+     ]
+    },
+    {
+     "name": "Obstacle avoidance",
+     "aliases": [
+      "obstacle avoidance steering"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.red3d.com/cwr/steer/",
+     "path": "",
+     "why": "Reynolds's own list of steering behaviours"
+    },
+    {
+     "kind": "github",
+     "ref": "libgdx/gdx-ai",
+     "path": "gdx-ai/src/com/badlogic/gdx/ai/steer/behaviors",
+     "why": "one file per steering behaviour"
+    }
+   ]
+  },
+  {
+   "kind": "Imperfect-information game solvers and multi-agent training methods",
+   "why": "These are named in poker and multi-agent learning papers, and Wikipedia's game AI category rarely gives the variants separate articles.",
+   "answers": [
+    {
+     "name": "CFR+",
+     "aliases": [
+      "CFR plus",
+      "counterfactual regret minimization plus"
+     ]
+    },
+    {
+     "name": "Monte Carlo CFR",
+     "aliases": [
+      "MCCFR",
+      "Monte Carlo counterfactual regret minimization"
+     ]
+    },
+    {
+     "name": "Deep CFR",
+     "aliases": [
+      "deep counterfactual regret minimization"
+     ]
+    },
+    {
+     "name": "Discounted CFR",
+     "aliases": [
+      "DCFR"
+     ]
+    },
+    {
+     "name": "Fictitious play",
+     "aliases": [
+      "Brown-Robinson learning"
+     ]
+    },
+    {
+     "name": "Neural fictitious self-play",
+     "aliases": [
+      "NFSP"
+     ]
+    },
+    {
+     "name": "Policy-space response oracles",
+     "aliases": [
+      "PSRO"
+     ]
+    },
+    {
+     "name": "Double oracle",
+     "aliases": [
+      "double oracle algorithm"
+     ]
+    },
+    {
+     "name": "Information set Monte Carlo tree search",
+     "aliases": [
+      "ISMCTS",
+      "information set MCTS"
+     ]
+    },
+    {
+     "name": "Regret matching",
+     "aliases": [
+      "regret matching algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google-deepmind/open_spiel",
+     "path": "docs/algorithms.md",
+     "why": "lists solvers and multi-agent algorithms by name"
+    },
+    {
+     "kind": "github",
+     "ref": "google-deepmind/open_spiel",
+     "path": "open_spiel/python/algorithms",
+     "why": "one file per algorithm"
+    }
+   ]
+  },
+  {
+   "kind": "Crowd avoidance and multi-agent pathfinding",
+   "why": "The path planning category leans towards single-agent robotics planners, and Detour's core headers leave out its separate crowd module.",
+   "answers": [
+    {
+     "name": "Reciprocal velocity obstacles",
+     "aliases": [
+      "RVO",
+      "reciprocal velocity obstacle"
+     ]
+    },
+    {
+     "name": "Optimal reciprocal collision avoidance",
+     "aliases": [
+      "ORCA",
+      "RVO2"
+     ]
+    },
+    {
+     "name": "Hybrid reciprocal velocity obstacles",
+     "aliases": [
+      "HRVO"
+     ]
+    },
+    {
+     "name": "Velocity obstacle",
+     "aliases": [
+      "velocity obstacles",
+      "VO"
+     ]
+    },
+    {
+     "name": "Conflict-based search",
+     "aliases": [
+      "CBS"
+     ]
+    },
+    {
+     "name": "Cooperative A*",
+     "aliases": [
+      "CA*",
+      "cooperative pathfinding"
+     ]
+    },
+    {
+     "name": "Windowed hierarchical cooperative A*",
+     "aliases": [
+      "WHCA*"
+     ]
+    },
+    {
+     "name": "Safe interval path planning",
+     "aliases": [
+      "SIPP"
+     ]
+    },
+    {
+     "name": "Continuum crowds",
+     "aliases": [
+      "continuum crowd simulation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "atb033/multi_agent_path_planning",
+     "path": "README.md",
+     "why": "lists multi-agent planners and velocity obstacles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multi-agent_pathfinding",
+     "path": "",
+     "why": "names the main MAPF algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.gameaipro.com/",
+     "path": "",
+     "why": "chapter lists on movement and crowd techniques"
+    }
+   ]
+  },
+  {
+   "kind": "Decision and tactical techniques from industry game development",
+   "why": "They were published in GDC talks and Game AI Pro chapters, which Wikipedia's categories seldom turn into articles.",
+   "answers": [
+    {
+     "name": "Infinite Axis Utility System",
+     "aliases": [
+      "IAUS",
+      "infinite axis utility"
+     ]
+    },
+    {
+     "name": "Dual utility reasoning",
+     "aliases": [
+      "dual utility",
+      "dual utility reasoner"
+     ]
+    },
+    {
+     "name": "Context steering",
+     "aliases": [
+      "context maps",
+      "context behaviours"
+     ]
+    },
+    {
+     "name": "Smart objects",
+     "aliases": [
+      "smart object",
+      "smart terrain"
+     ]
+    },
+    {
+     "name": "Tactical position selection",
+     "aliases": [
+      "TPS",
+      "tactical point selection"
+     ]
+    },
+    {
+     "name": "Goal-driven agent behaviour",
+     "aliases": [
+      "goal-driven behaviour",
+      "hierarchical goals"
+     ]
+    },
+    {
+     "name": "Squad AI",
+     "aliases": [
+      "squad tactics",
+      "squad coordination"
+     ]
+    },
+    {
+     "name": "AI level of detail",
+     "aliases": [
+      "AI LOD",
+      "LOD AI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.gameaipro.com/",
+     "path": "",
+     "why": "full chapter lists of the Game AI Pro books"
+    }
+   ]
+  },
+  {
+   "kind": "Monte Carlo tree search variants and enhancements",
+   "why": "Wikipedia folds these into the single Monte Carlo tree search article, so a category harvest returns only the parent name.",
+   "answers": [
+    {
+     "name": "UCT",
+     "aliases": [
+      "upper confidence bounds applied to trees",
+      "UCB applied to trees"
+     ]
+    },
+    {
+     "name": "RAVE",
+     "aliases": [
+      "rapid action value estimation"
+     ]
+    },
+    {
+     "name": "All moves as first",
+     "aliases": [
+      "AMAF"
+     ]
+    },
+    {
+     "name": "PUCT",
+     "aliases": [
+      "predictor UCT",
+      "predictor + UCT"
+     ]
+    },
+    {
+     "name": "Progressive widening",
+     "aliases": [
+      "progressive unpruning"
+     ]
+    },
+    {
+     "name": "Progressive bias",
+     "aliases": [
+      "progressive bias MCTS"
+     ]
+    },
+    {
+     "name": "Nested Monte Carlo search",
+     "aliases": [
+      "NMCS"
+     ]
+    },
+    {
+     "name": "Root parallelization",
+     "aliases": [
+      "root parallelism",
+      "root parallel MCTS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+     "path": "",
+     "why": "names the variants in its body text"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Monte-Carlo_Tree_Search",
+     "path": "",
+     "why": "covers UCT, PUCT, RAVE and related terms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/pdf/2103.04931",
+     "path": "",
+     "why": "survey of MCTS modifications"
+    }
+   ]
+  },
+  {
+   "kind": "Language-model game agent techniques",
+   "why": "They date from about 2022 onwards and are named in papers and repositories, ahead of Wikipedia's category coverage.",
+   "answers": [
+    {
+     "name": "Generative agents",
+     "aliases": [
+      "generative agent architecture",
+      "Smallville agents"
+     ]
+    },
+    {
+     "name": "Voyager",
+     "aliases": [
+      "Voyager skill library",
+      "Minecraft Voyager"
+     ]
+    },
+    {
+     "name": "ReAct",
+     "aliases": [
+      "reason and act",
+      "ReAct prompting"
+     ]
+    },
+    {
+     "name": "Reflexion",
+     "aliases": [
+      "verbal reinforcement learning"
+     ]
+    },
+    {
+     "name": "Ghost in the Minecraft",
+     "aliases": [
+      "GITM"
+     ]
+    },
+    {
+     "name": "DEPS",
+     "aliases": [
+      "describe, explain, plan and select"
+     ]
+    },
+    {
+     "name": "Video PreTraining",
+     "aliases": [
+      "VPT",
+      "video pre-training"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git-disl/awesome-LLM-game-agent-papers",
+     "path": "README.md",
+     "why": "curated list of LLM game agent papers"
+    }
+   ]
+  }
+ ]
+}

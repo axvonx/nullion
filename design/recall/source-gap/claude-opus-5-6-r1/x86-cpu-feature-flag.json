@@ -1,0 +1,639 @@
+{
+ "cid": "x86-cpu-feature-flag",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "VMX (Intel VT-x) sub-capabilities",
+   "why": "They are enumerated in VMX capability MSRs and printed on the separate 'vmx flags' line of cpuinfo, so compiler feature lists and instruction categories never list them.",
+   "answers": [
+    {
+     "name": "tpr_shadow",
+     "aliases": [
+      "TPR shadow",
+      "vtpr"
+     ]
+    },
+    {
+     "name": "flexpriority",
+     "aliases": [
+      "Intel FlexPriority"
+     ]
+    },
+    {
+     "name": "vpid",
+     "aliases": [
+      "Virtual Processor ID"
+     ]
+    },
+    {
+     "name": "ept_ad",
+     "aliases": [
+      "EPT accessed and dirty bits",
+      "EPT A/D bits"
+     ]
+    },
+    {
+     "name": "unrestricted_guest",
+     "aliases": [
+      "unrestricted guest"
+     ]
+    },
+    {
+     "name": "posted_intr",
+     "aliases": [
+      "posted interrupts"
+     ]
+    },
+    {
+     "name": "shadow_vmcs",
+     "aliases": [
+      "VMCS shadowing"
+     ]
+    },
+    {
+     "name": "ple",
+     "aliases": [
+      "Pause Loop Exiting",
+      "pause-loop exiting"
+     ]
+    },
+    {
+     "name": "mode_based_ept_exec",
+     "aliases": [
+      "MBEC",
+      "mode-based execute control"
+     ]
+    },
+    {
+     "name": "ipi_virt",
+     "aliases": [
+      "IPI virtualization"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/vmxfeatures.h",
+     "why": "defines every VMX feature flag"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "target/i386/cpu.c",
+     "why": "names VMX feature bits in its feature word tables"
+    }
+   ]
+  },
+  {
+   "kind": "AMD SVM sub-features",
+   "why": "They live in AMD's SVM CPUID leaf (8000_000A) and matter only to hypervisors, so compiler targets and Wikipedia article titles omit them.",
+   "answers": [
+    {
+     "name": "nrip_save",
+     "aliases": [
+      "NRIPS",
+      "next RIP save"
+     ]
+    },
+    {
+     "name": "lbrv",
+     "aliases": [
+      "LBR virtualization"
+     ]
+    },
+    {
+     "name": "vmcb_clean",
+     "aliases": [
+      "VMCB clean bits"
+     ]
+    },
+    {
+     "name": "flushbyasid",
+     "aliases": [
+      "Flush by ASID"
+     ]
+    },
+    {
+     "name": "decodeassists",
+     "aliases": [
+      "Decode Assists"
+     ]
+    },
+    {
+     "name": "pausefilter",
+     "aliases": [
+      "pause filter",
+      "pause intercept filter"
+     ]
+    },
+    {
+     "name": "pfthreshold",
+     "aliases": [
+      "pause filter threshold"
+     ]
+    },
+    {
+     "name": "avic",
+     "aliases": [
+      "Advanced Virtual Interrupt Controller"
+     ]
+    },
+    {
+     "name": "vgif",
+     "aliases": [
+      "virtual GIF"
+     ]
+    },
+    {
+     "name": "x2avic",
+     "aliases": [
+      "virtual x2APIC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "has a word for the AMD SVM leaf"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "target/i386/cpu.c",
+     "why": "lists SVM feature bit names"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware vulnerability-immunity bits",
+   "why": "They are bits of an architectural capabilities MSR rather than instructions or ordinary CPUID flags, and most appeared after 2018.",
+   "answers": [
+    {
+     "name": "RDCL_NO",
+     "aliases": [
+      "rdcl-no"
+     ]
+    },
+    {
+     "name": "SSB_NO",
+     "aliases": [
+      "ssb-no"
+     ]
+    },
+    {
+     "name": "MDS_NO",
+     "aliases": [
+      "mds-no"
+     ]
+    },
+    {
+     "name": "TAA_NO",
+     "aliases": [
+      "taa-no"
+     ]
+    },
+    {
+     "name": "PSCHANGE_MC_NO",
+     "aliases": [
+      "pschange-mc-no"
+     ]
+    },
+    {
+     "name": "SBDR_SSDP_NO",
+     "aliases": [
+      "sbdr-ssdp-no"
+     ]
+    },
+    {
+     "name": "FBSDP_NO",
+     "aliases": [
+      "fbsdp-no"
+     ]
+    },
+    {
+     "name": "PBRSB_NO",
+     "aliases": [
+      "pbrsb-no"
+     ]
+    },
+    {
+     "name": "GDS_NO",
+     "aliases": [
+      "gds-no"
+     ]
+    },
+    {
+     "name": "RFDS_NO",
+     "aliases": [
+      "rfds-no"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/msr-index.h",
+     "why": "ARCH_CAP_* bit definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "target/i386/cpu.c",
+     "why": "arch-capabilities feature names"
+    }
+   ]
+  },
+  {
+   "kind": "Power, thermal and frequency management flags",
+   "why": "They describe platform behaviour with no new instructions, so compiler and instruction sources have no reason to list them.",
+   "answers": [
+    {
+     "name": "hwp",
+     "aliases": [
+      "Hardware P-states",
+      "Speed Shift"
+     ]
+    },
+    {
+     "name": "hwp_epp",
+     "aliases": [
+      "Energy Performance Preference"
+     ]
+    },
+    {
+     "name": "epb",
+     "aliases": [
+      "Energy Performance Bias"
+     ]
+    },
+    {
+     "name": "ida",
+     "aliases": [
+      "Intel Dynamic Acceleration"
+     ]
+    },
+    {
+     "name": "arat",
+     "aliases": [
+      "Always Running APIC Timer"
+     ]
+    },
+    {
+     "name": "dtherm",
+     "aliases": [
+      "digital thermal sensor"
+     ]
+    },
+    {
+     "name": "pln",
+     "aliases": [
+      "Power Limit Notification"
+     ]
+    },
+    {
+     "name": "pts",
+     "aliases": [
+      "Package Thermal Status"
+     ]
+    },
+    {
+     "name": "aperfmperf",
+     "aliases": [
+      "APERF/MPERF"
+     ]
+    },
+    {
+     "name": "cppc",
+     "aliases": [
+      "Collaborative Processor Performance Control"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "thermal and power management leaf flags"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:X86 instructions",
+     "path": "",
+     "why": "its CPUID article tabulates the leaf 6 bits"
+    }
+   ]
+  },
+  {
+   "kind": "Performance monitoring, resource control and RAS flags",
+   "why": "These server-oriented flags expose MSR-based monitoring and error handling, which code generators and instruction articles ignore.",
+   "answers": [
+    {
+     "name": "arch_perfmon",
+     "aliases": [
+      "Architectural Performance Monitoring"
+     ]
+    },
+    {
+     "name": "pebs",
+     "aliases": [
+      "Precise Event-Based Sampling"
+     ]
+    },
+    {
+     "name": "bts",
+     "aliases": [
+      "Branch Trace Store"
+     ]
+    },
+    {
+     "name": "ibs",
+     "aliases": [
+      "Instruction Based Sampling"
+     ]
+    },
+    {
+     "name": "cat_l3",
+     "aliases": [
+      "L3 Cache Allocation Technology",
+      "CAT"
+     ]
+    },
+    {
+     "name": "cdp_l3",
+     "aliases": [
+      "Code and Data Prioritization",
+      "CDP"
+     ]
+    },
+    {
+     "name": "mba",
+     "aliases": [
+      "Memory Bandwidth Allocation"
+     ]
+    },
+    {
+     "name": "cqm_mbm_total",
+     "aliases": [
+      "Memory Bandwidth Monitoring total"
+     ]
+    },
+    {
+     "name": "perfctr_core",
+     "aliases": [
+      "core performance counter extensions"
+     ]
+    },
+    {
+     "name": "overflow_recov",
+     "aliases": [
+      "MCA overflow recovery"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "lists the monitoring, RDT and RAS flags"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/filesystems/resctrl.rst",
+     "why": "tabulates the resource control flags"
+    }
+   ]
+  },
+  {
+   "kind": "VIA, Cyrix, Centaur and Transmeta flags",
+   "why": "They come from minor or defunct x86 vendors with their own CPUID leaves, which Intel- and AMD-centred sources skip.",
+   "answers": [
+    {
+     "name": "ace",
+     "aliases": [
+      "VIA PadLock ACE",
+      "Advanced Cryptography Engine"
+     ]
+    },
+    {
+     "name": "ace2",
+     "aliases": [
+      "Advanced Cryptography Engine 2"
+     ]
+    },
+    {
+     "name": "phe",
+     "aliases": [
+      "PadLock Hash Engine"
+     ]
+    },
+    {
+     "name": "pmm",
+     "aliases": [
+      "PadLock Montgomery Multiplier"
+     ]
+    },
+    {
+     "name": "cxmmx",
+     "aliases": [
+      "Cyrix MMX extensions",
+      "EMMI"
+     ]
+    },
+    {
+     "name": "cyrix_arr",
+     "aliases": [
+      "Cyrix ARRs"
+     ]
+    },
+    {
+     "name": "centaur_mcr",
+     "aliases": [
+      "Centaur MCRs"
+     ]
+    },
+    {
+     "name": "longrun",
+     "aliases": [
+      "Transmeta LongRun"
+     ]
+    },
+    {
+     "name": "lrti",
+     "aliases": [
+      "LongRun table interface"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "has Transmeta and Centaur words plus Cyrix flags"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/kernel/cpu",
+     "why": "per-vendor setup code for these flags"
+    }
+   ]
+  },
+  {
+   "kind": "AMD memory encryption and confidential computing flags",
+   "why": "They sit in AMD's encrypted memory leaf (8000_001F) and are used by firmware and hypervisors rather than compilers.",
+   "answers": [
+    {
+     "name": "SME",
+     "aliases": [
+      "Secure Memory Encryption"
+     ]
+    },
+    {
+     "name": "SEV",
+     "aliases": [
+      "Secure Encrypted Virtualization"
+     ]
+    },
+    {
+     "name": "sev_es",
+     "aliases": [
+      "SEV-ES",
+      "SEV Encrypted State"
+     ]
+    },
+    {
+     "name": "sev_snp",
+     "aliases": [
+      "SEV-SNP",
+      "Secure Nested Paging"
+     ]
+    },
+    {
+     "name": "vmpl",
+     "aliases": [
+      "VM Permission Levels"
+     ]
+    },
+    {
+     "name": "sme_coherent",
+     "aliases": [
+      "coherent SME"
+     ]
+    },
+    {
+     "name": "debug_swap",
+     "aliases": [
+      "SEV-ES debug swap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "has a word for the memory encryption leaf"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "target/i386/cpu.c",
+     "why": "names the same leaf's bits"
+    }
+   ]
+  },
+  {
+   "kind": "Recently announced Intel extensions",
+   "why": "They were published from about 2022 onward, so older source snapshots and Wikipedia categories lag behind them.",
+   "answers": [
+    {
+     "name": "AVX10.2",
+     "aliases": [
+      "avx10_2"
+     ]
+    },
+    {
+     "name": "APX",
+     "aliases": [
+      "Advanced Performance Extensions",
+      "apx_f"
+     ]
+    },
+    {
+     "name": "FRED",
+     "aliases": [
+      "Flexible Return and Event Delivery"
+     ]
+    },
+    {
+     "name": "LKGS",
+     "aliases": [
+      "load kernel GS"
+     ]
+    },
+    {
+     "name": "LASS",
+     "aliases": [
+      "Linear Address Space Separation"
+     ]
+    },
+    {
+     "name": "USER_MSR",
+     "aliases": [
+      "usermsr",
+      "user-mode MSR access"
+     ]
+    },
+    {
+     "name": "MOVRS",
+     "aliases": [
+      "move read-shared"
+     ]
+    },
+    {
+     "name": "AMX-TF32",
+     "aliases": [
+      "amx_tf32"
+     ]
+    },
+    {
+     "name": "AMX-AVX512",
+     "aliases": [
+      "amx_avx512"
+     ]
+    },
+    {
+     "name": "RAO-INT",
+     "aliases": [
+      "raoint",
+      "rao_int"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/X86/X86.td",
+     "why": "current upstream list of new ISA features"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "covers the system-level ones such as FRED, LKGS and LASS"
+    }
+   ]
+  }
+ ]
+}

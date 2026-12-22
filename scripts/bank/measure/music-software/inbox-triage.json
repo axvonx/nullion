@@ -1,4 +1,94 @@
 {
+ "ACE Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "ACE Studio is AI singing voice synthesis software for making vocals"
+  }
+ ],
+ "AUM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "AUM is an iOS audio mixer/host app for music production"
+  }
+ ],
+ "Addictive Drums": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "XLN Audio Addictive Drums is a standalone drum software instrument"
+  }
+ ],
+ "Amped Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Amped Studio is a browser-based DAW"
+  }
+ ],
+ "Arkos Tracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Arkos Tracker is a tracker for Amstrad CPC and others"
+  }
+ ],
+ "Bars & Pipes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Bars & Pipes is an Amiga sequencer"
+  }
+ ],
+ "Battery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "NI Battery is a drum sampler instrument product"
+  }
+ ],
+ "BeatMaker 3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "BeatMaker 3 is an iOS DAW/sampler"
+  }
+ ],
+ "C-Lab Creator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "C-Lab Creator is the Atari ST sequencer, ancestor of Notator and Logic"
+  }
+ ],
+ "CheeseCutter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "CheeseCutter is a C64 SID tracker"
+  }
+ ],
  "Conductive": [
   {
    "first_why": "Haskell library for music/sound control; a library, not clearly an application",
@@ -18,6 +108,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "DJ software for mixing and performing music live"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "DJ mixing software; performance mixing of existing tracks, not music creation, and not in scope list"
   }
  ],
  "DarwinTunes": [
@@ -32,6 +129,24 @@
    "why": "Research music-evolution software in the Computer music software category"
   }
  ],
+ "Drambo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Drambo is an iOS modular groovebox music app"
+  }
+ ],
+ "EZdrummer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "EZdrummer is a Toontrack drum software instrument"
+  }
+ ],
  "Early notation typesetter": [
   {
    "first_why": "Wikipedia article on historical notation typesetting, not a clear program name",
@@ -42,6 +157,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Named scorewriter for early-music notation, in the Scorewriters category"
+  },
+  {
+   "first_why": "Wikipedia article on historical notation typesetting, not a clear program name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Named scorewriter for early-music notation, in the Scorewriters category"
+  }
+ ],
+ "Electroplankton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Electroplankton is a Nintendo DS musical software toy for performing music"
   }
  ],
  "Endel": [
@@ -56,6 +190,15 @@
    "why": "Generative soundscape listening app; users don't compose or perform"
   }
  ],
+ "Estuary": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Estuary is a browser-based live-coding platform"
+  }
+ ],
  "FarPlay": [
   {
    "outcome": "rejected",
@@ -63,6 +206,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:44 UTC",
    "why": "Low-latency audio transport for remote playing, not music creation"
+  }
+ ],
+ "Figure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Propellerhead Figure is an iOS synth/beat-making app"
+  }
+ ],
+ "GoatTracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "GoatTracker is a C64 SID tracker"
   }
  ],
  "Incredibox": [
@@ -87,6 +248,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Music software for live online jamming and recording"
+  },
+  {
+   "first_why": "Online live-jamming platform; performance networking, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Music software for live online jamming and recording"
   }
  ],
  "Jamulus": [
@@ -96,6 +267,25 @@
    "verdict": "reject",
    "when": "2026-12-18 01:44 UTC",
    "why": "Online jamming/low-latency network software; performance tool but not music-making itself... borderline"
+  }
+ ],
+ "JummBox": [
+  {
+   "of": "Beepbox",
+   "outcome": "aliased to BeepBox",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "JummBox is a BeepBox mod; variant fork, but distinct project"
+  }
+ ],
+ "Klystrack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Klystrack is a real chiptune tracker."
   }
  ],
  "LoLa": [
@@ -110,6 +300,63 @@
    "why": "Low-latency audio/video transport, infrastructure rather than music-making"
   }
  ],
+ "Loopy Pro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Loopy Pro is an iOS looping and performance music app"
+  }
+ ],
+ "MPC Beats": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "MPC Beats is Akai's free beat-making DAW software"
+  }
+ ],
+ "MPC Software": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "MPC Software is Akai's MPC DAW/sequencer software"
+  }
+ ],
+ "Mario Paint": [
+  {
+   "first_why": "Game with music composer mode; a game, not clearly a music program",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "SNES software whose music composer mode is widely used to compose songs"
+  }
+ ],
+ "Mercury": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Mercury is a live-coding language for music"
+  }
+ ],
+ "Music (Jester Interactive)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
+   "why": ""
+  }
+ ],
  "Music Center for PC": [
   {
    "outcome": "rejected",
@@ -117,6 +364,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:44 UTC",
    "why": "Sony music transfer/management software, not music-making"
+  }
+ ],
+ "Music-X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Music-X is an Amiga MIDI sequencer"
+  }
+ ],
+ "Music: Music Creation for the PlayStation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Music is a PlayStation music creation program by Jester Interactive"
   }
  ],
  "NSynth": [
@@ -131,6 +396,63 @@
    "why": "Magenta neural synthesizer, usable as a software instrument"
   }
  ],
+ "NanoStudio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "NanoStudio is an iOS music production app"
+  }
+ ],
+ "Nanoloop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Nanoloop is a Game Boy and mobile sequencer/synth"
+  }
+ ],
+ "Neutrino": [
+  {
+   "first_why": "Neutrino is a neural singing synthesizer; unclear if program qualifies",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "NEUTRINO is a real AI singing voice synthesizer; vocal synths are software instruments"
+  }
+ ],
+ "Nexus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "reFX Nexus is a standalone-product ROMpler synth plugin"
+  }
+ ],
+ "Online Sequencer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Online Sequencer is a browser-based music sequencer"
+  }
+ ],
+ "OpenUtau": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "OpenUtau is open-source singing voice synthesis editor"
+  }
+ ],
  "Patatap": [
   {
    "first_why": "Web app playing sounds/animations on keypress; casual instrument, borderline",
@@ -143,6 +465,69 @@
    "why": "Web and iOS keyboard instrument that plays sounds for live performance"
   }
  ],
+ "Phase Plant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Kilohearts Phase Plant is a modular software synth"
+  }
+ ],
+ "Piapro Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Piapro Studio is the Vocaloid VSTi editor for Hatsune Miku"
+  }
+ ],
+ "Pigments": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Arturia Pigments is a software synthesizer"
+  }
+ ],
+ "Pixelh8 Music Tech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Pixelh8 Music Tech is a Game Boy music-making program"
+  }
+ ],
+ "Renardo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Renardo is a Python live-coding fork of FoxDot"
+  }
+ ],
+ "Repro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "u-he Repro is a software synth emulating Prophet-5/Pro-1"
+  }
+ ],
+ "Rytmik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Rytmik is a chiptune music-making app"
+  }
+ ],
  "SF-A2 Miki": [
   {
    "outcome": "accepted",
@@ -150,6 +535,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Voice synthesizer software for making vocal music, like Vocaloid"
+  }
+ ],
+ "SID-Wizard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "SID-Wizard is a C64 music editor/tracker"
   }
  ],
  "Sachiko": [
@@ -161,6 +555,15 @@
    "why": "Voice synthesizer software for making vocal music, like Vocaloid"
   }
  ],
+ "Sequencer Plus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Voyetra Sequencer Plus is a DOS MIDI sequencer"
+  }
+ ],
  "Serato Scratch Live": [
   {
    "outcome": "accepted",
@@ -168,6 +571,66 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "DJ performance software with vinyl control"
+  }
+ ],
+ "Steinberg Pro-24": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Steinberg Pro-24 was an early MIDI sequencer for Atari ST; real."
+  }
+ ],
+ "Superior Drummer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Toontrack's Superior Drummer is a standalone drum software instrument/sampler product."
+  }
+ ],
+ "Symphonic Choirs": [
+  {
+   "first_why": "EastWest Symphonic Choirs is a choir sample library/instrument; product status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "EastWest choir virtual instrument with WordBuilder; a standalone instrument product"
+  }
+ ],
+ "Synthesizer V": [
+  {
+   "first_why": "Singing voice synthesizer; software that produces vocals, scope doesn't rule on vocal synths.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Singing synthesizer product by Dreamtonics; a software instrument for making music"
+  }
+ ],
+ "TAL-U-NO-LX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "TAL-U-NO-LX is a software synth emulating Juno-60, a standalone instrument."
+  }
+ ],
+ "The Music Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Activision's The Music Studio was a real Amiga/Mac music composition program."
   }
  ],
  "The Orchestra": [
@@ -182,6 +645,15 @@
    "why": "Educational iPad app about the orchestra, not for making music"
   }
  ],
+ "The Vocaloid Collection": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "The Vocaloid Collection is a video game/album compilation, not music software."
+  }
+ ],
  "Tone Rion": [
   {
    "outcome": "accepted",
@@ -189,6 +661,50 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Voice synthesizer software for making vocal music"
+  }
+ ],
+ "Trilian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Spectrasonics Trilian is a standalone software bass instrument."
+  }
+ ],
+ "UTAU": [
+  {
+   "first_why": "Singing voice synthesizer; scope doesn't rule on vocal synths.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Freeware singing voice synthesizer used to compose vocal music"
+  }
+ ],
+ "UltraBox": [
+  {
+   "of": "Beepbox",
+   "outcome": "aliased to BeepBox",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "UltraBox is a fork/mod of BeepBox; variant, though could count separately."
+  }
+ ],
+ "VOCALOID Editor": [
+  {
+   "first_why": "Editor for Vocaloid singing synth; may be alias of Vocaloid, scope unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Vocaloid",
+   "outcome": "aliased to Vocaloid",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "The Vocaloid editor application is the Vocaloid product itself"
   }
  ],
  "Virtual Piano": [
@@ -263,6 +779,15 @@
    "why": "Editor variant of Vocaloid"
   }
  ],
+ "Vortex Tracker II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Vortex Tracker II is a real ZX Spectrum AY tracker."
+  }
+ ],
  "WildMIDI": [
   {
    "outcome": "accepted",
@@ -288,6 +813,42 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Voice synthesizer software for making vocal music"
+  }
+ ],
+ "Zebra2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "u-he Zebra2 is a well-known standalone software synth."
+  }
+ ],
+ "hUGETracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "hUGETracker is a real Game Boy music tracker."
+  }
+ ],
+ "iMaschine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "iMaschine is Native Instruments' mobile beat-making app."
+  }
+ ],
+ "openDAW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "openDAW is a real browser-based open-source DAW."
   }
  ]
 }

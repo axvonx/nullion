@@ -51,6 +51,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Hodson's minimal VM running programs in its own compact instruction set."
+  },
+  {
+   "first_why": "In Wikipedia's Virtual machines category; unclear whether it executes bytecode.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:17 UTC",
+   "why": "Hodson's minimal VM running programs in its own compact instruction set."
   }
  ],
  "IronPython": [
@@ -114,6 +124,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "SQLite runs compiled SQL as bytecode in its VDBE virtual machine, per its docs."
+  },
+  {
+   "first_why": "Database with an internal bytecode VM, but not usually called a VM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:17 UTC",
+   "why": "SQLite runs compiled SQL as bytecode in its VDBE virtual machine, per its docs."
   }
  ],
  "SWI-Prolog": [
@@ -125,6 +145,16 @@
    "why": "SWI-Prolog executes compiled code on its own WAM-derived virtual machine."
   }
  ],
+ "Smalltalk VM": [
+  {
+   "of": "Smalltalk-80",
+   "outcome": "aliased to Smalltalk-80",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:17 UTC",
+   "why": "Generic 'Smalltalk VM' names the Smalltalk-80 virtual machine; scope lists Smalltalk-80 as in-scope."
+  }
+ ],
  "StoffelVM [ 3 ]": [
   {
    "first_why": "Name with footnote marker; StoffelVM is an MPC VM, obscure, and the line is malformed.",
@@ -134,6 +164,16 @@
    "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
+   "why": "StoffelVM, an MPC bytecode VM; the footnote marker is not part of the name."
+  },
+  {
+   "first_why": "Name with footnote marker; StoffelVM is an MPC VM, obscure, and the line is malformed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:17 UTC",
    "why": "StoffelVM, an MPC bytecode VM; the footnote marker is not part of the name."
   }
  ],
@@ -147,6 +187,17 @@
    "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
    "verdict": "alias",
    "when": "2026-12-18 02:48 UTC",
+   "why": "Same StoffelVM with a different footnote marker."
+  },
+  {
+   "first_why": "Same as 5, with a footnote marker; the name is StoffelVM.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "StoffelVM",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:17 UTC",
    "why": "Same StoffelVM with a different footnote marker."
   }
  ]

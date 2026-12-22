@@ -1,4 +1,70 @@
 {
+ "AJENTS": [
+  {
+   "first_why": "AJENTS is a transit fare card; unclear if it counts as payment system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "UK rail ticket-issuing software for agents, not a payment scheme."
+  }
+ ],
+ "AT HOP": [
+  {
+   "first_why": "Auckland transit fare card; stored-value but transit-focused.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Auckland stored-value fare payment scheme, like Octopus."
+  }
+ ],
+ "Agent Payments Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "AP2, Google's agent payments protocol; protocol layered over payments, in scope."
+  }
+ ],
+ "Agentic Commerce Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "ACP by OpenAI/Stripe, an agentic checkout and payment protocol."
+  }
+ ],
+ "Akbil": [
+  {
+   "first_why": "Istanbul transit fare card; stored-value but transit-focused.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Istanbul stored-value transit payment system; lookup is a namesake."
+  }
+ ],
+ "Andante": [
+  {
+   "first_why": "Porto transit smartcard; fare-only stored value, borderline payment system",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Porto stored-value contactless fare scheme."
+  }
+ ],
  "Apple Card": [
   {
    "first_why": "Bank-issued card product; individual card product versus scheme unclear.",
@@ -11,6 +77,18 @@
    "why": "Named card product, like a bank's own payment product"
   }
  ],
+ "Arc": [
+  {
+   "first_why": "Transit card; name ambiguous with pay_arc gateway",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Edmonton-region stored-value fare payment card scheme."
+  }
+ ],
  "Archipel": [
   {
    "first_why": "Payment processor named only as a connector file; unclear what it is.",
@@ -21,6 +99,135 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Archipel, French payment processing platform; Hyperswitch connector"
+  }
+ ],
+ "Ascom B8050 Quickfare": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ticketing hardware product, not a payment scheme"
+  }
+ ],
+ "Ascom EasyTicket": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ticketing machine product, not a payment scheme"
+  }
+ ],
+ "Avantix B8070": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ticketing hardware/validator product, not a payment scheme"
+  }
+ ],
+ "Avantix Mobile": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Mobile ticketing software product, not a payment scheme"
+  }
+ ],
+ "Axe-money": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Historical Axe-money is a currency, not a payment system"
+  }
+ ],
+ "BAHTNET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Thailand's real-time gross settlement system."
+  }
+ ],
+ "BI-FAST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Indonesia's instant payment scheme run by Bank Indonesia."
+  }
+ ],
+ "BI-RTGS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Bank Indonesia's RTGS settlement system."
+  }
+ ],
+ "BOJ-NET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Bank of Japan's RTGS settlement network."
+  }
+ ],
+ "BOK-Wire+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Bank of Korea's RTGS interbank settlement system."
+  }
+ ],
+ "Bakong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cambodia's National Bank payment system, a real-time retail scheme."
+  }
+ ],
+ "BakıKART": [
+  {
+   "first_why": "Baku transit card, listed under Payment systems category",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Baku stored-value payment card, listed under Payment systems."
+  }
+ ],
+ "BankAxept": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Norwegian domestic card payment scheme."
+  }
+ ],
+ "Bankers' Clearing House": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named UK cheque clearing system"
   }
  ],
  "Barclaycard": [
@@ -44,6 +251,42 @@
    "why": "Stored-value transit payment card scheme, like Octopus"
   }
  ],
+ "Bee Card": [
+  {
+   "first_why": "Transit smartcard, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named stored-value contactless fare scheme."
+  }
+ ],
+ "Beep": [
+  {
+   "first_why": "Philippine transit card, ambiguous name, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Manila stored-value contactless fare payment scheme."
+  }
+ ],
+ "Bilhete Único": [
+  {
+   "first_why": "São Paulo transit card, listed under Payment systems category",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "São Paulo fare scheme, in Wikipedia Payment systems."
+  }
+ ],
  "Bill.com": [
   {
    "first_why": "Accounts payable software company; may not itself settle money.",
@@ -54,6 +297,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Payment service provider that moves payables and receivables"
+  },
+  {
+   "first_why": "Accounts payable software company; may not itself settle money.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Payment service provider that moves payables and receivables"
+  }
+ ],
+ "Breeze Card": [
+  {
+   "first_why": "Atlanta transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Atlanta MARTA stored-value fare payment scheme."
   }
  ],
  "BusPlus": [
@@ -68,6 +333,27 @@
    "why": "Belgrade transit fare payment system"
   }
  ],
+ "CAFE": [
+  {
+   "first_why": "CAFE was a European electronic purse project; name ambiguous, owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Conditional Access for Europe, ESPRIT electronic purse/wallet payment project."
+  }
+ ],
+ "CHATS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Hong Kong RTGS system, clearing house automated transfer"
+  }
+ ],
  "CIPURSE": [
   {
    "first_why": "Transit security standard, not clearly a payment scheme.",
@@ -78,6 +364,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Open standard for secure fare payment cards"
+  }
+ ],
+ "CIV": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Rail travel convention, not a payment system"
   }
  ],
  "CRED": [
@@ -92,6 +387,27 @@
    "why": "Indian payments app for card bills and UPI payments"
   }
  ],
+ "Calypso": [
+  {
+   "first_why": "Contactless ticketing standard, not clearly payment",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Contactless ticketing standard with stored-value e-purse transactions."
+  }
+ ],
+ "Cartio Micropayments": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment system in W3C list"
+  }
+ ],
  "Cashnet": [
   {
    "first_why": "Campus payment processor; may be a company rather than a system.",
@@ -104,6 +420,30 @@
    "why": "Indian interbank network; also the CASHNet campus payment gateway"
   }
  ],
+ "CharlieCard": [
+  {
+   "first_why": "Boston transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Boston MBTA stored-value fare payment scheme."
+  }
+ ],
+ "Chicago Card": [
+  {
+   "first_why": "Chicago transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Chicago CTA stored-value fare payment scheme, discontinued 2014."
+  }
+ ],
  "China T-Union": [
   {
    "first_why": "Transit card scheme; transit scope undecided.",
@@ -114,6 +454,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Nationwide Chinese interoperable transit payment card scheme"
+  }
+ ],
+ "Chipknip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Dutch electronic purse scheme, historical digital cash."
   }
  ],
  "Clearstream": [
@@ -140,6 +489,78 @@
    "why": "Bay Area stored-value transit payment card system"
   }
  ],
+ "Common Markup for Micropayment Per-Fee-Links": [
+  {
+   "first_why": "W3C micropayment markup proposal, more a markup than a system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "W3C micropayment standard defining how per-fee payments are initiated."
+  }
+ ],
+ "Compass Card": [
+  {
+   "first_why": "Vancouver transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Vancouver TransLink stored-value fare payment scheme."
+  }
+ ],
+ "Copper Card": [
+  {
+   "first_why": "Transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Valley Metro stored-value fare payment scheme."
+  }
+ ],
+ "Cubic FasTIS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Fare collection equipment system, not a payment scheme"
+  }
+ ],
+ "CyberCoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "CyberCash's micropayment system, historical digital cash."
+  }
+ ],
+ "Cyclos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source banking and payment software for complementary currencies and microfinance."
+  }
+ ],
+ "DCash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Eastern Caribbean CBDC payment system, in scope"
+  }
+ ],
  "DESUCA": [
   {
    "first_why": "Regional transit IC card; transit scope undecided.",
@@ -159,6 +580,31 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:19 UTC",
+   "why": ""
+  }
+ ],
+ "Drex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Brazil's CBDC/ledger platform, public payment infrastructure"
+  }
+ ],
+ "DuitNow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Malaysia's national instant payment scheme (QR and transfers)."
   }
  ],
  "E-Toll": [
@@ -195,6 +641,37 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Chaumian digital cash scheme, like DigiCash ecash"
+  },
+  {
+   "first_why": "Digital gold currency provider; currency-like, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Chaumian digital cash scheme, like DigiCash ecash"
+  }
+ ],
+ "EMVCo QR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "EMVCo QR payment specification, a payment standard."
+  }
+ ],
+ "EX-IC": [
+  {
+   "first_why": "Japanese rail IC card, borderline stored-value scheme",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "JR Central ticketless boarding service, not a payment scheme."
   }
  ],
  "EZ TAG": [
@@ -218,6 +695,27 @@
    "why": "Taiwan stored-value smart card widely used for retail payments, like Octopus."
   }
  ],
+ "Ecomyca": [
+  {
+   "first_why": "Japanese regional IC card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Toyama stored-value IC payment scheme, also used in e-commerce."
+  }
+ ],
+ "Enition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment system in W3C list"
+  }
+ ],
  "Escrow.com": [
   {
    "first_why": "Escrow payment company; service versus system unclear.",
@@ -230,6 +728,24 @@
    "why": "Online escrow payment platform that holds and releases funds"
   }
  ],
+ "Ethereum": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Blockchain network, excluded as cryptocurrency"
+  }
+ ],
+ "Express Elixir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Polish interbank clearing service, a bank transfer rail."
+  }
+ ],
  "FASTag": [
   {
    "first_why": "Indian toll payment system; toll scope undecided.",
@@ -240,6 +756,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Indian electronic toll payment system"
+  }
+ ],
+ "Farepay": [
+  {
+   "first_why": "Fare payment system, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Utah Transit Authority stored-value fare payment scheme."
   }
  ],
  "FasTrak": [
@@ -261,6 +789,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:19 UTC",
+   "why": ""
   }
  ],
  "Faster Payment System (Russia)": [
@@ -270,6 +805,25 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:19 UTC",
+   "why": ""
+  }
+ ],
+ "Flowbird": [
+  {
+   "first_why": "Fare/parking payment company, not clearly a scheme",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Parking and fare payment platform, listed under Payment systems."
   }
  ],
  "Fortis": [
@@ -282,6 +836,51 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Fortis Payment Systems, US payment gateway in Active Merchant"
+  }
+ ],
+ "Freedom Card": [
+  {
+   "first_why": "Transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "PATCO stored-value fare payment scheme."
+  }
+ ],
+ "GC-Tech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment system in W3C list"
+  }
+ ],
+ "Go To card": [
+  {
+   "first_why": "Transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Minneapolis Metro Transit stored-value fare payment scheme."
+  }
+ ],
+ "Go card": [
+  {
+   "first_why": "Transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Brisbane TransLink stored-value fare payment scheme."
   }
  ],
  "Gravity Payments": [
@@ -320,6 +919,54 @@
    "why": "Turkish electronic toll payment system"
   }
  ],
+ "HOLO card": [
+  {
+   "first_why": "Transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Honolulu stored-value contactless fare payment system"
+  }
+ ],
+ "Hanaro Card": [
+  {
+   "first_why": "Korean transit/payment card, borderline",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Busan stored-value transit payment card scheme"
+  }
+ ],
+ "Hareca": [
+  {
+   "first_why": "Japanese IC card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Okayama stored-value IC fare payment scheme"
+  }
+ ],
+ "Hayakaken": [
+  {
+   "first_why": "Japanese IC card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Fukuoka stored-value IC e-money, like Octopus"
+  }
+ ],
  "Hi-pass": [
   {
    "first_why": "Korean toll payment system; toll scope undecided.",
@@ -330,6 +977,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Korean wireless toll payment system"
+  }
+ ],
+ "Hop Fastpass": [
+  {
+   "first_why": "Portland transit card, borderline stored-value scheme",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Portland stored-value fare payment system"
   }
  ],
  "Hypur": [
@@ -368,6 +1027,60 @@
    "why": "Stored-value contactless fare payment scheme, comparable to Octopus"
   }
  ],
+ "ICOCA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Japanese stored-value IC card also used for retail payments."
+  }
+ ],
+ "ICa": [
+  {
+   "first_why": "Transit IC card; fare system, payment-scheme status unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Kanazawa stored-value IC fare payment card scheme"
+  }
+ ],
+ "IESERV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment system on W3C micropayments list"
+  }
+ ],
+ "ITSO": [
+  {
+   "first_why": "Smart ticketing standard body/spec, not clearly a payment system",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "UK smart-ticketing standard covering stored-value fare payment"
+  }
+ ],
+ "Iff card": [
+  {
+   "first_why": "Contactless card; payment scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cardiff Bus stored-value contactless fare payment card"
+  }
+ ],
  "International Payments Framework": [
   {
    "first_why": "Real payments framework but obscure; confirm it moves money.",
@@ -378,6 +1091,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Cross-border payment standard and framework; Wikipedia lists it under Payment systems"
+  }
+ ],
+ "IruCa": [
+  {
+   "first_why": "Regional transit IC card; fare system",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Takamatsu stored-value IC fare and e-money card"
   }
  ],
  "Istanbulkart": [
@@ -392,6 +1117,15 @@
    "why": "Stored-value transit payment card scheme, comparable to Octopus"
   }
  ],
+ "JAM-DEX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Jamaica's central bank digital currency, public payment infrastructure."
+  }
+ ],
  "Jak Lingko": [
   {
    "first_why": "Transit payment program; transit scope undecided.",
@@ -402,6 +1136,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Named transit payment card and integration scheme"
+  }
+ ],
+ "Jalda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment system on W3C micropayments list"
+  }
+ ],
+ "KGS": [
+  {
+   "first_why": "Toll collection system; payment scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Turkish electronic toll payment system, listed under payment systems"
   }
  ],
  "Kitaca": [
@@ -416,6 +1171,30 @@
    "why": "Stored-value IC payment card scheme, comparable to Octopus"
   }
  ],
+ "Koku": [
+  {
+   "first_why": "Listed under CBDCs; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "CBDC listing unclear; article found is the Japanese unit"
+  }
+ ],
+ "L402": [
+  {
+   "first_why": "L402 is a protocol over Lightning payments; protocol layered, but borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "HTTP 402 payment protocol; protocols over crypto are in, like x402."
+  }
+ ],
  "Leaf": [
   {
    "first_why": "Ambiguous name; payment platform status unverified.",
@@ -426,6 +1205,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Named payment platform (mobile wallet service)"
+  }
+ ],
+ "LisboaViva": [
+  {
+   "first_why": "Transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Lisbon contactless fare payment card system"
   }
  ],
  "LuLuCa": [
@@ -440,6 +1231,51 @@
    "why": "Stored-value IC payment card scheme"
   }
  ],
+ "Lynx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Canada's large-value transfer system."
+  }
+ ],
+ "Lítačka": [
+  {
+   "first_why": "Prague transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Prague fare collection card system"
+  }
+ ],
+ "METRO Q Card": [
+  {
+   "first_why": "Houston transit fare card",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Houston stored-value fare payment card"
+  }
+ ],
+ "MIFARE4Mobile": [
+  {
+   "first_why": "NFC mobile spec, not clearly a payment system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NFC credential provisioning spec, not a payment scheme"
+  }
+ ],
  "MOBIB": [
   {
    "first_why": "Transit payment system; transit scope undecided.",
@@ -450,6 +1286,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Named transit payment system; Wikipedia lists it under Payment systems"
+  }
+ ],
+ "MRT Pass": [
+  {
+   "first_why": "Transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Dhaka Metro stored-value card, listed under payment systems"
   }
  ],
  "Macau Pass": [
@@ -464,6 +1312,48 @@
    "why": "Stored-value smartcard payment scheme, also used for retail"
   }
  ],
+ "Magnadata Group": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Company, not a payment system"
+  }
+ ],
+ "Manaca": [
+  {
+   "first_why": "Nagoya transit card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagoya stored-value IC e-money scheme"
+  }
+ ],
+ "Mangmoom card": [
+  {
+   "first_why": "Thai transit card",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Bangkok common-ticket fare payment card"
+  }
+ ],
+ "Mastercard Agent Pay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Mastercard's agentic payment product, a named payment platform."
+  }
+ ],
  "Mejiron Nimoca": [
   {
    "first_why": "Regional transit IC card; transit scope undecided.",
@@ -474,6 +1364,72 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Stored-value IC payment card scheme"
+  }
+ ],
+ "MetCard": [
+  {
+   "first_why": "Transit ticketing system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Melbourne fare collection ticketing system"
+  }
+ ],
+ "Metrebus": [
+  {
+   "first_why": "Rome transit fare card",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Rome contactless fare payment card"
+  }
+ ],
+ "MetroCard": [
+  {
+   "first_why": "NYC transit fare card",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NYC stored-value fare payment system"
+  }
+ ],
+ "MicroMint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Rivest-Shamir micropayment scheme named in papers."
+  }
+ ],
+ "Micropayment Transfer Protocol (MPTP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment protocol from W3C list"
+  }
+ ],
+ "Mint": [
+  {
+   "first_why": "Ambiguous title; MintChip would be separate",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ambiguous fragment; MintChip is the actual system"
   }
  ],
  "Moniepoint Inc.": [
@@ -488,6 +1444,30 @@
    "why": "Major Nigerian payments platform (POS and transfers), not merely a bank"
   }
  ],
+ "More Card": [
+  {
+   "first_why": "Transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Fare card system listed under payment systems"
+  }
+ ],
+ "Motu Move": [
+  {
+   "first_why": "Transit fare card",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "New Zealand regional fare payment card system"
+  }
+ ],
  "Mozilla WebPayment API": [
   {
    "outcome": "rejected",
@@ -497,6 +1477,30 @@
    "why": "A browser API, not a payment system itself."
   }
  ],
+ "Multivía": [
+  {
+   "first_why": "Madrid transit card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Santiago transit card, listed under payment systems"
+  }
+ ],
+ "MyMagic+": [
+  {
+   "first_why": "Disney resort wristband system; payment scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Disney resort experience system; payment is only one feature"
+  }
+ ],
  "MyRapid Card": [
   {
    "outcome": "accepted",
@@ -504,6 +1508,63 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Smart card payment scheme for Kuala Lumpur transit; in Payment systems category"
+  }
+ ],
+ "MyWay": [
+  {
+   "first_why": "Transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Canberra stored-value fare payment system"
+  }
+ ],
+ "Mybi": [
+  {
+   "first_why": "Transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Busan transit and e-money card scheme"
+  }
+ ],
+ "Myki": [
+  {
+   "first_why": "Melbourne transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Melbourne stored-value fare payment system"
+  }
+ ],
+ "NTSys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment system on W3C micropayments list"
+  }
+ ],
+ "Nagasaki Smart Card": [
+  {
+   "first_why": "Transit IC card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Japanese stored-value IC fare card scheme"
   }
  ],
  "Naranja X": [
@@ -516,6 +1577,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Own card brand and payment product, which the scope allows"
+  },
+  {
+   "first_why": "Argentine fintech company and card issuer; company, not clearly a system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Own card brand and payment product, which the scope allows"
+  }
+ ],
+ "National Common Mobility Card (NCMC)": [
+  {
+   "first_why": "Indian interoperable card with retail payment function",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Indian interoperable payment card scheme, listed under payment systems"
   }
  ],
  "National Parking Platform": [
@@ -536,6 +1619,57 @@
    "why": "Japan's reciprocal transit IC card scheme; a named payment interoperability system"
   }
  ],
+ "Navigo": [
+  {
+   "first_why": "Paris transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Paris fare payment system, including postpaid Liberté+"
+  }
+ ],
+ "NetCash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NetCash, a research electronic cash scheme."
+  }
+ ],
+ "NetCheque": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NetCheque, an electronic check payment system from ISI/USC."
+  }
+ ],
+ "NewGenPay MicroPayments": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment system on W3C micropayments list"
+  }
+ ],
+ "Nice Pass": [
+  {
+   "first_why": "Nice transit card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Japanese IC fare card scheme"
+  }
+ ],
  "Noda": [
   {
    "outcome": "accepted",
@@ -543,6 +1677,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Open banking payment platform; in Payment systems category"
+  }
+ ],
+ "Nol": [
+  {
+   "first_why": "Dubai transit card also used for retail payments",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Dubai transit and retail stored-value scheme"
   }
  ],
  "North": [
@@ -557,6 +1703,42 @@
    "why": "Payment processor; Wikipedia lists it under Payment systems"
   }
  ],
+ "OKICA": [
+  {
+   "first_why": "Okinawa transit IC card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Okinawa stored-value IC card scheme"
+  }
+ ],
+ "OMNY": [
+  {
+   "first_why": "NYC contactless fare payment system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NYC contactless fare payment system"
+  }
+ ],
+ "ORCA card": [
+  {
+   "first_why": "Seattle transit fare card",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Seattle-area stored-value fare payment system"
+  }
+ ],
  "OV-chipkaart": [
   {
    "outcome": "accepted",
@@ -564,6 +1746,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Dutch national transit smart card payment system"
+  }
+ ],
+ "OVpay": [
+  {
+   "first_why": "Dutch contactless fare payment system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Dutch contactless fare payment system"
+  }
+ ],
+ "Ohmer fare register": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Mechanical fare register device, not a payment system"
   }
  ],
  "Oink": [
@@ -578,6 +1781,42 @@
    "why": "Named payment service and processor"
   }
  ],
+ "Opal": [
+  {
+   "first_why": "Sydney transit card with stored value; fare card vs payment system is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Sydney stored-value fare payment system"
+  }
+ ],
+ "OpenMarket": [
+  {
+   "first_why": "Micropayment company on W3C list; company versus system unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Company name; linked article is an unrelated messaging firm"
+  }
+ ],
+ "Opus card": [
+  {
+   "first_why": "Montreal fare card; mainly ticketing, not clearly a payment system.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Montreal fare payment card scheme"
+  }
+ ],
  "Oyster": [
   {
    "outcome": "accepted",
@@ -587,6 +1826,39 @@
    "why": "London transit payment card system; well-known"
   }
  ],
+ "PASMO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Tokyo stored-value card used for payments."
+  }
+ ],
+ "PASPY": [
+  {
+   "first_why": "Japanese regional IC fare card; e-money role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Hiroshima stored-value IC fare card"
+  }
+ ],
+ "PORTIS/SPORTIS": [
+  {
+   "first_why": "Fare collection standard; payment role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ticket-issuing terminal system, not a payment scheme"
+  }
+ ],
  "ParkMobile": [
   {
    "outcome": "accepted",
@@ -594,6 +1866,63 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Parking payment platform/app that moves money"
+  }
+ ],
+ "Passca": [
+  {
+   "first_why": "Japanese IC fare card with some e-money use.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Japanese stored-value IC fare card"
+  }
+ ],
+ "Passnet": [
+  {
+   "first_why": "Japanese fare system; payment role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Tokyo stored-fare card system"
+  }
+ ],
+ "Pay2See": [
+  {
+   "first_why": "Micropayment scheme on W3C list; real but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named micropayment scheme on the W3C list"
+  }
+ ],
+ "PayWord and MicroMint": [
+  {
+   "first_why": "Two micropayment schemes in one title; PayWord is in scope, combined title is not clean.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Two schemes combined in one title; not a single answer"
+  }
+ ],
+ "Payum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source PHP payment abstraction library."
   }
  ],
  "Pingping": [
@@ -629,6 +1958,27 @@
    "why": "Ontario transit fare smart card payment system"
   }
  ],
+ "Project Nexus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "BIS Project Nexus, a multilateral instant payment linking scheme."
+  }
+ ],
+ "Pronto": [
+  {
+   "first_why": "Ambiguous fare card name; payment role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "San Diego fare payment system"
+  }
+ ],
  "Qchex": [
   {
    "outcome": "accepted",
@@ -648,6 +1998,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Mobile payments provider; Wikipedia lists it under Payment systems"
+  }
+ ],
+ "RITS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Australia's Reserve Bank RTGS system."
+  }
+ ],
+ "RIX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Sweden's Riksbank RTGS system."
   }
  ],
  "Rabbit Card": [
@@ -671,6 +2039,18 @@
    "why": "Card-issuing payment platform; listed under Payment systems"
   }
  ],
+ "RapiCa": [
+  {
+   "first_why": "Japanese regional IC fare card.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Kagoshima stored-value IC fare card"
+  }
+ ],
  "Rapid Pass": [
   {
    "outcome": "accepted",
@@ -678,6 +2058,45 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Bangladesh smart card fare payment system"
+  }
+ ],
+ "Rav Kav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Israeli stored-value transit card, listed in Wikipedia payment systems."
+  }
+ ],
+ "Reisekort": [
+  {
+   "first_why": "Norwegian travel card project; fare card, not listed under payment systems.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Norwegian travel card fare payment scheme"
+  }
+ ],
+ "Rejsekort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Danish travel card with e-purse, listed in Wikipedia payment systems."
+  }
+ ],
+ "RioCard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Rio stored-value transit card, listed in Wikipedia payments categories."
   }
  ],
  "Ripple": [
@@ -692,6 +2111,91 @@
    "why": "Ripple today means the XRP network; crypto is out of scope"
   }
  ],
+ "Roy Davies' E-moneylinks": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "A link page, not a payment system."
+  }
+ ],
+ "Ryuto": [
+  {
+   "first_why": "Japanese regional IC fare card.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Niigata stored-value IC fare card scheme; transit payment system."
+  }
+ ],
+ "SAMOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "South African RTGS settlement system."
+  }
+ ],
+ "SAPICA": [
+  {
+   "first_why": "Japanese regional IC fare card.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Sapporo IC fare card with e-money; like Octopus."
+  }
+ ],
+ "SEMPER": [
+  {
+   "first_why": "EU research project on e-commerce security including payment.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "EU research e-commerce framework with named payment service."
+  }
+ ],
+ "SEPTA Key": [
+  {
+   "first_why": "Philadelphia fare card with stored value.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Philadelphia stored-value fare payment system."
+  }
+ ],
+ "SIC": [
+  {
+   "of": "Swiss Interbank Clearing",
+   "outcome": "left: alias of 'Swiss Interbank Clearing', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "SIC is the abbreviation of Swiss Interbank Clearing."
+  }
+ ],
+ "SORBNET2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Poland's NBP RTGS system."
+  }
+ ],
  "SUBE": [
   {
    "outcome": "accepted",
@@ -699,6 +2203,39 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Argentine public transport payment card system"
+  }
+ ],
+ "SUGOCA": [
+  {
+   "first_why": "Japanese IC card with e-money function.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "JR Kyushu IC card with e-money function."
+  }
+ ],
+ "Samsung Galaxy Card": [
+  {
+   "first_why": "Samsung contactless card product; unclear whether a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Individual co-branded credit card product, not a payment system."
+  }
+ ],
+ "Scheidt & Bachmann Ticket XPress": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ticketing vendor product, not a payment scheme."
   }
  ],
  "Shanghai Public Transport Card": [
@@ -719,6 +2256,30 @@
    "why": "Shenzhen smart card payment system"
   }
  ],
+ "Shere SMART": [
+  {
+   "first_why": "Fare collection system; payment role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Surrey travel-tech project; unclear whether it moves money."
+  }
+ ],
+ "Silesian Public Services Card": [
+  {
+   "first_why": "Regional public services card; payment role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Silesian card with e-purse for transit and public services."
+  }
+ ],
  "SmarTrip": [
   {
    "outcome": "accepted",
@@ -726,6 +2287,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Washington DC transit payment card system"
+  }
+ ],
+ "SmartLink": [
+  {
+   "first_why": "Ambiguous name; fare card, payment role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "PATH stored-value fare card system."
   }
  ],
  "SmartRider": [
@@ -737,6 +2310,24 @@
    "why": "Western Australia transit smartcard payment system"
   }
  ],
+ "Snapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NZ stored-value card, also used for retail payments, like Octopus."
+  }
+ ],
+ "Steam Wallet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Steam Wallet is a named stored-value wallet."
+  }
+ ],
  "SunPass": [
   {
    "outcome": "accepted",
@@ -744,6 +2335,117 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Florida electronic toll payment system"
+  }
+ ],
+ "Suzhoutong": [
+  {
+   "first_why": "Suzhou transit card with e-purse use.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Suzhou transit card with e-purse use."
+  }
+ ],
+ "Swift card": [
+  {
+   "first_why": "Fare card; payment role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "West Midlands pay-as-you-go smart fare card."
+  }
+ ],
+ "Swiss Interbank Clearing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Swiss interbank payment and clearing system."
+  }
+ ],
+ "T kort": [
+  {
+   "first_why": "Swedish fare card; payment role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Trondheim stored-value fare card system."
+  }
+ ],
+ "T-mobilitat": [
+  {
+   "first_why": "Catalan fare card system; payment role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Catalan contactless fare payment system."
+  }
+ ],
+ "TAP card": [
+  {
+   "first_why": "Los Angeles fare card; payment role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Los Angeles stored-value fare payment system."
+  }
+ ],
+ "TFI Leap Card": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Irish stored-value transit card, listed in Wikipedia payment systems."
+  }
+ ],
+ "TaiwanMoney Card": [
+  {
+   "first_why": "Taiwanese stored-value card.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Taiwanese stored-value payment card scheme."
+  }
+ ],
+ "Tarjeta de Movilidad Integrada": [
+  {
+   "first_why": "Argentine or Spanish integrated mobility card; payment role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Mexico City stored-value integrated fare card."
+  }
+ ],
+ "TecTile": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NFC tags, not a payment system."
   }
  ],
  "Telepass": [
@@ -755,6 +2457,27 @@
    "why": "Italian electronic toll payment system and app"
   }
  ],
+ "The Key": [
+  {
+   "first_why": "Ambiguous name; Wikipedia disambiguation page; fare card.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Southern/Solent smart fare card scheme, real named system."
+  }
+ ],
+ "Ticket t+": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "A Paris transit ticket product, not a payment system."
+  }
+ ],
  "Tipalti": [
   {
    "outcome": "accepted",
@@ -762,6 +2485,72 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "B2B payables platform that moves money to suppliers"
+  }
+ ],
+ "Touchatag": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "RFID reader and tag service, not a payment system."
+  }
+ ],
+ "Tranpass": [
+  {
+   "first_why": "Fare collection system; payment role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagoya stored-value fare card system."
+  }
+ ],
+ "Transfare": [
+  {
+   "first_why": "Fare-system article of unclear subject; not confirmed as a payment scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Tyne and Wear through-ticketing arrangement, not a payment system."
+  }
+ ],
+ "Tribute": [
+  {
+   "first_why": "Ambiguous title; fare-collection article, unclear payment scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Feudal tribute concept; not a named payment system."
+  }
+ ],
+ "Trivnet": [
+  {
+   "first_why": "Listed on W3C micropayments page, but I can't confirm it as a payment system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Trivnet WISP: ISP-billed micropayment system."
+  }
+ ],
+ "Troika": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Moscow stored-value transit card, in Payment systems category; like Octopus."
   }
  ],
  "TrueMoney": [
@@ -782,6 +2571,30 @@
    "why": "Texas electronic toll payment system"
   }
  ],
+ "Técély card": [
+  {
+   "first_why": "French transit smart card; fare-only, unclear if a payment scheme.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Lyon contactless fare card system."
+  }
+ ],
+ "UNIS": [
+  {
+   "first_why": "Listed on RTGS page but ambiguous; can't identify the system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cannot identify which country's RTGS system UNIS is."
+  }
+ ],
  "Ualá": [
   {
    "first_why": "Argentine fintech with wallet and card; company, ambiguous",
@@ -792,6 +2605,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Argentine wallet and payment platform"
+  }
+ ],
+ "Urbana": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Stored-value payment card in Wikipedia Payment systems category."
+  }
+ ],
+ "Vem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Transit payment system listed in Wikipedia Payment systems category."
+  }
+ ],
+ "Visa Intelligent Commerce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Visa's agentic commerce payment initiative."
   }
  ],
  "VisionPLUS": [
@@ -842,6 +2682,48 @@
    "why": "Primarily accounting software, which the scope excludes"
   }
  ],
+ "Web Monetization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Web Monetization is a W3C-track payment standard built on Interledger."
+  }
+ ],
+ "Yang Cheng Tong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Guangzhou stored-value card, in Payment systems category; like Octopus."
+  }
+ ],
+ "Yikatong": [
+  {
+   "first_why": "Chinese transit smart card; not confirmed as a payment scheme.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Beijing transit card with e-purse payments."
+  }
+ ],
+ "Yorcard": [
+  {
+   "first_why": "York transit smart card; fare-only, unclear if a payment scheme.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "York stored-value smart fare card scheme."
+  }
+ ],
  "Zentoshin": [
   {
    "first_why": "Japanese payment provider company; obscure, company not system",
@@ -852,6 +2734,66 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Japanese payment service provider (processor); processors and gateways are in scope"
+  }
+ ],
+ "digital RMB (e-CNY)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:19 UTC",
+   "why": ""
+  }
+ ],
+ "e-Naira": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nigeria's CBDC; scope includes central bank digital currencies as public payment infrastructure."
+  }
+ ],
+ "ePSO Inventory DataBase": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "An inventory database of payment systems, not a payment system."
+  }
+ ],
+ "iKP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "IBM's iKP internet payment protocol family, named in papers."
+  }
+ ],
+ "İzmir Kentkart": [
+  {
+   "first_why": "Izmir transit smart card; unclear if a payment scheme.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Named stored-value fare collection scheme in İzmir, like Octopus."
+  }
+ ],
+ "İzmirim Kart": [
+  {
+   "first_why": "Izmir transit smart card; unclear if a payment scheme.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "İzmir's successor stored-value fare payment scheme, distinct system from Kentkart."
   }
  ]
 }

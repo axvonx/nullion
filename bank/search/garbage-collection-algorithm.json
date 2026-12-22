@@ -38,6 +38,7 @@
  "Mostly parallel collection": "mostly parallel garbage collection",
  "Older-first": "Older-first garbage collection",
  "Sticky mark bits": "sticky mark bits generational garbage collection",
+ "Generation scavenging": "Generation scavenging garbage collection",
  "Immix": "Immix mark-region garbage collector",
  "Baker's algorithm": "Baker's real-time copying garbage collection algorithm",
  "Lisp2 algorithm": "Lisp2 mark-compact garbage collection algorithm",

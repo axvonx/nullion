@@ -1,0 +1,597 @@
+{
+ "cid": "linux-kernel-config-option",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Kernel debugging and sanitizer options",
+   "why": "The harvest lists only fs, net, security and mm, so the large debug menu in lib/Kconfig.debug and the lib/Kconfig.* sanitizer files is never read.",
+   "answers": [
+    {
+     "name": "KASAN",
+     "aliases": [
+      "kernel address sanitizer"
+     ]
+    },
+    {
+     "name": "KCSAN",
+     "aliases": [
+      "kernel concurrency sanitizer"
+     ]
+    },
+    {
+     "name": "KMSAN",
+     "aliases": [
+      "kernel memory sanitizer"
+     ]
+    },
+    {
+     "name": "UBSAN",
+     "aliases": [
+      "undefined behaviour sanitizer",
+      "undefined behavior sanitizer"
+     ]
+    },
+    {
+     "name": "KFENCE",
+     "aliases": [
+      "kernel electric-fence"
+     ]
+    },
+    {
+     "name": "kmemleak",
+     "aliases": [
+      "kernel memory leak detector"
+     ]
+    },
+    {
+     "name": "lockdep",
+     "aliases": [
+      "lock dependency validator",
+      "lock debugging"
+     ]
+    },
+    {
+     "name": "KCOV",
+     "aliases": [
+      "kernel code coverage"
+     ]
+    },
+    {
+     "name": "KGDB",
+     "aliases": [
+      "kernel debugger"
+     ]
+    },
+    {
+     "name": "magic SysRq",
+     "aliases": [
+      "SysRq",
+      "magic SysRq key"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "lib/Kconfig.debug",
+     "why": "main kernel hacking menu"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "lib/Kconfig.kasan",
+     "why": "KASAN options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "lib/Kconfig.ubsan",
+     "why": "UBSAN options"
+    }
+   ]
+  },
+  {
+   "kind": "Tracers and probing",
+   "why": "kernel/trace is outside the listed directories, and the 'tracer' head only finds names that the fs, net and security listings already contain.",
+   "answers": [
+    {
+     "name": "ftrace",
+     "aliases": [
+      "function tracer"
+     ]
+    },
+    {
+     "name": "function graph tracer",
+     "aliases": [
+      "function_graph"
+     ]
+    },
+    {
+     "name": "kprobes",
+     "aliases": [
+      "kernel probes"
+     ]
+    },
+    {
+     "name": "uprobes",
+     "aliases": [
+      "user-space probes"
+     ]
+    },
+    {
+     "name": "irqsoff tracer",
+     "aliases": [
+      "irqsoff"
+     ]
+    },
+    {
+     "name": "osnoise tracer",
+     "aliases": [
+      "osnoise"
+     ]
+    },
+    {
+     "name": "timerlat tracer",
+     "aliases": [
+      "timerlat"
+     ]
+    },
+    {
+     "name": "hwlat tracer",
+     "aliases": [
+      "hardware latency detector",
+      "hwlat"
+     ]
+    },
+    {
+     "name": "blktrace",
+     "aliases": [
+      "block I/O tracing"
+     ]
+    },
+    {
+     "name": "perf events",
+     "aliases": [
+      "perf",
+      "performance events"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/trace/Kconfig",
+     "why": "all tracer options"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linux-ftrace-tracers.txt",
+     "path": "",
+     "why": "tracer name list"
+    }
+   ]
+  },
+  {
+   "kind": "Core kernel features in init/ and kernel/",
+   "why": "Process, syscall and scheduler features are defined in init/Kconfig and kernel/Kconfig.*, which are not among the listed directories.",
+   "answers": [
+    {
+     "name": "io_uring",
+     "aliases": [
+      "io-uring"
+     ]
+    },
+    {
+     "name": "BPF syscall",
+     "aliases": [
+      "eBPF",
+      "BPF"
+     ]
+    },
+    {
+     "name": "sched_ext",
+     "aliases": [
+      "extensible scheduler class",
+      "SCX"
+     ]
+    },
+    {
+     "name": "pressure stall information",
+     "aliases": [
+      "PSI"
+     ]
+    },
+    {
+     "name": "audit",
+     "aliases": [
+      "auditing support",
+      "kernel audit"
+     ]
+    },
+    {
+     "name": "restartable sequences",
+     "aliases": [
+      "rseq"
+     ]
+    },
+    {
+     "name": "BSD process accounting",
+     "aliases": [
+      "process accounting"
+     ]
+    },
+    {
+     "name": "Rust support",
+     "aliases": [
+      "Rust for Linux"
+     ]
+    },
+    {
+     "name": "full dynticks",
+     "aliases": [
+      "NO_HZ_FULL",
+      "tickless kernel",
+      "nohz_full"
+     ]
+    },
+    {
+     "name": "user namespaces",
+     "aliases": [
+      "userns"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "init/Kconfig",
+     "why": "core feature options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/time/Kconfig",
+     "why": "timer and dynticks options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/Kconfig.preempt",
+     "why": "preemption models and sched_ext"
+    }
+   ]
+  },
+  {
+   "kind": "Architecture CPU security and platform features",
+   "why": "These options live in arch/x86/Kconfig and similar arch files, and none of the listed directories reach them.",
+   "answers": [
+    {
+     "name": "KASLR",
+     "aliases": [
+      "kernel address space layout randomization",
+      "RANDOMIZE_BASE"
+     ]
+    },
+    {
+     "name": "page table isolation",
+     "aliases": [
+      "PTI",
+      "KPTI",
+      "KAISER"
+     ]
+    },
+    {
+     "name": "retpoline",
+     "aliases": [
+      "retpolines"
+     ]
+    },
+    {
+     "name": "AMD SEV",
+     "aliases": [
+      "Secure Encrypted Virtualization",
+      "SEV"
+     ]
+    },
+    {
+     "name": "AMD memory encryption",
+     "aliases": [
+      "SME",
+      "Secure Memory Encryption"
+     ]
+    },
+    {
+     "name": "Intel TDX",
+     "aliases": [
+      "Trust Domain Extensions",
+      "TDX"
+     ]
+    },
+    {
+     "name": "Intel SGX",
+     "aliases": [
+      "Software Guard Extensions",
+      "SGX"
+     ]
+    },
+    {
+     "name": "indirect branch tracking",
+     "aliases": [
+      "IBT",
+      "Intel IBT"
+     ]
+    },
+    {
+     "name": "user shadow stack",
+     "aliases": [
+      "shadow stack",
+      "CET shadow stack"
+     ]
+    },
+    {
+     "name": "5-level paging",
+     "aliases": [
+      "five-level paging",
+      "LA57"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/Kconfig",
+     "why": "x86 feature options"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Transient_execution_CPU_vulnerability.json",
+     "path": "",
+     "why": "mitigation names"
+    }
+   ]
+  },
+  {
+   "kind": "Driver families and virtualization",
+   "why": "The drivers/ and virt/ trees are not harvested, so whole driver families and hypervisor support are missed.",
+   "answers": [
+    {
+     "name": "KVM",
+     "aliases": [
+      "kernel-based virtual machine"
+     ]
+    },
+    {
+     "name": "virtio",
+     "aliases": [
+      "virtio drivers"
+     ]
+    },
+    {
+     "name": "vhost",
+     "aliases": [
+      "vhost-net"
+     ]
+    },
+    {
+     "name": "VFIO",
+     "aliases": [
+      "virtual function I/O"
+     ]
+    },
+    {
+     "name": "Xen",
+     "aliases": [
+      "Xen guest support"
+     ]
+    },
+    {
+     "name": "DRM",
+     "aliases": [
+      "direct rendering manager"
+     ]
+    },
+    {
+     "name": "ALSA",
+     "aliases": [
+      "Advanced Linux Sound Architecture"
+     ]
+    },
+    {
+     "name": "NVMe",
+     "aliases": [
+      "NVM Express"
+     ]
+    },
+    {
+     "name": "device mapper",
+     "aliases": [
+      "dm"
+     ]
+    },
+    {
+     "name": "dm-crypt",
+     "aliases": [
+      "crypt target"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "virt/kvm/Kconfig",
+     "why": "KVM options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/md/Kconfig",
+     "why": "md and device mapper"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/Kconfig",
+     "why": "DRM family"
+    }
+   ]
+  },
+  {
+   "kind": "Block layer and I/O schedulers",
+   "why": "The block/ directory is not in the listings, so I/O schedulers and block cgroup features are absent.",
+   "answers": [
+    {
+     "name": "BFQ",
+     "aliases": [
+      "Budget Fair Queueing"
+     ]
+    },
+    {
+     "name": "mq-deadline",
+     "aliases": [
+      "MQ deadline"
+     ]
+    },
+    {
+     "name": "Kyber",
+     "aliases": [
+      "Kyber I/O scheduler"
+     ]
+    },
+    {
+     "name": "blk-throttle",
+     "aliases": [
+      "block I/O throttling",
+      "block device throttling"
+     ]
+    },
+    {
+     "name": "writeback throttling",
+     "aliases": [
+      "WBT",
+      "blk-wbt"
+     ]
+    },
+    {
+     "name": "blk-iocost",
+     "aliases": [
+      "iocost",
+      "I/O cost controller"
+     ]
+    },
+    {
+     "name": "inline encryption",
+     "aliases": [
+      "blk-crypto"
+     ]
+    },
+    {
+     "name": "block integrity",
+     "aliases": [
+      "data integrity extensions",
+      "DIF/DIX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "block/Kconfig",
+     "why": "block layer options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "block/Kconfig.iosched",
+     "why": "I/O schedulers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/I_O_scheduling.json",
+     "path": "",
+     "why": "scheduler names"
+    }
+   ]
+  },
+  {
+   "kind": "Power management and CPU frequency",
+   "why": "kernel/power and drivers/cpufreq are outside the harvested listings.",
+   "answers": [
+    {
+     "name": "hibernation",
+     "aliases": [
+      "suspend to disk"
+     ]
+    },
+    {
+     "name": "suspend",
+     "aliases": [
+      "suspend to RAM"
+     ]
+    },
+    {
+     "name": "cpufreq",
+     "aliases": [
+      "CPU frequency scaling"
+     ]
+    },
+    {
+     "name": "schedutil",
+     "aliases": [
+      "schedutil governor"
+     ]
+    },
+    {
+     "name": "ondemand governor",
+     "aliases": [
+      "ondemand"
+     ]
+    },
+    {
+     "name": "intel_pstate",
+     "aliases": [
+      "Intel P-state"
+     ]
+    },
+    {
+     "name": "cpuidle",
+     "aliases": [
+      "CPU idle"
+     ]
+    },
+    {
+     "name": "energy model",
+     "aliases": [
+      "EM"
+     ]
+    },
+    {
+     "name": "runtime PM",
+     "aliases": [
+      "runtime power management"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/power/Kconfig",
+     "why": "PM options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/cpufreq/Kconfig",
+     "why": "governors and drivers"
+    }
+   ]
+  }
+ ]
+}

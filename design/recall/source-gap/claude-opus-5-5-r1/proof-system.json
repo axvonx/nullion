@@ -1,0 +1,488 @@
+{
+ "cid": "proof-system",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Propositional proof complexity systems",
+   "why": "Proof complexity has its own list of systems, but the proof-theory and proof-assistant categories barely cover it, and the complexity zoo lists classes rather than proof systems.",
+   "answers": [
+    {
+     "name": "Cutting Planes",
+     "aliases": [
+      "cutting planes proof system",
+      "CP"
+     ]
+    },
+    {
+     "name": "Extended Frege",
+     "aliases": [
+      "EF",
+      "extended Frege system"
+     ]
+    },
+    {
+     "name": "Polynomial Calculus",
+     "aliases": [
+      "PC",
+      "PCR",
+      "polynomial calculus resolution"
+     ]
+    },
+    {
+     "name": "Sherali–Adams",
+     "aliases": [
+      "Sherali-Adams proof system",
+      "SA"
+     ]
+    },
+    {
+     "name": "Sum-of-squares proof system",
+     "aliases": [
+      "Lasserre",
+      "SOS",
+      "Positivstellensatz calculus"
+     ]
+    },
+    {
+     "name": "Bounded-depth Frege",
+     "aliases": [
+      "AC0-Frege",
+      "constant-depth Frege"
+     ]
+    },
+    {
+     "name": "Res(k)",
+     "aliases": [
+      "k-DNF resolution",
+      "R(k)"
+     ]
+    },
+    {
+     "name": "Ideal Proof System",
+     "aliases": [
+      "IPS"
+     ]
+    },
+    {
+     "name": "DRAT",
+     "aliases": [
+      "DRAT proof system",
+      "RAT",
+      "resolution asymmetric tautology"
+     ]
+    },
+    {
+     "name": "Lovász–Schrijver proof system",
+     "aliases": [
+      "LS",
+      "Lovasz-Schrijver"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Proof_complexity",
+     "path": "",
+     "why": "names the standard propositional proof systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Frege_system",
+     "path": "",
+     "why": "Frege, extended Frege and bounded-depth variants"
+    }
+   ]
+  },
+  {
+   "kind": "Structural proof calculi for modal and substructural logics",
+   "why": "These calculi come from the structural proof theory literature and are named on concept pages, so they are rarely tagged as proof assistants or as proofs.",
+   "answers": [
+    {
+     "name": "Display calculus",
+     "aliases": [
+      "display logic",
+      "Belnap's display calculus"
+     ]
+    },
+    {
+     "name": "Hypersequent calculus",
+     "aliases": [
+      "hypersequents",
+      "Avron's hypersequent calculus"
+     ]
+    },
+    {
+     "name": "Nested sequent calculus",
+     "aliases": [
+      "nested sequents",
+      "tree-hypersequents"
+     ]
+    },
+    {
+     "name": "Calculus of structures",
+     "aliases": [
+      "deep inference",
+      "CoS"
+     ]
+    },
+    {
+     "name": "Labelled sequent calculus",
+     "aliases": [
+      "labelled deduction",
+      "G3K"
+     ]
+    },
+    {
+     "name": "Proof nets",
+     "aliases": [
+      "proof net",
+      "Girard's proof nets"
+     ]
+    },
+    {
+     "name": "Bunched implications",
+     "aliases": [
+      "BI",
+      "logic of bunched implications"
+     ]
+    },
+    {
+     "name": "Lambek calculus",
+     "aliases": [
+      "Lambek's syntactic calculus",
+      "L"
+     ]
+    },
+    {
+     "name": "Focused sequent calculus",
+     "aliases": [
+      "focusing",
+      "LJF",
+      "LKF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Logical calculi",
+     "path": "",
+     "why": "enumerates named calculi"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Substructural logic",
+     "path": "",
+     "why": "substructural calculi and their proof systems"
+    }
+   ]
+  },
+  {
+   "kind": "Program logics beyond Hoare logic",
+   "why": "Program logics are classed under formal methods and semantics, not proof theory, so the current categories skip all but the most famous ones.",
+   "answers": [
+    {
+     "name": "Concurrent separation logic",
+     "aliases": [
+      "CSL"
+     ]
+    },
+    {
+     "name": "Iris",
+     "aliases": [
+      "Iris separation logic",
+      "Iris framework"
+     ]
+    },
+    {
+     "name": "Owicki–Gries",
+     "aliases": [
+      "Owicki-Gries method",
+      "Owicki-Gries logic"
+     ]
+    },
+    {
+     "name": "Rely-guarantee",
+     "aliases": [
+      "rely/guarantee reasoning",
+      "Jones's rely-guarantee"
+     ]
+    },
+    {
+     "name": "Incorrectness logic",
+     "aliases": [
+      "O'Hearn's incorrectness logic"
+     ]
+    },
+    {
+     "name": "Relational Hoare logic",
+     "aliases": [
+      "RHL",
+      "Benton's relational Hoare logic"
+     ]
+    },
+    {
+     "name": "Temporal Logic of Actions",
+     "aliases": [
+      "TLA"
+     ]
+    },
+    {
+     "name": "Predicate transformer semantics",
+     "aliases": [
+      "weakest precondition calculus",
+      "wp calculus",
+      "Dijkstra's wp"
+     ]
+    },
+    {
+     "name": "Differential dynamic logic",
+     "aliases": [
+      "dL",
+      "KeYmaera X logic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hoare_logic",
+     "path": "",
+     "why": "See also section lists related program logics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Separation_logic",
+     "path": "",
+     "why": "lists separation logic variants and Iris"
+    }
+   ]
+  },
+  {
+   "kind": "Automated reasoning calculi",
+   "why": "Refinements of resolution and connection-based calculi live under automated theorem proving rather than proof theory or proof assistants.",
+   "answers": [
+    {
+     "name": "Superposition calculus",
+     "aliases": [
+      "superposition"
+     ]
+    },
+    {
+     "name": "Paramodulation",
+     "aliases": []
+    },
+    {
+     "name": "Connection method",
+     "aliases": [
+      "connection calculus",
+      "matrix method",
+      "Bibel's connection method"
+     ]
+    },
+    {
+     "name": "Model elimination",
+     "aliases": [
+      "Loveland's model elimination",
+      "ME"
+     ]
+    },
+    {
+     "name": "Hyperresolution",
+     "aliases": [
+      "hyper-resolution"
+     ]
+    },
+    {
+     "name": "Linear resolution",
+     "aliases": [
+      "SL resolution"
+     ]
+    },
+    {
+     "name": "Inverse method",
+     "aliases": [
+      "Maslov's inverse method"
+     ]
+    },
+    {
+     "name": "Knuth–Bendix completion",
+     "aliases": [
+      "Knuth-Bendix",
+      "completion procedure"
+     ]
+    },
+    {
+     "name": "Free-variable tableaux",
+     "aliases": [
+      "free variable tableaux"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Automated theorem proving",
+     "path": "",
+     "why": "enumerates ATP calculi and methods"
+    }
+   ]
+  },
+  {
+   "kind": "Type-theoretic foundations and logical frameworks",
+   "why": "Named type theories sit under type theory, so they are missed unless they happen to be a proof assistant's kernel.",
+   "answers": [
+    {
+     "name": "Homotopy type theory",
+     "aliases": [
+      "HoTT",
+      "univalent foundations"
+     ]
+    },
+    {
+     "name": "Cubical type theory",
+     "aliases": [
+      "CCHM",
+      "cubical TT"
+     ]
+    },
+    {
+     "name": "Edinburgh Logical Framework",
+     "aliases": [
+      "LF",
+      "ELF"
+     ]
+    },
+    {
+     "name": "Computational type theory",
+     "aliases": [
+      "CTT",
+      "Nuprl type theory"
+     ]
+    },
+    {
+     "name": "Simple type theory",
+     "aliases": [
+      "Church's simple type theory",
+      "STT",
+      "higher-order logic"
+     ]
+    },
+    {
+     "name": "Observational type theory",
+     "aliases": [
+      "OTT"
+     ]
+    },
+    {
+     "name": "Two-level type theory",
+     "aliases": [
+      "2LTT"
+     ]
+    },
+    {
+     "name": "Calculus of Inductive Constructions",
+     "aliases": [
+      "CIC",
+      "pCIC"
+     ]
+    },
+    {
+     "name": "Extensional type theory",
+     "aliases": [
+      "ETT",
+      "extensional Martin-Löf type theory"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Type theory",
+     "path": "",
+     "why": "enumerates named type theories"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Dependently typed programming",
+     "path": "",
+     "why": "logical frameworks and dependent type systems"
+    }
+   ]
+  },
+  {
+   "kind": "Recent, renamed and historical proof assistants",
+   "why": "Wikipedia categories lag new and renamed systems and leave out research prototypes and early pioneers.",
+   "answers": [
+    {
+     "name": "Rocq",
+     "aliases": [
+      "Rocq Prover",
+      "Coq"
+     ]
+    },
+    {
+     "name": "Lean 4",
+     "aliases": [
+      "Lean"
+     ]
+    },
+    {
+     "name": "Metamath Zero",
+     "aliases": [
+      "MM0"
+     ]
+    },
+    {
+     "name": "Automath",
+     "aliases": []
+    },
+    {
+     "name": "Arend",
+     "aliases": []
+    },
+    {
+     "name": "Narya",
+     "aliases": []
+    },
+    {
+     "name": "Cedille",
+     "aliases": []
+    },
+    {
+     "name": "RedPRL",
+     "aliases": []
+    },
+    {
+     "name": "LEGO",
+     "aliases": [
+      "LEGO proof assistant"
+     ]
+    },
+    {
+     "name": "Edinburgh LCF",
+     "aliases": [
+      "LCF",
+      "Stanford LCF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Proof_assistant",
+     "path": "",
+     "why": "comparison table of systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cs.ru.nl/~freek/100/",
+     "path": "",
+     "why": "lists provers, including minor ones"
+    }
+   ]
+  }
+ ]
+}

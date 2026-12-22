@@ -1,0 +1,393 @@
+{
+ "cid": "defunct-computer-company",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Hard disk and floppy drive makers",
+   "why": "Of the drive makers, the wiki categories and name-head patterns catch only famous or regularly named firms, so the long tail of 1980s-90s drive startups with plain names is missed.",
+   "answers": [
+    {
+     "name": "MiniScribe",
+     "aliases": [
+      "MiniScribe Corporation"
+     ]
+    },
+    {
+     "name": "Rodime",
+     "aliases": [
+      "Rodime plc"
+     ]
+    },
+    {
+     "name": "PrairieTek",
+     "aliases": [
+      "PrairieTek Corporation"
+     ]
+    },
+    {
+     "name": "Kalok",
+     "aliases": [
+      "Kalok Corporation"
+     ]
+    },
+    {
+     "name": "JTS Corporation",
+     "aliases": [
+      "JTS"
+     ]
+    },
+    {
+     "name": "Shugart Associates",
+     "aliases": [
+      "Shugart"
+     ]
+    },
+    {
+     "name": "Integral Peripherals",
+     "aliases": []
+    },
+    {
+     "name": "Ministor Peripherals",
+     "aliases": [
+      "Ministor"
+     ]
+    },
+    {
+     "name": "Areal Technology",
+     "aliases": []
+    },
+    {
+     "name": "Atasi",
+     "aliases": [
+      "Atasi Corporation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_defunct_hard_disk_manufacturers",
+     "path": "",
+     "why": "enumerates defunct HDD makers"
+    }
+   ]
+  },
+  {
+   "kind": "PC graphics and sound card makers",
+   "why": "The only kernel listing is drivers/net/ethernet, which covers network card vendors, so graphics and sound board makers named in other driver trees are never harvested.",
+   "answers": [
+    {
+     "name": "Number Nine Visual Technology",
+     "aliases": [
+      "Number Nine",
+      "#9"
+     ]
+    },
+    {
+     "name": "STB Systems",
+     "aliases": [
+      "STB"
+     ]
+    },
+    {
+     "name": "Tseng Labs",
+     "aliases": [
+      "Tseng Laboratories"
+     ]
+    },
+    {
+     "name": "Video Seven",
+     "aliases": [
+      "V7"
+     ]
+    },
+    {
+     "name": "Paradise Systems",
+     "aliases": [
+      "Paradise"
+     ]
+    },
+    {
+     "name": "Orchid Technology",
+     "aliases": [
+      "Orchid"
+     ]
+    },
+    {
+     "name": "Ad Lib",
+     "aliases": [
+      "AdLib",
+      "Ad Lib Inc."
+     ]
+    },
+    {
+     "name": "Media Vision",
+     "aliases": [
+      "Media Vision Technology"
+     ]
+    },
+    {
+     "name": "Advanced Gravis Computer Technology",
+     "aliases": [
+      "Gravis"
+     ]
+    },
+    {
+     "name": "Aureal Semiconductor",
+     "aliases": [
+      "Aureal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "sound/isa",
+     "why": "ISA sound card drivers named by vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/video/fbdev",
+     "why": "framebuffer drivers for old graphics chips and boards"
+    }
+   ]
+  },
+  {
+   "kind": "Early mainframe makers in the US and UK",
+   "why": "The defunct-hardware category leans toward the micro era, and names like Burroughs or Ferranti match none of the head patterns.",
+   "answers": [
+    {
+     "name": "Eckert-Mauchly Computer Corporation",
+     "aliases": [
+      "Eckert–Mauchly",
+      "EMCC"
+     ]
+    },
+    {
+     "name": "Engineering Research Associates",
+     "aliases": [
+      "ERA"
+     ]
+    },
+    {
+     "name": "Burroughs Corporation",
+     "aliases": [
+      "Burroughs"
+     ]
+    },
+    {
+     "name": "Sperry Corporation",
+     "aliases": [
+      "Sperry",
+      "Sperry Rand"
+     ]
+    },
+    {
+     "name": "Scientific Data Systems",
+     "aliases": [
+      "SDS"
+     ]
+    },
+    {
+     "name": "ElectroData Corporation",
+     "aliases": [
+      "ElectroData"
+     ]
+    },
+    {
+     "name": "Ferranti",
+     "aliases": [
+      "Ferranti Ltd"
+     ]
+    },
+    {
+     "name": "LEO Computers",
+     "aliases": [
+      "LEO Computers Ltd"
+     ]
+    },
+    {
+     "name": "International Computers Limited",
+     "aliases": [
+      "ICL"
+     ]
+    },
+    {
+     "name": "English Electric",
+     "aliases": [
+      "English Electric Computers"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct computer companies of the United Kingdom",
+     "path": "",
+     "why": "UK mainframe makers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct computer companies of the United States",
+     "path": "",
+     "why": "US mainframe-era makers"
+    }
+   ]
+  },
+  {
+   "kind": "Disk and SCSI controller makers",
+   "why": "Controller vendors appear in the kernel's drivers/scsi tree, but only drivers/net/ethernet is listed, and their names rarely match a head pattern.",
+   "answers": [
+    {
+     "name": "BusLogic",
+     "aliases": []
+    },
+    {
+     "name": "Mylex",
+     "aliases": [
+      "Mylex Corporation"
+     ]
+    },
+    {
+     "name": "Future Domain",
+     "aliases": [
+      "Future Domain Corporation"
+     ]
+    },
+    {
+     "name": "UltraStor",
+     "aliases": []
+    },
+    {
+     "name": "AdvanSys",
+     "aliases": []
+    },
+    {
+     "name": "Data Technology Corporation",
+     "aliases": [
+      "DTC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/scsi",
+     "why": "SCSI host adapter drivers named by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "Networking hardware makers",
+   "why": "The ethernet driver listing covers NIC chip vendors, not router, hub and switch makers, which also sit outside the computer categories.",
+   "answers": [
+    {
+     "name": "Bay Networks",
+     "aliases": []
+    },
+    {
+     "name": "SynOptics Communications",
+     "aliases": [
+      "SynOptics"
+     ]
+    },
+    {
+     "name": "Wellfleet Communications",
+     "aliases": [
+      "Wellfleet"
+     ]
+    },
+    {
+     "name": "Cabletron Systems",
+     "aliases": [
+      "Cabletron"
+     ]
+    },
+    {
+     "name": "Proteon",
+     "aliases": []
+    },
+    {
+     "name": "Ascend Communications",
+     "aliases": [
+      "Ascend"
+     ]
+    },
+    {
+     "name": "FORE Systems",
+     "aliases": [
+      "Fore"
+     ]
+    },
+    {
+     "name": "Chipcom",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Networking hardware companies",
+     "path": "",
+     "why": "network equipment makers"
+    }
+   ]
+  },
+  {
+   "kind": "Eastern Bloc and Latin American makers and clone builders",
+   "why": "English-language US/UK-centric categories and English head patterns miss state combines and non-English company names.",
+   "answers": [
+    {
+     "name": "Robotron",
+     "aliases": [
+      "VEB Kombinat Robotron"
+     ]
+    },
+    {
+     "name": "Elwro",
+     "aliases": []
+    },
+    {
+     "name": "Iskra Delta",
+     "aliases": []
+    },
+    {
+     "name": "Didaktik",
+     "aliases": [
+      "Didaktik Skalica"
+     ]
+    },
+    {
+     "name": "Prológica",
+     "aliases": [
+      "Prologica"
+     ]
+    },
+    {
+     "name": "Microdigital Eletrônica",
+     "aliases": [
+      "Microdigital"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_computer_hardware_in_Eastern_Bloc_countries",
+     "path": "",
+     "why": "lists Eastern Bloc makers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ZX_Spectrum_clones",
+     "path": "",
+     "why": "enumerates clone builders by country"
+    }
+   ]
+  }
+ ]
+}

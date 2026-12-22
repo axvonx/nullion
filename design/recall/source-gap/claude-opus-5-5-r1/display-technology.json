@@ -1,0 +1,528 @@
+{
+ "cid": "display-technology",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "LCD and LED-backlight sub-technologies",
+   "why": "The harvested categories name LCD as one technology, and the head words 'display/panel/tube' miss mode and backlight names like STN or Mini-LED that sit in a separate liquid-crystal subcategory.",
+   "answers": [
+    {
+     "name": "STN",
+     "aliases": [
+      "super-twisted nematic",
+      "STN LCD"
+     ]
+    },
+    {
+     "name": "DSTN",
+     "aliases": [
+      "dual-scan STN",
+      "passive matrix LCD"
+     ]
+    },
+    {
+     "name": "FSTN",
+     "aliases": [
+      "film-compensated STN"
+     ]
+    },
+    {
+     "name": "PLS",
+     "aliases": [
+      "plane-to-line switching"
+     ]
+    },
+    {
+     "name": "Mini-LED",
+     "aliases": [
+      "mini LED backlight",
+      "miniLED"
+     ]
+    },
+    {
+     "name": "QLED",
+     "aliases": [
+      "quantum dot LCD",
+      "quantum dot display",
+      "QD-LCD"
+     ]
+    },
+    {
+     "name": "Ferroelectric LCD",
+     "aliases": [
+      "FLCD",
+      "FLC display"
+     ]
+    },
+    {
+     "name": "Blue phase LCD",
+     "aliases": [
+      "blue phase mode LCD"
+     ]
+    },
+    {
+     "name": "Memory LCD",
+     "aliases": [
+      "Sharp Memory LCD",
+      "memory-in-pixel",
+      "MIP LCD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Liquid crystal displays",
+     "path": "",
+     "why": "lists LCD modes and variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Liquid-crystal_display",
+     "path": "",
+     "why": "covers STN, DSTN, IPS, PLS and backlight types"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor CRT and OLED family names",
+   "why": "Wiki categories file brand-name families such as Trinitron or Super AMOLED under companies or products, not under display technology.",
+   "answers": [
+    {
+     "name": "Trinitron",
+     "aliases": [
+      "Sony Trinitron",
+      "aperture grille"
+     ]
+    },
+    {
+     "name": "Diamondtron",
+     "aliases": [
+      "Mitsubishi Diamondtron"
+     ]
+    },
+    {
+     "name": "Chromatron",
+     "aliases": [
+      "Lawrence tube"
+     ]
+    },
+    {
+     "name": "Penetron",
+     "aliases": [
+      "penetration CRT"
+     ]
+    },
+    {
+     "name": "Beam-index tube",
+     "aliases": [
+      "Apple tube",
+      "beam indexing CRT"
+     ]
+    },
+    {
+     "name": "Shadow mask CRT",
+     "aliases": [
+      "shadow mask",
+      "delta-gun CRT"
+     ]
+    },
+    {
+     "name": "Super AMOLED",
+     "aliases": [
+      "Samsung Super AMOLED"
+     ]
+    },
+    {
+     "name": "Dynamic AMOLED",
+     "aliases": []
+    },
+    {
+     "name": "WOLED",
+     "aliases": [
+      "white OLED",
+      "WRGB OLED"
+     ]
+    },
+    {
+     "name": "AMOLED",
+     "aliases": [
+      "active-matrix OLED"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+     "path": "",
+     "why": "enumerates colour CRT variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AMOLED",
+     "path": "",
+     "why": "lists AMOLED marketing families"
+    }
+   ]
+  },
+  {
+   "kind": "Segment and character indicator displays",
+   "why": "Segment and dot-matrix displays are named by layout and light source, not by the gas or vacuum categories harvested, and incandescent or LED types fall outside those categories entirely.",
+   "answers": [
+    {
+     "name": "Seven-segment display",
+     "aliases": [
+      "7-segment display",
+      "seven segment"
+     ]
+    },
+    {
+     "name": "Fourteen-segment display",
+     "aliases": [
+      "14-segment",
+      "starburst display"
+     ]
+    },
+    {
+     "name": "Sixteen-segment display",
+     "aliases": [
+      "16-segment"
+     ]
+    },
+    {
+     "name": "Dot-matrix display",
+     "aliases": [
+      "dot matrix LED",
+      "character LCD"
+     ]
+    },
+    {
+     "name": "Numitron",
+     "aliases": [
+      "incandescent seven-segment"
+     ]
+    },
+    {
+     "name": "Dekatron",
+     "aliases": [
+      "counting tube"
+     ]
+    },
+    {
+     "name": "Panaplex",
+     "aliases": [
+      "planar gas discharge display"
+     ]
+    },
+    {
+     "name": "Self-Scan",
+     "aliases": [
+      "Burroughs Self-Scan"
+     ]
+    },
+    {
+     "name": "Lixie display",
+     "aliases": [
+      "edge-lit display",
+      "Lixie"
+     ]
+    },
+    {
+     "name": "Magic eye tube",
+     "aliases": [
+      "tuning eye",
+      "electron ray indicator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/auxdisplay",
+     "why": "drivers for segment and character displays"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Segment_display",
+     "path": "",
+     "why": "enumerates segment display kinds"
+    }
+   ]
+  },
+  {
+   "kind": "3D, volumetric and holographic displays",
+   "why": "Stereoscopic and volumetric technologies sit under imaging and stereoscopy categories, outside the display categories harvested.",
+   "answers": [
+    {
+     "name": "Volumetric display",
+     "aliases": [
+      "swept-volume display"
+     ]
+    },
+    {
+     "name": "Holographic display",
+     "aliases": [
+      "holographic screen"
+     ]
+    },
+    {
+     "name": "Autostereoscopic display",
+     "aliases": [
+      "glasses-free 3D"
+     ]
+    },
+    {
+     "name": "Lenticular display",
+     "aliases": [
+      "lenticular lens display"
+     ]
+    },
+    {
+     "name": "Parallax barrier",
+     "aliases": [
+      "parallax barrier display"
+     ]
+    },
+    {
+     "name": "Light field display",
+     "aliases": [
+      "light-field display"
+     ]
+    },
+    {
+     "name": "Fog screen",
+     "aliases": [
+      "FogScreen",
+      "fog display"
+     ]
+    },
+    {
+     "name": "Pepper's ghost",
+     "aliases": [
+      "Pepper's ghost display"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Stereoscopy",
+     "path": "",
+     "why": "3D display methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Volumetric_display",
+     "path": "",
+     "why": "lists volumetric types"
+    }
+   ]
+  },
+  {
+   "kind": "Reflective and bistable e-paper variants",
+   "why": "Newer e-paper technologies sit in an electronic-paper subcategory, and their names rarely contain the 'display' or 'panel' head word.",
+   "answers": [
+    {
+     "name": "Electrophoretic display",
+     "aliases": [
+      "EPD"
+     ]
+    },
+    {
+     "name": "Mirasol",
+     "aliases": [
+      "IMOD",
+      "interferometric modulator display"
+     ]
+    },
+    {
+     "name": "SiPix",
+     "aliases": [
+      "Microcup"
+     ]
+    },
+    {
+     "name": "Electrochromic display",
+     "aliases": [
+      "ECD"
+     ]
+    },
+    {
+     "name": "Photonic crystal display",
+     "aliases": [
+      "P-Ink"
+     ]
+    },
+    {
+     "name": "Quick Response Liquid Powder Display",
+     "aliases": [
+      "QR-LPD",
+      "liquid powder display"
+     ]
+    },
+    {
+     "name": "Telescopic pixel display",
+     "aliases": [
+      "telescopic pixel"
+     ]
+    },
+    {
+     "name": "Electrofluidic display",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic paper technology",
+     "path": "",
+     "why": "e-paper technologies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Electronic_paper",
+     "path": "",
+     "why": "lists e-paper technologies"
+    }
+   ]
+  },
+  {
+   "kind": "Near-eye microdisplays and laser scanning",
+   "why": "AR and VR microdisplays appeared recently and are filed under head-mounted displays and optics, which none of the sources cover.",
+   "answers": [
+    {
+     "name": "Micro-OLED",
+     "aliases": [
+      "OLEDoS",
+      "OLED-on-silicon"
+     ]
+    },
+    {
+     "name": "Virtual retinal display",
+     "aliases": [
+      "retinal scan display",
+      "VRD"
+     ]
+    },
+    {
+     "name": "Laser beam scanning",
+     "aliases": [
+      "LBS",
+      "MEMS laser scanning"
+     ]
+    },
+    {
+     "name": "Laser projection",
+     "aliases": [
+      "laser projector",
+      "laser TV"
+     ]
+    },
+    {
+     "name": "CRT projector",
+     "aliases": [
+      "three-tube projector"
+     ]
+    },
+    {
+     "name": "Eidophor",
+     "aliases": []
+    },
+    {
+     "name": "Talaria projector",
+     "aliases": [
+      "Talaria"
+     ]
+    },
+    {
+     "name": "Head-up display",
+     "aliases": [
+      "HUD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_retinal_display",
+     "path": "",
+     "why": "scanning displays"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Video_projector",
+     "path": "",
+     "why": "enumerates projection technologies"
+    }
+   ]
+  },
+  {
+   "kind": "Mechanical and persistence-of-vision displays",
+   "why": "Mechanical image-makers are scattered through a huge electromechanical category whose pages are named for machines, not displays.",
+   "answers": [
+    {
+     "name": "Persistence of vision display",
+     "aliases": [
+      "POV display",
+      "spinning LED display"
+     ]
+    },
+    {
+     "name": "Nipkow disk",
+     "aliases": [
+      "mechanical television"
+     ]
+    },
+    {
+     "name": "Trivision",
+     "aliases": [
+      "rotating prism display",
+      "tri-face sign"
+     ]
+    },
+    {
+     "name": "Vane display",
+     "aliases": [
+      "electromechanical vane display"
+     ]
+    },
+    {
+     "name": "Flip-disc display",
+     "aliases": [
+      "flip disc",
+      "flip-dot"
+     ]
+    },
+    {
+     "name": "Fiber-optic display",
+     "aliases": [
+      "fibre optic sign"
+     ]
+    },
+    {
+     "name": "Eggcrate display",
+     "aliases": [
+      "incandescent bulb matrix"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Persistence_of_vision_display",
+     "path": "",
+     "why": "POV display types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mechanical_television",
+     "path": "",
+     "why": "mechanical scanning displays"
+    }
+   ]
+  }
+ ]
+}

@@ -39,6 +39,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CDI": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Scope accepts standards-based containers named by their spec, so CDI is in scope. The bank has only Weld.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
  "Dagger": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -108,6 +116,14 @@
    "under": "refs/awesome-dependency-injection.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Google Fruit": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Google Fruit is in scope and in the bank. The short form 'Fruit' is a missing alias.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "GraphQL Modules": [

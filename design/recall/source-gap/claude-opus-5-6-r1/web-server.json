@@ -1,0 +1,548 @@
+{
+ "cid": "web-server",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "1990s commercial and shareware servers for Windows, classic Mac OS and OS/2",
+   "why": "Ports trees and Linux distro repositories only package buildable Unix software, and most of these dead proprietary products have no Wikipedia article.",
+   "answers": [
+    {
+     "name": "WebSTAR",
+     "aliases": [
+      "MacHTTP",
+      "Quarterdeck WebSTAR",
+      "StarNine WebSTAR"
+     ]
+    },
+    {
+     "name": "WebSite Pro",
+     "aliases": [
+      "O'Reilly WebSite",
+      "WebSite Professional",
+      "Website"
+     ]
+    },
+    {
+     "name": "Personal Web Server",
+     "aliases": [
+      "PWS",
+      "Microsoft Personal Web Server"
+     ]
+    },
+    {
+     "name": "OmniHTTPd",
+     "aliases": [
+      "Omni HTTPd",
+      "OmniHTTPd Pro"
+     ]
+    },
+    {
+     "name": "Sambar Server",
+     "aliases": [
+      "Sambar"
+     ]
+    },
+    {
+     "name": "GoServe",
+     "aliases": [
+      "GoServe for OS/2"
+     ]
+    },
+    {
+     "name": "Quid Pro Quo",
+     "aliases": [
+      "QuidProQuo"
+     ]
+    },
+    {
+     "name": "Purveyor",
+     "aliases": [
+      "Process Software Purveyor",
+      "Purveyor WebServer"
+     ]
+    },
+    {
+     "name": "WebQuest",
+     "aliases": [
+      "Questar WebQuest"
+     ]
+    },
+    {
+     "name": "NetPresenz",
+     "aliases": [
+      "FTPd for Macintosh"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/Servers.html",
+     "path": "",
+     "why": "W3C's historical list of server software by platform"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+     "path": "",
+     "why": "Table includes proprietary and Windows servers"
+    },
+    {
+     "kind": "github",
+     "ref": "nmap/nmap",
+     "path": "nmap-service-probes",
+     "why": "HTTP banner matches name many dead commercial servers"
+    }
+   ]
+  },
+  {
+   "kind": "Language-ecosystem app servers (Python, Ruby, PHP, JavaScript)",
+   "why": "They ship through PyPI, RubyGems, Packagist and npm, and distros file them under language or development categories rather than web servers.",
+   "answers": [
+    {
+     "name": "Uvicorn",
+     "aliases": []
+    },
+    {
+     "name": "Hypercorn",
+     "aliases": []
+    },
+    {
+     "name": "Daphne",
+     "aliases": [
+      "Django Daphne"
+     ]
+    },
+    {
+     "name": "Granian",
+     "aliases": []
+    },
+    {
+     "name": "Waitress",
+     "aliases": []
+    },
+    {
+     "name": "Falcon",
+     "aliases": [
+      "Falcon Ruby"
+     ]
+    },
+    {
+     "name": "WEBrick",
+     "aliases": []
+    },
+    {
+     "name": "RoadRunner",
+     "aliases": [
+      "Road Runner"
+     ]
+    },
+    {
+     "name": "FrankenPHP",
+     "aliases": [
+      "Franken PHP"
+     ]
+    },
+    {
+     "name": "Bjoern",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://asgi.readthedocs.io/en/latest/implementations.html",
+     "path": "",
+     "why": "Lists ASGI servers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wsgi.readthedocs.io/en/latest/servers.html",
+     "path": "",
+     "why": "Lists WSGI servers"
+    },
+    {
+     "kind": "github",
+     "ref": "rack/rack",
+     "path": "README.md",
+     "why": "Lists Rack-compatible web servers"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary enterprise Java and vendor application servers",
+   "why": "Licensed vendor products are absent from open-source package trees, and Wikipedia files them under application servers rather than web servers.",
+   "answers": [
+    {
+     "name": "Oracle WebLogic Server",
+     "aliases": [
+      "WebLogic",
+      "BEA WebLogic"
+     ]
+    },
+    {
+     "name": "IBM WebSphere Application Server",
+     "aliases": [
+      "WebSphere",
+      "WAS"
+     ]
+    },
+    {
+     "name": "IBM HTTP Server",
+     "aliases": [
+      "IHS"
+     ]
+    },
+    {
+     "name": "Oracle HTTP Server",
+     "aliases": [
+      "OHS"
+     ]
+    },
+    {
+     "name": "JBoss Enterprise Application Platform",
+     "aliases": [
+      "JBoss EAP",
+      "JBoss"
+     ]
+    },
+    {
+     "name": "Open Liberty",
+     "aliases": [
+      "WebSphere Liberty",
+      "OpenLiberty"
+     ]
+    },
+    {
+     "name": "Adobe JRun",
+     "aliases": [
+      "JRun",
+      "Macromedia JRun"
+     ]
+    },
+    {
+     "name": "Caucho Resin",
+     "aliases": [
+      "Resin"
+     ]
+    },
+    {
+     "name": "Payara Server",
+     "aliases": [
+      "Payara"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_application_servers",
+     "path": "",
+     "why": "Enumerates application servers by language and vendor"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Java enterprise platform",
+     "path": "",
+     "why": "Java enterprise servers and related products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Web server software",
+     "path": "",
+     "why": "Check its application server subcategories"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded device and firmware HTTP servers",
+   "why": "They are compiled into routers, cameras and microcontroller firmware by vendors, so they appear in network banners rather than in desktop or server package lists.",
+   "answers": [
+    {
+     "name": "GoAhead",
+     "aliases": [
+      "GoAhead WebServer",
+      "GoAhead-Webs",
+      "Embedthis GoAhead"
+     ]
+    },
+    {
+     "name": "RomPager",
+     "aliases": [
+      "Allegro RomPager"
+     ]
+    },
+    {
+     "name": "Appweb",
+     "aliases": [
+      "Embedthis Appweb",
+      "Mbedthis Appweb"
+     ]
+    },
+    {
+     "name": "uHTTPd",
+     "aliases": [
+      "OpenWrt uhttpd"
+     ]
+    },
+    {
+     "name": "Barracuda Web Server",
+     "aliases": [
+      "Barracuda Application Server",
+      "Barracuda Embedded Web Server"
+     ]
+    },
+    {
+     "name": "Virata-EmWeb",
+     "aliases": [
+      "EmWeb",
+      "Agranat EmWeb"
+     ]
+    },
+    {
+     "name": "CivetWeb",
+     "aliases": [
+      "Civet Web"
+     ]
+    },
+    {
+     "name": "ESPAsyncWebServer",
+     "aliases": [
+      "ESP Async WebServer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nmap/nmap",
+     "path": "nmap-service-probes",
+     "why": "Banner matches cover embedded device servers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/nmap",
+     "path": "",
+     "why": "Local nmap copy with the service probe data"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_lightweight_web_servers",
+     "path": "",
+     "why": "Table of small and embeddable servers"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe, VMS and research-era servers",
+   "why": "They ran on z/OS, VM/CMS and OpenVMS or came from early-web labs, which modern Unix ports trees never covered.",
+   "answers": [
+    {
+     "name": "WASD",
+     "aliases": [
+      "WASD VMS Web Services",
+      "WASD HTTPd"
+     ]
+    },
+    {
+     "name": "OSU DECthreads HTTP server",
+     "aliases": [
+      "OSU HTTP server",
+      "OSU httpd"
+     ]
+    },
+    {
+     "name": "Lotus Domino Go Webserver",
+     "aliases": [
+      "Domino Go",
+      "IBM Internet Connection Server"
+     ]
+    },
+    {
+     "name": "Plexus",
+     "aliases": [
+      "Plexus httpd"
+     ]
+    },
+    {
+     "name": "GN",
+     "aliases": [
+      "GN Gopher/HTTP server"
+     ]
+    },
+    {
+     "name": "Jigsaw",
+     "aliases": [
+      "W3C Jigsaw"
+     ]
+    },
+    {
+     "name": "CL-HTTP",
+     "aliases": [
+      "Common Lisp Hypermedia Server"
+     ]
+    },
+    {
+     "name": "WN",
+     "aliases": [
+      "WN server"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/Servers.html",
+     "path": "",
+     "why": "Early-web server list including VMS and mainframe entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/Daemon/",
+     "path": "",
+     "why": "CERN httpd home with links to contemporary servers"
+    }
+   ]
+  },
+  {
+   "kind": "Regional and cloud-vendor servers and nginx forks",
+   "why": "Chinese, Russian and hyperscaler servers are distributed from vendor sites or GitHub, or run only in-house, so Western distro repositories rarely carry them.",
+   "answers": [
+    {
+     "name": "Tengine",
+     "aliases": [
+      "Taobao Tengine",
+      "Alibaba Tengine"
+     ]
+    },
+    {
+     "name": "OpenResty",
+     "aliases": [
+      "ngx_openresty"
+     ]
+    },
+    {
+     "name": "Angie",
+     "aliases": [
+      "Angie Web Server"
+     ]
+    },
+    {
+     "name": "freenginx",
+     "aliases": [
+      "free nginx"
+     ]
+    },
+    {
+     "name": "Google Web Server",
+     "aliases": [
+      "GWS"
+     ]
+    },
+    {
+     "name": "BFE",
+     "aliases": [
+      "Baidu Front End"
+     ]
+    },
+    {
+     "name": "LiteSpeed Web Server",
+     "aliases": [
+      "LiteSpeed",
+      "LSWS"
+     ]
+    },
+    {
+     "name": "Kangle",
+     "aliases": [
+      "kangle web server"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://w3techs.com/technologies/overview/web_server",
+     "path": "",
+     "why": "Usage survey listing servers seen in the wild, including regional ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nginx",
+     "path": "",
+     "why": "Has a section on forks"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Rust, Go, Zig and Erlang servers from GitHub",
+   "why": "They are new or installed through cargo, go install, Hex or containers, so older distro snapshots and Wikipedia's notability rules exclude them.",
+   "answers": [
+    {
+     "name": "Static Web Server",
+     "aliases": [
+      "static-web-server",
+      "SWS"
+     ]
+    },
+    {
+     "name": "miniserve",
+     "aliases": []
+    },
+    {
+     "name": "Ferron",
+     "aliases": []
+    },
+    {
+     "name": "RWS",
+     "aliases": [
+      "Rust Web Server"
+     ]
+    },
+    {
+     "name": "Cowboy",
+     "aliases": [
+      "Erlang Cowboy"
+     ]
+    },
+    {
+     "name": "Bandit",
+     "aliases": [
+      "Elixir Bandit"
+     ]
+    },
+    {
+     "name": "algernon",
+     "aliases": [
+      "Algernon web server"
+     ]
+    },
+    {
+     "name": "Jetzig",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/web-server",
+     "path": "",
+     "why": "GitHub topic page listing current server projects"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Has a web server section"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "Has a web servers section"
+    }
+   ]
+  }
+ ]
+}

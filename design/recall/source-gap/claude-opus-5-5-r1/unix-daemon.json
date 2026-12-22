@@ -1,0 +1,449 @@
+{
+ "cid": "unix-daemon",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "systemd component daemons (Linux, 2010s+)",
+   "why": "FreeBSD trees and the old Wikipedia list predate or exclude systemd, so its many systemd-*d services are missing.",
+   "answers": [
+    {
+     "name": "systemd-resolved",
+     "aliases": [
+      "resolved"
+     ]
+    },
+    {
+     "name": "systemd-networkd",
+     "aliases": [
+      "networkd"
+     ]
+    },
+    {
+     "name": "systemd-logind",
+     "aliases": [
+      "logind"
+     ]
+    },
+    {
+     "name": "systemd-timesyncd",
+     "aliases": [
+      "timesyncd"
+     ]
+    },
+    {
+     "name": "systemd-udevd",
+     "aliases": []
+    },
+    {
+     "name": "systemd-homed",
+     "aliases": [
+      "homed"
+     ]
+    },
+    {
+     "name": "systemd-oomd",
+     "aliases": [
+      "oomd"
+     ]
+    },
+    {
+     "name": "systemd-machined",
+     "aliases": [
+      "machined"
+     ]
+    },
+    {
+     "name": "systemd-hostnamed",
+     "aliases": [
+      "hostnamed"
+     ]
+    },
+    {
+     "name": "systemd-userdbd",
+     "aliases": [
+      "userdbd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd/man",
+     "path": "",
+     "why": "one man page per systemd daemon"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "man",
+     "why": "upstream daemon man pages"
+    }
+   ]
+  },
+  {
+   "kind": "macOS system daemons",
+   "why": "No source covers Apple's closed or Darwin userland, so most of launchd's daemons are missing.",
+   "answers": [
+    {
+     "name": "notifyd",
+     "aliases": []
+    },
+    {
+     "name": "distnoted",
+     "aliases": []
+    },
+    {
+     "name": "securityd",
+     "aliases": []
+    },
+    {
+     "name": "opendirectoryd",
+     "aliases": []
+    },
+    {
+     "name": "powerd",
+     "aliases": []
+    },
+    {
+     "name": "kextd",
+     "aliases": []
+    },
+    {
+     "name": "diskarbitrationd",
+     "aliases": [
+      "DiskArbitration"
+     ]
+    },
+    {
+     "name": "fseventsd",
+     "aliases": []
+    },
+    {
+     "name": "trustd",
+     "aliases": []
+    },
+    {
+     "name": "backupd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/mac/",
+     "path": "",
+     "why": "macOS command and daemon index"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/configd",
+     "path": "",
+     "why": "Darwin system daemons source"
+    }
+   ]
+  },
+  {
+   "kind": "Linux kernel threads named as daemons",
+   "why": "The kernel trees are not searched for thread names, and the FreeBSD listings have no Linux kthreads.",
+   "answers": [
+    {
+     "name": "ksmd",
+     "aliases": []
+    },
+    {
+     "name": "khungtaskd",
+     "aliases": []
+    },
+    {
+     "name": "kauditd",
+     "aliases": []
+    },
+    {
+     "name": "kblockd",
+     "aliases": []
+    },
+    {
+     "name": "jbd2",
+     "aliases": []
+    },
+    {
+     "name": "kdevtmpfs",
+     "aliases": []
+    },
+    {
+     "name": "oom_reaper",
+     "aliases": []
+    },
+    {
+     "name": "kcryptd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation",
+     "path": "",
+     "why": "docs naming kernel daemons"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux-admin-guide",
+     "path": "",
+     "why": "admin guide mentions of kthreads"
+    }
+   ]
+  },
+  {
+   "kind": "Solaris/illumos daemons",
+   "why": "Only FreeBSD trees are harvested, so SMF and Solaris-only daemons are missing.",
+   "answers": [
+    {
+     "name": "svc.configd",
+     "aliases": []
+    },
+    {
+     "name": "fmd",
+     "aliases": []
+    },
+    {
+     "name": "kcfd",
+     "aliases": []
+    },
+    {
+     "name": "picld",
+     "aliases": []
+    },
+    {
+     "name": "nwamd",
+     "aliases": []
+    },
+    {
+     "name": "syseventd",
+     "aliases": []
+    },
+    {
+     "name": "in.ndpd",
+     "aliases": []
+    },
+    {
+     "name": "in.mpathd",
+     "aliases": []
+    },
+    {
+     "name": "devfsadmd",
+     "aliases": []
+    },
+    {
+     "name": "zoneadmd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/cmd",
+     "path": "",
+     "why": "illumos userland daemon sources"
+    },
+    {
+     "kind": "github",
+     "ref": "illumos/illumos-gate",
+     "path": "usr/src/cmd",
+     "why": "upstream command tree"
+    }
+   ]
+  },
+  {
+   "kind": "Linux desktop and freedesktop daemons",
+   "why": "BSD base trees ship no Linux desktop stack, and the Wikipedia list names only a few of these daemons.",
+   "answers": [
+    {
+     "name": "colord",
+     "aliases": []
+    },
+    {
+     "name": "packagekitd",
+     "aliases": [
+      "PackageKit"
+     ]
+    },
+    {
+     "name": "udisksd",
+     "aliases": [
+      "udisks2"
+     ]
+    },
+    {
+     "name": "accounts-daemon",
+     "aliases": [
+      "AccountsService"
+     ]
+    },
+    {
+     "name": "ModemManager",
+     "aliases": []
+    },
+    {
+     "name": "iwd",
+     "aliases": []
+    },
+    {
+     "name": "rtkit-daemon",
+     "aliases": [
+      "rtkit"
+     ]
+    },
+    {
+     "name": "fwupd",
+     "aliases": []
+    },
+    {
+     "name": "thermald",
+     "aliases": []
+    },
+    {
+     "name": "firewalld",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "man page name index"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Freedesktop.org",
+     "path": "",
+     "why": "freedesktop projects"
+    }
+   ]
+  },
+  {
+   "kind": "OpenBSD-native daemons",
+   "why": "Only FreeBSD's tree is listed, and OpenBSD's own daemons are absent from it.",
+   "answers": [
+    {
+     "name": "relayd",
+     "aliases": []
+    },
+    {
+     "name": "smtpd",
+     "aliases": [
+      "OpenSMTPD"
+     ]
+    },
+    {
+     "name": "bgpd",
+     "aliases": [
+      "OpenBGPD"
+     ]
+    },
+    {
+     "name": "iked",
+     "aliases": [
+      "OpenIKED"
+     ]
+    },
+    {
+     "name": "unwind",
+     "aliases": []
+    },
+    {
+     "name": "slaacd",
+     "aliases": []
+    },
+    {
+     "name": "vmd",
+     "aliases": []
+    },
+    {
+     "name": "ldapd",
+     "aliases": []
+    },
+    {
+     "name": "dhcpleased",
+     "aliases": []
+    },
+    {
+     "name": "npppd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "usr.sbin",
+     "why": "OpenBSD daemon tree"
+    }
+   ]
+  },
+  {
+   "kind": "Modern server and cloud daemons",
+   "why": "OS base trees exclude third-party servers, and the Wikipedia list predates cloud-era daemons.",
+   "answers": [
+    {
+     "name": "kubelet",
+     "aliases": []
+    },
+    {
+     "name": "etcd",
+     "aliases": []
+    },
+    {
+     "name": "crio",
+     "aliases": [
+      "CRI-O"
+     ]
+    },
+    {
+     "name": "mongod",
+     "aliases": [
+      "MongoDB"
+     ]
+    },
+    {
+     "name": "haproxy",
+     "aliases": [
+      "HAProxy"
+     ]
+    },
+    {
+     "name": "varnishd",
+     "aliases": [
+      "Varnish"
+     ]
+    },
+    {
+     "name": "influxd",
+     "aliases": [
+      "InfluxDB"
+     ]
+    },
+    {
+     "name": "consul",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/awesome",
+     "path": "",
+     "why": "awesome lists of server software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free_software_programmed_in_Go",
+     "path": "",
+     "why": "cloud-era daemons"
+    }
+   ]
+  }
+ ]
+}

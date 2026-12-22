@@ -1,0 +1,445 @@
+{
+ "cid": "approximate-nearest-neighbor-index",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "graph-based indexes outside FAISS",
+   "why": "The only listing is the FAISS source tree, which implements HNSW and NSG and none of the other proximity-graph designs from papers and other libraries.",
+   "answers": [
+    {
+     "name": "KGraph",
+     "aliases": [
+      "k-NN graph"
+     ]
+    },
+    {
+     "name": "NN-Descent",
+     "aliases": [
+      "NNDescent",
+      "nearest neighbor descent"
+     ]
+    },
+    {
+     "name": "EFANNA",
+     "aliases": []
+    },
+    {
+     "name": "SSG",
+     "aliases": [
+      "NSSG",
+      "satellite system graph"
+     ]
+    },
+    {
+     "name": "DPG",
+     "aliases": [
+      "diversified proximity graph"
+     ]
+    },
+    {
+     "name": "HCNNG",
+     "aliases": []
+    },
+    {
+     "name": "ONNG",
+     "aliases": [
+      "optimized NN graph"
+     ]
+    },
+    {
+     "name": "PANNG",
+     "aliases": []
+    },
+    {
+     "name": "Vamana",
+     "aliases": []
+    },
+    {
+     "name": "FANNG",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "ann_benchmarks/algorithms",
+     "why": "one directory per benchmarked ANN method"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nearest_neighbor_search",
+     "path": "",
+     "why": "lists the proximity-graph methods"
+    }
+   ]
+  },
+  {
+   "kind": "quantization methods beyond FAISS",
+   "why": "FAISS covers its own PQ, OPQ and additive-quantization variants, but not quantizers published or shipped elsewhere, especially recent ones.",
+   "answers": [
+    {
+     "name": "ScaNN",
+     "aliases": [
+      "anisotropic vector quantization"
+     ]
+    },
+    {
+     "name": "SOAR",
+     "aliases": [
+      "spilling with orthogonality-amplified residuals"
+     ]
+    },
+    {
+     "name": "RaBitQ",
+     "aliases": [
+      "extended RaBitQ"
+     ]
+    },
+    {
+     "name": "composite quantization",
+     "aliases": [
+      "CQ"
+     ]
+    },
+    {
+     "name": "LOPQ",
+     "aliases": [
+      "locally optimized product quantization"
+     ]
+    },
+    {
+     "name": "Bolt",
+     "aliases": []
+    },
+    {
+     "name": "Quick ADC",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "ann_benchmarks/algorithms",
+     "why": "includes ScaNN and other quantizer runs"
+    },
+    {
+     "kind": "github",
+     "ref": "harsha-simhadri/big-ann-benchmarks",
+     "path": "neurips23",
+     "why": "competition entries using recent quantizers"
+    }
+   ]
+  },
+  {
+   "kind": "LSH variants and learned hashing",
+   "why": "The wiki hash categories hold general hash data structures, not the ANN-specific LSH schemes and learned-to-hash methods from the papers.",
+   "answers": [
+    {
+     "name": "E2LSH",
+     "aliases": [
+      "exact Euclidean LSH"
+     ]
+    },
+    {
+     "name": "cross-polytope LSH",
+     "aliases": []
+    },
+    {
+     "name": "LSH Forest",
+     "aliases": []
+    },
+    {
+     "name": "multi-probe LSH",
+     "aliases": []
+    },
+    {
+     "name": "C2LSH",
+     "aliases": []
+    },
+    {
+     "name": "QALSH",
+     "aliases": [
+      "query-aware LSH"
+     ]
+    },
+    {
+     "name": "SRS",
+     "aliases": []
+    },
+    {
+     "name": "Neural LSH",
+     "aliases": [
+      "NeuralLSH"
+     ]
+    },
+    {
+     "name": "spectral hashing",
+     "aliases": []
+    },
+    {
+     "name": "ITQ",
+     "aliases": [
+      "iterative quantization"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
+     "path": "",
+     "why": "enumerates the LSH families and variants"
+    },
+    {
+     "kind": "github",
+     "ref": "FALCONN-LIB/FALCONN",
+     "path": "",
+     "why": "cross-polytope LSH library"
+    }
+   ]
+  },
+  {
+   "kind": "standalone ANN libraries",
+   "why": "The planned trees are kernels, databases and compilers, so none of the independent ANN library projects people name appear in them.",
+   "answers": [
+    {
+     "name": "hnswlib",
+     "aliases": []
+    },
+    {
+     "name": "NMSLIB",
+     "aliases": [
+      "non-metric space library"
+     ]
+    },
+    {
+     "name": "USearch",
+     "aliases": []
+    },
+    {
+     "name": "Voyager",
+     "aliases": [
+      "Spotify Voyager"
+     ]
+    },
+    {
+     "name": "N2",
+     "aliases": []
+    },
+    {
+     "name": "PUFFINN",
+     "aliases": []
+    },
+    {
+     "name": "PyNNDescent",
+     "aliases": []
+    },
+    {
+     "name": "NGT",
+     "aliases": [
+      "Neighborhood Graph and Tree"
+     ]
+    },
+    {
+     "name": "SPTAG",
+     "aliases": []
+    },
+    {
+     "name": "FALCONN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "ann_benchmarks/algorithms",
+     "why": "directory per library"
+    }
+   ]
+  },
+  {
+   "kind": "disk-resident and billion-scale indexes",
+   "why": "FAISS's in-memory index set and the wiki categories predate the SSD-based billion-scale designs from Microsoft and later papers.",
+   "answers": [
+    {
+     "name": "DiskANN",
+     "aliases": []
+    },
+    {
+     "name": "FreshDiskANN",
+     "aliases": []
+    },
+    {
+     "name": "SPANN",
+     "aliases": []
+    },
+    {
+     "name": "SPFresh",
+     "aliases": []
+    },
+    {
+     "name": "Starling",
+     "aliases": []
+    },
+    {
+     "name": "BBAnn",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "harsha-simhadri/big-ann-benchmarks",
+     "path": "neurips23",
+     "why": "billion-scale and streaming track entries"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/SPTAG",
+     "path": "",
+     "why": "SPANN implementation"
+    }
+   ]
+  },
+  {
+   "kind": "GPU-native ANN indexes",
+   "why": "GPU graph indexes come from NVIDIA and academic papers that FAISS's file listing and the CPU-focused sources do not name.",
+   "answers": [
+    {
+     "name": "CAGRA",
+     "aliases": []
+    },
+    {
+     "name": "GGNN",
+     "aliases": []
+    },
+    {
+     "name": "SONG",
+     "aliases": []
+    },
+    {
+     "name": "GANNS",
+     "aliases": []
+    },
+    {
+     "name": "cuVS",
+     "aliases": [
+      "RAPIDS cuVS"
+     ]
+    },
+    {
+     "name": "BANG",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rapidsai/cuvs",
+     "path": "cpp/include/cuvs/neighbors",
+     "why": "one header per GPU ANN index"
+    }
+   ]
+  },
+  {
+   "kind": "filtered and range-filtered ANN",
+   "why": "These are recent designs from 2023 onward, newer than the FAISS listing and the wiki categories.",
+   "answers": [
+    {
+     "name": "ACORN",
+     "aliases": []
+    },
+    {
+     "name": "Filtered-DiskANN",
+     "aliases": [
+      "Filtered-Vamana"
+     ]
+    },
+    {
+     "name": "Stitched-Vamana",
+     "aliases": []
+    },
+    {
+     "name": "CAPS",
+     "aliases": []
+    },
+    {
+     "name": "NHQ",
+     "aliases": []
+    },
+    {
+     "name": "SeRF",
+     "aliases": []
+    },
+    {
+     "name": "iRangeGraph",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "harsha-simhadri/big-ann-benchmarks",
+     "path": "neurips23/filter",
+     "why": "filtered-search track entries"
+    }
+   ]
+  },
+  {
+   "kind": "approximate tree and random-projection indexes",
+   "why": "The heads seed the exact structures, KD-tree, ball tree and vp-tree, but not the approximate tree-forest methods from other libraries.",
+   "answers": [
+    {
+     "name": "Annoy",
+     "aliases": []
+    },
+    {
+     "name": "FLANN",
+     "aliases": [
+      "randomized KD-tree forest"
+     ]
+    },
+    {
+     "name": "MRPT",
+     "aliases": [
+      "multiple random projection trees"
+     ]
+    },
+    {
+     "name": "random projection tree",
+     "aliases": [
+      "RP-tree"
+     ]
+    },
+    {
+     "name": "spill tree",
+     "aliases": []
+    },
+    {
+     "name": "hierarchical k-means tree",
+     "aliases": [
+      "HKM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "ann_benchmarks/algorithms",
+     "why": "includes annoy, flann, mrpt"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.links.txt",
+     "path": "",
+     "why": "tree index links"
+    }
+   ]
+  }
+ ]
+}

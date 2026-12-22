@@ -1,0 +1,477 @@
+{
+ "cid": "css-framework",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "classless drop-in stylesheets",
+   "why": "Many are tiny single-file projects shipped via npm, jsDelivr or a GitHub page, never submitted to cdnjs and too minor for a Wikipedia article.",
+   "answers": [
+    {
+     "name": "MVP.css",
+     "aliases": [
+      "mvp.css",
+      "mvp css"
+     ]
+    },
+    {
+     "name": "new.css",
+     "aliases": [
+      "newcss"
+     ]
+    },
+    {
+     "name": "Simple.css",
+     "aliases": [
+      "simplecss",
+      "simple css"
+     ]
+    },
+    {
+     "name": "Marx",
+     "aliases": [
+      "marx.css",
+      "marx css"
+     ]
+    },
+    {
+     "name": "Tufte CSS",
+     "aliases": [
+      "tufte.css",
+      "tufte"
+     ]
+    },
+    {
+     "name": "LaTeX.css",
+     "aliases": [
+      "latex css",
+      "latexcss"
+     ]
+    },
+    {
+     "name": "awsm.css",
+     "aliases": [
+      "awsm css"
+     ]
+    },
+    {
+     "name": "Writ",
+     "aliases": [
+      "writ.css"
+     ]
+    },
+    {
+     "name": "holiday.css",
+     "aliases": [
+      "holiday css"
+     ]
+    },
+    {
+     "name": "Bahunya",
+     "aliases": [
+      "bahunya.css"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dbohdan/classless-css",
+     "path": "README.md",
+     "why": "dedicated list of classless CSS frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "README.md",
+     "why": "has a class-less section"
+    }
+   ]
+  },
+  {
+   "kind": "government design-system CSS",
+   "why": "Public-sector toolkits are published on government sites and GitHub orgs, not on cdnjs, and rarely sit in Category:CSS frameworks.",
+   "answers": [
+    {
+     "name": "U.S. Web Design System",
+     "aliases": [
+      "USWDS"
+     ]
+    },
+    {
+     "name": "GOV.UK Frontend",
+     "aliases": [
+      "govuk-frontend",
+      "GOV.UK Design System"
+     ]
+    },
+    {
+     "name": "NHS.UK frontend",
+     "aliases": [
+      "nhsuk-frontend",
+      "NHS design system"
+     ]
+    },
+    {
+     "name": "DSFR",
+     "aliases": [
+      "Système de Design de l'État",
+      "French government design system"
+     ]
+    },
+    {
+     "name": "Web Experience Toolkit",
+     "aliases": [
+      "WET",
+      "WET-BOEW"
+     ]
+    },
+    {
+     "name": "Ontario Design System",
+     "aliases": []
+    },
+    {
+     "name": "Gov.br Design System",
+     "aliases": [
+      "DS Gov",
+      "Padrão Digital de Governo"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "alexpate/awesome-design-systems",
+     "path": "README.md",
+     "why": "lists public design systems, including government ones"
+    }
+   ]
+  },
+  {
+   "kind": "corporate design-system CSS",
+   "why": "Vendor design systems live in company GitHub orgs under names like 'design system', so cdnjs and the CSS frameworks category seldom carry them.",
+   "answers": [
+    {
+     "name": "Salesforce Lightning Design System",
+     "aliases": [
+      "SLDS",
+      "Lightning Design System"
+     ]
+    },
+    {
+     "name": "Spectrum CSS",
+     "aliases": [
+      "Adobe Spectrum CSS"
+     ]
+    },
+    {
+     "name": "PatternFly",
+     "aliases": [
+      "patternfly"
+     ]
+    },
+    {
+     "name": "Vanilla Framework",
+     "aliases": [
+      "Vanilla",
+      "Canonical Vanilla"
+     ]
+    },
+    {
+     "name": "Mozilla Protocol",
+     "aliases": [
+      "Protocol"
+     ]
+    },
+    {
+     "name": "Clarity",
+     "aliases": [
+      "VMware Clarity",
+      "Clarity Design System"
+     ]
+    },
+    {
+     "name": "Office UI Fabric Core",
+     "aliases": [
+      "Fabric Core",
+      "Fluent UI Core"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "alexpate/awesome-design-systems",
+     "path": "README.md",
+     "why": "enumerates company design systems"
+    }
+   ]
+  },
+  {
+   "kind": "retro and themed novelty CSS",
+   "why": "Retro-OS and themed kits are hobby projects distributed via npm and unpkg, rarely mirrored on cdnjs and seldom given Wikipedia articles.",
+   "answers": [
+    {
+     "name": "98.css",
+     "aliases": [
+      "98css",
+      "Windows 98 CSS"
+     ]
+    },
+    {
+     "name": "XP.css",
+     "aliases": [
+      "xpcss"
+     ]
+    },
+    {
+     "name": "7.css",
+     "aliases": [
+      "7css"
+     ]
+    },
+    {
+     "name": "NES.css",
+     "aliases": [
+      "nescss"
+     ]
+    },
+    {
+     "name": "system.css",
+     "aliases": [
+      "systemcss"
+     ]
+    },
+    {
+     "name": "PaperCSS",
+     "aliases": [
+      "paper css",
+      "papercss"
+     ]
+    },
+    {
+     "name": "Terminal CSS",
+     "aliases": [
+      "terminal.css"
+     ]
+    },
+    {
+     "name": "TuiCss",
+     "aliases": [
+      "tui css",
+      "tuicss"
+     ]
+    },
+    {
+     "name": "Hack",
+     "aliases": [
+      "hack.css",
+      "hackcss"
+     ]
+    },
+    {
+     "name": "augmented-ui",
+     "aliases": [
+      "augmented ui"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matt-auckland/retro-css",
+     "path": "README.md",
+     "why": "curated list of retro-themed CSS frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "README.md",
+     "why": "includes specialised and themed kits"
+    }
+   ]
+  },
+  {
+   "kind": "non-English-origin frameworks",
+   "why": "Chinese, Portuguese, German and Russian kits are documented and distributed in their own languages and on local CDNs, so English-language cdnjs and Wikipedia miss them.",
+   "answers": [
+    {
+     "name": "Layui",
+     "aliases": [
+      "layui"
+     ]
+    },
+    {
+     "name": "WeUI",
+     "aliases": [
+      "weui"
+     ]
+    },
+    {
+     "name": "Amaze UI",
+     "aliases": [
+      "AmazeUI"
+     ]
+    },
+    {
+     "name": "Frozen UI",
+     "aliases": [
+      "FrozenUI"
+     ]
+    },
+    {
+     "name": "SUI Mobile",
+     "aliases": [
+      "SUI"
+     ]
+    },
+    {
+     "name": "Ink",
+     "aliases": [
+      "Ink Interface Kit",
+      "SAPO Ink"
+     ]
+    },
+    {
+     "name": "YAML",
+     "aliases": [
+      "Yet Another Multicolumn Layout"
+     ]
+    },
+    {
+     "name": "Kube",
+     "aliases": [
+      "Kube CSS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "README.md",
+     "why": "broad general-purpose framework list"
+    }
+   ]
+  },
+  {
+   "kind": "recent frameworks (2022 onward)",
+   "why": "New projects lag in getting cdnjs mirrors and Wikipedia notability, so the harvest is skewed to older names.",
+   "answers": [
+    {
+     "name": "Pico CSS",
+     "aliases": [
+      "Pico",
+      "picocss"
+     ]
+    },
+    {
+     "name": "Open Props",
+     "aliases": [
+      "open-props"
+     ]
+    },
+    {
+     "name": "Beer CSS",
+     "aliases": [
+      "beercss"
+     ]
+    },
+    {
+     "name": "UnoCSS",
+     "aliases": [
+      "Uno CSS"
+     ]
+    },
+    {
+     "name": "Franken UI",
+     "aliases": [
+      "frankenui"
+     ]
+    },
+    {
+     "name": "Basecoat",
+     "aliases": [
+      "Basecoat UI"
+     ]
+    },
+    {
+     "name": "Pollen",
+     "aliases": [
+      "pollen-css"
+     ]
+    },
+    {
+     "name": "WebTUI",
+     "aliases": [
+      "webtui"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "README.md",
+     "why": "actively maintained list that adds new frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "mobile and hybrid-app CSS kits",
+   "why": "Phone-app UI kits from the hybrid-app era are categorised as mobile frameworks, not CSS frameworks, on Wikipedia.",
+   "answers": [
+    {
+     "name": "Ratchet",
+     "aliases": [
+      "Ratchet CSS"
+     ]
+    },
+    {
+     "name": "Topcoat",
+     "aliases": [
+      "topcoat"
+     ]
+    },
+    {
+     "name": "Onsen UI",
+     "aliases": [
+      "OnsenUI"
+     ]
+    },
+    {
+     "name": "Framework7",
+     "aliases": [
+      "F7"
+     ]
+    },
+    {
+     "name": "jQuery Mobile",
+     "aliases": [
+      "jQM"
+     ]
+    },
+    {
+     "name": "ChocolateChip-UI",
+     "aliases": [
+      "ChocolateChip UI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile web",
+     "path": "",
+     "why": "covers mobile web UI frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "README.md",
+     "why": "lists mobile-focused kits"
+    }
+   ]
+  }
+ ]
+}

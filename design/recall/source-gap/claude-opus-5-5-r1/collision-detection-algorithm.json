@@ -1,0 +1,431 @@
+{
+ "cid": "collision-detection-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Academic collision libraries named by project",
+   "why": "The sources are current engine codebases, so the 1990s–2000s research packages people name as the method (UNC GAMMA, Terdiman, van den Bergen) do not appear.",
+   "answers": [
+    {
+     "name": "I-COLLIDE",
+     "aliases": [
+      "ICOLLIDE"
+     ]
+    },
+    {
+     "name": "V-COLLIDE",
+     "aliases": [
+      "VCOLLIDE"
+     ]
+    },
+    {
+     "name": "RAPID",
+     "aliases": [
+      "RAPID OBBTree"
+     ]
+    },
+    {
+     "name": "PQP",
+     "aliases": [
+      "Proximity Query Package"
+     ]
+    },
+    {
+     "name": "SWIFT++",
+     "aliases": [
+      "SWIFT"
+     ]
+    },
+    {
+     "name": "SOLID",
+     "aliases": [
+      "Software Library for Interference Detection"
+     ]
+    },
+    {
+     "name": "OPCODE",
+     "aliases": [
+      "Optimized Collision Detection"
+     ]
+    },
+    {
+     "name": "H-COLLIDE",
+     "aliases": [
+      "HCOLLIDE"
+     ]
+    },
+    {
+     "name": "Q-COLLIDE",
+     "aliases": [
+      "QCOLLIDE"
+     ]
+    },
+    {
+     "name": "CULLIDE",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gamma.cs.unc.edu/research/collision/",
+     "path": "",
+     "why": "UNC GAMMA index of its collision packages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Collision_detection",
+     "path": "",
+     "why": "names libraries and classic methods"
+    }
+   ]
+  },
+  {
+   "kind": "Continuous and robust CCD algorithms from graphics research",
+   "why": "The engine sources ship one or two TOI routines, so the families benchmarked for cloth and simulation papers are missing.",
+   "answers": [
+    {
+     "name": "Tight Inclusion",
+     "aliases": [
+      "Tight-Inclusion CCD",
+      "TI CCD"
+     ]
+    },
+    {
+     "name": "Conservative advancement",
+     "aliases": [
+      "CA"
+     ]
+    },
+    {
+     "name": "C2A",
+     "aliases": [
+      "Controlled conservative advancement"
+     ]
+    },
+    {
+     "name": "Bernstein sign classification",
+     "aliases": [
+      "BSC"
+     ]
+    },
+    {
+     "name": "Rational root parity",
+     "aliases": [
+      "RRP"
+     ]
+    },
+    {
+     "name": "Minimum separation root parity",
+     "aliases": [
+      "MSRP"
+     ]
+    },
+    {
+     "name": "Interval root finder",
+     "aliases": [
+      "IRF",
+      "interval root finding CCD"
+     ]
+    },
+    {
+     "name": "TightCCD",
+     "aliases": [
+      "Tight CCD"
+     ]
+    },
+    {
+     "name": "Provot's cubic CCD",
+     "aliases": [
+      "cubic coplanarity test"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Continuous-Collision-Detection/CCD-Wrapper",
+     "path": "README.md",
+     "why": "benchmark lists the CCD methods it compares"
+    },
+    {
+     "kind": "github",
+     "ref": "Continuous-Collision-Detection/Tight-Inclusion",
+     "path": "README.md",
+     "why": "the Tight Inclusion method and related work"
+    }
+   ]
+  },
+  {
+   "kind": "Bounding volume hierarchy variants",
+   "why": "The broadphase listings show container classes, not the named hierarchy types used for narrow-phase mesh culling.",
+   "answers": [
+    {
+     "name": "OBBTree",
+     "aliases": [
+      "OBB tree"
+     ]
+    },
+    {
+     "name": "k-DOP tree",
+     "aliases": [
+      "k-DOP hierarchy",
+      "discrete oriented polytope tree"
+     ]
+    },
+    {
+     "name": "Sphere tree",
+     "aliases": [
+      "sphere hierarchy"
+     ]
+    },
+    {
+     "name": "RSS tree",
+     "aliases": [
+      "rectangle swept sphere hierarchy"
+     ]
+    },
+    {
+     "name": "Loose octree",
+     "aliases": [
+      "loose octrees"
+     ]
+    },
+    {
+     "name": "BSP tree",
+     "aliases": [
+      "binary space partitioning"
+     ]
+    },
+    {
+     "name": "Bounding interval hierarchy",
+     "aliases": [
+      "BIH"
+     ]
+    },
+    {
+     "name": "Hierarchical grid",
+     "aliases": [
+      "hgrid",
+      "hierarchical spatial hash"
+     ]
+    },
+    {
+     "name": "R-tree",
+     "aliases": [
+      "Rtree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "flexible-collision-library/fcl",
+     "path": "include/fcl/math/bv",
+     "why": "FCL's bounding-volume hierarchy types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.json",
+     "path": "",
+     "why": "space-partitioning trees"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial-engine broad-phase variants",
+   "why": "Proprietary or vendor engines (PhysX, Havok) are not in the listed repos, so their named pruning schemes are missed.",
+   "answers": [
+    {
+     "name": "Multi box pruning",
+     "aliases": [
+      "MBP"
+     ]
+    },
+    {
+     "name": "Automatic box pruning",
+     "aliases": [
+      "ABP"
+     ]
+    },
+    {
+     "name": "Box pruning",
+     "aliases": [
+      "Terdiman box pruning"
+     ]
+    },
+    {
+     "name": "Incremental sweep and prune",
+     "aliases": [
+      "incremental SAP"
+     ]
+    },
+    {
+     "name": "Multi-SAP",
+     "aliases": [
+      "multiple sweep and prune"
+     ]
+    },
+    {
+     "name": "BVTT front tracking",
+     "aliases": [
+      "bounding volume test tree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NVIDIA-Omniverse/PhysX",
+     "path": "physx/source/lowlevelaabb/src",
+     "why": "BpBroadPhaseMBP / ABP / SAP sources"
+    }
+   ]
+  },
+  {
+   "kind": "Classic feature-tracking and polytope distance algorithms",
+   "why": "Modern codebases only implement GJK/EPA/MPR, so older distance and closest-feature methods are absent.",
+   "answers": [
+    {
+     "name": "Lin–Canny",
+     "aliases": [
+      "Lin-Canny closest features"
+     ]
+    },
+    {
+     "name": "V-Clip",
+     "aliases": [
+      "Voronoi clip"
+     ]
+    },
+    {
+     "name": "Dobkin–Kirkpatrick hierarchy",
+     "aliases": [
+      "Dobkin-Kirkpatrick"
+     ]
+    },
+    {
+     "name": "Enhanced GJK",
+     "aliases": [
+      "EGJK"
+     ]
+    },
+    {
+     "name": "H-Walk",
+     "aliases": [
+      "hierarchical walk"
+     ]
+    },
+    {
+     "name": "DEEP",
+     "aliases": [
+      "Dual-space Expansion for Estimating Penetration depth"
+     ]
+    },
+    {
+     "name": "Chung–Wang algorithm",
+     "aliases": [
+      "Chung-Wang separating vector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Collision_detection",
+     "path": "",
+     "why": "history section on closest-feature methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gamma.cs.unc.edu/research/collision/",
+     "path": "",
+     "why": "links DEEP, H-Walk, Lin–Canny"
+    }
+   ]
+  },
+  {
+   "kind": "Image-space, GPU and distance-field methods",
+   "why": "The CPU physics engines listed do not ship rasterization or field-based collision schemes from graphics research.",
+   "answers": [
+    {
+     "name": "Signed distance field collision",
+     "aliases": [
+      "SDF collision"
+     ]
+    },
+    {
+     "name": "Layered depth images",
+     "aliases": [
+      "LDI collision"
+     ]
+    },
+    {
+     "name": "Normal cone culling",
+     "aliases": [
+      "normal cones"
+     ]
+    },
+    {
+     "name": "Representative triangles",
+     "aliases": [
+      "R-Triangles"
+     ]
+    },
+    {
+     "name": "Image-space collision detection",
+     "aliases": [
+      "image-based collision"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gamma.cs.unc.edu/research/collision/",
+     "path": "",
+     "why": "GPU and self-collision projects"
+    }
+   ]
+  },
+  {
+   "kind": "Computational-geometry polygon intersection algorithms",
+   "why": "Physics engines do not include textbook polygon and segment intersection algorithms.",
+   "answers": [
+    {
+     "name": "Shamos–Hoey algorithm",
+     "aliases": [
+      "Shamos-Hoey"
+     ]
+    },
+    {
+     "name": "Bentley–Ottmann algorithm",
+     "aliases": [
+      "Bentley-Ottmann"
+     ]
+    },
+    {
+     "name": "O'Rourke convex polygon intersection",
+     "aliases": [
+      "O'Rourke-Chien-Olson-Naddor"
+     ]
+    },
+    {
+     "name": "Chazelle–Dobkin intersection",
+     "aliases": [
+      "Chazelle-Dobkin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "computational geometry section"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "cid": "scheduling-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "cluster, datacenter and ML-job scheduling algorithms from papers and big-data systems",
+   "why": "The sources are kernel trees and Wikipedia OS categories, so they hold almost nothing from Hadoop, Spark, Mesos or GPU-cluster research.",
+   "answers": [
+    {
+     "name": "delay scheduling",
+     "aliases": []
+    },
+    {
+     "name": "Capacity Scheduler",
+     "aliases": [
+      "YARN Capacity Scheduler"
+     ]
+    },
+    {
+     "name": "Hadoop Fair Scheduler",
+     "aliases": [
+      "YARN Fair Scheduler"
+     ]
+    },
+    {
+     "name": "Quincy",
+     "aliases": [
+      "Quincy scheduler"
+     ]
+    },
+    {
+     "name": "Sparrow",
+     "aliases": [
+      "batch sampling",
+      "Sparrow scheduler"
+     ]
+    },
+    {
+     "name": "EASY backfilling",
+     "aliases": [
+      "aggressive backfilling"
+     ]
+    },
+    {
+     "name": "conservative backfilling",
+     "aliases": []
+    },
+    {
+     "name": "Tetris",
+     "aliases": [
+      "Tetris scheduler"
+     ]
+    },
+    {
+     "name": "Tiresias",
+     "aliases": []
+    },
+    {
+     "name": "Gavel",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/hadoop",
+     "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-resourcemanager/src/main/java/org/apache/hadoop/yarn/server/resourcemanager/scheduler",
+     "why": "capacity, fair and fifo scheduler dirs"
+    },
+    {
+     "kind": "github",
+     "ref": "SchedMD/slurm",
+     "path": "src/plugins/sched",
+     "why": "backfill and builtin scheduling plugins"
+    }
+   ]
+  },
+  {
+   "kind": "multiprocessor and server-based real-time algorithms",
+   "why": "Mainline Linux ships only SCHED_DEADLINE and fixed priority, and the Wikipedia category is thin on research global, partitioned and Pfair schemes.",
+   "answers": [
+    {
+     "name": "Pfair",
+     "aliases": [
+      "proportionate fair"
+     ]
+    },
+    {
+     "name": "PD2",
+     "aliases": [
+      "PD^2"
+     ]
+    },
+    {
+     "name": "global EDF",
+     "aliases": [
+      "G-EDF",
+      "GSN-EDF"
+     ]
+    },
+    {
+     "name": "partitioned EDF",
+     "aliases": [
+      "P-EDF",
+      "PSN-EDF"
+     ]
+    },
+    {
+     "name": "clustered EDF",
+     "aliases": [
+      "C-EDF"
+     ]
+    },
+    {
+     "name": "LLREF",
+     "aliases": []
+    },
+    {
+     "name": "RUN",
+     "aliases": [
+      "Reduction to Uniprocessor"
+     ]
+    },
+    {
+     "name": "constant bandwidth server",
+     "aliases": [
+      "CBS"
+     ]
+    },
+    {
+     "name": "sporadic server",
+     "aliases": []
+    },
+    {
+     "name": "EDF-VD",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "LITMUS-RT/litmus-rt",
+     "path": "litmus",
+     "why": "sched_pfair.c, sched_gsn_edf.c, sched_psn_edf.c, sched_cedf.c"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/scheduler/sched-deadline.rst",
+     "path": "",
+     "why": "names CBS and global EDF"
+    }
+   ]
+  },
+  {
+   "kind": "hypervisor vCPU schedulers",
+   "why": "No hypervisor source tree is in the plan, so Xen, Hyper-V and VMware schedulers are invisible.",
+   "answers": [
+    {
+     "name": "Xen credit scheduler",
+     "aliases": [
+      "credit scheduler"
+     ]
+    },
+    {
+     "name": "Credit2",
+     "aliases": [
+      "credit2 scheduler"
+     ]
+    },
+    {
+     "name": "RTDS",
+     "aliases": [
+      "Real-Time Deferrable Server"
+     ]
+    },
+    {
+     "name": "ARINC 653 scheduler",
+     "aliases": [
+      "ARINC653"
+     ]
+    },
+    {
+     "name": "Xen null scheduler",
+     "aliases": [
+      "null scheduler"
+     ]
+    },
+    {
+     "name": "SEDF",
+     "aliases": [
+      "simple EDF"
+     ]
+    },
+    {
+     "name": "Hyper-V core scheduler",
+     "aliases": [
+      "core scheduler"
+     ]
+    },
+    {
+     "name": "Hyper-V classic scheduler",
+     "aliases": [
+      "classic scheduler"
+     ]
+    },
+    {
+     "name": "relaxed co-scheduling",
+     "aliases": [
+      "relaxed coscheduling"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xen-project/xen",
+     "path": "xen/common/sched",
+     "why": "credit.c, credit2.c, rt.c, arinc653.c, null.c"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/manage-hyper-v-scheduler-types",
+     "path": "",
+     "why": "classic, core and root schedulers"
+    }
+   ]
+  },
+  {
+   "kind": "XNU and illumos/Solaris schedulers and scheduling classes",
+   "why": "The trees list covers kernel, FreeBSD and Windows only, although xnu and illumos-gate sit unharvested in the corpora.",
+   "answers": [
+    {
+     "name": "Clutch scheduler",
+     "aliases": [
+      "clutch"
+     ]
+    },
+    {
+     "name": "Edge scheduler",
+     "aliases": [
+      "edge"
+     ]
+    },
+    {
+     "name": "group ratio round robin",
+     "aliases": [
+      "GRRR"
+     ]
+    },
+    {
+     "name": "multiq scheduler",
+     "aliases": [
+      "sched_multiq"
+     ]
+    },
+    {
+     "name": "dualq scheduler",
+     "aliases": [
+      "sched_dualq"
+     ]
+    },
+    {
+     "name": "fair share scheduler (Solaris)",
+     "aliases": [
+      "FSS"
+     ]
+    },
+    {
+     "name": "time-sharing class",
+     "aliases": [
+      "TS"
+     ]
+    },
+    {
+     "name": "interactive class",
+     "aliases": [
+      "IA"
+     ]
+    },
+    {
+     "name": "fixed-priority class",
+     "aliases": [
+      "FX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/xnu/osfmk/kern",
+     "path": "",
+     "why": "sched_clutch.c, sched_grrr.c, sched_multiq.c, sched_dualq.c, sched_amp.c"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/uts/common/disp",
+     "path": "",
+     "why": "ts.c, fss.c, fx.c, rt.c scheduling classes"
+    }
+   ]
+  },
+  {
+   "kind": "fair-queueing variants from networking papers",
+   "why": "Linux qdiscs and the Network scheduler page cover implemented disciplines, not the paper-era family of GPS approximations.",
+   "answers": [
+    {
+     "name": "WF2Q",
+     "aliases": [
+      "worst-case fair weighted fair queueing"
+     ]
+    },
+    {
+     "name": "WF2Q+",
+     "aliases": []
+    },
+    {
+     "name": "self-clocked fair queueing",
+     "aliases": [
+      "SCFQ"
+     ]
+    },
+    {
+     "name": "start-time fair queueing",
+     "aliases": [
+      "SFQ (start-time)"
+     ]
+    },
+    {
+     "name": "virtual clock",
+     "aliases": [
+      "VirtualClock"
+     ]
+    },
+    {
+     "name": "core-stateless fair queueing",
+     "aliases": [
+      "CSFQ"
+     ]
+    },
+    {
+     "name": "generalized processor sharing",
+     "aliases": [
+      "GPS"
+     ]
+    },
+    {
+     "name": "frame-based fair queueing",
+     "aliases": [
+      "FFQ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fair_queuing",
+     "path": "",
+     "why": "lists FQ variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Generalized_processor_sharing",
+     "path": "",
+     "why": "lists GPS approximations"
+    }
+   ]
+  },
+  {
+   "kind": "out-of-tree Linux CPU scheduler patchsets",
+   "why": "Only torvalds/linux and sched-ext are harvested, so patchsets that never merged (or predate CFS) are missed.",
+   "answers": [
+    {
+     "name": "PDS",
+     "aliases": [
+      "Priority and Deadline based Skiplist"
+     ]
+    },
+    {
+     "name": "BMQ",
+     "aliases": [
+      "BitMap Queue"
+     ]
+    },
+    {
+     "name": "Project C",
+     "aliases": []
+    },
+    {
+     "name": "BORE",
+     "aliases": [
+      "Burst-Oriented Response Enhancer"
+     ]
+    },
+    {
+     "name": "CacULE",
+     "aliases": []
+    },
+    {
+     "name": "TT scheduler",
+     "aliases": [
+      "Task Type scheduler"
+     ]
+    },
+    {
+     "name": "RSDL",
+     "aliases": [
+      "Rotating Staircase Deadline"
+     ]
+    },
+    {
+     "name": "Staircase Deadline",
+     "aliases": [
+      "SD scheduler"
+     ]
+    },
+    {
+     "name": "Staircase scheduler",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Brain_Fuck_Scheduler",
+     "path": "",
+     "why": "history of con kolivas schedulers"
+    },
+    {
+     "kind": "github",
+     "ref": "firelzrd/bore-scheduler",
+     "path": "",
+     "why": "BORE patchset"
+    },
+    {
+     "kind": "github",
+     "ref": "hamadmarri/cacule-cpu-scheduler",
+     "path": "",
+     "why": "CacULE patchset"
+    }
+   ]
+  },
+  {
+   "kind": "removed and Android-kernel I/O schedulers",
+   "why": "The current block/ listing drops legacy single-queue elevators, and Android custom-kernel schedulers were never in mainline.",
+   "answers": [
+    {
+     "name": "anticipatory scheduler",
+     "aliases": [
+      "AS",
+      "anticipatory scheduling"
+     ]
+    },
+    {
+     "name": "SIO",
+     "aliases": [
+      "Simple I/O"
+     ]
+    },
+    {
+     "name": "ROW",
+     "aliases": [
+      "Read Over Write"
+     ]
+    },
+    {
+     "name": "FIOPS",
+     "aliases": []
+    },
+    {
+     "name": "Zen I/O scheduler",
+     "aliases": [
+      "zen"
+     ]
+    },
+    {
+     "name": "Maple",
+     "aliases": [
+      "maple I/O scheduler"
+     ]
+    },
+    {
+     "name": "VR",
+     "aliases": [
+      "V(R)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/torvalds/linux/tree/v4.20/block",
+     "path": "",
+     "why": "legacy cfq, deadline, noop iosched files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Anticipatory_scheduling",
+     "path": "",
+     "why": "anticipatory scheduler"
+    }
+   ]
+  },
+  {
+   "kind": "language runtime and task-parallel schedulers",
+   "why": "Runtime sources (Go, OpenJDK, BEAM, Tokio) are not in the harvest plan, even though golang and openjdk are local corpora.",
+   "answers": [
+    {
+     "name": "Go scheduler",
+     "aliases": [
+      "GMP",
+      "Go runtime scheduler"
+     ]
+    },
+    {
+     "name": "BEAM scheduler",
+     "aliases": [
+      "Erlang scheduler",
+      "reduction-based scheduling"
+     ]
+    },
+    {
+     "name": "Tokio scheduler",
+     "aliases": [
+      "Tokio work-stealing scheduler"
+     ]
+    },
+    {
+     "name": "ForkJoinPool",
+     "aliases": [
+      "fork/join work stealing"
+     ]
+    },
+    {
+     "name": "work-first",
+     "aliases": [
+      "work-first scheduling"
+     ]
+    },
+    {
+     "name": "help-first",
+     "aliases": [
+      "help-first scheduling"
+     ]
+    },
+    {
+     "name": "parallel depth-first scheduling",
+     "aliases": [
+      "PDF scheduling"
+     ]
+    },
+    {
+     "name": "hill climbing",
+     "aliases": [
+      ".NET thread pool hill climbing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/src/runtime/proc.go",
+     "path": "",
+     "why": "Go scheduler design comments"
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk/src/java.base/share/classes/java/util/concurrent/ForkJoinPool.java",
+     "path": "",
+     "why": "work-stealing pool"
+    }
+   ]
+  }
+ ]
+}

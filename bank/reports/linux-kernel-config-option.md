@@ -380,3 +380,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-kernel-config-option.md: 0.
 - Left for you in the Inbox: 86 (86 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:11 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 0/1; flagged (stayed in the Inbox): CONFIG_KALLSYMS (This is the CONFIG_ symbol itself, which the scope rules out as its own answer. The feature is named 'kallsyms' (kernel symbol table), so the symbol form is an alias of that and not a separate entry. The lkddb listing shows the symbol exists, but the answer should be the feature name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-kernel-config-option.md: 0.
+- Left for you in the Inbox: 86 (86 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

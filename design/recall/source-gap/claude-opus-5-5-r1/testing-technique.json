@@ -1,0 +1,456 @@
+{
+ "cid": "testing-technique",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Formal test-design techniques from ISTQB and ISO 29119-4",
+   "why": "Wiki category pages and source trees name test levels and tools, but standards-only design methods rarely have their own article or appear in code.",
+   "answers": [
+    {
+     "name": "cause-effect graphing",
+     "aliases": [
+      "cause-effect graph",
+      "cause effect testing"
+     ]
+    },
+    {
+     "name": "classification tree method",
+     "aliases": [
+      "classification tree testing"
+     ]
+    },
+    {
+     "name": "category-partition method",
+     "aliases": [
+      "category partition testing"
+     ]
+    },
+    {
+     "name": "error guessing",
+     "aliases": []
+    },
+    {
+     "name": "use case testing",
+     "aliases": [
+      "use-case based testing"
+     ]
+    },
+    {
+     "name": "orthogonal array testing",
+     "aliases": [
+      "OATS",
+      "orthogonal array testing strategy"
+     ]
+    },
+    {
+     "name": "domain testing",
+     "aliases": [
+      "domain analysis testing"
+     ]
+    },
+    {
+     "name": "syntax testing",
+     "aliases": []
+    },
+    {
+     "name": "checklist-based testing",
+     "aliases": []
+    },
+    {
+     "name": "scenario testing",
+     "aliases": [
+      "scenario-based testing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://glossary.istqb.org/en_US/search",
+     "path": "",
+     "why": "ISTQB glossary lists every named design technique"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Test_design",
+     "path": "",
+     "why": "links named design methods"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "older testing method entries"
+    }
+   ]
+  },
+  {
+   "kind": "Fine-grained coverage criteria",
+   "why": "Coverage criteria are named in textbooks and papers, not as wiki categories or as words in source trees.",
+   "answers": [
+    {
+     "name": "decision coverage",
+     "aliases": [
+      "DC"
+     ]
+    },
+    {
+     "name": "condition coverage",
+     "aliases": [
+      "predicate coverage"
+     ]
+    },
+    {
+     "name": "condition/decision coverage",
+     "aliases": [
+      "C/DC"
+     ]
+    },
+    {
+     "name": "multiple condition coverage",
+     "aliases": [
+      "MCC"
+     ]
+    },
+    {
+     "name": "LCSAJ coverage",
+     "aliases": [
+      "linear code sequence and jump"
+     ]
+    },
+    {
+     "name": "data-flow testing",
+     "aliases": [
+      "def-use coverage",
+      "all-uses coverage",
+      "all-defs coverage"
+     ]
+    },
+    {
+     "name": "function coverage",
+     "aliases": []
+    },
+    {
+     "name": "loop coverage",
+     "aliases": [
+      "loop testing"
+     ]
+    },
+    {
+     "name": "basis path testing",
+     "aliases": [
+      "McCabe path testing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code_coverage",
+     "path": "",
+     "why": "enumerates coverage criteria"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Modified_condition/decision_coverage",
+     "path": "",
+     "why": "related condition criteria"
+    }
+   ]
+  },
+  {
+   "kind": "Security testing techniques",
+   "why": "The pipeline heads lack 'analysis' and 'scanning', and security methods sit under security categories rather than Category:Software testing.",
+   "answers": [
+    {
+     "name": "penetration testing",
+     "aliases": [
+      "pen testing",
+      "pentest",
+      "ethical hacking"
+     ]
+    },
+    {
+     "name": "dynamic application security testing",
+     "aliases": [
+      "DAST"
+     ]
+    },
+    {
+     "name": "static application security testing",
+     "aliases": [
+      "SAST"
+     ]
+    },
+    {
+     "name": "interactive application security testing",
+     "aliases": [
+      "IAST"
+     ]
+    },
+    {
+     "name": "red teaming",
+     "aliases": [
+      "red team exercise"
+     ]
+    },
+    {
+     "name": "vulnerability scanning",
+     "aliases": [
+      "vulnerability assessment"
+     ]
+    },
+    {
+     "name": "coverage-guided fuzzing",
+     "aliases": [
+      "greybox fuzzing"
+     ]
+    },
+    {
+     "name": "grammar-based fuzzing",
+     "aliases": [
+      "generation-based fuzzing"
+     ]
+    },
+    {
+     "name": "taint analysis",
+     "aliases": [
+      "dynamic taint analysis"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "enaqx/awesome-pentest",
+     "path": "README.md",
+     "why": "pentest methods"
+    },
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "fuzzing variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://owasp.org/www-project-web-security-testing-guide/",
+     "path": "",
+     "why": "OWASP testing methods"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed-system and concurrency testing",
+   "why": "These newer practices come from blogs and papers (Jepsen, FoundationDB), not from wiki categories, and kernel trees name the tools instead.",
+   "answers": [
+    {
+     "name": "deterministic simulation testing",
+     "aliases": [
+      "DST",
+      "simulation testing"
+     ]
+    },
+    {
+     "name": "linearizability checking",
+     "aliases": [
+      "linearizability testing"
+     ]
+    },
+    {
+     "name": "systematic concurrency testing",
+     "aliases": [
+      "stateless model checking"
+     ]
+    },
+    {
+     "name": "record and replay testing",
+     "aliases": [
+      "record-replay"
+     ]
+    },
+    {
+     "name": "network partition testing",
+     "aliases": [
+      "partition testing"
+     ]
+    },
+    {
+     "name": "schedule fuzzing",
+     "aliases": [
+      "thread interleaving fuzzing"
+     ]
+    },
+    {
+     "name": "lightweight formal methods",
+     "aliases": []
+    },
+    {
+     "name": "game day",
+     "aliases": [
+      "gameday"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "asatarin/testing-distributed-systems",
+     "path": "README.md",
+     "why": "catalogue of distributed testing methods"
+    },
+    {
+     "kind": "github",
+     "ref": "dastergon/awesome-chaos-engineering",
+     "path": "README.md",
+     "why": "resilience testing practices"
+    }
+   ]
+  },
+  {
+   "kind": "Modern service and UI verification practices",
+   "why": "These practice names come from industry blogs and framework docs, and their wiki articles are missing or sit outside Category:Software testing.",
+   "answers": [
+    {
+     "name": "contract testing",
+     "aliases": [
+      "consumer-driven contract testing",
+      "CDC testing"
+     ]
+    },
+    {
+     "name": "snapshot testing",
+     "aliases": []
+    },
+    {
+     "name": "visual regression testing",
+     "aliases": [
+      "screenshot testing"
+     ]
+    },
+    {
+     "name": "shadow testing",
+     "aliases": [
+      "traffic mirroring",
+      "dark launching"
+     ]
+    },
+    {
+     "name": "synthetic monitoring",
+     "aliases": [
+      "synthetic testing"
+     ]
+    },
+    {
+     "name": "testing in production",
+     "aliases": [
+      "TiP"
+     ]
+    },
+    {
+     "name": "end-to-end testing",
+     "aliases": [
+      "E2E testing"
+     ]
+    },
+    {
+     "name": "component testing",
+     "aliases": []
+    },
+    {
+     "name": "acceptance test-driven development",
+     "aliases": [
+      "ATDD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "TheJambo/awesome-testing",
+     "path": "README.md",
+     "why": "modern practice list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/testing/",
+     "path": "",
+     "why": "names contract, snapshot and related practices"
+    }
+   ]
+  },
+  {
+   "kind": "Non-functional quality testing types",
+   "why": "These types are named in QA practice and in ISO 25010-based syllabi, but source trees never mention them and the wiki category is sparse here.",
+   "answers": [
+    {
+     "name": "usability testing",
+     "aliases": []
+    },
+    {
+     "name": "accessibility testing",
+     "aliases": [
+      "a11y testing"
+     ]
+    },
+    {
+     "name": "localization testing",
+     "aliases": [
+      "l10n testing"
+     ]
+    },
+    {
+     "name": "internationalization testing",
+     "aliases": [
+      "i18n testing"
+     ]
+    },
+    {
+     "name": "compatibility testing",
+     "aliases": []
+    },
+    {
+     "name": "cross-browser testing",
+     "aliases": []
+    },
+    {
+     "name": "installation testing",
+     "aliases": []
+    },
+    {
+     "name": "monkey testing",
+     "aliases": [
+      "random monkey testing"
+     ]
+    },
+    {
+     "name": "hallway testing",
+     "aliases": [
+      "hallway usability testing"
+     ]
+    },
+    {
+     "name": "recovery testing",
+     "aliases": [
+      "failover testing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Software_testing",
+     "path": "",
+     "why": "section on testing types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://glossary.istqb.org/en_US/search",
+     "path": "",
+     "why": "non-functional test types"
+    }
+   ]
+  }
+ ]
+}

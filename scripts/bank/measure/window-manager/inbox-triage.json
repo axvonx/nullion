@@ -28,6 +28,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "GNOME's Mutter-based compositor that manages windows; listed among X window managers"
+  },
+  {
+   "first_why": "GNOME Shell is the shell; its window manager is Mutter. Owner should rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:26 UTC",
+   "why": "GNOME's Mutter-based compositor that manages windows; listed among X window managers"
   }
  ],
  "Mir": [
@@ -102,6 +112,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "UDE ships its own window manager; Arch lists it among window managers"
+  },
+  {
+   "first_why": "UDE is Ultimate Desktop Environment, a desktop with its own WM; entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:26 UTC",
+   "why": "UDE ships its own window manager; Arch lists it among window managers"
   }
  ],
  "Way Cooler": [
@@ -133,6 +153,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "ZWM is a real listed X window manager; the trailing colon is incidental"
+  },
+  {
+   "first_why": "ZWM is listed on xwinman others page, but name has trailing colon; likely real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:26 UTC",
+   "why": "ZWM is a real listed X window manager; the trailing colon is incidental"
   }
  ],
  "https://github.com/codic12/worm": [
@@ -154,6 +184,16 @@
    "run": "precision check 3/3",
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
+   "why": "worm, a real X11 window manager; store it under the name worm"
+  },
+  {
+   "first_why": "worm is a real X11 WM by codic12, but entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:26 UTC",
    "why": "worm, a real X11 window manager; store it under the name worm"
   }
  ],
@@ -177,6 +217,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "pila, a Wayland compositor listed on Arch Wayland page; store it as pila"
+  },
+  {
+   "first_why": "Pila is a Wayland compositor, but entry is a URL; name needs confirming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:26 UTC",
+   "why": "pila, a Wayland compositor listed on Arch Wayland page; store it as pila"
   }
  ],
  "https://github.com/jcs/progman": [
@@ -199,6 +249,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "progman, a real X11 window manager by jcs; store it as progman"
+  },
+  {
+   "first_why": "progman is a real X11 WM by jcs, but entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:26 UTC",
+   "why": "progman, a real X11 window manager by jcs; store it as progman"
   }
  ],
  "https://github.com/mangowm/mango": [
@@ -220,6 +280,16 @@
    "run": "precision check 3/3",
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
+   "why": "mango (mangowc), a Wayland tiling compositor; store it as mango"
+  },
+  {
+   "first_why": "Mango (mangowc) is a Wayland compositor; entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:26 UTC",
    "why": "mango (mangowc), a Wayland tiling compositor; store it as mango"
   }
  ],

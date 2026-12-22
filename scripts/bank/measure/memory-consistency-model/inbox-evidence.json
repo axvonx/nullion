@@ -1,4 +1,12 @@
 {
+ ".NET memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CLI memory model, CLR memory model, ECMA-335 memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ARMv7": [
   {
    "source": "https://en.wikipedia.org/wiki/Memory_ordering",
@@ -23,6 +31,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Chapel memory consistency model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chapel MCM, Chapel memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DRF-0": [
   {
    "source": "model memory",
@@ -43,6 +59,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "DRFx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DRFx memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dag consistency": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cilk dag consistency, dag-consistent shared memory",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Delayed consistency": [
@@ -72,6 +104,24 @@
    "under": "Wikipedia Category:Consistency models (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Consistency_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Delta consistency",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called delta-consistency",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Flat model": [
@@ -88,6 +138,92 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ARM Flowing model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called General Atomic Memory Model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 370 memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IBM 370, IBM System/370 memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM System/370 memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IBM 370",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kotlin memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kotlin/Native memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Local DRF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LDRF, local data race freedom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MIPS memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MIPS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPI RMA memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MPI one-sided memory model, MPI-3 RMA memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Metal memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MSL memory model, Metal Shading Language memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Modular relaxed dependencies": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MRD, MRDC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ORC11": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called operational RC11, ownership RC11",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenMP memory model": [
@@ -96,6 +232,68 @@
    "text": "OpenMP",
    "via": "authority-finds.py (memory-consistency-model.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OpenSHMEM memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SHMEM memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PA-RISC memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HPPA memory model, PA-RISC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PLpc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PLpc memory model, properly labeled pc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "POP model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called partial order propagation model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pomsets with preconditions": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PwP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Promising 2.0": [
+  {
+   "source": "github:weakmemory/imm README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PS 2.0, PS2, promising semantics 2.0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Promising-ARM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Promising-ARM/RISC-V, promising ARM model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Properly labeled models": [
@@ -114,12 +312,72 @@
    "when": "2026-12-21"
   }
  ],
+ "SYCL memory model": [
+  {
+   "source": "url:https://registry.khronos.org/SYCL/specs/sycl-2020/html/sycl-2020.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SYCL 2020 memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Strong release-acquire": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SRA, strong release/acquire",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Titanium memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Titanium consistency model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UPC memory consistency model": [
   {
    "source": "https://en.wikipedia.org/wiki/Consistency_model",
    "text": "A Proposal for a UPC Memory Consistency Model",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WeakestMO": [
+  {
+   "source": "github:weakmemory/imm README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called weakest memory model, weakestmo memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebGPU memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WGSL memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "view-based consistency": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VBC, VC, view consistency",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "weak ordering": [

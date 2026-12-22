@@ -250,6 +250,7 @@
  "Borsh": "Borsh binary serialization Rust crate",
  "failure": "failure Rust error handling crate",
  "Tide": "Tide Rust async web framework",
+ "cortex-m": "cortex-m Rust crate ARM Cortex-M microcontrollers",
  "resvg": "resvg Rust crate SVG rendering",
  "glib": "glib Rust crate GLib bindings gtk-rs",
  "json5": "json5 Rust crate JSON5 parser",
@@ -293,6 +294,7 @@
  "Poem": "Poem Rust web framework",
  "rmp-serde": "rmp-serde MessagePack serde Rust crate",
  "ureq": "ureq Rust HTTP client crate",
+ "embedded-hal": "embedded-hal Rust embedded hardware abstraction layer traits",
  "wit-dylib": "wit-dylib Rust crate WebAssembly interface types",
  "wit-encoder": "wit-encoder Rust crate WebAssembly interface types",
  "wasm-smith": "wasm-smith Rust crate WebAssembly fuzzing generator",
@@ -928,5 +930,6 @@
  "Glommio": "Glommio Rust async runtime",
  "Monoio": "Monoio Rust async runtime io_uring",
  "pico-args": "pico-args Rust argument parser crate",
+ "ggez": "ggez Rust game framework",
  "wycheproof": "wycheproof Rust crate test vectors"
 }

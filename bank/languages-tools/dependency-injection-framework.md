@@ -14,7 +14,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Autofac | Autofac DI (auto)
 - Dagger | Dagger 2 | Dagger Hilt (auto)
 - Guice | Google Guice (auto)
-- Google Fruit (auto)
+- Google Fruit | Fruit (auto)
 - injection-js (auto)
 - Symfony DI | Symfony DependencyInjection | Symfony (auto)
 - NestJS | Nest (auto)
@@ -203,3 +203,4 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - FoalTS | foal (suggested: heisenbug)
 - Deepkit Framework | https://github.com/deepkit/deepkit-framework (suggested: race)
 - Frint | https://github.com/frintjs/frint (suggested: heisenbug)
+- CDI (suggested: leak)

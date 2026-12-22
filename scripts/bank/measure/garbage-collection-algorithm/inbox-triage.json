@@ -9,6 +9,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Runtime's named generational mark-compact collector, documented by Microsoft."
+  },
+  {
+   "first_why": ".NET GC is a runtime's collector; generational mark-compact, but generic product name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:07 UTC",
+   "why": "Runtime's named generational mark-compact collector, documented by Microsoft."
   }
  ],
  "Automatic Reference Counting": [
@@ -103,6 +113,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:28 UTC",
    "why": "Same algorithm as Ungar's generation scavenging in scope."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:07 UTC",
+   "why": "Ungar's generation scavenging is a named generational GC algorithm, listed in scope."
   }
  ],
  "Go's concurrent tri-color collector": [

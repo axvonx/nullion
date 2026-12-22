@@ -1,0 +1,546 @@
+{
+ "cid": "error-code",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Named CRC variants by standard",
+   "why": "Linux lib names only the few CRCs the kernel uses, and the wiki categories list the CRC family, not the catalogue of per-standard parameter sets people name.",
+   "answers": [
+    {
+     "name": "CRC-16-CCITT",
+     "aliases": [
+      "CRC-CCITT",
+      "CRC-16/KERMIT",
+      "CRC-16/XMODEM"
+     ]
+    },
+    {
+     "name": "CRC-16/MODBUS",
+     "aliases": [
+      "Modbus CRC"
+     ]
+    },
+    {
+     "name": "CRC-16/ARC",
+     "aliases": [
+      "CRC-16-IBM",
+      "CRC-16-ANSI"
+     ]
+    },
+    {
+     "name": "CRC-24/OpenPGP",
+     "aliases": [
+      "CRC-24",
+      "CRC-24-Radix-64"
+     ]
+    },
+    {
+     "name": "CRC-15-CAN",
+     "aliases": [
+      "CAN CRC",
+      "CRC-15"
+     ]
+    },
+    {
+     "name": "CRC-5-USB",
+     "aliases": [
+      "USB CRC5",
+      "CRC-5"
+     ]
+    },
+    {
+     "name": "CRC-32/MPEG-2",
+     "aliases": [
+      "MPEG-2 CRC"
+     ]
+    },
+    {
+     "name": "CRC-32K",
+     "aliases": [
+      "Koopman CRC-32K",
+      "CRC-32 Koopman"
+     ]
+    },
+    {
+     "name": "CRC-32Q",
+     "aliases": [
+      "CRC-32/AIXM"
+     ]
+    },
+    {
+     "name": "CRC-64-ECMA-182",
+     "aliases": [
+      "CRC-64/ECMA",
+      "CRC-64/XZ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://reveng.sourceforge.io/crc-catalogue/all.htm",
+     "path": "",
+     "why": "catalogue of every named CRC parameter set"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cyclic_redundancy_check",
+     "path": "",
+     "why": "table of standard polynomials by name"
+    }
+   ]
+  },
+  {
+   "kind": "Identifier check-digit schemes",
+   "why": "Code trees and coding-theory categories skip the check digits defined in banking, retail, shipping and publishing standards.",
+   "answers": [
+    {
+     "name": "IBAN check digits",
+     "aliases": [
+      "ISO 7064 MOD 97-10",
+      "MOD 97",
+      "mod-97"
+     ]
+    },
+    {
+     "name": "UPC check digit",
+     "aliases": [
+      "UPC-A check digit"
+     ]
+    },
+    {
+     "name": "EAN-13 check digit",
+     "aliases": [
+      "GTIN check digit",
+      "EAN check digit"
+     ]
+    },
+    {
+     "name": "ISSN check digit",
+     "aliases": []
+    },
+    {
+     "name": "VIN check digit",
+     "aliases": [
+      "vehicle identification number check digit"
+     ]
+    },
+    {
+     "name": "ISIN check digit",
+     "aliases": []
+    },
+    {
+     "name": "ISO 6346 check digit",
+     "aliases": [
+      "container check digit"
+     ]
+    },
+    {
+     "name": "ISO 7064 MOD 11-2",
+     "aliases": [
+      "MOD 11-2"
+     ]
+    },
+    {
+     "name": "ISO 7064 MOD 11-10",
+     "aliases": [
+      "MOD 11,10",
+      "MOD 11-10"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Check_digit",
+     "path": "",
+     "why": "lists check digit schemes by identifier"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ISO/IEC_7064",
+     "path": "",
+     "why": "enumerates the ISO 7064 MOD schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum error-correcting codes",
+   "why": "A recent field absent from kernel code and aff3ct encoders, and filed outside the classical error-correction categories.",
+   "answers": [
+    {
+     "name": "Shor code",
+     "aliases": [
+      "nine-qubit code",
+      "9-qubit code"
+     ]
+    },
+    {
+     "name": "Steane code",
+     "aliases": [
+      "7-qubit code",
+      "[[7,1,3]] code"
+     ]
+    },
+    {
+     "name": "surface code",
+     "aliases": [
+      "planar code"
+     ]
+    },
+    {
+     "name": "toric code",
+     "aliases": [
+      "Kitaev toric code"
+     ]
+    },
+    {
+     "name": "five-qubit code",
+     "aliases": [
+      "perfect code",
+      "[[5,1,3]] code",
+      "Laflamme code"
+     ]
+    },
+    {
+     "name": "color code",
+     "aliases": [
+      "colour code"
+     ]
+    },
+    {
+     "name": "Bacon-Shor code",
+     "aliases": [
+      "Bacon–Shor code"
+     ]
+    },
+    {
+     "name": "GKP code",
+     "aliases": [
+      "Gottesman-Kitaev-Preskill code"
+     ]
+    },
+    {
+     "name": "cat code",
+     "aliases": [
+      "cat qubit code"
+     ]
+    },
+    {
+     "name": "bivariate bicycle code",
+     "aliases": [
+      "gross code",
+      "BB code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_error_correction",
+     "path": "",
+     "why": "names the major quantum codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://errorcorrectionzoo.org/kingdoms/qubits_into_qubits",
+     "path": "",
+     "why": "enumerates qubit stabilizer codes"
+    }
+   ]
+  },
+  {
+   "kind": "Classical algebraic codes from coding theory",
+   "why": "Kernel code and aff3ct implement only practical encoders, and the top-level wiki category does not recurse into the coding-theory families.",
+   "answers": [
+    {
+     "name": "Goppa code",
+     "aliases": [
+      "binary Goppa code"
+     ]
+    },
+    {
+     "name": "ternary Golay code",
+     "aliases": []
+    },
+    {
+     "name": "quadratic residue code",
+     "aliases": [
+      "QR code (coding theory)"
+     ]
+    },
+    {
+     "name": "Justesen code",
+     "aliases": []
+    },
+    {
+     "name": "Preparata code",
+     "aliases": []
+    },
+    {
+     "name": "Kerdock code",
+     "aliases": []
+    },
+    {
+     "name": "Nordstrom-Robinson code",
+     "aliases": [
+      "Nordstrom–Robinson code"
+     ]
+    },
+    {
+     "name": "Fire code",
+     "aliases": []
+    },
+    {
+     "name": "expander code",
+     "aliases": []
+    },
+    {
+     "name": "Tanner code",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_algebraic_coding_theory_topics",
+     "path": "",
+     "why": "flat list of named classical codes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Coding theory",
+     "path": "",
+     "why": "parent category holding named code articles"
+    }
+   ]
+  },
+  {
+   "kind": "Storage and memory erasure/ECC schemes",
+   "why": "These live in distributed-storage, optical-disc and DRAM vendor literature, not in the kernel lib or the coding-theory categories.",
+   "answers": [
+    {
+     "name": "EVENODD",
+     "aliases": [
+      "EVENODD code"
+     ]
+    },
+    {
+     "name": "Row-Diagonal Parity",
+     "aliases": [
+      "RDP",
+      "RDP code"
+     ]
+    },
+    {
+     "name": "X-Code",
+     "aliases": []
+    },
+    {
+     "name": "STAR code",
+     "aliases": []
+    },
+    {
+     "name": "Liberation codes",
+     "aliases": [
+      "Liberation code"
+     ]
+    },
+    {
+     "name": "Local Reconstruction Codes",
+     "aliases": [
+      "LRC",
+      "Azure LRC"
+     ]
+    },
+    {
+     "name": "Clay code",
+     "aliases": [
+      "coupled-layer code"
+     ]
+    },
+    {
+     "name": "Cauchy Reed-Solomon",
+     "aliases": [
+      "Cauchy RS",
+      "CRS"
+     ]
+    },
+    {
+     "name": "Chipkill",
+     "aliases": [
+      "chipkill ECC",
+      "SDDC"
+     ]
+    },
+    {
+     "name": "CIRC",
+     "aliases": [
+      "cross-interleaved Reed-Solomon coding",
+      "Cross-Interleaved Reed–Solomon Code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ceph/ceph",
+     "path": "src/erasure-code",
+     "why": "plugins per named erasure code (jerasure, lrc, shec, clay)"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Erasure_code",
+     "path": "",
+     "why": "lists named erasure code families"
+    }
+   ]
+  },
+  {
+   "kind": "IETF and fountain FEC schemes",
+   "why": "These are specified in RFCs and packet-erasure literature, which none of the current trees or categories enumerate.",
+   "answers": [
+    {
+     "name": "RaptorQ",
+     "aliases": [
+      "RaptorQ code",
+      "RFC 6330"
+     ]
+    },
+    {
+     "name": "LDPC-Staircase",
+     "aliases": [
+      "LDPC Staircase code"
+     ]
+    },
+    {
+     "name": "LDPC-Triangle",
+     "aliases": [
+      "LDPC Triangle code"
+     ]
+    },
+    {
+     "name": "Sliding Window RLC",
+     "aliases": [
+      "sliding window random linear code",
+      "RLC FEC"
+     ]
+    },
+    {
+     "name": "Tornado code",
+     "aliases": [
+      "Tornado codes"
+     ]
+    },
+    {
+     "name": "Online codes",
+     "aliases": [
+      "online code"
+     ]
+    },
+    {
+     "name": "LT code",
+     "aliases": [
+      "Luby transform code"
+     ]
+    },
+    {
+     "name": "random linear network coding",
+     "aliases": [
+      "RLNC"
+     ]
+    },
+    {
+     "name": "spinal codes",
+     "aliases": [
+      "spinal code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "titles of FEC scheme RFCs (5053, 5170, 6330, 8681)"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fountain_code",
+     "path": "",
+     "why": "enumerates fountain code families"
+    }
+   ]
+  },
+  {
+   "kind": "Constant-weight and arithmetic self-checking codes",
+   "why": "These come from digital-logic and fault-tolerant hardware texts, not from software trees or the parity and checksum categories.",
+   "answers": [
+    {
+     "name": "two-out-of-five code",
+     "aliases": [
+      "2-of-5 code",
+      "2 out of 5 code"
+     ]
+    },
+    {
+     "name": "bi-quinary coded decimal",
+     "aliases": [
+      "biquinary code"
+     ]
+    },
+    {
+     "name": "Berger code",
+     "aliases": []
+    },
+    {
+     "name": "AN code",
+     "aliases": [
+      "AN codes",
+      "arithmetic code"
+     ]
+    },
+    {
+     "name": "residue code",
+     "aliases": [
+      "residue check",
+      "mod-3 residue code"
+     ]
+    },
+    {
+     "name": "Bose-Lin code",
+     "aliases": [
+      "Bose–Lin code"
+     ]
+    },
+    {
+     "name": "m-of-n code",
+     "aliases": [
+      "m-out-of-n code"
+     ]
+    },
+    {
+     "name": "longitudinal redundancy check",
+     "aliases": [
+      "LRC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Constant-weight_code",
+     "path": "",
+     "why": "lists m-of-n and 2-of-5 style codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Berger_code",
+     "path": "",
+     "why": "links to unidirectional and self-checking codes"
+    }
+   ]
+  }
+ ]
+}

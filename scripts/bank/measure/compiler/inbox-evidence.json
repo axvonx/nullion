@@ -303,6 +303,14 @@
    "when": "2026-12-06"
   }
  ],
+ "GCC": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: A named GCC cross-compiler build for ARM; scope includes cross and native compilers, but it is a GCC configuration/invocation-like variant and the matcher did not map it to GCC. Players would feel it should count as GCC.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
  "GCJ": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -493,6 +501,14 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IAR": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: IAR C/C++ Compiler (IAR Embedded Workbench) is a real vendor embedded compiler within scope; the bank lacks it and the alias.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "IBM XL C/C++ Compilers": [

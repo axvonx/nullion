@@ -1,0 +1,654 @@
+{
+ "cid": "graphics-card",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "1990s-2000s PC graphics chips from defunct or minor vendors",
+   "why": "The Wikipedia lists cover only NVIDIA, AMD and Intel, and the categories hold only the few minor-vendor chips with their own article.",
+   "answers": [
+    {
+     "name": "S3 Savage4",
+     "aliases": [
+      "Savage4",
+      "Savage 4"
+     ]
+    },
+    {
+     "name": "Trident Blade 3D",
+     "aliases": [
+      "Blade 3D",
+      "Blade3D"
+     ]
+    },
+    {
+     "name": "Number Nine Imagine 128",
+     "aliases": [
+      "Imagine 128",
+      "#9 Imagine 128"
+     ]
+    },
+    {
+     "name": "Tseng Labs ET6000",
+     "aliases": [
+      "ET6000",
+      "Tseng ET6000"
+     ]
+    },
+    {
+     "name": "SiS 315",
+     "aliases": [
+      "SiS315"
+     ]
+    },
+    {
+     "name": "XGI Volari V8",
+     "aliases": [
+      "Volari V8",
+      "Volari"
+     ]
+    },
+    {
+     "name": "NeoMagic MagicGraph 256AV",
+     "aliases": [
+      "MagicGraph 256AV",
+      "NM2200"
+     ]
+    },
+    {
+     "name": "Oak Technology OTI-077",
+     "aliases": [
+      "OTI-077",
+      "OTI077",
+      "Oak OTI-077"
+     ]
+    },
+    {
+     "name": "Trident TGUI9440",
+     "aliases": [
+      "TGUI9440",
+      "TGUI 9440"
+     ]
+    },
+    {
+     "name": "Chips and Technologies 65550",
+     "aliases": [
+      "C&T 65550",
+      "CT65550"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "86Box/86Box",
+     "path": "src/video",
+     "why": "one source file per emulated video chip or card"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pci-ids.ucw.cz/v2.2/pci.ids",
+     "path": "",
+     "why": "PCI device names for S3, Trident, SiS, NeoMagic, Tseng and others"
+    }
+   ]
+  },
+  {
+   "kind": "mobile and embedded GPU models",
+   "why": "The kernel directories name drivers (msm, panfrost, etnaviv) rather than GPU models, and the wiki lists cover only desktop vendors.",
+   "answers": [
+    {
+     "name": "Adreno 740",
+     "aliases": [
+      "Qualcomm Adreno 740"
+     ]
+    },
+    {
+     "name": "Mali-G78",
+     "aliases": [
+      "Mali G78",
+      "ARM Mali-G78"
+     ]
+    },
+    {
+     "name": "Mali-400 MP",
+     "aliases": [
+      "Mali-400",
+      "Mali 400"
+     ]
+    },
+    {
+     "name": "Immortalis-G715",
+     "aliases": [
+      "Immortalis G715",
+      "Arm Immortalis"
+     ]
+    },
+    {
+     "name": "PowerVR SGX543",
+     "aliases": [
+      "SGX543",
+      "PowerVR SGX 543"
+     ]
+    },
+    {
+     "name": "PowerVR GE8320",
+     "aliases": [
+      "GE8320",
+      "IMG GE8320"
+     ]
+    },
+    {
+     "name": "Vivante GC2000",
+     "aliases": [
+      "GC2000"
+     ]
+    },
+    {
+     "name": "Samsung Xclipse 920",
+     "aliases": [
+      "Xclipse 920",
+      "Xclipse"
+     ]
+    },
+    {
+     "name": "VideoCore VI",
+     "aliases": [
+      "VideoCore 6"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Adreno",
+     "path": "",
+     "why": "tables of Adreno models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mali_(processor)",
+     "path": "",
+     "why": "tables of Mali and Immortalis models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PowerVR",
+     "path": "",
+     "why": "tables of PowerVR models by series"
+    }
+   ]
+  },
+  {
+   "kind": "Unix workstation graphics boards",
+   "why": "They were sold by Sun, SGI, HP, DEC and IBM for non-PC machines, so PC-centred lists and the DRM tree omit them.",
+   "answers": [
+    {
+     "name": "SGI RealityEngine",
+     "aliases": [
+      "RealityEngine",
+      "Reality Engine"
+     ]
+    },
+    {
+     "name": "Sun Elite3D",
+     "aliases": [
+      "Elite3D",
+      "Elite 3D"
+     ]
+    },
+    {
+     "name": "Sun XVR-1000",
+     "aliases": [
+      "XVR-1000",
+      "XVR1000"
+     ]
+    },
+    {
+     "name": "Sun ZX",
+     "aliases": [
+      "Leo",
+      "SunZX"
+     ]
+    },
+    {
+     "name": "Sun GX",
+     "aliases": [
+      "cgsix",
+      "cg6",
+      "TurboGX"
+     ]
+    },
+    {
+     "name": "HP Visualize FX",
+     "aliases": [
+      "Visualize FX",
+      "HP Visualize-FX"
+     ]
+    },
+    {
+     "name": "SGI VPro",
+     "aliases": [
+      "VPro",
+      "Odyssey"
+     ]
+    },
+    {
+     "name": "SGI Newport",
+     "aliases": [
+      "Newport",
+      "SGI XL24",
+      "Newport graphics"
+     ]
+    },
+    {
+     "name": "IBM GXT4500P",
+     "aliases": [
+      "GXT4500P",
+      "GXT4500"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/video/fbdev",
+     "why": "fbdev drivers for Sun, SGI, HP and IBM boards"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/dev/sun",
+     "why": "one driver per Sun framebuffer"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese domestic GPUs",
+   "why": "These vendors appeared recently, have no mainline kernel driver directory, and fall outside the three vendor lists.",
+   "answers": [
+    {
+     "name": "Moore Threads MTT S80",
+     "aliases": [
+      "MTT S80"
+     ]
+    },
+    {
+     "name": "Moore Threads MTT S70",
+     "aliases": [
+      "MTT S70"
+     ]
+    },
+    {
+     "name": "Moore Threads MTT S4000",
+     "aliases": [
+      "MTT S4000"
+     ]
+    },
+    {
+     "name": "Jingjia Micro JM7200",
+     "aliases": [
+      "JM7200",
+      "Jingjiawei JM7200"
+     ]
+    },
+    {
+     "name": "Jingjia Micro JM5400",
+     "aliases": [
+      "JM5400"
+     ]
+    },
+    {
+     "name": "Biren BR100",
+     "aliases": [
+      "BR100"
+     ]
+    },
+    {
+     "name": "Biren BR104",
+     "aliases": [
+      "BR104"
+     ]
+    },
+    {
+     "name": "Innosilicon Fantasy One",
+     "aliases": [
+      "Fenghua No. 1",
+      "Fantasy I",
+      "Fenghua 1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Moore_Threads",
+     "path": "",
+     "why": "lists the MTT product line"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Jingjia_Micro",
+     "path": "",
+     "why": "lists the JM series"
+    }
+   ]
+  },
+  {
+   "kind": "early IBM PC adapters and clone cards before SVGA",
+   "why": "Wikipedia covers mainly the IBM standards, while third-party ISA cards of the 1980s rarely have an article.",
+   "answers": [
+    {
+     "name": "Professional Graphics Controller",
+     "aliases": [
+      "PGC",
+      "IBM PGC",
+      "Professional Graphics Adapter",
+      "PGA"
+     ]
+    },
+    {
+     "name": "Hercules InColor Card",
+     "aliases": [
+      "InColor",
+      "Hercules InColor"
+     ]
+    },
+    {
+     "name": "Hercules Graphics Card Plus",
+     "aliases": [
+      "Hercules Plus",
+      "HGC+"
+     ]
+    },
+    {
+     "name": "Plantronics Colorplus",
+     "aliases": [
+      "ColorPlus"
+     ]
+    },
+    {
+     "name": "ATI Graphics Solution",
+     "aliases": [
+      "Graphics Solution",
+      "ATI Small Wonder"
+     ]
+    },
+    {
+     "name": "ATI EGA Wonder",
+     "aliases": [
+      "EGA Wonder"
+     ]
+    },
+    {
+     "name": "ATI VGA Wonder",
+     "aliases": [
+      "VGA Wonder"
+     ]
+    },
+    {
+     "name": "Wyse 700",
+     "aliases": [
+      "WY-700",
+      "Wyse WY-700"
+     ]
+    },
+    {
+     "name": "Sigma Color 400",
+     "aliases": [
+      "Sigma Designs Color 400"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "86Box/86Box",
+     "path": "src/video",
+     "why": "emulates many CGA, EGA and MDA era cards"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/bus/isa",
+     "why": "ISA video card devices, outside the harvested video directory"
+    }
+   ]
+  },
+  {
+   "kind": "game console GPUs",
+   "why": "Consoles are not graphics-card products, so the vendor lists and card categories mostly leave their named GPUs out.",
+   "answers": [
+    {
+     "name": "RSX Reality Synthesizer",
+     "aliases": [
+      "RSX",
+      "Reality Synthesizer"
+     ]
+    },
+    {
+     "name": "Xenos",
+     "aliases": [
+      "ATI Xenos",
+      "Xbox 360 GPU"
+     ]
+    },
+    {
+     "name": "Graphics Synthesizer",
+     "aliases": [
+      "PS2 GS",
+      "Emotion Engine GS"
+     ]
+    },
+    {
+     "name": "Reality Coprocessor",
+     "aliases": [
+      "RCP",
+      "N64 RCP"
+     ]
+    },
+    {
+     "name": "Flipper",
+     "aliases": [
+      "ATI Flipper",
+      "GameCube GPU"
+     ]
+    },
+    {
+     "name": "Hollywood",
+     "aliases": [
+      "ATI Hollywood",
+      "Wii GPU"
+     ]
+    },
+    {
+     "name": "Latte",
+     "aliases": [
+      "Wii U GPU",
+      "AMD Latte"
+     ]
+    },
+    {
+     "name": "NV2A",
+     "aliases": [
+      "Xbox GPU",
+      "Nvidia NV2A"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.techpowerup.com/gpu-specs/",
+     "path": "",
+     "why": "GPU database that includes console GPUs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.copetti.org/writings/consoles/",
+     "path": "",
+     "why": "index of console architecture articles naming each GPU"
+    }
+   ]
+  },
+  {
+   "kind": "Amiga and Macintosh graphics cards",
+   "why": "They used Zorro and NuBus slots, so PC-based lists, DRM drivers and IBM hardware categories never mention them.",
+   "answers": [
+    {
+     "name": "Picasso II",
+     "aliases": [
+      "Village Tronic Picasso II",
+      "Picasso 2"
+     ]
+    },
+    {
+     "name": "Picasso IV",
+     "aliases": [
+      "Village Tronic Picasso IV",
+      "Picasso 4"
+     ]
+    },
+    {
+     "name": "CyberVision 64",
+     "aliases": [
+      "Phase5 CyberVision 64",
+      "CV64"
+     ]
+    },
+    {
+     "name": "CyberVision 64/3D",
+     "aliases": [
+      "CV64/3D",
+      "CyberVision 3D"
+     ]
+    },
+    {
+     "name": "GVP Spectrum",
+     "aliases": [
+      "EGS Spectrum",
+      "GVP EGS 28/24 Spectrum"
+     ]
+    },
+    {
+     "name": "Retina Z3",
+     "aliases": [
+      "MacroSystem Retina Z3",
+      "Retina BLT Z3"
+     ]
+    },
+    {
+     "name": "Piccolo SD64",
+     "aliases": [
+      "Ingenieurbüro Helfrich Piccolo SD64"
+     ]
+    },
+    {
+     "name": "Macintosh Display Card 8•24 GC",
+     "aliases": [
+      "Apple 8*24 GC",
+      "Display Card 8-24 GC",
+      "8.24 GC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://amiga.resource.cx/",
+     "path": "",
+     "why": "Amiga hardware database with a graphics card section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/bus/nubus",
+     "why": "NuBus video card devices"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/video/fbdev",
+     "why": "cirrusfb and other drivers name Zorro cards"
+    }
+   ]
+  },
+  {
+   "kind": "server management and hypervisor display adapters",
+   "why": "Driver directory names such as ast, mgag200 and vboxvideo hide the product names, and hypervisor device models live outside the kernel.",
+   "answers": [
+    {
+     "name": "ASPEED AST2500",
+     "aliases": [
+      "AST2500"
+     ]
+    },
+    {
+     "name": "ASPEED AST2400",
+     "aliases": [
+      "AST2400"
+     ]
+    },
+    {
+     "name": "Matrox G200eW",
+     "aliases": [
+      "G200eW",
+      "MGA G200eW"
+     ]
+    },
+    {
+     "name": "XGI Volari Z7",
+     "aliases": [
+      "Volari Z7",
+      "XGI Z7"
+     ]
+    },
+    {
+     "name": "VBoxVGA",
+     "aliases": [
+      "VirtualBox Graphics Adapter"
+     ]
+    },
+    {
+     "name": "VBoxSVGA",
+     "aliases": [
+      "VirtualBox SVGA"
+     ]
+    },
+    {
+     "name": "ramfb",
+     "aliases": [
+      "QEMU ramfb"
+     ]
+    },
+    {
+     "name": "NVIDIA GRID K1",
+     "aliases": [
+      "GRID K1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "hw/display",
+     "why": "one file per emulated display device"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pci-ids.ucw.cz/v2.2/pci.ids",
+     "path": "",
+     "why": "names Matrox G200 server variants, ASPEED and XGI devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.virtualbox.org/manual/ch03.html",
+     "path": "",
+     "why": "lists the VirtualBox graphics controllers"
+    }
+   ]
+  }
+ ]
+}

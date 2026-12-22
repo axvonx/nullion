@@ -1,0 +1,670 @@
+{
+ "cid": "ieee-802-standard",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recent 802.3 amendments and task forces (single-pair, automotive, 100G+ lanes)",
+   "why": "Wikipedia categories hold articles rather than table rows, and kernel trees cite only the clauses that drivers implement, so recent PHY amendment letters rarely appear.",
+   "answers": [
+    {
+     "name": "802.3ck",
+     "aliases": [
+      "IEEE 802.3ck",
+      "802.3ck-2022"
+     ]
+    },
+    {
+     "name": "802.3df",
+     "aliases": [
+      "IEEE 802.3df",
+      "800 Gigabit Ethernet"
+     ]
+    },
+    {
+     "name": "802.3dj",
+     "aliases": [
+      "IEEE 802.3dj",
+      "1.6 Terabit Ethernet"
+     ]
+    },
+    {
+     "name": "802.3cy",
+     "aliases": [
+      "IEEE 802.3cy"
+     ]
+    },
+    {
+     "name": "802.3cz",
+     "aliases": [
+      "IEEE 802.3cz"
+     ]
+    },
+    {
+     "name": "802.3da",
+     "aliases": [
+      "IEEE 802.3da"
+     ]
+    },
+    {
+     "name": "802.3db",
+     "aliases": [
+      "IEEE 802.3db"
+     ]
+    },
+    {
+     "name": "802.3cx",
+     "aliases": [
+      "IEEE 802.3cx"
+     ]
+    },
+    {
+     "name": "802.3dd",
+     "aliases": [
+      "IEEE 802.3dd"
+     ]
+    },
+    {
+     "name": "802.3dg",
+     "aliases": [
+      "IEEE 802.3dg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802.3",
+     "path": "",
+     "why": "table of 802.3 amendments by letter"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ieee802.org/3/",
+     "path": "",
+     "why": "working group list of active and past projects"
+    }
+   ]
+  },
+  {
+   "kind": "802.1 TSN amendments, profiles and standalone standards",
+   "why": "Most have no article of their own, and kernels name only the few TSN features they offload.",
+   "answers": [
+    {
+     "name": "802.1Qcr",
+     "aliases": [
+      "IEEE 802.1Qcr",
+      "Asynchronous Traffic Shaping"
+     ]
+    },
+    {
+     "name": "802.1Qcz",
+     "aliases": [
+      "IEEE 802.1Qcz",
+      "Congestion Isolation"
+     ]
+    },
+    {
+     "name": "802.1Qdd",
+     "aliases": [
+      "IEEE 802.1Qdd",
+      "Resource Allocation Protocol"
+     ]
+    },
+    {
+     "name": "802.1Qdj",
+     "aliases": [
+      "IEEE 802.1Qdj"
+     ]
+    },
+    {
+     "name": "802.1CS",
+     "aliases": [
+      "IEEE 802.1CS",
+      "Link-local Registration Protocol"
+     ]
+    },
+    {
+     "name": "802.1CM",
+     "aliases": [
+      "IEEE 802.1CM",
+      "TSN for Fronthaul"
+     ]
+    },
+    {
+     "name": "802.1DG",
+     "aliases": [
+      "IEEE 802.1DG",
+      "TSN automotive profile"
+     ]
+    },
+    {
+     "name": "802.1DP",
+     "aliases": [
+      "IEEE 802.1DP",
+      "TSN aerospace profile"
+     ]
+    },
+    {
+     "name": "802.1CBcv",
+     "aliases": [
+      "IEEE 802.1CBcv"
+     ]
+    },
+    {
+     "name": "802.1ASdm",
+     "aliases": [
+      "IEEE 802.1ASdm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://1.ieee802.org/tsn/",
+     "path": "",
+     "why": "TSN task group list of standards and projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+     "path": "",
+     "why": "table of TSN standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802.1",
+     "path": "",
+     "why": "table of 802.1 projects"
+    }
+   ]
+  },
+  {
+   "kind": "802.15 task groups and 802.15.4 amendments",
+   "why": "The sources centre on Bluetooth and Zigbee, while the other specialty-network projects have little kernel code and few separate articles.",
+   "answers": [
+    {
+     "name": "802.15.4z",
+     "aliases": [
+      "IEEE 802.15.4z"
+     ]
+    },
+    {
+     "name": "802.15.4ab",
+     "aliases": [
+      "IEEE 802.15.4ab"
+     ]
+    },
+    {
+     "name": "802.15.4g",
+     "aliases": [
+      "IEEE 802.15.4g",
+      "Smart Utility Networks"
+     ]
+    },
+    {
+     "name": "802.15.4w",
+     "aliases": [
+      "IEEE 802.15.4w"
+     ]
+    },
+    {
+     "name": "802.15.3c",
+     "aliases": [
+      "IEEE 802.15.3c"
+     ]
+    },
+    {
+     "name": "802.15.3d",
+     "aliases": [
+      "IEEE 802.15.3d"
+     ]
+    },
+    {
+     "name": "802.15.8",
+     "aliases": [
+      "IEEE 802.15.8",
+      "Peer Aware Communications"
+     ]
+    },
+    {
+     "name": "802.15.9",
+     "aliases": [
+      "IEEE 802.15.9"
+     ]
+    },
+    {
+     "name": "802.15.10",
+     "aliases": [
+      "IEEE 802.15.10"
+     ]
+    },
+    {
+     "name": "802.15.13",
+     "aliases": [
+      "IEEE 802.15.13"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802.15",
+     "path": "",
+     "why": "sections for each task group"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ieee802.org/15/",
+     "path": "",
+     "why": "working group index of task groups"
+    }
+   ]
+  },
+  {
+   "kind": "802.16 amendments and companion standards",
+   "why": "WiMAX is covered as one brand-level topic, and its amendment letters sit in an article table that category harvesting skips.",
+   "answers": [
+    {
+     "name": "802.16e",
+     "aliases": [
+      "IEEE 802.16e",
+      "802.16e-2005",
+      "Mobile WiMAX"
+     ]
+    },
+    {
+     "name": "802.16m",
+     "aliases": [
+      "IEEE 802.16m",
+      "WiMAX 2",
+      "WirelessMAN-Advanced"
+     ]
+    },
+    {
+     "name": "802.16j",
+     "aliases": [
+      "IEEE 802.16j"
+     ]
+    },
+    {
+     "name": "802.16h",
+     "aliases": [
+      "IEEE 802.16h"
+     ]
+    },
+    {
+     "name": "802.16n",
+     "aliases": [
+      "IEEE 802.16n"
+     ]
+    },
+    {
+     "name": "802.16p",
+     "aliases": [
+      "IEEE 802.16p"
+     ]
+    },
+    {
+     "name": "802.16s",
+     "aliases": [
+      "IEEE 802.16s"
+     ]
+    },
+    {
+     "name": "802.16t",
+     "aliases": [
+      "IEEE 802.16t"
+     ]
+    },
+    {
+     "name": "802.16.1",
+     "aliases": [
+      "IEEE 802.16.1"
+     ]
+    },
+    {
+     "name": "802.16.2",
+     "aliases": [
+      "IEEE 802.16.2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802.16",
+     "path": "",
+     "why": "table of 802.16 standards and amendments"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ieee802.org/16/published.html",
+     "path": "",
+     "why": "working group list of published standards"
+    }
+   ]
+  },
+  {
+   "kind": "Amendments and sub-standards of the small working groups (802.17, 802.19, 802.20, 802.21, 802.22)",
+   "why": "These groups shipped little deployed hardware, so kernels ignore them and Wikipedia stops at the parent number.",
+   "answers": [
+    {
+     "name": "802.22.1",
+     "aliases": [
+      "IEEE 802.22.1"
+     ]
+    },
+    {
+     "name": "802.22.2",
+     "aliases": [
+      "IEEE 802.22.2"
+     ]
+    },
+    {
+     "name": "802.22a",
+     "aliases": [
+      "IEEE 802.22a"
+     ]
+    },
+    {
+     "name": "802.22b",
+     "aliases": [
+      "IEEE 802.22b"
+     ]
+    },
+    {
+     "name": "802.21a",
+     "aliases": [
+      "IEEE 802.21a"
+     ]
+    },
+    {
+     "name": "802.21.1",
+     "aliases": [
+      "IEEE 802.21.1"
+     ]
+    },
+    {
+     "name": "802.19.1",
+     "aliases": [
+      "IEEE 802.19.1"
+     ]
+    },
+    {
+     "name": "802.19.3",
+     "aliases": [
+      "IEEE 802.19.3"
+     ]
+    },
+    {
+     "name": "802.17b",
+     "aliases": [
+      "IEEE 802.17b"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ieee802.org/22/",
+     "path": "",
+     "why": "802.22 standards and projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ieee802.org/21/",
+     "path": "",
+     "why": "802.21 standards and projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ieee802.org/19/",
+     "path": "",
+     "why": "802.19 standards and projects"
+    }
+   ]
+  },
+  {
+   "kind": "Withdrawn 1980s-1990s 802.1 standards and disbanded working groups",
+   "why": "They predate the harvested kernels and web-era articles, and survive mainly in standards lists.",
+   "answers": [
+    {
+     "name": "802.1B",
+     "aliases": [
+      "IEEE 802.1B",
+      "LAN/MAN Management"
+     ]
+    },
+    {
+     "name": "802.1E",
+     "aliases": [
+      "IEEE 802.1E",
+      "System Load Protocol"
+     ]
+    },
+    {
+     "name": "802.1F",
+     "aliases": [
+      "IEEE 802.1F"
+     ]
+    },
+    {
+     "name": "802.1G",
+     "aliases": [
+      "IEEE 802.1G",
+      "Remote MAC Bridging"
+     ]
+    },
+    {
+     "name": "802.1H",
+     "aliases": [
+      "IEEE 802.1H"
+     ]
+    },
+    {
+     "name": "802.7",
+     "aliases": [
+      "IEEE 802.7",
+      "Broadband LAN"
+     ]
+    },
+    {
+     "name": "802.8",
+     "aliases": [
+      "IEEE 802.8",
+      "Fiber Optic TAG"
+     ]
+    },
+    {
+     "name": "802.9",
+     "aliases": [
+      "IEEE 802.9",
+      "isoEthernet",
+      "Integrated Services LAN"
+     ]
+    },
+    {
+     "name": "802.10",
+     "aliases": [
+      "IEEE 802.10"
+     ]
+    },
+    {
+     "name": "802.14",
+     "aliases": [
+      "IEEE 802.14",
+      "Cable modem working group"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802",
+     "path": "",
+     "why": "table of all working groups, including disbanded ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802.1",
+     "path": "",
+     "why": "table including withdrawn 802.1 standards"
+    }
+   ]
+  },
+  {
+   "kind": "Newest 802.11 amendments and task groups",
+   "why": "Projects from the 2020s often lack articles, and drivers do not cite them until hardware ships.",
+   "answers": [
+    {
+     "name": "802.11bn",
+     "aliases": [
+      "IEEE 802.11bn",
+      "Wi-Fi 8",
+      "Ultra High Reliability"
+     ]
+    },
+    {
+     "name": "802.11bp",
+     "aliases": [
+      "IEEE 802.11bp",
+      "Ambient Power"
+     ]
+    },
+    {
+     "name": "802.11bq",
+     "aliases": [
+      "IEEE 802.11bq",
+      "Integrated Millimeter Wave"
+     ]
+    },
+    {
+     "name": "802.11bi",
+     "aliases": [
+      "IEEE 802.11bi",
+      "Enhanced Data Privacy"
+     ]
+    },
+    {
+     "name": "802.11bh",
+     "aliases": [
+      "IEEE 802.11bh"
+     ]
+    },
+    {
+     "name": "802.11bk",
+     "aliases": [
+      "IEEE 802.11bk"
+     ]
+    },
+    {
+     "name": "802.11bf",
+     "aliases": [
+      "IEEE 802.11bf",
+      "WLAN Sensing"
+     ]
+    },
+    {
+     "name": "802.11bc",
+     "aliases": [
+      "IEEE 802.11bc",
+      "Enhanced Broadcast Service"
+     ]
+    },
+    {
+     "name": "802.11bb",
+     "aliases": [
+      "IEEE 802.11bb",
+      "Light Communications"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ieee802.org/11/Reports/802.11_Timelines.htm",
+     "path": "",
+     "why": "official timeline of every 802.11 project"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802.11",
+     "path": "",
+     "why": "list of standards and amendments"
+    }
+   ]
+  },
+  {
+   "kind": "Early 802.3 supplements (coax, StarLAN, first twisted pair and fibre)",
+   "why": "Sources name these media by PHY name such as 10BASE2, not by the supplement letter that defined them.",
+   "answers": [
+    {
+     "name": "802.3a",
+     "aliases": [
+      "IEEE 802.3a",
+      "10BASE2",
+      "Thinnet"
+     ]
+    },
+    {
+     "name": "802.3b",
+     "aliases": [
+      "IEEE 802.3b",
+      "10BROAD36"
+     ]
+    },
+    {
+     "name": "802.3c",
+     "aliases": [
+      "IEEE 802.3c"
+     ]
+    },
+    {
+     "name": "802.3d",
+     "aliases": [
+      "IEEE 802.3d",
+      "FOIRL"
+     ]
+    },
+    {
+     "name": "802.3e",
+     "aliases": [
+      "IEEE 802.3e",
+      "1BASE5",
+      "StarLAN"
+     ]
+    },
+    {
+     "name": "802.3i",
+     "aliases": [
+      "IEEE 802.3i",
+      "10BASE-T"
+     ]
+    },
+    {
+     "name": "802.3j",
+     "aliases": [
+      "IEEE 802.3j",
+      "10BASE-F"
+     ]
+    },
+    {
+     "name": "802.3y",
+     "aliases": [
+      "IEEE 802.3y",
+      "100BASE-T2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802.3",
+     "path": "",
+     "why": "table starts with the 1980s supplements"
+    }
+   ]
+  }
+ ]
+}

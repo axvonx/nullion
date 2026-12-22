@@ -1,0 +1,287 @@
+{
+ "cid": "unix-signal",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "IBM AIX-specific signals",
+   "why": "The plan reads only Linux, FreeBSD, XNU and illumos headers, so signals that exist only in IBM's AIX sys/signal.h never appear.",
+   "answers": [
+    {
+     "name": "SIGDANGER",
+     "aliases": [
+      "DANGER"
+     ]
+    },
+    {
+     "name": "SIGMIGRATE",
+     "aliases": [
+      "MIGRATE"
+     ]
+    },
+    {
+     "name": "SIGPRE",
+     "aliases": [
+      "PRE"
+     ]
+    },
+    {
+     "name": "SIGVIRT",
+     "aliases": [
+      "VIRT"
+     ]
+    },
+    {
+     "name": "SIGGRANT",
+     "aliases": [
+      "GRANT"
+     ]
+    },
+    {
+     "name": "SIGRETRACT",
+     "aliases": [
+      "RETRACT"
+     ]
+    },
+    {
+     "name": "SIGSOUND",
+     "aliases": [
+      "SOUND"
+     ]
+    },
+    {
+     "name": "SIGSAK",
+     "aliases": [
+      "SAK",
+      "secure attention key"
+     ]
+    },
+    {
+     "name": "SIGMSG",
+     "aliases": [
+      "MSG"
+     ]
+    },
+    {
+     "name": "SIGRECONFIG",
+     "aliases": [
+      "RECONFIG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/syscall/zerrors_aix_ppc64.go",
+     "why": "generated from AIX signal.h, lists every SIG* constant"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "include/gdb/signals.def",
+     "why": "GDB's cross-platform signal table includes AIX signals"
+    }
+   ]
+  },
+  {
+   "kind": "IBM z/OS UNIX System Services signals",
+   "why": "z/OS is a certified Unix, but none of the four harvested kernels is IBM's, so its mainframe-specific signals are absent.",
+   "answers": [
+    {
+     "name": "SIGABND",
+     "aliases": [
+      "ABND",
+      "abend"
+     ]
+    },
+    {
+     "name": "SIGIOERR",
+     "aliases": [
+      "IOERR"
+     ]
+    },
+    {
+     "name": "SIGDUMP",
+     "aliases": [
+      "DUMP"
+     ]
+    },
+    {
+     "name": "SIGTRACE",
+     "aliases": [
+      "TRACE"
+     ]
+    },
+    {
+     "name": "SIGDCE",
+     "aliases": [
+      "DCE"
+     ]
+    },
+    {
+     "name": "SIGTHSTOP",
+     "aliases": [
+      "THSTOP"
+     ]
+    },
+    {
+     "name": "SIGTHCONT",
+     "aliases": [
+      "THCONT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ibm.com/docs/en/zos/3.1.0?topic=files-signalh-standard-signals",
+     "path": "",
+     "why": "z/OS signal.h reference enumerates its signals"
+    }
+   ]
+  },
+  {
+   "kind": "Other vendors: IRIX, DragonFly, HP-UX, QNX",
+   "why": "The plan covers no SGI, HP, DragonFly BSD or QNX headers, so their checkpoint, thread and graphics signals are missed.",
+   "answers": [
+    {
+     "name": "SIGCKPT",
+     "aliases": [
+      "CKPT"
+     ]
+    },
+    {
+     "name": "SIGCKPTEXIT",
+     "aliases": [
+      "CKPTEXIT"
+     ]
+    },
+    {
+     "name": "SIGRESTART",
+     "aliases": [
+      "RESTART"
+     ]
+    },
+    {
+     "name": "SIGUME",
+     "aliases": [
+      "UME"
+     ]
+    },
+    {
+     "name": "SIGPTINTR",
+     "aliases": [
+      "PTINTR"
+     ]
+    },
+    {
+     "name": "SIGPTRESCHED",
+     "aliases": [
+      "PTRESCHED"
+     ]
+    },
+    {
+     "name": "SIGDIL",
+     "aliases": [
+      "DIL"
+     ]
+    },
+    {
+     "name": "SIGGFAULT",
+     "aliases": [
+      "GFAULT"
+     ]
+    },
+    {
+     "name": "SIGRESERVE",
+     "aliases": [
+      "RESERVE"
+     ]
+    },
+    {
+     "name": "SIGSELECT",
+     "aliases": [
+      "SELECT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "DragonFlyBSD/DragonFlyBSD",
+     "path": "sys/sys/signal.h",
+     "why": "defines SIGCKPT and SIGCKPTEXIT"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/syscall/zerrors_dragonfly_amd64.go",
+     "why": "generated DragonFly signal constants"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "include/gdb/signals.def",
+     "why": "GDB's table of vendor signals"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and removed signal names",
+   "why": "The plan reads only current header revisions, so names dropped from them or found only on dead systems such as the AT&T UNIX PC are not listed.",
+   "answers": [
+    {
+     "name": "SIGUNUSED",
+     "aliases": [
+      "UNUSED"
+     ]
+    },
+    {
+     "name": "SIGWIND",
+     "aliases": [
+      "WIND"
+     ]
+    },
+    {
+     "name": "SIGPHONE",
+     "aliases": [
+      "PHONE"
+     ]
+    },
+    {
+     "name": "SIGWINDOW",
+     "aliases": [
+      "WINDOW"
+     ]
+    },
+    {
+     "name": "SIGPRIO",
+     "aliases": [
+      "PRIO"
+     ]
+    },
+    {
+     "name": "SIGCLD",
+     "aliases": [
+      "CLD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man7/signal.7",
+     "why": "lists SIGUNUSED, SIGCLD and other obsolete names"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "include/gdb/signals.def",
+     "why": "keeps historical signals such as SIGWIND, SIGPHONE and SIGPRIO"
+    }
+   ]
+  }
+ ]
+}

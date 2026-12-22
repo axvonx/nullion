@@ -1,0 +1,479 @@
+{
+ "cid": "dependency-injection-framework",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Swift and Objective-C iOS containers",
+   "why": "The harvested lists are general or JavaScript-centric, and Apple-platform libraries are rarely tagged with the GitHub dependency-injection topic, so iOS containers that live in CocoaPods and Swift Package Manager circles are missed.",
+   "answers": [
+    {
+     "name": "Swinject",
+     "aliases": [
+      "SwinjectAutoregistration"
+     ]
+    },
+    {
+     "name": "Typhoon",
+     "aliases": [
+      "Typhoon Framework"
+     ]
+    },
+    {
+     "name": "Objection",
+     "aliases": [
+      "atomicobject/objection"
+     ]
+    },
+    {
+     "name": "Resolver",
+     "aliases": [
+      "hmlongco/Resolver"
+     ]
+    },
+    {
+     "name": "Factory",
+     "aliases": [
+      "hmlongco/Factory"
+     ]
+    },
+    {
+     "name": "Needle",
+     "aliases": [
+      "uber/needle"
+     ]
+    },
+    {
+     "name": "Cleanse",
+     "aliases": [
+      "square/Cleanse"
+     ]
+    },
+    {
+     "name": "Dip",
+     "aliases": [
+      "AliSoftware/Dip"
+     ]
+    },
+    {
+     "name": "DITranquillity",
+     "aliases": [
+      "DI Tranquillity"
+     ]
+    },
+    {
+     "name": "Weaver",
+     "aliases": [
+      "scribd/Weaver"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "Has a dependency injection section listing iOS containers"
+    },
+    {
+     "kind": "github",
+     "ref": "matteocrippa/awesome-swift",
+     "path": "README.md",
+     "why": "Has a dependency injection section for Swift"
+    }
+   ]
+  },
+  {
+   "kind": "Android and Kotlin containers",
+   "why": "Android and Kotlin libraries are curated in mobile and Kotlin lists that none of the sources draw from, and older ones like RoboGuice predate GitHub topics.",
+   "answers": [
+    {
+     "name": "Koin",
+     "aliases": [
+      "koin"
+     ]
+    },
+    {
+     "name": "Kodein-DI",
+     "aliases": [
+      "Kodein",
+      "Kodein DI"
+     ]
+    },
+    {
+     "name": "Hilt",
+     "aliases": [
+      "Dagger Hilt"
+     ]
+    },
+    {
+     "name": "Toothpick",
+     "aliases": [
+      "stephanenicolas/toothpick"
+     ]
+    },
+    {
+     "name": "RoboGuice",
+     "aliases": [
+      "roboguice"
+     ]
+    },
+    {
+     "name": "kotlin-inject",
+     "aliases": [
+      "evant/kotlin-inject"
+     ]
+    },
+    {
+     "name": "Katana",
+     "aliases": [
+      "rewe-digital/katana"
+     ]
+    },
+    {
+     "name": "Transfuse",
+     "aliases": [
+      "johncarl81/transfuse"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "KotlinBy/awesome-kotlin",
+     "path": "README.md",
+     "why": "Lists Kotlin DI libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "JStumpp/awesome-android",
+     "path": "README.md",
+     "why": "Lists Android dependency injection libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-GitHub historical Java containers",
+   "why": "These containers flourished in 2003–2010 on Apache, Codehaus and JBoss, before GitHub topics and awesome lists existed, so the current sources skip them.",
+   "answers": [
+    {
+     "name": "Apache Avalon",
+     "aliases": [
+      "Avalon",
+      "Excalibur",
+      "Avalon Fortress",
+      "Merlin"
+     ]
+    },
+    {
+     "name": "Apache HiveMind",
+     "aliases": [
+      "HiveMind"
+     ]
+    },
+    {
+     "name": "Plexus",
+     "aliases": [
+      "Plexus Container",
+      "Codehaus Plexus"
+     ]
+    },
+    {
+     "name": "NanoContainer",
+     "aliases": [
+      "nanocontainer"
+     ]
+    },
+    {
+     "name": "Tapestry IoC",
+     "aliases": [
+      "Apache Tapestry IoC"
+     ]
+    },
+    {
+     "name": "JBoss Seam",
+     "aliases": [
+      "Seam"
+     ]
+    },
+    {
+     "name": "Yan",
+     "aliases": [
+      "Yan Container"
+     ]
+    },
+    {
+     "name": "Butterfly DI Container",
+     "aliases": [
+      "Butterfly Container"
+     ]
+    },
+    {
+     "name": "Sisu",
+     "aliases": [
+      "Eclipse Sisu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/articles/injection.html",
+     "path": "",
+     "why": "The classic article naming the early containers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dependency_injection",
+     "path": "",
+     "why": "Mentions historical frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Older and benchmarked .NET containers",
+   "why": "Many .NET containers from the 2005–2015 era are archived or untagged, so the topic harvest misses them.",
+   "answers": [
+    {
+     "name": "Spring.NET",
+     "aliases": [
+      "Spring .NET"
+     ]
+    },
+    {
+     "name": "StructureMap",
+     "aliases": [
+      "structuremap"
+     ]
+    },
+    {
+     "name": "LinFu",
+     "aliases": [
+      "LinFu.IoC"
+     ]
+    },
+    {
+     "name": "ObjectBuilder",
+     "aliases": [
+      "Enterprise Library ObjectBuilder"
+     ]
+    },
+    {
+     "name": "Funq",
+     "aliases": [
+      "funq"
+     ]
+    },
+    {
+     "name": "Munq",
+     "aliases": [
+      "munq"
+     ]
+    },
+    {
+     "name": "TinyIoC",
+     "aliases": [
+      "TinyIoc"
+     ]
+    },
+    {
+     "name": "LightInject",
+     "aliases": [
+      "lightinject"
+     ]
+    },
+    {
+     "name": "Grace",
+     "aliases": [
+      "Grace IoC"
+     ]
+    },
+    {
+     "name": "Stashbox",
+     "aliases": [
+      "stashbox"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "danielpalme/IocPerformance",
+     "path": "README.md",
+     "why": "A benchmark table enumerating dozens of .NET containers"
+    },
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Has an IoC section"
+    }
+   ]
+  },
+  {
+   "kind": "Scala compile-time and functional DI",
+   "why": "Scala DI libraries live in the Scala ecosystem lists rather than in the general awesome-DI or JavaScript sources.",
+   "answers": [
+    {
+     "name": "MacWire",
+     "aliases": [
+      "macwire",
+      "softwaremill macwire"
+     ]
+    },
+    {
+     "name": "Scaldi",
+     "aliases": [
+      "scaldi"
+     ]
+    },
+    {
+     "name": "SubCut",
+     "aliases": [
+      "subcut"
+     ]
+    },
+    {
+     "name": "Airframe DI",
+     "aliases": [
+      "Airframe",
+      "wvlet airframe"
+     ]
+    },
+    {
+     "name": "distage",
+     "aliases": [
+      "izumi distage"
+     ]
+    },
+    {
+     "name": "Jam",
+     "aliases": [
+      "yakivy/jam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "lauris/awesome-scala",
+     "path": "README.md",
+     "why": "Has a dependency injection section"
+    }
+   ]
+  },
+  {
+   "kind": "Dart and Flutter service locators/injectors",
+   "why": "Flutter libraries are distributed via pub.dev and curated in Flutter lists, which the current sources do not cover.",
+   "answers": [
+    {
+     "name": "get_it",
+     "aliases": [
+      "GetIt"
+     ]
+    },
+    {
+     "name": "injectable",
+     "aliases": [
+      "injectable dart"
+     ]
+    },
+    {
+     "name": "kiwi",
+     "aliases": [
+      "kiwi dart"
+     ]
+    },
+    {
+     "name": "inject.dart",
+     "aliases": [
+      "google inject.dart"
+     ]
+    },
+    {
+     "name": "injector",
+     "aliases": [
+      "dart injector"
+     ]
+    },
+    {
+     "name": "ioc_container",
+     "aliases": [
+      "ioc container dart"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Solido/awesome-flutter",
+     "path": "README.md",
+     "why": "Lists Flutter dependency injection packages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pub.dev/packages?q=topic%3Adependency-injection",
+     "path": "",
+     "why": "pub.dev topic listing"
+    }
+   ]
+  },
+  {
+   "kind": "Rust, Delphi and other niche-language containers",
+   "why": "These languages' DI libraries are low-star or outside GitHub and are absent from general lists.",
+   "answers": [
+    {
+     "name": "shaku",
+     "aliases": [
+      "Shaku"
+     ]
+    },
+    {
+     "name": "teloc",
+     "aliases": [
+      "Teloc"
+     ]
+    },
+    {
+     "name": "Spring4D",
+     "aliases": [
+      "Spring4D container",
+      "Spring for Delphi"
+     ]
+    },
+    {
+     "name": "samber/do",
+     "aliases": [
+      "do"
+     ]
+    },
+    {
+     "name": "facebookgo/inject",
+     "aliases": [
+      "inject go"
+     ]
+    },
+    {
+     "name": "ioc-golang",
+     "aliases": [
+      "alibaba ioc-golang"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Has a dependency injection section"
+    },
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Has a Dependency Injection section"
+    }
+   ]
+  }
+ ]
+}

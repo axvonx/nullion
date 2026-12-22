@@ -11,7 +11,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 
 ## Null pointer exception
 - Parallels Desktop | Parallels | Parallels Desktop for Mac (auto)
-- VMware Workstation | VMware Workstation Pro | Workstation Pro | VMware Workstation 5.5 | VMware Workstation 6.0 | VMware Workstation 7.0 and 8.0 (auto)
+- VMware Workstation | VMware Workstation Pro | Workstation Pro | VMware Workstation 5.5 | VMware Workstation 6.0 | VMware Workstation 7.0 and 8.0 | VMware (auto)
 - VMware Player | Workstation Player | VMware Workstation Player | VMware Player 15.0 | VMware Player 15.0 [ 42 ] (auto)
 - VMware Fusion | Fusion | VMware Fusion Pro | VMware Fusion 2.0 (auto)
 - Citrix XenServer | XenServer | Citrix Hypervisor (auto)

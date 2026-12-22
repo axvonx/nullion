@@ -1,0 +1,447 @@
+{
+ "cid": "rust-crate",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "embedded and no_std HAL crates",
+   "why": "Linux distros package crates needed to build desktop and server programs, so microcontroller HALs, PACs and embedded runtimes that no packaged binary depends on never enter their repos.",
+   "answers": [
+    {
+     "name": "cortex-m-rt",
+     "aliases": []
+    },
+    {
+     "name": "embedded-hal",
+     "aliases": []
+    },
+    {
+     "name": "stm32f4xx-hal",
+     "aliases": []
+    },
+    {
+     "name": "rp2040-hal",
+     "aliases": []
+    },
+    {
+     "name": "nrf52840-hal",
+     "aliases": []
+    },
+    {
+     "name": "esp-hal",
+     "aliases": []
+    },
+    {
+     "name": "defmt",
+     "aliases": []
+    },
+    {
+     "name": "embassy-executor",
+     "aliases": [
+      "embassy"
+     ]
+    },
+    {
+     "name": "cortex-m-rtic",
+     "aliases": [
+      "rtic"
+     ]
+    },
+    {
+     "name": "probe-rs",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-embedded/awesome-embedded-rust",
+     "path": "README.md",
+     "why": "curated list of HAL, PAC and embedded runtime crates"
+    },
+    {
+     "kind": "github",
+     "ref": "embassy-rs/embassy",
+     "path": "",
+     "why": "top-level dirs are the embassy-* crates"
+    }
+   ]
+  },
+  {
+   "kind": "cloud vendor SDK crates",
+   "why": "Vendor SDKs are generated in huge numbers and released constantly, and distros do not package them because no distributed binary needs them.",
+   "answers": [
+    {
+     "name": "aws-sdk-s3",
+     "aliases": []
+    },
+    {
+     "name": "aws-config",
+     "aliases": []
+    },
+    {
+     "name": "aws-sdk-dynamodb",
+     "aliases": []
+    },
+    {
+     "name": "aws-sdk-lambda",
+     "aliases": []
+    },
+    {
+     "name": "lambda_runtime",
+     "aliases": [
+      "lambda-runtime"
+     ]
+    },
+    {
+     "name": "aws_lambda_events",
+     "aliases": [
+      "aws-lambda-events"
+     ]
+    },
+    {
+     "name": "azure_core",
+     "aliases": []
+    },
+    {
+     "name": "azure_storage_blobs",
+     "aliases": []
+    },
+    {
+     "name": "google-cloud-storage",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awslabs/aws-sdk-rust",
+     "path": "sdk",
+     "why": "one dir per aws-sdk-* crate"
+    },
+    {
+     "kind": "github",
+     "ref": "Azure/azure-sdk-for-rust",
+     "path": "sdk",
+     "why": "azure_* crates by service"
+    },
+    {
+     "kind": "github",
+     "ref": "awslabs/aws-lambda-rust-runtime",
+     "path": "",
+     "why": "lambda_runtime and related crates"
+    }
+   ]
+  },
+  {
+   "kind": "blockchain and smart-contract crates",
+   "why": "Distros avoid crypto-currency stacks, so Solana, Substrate, Ethereum and Cosmos crates are absent from every packaging source.",
+   "answers": [
+    {
+     "name": "solana-program",
+     "aliases": []
+    },
+    {
+     "name": "anchor-lang",
+     "aliases": [
+      "anchor"
+     ]
+    },
+    {
+     "name": "ethers",
+     "aliases": [
+      "ethers-rs"
+     ]
+    },
+    {
+     "name": "alloy",
+     "aliases": []
+    },
+    {
+     "name": "alloy-primitives",
+     "aliases": []
+    },
+    {
+     "name": "parity-scale-codec",
+     "aliases": [
+      "scale-codec"
+     ]
+    },
+    {
+     "name": "frame-support",
+     "aliases": []
+    },
+    {
+     "name": "sp-core",
+     "aliases": []
+    },
+    {
+     "name": "cosmwasm-std",
+     "aliases": []
+    },
+    {
+     "name": "near-sdk",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "paritytech/polkadot-sdk",
+     "path": "substrate/primitives",
+     "why": "sp-* crate directories"
+    },
+    {
+     "kind": "github",
+     "ref": "alloy-rs/alloy",
+     "path": "crates",
+     "why": "alloy sub-crates"
+    },
+    {
+     "kind": "github",
+     "ref": "coral-xyz/anchor",
+     "path": "lang",
+     "why": "anchor-lang and its sub-crates"
+    }
+   ]
+  },
+  {
+   "kind": "WASM frontend and GUI frameworks",
+   "why": "Browser-side and young GUI frameworks power few distro-packaged applications, so the sources rarely carry them.",
+   "answers": [
+    {
+     "name": "yew",
+     "aliases": []
+    },
+    {
+     "name": "leptos",
+     "aliases": []
+    },
+    {
+     "name": "dioxus",
+     "aliases": []
+    },
+    {
+     "name": "sycamore",
+     "aliases": []
+    },
+    {
+     "name": "iced",
+     "aliases": []
+    },
+    {
+     "name": "slint",
+     "aliases": []
+    },
+    {
+     "name": "egui",
+     "aliases": []
+    },
+    {
+     "name": "eframe",
+     "aliases": []
+    },
+    {
+     "name": "tauri",
+     "aliases": []
+    },
+    {
+     "name": "gloo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "flosse/rust-web-framework-comparison",
+     "path": "README.md",
+     "why": "tables of frontend and backend frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "GUI and web sections list these crates"
+    }
+   ]
+  },
+  {
+   "kind": "game engine and physics sub-crates",
+   "why": "Game engines ship as monorepos of many sub-crates, and distros package few games built on them, so bevy_* and similar crates go unlisted.",
+   "answers": [
+    {
+     "name": "bevy",
+     "aliases": []
+    },
+    {
+     "name": "bevy_ecs",
+     "aliases": []
+    },
+    {
+     "name": "bevy_render",
+     "aliases": []
+    },
+    {
+     "name": "macroquad",
+     "aliases": []
+    },
+    {
+     "name": "ggez",
+     "aliases": []
+    },
+    {
+     "name": "rapier3d",
+     "aliases": [
+      "rapier"
+     ]
+    },
+    {
+     "name": "hecs",
+     "aliases": []
+    },
+    {
+     "name": "legion",
+     "aliases": []
+    },
+    {
+     "name": "fyrox",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bevyengine/bevy",
+     "path": "crates",
+     "why": "one dir per bevy_* crate"
+    },
+    {
+     "kind": "github",
+     "ref": "dimforge/rapier",
+     "path": "crates",
+     "why": "rapier2d and rapier3d crates"
+    }
+   ]
+  },
+  {
+   "kind": "ML and data-science crates",
+   "why": "Fast-moving ML and dataframe crates with heavy native dependencies are recent and rarely packaged by distros.",
+   "answers": [
+    {
+     "name": "polars",
+     "aliases": []
+    },
+    {
+     "name": "candle-core",
+     "aliases": [
+      "candle"
+     ]
+    },
+    {
+     "name": "burn",
+     "aliases": []
+    },
+    {
+     "name": "tch",
+     "aliases": [
+      "tch-rs"
+     ]
+    },
+    {
+     "name": "ort",
+     "aliases": []
+    },
+    {
+     "name": "linfa",
+     "aliases": []
+    },
+    {
+     "name": "rig-core",
+     "aliases": [
+      "rig"
+     ]
+    },
+    {
+     "name": "smartcore",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tracel-ai/burn",
+     "path": "crates",
+     "why": "burn-* sub-crates"
+    },
+    {
+     "kind": "github",
+     "ref": "huggingface/candle",
+     "path": "",
+     "why": "candle-* crate dirs"
+    },
+    {
+     "kind": "github",
+     "ref": "pola-rs/polars",
+     "path": "crates",
+     "why": "polars-* sub-crates"
+    }
+   ]
+  },
+  {
+   "kind": "Windows and Apple platform crates",
+   "why": "Linux distros drop or stub crates that only target Windows or macOS, so platform-binding crates are under-listed.",
+   "answers": [
+    {
+     "name": "windows",
+     "aliases": [
+      "windows-rs"
+     ]
+    },
+    {
+     "name": "windows-core",
+     "aliases": []
+    },
+    {
+     "name": "winreg",
+     "aliases": []
+    },
+    {
+     "name": "wmi",
+     "aliases": []
+    },
+    {
+     "name": "windows-service",
+     "aliases": []
+    },
+    {
+     "name": "objc2",
+     "aliases": []
+    },
+    {
+     "name": "cocoa",
+     "aliases": []
+    },
+    {
+     "name": "metal",
+     "aliases": [
+      "metal-rs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "microsoft/windows-rs",
+     "path": "crates/libs",
+     "why": "windows-* crate dirs"
+    },
+    {
+     "kind": "github",
+     "ref": "madsmtm/objc2",
+     "path": "framework-crates",
+     "why": "objc2-* Apple framework crates"
+    }
+   ]
+  }
+ ]
+}

@@ -130,6 +130,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:10 UTC",
    "why": "No source; I cannot confirm a 4.3BSD-Alpha snapshot was ever named."
+  },
+  {
+   "first_why": "Pre-release snapshot of 4.3BSD; it may not count as its own name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "No source; I cannot confirm a 4.3BSD-Alpha snapshot was ever named."
   }
  ],
  "4BSD": [
@@ -266,6 +276,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
+   "why": ""
   }
  ],
  "AOS Lite": [
@@ -335,6 +352,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
    "why": "Later name of Atari Unix (Atari System V)."
+  },
+  {
+   "first_why": "Ambiguous short name; it's a later name of Atari Unix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Atari Unix",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Later name of Atari Unix (Atari System V)."
   }
  ],
  "ATOS": [
@@ -379,6 +407,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
+   "why": "Later name of AVM/EF per the source."
+  },
+  {
+   "first_why": "Later name of AVM/EF; unclear if it counts as a separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AVM/EF",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
    "why": "Later name of AVM/EF per the source."
   }
  ],
@@ -437,6 +476,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "AlliedWare is Allied Telesis's real switch/router network OS."
+  }
+ ],
+ "AlmeidaOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "AlmeidaOS is a listed hobby OS"
   }
  ],
  "Altos System V": [
@@ -547,6 +595,15 @@
    "why": "Hobby OS (anillo-os) on the family tree."
   }
  ],
+ "Animal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Animal is a listed hobby OS project"
+  }
+ ],
  "Apollo Domain/OS": [
   {
    "of": "Apollo Domain/OS",
@@ -615,6 +672,15 @@
    "why": "OS listed in the family tree (2006)."
   }
  ],
+ "ArceOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "ArceOS is a real Rust unikernel/OS project"
+  }
+ ],
  "Arcrascent OS": [
   {
    "first_why": "Arcrascent OS is obscure hobby OS; unverified.",
@@ -646,6 +712,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Ares is a real Hare/Helios-based hobby OS."
+  }
+ ],
+ "Arrakis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Arrakis is a real research OS (UW/ETH) with kernel-bypass I/O"
   }
  ],
  "ArvernsOS": [
@@ -745,6 +820,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "OS listed in the family tree (2017)."
+  }
+ ],
+ "AurixOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "AurixOS is a listed hobby OS"
   }
  ],
  "Avana": [
@@ -876,6 +960,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
+   "why": ""
   }
  ],
  "BRL Unix": [
@@ -980,6 +1071,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
+   "why": ""
   }
  ],
  "Baget RTOS": [
@@ -1007,6 +1105,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Banan-OS is a real hobby OS."
+  }
+ ],
+ "Basekernel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Basekernel is a real teaching/hobby kernel"
   }
  ],
  "Basic Executive System": [
@@ -1038,6 +1145,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -1096,6 +1210,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "BonnyDOS/286 is a real DOS-like hobby OS."
+  }
+ ],
+ "Bottlerocket OS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Bottlerocket OS is AWS's container-focused Linux OS"
   }
  ],
  "BoxOS": [
@@ -1399,6 +1522,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
+   "why": ""
   }
  ],
  "CSOC": [
@@ -1470,6 +1600,18 @@
    "why": "Listed as an OS in a curated OS family tree; the animal article is a namesake."
   }
  ],
+ "CardOS": [
+  {
+   "first_why": "CardOS is a smart card OS by Eviden/Atos; real but card firmware",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "CardOS is a smart card operating system, a complete OS."
+  }
+ ],
  "CatK": [
   {
    "first_why": "CatK obscure hobby kernel; cannot verify.",
@@ -1504,6 +1646,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Hobby OS listed in a curated OS family tree."
+  }
+ ],
+ "Charlotte": [
+  {
+   "first_why": "Charlotte is a real research OS but name is ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Charlotte is a Wisconsin distributed research OS for the Crystal multicomputer."
   }
  ],
  "Chios": [
@@ -1565,6 +1719,15 @@
    "why": "Listed as an OS in a curated OS family tree."
   }
  ],
+ "ClickOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "ClickOS is a real minimal Xen-based unikernel OS for NFV"
+  }
+ ],
  "Clicker32": [
   {
    "outcome": "accepted",
@@ -1617,6 +1780,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Compaq DOS is a named MS-DOS OEM release."
+  }
+ ],
+ "Comware": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Comware is H3C/HP's network operating system"
   }
  ],
  "Concentrix": [
@@ -1710,6 +1882,15 @@
    "why": "Hobby RISC-V OS listed in a curated OS family tree."
   }
  ],
+ "Corey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Corey is an MIT research multicore exokernel OS"
+  }
+ ],
  "Corvus Concept": [
   {
    "first_why": "Corvus Concept is a computer; its OS is MERLIN, not the machine",
@@ -1742,6 +1923,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -1943,6 +2131,15 @@
    "why": "Nixdorf DIPOS, historical operating system."
   }
  ],
+ "DISPAK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "DISPAK was a real 1960s-70s Soviet-era/BESM operating system; reasonably known"
+  }
+ ],
  "DISTRIX": [
   {
    "outcome": "accepted",
@@ -1992,6 +2189,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -2086,6 +2290,15 @@
    "why": "DYNIX/ptx, Sequent's Unix variant."
   }
  ],
+ "DahliaOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "dahliaOS is a real Fuchsia/Linux-based OS."
+  }
+ ],
  "Daintree": [
   {
    "first_why": "Obscure 2021 entry; unverified.",
@@ -2126,6 +2339,16 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Darbat, Darwin/Mac OS X port on L4 microkernel."
+  }
+ ],
+ "Darwin XNU": [
+  {
+   "of": "Darwin",
+   "outcome": "aliased to Darwin",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Darwin XNU is the Darwin kernel"
   }
  ],
  "DawnOS": [
@@ -2212,6 +2435,18 @@
    "why": "Hobby OS in a curated OS family tree; the Wikipedia article is a namesake"
   }
  ],
+ "Diversi-DOS": [
+  {
+   "first_why": "Diversi-DOS is an Atari DOS replacement utility; borderline OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Diversi-DOS is an Apple II disk operating system replacing DOS 3.3."
+  }
+ ],
  "DiyOS": [
   {
    "outcome": "accepted",
@@ -2219,6 +2454,24 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "DiyOS, a hobby operating system."
+  }
+ ],
+ "DragonOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "DragonOS is a real hobby Rust OS and also an SDR Linux distro"
+  }
+ ],
+ "Drawbridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Drawbridge is a real Microsoft Research library OS"
   }
  ],
  "DreamOS": [
@@ -2230,6 +2483,15 @@
    "why": "DreamOS, a hobby operating system."
   }
  ],
+ "DreamOS64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "DreamOS64 is a listed hobby OS"
+  }
+ ],
  "Drone OS": [
   {
    "outcome": "accepted",
@@ -2237,6 +2499,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Drone OS, an embedded operating system in Rust."
+  }
+ ],
+ "Dubna monitor system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Dubna monitor system is a real Soviet OS for BESM-6"
   }
  ],
  "Dux": [
@@ -2335,6 +2606,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
+   "why": ""
   }
  ],
  "EIEX": [
@@ -2385,6 +2663,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
+   "why": "Later name of the CCI Unix TC/IX"
+  },
+  {
+   "first_why": "Later name of TC/IX; unclear if TC/IX is in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "TC/IX",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
    "why": "Later name of the CCI Unix TC/IX"
   }
  ],
@@ -2512,6 +2801,25 @@
    "why": "Not an operating system name; a time concept"
   }
  ],
+ "Equinox OS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Equinox OS is a listed hobby OS"
+  }
+ ],
+ "ErlangOnXen": [
+  {
+   "of": "LING",
+   "outcome": "left: alias of 'LING', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "ErlangOnXen is the project; LING is its unikernel, same thing."
+  }
+ ],
  "Esix Unix": [
   {
    "outcome": "accepted",
@@ -2521,6 +2829,15 @@
    "why": "Everex's Unix System V variant."
   }
  ],
+ "Ethereal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Ethereal is a listed hobby OS"
+  }
+ ],
  "Eurix/Generics Unix": [
   {
    "outcome": "accepted",
@@ -2528,6 +2845,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Generics Unix variant, listed in the family tree."
+  }
+ ],
+ "EwokOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "EwokOS is a listed hobby OS"
   }
  ],
  "Excelsior": [
@@ -2620,6 +2946,24 @@
    "why": "Named historical Fedora distribution."
   }
  ],
+ "Felix OS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Felix OS is a listed Rust hobby OS"
+  }
+ ],
+ "Fern-Night": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Fern-Night is a listed hobby OS"
+  }
+ ],
  "Fiasco": [
   {
    "outcome": "accepted",
@@ -2659,6 +3003,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
+   "why": "Fiasco.OC kernel with its L4Re runtime; a variant of Fiasco"
+  },
+  {
+   "first_why": "Fiasco.OC with L4Re; may be a variant of Fiasco.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Fiasco",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
    "why": "Fiasco.OC kernel with its L4Re runtime; a variant of Fiasco"
   }
  ],
@@ -2857,6 +3212,15 @@
    "why": "GRiD-OS ran on GRiD Compass laptops."
   }
  ],
+ "GUK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "GUK is a real Xen-based Cambridge unikernel"
+  }
+ ],
  "GeekOS": [
   {
    "outcome": "accepted",
@@ -2947,6 +3311,15 @@
    "why": "Gramado is a hobby operating system."
   }
  ],
+ "GreenteaOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "GreenteaOS is a real hobby Windows-compatible OS"
+  }
+ ],
  "Gubernatrix": [
   {
    "outcome": "accepted",
@@ -3017,6 +3390,46 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "HPBSD is HP's BSD port."
+  }
+ ],
+ "HaLVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Haskell Lightweight Virtual Machine, a unikernel OS from Galois; real."
+  }
+ ],
+ "HalideOS": [
+  {
+   "first_why": "Hobby OS listed on awesome-os; can't verify details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
+  }
+ ],
+ "Hermit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hermit is a real Rust unikernel OS"
+  }
+ ],
+ "HermitCore": [
+  {
+   "of": "Hermit",
+   "outcome": "left: alias of 'Hermit', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "HermitCore is the earlier name of Hermit unikernel"
   }
  ],
  "Hitachi OSF/1-MJ": [
@@ -3169,6 +3582,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:10 UTC",
    "why": "IBM time-sharing mainframe operating system (RAX)"
+  },
+  {
+   "first_why": "IBM Remote Access Computing is a time-sharing service, unclear OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "IBM time-sharing mainframe operating system (RAX)"
   }
  ],
  "IBM System/3 DMS": [
@@ -3200,6 +3623,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:10 UTC",
+   "why": "Cannot confirm a System/3 DMS operating system; SCP was the System/3 OS"
+  },
+  {
+   "first_why": "IBM System/3 DMS: obscure disk management system; unclear if standalone OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:16 UTC",
    "why": "Cannot confirm a System/3 DMS operating system; SCP was the System/3 OS"
   }
  ],
@@ -3654,6 +4087,37 @@
    "verdict": "accept",
    "when": "2026-12-22 05:10 UTC",
    "why": "Single-system-image cluster operating system"
+  },
+  {
+   "first_why": "Kerrighed is a Linux-based single-system-image clustering OS; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Single-system-image cluster operating system"
+  }
+ ],
+ "KiddieOS": [
+  {
+   "first_why": "Hobby OS in awesome-os; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
+  }
+ ],
+ "Kinibi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Kinibi is Trustonic's trusted execution environment OS/microkernel"
   }
  ],
  "Kitten": [
@@ -3785,6 +4249,15 @@
    "why": "L4Ka::Pistachio is a real named L4 microkernel."
   }
  ],
+ "L4Re": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "L4Re is the L4 Runtime Environment, a real microkernel-based OS framework."
+  }
+ ],
  "LAP": [
   {
    "outcome": "accepted",
@@ -3881,6 +4354,15 @@
    "why": "LF OS is a real hobby OS in the family tree."
   }
  ],
+ "LING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "LING is the Erlang-on-Xen unikernel, the engine behind Erlang on Xen."
+  }
+ ],
  "LSX": [
   {
    "outcome": "accepted",
@@ -3909,6 +4391,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Listed as a 2021 OS on the eylenburg OS family tree"
+  }
+ ],
+ "Lateralus OS": [
+  {
+   "first_why": "Obscure hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
   }
  ],
  "LeOS": [
@@ -4006,6 +4500,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of TempleOS (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -4563,6 +5064,18 @@
    "why": "MartUX is an OpenSolaris-based distribution for SPARC."
   }
  ],
+ "MaslOS": [
+  {
+   "first_why": "Hobby OS in awesome-os; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
+  }
+ ],
  "MaslOS 2": [
   {
    "outcome": "accepted",
@@ -4972,6 +5485,15 @@
    "why": "Listed 1993 Unix-like OS on the family tree."
   }
  ],
+ "MultiDOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "MultiDOS is a real DOS-compatible multitasking OS"
+  }
+ ],
  "Multiplix": [
   {
    "first_why": "Obscure 2022 hobby project; cannot verify.",
@@ -5000,6 +5522,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Mungi single-address-space research OS from UNSW."
+  }
+ ],
+ "MyDOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "MyDOS is a real Atari 8-bit disk operating system"
   }
  ],
  "MyXomycota": [
@@ -5056,6 +5587,18 @@
    "why": "Hitachi 1972 OS. The Norton NDOS shell (4DOS) is a namesake."
   }
  ],
+ "NESOS": [
+  {
+   "first_why": "Hobby OS in awesome-os; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
+  }
+ ],
  "NSS-DOS": [
   {
    "first_why": "Later name of XDOS; unclear if XDOS is in category.",
@@ -5077,6 +5620,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
+   "why": "Source says it is a later name of XDOS."
+  },
+  {
+   "first_why": "Later name of XDOS; unclear if XDOS is in category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "XDOS",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
    "why": "Source says it is a later name of XDOS."
   }
  ],
@@ -5182,6 +5736,18 @@
    "why": "HP NonStop Unix-like OS."
   }
  ],
+ "Northport": [
+  {
+   "first_why": "Hobby OS in awesome-os; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Northport is a hobby x86-64/RISC-V kernel listed on awesome-os."
+  }
+ ],
  "Novix": [
   {
    "first_why": "Obscure; cannot verify.",
@@ -5226,6 +5792,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
    "why": "Source lists it as a later name of WPS."
+  },
+  {
+   "first_why": "Later name of WPS; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "WPS",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Source lists it as a later name of WPS."
   }
  ],
  "OKL4": [
@@ -5247,6 +5824,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Robotron operating system from 1987."
+  }
+ ],
+ "OP-TEE": [
+  {
+   "outcome": "left: the precision guard flagged it (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "OP-TEE is a real trusted execution environment OS"
   }
  ],
  "OPUS5": [
@@ -5280,6 +5866,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Stanford ORVYL timesharing system."
+  }
+ ],
+ "OS RV": [
+  {
+   "first_why": "OS RV is a Russian real-time OS; name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "OS RV is a Soviet real-time OS for SM computers, an RSX-11 clone."
   }
  ],
  "OS periment": [
@@ -5325,6 +5923,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
+   "why": "Source lists it as a later name of PS/8."
+  },
+  {
+   "first_why": "Later name of PS/8; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PS/8",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
    "why": "Source lists it as a later name of PS/8."
   }
  ],
@@ -5600,6 +6209,18 @@
    "why": "OSIV/X8 FSP is a named Hitachi mainframe OS release."
   }
  ],
+ "OSRTOS": [
+  {
+   "first_why": "Possibly a hobby RTOS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby RTOS listed on curated awesome-os list."
+  }
+ ],
  "OSSO": [
   {
    "first_why": "OSSO obscure; can't verify",
@@ -5649,6 +6270,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "On Time RTOS-32 is a real RTOS"
+  }
+ ],
+ "OneOS": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed in awesome-os; a player could type this name."
   }
  ],
  "Onem OS": [
@@ -5729,6 +6362,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Haiku (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -5827,6 +6467,18 @@
    "why": "OS listed in the OS tree; the surname article is a namesake."
   }
  ],
+ "Ovation": [
+  {
+   "first_why": "Ovation is a hobby OS in awesome-os; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS on awesome-os; the Wikipedia article is a namesake."
+  }
+ ],
  "P4": [
   {
    "first_why": "P4 research kernel obscure; name ambiguous",
@@ -5872,6 +6524,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -5958,6 +6617,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
+   "why": ""
   }
  ],
  "PS/8": [
@@ -5988,6 +6654,18 @@
    "why": "PacBSD is a real Arch-based FreeBSD variant."
   }
  ],
+ "Pagh-OS": [
+  {
+   "first_why": "Hobby OS in awesome-os; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
+  }
+ ],
  "Paragon DOS": [
   {
    "outcome": "accepted",
@@ -6004,6 +6682,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Paragon OSF/1 was the Intel Paragon supercomputer's OS."
+  }
+ ],
+ "ParvaOS": [
+  {
+   "first_why": "Rust OS listed in comparison; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Rust hobby OS listed in rust-os-comparison."
   }
  ],
  "PatchworkOS": [
@@ -6134,6 +6824,18 @@
    "why": "Plan 42 is a hobby OS in a curated OS tree."
   }
  ],
+ "Planet Kernel": [
+  {
+   "first_why": "Hobby kernel; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby kernel listed on curated awesome-os list."
+  }
+ ],
  "PlantOS": [
   {
    "first_why": "PlantOS is obscure and hard to verify.",
@@ -6255,6 +6957,18 @@
    "why": "PoulpyOS is a real hobby OS."
   }
  ],
+ "PouplyOS": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
+  }
+ ],
  "Preventa": [
   {
    "first_why": "Preventa is obscure and hard to verify.",
@@ -6297,6 +7011,18 @@
    "why": "Project_DragonFly_VOS is a hobby OS listed under this name."
   }
  ],
+ "Proka OS": [
+  {
+   "first_why": "Rust OS listed in comparison; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Rust hobby OS listed in rust-os-comparison."
+  }
+ ],
  "PuddingOS": [
   {
    "first_why": "PuddingOS is an obscure Android-based system.",
@@ -6316,6 +7042,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Punix is a real Unix-like OS for TI calculators."
+  }
+ ],
+ "PyOS": [
+  {
+   "first_why": "Python hobby OS project; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "PyOS is a hobby OS project; the listed tagline is just a description."
   }
  ],
  "PyroOS": [
@@ -6357,6 +7095,18 @@
    "verdict": "alias",
    "when": "2026-12-22 04:42 UTC",
    "why": "Later name of QNX Neutrino; same OS"
+  }
+ ],
+ "QSEE": [
+  {
+   "first_why": "QSEE is Qualcomm's secure execution environment; borderline OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "QSEE is Qualcomm's trusted OS running in the TrustZone secure world."
   }
  ],
  "QUNIX": [
@@ -6425,6 +7175,15 @@
    "why": "RACS is a 1966 system in a curated OS tree."
   }
  ],
+ "RAFOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "RAFOS is a real Russian Linux distribution"
+  }
+ ],
  "RBM (Real-Time Batch Monitor)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -6438,6 +7197,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -6520,6 +7286,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
    "why": "This combined line names RISC OS 5, maintained by RISC OS Open."
+  },
+  {
+   "first_why": "Combined name; RISC OS 5 and RISC OS Open merged",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RISC OS 5",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "This combined line names RISC OS 5, maintained by RISC OS Open."
   }
  ],
  "RISC OS 6": [
@@ -6553,6 +7330,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -6871,6 +7655,15 @@
    "why": "Rumprun is a real unikernel OS built on rump kernels."
   }
  ],
+ "Runtime.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Runtime.js is a real JavaScript library OS/unikernel."
+  }
+ ],
  "RustOS": [
   {
    "outcome": "accepted",
@@ -7046,6 +7839,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
    "why": "SEPP is the program product name of IBM VM/SE"
+  },
+  {
+   "first_why": "SEPP is an IBM VM/SE variant; unclear whether it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VM/SE",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "SEPP is the program product name of IBM VM/SE"
   }
  ],
  "SIDIX": [
@@ -7154,6 +7958,18 @@
    "why": "Hobby DOS listed on a curated OS family tree"
   }
  ],
+ "STARCOS": [
+  {
+   "first_why": "STARCOS is a smart card OS; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "STARCOS is the Giesecke+Devrient smart card operating system."
+  }
+ ],
  "STSS": [
   {
    "first_why": "STSS is an early time-sharing system, but obscure; cannot verify.",
@@ -7255,6 +8071,18 @@
    "why": "SavaJe OS was a real Java-based mobile OS."
   }
  ],
+ "SayoriOS": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "SayoriOS is a hobby OS listed on awesome-os."
+  }
+ ],
  "Sciopta RTOS": [
   {
    "outcome": "accepted",
@@ -7274,6 +8102,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Hobby OS listed in curated OS family tree."
+  }
+ ],
+ "Sculpt OS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Sculpt OS is the Genode-based general-purpose OS."
   }
  ],
  "SeaOS": [
@@ -7533,6 +8370,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Squeak running on bare hardware as a standalone OS."
+  }
+ ],
+ "Stanix": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
   }
  ],
  "StarBSD": [
@@ -7934,6 +8783,15 @@
    "why": "Later name of SCOPE."
   }
  ],
+ "TencentOS Tiny": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "TencentOS Tiny is a real IoT RTOS"
+  }
+ ],
  "Thor OS": [
   {
    "first_why": "Thor OS: obscure hobby OS, unverified.",
@@ -7987,6 +8845,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of TempleOS (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
    "why": ""
   }
  ],
@@ -8123,6 +8988,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Hobby OS in OS tree; Wikipedia article is an atoll namesake"
+  }
+ ],
+ "Twilight OS": [
+  {
+   "first_why": "Rust OS listed in comparison; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Rust hobby OS listed in rust-os-comparison."
   }
  ],
  "Twizzler": [
@@ -8273,6 +9150,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:10 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:16 UTC",
+   "why": ""
   }
  ],
  "UTS/M": [
@@ -8372,6 +9256,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "UniPlus+ System V is a UniSoft Unix port."
+  }
+ ],
+ "Unikraft": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Unikraft is a real unikernel OS project"
   }
  ],
  "Unison RTOS": [
@@ -8864,6 +9757,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
    "why": "Workbench 2 is AmigaOS 2.x"
+  },
+  {
+   "first_why": "Amiga Workbench version; ambiguous as an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AmigaOS 2",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Workbench 2 is AmigaOS 2.x"
   }
  ],
  "Workbench 3": [
@@ -8887,6 +9791,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ZeppOS (Evidence lists 'Amazfit OS', which is the older name of the Huawei/Zepp watch OS; ZeppOS is a real OS, but the listed line is an Amazfit OS entry. Treat as real OS (ZeppOS, Zepp Health) is plausible, yet the alias mapping is muddled; reject to avoid mismatch.)",
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
+   "why": "Workbench 3 is AmigaOS 3.x"
+  },
+  {
+   "first_why": "Amiga Workbench version; ambiguous as an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AmigaOS 3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
    "why": "Workbench 3 is AmigaOS 3.x"
   }
  ],
@@ -9125,6 +10040,14 @@
    "verdict": "accept",
    "when": "2026-12-22 05:10 UTC",
    "why": "Real smartwatch OS by Zepp/Huawei, formerly Amazfit OS."
+  },
+  {
+   "of": "Amazfit OS",
+   "outcome": "left: alias of 'Amazfit OS', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "ZeppOS is the rename of Amazfit OS; same system"
   }
  ],
  "Zeus": [
@@ -9391,6 +10314,18 @@
    "why": "Hobby OS listed on a curated OS family tree"
   }
  ],
+ "lytlnyblOS": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed on curated awesome-os list."
+  }
+ ],
  "mKernel": [
   {
    "first_why": "Obscure; can't verify what it is.",
@@ -9433,6 +10368,42 @@
    "why": "mkfreeOS is a real hobby operating system."
   }
  ],
+ "myOS": [
+  {
+   "first_why": "Generic name; many hobby OSes; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Generic name, but listed on awesome-os as a hobby OS."
+  }
+ ],
+ "mya": [
+  {
+   "first_why": "Hobby OS in awesome-os; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS listed in awesome-os; the Wikipedia Mya page is an unrelated namesake."
+  }
+ ],
+ "nopeos": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS project listed in the curated awesome-os list."
+  }
+ ],
  "nxtOSEK": [
   {
    "first_why": "nxtOSEK is a Mindstorms platform around an OSEK RTOS; borderline.",
@@ -9455,6 +10426,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Hobby OS listed on a curated OS family tree"
+  }
+ ],
+ "orange_slice": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Gamozolabs' research kernel; the Wikipedia article is an unrelated namesake."
   }
  ],
  "osCAN": [
@@ -9516,6 +10499,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Purgatorio is a real Inferno-derived operating system."
+  }
+ ],
+ "quickOS": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS project listed in the curated awesome-os list."
   }
  ],
  "r3": [
@@ -9596,6 +10591,15 @@
    "why": "Rust rewrite of xv6 for x86-64; its own teaching kernel"
   }
  ],
+ "scmRTOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "scmRTOS is a real small RTOS"
+  }
+ ],
  "smiddyOS": [
   {
    "first_why": "Obscure; cannot confirm.",
@@ -9630,6 +10634,30 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "Hobby OS listed on a curated OS family tree"
+  }
+ ],
+ "unox-os": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "Hobby OS project listed in the curated awesome-os list."
+  }
+ ],
+ "willOS": [
+  {
+   "first_why": "Hobby OS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:16 UTC",
+   "why": "William Durand's hobby kernel, listed in awesome-os."
   }
  ],
  "xMach": [

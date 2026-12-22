@@ -1,0 +1,714 @@
+{
+ "cid": "it-outage",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "airline, airport and transport system failures",
+   "why": "The Wikipedia categories track internet outages and software bugs, and the post-mortem list is written by tech companies, so airline and airport IT meltdowns rarely appear.",
+   "answers": [
+    {
+     "name": "Delta outage (2016)",
+     "aliases": [
+      "Delta Air Lines outage",
+      "Delta computer outage",
+      "Delta 2016"
+     ]
+    },
+    {
+     "name": "British Airways outage (2017)",
+     "aliases": [
+      "BA outage",
+      "British Airways IT failure",
+      "British Airways 2017"
+     ]
+    },
+    {
+     "name": "Southwest meltdown (2022)",
+     "aliases": [
+      "Southwest Airlines scheduling crisis",
+      "Southwest outage",
+      "Southwest 2022"
+     ]
+    },
+    {
+     "name": "Southwest outage (2016)",
+     "aliases": [
+      "Southwest router failure",
+      "Southwest Airlines 2016"
+     ]
+    },
+    {
+     "name": "FAA NOTAM outage (2023)",
+     "aliases": [
+      "NOTAM outage",
+      "FAA outage",
+      "FAA ground stop 2023"
+     ]
+    },
+    {
+     "name": "NATS outage (2023)",
+     "aliases": [
+      "UK air traffic control failure",
+      "UK air traffic control outage",
+      "NATS 2023"
+     ]
+    },
+    {
+     "name": "United Airlines outage (2015)",
+     "aliases": [
+      "United outage",
+      "United router failure",
+      "United 2015"
+     ]
+    },
+    {
+     "name": "Comair crew scheduling crash (2004)",
+     "aliases": [
+      "Comair outage",
+      "Comair 2004"
+     ]
+    },
+    {
+     "name": "Heathrow Terminal 5 baggage failure (2008)",
+     "aliases": [
+      "Terminal 5 opening",
+      "Heathrow T5 baggage system"
+     ]
+    },
+    {
+     "name": "Alaska Airlines outage (2025)",
+     "aliases": [
+      "Alaska Airlines IT outage",
+      "Alaska Airlines 2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.gao.gov/products/gao-19-514",
+     "path": "",
+     "why": "GAO report on airline IT outages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+     "path": "",
+     "why": "has a transportation section"
+    }
+   ]
+  },
+  {
+   "kind": "bank, payment and stock exchange outages",
+   "why": "Financial firms seldom publish engineering post-mortems, and their failures are filed under banking rather than internet outages.",
+   "answers": [
+    {
+     "name": "RBS outage (2012)",
+     "aliases": [
+      "NatWest outage",
+      "RBS computer failure",
+      "Ulster Bank outage"
+     ]
+    },
+    {
+     "name": "TSB migration failure (2018)",
+     "aliases": [
+      "TSB outage",
+      "TSB IT meltdown",
+      "TSB 2018"
+     ]
+    },
+    {
+     "name": "NYSE halt (2015)",
+     "aliases": [
+      "New York Stock Exchange outage",
+      "NYSE outage",
+      "NYSE 2015"
+     ]
+    },
+    {
+     "name": "Visa outage (2018)",
+     "aliases": [
+      "Visa Europe outage",
+      "Visa 2018"
+     ]
+    },
+    {
+     "name": "Tokyo Stock Exchange outage (2020)",
+     "aliases": [
+      "TSE outage",
+      "Tokyo Stock Exchange halt"
+     ]
+    },
+    {
+     "name": "Nasdaq halt (2013)",
+     "aliases": [
+      "Nasdaq flash freeze",
+      "Nasdaq outage"
+     ]
+    },
+    {
+     "name": "Robinhood outage (2020)",
+     "aliases": [
+      "Robinhood crash",
+      "Robinhood March 2020"
+     ]
+    },
+    {
+     "name": "DBS outage (2021)",
+     "aliases": [
+      "DBS Bank outage",
+      "DBS digital banking disruption"
+     ]
+    },
+    {
+     "name": "Square outage (2023)",
+     "aliases": [
+      "Square DNS outage",
+      "Cash App outage"
+     ]
+    },
+    {
+     "name": "Mizuho Bank ATM outage (2021)",
+     "aliases": [
+      "Mizuho outage",
+      "Mizuho system failure"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+     "path": "",
+     "why": "has a business and finance section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/2012_RBS_Group_computer_system_problems",
+     "path": "",
+     "why": "RBS incident, links to related bank failures"
+    }
+   ]
+  },
+  {
+   "kind": "game, ticket and retail overloads at launch or sale",
+   "why": "These are covered as product launches in game and retail news, not as outage articles or engineering post-mortems.",
+   "answers": [
+    {
+     "name": "Diablo III Error 37 (2012)",
+     "aliases": [
+      "Error 37",
+      "Diablo 3 launch"
+     ]
+    },
+    {
+     "name": "SimCity launch (2013)",
+     "aliases": [
+      "SimCity",
+      "SimCity server problems"
+     ]
+    },
+    {
+     "name": "Pokémon Go launch (2016)",
+     "aliases": [
+      "Pokemon Go outage",
+      "Pokemon Go servers"
+     ]
+    },
+    {
+     "name": "Taylor Swift Ticketmaster crash (2022)",
+     "aliases": [
+      "Ticketmaster outage",
+      "Eras Tour presale",
+      "Ticketmaster 2022"
+     ]
+    },
+    {
+     "name": "Target Cyber Monday outage (2015)",
+     "aliases": [
+      "Target outage",
+      "Target 2015"
+     ]
+    },
+    {
+     "name": "Amazon Prime Day outage (2018)",
+     "aliases": [
+      "Prime Day crash",
+      "Prime Day 2018"
+     ]
+    },
+    {
+     "name": "Target Missoni crash (2011)",
+     "aliases": [
+      "Missoni for Target",
+      "Target 2011"
+     ]
+    },
+    {
+     "name": "Final Fantasy XIV Error 2002 (2021)",
+     "aliases": [
+      "Endwalker launch",
+      "Error 2002"
+     ]
+    },
+    {
+     "name": "World of Warcraft: Warlords of Draenor launch (2014)",
+     "aliases": [
+      "Warlords of Draenor launch",
+      "WoW launch outage"
+     ]
+    },
+    {
+     "name": "Hollow Knight: Silksong launch (2025)",
+     "aliases": [
+      "Silksong launch",
+      "Silksong Steam crash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Always-on_DRM",
+     "path": "",
+     "why": "covers online-only launch failures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Taylor_Swift%E2%80%93Ticketmaster_controversy",
+     "path": "",
+     "why": "ticket sale crash"
+    }
+   ]
+  },
+  {
+   "kind": "telecom carrier and satellite network outages",
+   "why": "The category sources hold only outages with their own article, and carriers report to regulators instead of publishing post-mortems.",
+   "answers": [
+    {
+     "name": "AT&T long-distance crash (1990)",
+     "aliases": [
+      "AT&T 1990",
+      "AT&T network collapse",
+      "Martin Luther King Day crash"
+     ]
+    },
+    {
+     "name": "AT&T outage (2024)",
+     "aliases": [
+      "AT&T wireless outage",
+      "AT&T 2024"
+     ]
+    },
+    {
+     "name": "Optus outage (2023)",
+     "aliases": [
+      "Optus",
+      "Optus 2023"
+     ]
+    },
+    {
+     "name": "O2 outage (2018)",
+     "aliases": [
+      "O2 Ericsson certificate outage",
+      "O2 UK outage",
+      "Ericsson expired certificate"
+     ]
+    },
+    {
+     "name": "KDDI outage (2022)",
+     "aliases": [
+      "au outage",
+      "KDDI 2022"
+     ]
+    },
+    {
+     "name": "T-Mobile outage (2020)",
+     "aliases": [
+      "T-Mobile US outage",
+      "T-Mobile 2020"
+     ]
+    },
+    {
+     "name": "CenturyLink outage (2018)",
+     "aliases": [
+      "CenturyLink 911 outage",
+      "CenturyLink 2018"
+     ]
+    },
+    {
+     "name": "CenturyLink outage (2020)",
+     "aliases": [
+      "Level 3 outage",
+      "CenturyLink Flowspec outage"
+     ]
+    },
+    {
+     "name": "Starlink outage (2025)",
+     "aliases": [
+      "Starlink",
+      "Starlink July 2025"
+     ]
+    },
+    {
+     "name": "Galaxy IV satellite failure (1998)",
+     "aliases": [
+      "Galaxy IV",
+      "1998 pager outage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Internet_outage",
+     "path": "",
+     "why": "table of notable outages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.thousandeyes.com/resources/internet-outages-timeline",
+     "path": "",
+     "why": "timeline including carriers"
+    }
+   ]
+  },
+  {
+   "kind": "outages before 2010, back to the ARPANET",
+   "why": "The outage categories start in the 2010s, and company post-mortems were rarely published before then.",
+   "answers": [
+    {
+     "name": "ARPANET crash (1980)",
+     "aliases": [
+      "1980 ARPANET collapse",
+      "ARPANET outage"
+     ]
+    },
+    {
+     "name": "AS 7007 incident (1997)",
+     "aliases": [
+      "AS7007",
+      "AS 7007"
+     ]
+    },
+    {
+     "name": "eBay outage (1999)",
+     "aliases": [
+      "eBay crash",
+      "eBay 1999"
+     ]
+    },
+    {
+     "name": "AOL outage (1996)",
+     "aliases": [
+      "America Online outage",
+      "AOL 1996"
+     ]
+    },
+    {
+     "name": "Mafiaboy attacks (2000)",
+     "aliases": [
+      "Mafiaboy",
+      "Yahoo DDoS 2000"
+     ]
+    },
+    {
+     "name": "Skype outage (2007)",
+     "aliases": [
+      "Skype",
+      "Skype 2007"
+     ]
+    },
+    {
+     "name": "YouTube Pakistan hijack (2008)",
+     "aliases": [
+      "Pakistan Telecom YouTube outage",
+      "YouTube 2008"
+     ]
+    },
+    {
+     "name": "Sidekick data loss (2009)",
+     "aliases": [
+      "T-Mobile Sidekick outage",
+      "Danger outage",
+      "Microsoft Danger"
+     ]
+    },
+    {
+     "name": "Gmail outage (2009)",
+     "aliases": [
+      "Gfail",
+      "Gmail 2009"
+     ]
+    },
+    {
+     "name": "BlackBerry outage (2007)",
+     "aliases": [
+      "RIM outage 2007",
+      "BlackBerry 2007"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/BGP_hijacking",
+     "path": "",
+     "why": "lists public routing incidents by year"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Denial-of-service attacks",
+     "path": "",
+     "why": "attack-driven outages of any era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc789",
+     "path": "",
+     "why": "account of the 1980 ARPANET collapse"
+    }
+   ]
+  },
+  {
+   "kind": "recent cloud, CDN and AI service outages",
+   "why": "A hand-curated post-mortem list lags behind new incidents, and many 2023 to 2025 outages have no Wikipedia article.",
+   "answers": [
+    {
+     "name": "AWS us-east-1 outage (2025)",
+     "aliases": [
+      "AWS outage 2025",
+      "DynamoDB DNS outage",
+      "AWS October 2025"
+     ]
+    },
+    {
+     "name": "Cloudflare outage (November 2025)",
+     "aliases": [
+      "Cloudflare 2025",
+      "Cloudflare bot management outage"
+     ]
+    },
+    {
+     "name": "Azure Front Door outage (2025)",
+     "aliases": [
+      "Azure outage 2025",
+      "Microsoft outage October 2025"
+     ]
+    },
+    {
+     "name": "Google Cloud outage (June 2025)",
+     "aliases": [
+      "Google Cloud 2025",
+      "GCP outage 2025"
+     ]
+    },
+    {
+     "name": "ChatGPT outage (June 2025)",
+     "aliases": [
+      "OpenAI outage 2025",
+      "ChatGPT 2025"
+     ]
+    },
+    {
+     "name": "OpenAI outage (December 2024)",
+     "aliases": [
+      "ChatGPT outage 2024",
+      "OpenAI Kubernetes telemetry outage"
+     ]
+    },
+    {
+     "name": "UniSuper Google Cloud deletion (2024)",
+     "aliases": [
+      "UniSuper outage",
+      "UniSuper"
+     ]
+    },
+    {
+     "name": "Datadog outage (2023)",
+     "aliases": [
+      "Datadog",
+      "Datadog March 2023"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/premiumsupport/technology/pes/",
+     "path": "",
+     "why": "AWS list of post-event summaries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://blog.cloudflare.com/tag/post-mortem/",
+     "path": "",
+     "why": "Cloudflare's own incident posts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.thousandeyes.com/resources/internet-outages-timeline",
+     "path": "",
+     "why": "dated list of recent outages"
+    }
+   ]
+  },
+  {
+   "kind": "bad updates and expired certificates that broke devices",
+   "why": "The sources centre on online services going down, while bricked PCs, phones and gadgets are covered in product news.",
+   "answers": [
+    {
+     "name": "McAfee DAT 5958 update (2010)",
+     "aliases": [
+      "McAfee update",
+      "McAfee svchost",
+      "McAfee 2010"
+     ]
+    },
+    {
+     "name": "Windows 10 October 2018 Update",
+     "aliases": [
+      "Windows 10 1809",
+      "Windows 1809 file deletion"
+     ]
+    },
+    {
+     "name": "Zune 30 leap year freeze (2008)",
+     "aliases": [
+      "Zune bug",
+      "Zune freeze",
+      "Z2K"
+     ]
+    },
+    {
+     "name": "Firefox add-on certificate expiry (2019)",
+     "aliases": [
+      "Armagadd-on 2.0",
+      "Firefox add-ons outage"
+     ]
+    },
+    {
+     "name": "iOS 8.0.1 update (2014)",
+     "aliases": [
+      "iOS 8.0.1",
+      "iPhone 6 no service update"
+     ]
+    },
+    {
+     "name": "Oculus Rift certificate expiry (2018)",
+     "aliases": [
+      "Oculus Rift outage",
+      "Oculus certificate"
+     ]
+    },
+    {
+     "name": "Sonos app update (2024)",
+     "aliases": [
+      "Sonos app",
+      "Sonos app relaunch"
+     ]
+    },
+    {
+     "name": "Chromecast outage (2025)",
+     "aliases": [
+      "Chromecast certificate expiry",
+      "Chromecast 2nd gen outage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+     "path": "",
+     "why": "bugs by sector, including consumer devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "date-related device failures"
+    }
+   ]
+  },
+  {
+   "kind": "government, health and emergency service system failures",
+   "why": "Public-sector failures are documented in audits and inquiries, not in internet outage categories or company post-mortems.",
+   "answers": [
+    {
+     "name": "Healthcare.gov launch (2013)",
+     "aliases": [
+      "Healthcare.gov",
+      "Obamacare website"
+     ]
+    },
+    {
+     "name": "Australian census outage (2016)",
+     "aliases": [
+      "CensusFail",
+      "2016 Australian census"
+     ]
+    },
+    {
+     "name": "London Ambulance Service dispatch failure (1992)",
+     "aliases": [
+      "LASCAD",
+      "London Ambulance Service"
+     ]
+    },
+    {
+     "name": "Iowa caucus app failure (2020)",
+     "aliases": [
+      "Iowa caucus app",
+      "Shadow app"
+     ]
+    },
+    {
+     "name": "IRS Tax Day outage (2018)",
+     "aliases": [
+      "IRS outage",
+      "IRS e-file outage"
+     ]
+    },
+    {
+     "name": "FCC comment system outage (2017)",
+     "aliases": [
+      "FCC website crash",
+      "John Oliver FCC crash"
+     ]
+    },
+    {
+     "name": "Canada immigration site crash (2016)",
+     "aliases": [
+      "Canadian immigration website",
+      "CIC website crash"
+     ]
+    },
+    {
+     "name": "South Korea data center fire (2025)",
+     "aliases": [
+      "NIRS fire",
+      "Daejeon data center fire",
+      "G-Drive fire"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_failed_and_overbudget_custom_software_projects",
+     "path": "",
+     "why": "mostly public-sector systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/HealthCare.gov",
+     "path": "",
+     "why": "details the launch failure"
+    }
+   ]
+  }
+ ]
+}

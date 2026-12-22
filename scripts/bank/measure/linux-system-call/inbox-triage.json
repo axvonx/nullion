@@ -53,6 +53,15 @@
    "why": "Real xattr syscall added in Linux 6.13."
   }
  ],
+ "kern_features": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "sparc64 syscall table entry kern_features."
+  }
+ ],
  "listns": [
   {
    "outcome": "accepted",
@@ -116,6 +125,96 @@
    "why": "Real memory sealing syscall added in Linux 6.10."
   }
  ],
+ "old_adjtimex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry old_adjtimex."
+  }
+ ],
+ "osf_getdirentries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_getdirentries."
+  }
+ ],
+ "osf_getsysinfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_getsysinfo."
+  }
+ ],
+ "osf_mount": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_mount."
+  }
+ ],
+ "osf_select": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_select."
+  }
+ ],
+ "osf_setsysinfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_setsysinfo."
+  }
+ ],
+ "osf_sigprocmask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_sigprocmask."
+  }
+ ],
+ "osf_statfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_statfs."
+  }
+ ],
+ "osf_usleep_thread": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_usleep_thread."
+  }
+ ],
+ "osf_utsname": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_utsname."
+  }
+ ],
  "process_mrelease": [
   {
    "outcome": "accepted",
@@ -144,6 +243,15 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Real xattr syscall added in Linux 6.13."
+  }
+ ],
+ "riscv_hwprobe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "RISC-V syscall riscv_hwprobe, documented in man-pages section 2."
   }
  ],
  "rseq_slice_yield": [

@@ -1,0 +1,624 @@
+{
+ "cid": "programming-contest",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese, Korean and other East Asian online judges",
+   "why": "The sources are English-language lists, so judges with mainly Chinese, Korean or Japanese users are barely covered.",
+   "answers": [
+    {
+     "name": "Luogu",
+     "aliases": [
+      "洛谷",
+      "luogu.com.cn"
+     ]
+    },
+    {
+     "name": "Nowcoder",
+     "aliases": [
+      "牛客网",
+      "Niuke"
+     ]
+    },
+    {
+     "name": "LibreOJ",
+     "aliases": [
+      "LOJ",
+      "Libre Online Judge"
+     ]
+    },
+    {
+     "name": "AcWing",
+     "aliases": [
+      "acwing.com"
+     ]
+    },
+    {
+     "name": "Universal Online Judge",
+     "aliases": [
+      "UOJ",
+      "uoj.ac"
+     ]
+    },
+    {
+     "name": "Vijos",
+     "aliases": [
+      "vijos.org"
+     ]
+    },
+    {
+     "name": "Programming Teaching Assistant",
+     "aliases": [
+      "PTA",
+      "Pintia"
+     ]
+    },
+    {
+     "name": "Programmers",
+     "aliases": [
+      "programmers.co.kr",
+      "프로그래머스"
+     ]
+    },
+    {
+     "name": "QOJ",
+     "aliases": [
+      "qoj.ac"
+     ]
+    },
+    {
+     "name": "yukicoder",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://clist.by/resources/",
+     "path": "",
+     "why": "contest aggregator listing judges worldwide"
+    },
+    {
+     "kind": "url",
+     "ref": "https://vjudge.net/",
+     "path": "",
+     "why": "lists the remote judges it supports"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/online-judge",
+     "path": "",
+     "why": "repos naming Asian judges"
+    }
+   ]
+  },
+  {
+   "kind": "Data science and machine learning competitions",
+   "why": "The sources follow algorithmic contests, while prediction contests scored on a leaderboard are catalogued separately.",
+   "answers": [
+    {
+     "name": "DrivenData",
+     "aliases": [
+      "drivendata.org"
+     ]
+    },
+    {
+     "name": "AIcrowd",
+     "aliases": [
+      "crowdAI"
+     ]
+    },
+    {
+     "name": "Zindi",
+     "aliases": [
+      "Zindi Africa"
+     ]
+    },
+    {
+     "name": "CodaLab",
+     "aliases": [
+      "CodaLab Competitions"
+     ]
+    },
+    {
+     "name": "Codabench",
+     "aliases": []
+    },
+    {
+     "name": "Tianchi",
+     "aliases": [
+      "Alibaba Tianchi",
+      "Aliyun Tianchi"
+     ]
+    },
+    {
+     "name": "KDD Cup",
+     "aliases": [
+      "ACM KDD Cup"
+     ]
+    },
+    {
+     "name": "Numerai",
+     "aliases": [
+      "Numerai Tournament"
+     ]
+    },
+    {
+     "name": "EvalAI",
+     "aliases": []
+    },
+    {
+     "name": "Netflix Prize",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://mlcontests.com/",
+     "path": "",
+     "why": "lists ML competitions by platform"
+    },
+    {
+     "kind": "github",
+     "ref": "iphysresearch/DataSciComp",
+     "path": "README.md",
+     "why": "collected data science competitions"
+    }
+   ]
+  },
+  {
+   "kind": "Game AI and bot-programming contests",
+   "why": "Entrants submit bots that play each other, so these sit under game AI and programming games rather than competitive programming.",
+   "answers": [
+    {
+     "name": "Battlecode",
+     "aliases": [
+      "MIT Battlecode"
+     ]
+    },
+    {
+     "name": "Halite",
+     "aliases": [
+      "Halite AI Programming Challenge"
+     ]
+    },
+    {
+     "name": "Lux AI Challenge",
+     "aliases": [
+      "Lux AI"
+     ]
+    },
+    {
+     "name": "Google AI Challenge",
+     "aliases": [
+      "AI Challenge",
+      "Ants AI Challenge"
+     ]
+    },
+    {
+     "name": "Russian AI Cup",
+     "aliases": [
+      "RAIC"
+     ]
+    },
+    {
+     "name": "Battlesnake",
+     "aliases": []
+    },
+    {
+     "name": "CodinGame",
+     "aliases": [
+      "Codin Game"
+     ]
+    },
+    {
+     "name": "Robocode",
+     "aliases": [
+      "RoboRumble"
+     ]
+    },
+    {
+     "name": "AIIDE StarCraft AI Competition",
+     "aliases": [
+      "StarCraft AI Competition"
+     ]
+    },
+    {
+     "name": "Screeps",
+     "aliases": [
+      "Screeps Arena"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming games",
+     "path": "",
+     "why": "programming games and bot arenas"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Programming_game",
+     "path": "",
+     "why": "names bot games and contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/ai-competition",
+     "path": "",
+     "why": "repos for bot contests"
+    }
+   ]
+  },
+  {
+   "kind": "Company-run contests outside the biggest Google and Meta events",
+   "why": "Many are defunct or run by non-US firms and have no Wikipedia article or link in a current practice list.",
+   "answers": [
+    {
+     "name": "Google Hash Code",
+     "aliases": [
+      "Hash Code"
+     ]
+    },
+    {
+     "name": "Reply Code Challenge",
+     "aliases": [
+      "Reply Challenges"
+     ]
+    },
+    {
+     "name": "Yandex.Algorithm",
+     "aliases": [
+      "Yandex Algorithm"
+     ]
+    },
+    {
+     "name": "VK Cup",
+     "aliases": [
+      "VKontakte Cup"
+     ]
+    },
+    {
+     "name": "Russian Code Cup",
+     "aliases": [
+      "RCC"
+     ]
+    },
+    {
+     "name": "TCS CodeVita",
+     "aliases": [
+      "CodeVita"
+     ]
+    },
+    {
+     "name": "Catalysts Coding Contest",
+     "aliases": [
+      "CCC",
+      "Cloudflight Coding Contest"
+     ]
+    },
+    {
+     "name": "IEEEXtreme",
+     "aliases": [
+      "IEEE Xtreme",
+      "IEEEXtreme Programming Competition"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://clist.by/resources/",
+     "path": "",
+     "why": "includes company contest sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Competitive_programming",
+     "path": "",
+     "why": "tables of notable contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://codeforces.com/contests",
+     "path": "",
+     "why": "archive names sponsored cups"
+    }
+   ]
+  },
+  {
+   "kind": "Hiring, interview and SQL or front-end practice platforms",
+   "why": "They are commercial interview-prep or assessment products, which competitive programming lists tend to leave out.",
+   "answers": [
+    {
+     "name": "CodeSignal",
+     "aliases": [
+      "CodeFights"
+     ]
+    },
+    {
+     "name": "Codility",
+     "aliases": []
+    },
+    {
+     "name": "InterviewBit",
+     "aliases": []
+    },
+    {
+     "name": "NeetCode",
+     "aliases": [
+      "neetcode.io"
+     ]
+    },
+    {
+     "name": "AlgoExpert",
+     "aliases": [
+      "algoexpert.io"
+     ]
+    },
+    {
+     "name": "StrataScratch",
+     "aliases": [
+      "Strata Scratch"
+     ]
+    },
+    {
+     "name": "DataLemur",
+     "aliases": [
+      "Data Lemur"
+     ]
+    },
+    {
+     "name": "BFE.dev",
+     "aliases": [
+      "BigFrontEnd.dev"
+     ]
+    },
+    {
+     "name": "Edabit",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jwasham/coding-interview-university",
+     "path": "README.md",
+     "why": "lists coding practice sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/coding-interviews",
+     "path": "",
+     "why": "repos naming interview platforms"
+    }
+   ]
+  },
+  {
+   "kind": "Academic solver, verification and research programming competitions",
+   "why": "They are run by research conferences and ranked on benchmarks, so they appear in formal-methods listings instead of contest lists.",
+   "answers": [
+    {
+     "name": "ICFP Programming Contest",
+     "aliases": [
+      "ICFPC",
+      "ICFP Contest"
+     ]
+    },
+    {
+     "name": "SAT Competition",
+     "aliases": [
+      "International SAT Competition"
+     ]
+    },
+    {
+     "name": "SMT-COMP",
+     "aliases": [
+      "SMT Competition"
+     ]
+    },
+    {
+     "name": "SV-COMP",
+     "aliases": [
+      "Competition on Software Verification"
+     ]
+    },
+    {
+     "name": "VerifyThis",
+     "aliases": [
+      "VerifyThis Verification Competition"
+     ]
+    },
+    {
+     "name": "CASC",
+     "aliases": [
+      "CADE ATP System Competition"
+     ]
+    },
+    {
+     "name": "MiniZinc Challenge",
+     "aliases": []
+    },
+    {
+     "name": "PACE Challenge",
+     "aliases": [
+      "Parameterized Algorithms and Computational Experiments Challenge"
+     ]
+    },
+    {
+     "name": "SyGuS-Comp",
+     "aliases": [
+      "Syntax-Guided Synthesis Competition"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://tacas.info/toolympics.php",
+     "path": "",
+     "why": "TOOLympics gathers formal-methods competitions"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "may list competition workshops as venues"
+    }
+   ]
+  },
+  {
+   "kind": "Self-hosted and classroom judging systems",
+   "why": "The sources list sites to compete on, not the software that a school or organiser installs to run a judge.",
+   "answers": [
+    {
+     "name": "HUSTOJ",
+     "aliases": [
+      "HUST Online Judge"
+     ]
+    },
+    {
+     "name": "QDUOJ",
+     "aliases": [
+      "Qingdao University Online Judge",
+      "QingdaoU OnlineJudge"
+     ]
+    },
+    {
+     "name": "Hydro",
+     "aliases": [
+      "HydroOJ"
+     ]
+    },
+    {
+     "name": "Judge0",
+     "aliases": [
+      "Judge Zero"
+     ]
+    },
+    {
+     "name": "BOCA",
+     "aliases": [
+      "BOCA Online Contest Administrator"
+     ]
+    },
+    {
+     "name": "SIO2",
+     "aliases": [
+      "sio2project",
+      "OIOIOI"
+     ]
+    },
+    {
+     "name": "Jutge.org",
+     "aliases": [
+      "Jutge"
+     ]
+    },
+    {
+     "name": "CodeRunner",
+     "aliases": [
+      "Moodle CodeRunner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/online-judge",
+     "path": "",
+     "why": "open-source judge repos"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/contest-management-system",
+     "path": "",
+     "why": "contest administration software"
+    }
+   ]
+  },
+  {
+   "kind": "Code golf, obfuscation and themed puzzle sites",
+   "why": "They reward short, odd or domain-specific code, so they belong to recreational programming rather than algorithm contest lists.",
+   "answers": [
+    {
+     "name": "code.golf",
+     "aliases": [
+      "Code Golf"
+     ]
+    },
+    {
+     "name": "Anarchy Golf",
+     "aliases": [
+      "anagol",
+      "golf.shinh.org"
+     ]
+    },
+    {
+     "name": "VimGolf",
+     "aliases": [
+      "Vim Golf"
+     ]
+    },
+    {
+     "name": "CSSBattle",
+     "aliases": [
+      "CSS Battle"
+     ]
+    },
+    {
+     "name": "Obfuscated Perl Contest",
+     "aliases": [
+      "The Obfuscated Perl Contest"
+     ]
+    },
+    {
+     "name": "Rosalind",
+     "aliases": [
+      "rosalind.info"
+     ]
+    },
+    {
+     "name": "Everybody Codes",
+     "aliases": [
+      "everybody.codes"
+     ]
+    },
+    {
+     "name": "Python Challenge",
+     "aliases": [
+      "The Python Challenge",
+      "pythonchallenge.com"
+     ]
+    },
+    {
+     "name": "HDLBits",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code_golf",
+     "path": "",
+     "why": "names golf sites and contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Obfuscation_(software)",
+     "path": "",
+     "why": "names obfuscated code contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/code-golf",
+     "path": "",
+     "why": "repos for golf sites"
+    }
+   ]
+  }
+ ]
+}

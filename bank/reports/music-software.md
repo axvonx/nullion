@@ -426,3 +426,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/music-software.md: 7.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:16 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (52): ACE Studio, AUM, Addictive Drums, Amped Studio, Arkos Tracker, Bars & Pipes, Battery, BeatMaker 3, C-Lab Creator, CheeseCutter, Drambo, EZdrummer, Electroplankton, Estuary, Figure, GoatTracker, Loopy Pro, MPC Beats, MPC Software, Mario Paint, Mercury, Music-X, Music: Music Creation for the PlayStation, Neutrino, NanoStudio, Nanoloop, Nexus, Online Sequencer, OpenUtau, Phase Plant, Piapro Studio, Pigments, Pixelh8 Music Tech, Renardo, Repro, Rytmik, SID-Wizard, Sequencer Plus, Steinberg Pro-24, Superior Drummer, Synthesizer V, TAL-U-NO-LX, The Music Studio, Trilian, UTAU, Vortex Tracker II, Zebra2, hUGETracker, iMaschine, Klystrack, openDAW, Symphonic Choirs.
+- Folded into an existing answer as an alias (3): JummBox -> BeepBox, UltraBox -> BeepBox, VOCALOID Editor -> Vocaloid.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/music-software.md: 2.
+- Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

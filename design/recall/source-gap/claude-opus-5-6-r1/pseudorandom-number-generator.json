@@ -1,0 +1,596 @@
+{
+ "cid": "pseudorandom-number-generator",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Modern small fast non-cryptographic generators from blogs and repos",
+   "why": "The library directories and Wikipedia categories follow published, long-settled designs, so generators released through personal repos and recent preprints are missing.",
+   "answers": [
+    {
+     "name": "wyrand",
+     "aliases": [
+      "wyhash RNG",
+      "wyhash64 RNG"
+     ]
+    },
+    {
+     "name": "RomuTrio",
+     "aliases": [
+      "Romu",
+      "Romu Trio"
+     ]
+    },
+    {
+     "name": "RomuDuoJr",
+     "aliases": [
+      "RomuDuo",
+      "Romu Duo Jr"
+     ]
+    },
+    {
+     "name": "SHISHUA",
+     "aliases": []
+    },
+    {
+     "name": "mulberry32",
+     "aliases": [
+      "Mulberry"
+     ]
+    },
+    {
+     "name": "Squares",
+     "aliases": [
+      "Squares RNG",
+      "Widynski's Squares"
+     ]
+    },
+    {
+     "name": "gjrand",
+     "aliases": []
+    },
+    {
+     "name": "komirand",
+     "aliases": []
+    },
+    {
+     "name": "lehmer64",
+     "aliases": [
+      "Lehmer 128-bit MCG"
+     ]
+    },
+    {
+     "name": "EFIIX64",
+     "aliases": [
+      "efiix64x48",
+      "EFIIX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "alvoskov/SmokeRand",
+     "path": "generators",
+     "why": "one file per generator, many recent"
+    },
+    {
+     "kind": "github",
+     "ref": "lemire/testingRNG",
+     "path": "source",
+     "why": "headers for wyrand, lehmer64 and peers"
+    }
+   ]
+  },
+  {
+   "kind": "Parallel, HPC and physics simulation generators",
+   "why": "GSL, Boost and Commons RNG are general-purpose CPU libraries, so GPU, SIMD, CERN and TestU01 generators are thinly listed.",
+   "answers": [
+    {
+     "name": "SFMT",
+     "aliases": [
+      "SIMD-oriented Fast Mersenne Twister",
+      "SFMT19937"
+     ]
+    },
+    {
+     "name": "dSFMT",
+     "aliases": [
+      "Double precision SFMT"
+     ]
+    },
+    {
+     "name": "TinyMT",
+     "aliases": [
+      "Tiny Mersenne Twister"
+     ]
+    },
+    {
+     "name": "MTGP32",
+     "aliases": [
+      "MTGP",
+      "Mersenne Twister for Graphic Processors"
+     ]
+    },
+    {
+     "name": "MRG31k3p",
+     "aliases": []
+    },
+    {
+     "name": "LFSR113",
+     "aliases": [
+      "taus113"
+     ]
+    },
+    {
+     "name": "LFSR258",
+     "aliases": []
+    },
+    {
+     "name": "RANLUX++",
+     "aliases": [
+      "ranluxpp"
+     ]
+    },
+    {
+     "name": "RANECU",
+     "aliases": []
+    },
+    {
+     "name": "xorwow",
+     "aliases": [
+      "XORWOW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ROCm/rocRAND",
+     "path": "library/include/rocrand",
+     "why": "GPU engines, one header each"
+    },
+    {
+     "kind": "github",
+     "ref": "umontreal-simul/TestU01-2009",
+     "path": "",
+     "why": "large generator catalogue in the u* modules"
+    },
+    {
+     "kind": "github",
+     "ref": "root-project/root",
+     "path": "math/mathcore",
+     "why": "CERN physics generators"
+    }
+   ]
+  },
+  {
+   "kind": "Stream-cipher keystream generators",
+   "why": "Ciphers are filed under stream ciphers rather than random number generation, so RNG categories and RNG library folders skip them.",
+   "answers": [
+    {
+     "name": "RC4",
+     "aliases": [
+      "ARC4",
+      "Arcfour",
+      "RC4 PRGA"
+     ]
+    },
+    {
+     "name": "Salsa20",
+     "aliases": [
+      "Salsa20/20"
+     ]
+    },
+    {
+     "name": "Trivium",
+     "aliases": []
+    },
+    {
+     "name": "Grain",
+     "aliases": [
+      "Grain-128",
+      "Grain v1"
+     ]
+    },
+    {
+     "name": "Rabbit",
+     "aliases": []
+    },
+    {
+     "name": "HC-128",
+     "aliases": [
+      "HC-256"
+     ]
+    },
+    {
+     "name": "SOSEMANUK",
+     "aliases": []
+    },
+    {
+     "name": "MICKEY",
+     "aliases": [
+      "MICKEY 2.0"
+     ]
+    },
+    {
+     "name": "A5/1",
+     "aliases": []
+    },
+    {
+     "name": "SEAL",
+     "aliases": [
+      "Software-Optimized Encryption Algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Stream_cipher.links.txt",
+     "path": "",
+     "why": "links the named stream ciphers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Stream ciphers",
+     "path": "",
+     "why": "enumerates the designs"
+    }
+   ]
+  },
+  {
+   "kind": "Provably secure and complexity-theoretic generators",
+   "why": "These are theory constructions with no library file, and many have no Wikipedia article of their own.",
+   "answers": [
+    {
+     "name": "Blum-Micali",
+     "aliases": [
+      "Blum-Micali generator"
+     ]
+    },
+    {
+     "name": "Micali-Schnorr",
+     "aliases": [
+      "Micali-Schnorr generator"
+     ]
+    },
+    {
+     "name": "RSA generator",
+     "aliases": [
+      "RSA PRG",
+      "RSA pseudorandom bit generator"
+     ]
+    },
+    {
+     "name": "Nisan's generator",
+     "aliases": [
+      "Nisan PRG",
+      "Nisan's pseudorandom generator"
+     ]
+    },
+    {
+     "name": "Nisan-Wigderson generator",
+     "aliases": [
+      "NW generator"
+     ]
+    },
+    {
+     "name": "Impagliazzo-Nisan-Wigderson generator",
+     "aliases": [
+      "INW generator"
+     ]
+    },
+    {
+     "name": "Goldreich's generator",
+     "aliases": [
+      "Goldreich's PRG"
+     ]
+    },
+    {
+     "name": "HILL generator",
+     "aliases": [
+      "Håstad-Impagliazzo-Levin-Luby",
+      "HILL PRG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cacr.uwaterloo.ca/hac/about/chap5.pdf",
+     "path": "",
+     "why": "Handbook of Applied Cryptography, pseudorandom bits"
+    },
+    {
+     "kind": "url",
+     "ref": "https://people.seas.harvard.edu/~salil/pseudorandomness/",
+     "path": "",
+     "why": "Vadhan's survey of theoretical generators"
+    }
+   ]
+  },
+  {
+   "kind": "LFSR-combining keystream generators",
+   "why": "They are textbook hardware constructions, so software library listings lack them and Wikipedia covers only a few.",
+   "answers": [
+    {
+     "name": "Geffe generator",
+     "aliases": [
+      "Geffe"
+     ]
+    },
+    {
+     "name": "Shrinking generator",
+     "aliases": []
+    },
+    {
+     "name": "Self-shrinking generator",
+     "aliases": []
+    },
+    {
+     "name": "Alternating step generator",
+     "aliases": [
+      "Alternating-step generator"
+     ]
+    },
+    {
+     "name": "Summation generator",
+     "aliases": [
+      "Rueppel's summation generator"
+     ]
+    },
+    {
+     "name": "Stop-and-go generator",
+     "aliases": [
+      "Beth-Piper generator"
+     ]
+    },
+    {
+     "name": "Threshold generator",
+     "aliases": []
+    },
+    {
+     "name": "Gollmann cascade",
+     "aliases": [
+      "Cascade generator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cacr.uwaterloo.ca/hac/about/chap6.pdf",
+     "path": "",
+     "why": "Handbook of Applied Cryptography, LFSR-based stream ciphers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Stream ciphers",
+     "path": "",
+     "why": "holds the articles that exist"
+    }
+   ]
+  },
+  {
+   "kind": "Generators from language ecosystems outside C, C++ and Java",
+   "why": "The library listings are C, C++ and Java only, so generators written for or adopted by JavaScript, Go and Python are missed.",
+   "answers": [
+    {
+     "name": "Alea",
+     "aliases": [
+      "Baagøe's Alea"
+     ]
+    },
+    {
+     "name": "Kybos",
+     "aliases": []
+    },
+    {
+     "name": "ChaCha8Rand",
+     "aliases": [
+      "ChaCha8"
+     ]
+    },
+    {
+     "name": "PCG64DXSM",
+     "aliases": [
+      "PCG-DXSM",
+      "PCG64 DXSM"
+     ]
+    },
+    {
+     "name": "SFC64",
+     "aliases": [
+      "Small Fast Chaotic",
+      "sfc32"
+     ]
+    },
+    {
+     "name": "xorshift128+",
+     "aliases": [
+      "xorshift128plus"
+     ]
+    },
+    {
+     "name": "xorshift7",
+     "aliases": []
+    },
+    {
+     "name": "Tyche-i",
+     "aliases": [
+      "Tyche",
+      "tychei"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "davidbau/seedrandom",
+     "path": "lib",
+     "why": "one file per JavaScript generator"
+    },
+    {
+     "kind": "github",
+     "ref": "numpy/numpy",
+     "path": "numpy/random/src",
+     "why": "one directory per bit generator"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/math/rand/v2",
+     "why": "Go's PCG and ChaCha8 sources"
+    }
+   ]
+  },
+  {
+   "kind": "Standards-body and block-cipher or hash-based deterministic generators",
+   "why": "The sources reach DRBGs mainly through kernel code and Wikipedia, missing older ANSI and FIPS designs, ISO-only mechanisms and new proposals.",
+   "answers": [
+    {
+     "name": "ANSI X9.17 generator",
+     "aliases": [
+      "X9.17",
+      "ANSI X9.17 PRNG"
+     ]
+    },
+    {
+     "name": "ANSI X9.31 generator",
+     "aliases": [
+      "X9.31",
+      "ANSI X9.31 PRNG"
+     ]
+    },
+    {
+     "name": "FIPS 186 generator",
+     "aliases": [
+      "FIPS 186-2 PRNG",
+      "DSA PRNG"
+     ]
+    },
+    {
+     "name": "HMAC_DRBG",
+     "aliases": [
+      "HMAC-DRBG"
+     ]
+    },
+    {
+     "name": "MS_DRBG",
+     "aliases": [
+      "Micali-Schnorr DRBG"
+     ]
+    },
+    {
+     "name": "MQ_DRBG",
+     "aliases": [
+      "Multivariate quadratic DRBG"
+     ]
+    },
+    {
+     "name": "OFB_DRBG",
+     "aliases": [
+      "OFB-DRBG"
+     ]
+    },
+    {
+     "name": "XDRBG",
+     "aliases": [
+      "XOF-based DRBG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cacr.uwaterloo.ca/hac/about/chap5.pdf",
+     "path": "",
+     "why": "describes the ANSI X9.17 and FIPS 186 generators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90Ar1.pdf",
+     "path": "",
+     "why": "defines the current NIST DRBG mechanisms"
+    }
+   ]
+  },
+  {
+   "kind": "Generator families named at the class level in the literature",
+   "why": "Library files name concrete parameterised engines, so the general recurrence families from simulation papers go unlisted.",
+   "answers": [
+    {
+     "name": "Inversive congruential generator",
+     "aliases": [
+      "ICG"
+     ]
+    },
+    {
+     "name": "Explicit inversive congruential generator",
+     "aliases": [
+      "EICG"
+     ]
+    },
+    {
+     "name": "Quadratic congruential generator",
+     "aliases": [
+      "QCG"
+     ]
+    },
+    {
+     "name": "Multiply-with-carry",
+     "aliases": [
+      "MWC"
+     ]
+    },
+    {
+     "name": "Add-with-carry",
+     "aliases": [
+      "AWC"
+     ]
+    },
+    {
+     "name": "Subtract-with-borrow",
+     "aliases": [
+      "SWB"
+     ]
+    },
+    {
+     "name": "Generalized feedback shift register",
+     "aliases": [
+      "GFSR"
+     ]
+    },
+    {
+     "name": "Twisted generalized feedback shift register",
+     "aliases": [
+      "TGFSR",
+      "Twisted GFSR"
+     ]
+    },
+    {
+     "name": "Rule 30",
+     "aliases": [
+      "Rule 30 cellular automaton",
+      "Wolfram's Rule 30 generator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "umontreal-simul/TestU01-2009",
+     "path": "",
+     "why": "modules organised by generator family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
+     "path": "",
+     "why": "table of families and named designs"
+    }
+   ]
+  }
+ ]
+}

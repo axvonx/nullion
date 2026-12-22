@@ -573,6 +573,12 @@
    "text": "CONFIG_KALLSYMS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Kernel symbol table (kallsyms) is a real named feature with a Kconfig prompt, and the bank lacks it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "CONFIG_KALLSYMS_ALL": [

@@ -1,0 +1,451 @@
+{
+ "cid": "quantum-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Hamiltonian simulation and block-encoding techniques",
+   "why": "The Wikipedia category lists only the headline simulation articles, not the named post-2014 methods that live in papers and survey tables.",
+   "answers": [
+    {
+     "name": "Qubitization",
+     "aliases": [
+      "Low-Chuang qubitization"
+     ]
+    },
+    {
+     "name": "Quantum signal processing",
+     "aliases": [
+      "QSP"
+     ]
+    },
+    {
+     "name": "Linear combination of unitaries",
+     "aliases": [
+      "LCU",
+      "LCU method"
+     ]
+    },
+    {
+     "name": "Truncated Taylor series simulation",
+     "aliases": [
+      "Berry-Childs-Cleve-Kothari-Somma algorithm",
+      "Taylor series method"
+     ]
+    },
+    {
+     "name": "Interaction picture simulation",
+     "aliases": [
+      "Low-Wiebe interaction picture"
+     ]
+    },
+    {
+     "name": "Childs-Kothari-Somma linear systems algorithm",
+     "aliases": [
+      "CKS algorithm"
+     ]
+    },
+    {
+     "name": "Quantum eigenvalue transformation",
+     "aliases": [
+      "QET"
+     ]
+    },
+    {
+     "name": "Variable-time amplitude amplification",
+     "aliases": [
+      "VTAA",
+      "Ambainis VTAA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2105.02859",
+     "path": "",
+     "why": "QSVT unification survey names each simulation technique"
+    },
+    {
+     "kind": "url",
+     "ref": "https://quantumalgorithmzoo.org/",
+     "path": "",
+     "why": "Simulation and linear systems sections enumerate these methods"
+    },
+    {
+     "kind": "github",
+     "ref": "PennyLaneAI/qml",
+     "path": "demonstrations",
+     "why": "Tutorials on QSP, LCU and qubitization"
+    }
+   ]
+  },
+  {
+   "kind": "Variational and NISQ algorithm variants named in SDKs",
+   "why": "SDK-documented variants such as Qiskit and PennyLane classes rarely get their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "ADAPT-VQE",
+     "aliases": [
+      "adaptive VQE"
+     ]
+    },
+    {
+     "name": "Variational quantum deflation",
+     "aliases": [
+      "VQD"
+     ]
+    },
+    {
+     "name": "Subspace-search VQE",
+     "aliases": [
+      "SSVQE"
+     ]
+    },
+    {
+     "name": "Recursive QAOA",
+     "aliases": [
+      "RQAOA"
+     ]
+    },
+    {
+     "name": "Warm-start QAOA",
+     "aliases": [
+      "WS-QAOA"
+     ]
+    },
+    {
+     "name": "Variational quantum linear solver",
+     "aliases": [
+      "VQLS"
+     ]
+    },
+    {
+     "name": "Quantum imaginary time evolution",
+     "aliases": [
+      "QITE",
+      "Motta QITE"
+     ]
+    },
+    {
+     "name": "Projected variational quantum dynamics",
+     "aliases": [
+      "pVQD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-algorithms",
+     "path": "qiskit_algorithms",
+     "why": "VQD, PVQD and VarQITE classes"
+    },
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-optimization",
+     "path": "qiskit_optimization/algorithms",
+     "why": "Recursive and warm-start QAOA optimizers"
+    },
+    {
+     "kind": "github",
+     "ref": "PennyLaneAI/qml",
+     "path": "demonstrations",
+     "why": "ADAPT-VQE, VQLS and SSVQE tutorials"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum machine learning algorithms",
+   "why": "QML methods are filed under machine-learning categories or exist only in SDK docs, not under Category:Quantum algorithms.",
+   "answers": [
+    {
+     "name": "Quantum support vector machine",
+     "aliases": [
+      "QSVM"
+     ]
+    },
+    {
+     "name": "Quantum principal component analysis",
+     "aliases": [
+      "qPCA",
+      "Lloyd-Mohseni-Rebentrost"
+     ]
+    },
+    {
+     "name": "Kerenidis-Prakash recommendation algorithm",
+     "aliases": [
+      "quantum recommendation system"
+     ]
+    },
+    {
+     "name": "q-means",
+     "aliases": [
+      "quantum k-means"
+     ]
+    },
+    {
+     "name": "Variational quantum classifier",
+     "aliases": [
+      "VQC"
+     ]
+    },
+    {
+     "name": "Quantum kernel estimation",
+     "aliases": [
+      "QKE"
+     ]
+    },
+    {
+     "name": "Quantum generative adversarial network",
+     "aliases": [
+      "qGAN",
+      "QGAN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-machine-learning",
+     "path": "qiskit_machine_learning/algorithms",
+     "why": "QSVC, VQC and QGAN classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://quantumalgorithmzoo.org/",
+     "path": "",
+     "why": "Machine learning entries"
+    }
+   ]
+  },
+  {
+   "kind": "Amplitude estimation and amplification variants",
+   "why": "Phase-estimation-free and fixed-point variants are covered in SDKs and papers, not as separate wiki pages.",
+   "answers": [
+    {
+     "name": "Iterative amplitude estimation",
+     "aliases": [
+      "IAE",
+      "IQAE"
+     ]
+    },
+    {
+     "name": "Maximum likelihood amplitude estimation",
+     "aliases": [
+      "MLAE"
+     ]
+    },
+    {
+     "name": "Faster amplitude estimation",
+     "aliases": [
+      "FAE"
+     ]
+    },
+    {
+     "name": "Fixed-point amplitude amplification",
+     "aliases": [
+      "Yoder-Low-Chuang fixed-point search"
+     ]
+    },
+    {
+     "name": "Oblivious amplitude amplification",
+     "aliases": [
+      "OAA"
+     ]
+    },
+    {
+     "name": "Grover's fixed-point search",
+     "aliases": [
+      "pi/3 algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-algorithms",
+     "path": "qiskit_algorithms/amplitude_estimators",
+     "why": "IAE, MLAE and FAE implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2105.02859",
+     "path": "",
+     "why": "Covers oblivious and fixed-point amplification"
+    }
+   ]
+  },
+  {
+   "kind": "Query-complexity and number-theory algorithms from the theory literature",
+   "why": "Classic theory results are discussed inside broader articles, not given category pages.",
+   "answers": [
+    {
+     "name": "Ambainis element distinctness algorithm",
+     "aliases": [
+      "element distinctness algorithm"
+     ]
+    },
+    {
+     "name": "NAND tree evaluation algorithm",
+     "aliases": [
+      "Farhi-Goldstone-Gutmann algorithm"
+     ]
+    },
+    {
+     "name": "Glued trees algorithm",
+     "aliases": [
+      "Childs welded trees"
+     ]
+    },
+    {
+     "name": "Magniez-Santha-Szegedy triangle finding",
+     "aliases": [
+      "triangle finding algorithm"
+     ]
+    },
+    {
+     "name": "Hallgren's algorithm",
+     "aliases": [
+      "Pell's equation algorithm"
+     ]
+    },
+    {
+     "name": "Brassard-Høyer-Tapp collision algorithm",
+     "aliases": [
+      "BHT collision finding"
+     ]
+    },
+    {
+     "name": "Van Dam's shifted Legendre symbol algorithm",
+     "aliases": [
+      "van Dam-Hallgren-Ip"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://quantumalgorithmzoo.org/",
+     "path": "",
+     "why": "Algebraic, oracular and walk sections"
+    }
+   ]
+  },
+  {
+   "kind": "Recent algorithms (2022 onward)",
+   "why": "New algorithms appear in arXiv years before any Wikipedia category catches up.",
+   "answers": [
+    {
+     "name": "Regev's factoring algorithm",
+     "aliases": [
+      "Regev's algorithm"
+     ]
+    },
+    {
+     "name": "Ragavan-Vaikuntanathan algorithm",
+     "aliases": [
+      "space-efficient Regev"
+     ]
+    },
+    {
+     "name": "Decoded quantum interferometry",
+     "aliases": [
+      "DQI"
+     ]
+    },
+    {
+     "name": "Yamakawa-Zhandry algorithm",
+     "aliases": [
+      "verifiable quantum advantage without structure"
+     ]
+    },
+    {
+     "name": "Ekerå-Håstad algorithm",
+     "aliases": [
+      "short discrete logarithm algorithm"
+     ]
+    },
+    {
+     "name": "Hastings short path algorithm",
+     "aliases": [
+      "short path algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://quantumalgorithmzoo.org/",
+     "path": "",
+     "why": "Updated with recent algebraic and optimization results"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/list/quant-ph/recent",
+     "path": "",
+     "why": "Primary venue for new named algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Phase estimation and ground-state preparation variants",
+   "why": "Early-fault-tolerant variants are named in papers and tutorials, not in the category.",
+   "answers": [
+    {
+     "name": "Robust phase estimation",
+     "aliases": [
+      "RPE",
+      "Kimmel robust phase estimation"
+     ]
+    },
+    {
+     "name": "Bayesian phase estimation",
+     "aliases": [
+      "BPE"
+     ]
+    },
+    {
+     "name": "Quantum adiabatic algorithm",
+     "aliases": [
+      "Farhi adiabatic algorithm",
+      "QAA"
+     ]
+    },
+    {
+     "name": "Lin-Tong ground state preparation",
+     "aliases": [
+      "near-optimal ground state preparation"
+     ]
+    },
+    {
+     "name": "Quantum complex exponential least squares",
+     "aliases": [
+      "QCELS"
+     ]
+    },
+    {
+     "name": "Quantum Krylov subspace diagonalization",
+     "aliases": [
+      "QKSD",
+      "quantum Krylov"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2201.08309",
+     "path": "",
+     "why": "Lin Lin's lecture notes cover phase estimation and ground-state methods"
+    },
+    {
+     "kind": "github",
+     "ref": "PennyLaneAI/qml",
+     "path": "demonstrations",
+     "why": "Tutorials on phase estimation variants"
+    }
+   ]
+  }
+ ]
+}

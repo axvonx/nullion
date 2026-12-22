@@ -1,0 +1,684 @@
+{
+ "cid": "3d-model-file-format",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "CAD kernel and mechanical CAD formats",
+   "why": "Assimp imports polygon scenes, so apart from STEP/IFC-style entries it has almost no boundary-representation or vendor CAD part formats.",
+   "answers": [
+    {
+     "name": "IGES",
+     "aliases": [
+      "IGS",
+      "Initial Graphics Exchange Specification"
+     ]
+    },
+    {
+     "name": "Parasolid XT",
+     "aliases": [
+      "X_T",
+      "Parasolid",
+      "X_B"
+     ]
+    },
+    {
+     "name": "ACIS SAT",
+     "aliases": [
+      "SAT",
+      "SAB",
+      "ACIS"
+     ]
+    },
+    {
+     "name": "JT",
+     "aliases": [
+      "Jupiter Tessellation",
+      "JT Open"
+     ]
+    },
+    {
+     "name": "SLDPRT",
+     "aliases": [
+      "SolidWorks part",
+      "SLDASM"
+     ]
+    },
+    {
+     "name": "CATPart",
+     "aliases": [
+      "CATIA part",
+      "CATProduct"
+     ]
+    },
+    {
+     "name": "IPT",
+     "aliases": [
+      "Inventor part",
+      "IAM"
+     ]
+    },
+    {
+     "name": "BREP",
+     "aliases": [
+      "Open CASCADE BREP",
+      "BRep format"
+     ]
+    },
+    {
+     "name": "3DM",
+     "aliases": [
+      "Rhino 3DM",
+      "openNURBS"
+     ]
+    },
+    {
+     "name": "DWG",
+     "aliases": [
+      "AutoCAD DWG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:CAD file formats",
+     "path": "",
+     "why": "enumerates CAD formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.links.txt",
+     "path": "",
+     "why": "CAD and 3D graphics sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_file_formats",
+     "path": "",
+     "why": "CAD extensions with vendor names"
+    }
+   ]
+  },
+  {
+   "kind": "Game engine and console model formats",
+   "why": "Assimp covers only a few id, Valve and Unreal era formats, not the many formats known mainly to modding communities.",
+   "answers": [
+    {
+     "name": "NIF",
+     "aliases": [
+      "NetImmerse File",
+      "Gamebryo NIF"
+     ]
+    },
+    {
+     "name": "DFF",
+     "aliases": [
+      "RenderWare DFF",
+      "RenderWare model"
+     ]
+    },
+    {
+     "name": "BMD",
+     "aliases": [
+      "J3D BMD",
+      "BDL"
+     ]
+    },
+    {
+     "name": "BFRES",
+     "aliases": [
+      "Nintendo BFRES"
+     ]
+    },
+    {
+     "name": "PSK",
+     "aliases": [
+      "ActorX PSK",
+      "PSKX"
+     ]
+    },
+    {
+     "name": "M2",
+     "aliases": [
+      "World of Warcraft M2"
+     ]
+    },
+    {
+     "name": "GR2",
+     "aliases": [
+      "Granny 3D",
+      "Granny2"
+     ]
+    },
+    {
+     "name": "EGG",
+     "aliases": [
+      "Panda3D egg",
+      "BAM"
+     ]
+    },
+    {
+     "name": "TMD",
+     "aliases": [
+      "PlayStation TMD"
+     ]
+    },
+    {
+     "name": "W3D",
+     "aliases": [
+      "Westwood 3D"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://fileformats.archiveteam.org/wiki/3D_and_CAD/CAM_models",
+     "path": "",
+     "why": "broad list including game models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_file_formats",
+     "path": "",
+     "why": "3D graphics and game sections"
+    }
+   ]
+  },
+  {
+   "kind": "Scientific, simulation and finite element mesh formats",
+   "why": "Assimp serves real-time graphics, so volumetric and solver meshes fall outside its importers.",
+   "answers": [
+    {
+     "name": "VTK",
+     "aliases": [
+      "VTK legacy format"
+     ]
+    },
+    {
+     "name": "VTU",
+     "aliases": [
+      "VTK XML unstructured grid"
+     ]
+    },
+    {
+     "name": "Gmsh MSH",
+     "aliases": [
+      "MSH",
+      "Gmsh mesh"
+     ]
+    },
+    {
+     "name": "XDMF",
+     "aliases": [
+      "eXtensible Data Model and Format"
+     ]
+    },
+    {
+     "name": "CGNS",
+     "aliases": [
+      "CFD General Notation System"
+     ]
+    },
+    {
+     "name": "Exodus II",
+     "aliases": [
+      "Exodus",
+      "ExodusII"
+     ]
+    },
+    {
+     "name": "Medit",
+     "aliases": [
+      "Medit mesh",
+      "INRIA mesh"
+     ]
+    },
+    {
+     "name": "Nastran bulk data",
+     "aliases": [
+      "Nastran",
+      "BDF"
+     ]
+    },
+    {
+     "name": "SU2 mesh",
+     "aliases": [
+      "SU2"
+     ]
+    },
+    {
+     "name": "UGRID",
+     "aliases": [
+      "AFLR3 UGRID"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nschloe/meshio",
+     "path": "src/meshio",
+     "why": "one module per mesh format"
+    },
+    {
+     "kind": "github",
+     "ref": "nschloe/meshio",
+     "path": "README.md",
+     "why": "names supported formats"
+    }
+   ]
+  },
+  {
+   "kind": "Motion capture and animation-only formats",
+   "why": "Assimp needs geometry or a scene, so marker, skeleton and baked-motion files are mostly absent.",
+   "answers": [
+    {
+     "name": "C3D",
+     "aliases": [
+      "Coordinate 3D"
+     ]
+    },
+    {
+     "name": "ASF/AMC",
+     "aliases": [
+      "Acclaim",
+      "AMC",
+      "ASF"
+     ]
+    },
+    {
+     "name": "TRC",
+     "aliases": [
+      "Track Row Column"
+     ]
+    },
+    {
+     "name": "HTR",
+     "aliases": [
+      "Hierarchical Translation Rotation"
+     ]
+    },
+    {
+     "name": "VMD",
+     "aliases": [
+      "Vocaloid Motion Data",
+      "MMD motion"
+     ]
+    },
+    {
+     "name": "BVA",
+     "aliases": [
+      "Biovision BVA"
+     ]
+    },
+    {
+     "name": "VRMA",
+     "aliases": [
+      "VRM Animation"
+     ]
+    },
+    {
+     "name": "MDD",
+     "aliases": [
+      "LightWave MDD",
+      "Point Oven MDD"
+     ]
+    },
+    {
+     "name": "PC2",
+     "aliases": [
+      "Point Cache 2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Motion capture",
+     "path": "",
+     "why": "includes mocap format articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/",
+     "path": "",
+     "why": "survey of mocap file formats"
+    }
+   ]
+  },
+  {
+   "kind": "Native project files of modelling tools",
+   "why": "Assimp favours exchange formats, so closed or application-specific scene files that people know by extension are missed.",
+   "answers": [
+    {
+     "name": "MAX",
+     "aliases": [
+      "3ds Max scene",
+      ".max"
+     ]
+    },
+    {
+     "name": "Maya ASCII",
+     "aliases": [
+      "MA",
+      ".ma"
+     ]
+    },
+    {
+     "name": "Maya Binary",
+     "aliases": [
+      "MB",
+      ".mb"
+     ]
+    },
+    {
+     "name": "SKP",
+     "aliases": [
+      "SketchUp file"
+     ]
+    },
+    {
+     "name": "ZTL",
+     "aliases": [
+      "ZBrush tool",
+      "ZPR"
+     ]
+    },
+    {
+     "name": "LXO",
+     "aliases": [
+      "Modo LXO"
+     ]
+    },
+    {
+     "name": "MQO",
+     "aliases": [
+      "Metasequoia"
+     ]
+    },
+    {
+     "name": "HIP",
+     "aliases": [
+      "Houdini scene",
+      "HIPNC"
+     ]
+    },
+    {
+     "name": "BBMODEL",
+     "aliases": [
+      "Blockbench model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "path": "",
+     "why": "3D graphics section lists native files"
+    },
+    {
+     "kind": "url",
+     "ref": "http://fileformats.archiveteam.org/wiki/3D_and_CAD/CAM_models",
+     "path": "",
+     "why": "lists application formats"
+    }
+   ]
+  },
+  {
+   "kind": "Point cloud, voxel and splat formats",
+   "why": "Assimp's data model is polygon meshes, so scanned points, volumes and recent Gaussian splat files are left out.",
+   "answers": [
+    {
+     "name": "LAS",
+     "aliases": [
+      "LASer",
+      "ASPRS LAS"
+     ]
+    },
+    {
+     "name": "LAZ",
+     "aliases": [
+      "LASzip"
+     ]
+    },
+    {
+     "name": "E57",
+     "aliases": [
+      "ASTM E57"
+     ]
+    },
+    {
+     "name": "PCD",
+     "aliases": [
+      "Point Cloud Data"
+     ]
+    },
+    {
+     "name": "PTS",
+     "aliases": [
+      "Leica PTS"
+     ]
+    },
+    {
+     "name": "PTX",
+     "aliases": [
+      "Leica PTX"
+     ]
+    },
+    {
+     "name": "OpenVDB",
+     "aliases": [
+      "VDB"
+     ]
+    },
+    {
+     "name": "VOX",
+     "aliases": [
+      "MagicaVoxel VOX"
+     ]
+    },
+    {
+     "name": "SPZ",
+     "aliases": [
+      "Niantic SPZ"
+     ]
+    },
+    {
+     "name": "COPC",
+     "aliases": [
+      "Cloud Optimized Point Cloud"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "PDAL/PDAL",
+     "path": "io",
+     "why": "one reader per point cloud format"
+    },
+    {
+     "kind": "github",
+     "ref": "CloudCompare/CloudCompare",
+     "path": "plugins/core/IO",
+     "why": "point cloud and mesh IO plugins"
+    },
+    {
+     "kind": "github",
+     "ref": "playcanvas/splat-transform",
+     "path": "README.md",
+     "why": "lists splat formats"
+    }
+   ]
+  },
+  {
+   "kind": "Web, geospatial and document-embedded 3D formats",
+   "why": "These are streaming, GIS or publishing standards rather than desktop assets that Assimp would import.",
+   "answers": [
+    {
+     "name": "3D Tiles",
+     "aliases": [
+      "Cesium 3D Tiles",
+      "B3DM"
+     ]
+    },
+    {
+     "name": "I3S",
+     "aliases": [
+      "Indexed 3D Scene Layers",
+      "SLPK"
+     ]
+    },
+    {
+     "name": "CityGML",
+     "aliases": [
+      "City Geography Markup Language"
+     ]
+    },
+    {
+     "name": "CityJSON",
+     "aliases": [
+      "City JSON"
+     ]
+    },
+    {
+     "name": "U3D",
+     "aliases": [
+      "Universal 3D"
+     ]
+    },
+    {
+     "name": "PRC",
+     "aliases": [
+      "Product Representation Compact"
+     ]
+    },
+    {
+     "name": "Draco",
+     "aliases": [
+      "DRC",
+      "Google Draco"
+     ]
+    },
+    {
+     "name": "USDZ",
+     "aliases": [
+      "USD zip"
+     ]
+    },
+    {
+     "name": "OpenCTM",
+     "aliases": [
+      "CTM"
+     ]
+    },
+    {
+     "name": "3DMLW",
+     "aliases": [
+      "3D Markup Language for Web"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D graphics file formats",
+     "path": "",
+     "why": "covers web and document 3D formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ogc.org/standards/",
+     "path": "",
+     "why": "lists 3D Tiles, I3S, CityGML, CityJSON"
+    }
+   ]
+  },
+  {
+   "kind": "Renderer scene descriptions and early research formats",
+   "why": "Offline renderer inputs and 1980s-90s workstation formats predate or sit outside Assimp's asset-import focus.",
+   "answers": [
+    {
+     "name": "RIB",
+     "aliases": [
+      "RenderMan Interface Bytestream"
+     ]
+    },
+    {
+     "name": "POV",
+     "aliases": [
+      "POV-Ray scene",
+      "POV-Ray SDL"
+     ]
+    },
+    {
+     "name": "PBRT",
+     "aliases": [
+      "pbrt scene format"
+     ]
+    },
+    {
+     "name": "MDL",
+     "aliases": [
+      "Moray MDL"
+     ]
+    },
+    {
+     "name": "Open Inventor",
+     "aliases": [
+      "IV",
+      "Inventor file format"
+     ]
+    },
+    {
+     "name": "OpenFlight",
+     "aliases": [
+      "FLT"
+     ]
+    },
+    {
+     "name": "GTS",
+     "aliases": [
+      "GNU Triangulated Surface"
+     ]
+    },
+    {
+     "name": "Wavefront MOV",
+     "aliases": [
+      "MOVIE.BYU",
+      "BYU"
+     ]
+    },
+    {
+     "name": "VRscene",
+     "aliases": [
+      "V-Ray scene"
+     ]
+    },
+    {
+     "name": "ASS",
+     "aliases": [
+      "Arnold Scene Source"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://paulbourke.net/dataformats/",
+     "path": "",
+     "why": "large index of historic 3D formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3D graphics file formats",
+     "path": "",
+     "why": "covers scene description formats"
+    }
+   ]
+  }
+ ]
+}

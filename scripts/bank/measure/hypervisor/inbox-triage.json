@@ -64,6 +64,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "SCO/Locus Merge ran DOS/Windows guests via virtual 8086 mode"
+  },
+  {
+   "first_why": "Merge is a Windows-on-Unix virtualization software; unclear whether it is a true VMM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "SCO/Locus Merge ran DOS/Windows guests via virtual 8086 mode"
   }
  ],
  "Palacios": [
@@ -186,6 +196,19 @@
    "why": "UTM is a macOS/iOS virtual machine app built on QEMU, a hosted VMM."
   }
  ],
+ "VMware": [
+  {
+   "first_why": "Vendor/brand name, not a specific hypervisor; owner should rule on whether bare 'VMware' counts.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VMware Workstation",
+   "outcome": "aliased to VMware Workstation",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Workstation's original 1999 product name was simply VMware; common shorthand for the hypervisor."
+  }
+ ],
  "VMware Infrastructure": [
   {
    "first_why": "VMware's suite built around ESXi; product bundle, not the hypervisor itself.",
@@ -231,6 +254,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
+   "why": "Ran Windows guests on Linux via Merge, later QEMU/KQEMU"
+  },
+  {
+   "first_why": "Win4Lin ran Windows on Linux via a modified QEMU/virtualization; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
    "why": "Ran Windows guests on Linux via Merge, later QEMU/KQEMU"
   }
  ],

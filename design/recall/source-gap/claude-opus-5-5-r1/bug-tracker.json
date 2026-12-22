@@ -1,0 +1,429 @@
+{
+ "cid": "bug-tracker",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "hosted commercial SaaS trackers",
+   "why": "Sources are open-source repos and Unix source trees, so proprietary hosted products never appear in their code or comments.",
+   "answers": [
+    {
+     "name": "Linear",
+     "aliases": [
+      "Linear.app"
+     ]
+    },
+    {
+     "name": "YouTrack",
+     "aliases": [
+      "JetBrains YouTrack"
+     ]
+    },
+    {
+     "name": "Pivotal Tracker",
+     "aliases": [
+      "Pivotal"
+     ]
+    },
+    {
+     "name": "FogBugz",
+     "aliases": [
+      "Fog Creek FogBugz",
+      "Manuscript"
+     ]
+    },
+    {
+     "name": "Shortcut",
+     "aliases": [
+      "Clubhouse"
+     ]
+    },
+    {
+     "name": "Azure DevOps Boards",
+     "aliases": [
+      "Azure Boards",
+      "VSTS",
+      "Team Foundation Server",
+      "TFS"
+     ]
+    },
+    {
+     "name": "Lighthouse",
+     "aliases": [
+      "Lighthouse app"
+     ]
+    },
+    {
+     "name": "Unfuddle",
+     "aliases": []
+    },
+    {
+     "name": "BugHerd",
+     "aliases": []
+    },
+    {
+     "name": "Zoho BugTracker",
+     "aliases": [
+      "Zoho Bug Tracker"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Comparison_of_issue-tracking_systems",
+     "path": "",
+     "why": "comparison table enumerates commercial trackers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bug and issue tracking software",
+     "path": "",
+     "why": "category lists named tracker products"
+    }
+   ]
+  },
+  {
+   "kind": "forge-integrated issue lists",
+   "why": "The heads are classic standalone tracker names, and the source trees mention forges only as URLs, not as named issue systems.",
+   "answers": [
+    {
+     "name": "GitHub Issues",
+     "aliases": [
+      "GitHub issue tracker"
+     ]
+    },
+    {
+     "name": "GitLab Issues",
+     "aliases": [
+      "GitLab issue tracker"
+     ]
+    },
+    {
+     "name": "Gitea issues",
+     "aliases": [
+      "Gitea issue tracker"
+     ]
+    },
+    {
+     "name": "Bitbucket Issues",
+     "aliases": [
+      "Bitbucket issue tracker"
+     ]
+    },
+    {
+     "name": "SourceForge Tickets",
+     "aliases": [
+      "SourceForge tracker",
+      "Allura tickets"
+     ]
+    },
+    {
+     "name": "Forgejo issues",
+     "aliases": []
+    },
+    {
+     "name": "Codeberg issues",
+     "aliases": []
+    },
+    {
+     "name": "Google Code issue tracker",
+     "aliases": [
+      "Google Code Issues"
+     ]
+    },
+    {
+     "name": "Sourcehut todo",
+     "aliases": [
+      "todo.sr.ht"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Comparison_of_source-code-hosting_facilities",
+     "path": "",
+     "why": "lists forges with bug-tracking feature column"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/awesome",
+     "path": "",
+     "why": "awesome lists name self-hosted forges and their trackers"
+    }
+   ]
+  },
+  {
+   "kind": "distributed and file-based trackers",
+   "why": "These live inside individual repos and VCS tools, which none of the chosen source trees or heads mention.",
+   "answers": [
+    {
+     "name": "Bugs Everywhere",
+     "aliases": [
+      "be"
+     ]
+    },
+    {
+     "name": "ditz",
+     "aliases": []
+    },
+    {
+     "name": "TicGit",
+     "aliases": [
+      "ticgit-ng"
+     ]
+    },
+    {
+     "name": "Fossil tickets",
+     "aliases": [
+      "Fossil ticket system"
+     ]
+    },
+    {
+     "name": "git-bug",
+     "aliases": []
+    },
+    {
+     "name": "git-issue",
+     "aliases": []
+    },
+    {
+     "name": "SD",
+     "aliases": [
+      "Simple Defects"
+     ]
+    },
+    {
+     "name": "Artemis",
+     "aliases": []
+    },
+    {
+     "name": "Veracity",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MichaelMure/git-bug",
+     "path": "README.md",
+     "why": "project lists comparable distributed trackers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Distributed_issue_tracker",
+     "path": "",
+     "why": "article lists distributed trackers"
+    }
+   ]
+  },
+  {
+   "kind": "historical enterprise defect trackers",
+   "why": "Proprietary 1990s and 2000s tools predate the open-source repos harvested and are not named in their code.",
+   "answers": [
+    {
+     "name": "IBM Rational ClearQuest",
+     "aliases": [
+      "ClearQuest"
+     ]
+    },
+    {
+     "name": "Remedy",
+     "aliases": [
+      "BMC Remedy",
+      "Action Request System"
+     ]
+    },
+    {
+     "name": "HP Quality Center",
+     "aliases": [
+      "TestDirector",
+      "HP ALM"
+     ]
+    },
+    {
+     "name": "PVCS Tracker",
+     "aliases": [
+      "Merant Tracker"
+     ]
+    },
+    {
+     "name": "TeamTrack",
+     "aliases": [
+      "Serena TeamTrack",
+      "TrackStudio"
+     ]
+    },
+    {
+     "name": "DDTS",
+     "aliases": [
+      "Distributed Defect Tracking System"
+     ]
+    },
+    {
+     "name": "Rational ClearDDTS",
+     "aliases": [
+      "ClearDDTS"
+     ]
+    },
+    {
+     "name": "Scarab",
+     "aliases": []
+    },
+    {
+     "name": "Eventum",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Comparison_of_issue-tracking_systems",
+     "path": "",
+     "why": "includes discontinued commercial systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bug and issue tracking software",
+     "path": "",
+     "why": "lists historical products"
+    }
+   ]
+  },
+  {
+   "kind": "smaller open-source web trackers",
+   "why": "Only Trac and Mantis repos were listed, so other self-hosted PHP, Java and Python trackers go unnamed.",
+   "answers": [
+    {
+     "name": "Flyspray",
+     "aliases": []
+    },
+    {
+     "name": "The Bug Genie",
+     "aliases": [
+      "Bug Genie"
+     ]
+    },
+    {
+     "name": "WebIssues",
+     "aliases": []
+    },
+    {
+     "name": "MantisBT",
+     "aliases": [
+      "Mantis Bug Tracker"
+     ]
+    },
+    {
+     "name": "Request Tracker",
+     "aliases": [
+      "RT",
+      "Best Practical RT"
+     ]
+    },
+    {
+     "name": "OTRS",
+     "aliases": []
+    },
+    {
+     "name": "Tuleap",
+     "aliases": []
+    },
+    {
+     "name": "OpenProject",
+     "aliases": []
+    },
+    {
+     "name": "BugNET",
+     "aliases": []
+    },
+    {
+     "name": "Taiga",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "Ticketing and project management sections enumerate these"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Comparison_of_issue-tracking_systems",
+     "path": "",
+     "why": "open-source rows"
+    }
+   ]
+  },
+  {
+   "kind": "project-run and in-house trackers",
+   "why": "Large organisations' own tracker systems are named in their own ecosystems, not in the kernel or compiler trees harvested.",
+   "answers": [
+    {
+     "name": "Launchpad Bugs",
+     "aliases": [
+      "Launchpad"
+     ]
+    },
+    {
+     "name": "Monorail",
+     "aliases": [
+      "Chromium bug tracker"
+     ]
+    },
+    {
+     "name": "Google Issue Tracker",
+     "aliases": [
+      "Buganizer"
+     ]
+    },
+    {
+     "name": "Radar",
+     "aliases": [
+      "Apple Radar",
+      "Feedback Assistant"
+     ]
+    },
+    {
+     "name": "Savannah",
+     "aliases": [
+      "GNU Savannah"
+     ]
+    },
+    {
+     "name": "Maniphest",
+     "aliases": [
+      "Phabricator Maniphest"
+     ]
+    },
+    {
+     "name": "GNATS",
+     "aliases": [
+      "GNU GNATS"
+     ]
+    },
+    {
+     "name": "Debbugs",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bug and issue tracking software",
+     "path": "",
+     "why": "includes project-run systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "names older tracker systems like GNATS"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "cid": "non-cryptographic-hash-function",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "parameterised CRC variants from the CRC catalogue",
+   "why": "Wikipedia categories hold one article for CRC as a whole and SMHasher tests only a few 32/64-bit CRCs, so the named width/polynomial/protocol variants never appear.",
+   "answers": [
+    {
+     "name": "CRC-32C",
+     "aliases": [
+      "CRC-32/ISCSI",
+      "Castagnoli CRC",
+      "crc32c"
+     ]
+    },
+    {
+     "name": "CRC-16/MODBUS",
+     "aliases": [
+      "Modbus CRC",
+      "CRC-16 Modbus"
+     ]
+    },
+    {
+     "name": "CRC-16/XMODEM",
+     "aliases": [
+      "XMODEM CRC",
+      "CRC-16/ACORN"
+     ]
+    },
+    {
+     "name": "CRC-16/ARC",
+     "aliases": [
+      "CRC-16/LHA",
+      "CRC-16-IBM",
+      "ARC CRC-16"
+     ]
+    },
+    {
+     "name": "CRC-16/KERMIT",
+     "aliases": [
+      "Kermit CRC",
+      "CRC-16/CCITT-TRUE"
+     ]
+    },
+    {
+     "name": "CRC-24/OPENPGP",
+     "aliases": [
+      "CRC-24",
+      "OpenPGP CRC"
+     ]
+    },
+    {
+     "name": "CRC-64/XZ",
+     "aliases": [
+      "CRC-64/GO-ECMA",
+      "xz CRC-64"
+     ]
+    },
+    {
+     "name": "CRC-32/BZIP2",
+     "aliases": [
+      "bzip2 CRC",
+      "CRC-32/AAL5"
+     ]
+    },
+    {
+     "name": "CRC-32/MPEG-2",
+     "aliases": [
+      "MPEG-2 CRC"
+     ]
+    },
+    {
+     "name": "CRC-8/MAXIM-DOW",
+     "aliases": [
+      "CRC-8/MAXIM",
+      "Dallas CRC-8",
+      "1-Wire CRC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://reveng.sourceforge.io/crc-catalogue/all.htm",
+     "path": "",
+     "why": "full catalogue of named CRC algorithms with aliases"
+    },
+    {
+     "kind": "github",
+     "ref": "akhilles/crc-catalog",
+     "path": "src",
+     "why": "the same catalogue as Rust constants"
+    }
+   ]
+  },
+  {
+   "kind": "classic string hashes named after people, books and compilers",
+   "why": "These circulate in textbooks and old hash collections, not in Wikipedia articles of their own, and SMHasher keeps only a few as weak baselines.",
+   "answers": [
+    {
+     "name": "PJW hash",
+     "aliases": [
+      "PJW",
+      "Weinberger hash",
+      "hashpjw"
+     ]
+    },
+    {
+     "name": "ELF hash",
+     "aliases": [
+      "ELFHash",
+      "elf_hash",
+      "System V ABI hash"
+     ]
+    },
+    {
+     "name": "BKDR hash",
+     "aliases": [
+      "BKDRHash",
+      "Kernighan and Ritchie hash"
+     ]
+    },
+    {
+     "name": "RS hash",
+     "aliases": [
+      "RSHash",
+      "Robert Sedgewick hash"
+     ]
+    },
+    {
+     "name": "JS hash",
+     "aliases": [
+      "JSHash",
+      "Justin Sobel hash"
+     ]
+    },
+    {
+     "name": "AP hash",
+     "aliases": [
+      "APHash",
+      "Arash Partow hash"
+     ]
+    },
+    {
+     "name": "DEK hash",
+     "aliases": [
+      "DEKHash",
+      "Knuth string hash"
+     ]
+    },
+    {
+     "name": "lose lose",
+     "aliases": [
+      "loselose",
+      "lose lose hash"
+     ]
+    },
+    {
+     "name": "djb2a",
+     "aliases": [
+      "djb2 xor",
+      "DJB2a hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.partow.net/programming/hashfunctions/index.html",
+     "path": "",
+     "why": "lists the RS, JS, PJW, ELF, BKDR, SDBM, DJB, DEK and AP hashes"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.cse.yorku.ca/~oz/hash.html",
+     "path": "",
+     "why": "djb2, its xor variant, sdbm and lose lose"
+    }
+   ]
+  },
+  {
+   "kind": "similarity, fuzzy and perceptual hashes",
+   "why": "The sources cover hashes judged on speed and dispersion, while these come from image matching, spam filtering and forensics, where similar inputs should collide.",
+   "answers": [
+    {
+     "name": "SimHash",
+     "aliases": [
+      "Charikar hash",
+      "sim hash"
+     ]
+    },
+    {
+     "name": "Nilsimsa",
+     "aliases": [
+      "Nilsimsa hash"
+     ]
+    },
+    {
+     "name": "TLSH",
+     "aliases": [
+      "Trend Micro Locality Sensitive Hash"
+     ]
+    },
+    {
+     "name": "pHash",
+     "aliases": [
+      "perceptual hash",
+      "DCT hash"
+     ]
+    },
+    {
+     "name": "dHash",
+     "aliases": [
+      "difference hash"
+     ]
+    },
+    {
+     "name": "aHash",
+     "aliases": [
+      "average hash"
+     ]
+    },
+    {
+     "name": "wHash",
+     "aliases": [
+      "wavelet hash"
+     ]
+    },
+    {
+     "name": "PDQ",
+     "aliases": [
+      "PDQ hash",
+      "Facebook PDQ"
+     ]
+    },
+    {
+     "name": "PhotoDNA",
+     "aliases": [
+      "Microsoft PhotoDNA"
+     ]
+    },
+    {
+     "name": "NeuralHash",
+     "aliases": [
+      "Apple NeuralHash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JohannesBuchner/imagehash",
+     "path": "README.md",
+     "why": "lists average, perceptual, difference and wavelet hashes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Perceptual_hashing",
+     "path": "",
+     "why": "names the major perceptual hashes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
+     "path": "",
+     "why": "covers SimHash, Nilsimsa and TLSH"
+    }
+   ]
+  },
+  {
+   "kind": "recent fast hashes from the 2020s",
+   "why": "They live in their own repositories and newer benchmark suites, so Wikipedia has no articles on them and an older SMHasher listing lags behind.",
+   "answers": [
+    {
+     "name": "rapidhash",
+     "aliases": [
+      "rapid hash"
+     ]
+    },
+    {
+     "name": "foldhash",
+     "aliases": [
+      "fold hash"
+     ]
+    },
+    {
+     "name": "GxHash",
+     "aliases": [
+      "gxhash"
+     ]
+    },
+    {
+     "name": "a5hash",
+     "aliases": [
+      "a5 hash"
+     ]
+    },
+    {
+     "name": "komihash",
+     "aliases": [
+      "komi hash"
+     ]
+    },
+    {
+     "name": "MuseAir",
+     "aliases": [
+      "MuseAir hash"
+     ]
+    },
+    {
+     "name": "ChibiHash",
+     "aliases": [
+      "chibihash64"
+     ]
+    },
+    {
+     "name": "PolymurHash",
+     "aliases": [
+      "polymur-hash",
+      "polymur"
+     ]
+    },
+    {
+     "name": "aHash (Rust)",
+     "aliases": [
+      "ahash",
+      "AHasher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gitlab.com/fwojcik/smhasher3/-/tree/main/hashes",
+     "path": "",
+     "why": "one source file per hash in the maintained SMHasher successor"
+    },
+    {
+     "kind": "github",
+     "ref": "avaneev/a5hash",
+     "path": "README.md",
+     "why": "compares recent small fast hashes"
+    },
+    {
+     "kind": "github",
+     "ref": "orlp/foldhash",
+     "path": "README.md",
+     "why": "benchmarks foldhash against its Rust peers"
+    }
+   ]
+  },
+  {
+   "kind": "file, archive and transfer checksums tied to one tool or service",
+   "why": "They are documented in man pages, filesystem code and cloud API docs under the tool's name, not as hash function articles or SMHasher entries.",
+   "answers": [
+    {
+     "name": "BSD checksum",
+     "aliases": [
+      "BSD sum",
+      "sum -r"
+     ]
+    },
+    {
+     "name": "SYSV checksum",
+     "aliases": [
+      "System V sum",
+      "sum -s"
+     ]
+    },
+    {
+     "name": "cksum",
+     "aliases": [
+      "POSIX cksum",
+      "CRC-32/CKSUM"
+     ]
+    },
+    {
+     "name": "Internet checksum",
+     "aliases": [
+      "IP checksum",
+      "RFC 1071 checksum",
+      "TCP checksum"
+     ]
+    },
+    {
+     "name": "fletcher4",
+     "aliases": [
+      "Fletcher-4",
+      "ZFS fletcher4"
+     ]
+    },
+    {
+     "name": "fletcher2",
+     "aliases": [
+      "Fletcher-2",
+      "ZFS fletcher2"
+     ]
+    },
+    {
+     "name": "QuickXorHash",
+     "aliases": [
+      "quickxor",
+      "OneDrive hash"
+     ]
+    },
+    {
+     "name": "OpenSubtitles hash",
+     "aliases": [
+      "OSHash",
+      "OSDb hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/uts/common/fs/zfs/zio_checksum.c",
+     "path": "",
+     "why": "table of ZFS checksum functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://rclone.org/overview/",
+     "path": "",
+     "why": "hash types used by each cloud storage service"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.gnu.org/software/coreutils/manual/html_node/cksum-invocation.html",
+     "path": "",
+     "why": "lists the sysv, bsd, crc and crc32b algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "rolling and content-defined chunking hashes",
+   "why": "They belong to string search, deduplication, sync and genomics code, and whole-buffer benchmarks such as SMHasher do not target them.",
+   "answers": [
+    {
+     "name": "Rabin fingerprint",
+     "aliases": [
+      "Rabin hash",
+      "Rabin fingerprinting"
+     ]
+    },
+    {
+     "name": "Buzhash",
+     "aliases": [
+      "cyclic polynomial hash",
+      "BuzHash"
+     ]
+    },
+    {
+     "name": "Gear hash",
+     "aliases": [
+      "GearHash",
+      "gear"
+     ]
+    },
+    {
+     "name": "Rabin-Karp rolling hash",
+     "aliases": [
+      "Rabin-Karp hash",
+      "polynomial rolling hash"
+     ]
+    },
+    {
+     "name": "rsync rolling checksum",
+     "aliases": [
+      "rsync weak checksum",
+      "rollsum"
+     ]
+    },
+    {
+     "name": "ntHash",
+     "aliases": [
+      "nthash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Rolling_hash",
+     "path": "",
+     "why": "sections on polynomial, Rabin, cyclic polynomial and Gear hashes"
+    },
+    {
+     "kind": "github",
+     "ref": "lemire/rollinghashcpp",
+     "path": "README.md",
+     "why": "implements several rolling hash families"
+    }
+   ]
+  },
+  {
+   "kind": "hashes embedded in kernels, filesystems, linkers and network cards",
+   "why": "They are named only in system source code and specifications, which the current plan does not harvest.",
+   "answers": [
+    {
+     "name": "jhash",
+     "aliases": [
+      "Linux jhash",
+      "jhash2"
+     ]
+    },
+    {
+     "name": "GNU hash",
+     "aliases": [
+      "DT_GNU_HASH",
+      "dl_new_hash"
+     ]
+    },
+    {
+     "name": "Toeplitz hash",
+     "aliases": [
+      "RSS hash",
+      "Microsoft Toeplitz hash"
+     ]
+    },
+    {
+     "name": "half-MD4",
+     "aliases": [
+      "half_md4",
+      "ext4 directory hash"
+     ]
+    },
+    {
+     "name": "r5 hash",
+     "aliases": [
+      "r5",
+      "ReiserFS r5"
+     ]
+    },
+    {
+     "name": "Rupasov hash",
+     "aliases": [
+      "rupasov",
+      "yura hash"
+     ]
+    },
+    {
+     "name": "xfs_da_hashname",
+     "aliases": [
+      "XFS directory hash",
+      "XFS name hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux/fs/ext4/hash.c",
+     "path": "",
+     "why": "ext4 directory hash variants"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/linux/jhash.h",
+     "path": "",
+     "why": "kernel Jenkins hash functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://man7.org/linux/man-pages/man8/mkfs.reiserfs.8.html",
+     "path": "",
+     "why": "lists the rupasov, tea and r5 hash options"
+    }
+   ]
+  },
+  {
+   "kind": "universal and almost-universal string hash families",
+   "why": "They are named in theory papers and research code, so general hash lists cover the topic without naming the individual constructions.",
+   "answers": [
+    {
+     "name": "CLHASH",
+     "aliases": [
+      "clhash",
+      "carry-less hash"
+     ]
+    },
+    {
+     "name": "UMASH",
+     "aliases": [
+      "umash"
+     ]
+    },
+    {
+     "name": "HalftimeHash",
+     "aliases": [
+      "halftime hash"
+     ]
+    },
+    {
+     "name": "VHASH",
+     "aliases": [
+      "vhash"
+     ]
+    },
+    {
+     "name": "NH",
+     "aliases": [
+      "NH hash",
+      "UMAC NH"
+     ]
+    },
+    {
+     "name": "Multilinear hashing",
+     "aliases": [
+      "multilinear",
+      "multilinear hash"
+     ]
+    },
+    {
+     "name": "Tabulation hashing",
+     "aliases": [
+      "simple tabulation",
+      "tabulation hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "lemire/StronglyUniversalStringHashing",
+     "path": "README.md",
+     "why": "research benchmark of universal string hashes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Universal_hashing",
+     "path": "",
+     "why": "surveys universal hash constructions"
+    }
+   ]
+  }
+ ]
+}

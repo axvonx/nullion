@@ -159,3 +159,4 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - mq-bridge (suggested: heisenbug)
 - yasdb (suggested: heisenbug)
 - MOA (Massive Online Analysis) | Massive Online Analysis (suggested: heisenbug)
+- Apache Spark | Spark (suggested: off-by-one)

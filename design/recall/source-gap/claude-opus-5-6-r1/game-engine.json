@@ -1,0 +1,663 @@
+{
+ "cid": "game-engine",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Western in-house studio engines without their own article",
+   "why": "Wikipedia's list and category favour engines with an article, while most studio engines are only named in developer talks, credits and game infoboxes.",
+   "answers": [
+    {
+     "name": "Slipspace Engine",
+     "aliases": [
+      "Slipspace"
+     ]
+    },
+    {
+     "name": "ForzaTech",
+     "aliases": [
+      "Forza Tech",
+      "ForzaTech Engine"
+     ]
+    },
+    {
+     "name": "Blam Engine",
+     "aliases": [
+      "Blam!",
+      "Blam",
+      "Halo engine"
+     ]
+    },
+    {
+     "name": "Tiger Engine",
+     "aliases": [
+      "Tiger",
+      "Destiny engine"
+     ]
+    },
+    {
+     "name": "Swarm Engine",
+     "aliases": [
+      "Swarm"
+     ]
+    },
+    {
+     "name": "Evolution Engine",
+     "aliases": [
+      "Evolution",
+      "Warframe engine"
+     ]
+    },
+    {
+     "name": "Warscape Engine",
+     "aliases": [
+      "Warscape",
+      "Total War engine"
+     ]
+    },
+    {
+     "name": "Northlight Engine",
+     "aliases": [
+      "Northlight"
+     ]
+    },
+    {
+     "name": "Void Engine",
+     "aliases": [
+      "Void"
+     ]
+    },
+    {
+     "name": "Enfusion",
+     "aliases": [
+      "Enfusion Engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.pcgamingwiki.com/wiki/Category:Engines",
+     "path": "",
+     "why": "engine pages including in-house ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.igdb.com/game_engines",
+     "path": "",
+     "why": "engine index built from game records"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese in-house studio engines",
+   "why": "English Wikipedia covers only a few famous Japanese engines, and ScummVM's modules cover mostly older adventure games.",
+   "answers": [
+    {
+     "name": "Hedgehog Engine",
+     "aliases": [
+      "Hedgehog Engine 2"
+     ]
+    },
+    {
+     "name": "Katana Engine",
+     "aliases": [
+      "KTGL",
+      "Koei Tecmo engine"
+     ]
+    },
+    {
+     "name": "Dragon Engine",
+     "aliases": [
+      "Yakuza engine"
+     ]
+    },
+    {
+     "name": "Magma Engine",
+     "aliases": [
+      "Magma"
+     ]
+    },
+    {
+     "name": "Panta Rhei",
+     "aliases": [
+      "Panta Rhei Engine"
+     ]
+    },
+    {
+     "name": "Orochi",
+     "aliases": [
+      "OROCHI 4",
+      "Orochi Engine"
+     ]
+    },
+    {
+     "name": "Bezel Engine",
+     "aliases": [
+      "Bezel"
+     ]
+    },
+    {
+     "name": "Luminous Engine",
+     "aliases": [
+      "Luminous Studio",
+      "Luminous"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.pcgamingwiki.com/wiki/Category:Engines",
+     "path": "",
+     "why": "covers engines of Japanese PC releases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.igdb.com/game_engines",
+     "path": "",
+     "why": "includes console-only studio engines"
+    }
+   ]
+  },
+  {
+   "kind": "Recent open-source engines hosted on GitHub",
+   "why": "Community engines are often too new or too niche to pass Wikipedia's notability rules, so they live in repositories and curated lists.",
+   "answers": [
+    {
+     "name": "Bevy",
+     "aliases": [
+      "Bevy Engine"
+     ]
+    },
+    {
+     "name": "Fyrox",
+     "aliases": [
+      "rg3d",
+      "Fyrox Engine"
+     ]
+    },
+    {
+     "name": "Wicked Engine",
+     "aliases": [
+      "WickedEngine"
+     ]
+    },
+    {
+     "name": "Lumix Engine",
+     "aliases": [
+      "LumixEngine",
+      "Lumix"
+     ]
+    },
+    {
+     "name": "ezEngine",
+     "aliases": [
+      "ez Engine"
+     ]
+    },
+    {
+     "name": "Spartan Engine",
+     "aliases": [
+      "SpartanEngine",
+      "Spartan"
+     ]
+    },
+    {
+     "name": "Overload",
+     "aliases": [
+      "Overload Engine"
+     ]
+    },
+    {
+     "name": "Hazel",
+     "aliases": [
+      "Hazel Engine"
+     ]
+    },
+    {
+     "name": "Flax Engine",
+     "aliases": [
+      "Flax"
+     ]
+    },
+    {
+     "name": "Halley",
+     "aliases": [
+      "Halley Game Engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "stevinz/awesome-game-engine-dev",
+     "path": "README.md",
+     "why": "curated list of open engines"
+    },
+    {
+     "kind": "github",
+     "ref": "Calinou/awesome-gamedev",
+     "path": "README.md",
+     "why": "free-software engine section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/game-engine",
+     "path": "",
+     "why": "repositories tagged as game engines"
+    }
+   ]
+  },
+  {
+   "kind": "Browser and HTML5 game engines",
+   "why": "Web engines are spread through JavaScript package lists, and Wikipedia writes articles for only a handful of them.",
+   "answers": [
+    {
+     "name": "PlayCanvas",
+     "aliases": [
+      "PlayCanvas Engine"
+     ]
+    },
+    {
+     "name": "melonJS",
+     "aliases": [
+      "melon.js"
+     ]
+    },
+    {
+     "name": "Excalibur.js",
+     "aliases": [
+      "Excalibur",
+      "ExcaliburJS"
+     ]
+    },
+    {
+     "name": "LittleJS",
+     "aliases": [
+      "Little JS"
+     ]
+    },
+    {
+     "name": "ImpactJS",
+     "aliases": [
+      "Impact",
+      "Impact.js"
+     ]
+    },
+    {
+     "name": "ct.js",
+     "aliases": [
+      "ctjs"
+     ]
+    },
+    {
+     "name": "Wonderland Engine",
+     "aliases": [
+      "Wonderland"
+     ]
+    },
+    {
+     "name": "LayaAir",
+     "aliases": [
+      "Laya",
+      "LayaAir Engine"
+     ]
+    },
+    {
+     "name": "Isogenic Engine",
+     "aliases": [
+      "Isogenic",
+      "Isogenic Game Engine"
+     ]
+    },
+    {
+     "name": "Kaplay",
+     "aliases": [
+      "KAPLAY.js",
+      "Kaboom",
+      "Kaboom.js"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/collections/javascript-game-engines",
+     "path": "",
+     "why": "GitHub's JavaScript engine collection"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/html5-game-engine",
+     "path": "",
+     "why": "repositories tagged as HTML5 engines"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "README.md",
+     "why": "has a game engine section"
+    }
+   ]
+  },
+  {
+   "kind": "Visual novel engines, mainly Japanese",
+   "why": "These engines are documented by visual novel databases and extraction tools, not by general English-language engine lists.",
+   "answers": [
+    {
+     "name": "KiriKiri",
+     "aliases": [
+      "Kirikiri Z",
+      "KiriKiri2",
+      "KAG"
+     ]
+    },
+    {
+     "name": "NScripter",
+     "aliases": [
+      "N Scripter"
+     ]
+    },
+    {
+     "name": "TyranoScript",
+     "aliases": [
+      "Tyrano",
+      "TyranoBuilder"
+     ]
+    },
+    {
+     "name": "RealLive",
+     "aliases": [
+      "Real Live"
+     ]
+    },
+    {
+     "name": "SiglusEngine",
+     "aliases": [
+      "Siglus"
+     ]
+    },
+    {
+     "name": "BGI/Ethornell",
+     "aliases": [
+      "Ethornell",
+      "BGI",
+      "Buriko General Interpreter"
+     ]
+    },
+    {
+     "name": "CatSystem2",
+     "aliases": [
+      "CatSystem 2",
+      "CS2"
+     ]
+    },
+    {
+     "name": "YU-RIS",
+     "aliases": [
+      "YuRis"
+     ]
+    },
+    {
+     "name": "Naninovel",
+     "aliases": []
+    },
+    {
+     "name": "Monogatari",
+     "aliases": [
+      "Monogatari engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://vndb.org/r/engines",
+     "path": "",
+     "why": "engine list from VNDB release records"
+    },
+    {
+     "kind": "github",
+     "ref": "morkt/GARbro",
+     "path": "docs/supported.html",
+     "why": "archive formats listed by engine"
+    }
+   ]
+  },
+  {
+   "kind": "Community forks and rebuilt engines for classic games",
+   "why": "Wikipedia tends to fold them into the original game or engine article, and ScummVM lists only its own modules.",
+   "answers": [
+    {
+     "name": "GZDoom",
+     "aliases": [
+      "GZ Doom",
+      "UZDoom"
+     ]
+    },
+    {
+     "name": "DarkPlaces",
+     "aliases": [
+      "Dark Places",
+      "DarkPlaces engine"
+     ]
+    },
+    {
+     "name": "ioquake3",
+     "aliases": [
+      "ioq3"
+     ]
+    },
+    {
+     "name": "EDuke32",
+     "aliases": [
+      "eduke"
+     ]
+    },
+    {
+     "name": "FTEQW",
+     "aliases": [
+      "FTE",
+      "FTE QuakeWorld"
+     ]
+    },
+    {
+     "name": "Daemon Engine",
+     "aliases": [
+      "Daemon",
+      "Unvanquished engine"
+     ]
+    },
+    {
+     "name": "Xash3D",
+     "aliases": [
+      "Xash3D FWGS",
+      "Xash"
+     ]
+    },
+    {
+     "name": "OpenMW",
+     "aliases": [
+      "Open Morrowind"
+     ]
+    },
+    {
+     "name": "GemRB",
+     "aliases": [
+      "Gem RB"
+     ]
+    },
+    {
+     "name": "Recoil",
+     "aliases": [
+      "Recoil Engine",
+      "Recoil RTS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://doomwiki.org/wiki/Source_port",
+     "path": "",
+     "why": "enumerates Doom engine ports"
+    },
+    {
+     "kind": "github",
+     "ref": "bobeff/open-source-engines",
+     "path": "README.md",
+     "why": "list of open-source game engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Game engine recreation",
+     "path": "",
+     "why": "articles on rebuilt engines"
+    }
+   ]
+  },
+  {
+   "kind": "Hobbyist and retro-console game makers",
+   "why": "Small no-code makers are usually filed as creation tools or homebrew software, not under game engines.",
+   "answers": [
+    {
+     "name": "GB Studio",
+     "aliases": [
+      "GBStudio",
+      "Game Boy Studio"
+     ]
+    },
+    {
+     "name": "NESmaker",
+     "aliases": [
+      "NES Maker"
+     ]
+    },
+    {
+     "name": "Bitsy",
+     "aliases": [
+      "Bitsy Game Maker"
+     ]
+    },
+    {
+     "name": "PuzzleScript",
+     "aliases": [
+      "Puzzle Script"
+     ]
+    },
+    {
+     "name": "MegaZeux",
+     "aliases": [
+      "MZX"
+     ]
+    },
+    {
+     "name": "OHRRPGCE",
+     "aliases": [
+      "OHR",
+      "Official Hamster Republic RPG Creation Engine"
+     ]
+    },
+    {
+     "name": "Arcade Game Designer",
+     "aliases": [
+      "AGD"
+     ]
+    },
+    {
+     "name": "The Games Factory",
+     "aliases": [
+      "Games Factory",
+      "TGF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://itch.io/game-development/engines",
+     "path": "",
+     "why": "engines ranked by itch.io projects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game development software",
+     "path": "",
+     "why": "makers filed as development software"
+    }
+   ]
+  },
+  {
+   "kind": "Text adventure and interactive fiction systems",
+   "why": "The interactive fiction community calls these authoring systems and catalogues them on its own wiki, so engine lists skip most of them.",
+   "answers": [
+    {
+     "name": "TADS",
+     "aliases": [
+      "Text Adventure Development System",
+      "TADS 3"
+     ]
+    },
+    {
+     "name": "Quest",
+     "aliases": [
+      "Quest 5",
+      "Text Adventures Quest"
+     ]
+    },
+    {
+     "name": "ADRIFT",
+     "aliases": [
+      "Adrift"
+     ]
+    },
+    {
+     "name": "ChoiceScript",
+     "aliases": [
+      "Choice Script"
+     ]
+    },
+    {
+     "name": "Adventuron",
+     "aliases": [
+      "Adventuron Classroom"
+     ]
+    },
+    {
+     "name": "The Quill",
+     "aliases": [
+      "Quill"
+     ]
+    },
+    {
+     "name": "Professional Adventure Writer",
+     "aliases": [
+      "PAW",
+      "PAWS"
+     ]
+    },
+    {
+     "name": "Graphic Adventure Creator",
+     "aliases": [
+      "GAC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ifwiki.org/Authoring_system",
+     "path": "",
+     "why": "IFWiki's overview of authoring systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Text adventure game engines",
+     "path": "",
+     "why": "articles on text adventure engines"
+    }
+   ]
+  }
+ ]
+}

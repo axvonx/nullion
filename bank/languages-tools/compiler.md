@@ -3,7 +3,7 @@ id: compiler · domain: languages-tools · status: approved
 > Any named program that translates source code in a programming language into another form, current or historical.
 
 ## Off-by-one
-- GCC | GNU Compiler Collection | gnu compiler | GNU C Compiler | gcc compiler | GNU C++ Compiler | GNU C++ | GNU GCC (auto)
+- GCC | GNU Compiler Collection | gnu compiler | GNU C Compiler | gcc compiler | GNU C++ Compiler | GNU C++ | GNU GCC | arm-none-eabi-gcc (auto)
 - javac | Java compiler | OpenJDK javac | OpenJDK | OpenJDK compiler (auto)
 
 ## Works on my machine
@@ -362,3 +362,4 @@ id: compiler · domain: languages-tools · status: approved
 
 ## Inbox
 - Retro Forth (suggested: heisenbug)
+- IAR (suggested: race)

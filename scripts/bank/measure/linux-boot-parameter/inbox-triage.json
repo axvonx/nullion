@@ -17,6 +17,15 @@
    "why": "acpi_osi is documented in kernel-parameters.txt."
   }
  ],
+ "amdgpu.dc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:10 UTC",
+   "why": "amdgpu.dc is a module parameter in kernel docs; scope's module.param rule covers it."
+  }
+ ],
  "audit_backlog_limit": [
   {
    "outcome": "accepted",

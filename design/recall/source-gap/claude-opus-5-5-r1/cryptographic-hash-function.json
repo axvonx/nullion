@@ -1,0 +1,467 @@
+{
+ "cid": "cryptographic-hash-function",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "SHA-3 competition submissions beyond the finalists",
+   "why": "Library sources only ship standardized winners and the comparison table covers mainstream functions, so most of the 64 NIST SHA-3 round-1 and round-2 entries never appear.",
+   "answers": [
+    {
+     "name": "Hamsi",
+     "aliases": []
+    },
+    {
+     "name": "Luffa",
+     "aliases": []
+    },
+    {
+     "name": "SHAvite-3",
+     "aliases": [
+      "SHAvite"
+     ]
+    },
+    {
+     "name": "SIMD",
+     "aliases": [
+      "SIMD hash"
+     ]
+    },
+    {
+     "name": "MD6",
+     "aliases": []
+    },
+    {
+     "name": "LANE",
+     "aliases": [
+      "LANE hash"
+     ]
+    },
+    {
+     "name": "EDON-R",
+     "aliases": [
+      "Edon-R"
+     ]
+    },
+    {
+     "name": "Lesamnta",
+     "aliases": []
+    },
+    {
+     "name": "ARIRANG",
+     "aliases": []
+    },
+    {
+     "name": "Spectral Hash",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+     "path": "",
+     "why": "tables of all round 1 and 2 entrants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:NIST hash function competition",
+     "path": "",
+     "why": "articles on candidate designs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2017/https://ehash.iaik.tugraz.at/wiki/The_SHA-3_Zoo",
+     "path": "",
+     "why": "SHA-3 Zoo lists every submission"
+    }
+   ]
+  },
+  {
+   "kind": "ZK and arithmetization-oriented hashes",
+   "why": "These are recent designs used in zero-knowledge proof systems, not in OS kernels or OpenSSL, and they are mostly missing from Wikipedia lists.",
+   "answers": [
+    {
+     "name": "Poseidon",
+     "aliases": [
+      "Poseidon hash"
+     ]
+    },
+    {
+     "name": "Poseidon2",
+     "aliases": []
+    },
+    {
+     "name": "Rescue",
+     "aliases": []
+    },
+    {
+     "name": "Rescue-Prime",
+     "aliases": [
+      "Rescue Prime"
+     ]
+    },
+    {
+     "name": "MiMC",
+     "aliases": [
+      "MiMC hash"
+     ]
+    },
+    {
+     "name": "Griffin",
+     "aliases": []
+    },
+    {
+     "name": "Anemoi",
+     "aliases": []
+    },
+    {
+     "name": "Reinforced Concrete",
+     "aliases": []
+    },
+    {
+     "name": "Tip5",
+     "aliases": []
+    },
+    {
+     "name": "Monolith",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "HorizenLabs/poseidon2",
+     "path": "plain_implementations/src",
+     "why": "reference impls of many AO hashes"
+    },
+    {
+     "kind": "github",
+     "ref": "Plonky3/Plonky3",
+     "path": "",
+     "why": "top-level crates per hash (poseidon, rescue, monolith)"
+    }
+   ]
+  },
+  {
+   "kind": "Lightweight hashes for constrained devices",
+   "why": "Embedded and NIST lightweight-crypto designs are absent from the Linux and OpenSSL trees and rarely appear in the general Wikipedia lists.",
+   "answers": [
+    {
+     "name": "Ascon-Hash",
+     "aliases": [
+      "Ascon-Hash256",
+      "Ascon hash"
+     ]
+    },
+    {
+     "name": "PHOTON",
+     "aliases": [
+      "PHOTON hash"
+     ]
+    },
+    {
+     "name": "SPONGENT",
+     "aliases": []
+    },
+    {
+     "name": "Quark",
+     "aliases": [
+      "U-Quark",
+      "D-Quark",
+      "S-Quark"
+     ]
+    },
+    {
+     "name": "Gimli-Hash",
+     "aliases": [
+      "Gimli"
+     ]
+    },
+    {
+     "name": "Xoodyak",
+     "aliases": []
+    },
+    {
+     "name": "Esch256",
+     "aliases": [
+      "Esch",
+      "SPARKLE hash"
+     ]
+    },
+    {
+     "name": "Subterranean 2.0",
+     "aliases": [
+      "Subterranean"
+     ]
+    },
+    {
+     "name": "Lesamnta-LW",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/lightweight-cryptography/finalists",
+     "path": "",
+     "why": "NIST LWC finalists with hash modes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/lightweight-cryptography/round-2-candidates",
+     "path": "",
+     "why": "round 2 candidates incl. hash-only"
+    }
+   ]
+  },
+  {
+   "kind": "Early pre-2000 designs and ISO block-cipher hashes",
+   "why": "Modern libraries dropped these historical functions, and the Wikipedia lists favour functions still in use.",
+   "answers": [
+    {
+     "name": "MDC-2",
+     "aliases": [
+      "MDC2",
+      "Meyer-Schilling"
+     ]
+    },
+    {
+     "name": "MDC-4",
+     "aliases": []
+    },
+    {
+     "name": "N-Hash",
+     "aliases": []
+    },
+    {
+     "name": "FFT-Hash",
+     "aliases": []
+    },
+    {
+     "name": "MASH-1",
+     "aliases": []
+    },
+    {
+     "name": "MASH-2",
+     "aliases": []
+    },
+    {
+     "name": "Cellhash",
+     "aliases": []
+    },
+    {
+     "name": "Subhash",
+     "aliases": []
+    },
+    {
+     "name": "Boognish",
+     "aliases": []
+    },
+    {
+     "name": "SMASH",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cacr.uwaterloo.ca/hac/about/chap9.pdf",
+     "path": "",
+     "why": "Handbook of Applied Cryptography ch.9 hash catalogue"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Broken hash functions",
+     "path": "",
+     "why": "historical broken designs"
+    }
+   ]
+  },
+  {
+   "kind": "Provably secure and number-theoretic hashes",
+   "why": "These are academic designs with no library implementations, so code trees miss them, and the comparison table omits them.",
+   "answers": [
+    {
+     "name": "VSH",
+     "aliases": [
+      "Very Smooth Hash"
+     ]
+    },
+    {
+     "name": "ECOH",
+     "aliases": [
+      "Elliptic Curve Only Hash"
+     ]
+    },
+    {
+     "name": "FSB",
+     "aliases": [
+      "Fast Syndrome-Based hash"
+     ]
+    },
+    {
+     "name": "SWIFFTX",
+     "aliases": []
+    },
+    {
+     "name": "Zémor–Tillich hash",
+     "aliases": [
+      "Tillich-Zémor",
+      "Zemor-Tillich"
+     ]
+    },
+    {
+     "name": "LPS hash",
+     "aliases": [
+      "Charles-Goren-Lauter hash"
+     ]
+    },
+    {
+     "name": "Chaum–van Heijst–Pfitzmann hash",
+     "aliases": [
+      "CvHP"
+     ]
+    },
+    {
+     "name": "Pedersen hash",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Security_of_cryptographic_hash_functions",
+     "path": "",
+     "why": "lists provably secure hash examples"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Provably_secure_cryptographic_hash_function",
+     "path": "",
+     "why": "redirect-target list of examples"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Keccak-team XOFs and SP 800-185 functions",
+   "why": "These are post-2016 Keccak derivatives, mostly absent from the kernel and the older Wikipedia list snapshots.",
+   "answers": [
+    {
+     "name": "KangarooTwelve",
+     "aliases": [
+      "K12"
+     ]
+    },
+    {
+     "name": "TurboSHAKE",
+     "aliases": [
+      "TurboSHAKE128",
+      "TurboSHAKE256"
+     ]
+    },
+    {
+     "name": "MarsupilamiFourteen",
+     "aliases": [
+      "M14"
+     ]
+    },
+    {
+     "name": "cSHAKE",
+     "aliases": [
+      "cSHAKE128",
+      "cSHAKE256"
+     ]
+    },
+    {
+     "name": "TupleHash",
+     "aliases": [
+      "TupleHash128"
+     ]
+    },
+    {
+     "name": "ParallelHash",
+     "aliases": [
+      "ParallelHash128"
+     ]
+    },
+    {
+     "name": "Haraka",
+     "aliases": [
+      "Haraka v2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "XKCP/XKCP",
+     "path": "lib/high",
+     "why": "dirs for K12, TurboSHAKE, SP800-185"
+    },
+    {
+     "kind": "url",
+     "ref": "https://keccak.team/third_party.html",
+     "path": "",
+     "why": "Keccak-based third-party designs"
+    }
+   ]
+  },
+  {
+   "kind": "Smaller national standards and named size variants",
+   "why": "Kernel and OpenSSL carry only widely deployed national hashes, and the tables do not name every standard's size variant.",
+   "answers": [
+    {
+     "name": "belt-hash",
+     "aliases": [
+      "STB 34.101.31 hash"
+     ]
+    },
+    {
+     "name": "bash-hash",
+     "aliases": [
+      "STB 34.101.77"
+     ]
+    },
+    {
+     "name": "HAS-V",
+     "aliases": []
+    },
+    {
+     "name": "Tiger2",
+     "aliases": []
+    },
+    {
+     "name": "Whirlpool-T",
+     "aliases": []
+    },
+    {
+     "name": "Whirlpool-0",
+     "aliases": []
+    },
+    {
+     "name": "Kupyna-256",
+     "aliases": []
+    },
+    {
+     "name": "LSH-512",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "agievich/bee2",
+     "path": "src/crypto",
+     "why": "Belarusian belt and bash impls"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptopp.com/wiki/Hash_Functions",
+     "path": "",
+     "why": "lists named variants incl. LSH"
+    }
+   ]
+  }
+ ]
+}

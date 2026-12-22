@@ -124,6 +124,20 @@
    "when": "2026-12-21"
   }
  ],
+ "kern_features": [
+  {
+   "source": "github:torvalds/linux arch/sparc/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "listns": [
   {
    "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
@@ -224,6 +238,20 @@
    "when": "2026-12-21"
   }
  ],
+ "old_adjtimex": [
+  {
+   "source": "github:torvalds/linux arch/alpha/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "old_getrlimit": [
   {
    "source": "unknown",
@@ -238,11 +266,125 @@
    "when": "2026-12-06"
   }
  ],
+ "osf_getdirentries": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "osf_getdtablesize": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "osf_getsysinfo": [
+  {
+   "source": "github:torvalds/linux arch/alpha/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called getsysinfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "osf_mount": [
+  {
+   "source": "github:torvalds/linux arch/alpha/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "osf_select": [
+  {
+   "source": "github:torvalds/linux arch/alpha/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "osf_setsysinfo": [
+  {
+   "source": "github:torvalds/linux arch/alpha/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called setsysinfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "osf_sigprocmask": [
+  {
+   "source": "github:torvalds/linux arch/alpha/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "osf_statfs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "osf_usleep_thread": [
+  {
+   "source": "github:torvalds/linux arch/alpha/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "osf_utsname": [
+  {
+   "source": "github:torvalds/linux arch/alpha/kernel/syscalls/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "process_mrelease": [
@@ -270,6 +412,20 @@
    "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
    "via": "syscall tables (GitHub #8)",
    "when": "2026-12-21"
+  }
+ ],
+ "riscv_hwprobe": [
+  {
+   "source": "github:torvalds/linux scripts/syscall.tbl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "rseq_slice_yield": [

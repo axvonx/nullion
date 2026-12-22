@@ -1,0 +1,575 @@
+{
+ "cid": "top-level-domain",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "brand (dotBrand) gTLDs",
+   "why": "Wikipedia categories only list TLDs with their own article, and most corporate TLDs have none.",
+   "answers": [
+    {
+     "name": "barclays",
+     "aliases": [
+      ".barclays"
+     ]
+    },
+    {
+     "name": "bnpparibas",
+     "aliases": [
+      ".bnpparibas"
+     ]
+    },
+    {
+     "name": "bridgestone",
+     "aliases": [
+      ".bridgestone"
+     ]
+    },
+    {
+     "name": "sandvik",
+     "aliases": [
+      ".sandvik"
+     ]
+    },
+    {
+     "name": "hitachi",
+     "aliases": [
+      ".hitachi"
+     ]
+    },
+    {
+     "name": "toshiba",
+     "aliases": [
+      ".toshiba"
+     ]
+    },
+    {
+     "name": "lamborghini",
+     "aliases": [
+      ".lamborghini"
+     ]
+    },
+    {
+     "name": "schwarz",
+     "aliases": [
+      ".schwarz"
+     ]
+    },
+    {
+     "name": "sncf",
+     "aliases": [
+      ".sncf"
+     ]
+    },
+    {
+     "name": "lidl",
+     "aliases": [
+      ".lidl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+     "path": "",
+     "why": "every currently delegated TLD"
+    },
+    {
+     "kind": "github",
+     "ref": "publicsuffix/list",
+     "path": "public_suffix_list.dat",
+     "why": "gTLD section names each TLD with its registry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "root zone database with type and manager"
+    }
+   ]
+  },
+  {
+   "kind": "dictionary-word gTLDs from the 2012 expansion",
+   "why": "Hundreds of open generic-word TLDs were delegated in bulk from 2013 and have no Wikipedia article to be categorised.",
+   "answers": [
+    {
+     "name": "plumbing",
+     "aliases": [
+      ".plumbing"
+     ]
+    },
+    {
+     "name": "contractors",
+     "aliases": [
+      ".contractors"
+     ]
+    },
+    {
+     "name": "photography",
+     "aliases": [
+      ".photography"
+     ]
+    },
+    {
+     "name": "rentals",
+     "aliases": [
+      ".rentals"
+     ]
+    },
+    {
+     "name": "furniture",
+     "aliases": [
+      ".furniture"
+     ]
+    },
+    {
+     "name": "vacations",
+     "aliases": [
+      ".vacations"
+     ]
+    },
+    {
+     "name": "cleaning",
+     "aliases": [
+      ".cleaning"
+     ]
+    },
+    {
+     "name": "tires",
+     "aliases": [
+      ".tires"
+     ]
+    },
+    {
+     "name": "dentist",
+     "aliases": [
+      ".dentist"
+     ]
+    },
+    {
+     "name": "fishing",
+     "aliases": [
+      ".fishing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+     "path": "",
+     "why": "every currently delegated TLD"
+    },
+    {
+     "kind": "github",
+     "ref": "publicsuffix/list",
+     "path": "public_suffix_list.dat",
+     "why": "lists all new gTLDs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+     "path": "",
+     "why": "tables include TLDs without articles"
+    }
+   ]
+  },
+  {
+   "kind": "retired 2012-round gTLDs",
+   "why": "They were delegated then removed when owners ended their contracts, so they lack articles and are absent from current-TLD lists.",
+   "answers": [
+    {
+     "name": "mcdonalds",
+     "aliases": [
+      ".mcdonalds"
+     ]
+    },
+    {
+     "name": "mcd",
+     "aliases": [
+      ".mcd"
+     ]
+    },
+    {
+     "name": "doosan",
+     "aliases": [
+      ".doosan"
+     ]
+    },
+    {
+     "name": "iinet",
+     "aliases": [
+      ".iinet"
+     ]
+    },
+    {
+     "name": "htc",
+     "aliases": [
+      ".htc"
+     ]
+    },
+    {
+     "name": "blanco",
+     "aliases": [
+      ".blanco"
+     ]
+    },
+    {
+     "name": "spiegel",
+     "aliases": [
+      ".spiegel"
+     ]
+    },
+    {
+     "name": "xperia",
+     "aliases": [
+      ".xperia"
+     ]
+    },
+    {
+     "name": "pamperedchef",
+     "aliases": [
+      ".pamperedchef"
+     ]
+    },
+    {
+     "name": "flsmidth",
+     "aliases": [
+      ".flsmidth"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "keeps removed gTLDs, marked Not assigned"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.icann.org/resources/pages/gtld-registry-agreement-termination-2015-10-09-en",
+     "path": "",
+     "why": "ICANN list of terminated registry agreements"
+    }
+   ]
+  },
+  {
+   "kind": "internationalised generic TLDs",
+   "why": "The harvested IDN categories cover country-code TLDs only, not generic TLDs in non-Latin scripts.",
+   "answers": [
+    {
+     "name": "онлайн",
+     "aliases": [
+      "xn--80asehdb",
+      ".онлайн"
+     ]
+    },
+    {
+     "name": "сайт",
+     "aliases": [
+      "xn--80aswg",
+      ".сайт"
+     ]
+    },
+    {
+     "name": "орг",
+     "aliases": [
+      "xn--c1avg",
+      ".орг"
+     ]
+    },
+    {
+     "name": "みんな",
+     "aliases": [
+      "xn--q9jyb4c",
+      ".みんな"
+     ]
+    },
+    {
+     "name": "公司",
+     "aliases": [
+      "xn--55qx5d",
+      ".公司"
+     ]
+    },
+    {
+     "name": "网络",
+     "aliases": [
+      "xn--io0a7i",
+      ".网络"
+     ]
+    },
+    {
+     "name": "游戏",
+     "aliases": [
+      "xn--unup4y",
+      ".游戏"
+     ]
+    },
+    {
+     "name": "شبكة",
+     "aliases": [
+      "xn--ngbc5azd",
+      ".شبكة"
+     ]
+    },
+    {
+     "name": "닷컴",
+     "aliases": [
+      "xn--mk1bu44c",
+      ".닷컴"
+     ]
+    },
+    {
+     "name": "संगठन",
+     "aliases": [
+      "xn--i1b6b1a6a2e",
+      ".संगठन"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "publicsuffix/list",
+     "path": "public_suffix_list.dat",
+     "why": "gives both the Unicode and xn-- forms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "lists IDN TLDs in Unicode with type generic"
+    }
+   ]
+  },
+  {
+   "kind": "city and regional gTLDs",
+   "why": "Geographic gTLDs are not country codes, and the generic category holds only those with their own article.",
+   "answers": [
+    {
+     "name": "nagoya",
+     "aliases": [
+      ".nagoya"
+     ]
+    },
+    {
+     "name": "yokohama",
+     "aliases": [
+      ".yokohama"
+     ]
+    },
+    {
+     "name": "okinawa",
+     "aliases": [
+      ".okinawa"
+     ]
+    },
+    {
+     "name": "ryukyu",
+     "aliases": [
+      ".ryukyu"
+     ]
+    },
+    {
+     "name": "cologne",
+     "aliases": [
+      ".cologne"
+     ]
+    },
+    {
+     "name": "ruhr",
+     "aliases": [
+      ".ruhr"
+     ]
+    },
+    {
+     "name": "saarland",
+     "aliases": [
+      ".saarland"
+     ]
+    },
+    {
+     "name": "tirol",
+     "aliases": [
+      ".tirol"
+     ]
+    },
+    {
+     "name": "capetown",
+     "aliases": [
+      ".capetown"
+     ]
+    },
+    {
+     "name": "durban",
+     "aliases": [
+      ".durban"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+     "path": "",
+     "why": "has geographic TLD tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+     "path": "",
+     "why": "every currently delegated TLD"
+    }
+   ]
+  },
+  {
+   "kind": "IDN test TLDs",
+   "why": "ICANN's 2007 evaluation TLDs were temporary root delegations, neither country-code nor commercial, so the categories skip them.",
+   "answers": [
+    {
+     "name": "测试",
+     "aliases": [
+      "xn--0zwm56d",
+      ".测试"
+     ]
+    },
+    {
+     "name": "測試",
+     "aliases": [
+      "xn--g6w251d",
+      ".測試"
+     ]
+    },
+    {
+     "name": "テスト",
+     "aliases": [
+      "xn--zckzah",
+      ".テスト"
+     ]
+    },
+    {
+     "name": "испытание",
+     "aliases": [
+      "xn--80akhbyknj4f",
+      ".испытание"
+     ]
+    },
+    {
+     "name": "परीक्षा",
+     "aliases": [
+      "xn--11b5bs3a9aj6g",
+      ".परीक्षा"
+     ]
+    },
+    {
+     "name": "테스트",
+     "aliases": [
+      "xn--9t4b11yi5a",
+      ".테스트"
+     ]
+    },
+    {
+     "name": "δοκιμή",
+     "aliases": [
+      "xn--jxalpdlp",
+      ".δοκιμή"
+     ]
+    },
+    {
+     "name": "טעסט",
+     "aliases": [
+      "xn--deba0ad",
+      ".טעסט"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/reserved",
+     "path": "",
+     "why": "table of all eleven test IDN TLDs with A-labels"
+    }
+   ]
+  },
+  {
+   "kind": "Indian-language country-code TLDs",
+   "why": "India holds many script variants of one ccTLD, which Wikipedia tends to fold into a shared article instead of separate category entries.",
+   "answers": [
+    {
+     "name": "ভারত",
+     "aliases": [
+      "xn--45brj9c",
+      ".ভারত"
+     ]
+    },
+    {
+     "name": "భారత్",
+     "aliases": [
+      "xn--fpcrj9c3d",
+      ".భారత్"
+     ]
+    },
+    {
+     "name": "ભારત",
+     "aliases": [
+      "xn--gecrj9c",
+      ".ભારત"
+     ]
+    },
+    {
+     "name": "ਭਾਰਤ",
+     "aliases": [
+      "xn--s9brj9c",
+      ".ਭਾਰਤ"
+     ]
+    },
+    {
+     "name": "இந்தியா",
+     "aliases": [
+      "xn--xkc2dl3a5ee0h",
+      ".இந்தியா"
+     ]
+    },
+    {
+     "name": "ಭಾರತ",
+     "aliases": [
+      "xn--2scrj9c",
+      ".ಭಾರತ"
+     ]
+    },
+    {
+     "name": "ഭാരതം",
+     "aliases": [
+      "xn--rvc1e0am3e",
+      ".ഭാരതം"
+     ]
+    },
+    {
+     "name": "ଭାରତ",
+     "aliases": [
+      "xn--3hcrj9c",
+      ".ଭାରତ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "publicsuffix/list",
+     "path": "public_suffix_list.dat",
+     "why": "lists each variant with its xn-- form and language"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "lists every IDN ccTLD separately"
+    }
+   ]
+  }
+ ]
+}

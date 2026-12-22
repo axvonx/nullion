@@ -1,0 +1,461 @@
+{
+ "cid": "web-attack",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "TLS and HTTPS cryptographic attacks named after papers",
+   "why": "The sources are payload and cheat-sheet collections about application bugs, and their heads are injection-style suffixes, so paper-named protocol attacks like POODLE never appear.",
+   "answers": [
+    {
+     "name": "POODLE",
+     "aliases": [
+      "Padding Oracle On Downgraded Legacy Encryption"
+     ]
+    },
+    {
+     "name": "Lucky Thirteen",
+     "aliases": [
+      "Lucky 13"
+     ]
+    },
+    {
+     "name": "DROWN",
+     "aliases": [
+      "DROWN attack"
+     ]
+    },
+    {
+     "name": "FREAK",
+     "aliases": [
+      "FREAK attack"
+     ]
+    },
+    {
+     "name": "Logjam",
+     "aliases": [
+      "Logjam attack"
+     ]
+    },
+    {
+     "name": "ROBOT",
+     "aliases": [
+      "ROBOT attack",
+      "Return Of Bleichenbacher's Oracle Threat"
+     ]
+    },
+    {
+     "name": "Raccoon attack",
+     "aliases": [
+      "Raccoon"
+     ]
+    },
+    {
+     "name": "HEIST",
+     "aliases": [
+      "HTTP Encrypted Information can be Stolen through TCP-windows"
+     ]
+    },
+    {
+     "name": "TIME",
+     "aliases": [
+      "TIME attack",
+      "Timing Info Leak Made Easy"
+     ]
+    },
+    {
+     "name": "Sweet32",
+     "aliases": [
+      "SWEET32"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Transport Layer Security",
+     "path": "",
+     "why": "articles on named TLS attacks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic attacks",
+     "path": "",
+     "why": "paper-named attacks"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "dated attack names"
+    }
+   ]
+  },
+  {
+   "kind": "Older browser-era cross-site attack classes",
+   "why": "Current cheat sheets and payload repos drop Flash, JSONP and TRACE-era attacks, and none of the harvest heads match names like 'tracing' or 'overwrite'.",
+   "answers": [
+    {
+     "name": "cross-site tracing",
+     "aliases": [
+      "XST"
+     ]
+    },
+    {
+     "name": "cross-site script inclusion",
+     "aliases": [
+      "XSSI"
+     ]
+    },
+    {
+     "name": "JSON hijacking",
+     "aliases": [
+      "JavaScript hijacking"
+     ]
+    },
+    {
+     "name": "cross-site WebSocket hijacking",
+     "aliases": [
+      "CSWSH"
+     ]
+    },
+    {
+     "name": "cross-zone scripting",
+     "aliases": []
+    },
+    {
+     "name": "cross-site cooking",
+     "aliases": []
+    },
+    {
+     "name": "relative path overwrite",
+     "aliases": [
+      "RPO",
+      "path-relative stylesheet import",
+      "PRSSI"
+     ]
+    },
+    {
+     "name": "Rosetta Flash",
+     "aliases": []
+    },
+    {
+     "name": "cross-site flashing",
+     "aliases": [
+      "XSF"
+     ]
+    },
+    {
+     "name": "HTTP response smuggling",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/capec.xml",
+     "path": "",
+     "why": "CAPEC attack patterns name these"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Web security exploits",
+     "path": "",
+     "why": "lists web exploit classes"
+    }
+   ]
+  },
+  {
+   "kind": "HTTP-layer denial of service",
+   "why": "The harvest heads are all injection, forgery and hijack suffixes with no 'flood', 'DoS' or 'bomb', and the cheat sheets treat availability only as a defence.",
+   "answers": [
+    {
+     "name": "Slowloris",
+     "aliases": []
+    },
+    {
+     "name": "R.U.D.Y.",
+     "aliases": [
+      "RUDY",
+      "R-U-Dead-Yet"
+     ]
+    },
+    {
+     "name": "slow read attack",
+     "aliases": [
+      "slow read"
+     ]
+    },
+    {
+     "name": "HTTP flood",
+     "aliases": [
+      "HTTP GET flood"
+     ]
+    },
+    {
+     "name": "HTTP/2 Rapid Reset",
+     "aliases": [
+      "Rapid Reset"
+     ]
+    },
+    {
+     "name": "billion laughs attack",
+     "aliases": [
+      "XML bomb",
+      "billion laughs"
+     ]
+    },
+    {
+     "name": "ReDoS",
+     "aliases": [
+      "regular expression denial of service"
+     ]
+    },
+    {
+     "name": "hash flooding",
+     "aliases": [
+      "HashDoS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Denial-of-service attacks",
+     "path": "",
+     "why": "named DoS techniques"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/capec.xml",
+     "path": "",
+     "why": "resource-depletion patterns"
+    }
+   ]
+  },
+  {
+   "kind": "UI redressing and tab attacks on the user",
+   "why": "Only the head 'clickjacking' was harvested, so its '-jacking' siblings and the tab attacks fall outside every pattern.",
+   "answers": [
+    {
+     "name": "tabnabbing",
+     "aliases": []
+    },
+    {
+     "name": "reverse tabnabbing",
+     "aliases": []
+    },
+    {
+     "name": "cursorjacking",
+     "aliases": []
+    },
+    {
+     "name": "likejacking",
+     "aliases": []
+    },
+    {
+     "name": "UI redressing",
+     "aliases": [
+      "UI redress attack"
+     ]
+    },
+    {
+     "name": "double clickjacking",
+     "aliases": [
+      "DoubleClickjacking"
+     ]
+    },
+    {
+     "name": "filejacking",
+     "aliases": []
+    },
+    {
+     "name": "drag-and-drop jacking",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web security exploits",
+     "path": "",
+     "why": "tabnabbing and clickjacking variants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/capec.xml",
+     "path": "",
+     "why": "UI redress patterns"
+    }
+   ]
+  },
+  {
+   "kind": "Cross-site leak techniques",
+   "why": "XS-Leaks is a recent family catalogued on its own wiki, outside PayloadsAllTheThings and the OWASP cheat-sheet names.",
+   "answers": [
+    {
+     "name": "XS-Search",
+     "aliases": [
+      "cross-site search"
+     ]
+    },
+    {
+     "name": "history sniffing",
+     "aliases": [
+      "CSS history sniffing"
+     ]
+    },
+    {
+     "name": "frame counting",
+     "aliases": []
+    },
+    {
+     "name": "cache probing",
+     "aliases": []
+    },
+    {
+     "name": "CSS injection",
+     "aliases": []
+    },
+    {
+     "name": "scroll-to-text fragment leak",
+     "aliases": []
+    },
+    {
+     "name": "cross-site timing attack",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xsleaks/wiki",
+     "path": "content/docs/attacks",
+     "why": "enumerates XS-Leak techniques"
+    }
+   ]
+  },
+  {
+   "kind": "Token, SAML and session-token attacks",
+   "why": "Attacks named for auth formats like JWT and SAML have no matching head word, so the harvest misses them.",
+   "answers": [
+    {
+     "name": "XML signature wrapping",
+     "aliases": [
+      "XSW",
+      "SAML signature wrapping"
+     ]
+    },
+    {
+     "name": "JWT algorithm confusion",
+     "aliases": [
+      "key confusion",
+      "alg none attack"
+     ]
+    },
+    {
+     "name": "password reset poisoning",
+     "aliases": []
+    },
+    {
+     "name": "sidejacking",
+     "aliases": []
+    },
+    {
+     "name": "cookie bombing",
+     "aliases": [
+      "cookie bomb"
+     ]
+    },
+    {
+     "name": "cookie jar overflow",
+     "aliases": []
+    },
+    {
+     "name": "pass-the-cookie",
+     "aliases": []
+    },
+    {
+     "name": "session riding",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://portswigger.net/web-security/all-topics",
+     "path": "",
+     "why": "PortSwigger topic index"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/capec.xml",
+     "path": "",
+     "why": "token manipulation patterns"
+    }
+   ]
+  },
+  {
+   "kind": "Access-control and logic tampering classes",
+   "why": "These names (forced browsing, IDOR, verb tampering) lack injection-style heads, so the head filter drops them.",
+   "answers": [
+    {
+     "name": "forced browsing",
+     "aliases": []
+    },
+    {
+     "name": "insecure direct object reference",
+     "aliases": [
+      "IDOR"
+     ]
+    },
+    {
+     "name": "HTTP verb tampering",
+     "aliases": []
+    },
+    {
+     "name": "parameter tampering",
+     "aliases": [
+      "web parameter tampering"
+     ]
+    },
+    {
+     "name": "HTTP parameter pollution",
+     "aliases": [
+      "HPP"
+     ]
+    },
+    {
+     "name": "mass assignment",
+     "aliases": [
+      "autobinding"
+     ]
+    },
+    {
+     "name": "cookie poisoning",
+     "aliases": []
+    },
+    {
+     "name": "broken object level authorization",
+     "aliases": [
+      "BOLA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/capec.xml",
+     "path": "",
+     "why": "tampering patterns"
+    },
+    {
+     "kind": "github",
+     "ref": "OWASP/API-Security",
+     "path": "editions/2023/en",
+     "why": "API attack classes"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,699 @@
+{
+ "cid": "scheduling-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "cluster and datacenter research schedulers",
+   "why": "The sources are Linux trees and OS-level Wikipedia pages, while these come from systems papers and Hadoop-era cluster software.",
+   "answers": [
+    {
+     "name": "Delay scheduling",
+     "aliases": [
+      "delay scheduler"
+     ]
+    },
+    {
+     "name": "Capacity Scheduler",
+     "aliases": [
+      "YARN Capacity Scheduler",
+      "Hadoop Capacity Scheduler"
+     ]
+    },
+    {
+     "name": "Hadoop Fair Scheduler",
+     "aliases": [
+      "YARN Fair Scheduler",
+      "FairScheduler"
+     ]
+    },
+    {
+     "name": "Sparrow",
+     "aliases": [
+      "Sparrow scheduler"
+     ]
+    },
+    {
+     "name": "Quincy",
+     "aliases": [
+      "Quincy scheduler"
+     ]
+    },
+    {
+     "name": "Firmament",
+     "aliases": [
+      "Firmament scheduler"
+     ]
+    },
+    {
+     "name": "Omega",
+     "aliases": [
+      "Google Omega",
+      "Omega scheduler"
+     ]
+    },
+    {
+     "name": "Tetris",
+     "aliases": [
+      "Tetris scheduler",
+      "multi-resource packing"
+     ]
+    },
+    {
+     "name": "EASY backfilling",
+     "aliases": [
+      "EASY backfill",
+      "aggressive backfilling"
+     ]
+    },
+    {
+     "name": "Conservative backfilling",
+     "aliases": [
+      "conservative backfill"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cl.cam.ac.uk/research/srg/netos/camsas/blog/2016-03-09-scheduler-architectures.html",
+     "path": "",
+     "why": "survey of cluster scheduler architectures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/FairScheduler.html",
+     "path": "",
+     "why": "YARN scheduler documentation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Backfilling_(computing)",
+     "path": "",
+     "why": "backfilling variants, if the article exists"
+    }
+   ]
+  },
+  {
+   "kind": "multiprocessor real-time algorithms and aperiodic servers",
+   "why": "Wikipedia's real-time pages cover the classic uniprocessor policies, while these live in real-time papers, simulators and research kernels.",
+   "answers": [
+    {
+     "name": "Global EDF",
+     "aliases": [
+      "G-EDF",
+      "GEDF",
+      "global earliest deadline first"
+     ]
+    },
+    {
+     "name": "Partitioned EDF",
+     "aliases": [
+      "P-EDF",
+      "partitioned earliest deadline first"
+     ]
+    },
+    {
+     "name": "Pfair",
+     "aliases": [
+      "proportionate fair scheduling",
+      "P-fair",
+      "Pfair scheduling"
+     ]
+    },
+    {
+     "name": "PD2",
+     "aliases": [
+      "PD^2",
+      "PD²"
+     ]
+    },
+    {
+     "name": "LLREF",
+     "aliases": [
+      "largest local remaining execution first"
+     ]
+    },
+    {
+     "name": "RUN",
+     "aliases": [
+      "reduction to uniprocessor"
+     ]
+    },
+    {
+     "name": "Constant bandwidth server",
+     "aliases": [
+      "CBS"
+     ]
+    },
+    {
+     "name": "Sporadic server",
+     "aliases": [
+      "SCHED_SPORADIC",
+      "sporadic server scheduling"
+     ]
+    },
+    {
+     "name": "Deferrable server",
+     "aliases": [
+      "deferrable server algorithm"
+     ]
+    },
+    {
+     "name": "Total bandwidth server",
+     "aliases": [
+      "TBS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MaximeCheramy/simso",
+     "path": "simso/schedulers",
+     "why": "one file per real-time scheduler"
+    },
+    {
+     "kind": "github",
+     "ref": "LITMUS-RT/litmus-rt",
+     "path": "litmus",
+     "why": "real-time scheduler plugins"
+    }
+   ]
+  },
+  {
+   "kind": "hypervisor and non-Linux kernel schedulers",
+   "why": "The listings enumerate only Linux code, and the other trees are FreeBSD and Windows, so Xen, Solaris and Apple schedulers have no source.",
+   "answers": [
+    {
+     "name": "Credit scheduler",
+     "aliases": [
+      "Xen credit scheduler",
+      "credit1"
+     ]
+    },
+    {
+     "name": "Credit2",
+     "aliases": [
+      "credit2 scheduler",
+      "Xen credit2"
+     ]
+    },
+    {
+     "name": "RTDS",
+     "aliases": [
+      "real-time deferrable server",
+      "Xen RTDS"
+     ]
+    },
+    {
+     "name": "ARINC 653 scheduler",
+     "aliases": [
+      "arinc653",
+      "Xen ARINC653"
+     ]
+    },
+    {
+     "name": "Null scheduler",
+     "aliases": [
+      "Xen null scheduler",
+      "sched_null"
+     ]
+    },
+    {
+     "name": "Clutch scheduler",
+     "aliases": [
+      "XNU clutch",
+      "Clutch"
+     ]
+    },
+    {
+     "name": "Edge scheduler",
+     "aliases": [
+      "XNU edge scheduler"
+     ]
+    },
+    {
+     "name": "Solaris fair share scheduler",
+     "aliases": [
+      "FSS",
+      "FSS scheduling class"
+     ]
+    },
+    {
+     "name": "Solaris fixed-priority class",
+     "aliases": [
+      "FX",
+      "FX scheduling class"
+     ]
+    },
+    {
+     "name": "Solaris time-sharing class",
+     "aliases": [
+      "TS",
+      "TS scheduling class"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xen-project/xen",
+     "path": "xen/common/sched",
+     "why": "one file per Xen scheduler"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/uts/common/disp",
+     "path": "",
+     "why": "Solaris scheduling classes"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu/osfmk/kern",
+     "path": "",
+     "why": "XNU sched_* implementations"
+    }
+   ]
+  },
+  {
+   "kind": "language runtime, parallel loop and task-graph schedulers",
+   "why": "The sources cover kernels and network code, not user-space runtimes or HPC libraries.",
+   "answers": [
+    {
+     "name": "Guided self-scheduling",
+     "aliases": [
+      "GSS",
+      "guided scheduling",
+      "OpenMP guided"
+     ]
+    },
+    {
+     "name": "Trapezoid self-scheduling",
+     "aliases": [
+      "TSS",
+      "trapezoidal self-scheduling"
+     ]
+    },
+    {
+     "name": "Factoring",
+     "aliases": [
+      "factoring self-scheduling",
+      "FAC"
+     ]
+    },
+    {
+     "name": "HEFT",
+     "aliases": [
+      "heterogeneous earliest finish time"
+     ]
+    },
+    {
+     "name": "Go scheduler",
+     "aliases": [
+      "GMP",
+      "GMP scheduler",
+      "goroutine scheduler"
+     ]
+    },
+    {
+     "name": "Tokio scheduler",
+     "aliases": [
+      "Tokio",
+      "Tokio work-stealing scheduler"
+     ]
+    },
+    {
+     "name": "Cilk scheduler",
+     "aliases": [
+      "Cilk",
+      "Cilk work-stealing scheduler"
+     ]
+    },
+    {
+     "name": "ForkJoinPool",
+     "aliases": [
+      "Java fork/join scheduler",
+      "fork-join pool"
+     ]
+    },
+    {
+     "name": "BEAM scheduler",
+     "aliases": [
+      "Erlang scheduler",
+      "reduction-based scheduling"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "starpu-runtime/starpu",
+     "path": "src/sched_policies",
+     "why": "task-graph scheduling policies"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "openmp/runtime/src/kmp_dispatch.cpp",
+     "why": "OpenMP loop schedules"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang/src/runtime/proc.go",
+     "path": "",
+     "why": "Go scheduler and its design notes"
+    }
+   ]
+  },
+  {
+   "kind": "switch, wireless and research packet schedulers",
+   "why": "net/sched lists only qdiscs merged into Linux, missing router hardware, cellular MAC and academic fair-queueing algorithms.",
+   "answers": [
+    {
+     "name": "iSLIP",
+     "aliases": [
+      "iSLIP algorithm"
+     ]
+    },
+    {
+     "name": "Parallel iterative matching",
+     "aliases": [
+      "PIM"
+     ]
+    },
+    {
+     "name": "WF2Q+",
+     "aliases": [
+      "WF2Q",
+      "worst-case fair weighted fair queueing"
+     ]
+    },
+    {
+     "name": "Self-clocked fair queueing",
+     "aliases": [
+      "SCFQ",
+      "self-clocked fair queuing"
+     ]
+    },
+    {
+     "name": "Virtual Clock",
+     "aliases": [
+      "VirtualClock"
+     ]
+    },
+    {
+     "name": "pFabric",
+     "aliases": [
+      "pFabric scheduling"
+     ]
+    },
+    {
+     "name": "SP-PIFO",
+     "aliases": [
+      "strict-priority PIFO"
+     ]
+    },
+    {
+     "name": "Proportional fair scheduling",
+     "aliases": [
+      "PF scheduler",
+      "proportional fair"
+     ]
+    },
+    {
+     "name": "Blind equal throughput",
+     "aliases": [
+      "BET",
+      "BET scheduler"
+     ]
+    },
+    {
+     "name": "Max-weight scheduling",
+     "aliases": [
+      "MaxWeight",
+      "backpressure scheduling"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.nsnam.org/docs/models/html/lte-design.html",
+     "path": "",
+     "why": "describes many LTE MAC schedulers"
+    },
+    {
+     "kind": "github",
+     "ref": "nsnam/ns-3-dev-git",
+     "path": "src/lte/model",
+     "why": "one file per MAC scheduler"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fair_queuing",
+     "path": "",
+     "why": "links fair-queueing variants"
+    }
+   ]
+  },
+  {
+   "kind": "out-of-tree Linux CPU schedulers",
+   "why": "The sources read mainline Linux and the Rust sched_ext directory, so patch-set schedulers and never-merged designs are absent.",
+   "answers": [
+    {
+     "name": "BORE",
+     "aliases": [
+      "Burst-Oriented Response Enhancer",
+      "BORE scheduler"
+     ]
+    },
+    {
+     "name": "BMQ",
+     "aliases": [
+      "BitMap Queue",
+      "BMQ scheduler"
+     ]
+    },
+    {
+     "name": "PDS",
+     "aliases": [
+      "PDS-mq",
+      "Priority and Deadline based Skiplist"
+     ]
+    },
+    {
+     "name": "RSDL",
+     "aliases": [
+      "Rotating Staircase Deadline",
+      "rotating staircase deadline scheduler"
+     ]
+    },
+    {
+     "name": "Staircase scheduler",
+     "aliases": [
+      "staircase"
+     ]
+    },
+    {
+     "name": "CacULE",
+     "aliases": [
+      "CacULE scheduler"
+     ]
+    },
+    {
+     "name": "TT scheduler",
+     "aliases": [
+      "Task Type scheduler",
+      "TT"
+     ]
+    },
+    {
+     "name": "scx_nest",
+     "aliases": [
+      "Nest scheduler",
+      "Nest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "CachyOS/kernel-patches",
+     "path": "",
+     "why": "scheduler patches by kernel version"
+    },
+    {
+     "kind": "github",
+     "ref": "firelzrd/bore-scheduler",
+     "path": "README.md",
+     "why": "BORE description"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Kernel",
+     "path": "",
+     "why": "lists patched kernels and their schedulers"
+    }
+   ]
+  },
+  {
+   "kind": "GPU cluster and LLM inference schedulers",
+   "why": "These are mostly recent machine-learning systems work, outside kernel trees and older encyclopedia lists.",
+   "answers": [
+    {
+     "name": "Continuous batching",
+     "aliases": [
+      "iteration-level scheduling",
+      "in-flight batching",
+      "Orca"
+     ]
+    },
+    {
+     "name": "Sarathi-Serve",
+     "aliases": [
+      "Sarathi"
+     ]
+    },
+    {
+     "name": "Virtual Token Counter",
+     "aliases": [
+      "VTC"
+     ]
+    },
+    {
+     "name": "FastServe",
+     "aliases": [
+      "skip-join MLFQ"
+     ]
+    },
+    {
+     "name": "Gandiva",
+     "aliases": [
+      "Gandiva scheduler"
+     ]
+    },
+    {
+     "name": "Tiresias",
+     "aliases": [
+      "Tiresias scheduler"
+     ]
+    },
+    {
+     "name": "Themis",
+     "aliases": [
+      "Themis scheduler"
+     ]
+    },
+    {
+     "name": "Pollux",
+     "aliases": [
+      "Pollux scheduler"
+     ]
+    },
+    {
+     "name": "Gavel",
+     "aliases": [
+      "Gavel scheduler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "S-Lab-System-Group/Awesome-DL-Scheduling-Papers",
+     "path": "README.md",
+     "why": "list of deep-learning scheduling papers"
+    },
+    {
+     "kind": "github",
+     "ref": "xlite-dev/Awesome-LLM-Inference",
+     "path": "README.md",
+     "why": "list of LLM serving papers"
+    }
+   ]
+  },
+  {
+   "kind": "research and storage-array I/O schedulers",
+   "why": "Linux's block directory and Wikipedia's disk category hold merged or textbook schedulers, not those from storage papers and distributed storage.",
+   "answers": [
+    {
+     "name": "Shortest positioning time first",
+     "aliases": [
+      "SPTF",
+      "shortest access time first",
+      "SATF"
+     ]
+    },
+    {
+     "name": "mClock",
+     "aliases": [
+      "mClock scheduler"
+     ]
+    },
+    {
+     "name": "dmClock",
+     "aliases": [
+      "distributed mClock"
+     ]
+    },
+    {
+     "name": "PARDA",
+     "aliases": [
+      "PARDA scheduler"
+     ]
+    },
+    {
+     "name": "SCAN-EDF",
+     "aliases": [
+      "SCAN EDF"
+     ]
+    },
+    {
+     "name": "YFQ",
+     "aliases": [
+      "Yet another Fair Queueing"
+     ]
+    },
+    {
+     "name": "Cello",
+     "aliases": [
+      "Cello disk scheduler"
+     ]
+    },
+    {
+     "name": "FlashFQ",
+     "aliases": [
+      "Flash FQ"
+     ]
+    },
+    {
+     "name": "FIOS",
+     "aliases": [
+      "FIOS flash I/O scheduler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ceph/dmclock",
+     "path": "README.md",
+     "why": "mClock and dmClock implementation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.ceph.com/en/latest/rados/configuration/mclock-config-ref/",
+     "path": "",
+     "why": "Ceph's mClock scheduler reference"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.pdl.cmu.edu/DiskSim/",
+     "path": "",
+     "why": "disk simulator with many scheduling policies"
+    }
+   ]
+  }
+ ]
+}

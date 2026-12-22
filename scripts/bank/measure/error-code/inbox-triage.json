@@ -56,6 +56,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:25 UTC",
    "why": "Named symbol-based memory ECC scheme; experts say 'chipkill ECC' generically."
+  },
+  {
+   "first_why": "IBM memory ECC technology (symbol-based correction); product or scheme name, scope unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:07 UTC",
+   "why": "Named symbol-based memory ECC scheme; experts say 'chipkill ECC' generically."
   }
  ],
  "Concatenated code": [
@@ -83,6 +93,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:25 UTC",
    "why": "EAN-13 check digit is a named barcode check scheme."
+  }
+ ],
+ "ECC": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-22 19:07 UTC",
+   "why": "Generic abbreviation for error-correcting code; scope excludes generic words with no named scheme."
   }
  ],
  "Extended Golay code": [
@@ -200,6 +219,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:25 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:07 UTC",
+   "why": ""
   }
  ],
  "Snake-in-the-box code": [
@@ -221,6 +247,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:25 UTC",
+   "why": "Snake-in-the-box codes (Kautz) are named single-error-detecting codes."
+  },
+  {
+   "first_why": "Snake-in-the-box codes detect single errors, but it is chiefly a graph problem.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:07 UTC",
    "why": "Snake-in-the-box codes (Kautz) are named single-error-detecting codes."
   }
  ],

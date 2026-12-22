@@ -61,3 +61,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Ashish Vaswani (suggested: leak) — Wikipedia categories classify him as Indian, not Asian American.
+
+## 2026-12-22
+
+- Morris Chang (suggested: leak) — Wikipedia categories classify him only as Taiwanese, not Asian American.

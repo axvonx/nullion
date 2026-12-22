@@ -1,0 +1,454 @@
+{
+ "cid": "build-tool",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript bundlers and front-end build tools",
+   "why": "Spack, distro build categories and systems source trees package native toolchains, not npm-distributed front-end bundlers and task runners.",
+   "answers": [
+    {
+     "name": "Vite",
+     "aliases": [
+      "vitejs"
+     ]
+    },
+    {
+     "name": "Parcel",
+     "aliases": [
+      "parcel-bundler"
+     ]
+    },
+    {
+     "name": "Rspack",
+     "aliases": []
+    },
+    {
+     "name": "Turbopack",
+     "aliases": []
+    },
+    {
+     "name": "Brunch",
+     "aliases": []
+    },
+    {
+     "name": "Broccoli",
+     "aliases": [
+      "broccoli.js"
+     ]
+    },
+    {
+     "name": "Snowpack",
+     "aliases": []
+    },
+    {
+     "name": "Browserify",
+     "aliases": []
+    },
+    {
+     "name": "Jake",
+     "aliases": []
+    },
+    {
+     "name": "Rolldown",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "Bundlers and task runners sections"
+    },
+    {
+     "kind": "github",
+     "ref": "sorrycc/awesome-javascript",
+     "path": "README.md",
+     "why": "Bundlers and Task Runners lists"
+    }
+   ]
+  },
+  {
+   "kind": "JS/polyglot monorepo task orchestrators",
+   "why": "These are recent and distributed through npm or single binaries, so distro and HPC package trees don't carry them.",
+   "answers": [
+    {
+     "name": "Nx",
+     "aliases": []
+    },
+    {
+     "name": "Turborepo",
+     "aliases": [
+      "turbo"
+     ]
+    },
+    {
+     "name": "Rush",
+     "aliases": [
+      "Rush.js",
+      "rushjs"
+     ]
+    },
+    {
+     "name": "moon",
+     "aliases": [
+      "moonrepo"
+     ]
+    },
+    {
+     "name": "Please",
+     "aliases": [
+      "please.build",
+      "plz"
+     ]
+    },
+    {
+     "name": "Buck2",
+     "aliases": []
+    },
+    {
+     "name": "Earthly",
+     "aliases": []
+    },
+    {
+     "name": "Lage",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "korfuri/awesome-monorepo",
+     "path": "README.md",
+     "why": "Build systems and tooling for monorepos"
+    },
+    {
+     "kind": "url",
+     "ref": "https://monorepo.tools",
+     "path": "",
+     "why": "compares monorepo build tools"
+    }
+   ]
+  },
+  {
+   "kind": ".NET and Windows build tools",
+   "why": "The sources are Unix package collections and system source trees, so they miss Windows-only and .NET DSL build tools.",
+   "answers": [
+    {
+     "name": "Cake",
+     "aliases": [
+      "C# Make",
+      "Cake Build"
+     ]
+    },
+    {
+     "name": "FAKE",
+     "aliases": [
+      "F# Make"
+     ]
+    },
+    {
+     "name": "NUKE",
+     "aliases": [
+      "Nuke Build"
+     ]
+    },
+    {
+     "name": "psake",
+     "aliases": []
+    },
+    {
+     "name": "jom",
+     "aliases": []
+    },
+    {
+     "name": "FASTBuild",
+     "aliases": []
+    },
+    {
+     "name": "Sharpmake",
+     "aliases": []
+    },
+    {
+     "name": "FinalBuilder",
+     "aliases": []
+    },
+    {
+     "name": "Visual Build",
+     "aliases": [
+      "Visual Build Pro"
+     ]
+    },
+    {
+     "name": "IncrediBuild",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Build Automation section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+     "path": "",
+     "why": "includes Windows and commercial tools"
+    }
+   ]
+  },
+  {
+   "kind": "make-alikes in scripting languages",
+   "why": "Language-hosted task runners ship through pip, gem or go modules rather than as distro or Spack build-tool packages.",
+   "answers": [
+    {
+     "name": "Mage",
+     "aliases": [
+      "magefile"
+     ]
+    },
+    {
+     "name": "Task",
+     "aliases": [
+      "go-task",
+      "Taskfile"
+     ]
+    },
+    {
+     "name": "doit",
+     "aliases": [
+      "pydoit"
+     ]
+    },
+    {
+     "name": "Invoke",
+     "aliases": [
+      "pyinvoke"
+     ]
+    },
+    {
+     "name": "Paver",
+     "aliases": []
+    },
+    {
+     "name": "Shake",
+     "aliases": []
+    },
+    {
+     "name": "Buildr",
+     "aliases": [
+      "Apache Buildr"
+     ]
+    },
+    {
+     "name": "Pynt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Build Automation section"
+    },
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "Build Tools section"
+    }
+   ]
+  },
+  {
+   "kind": "JVM-family and functional-language build tools",
+   "why": "Spack and distro categories focus on C/C++ toolchains and rarely package Scala, Clojure, Kotlin or Haskell build tools.",
+   "answers": [
+    {
+     "name": "Mill",
+     "aliases": []
+    },
+    {
+     "name": "Bloop",
+     "aliases": []
+    },
+    {
+     "name": "Boot",
+     "aliases": [
+      "boot-clj"
+     ]
+    },
+    {
+     "name": "Kobalt",
+     "aliases": []
+    },
+    {
+     "name": "Leiningen",
+     "aliases": [
+      "lein"
+     ]
+    },
+    {
+     "name": "sbt",
+     "aliases": [
+      "Simple Build Tool"
+     ]
+    },
+    {
+     "name": "Amper",
+     "aliases": []
+    },
+    {
+     "name": "Bach",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Build section"
+    },
+    {
+     "kind": "github",
+     "ref": "lauris/awesome-scala",
+     "path": "README.md",
+     "why": "Tools section with build tools"
+    }
+   ]
+  },
+  {
+   "kind": "historical and commercial make variants",
+   "why": "Defunct, proprietary and research build tools are absent from current package repositories and modern source trees.",
+   "answers": [
+    {
+     "name": "Odin",
+     "aliases": []
+    },
+    {
+     "name": "Vesta",
+     "aliases": []
+    },
+    {
+     "name": "Cook",
+     "aliases": []
+    },
+    {
+     "name": "clearmake",
+     "aliases": [
+      "ClearMake"
+     ]
+    },
+    {
+     "name": "Electric Make",
+     "aliases": [
+      "emake",
+      "ElectricAccelerator"
+     ]
+    },
+    {
+     "name": "dmake",
+     "aliases": []
+    },
+    {
+     "name": "makepp",
+     "aliases": []
+    },
+    {
+     "name": "pmake",
+     "aliases": [
+      "bmake"
+     ]
+    },
+    {
+     "name": "Boost.Build",
+     "aliases": [
+      "b2",
+      "bjam"
+     ]
+    },
+    {
+     "name": "FTJam",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+     "path": "",
+     "why": "Make-based and non-Make-based tools including historical ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Build automation",
+     "path": "",
+     "why": "articles on individual build tools"
+    }
+   ]
+  },
+  {
+   "kind": "Chromium, Apple and game-engine project generators",
+   "why": "Vendor-internal generators ship inside their projects, not as separately packaged distro or Spack build tools.",
+   "answers": [
+    {
+     "name": "GN",
+     "aliases": [
+      "Generate Ninja"
+     ]
+    },
+    {
+     "name": "XcodeGen",
+     "aliases": []
+    },
+    {
+     "name": "Tuist",
+     "aliases": []
+    },
+    {
+     "name": "Unreal Build Tool",
+     "aliases": [
+      "UBT",
+      "UnrealBuildTool"
+     ]
+    },
+    {
+     "name": "Sharpmake",
+     "aliases": []
+    },
+    {
+     "name": "xmake",
+     "aliases": []
+    },
+    {
+     "name": "build2",
+     "aliases": []
+    },
+    {
+     "name": "Genie",
+     "aliases": [
+      "GENie"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "Build Systems section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+     "path": "",
+     "why": "build script generation tools"
+    }
+   ]
+  }
+ ]
+}

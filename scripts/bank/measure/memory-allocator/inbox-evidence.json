@@ -1,4 +1,20 @@
 {
+ "Address-ordered first fit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called address ordered first fit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AllocSet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PostgreSQL AllocSet, allocation set, aset",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache APR pools": [
   {
    "source": "model memory",
@@ -7,12 +23,52 @@
    "when": "2026-12-21"
   }
  ],
+ "Boundary tag method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Knuth boundary tag, boundary tags",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Buddy system": [
   {
    "source": "https://memory-pool-system.readthedocs.io/en/latest/mmref/alloc.html",
    "text": "Buddy system",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://www.memorymanagement.org/mmref/alloc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called binary buddies, binary buddy system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FFmalloc": [
+  {
+   "source": "github:daanx/mimalloc-bench README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:daanx/mimalloc-bench build-bench-env.sh",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FFMalloc, fast forward malloc, ffmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fibonacci buddy system": [
@@ -21,6 +77,26 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "FreeGuard": [
+  {
+   "source": "github:daanx/mimalloc-bench README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:daanx/mimalloc-bench build-bench-env.sh",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Free Guard, freeguard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FreeRTOS heap_1": [
@@ -47,6 +123,50 @@
    "when": "2026-12-21"
   }
  ],
+ "FreeRTOS heap_5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called heap_5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guarder": [
+  {
+   "source": "github:daanx/mimalloc-bench README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:daanx/mimalloc-bench build-bench-env.sh",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Guarder allocator, guarder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Halloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called halloc GPU allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IsoHeap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IsoHeaps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kingsley allocator": [
   {
    "source": "model memory",
@@ -55,12 +175,78 @@
    "when": "2026-12-21"
   }
  ],
+ "Kingsley malloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 4.2BSD malloc, BSD malloc, Caltech malloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LRMalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lrmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LTalloc": [
+  {
+   "source": "github:daanx/mimalloc-bench README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:daanx/mimalloc-bench build-bench-env.sh",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called lt alloc, ltalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Memory Pool System": [
   {
    "source": "https://memory-pool-system.readthedocs.io/en/latest/mmref/alloc.html",
    "text": "Memory Pool System",
    "via": "authority-finds.py (memory-allocator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "NT Heap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RtlHeap, Windows NT heap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OffsetAllocator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Offset Allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ouroboros": [
+  {
+   "source": "wiki:Ouroboros (protocol)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ouroboros GPU allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PostgreSQL memory contexts": [
@@ -95,12 +281,70 @@
    "when": "2026-12-21"
   }
  ],
+ "ScatterAlloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Scatter Alloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sequential fit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sequential fits",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SlimGuard": [
+  {
+   "source": "github:daanx/mimalloc-bench README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:daanx/mimalloc-bench build-bench-env.sh",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called slimguard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TBB scalable allocator": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "TBBmalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Intel TBB malloc, TBB malloc, TBB scalable allocator, scalable_malloc, tbbmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Talc": [
+  {
+   "source": "url:https://lib.rs/memory-management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called talc allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "UMA": [
@@ -111,6 +355,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Weighted buddy system": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called weighted buddies, weighted buddy system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Worst fit": [
   {
    "source": "https://memory-pool-system.readthedocs.io/en/latest/mmref/alloc.html",
@@ -119,12 +371,28 @@
    "when": "2026-12-06"
   }
  ],
+ "XMalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XMalloc GPU allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Zephyr sys_heap": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Zig GeneralPurposeAllocator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DebugAllocator, GeneralPurposeAllocator, Zig GPA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "bget": [
@@ -143,12 +411,122 @@
    "when": "2026-12-21"
   }
  ],
+ "bsdmalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BSD malloc, Kingsley malloc, libbsdmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bumpalo": [
+  {
+   "source": "url:https://lib.rs/memory-management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bumpalo arena",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "double buddy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called double buddies, double buddy system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "embedded-alloc": [
+  {
+   "source": "url:https://lib.rs/memory-management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called alloc-cortex-m, embedded alloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "emmalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Emscripten emmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "good-fit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called good fit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "heap_1": [
+  {
+   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "heap_2": [
+  {
+   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "heap_5": [
+  {
+   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "isoalloc": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "kalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called kalloc_type",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "kalloc_type": [
@@ -159,12 +537,164 @@
    "when": "2026-12-21"
   }
  ],
+ "kmem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Solaris slab allocator, kmem cache allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "libmalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called macOS libmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "libpas": [
+  {
+   "source": "github:WebKit/WebKit Source/bmalloc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:daanx/mimalloc-bench README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Phil's Awesome System, pas",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "linked_list_allocator": [
+  {
+   "source": "url:https://lib.rs/memory-management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called linked list allocator, linked-list-allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "lockfree-malloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lock-free malloc, lockfree malloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "lwmem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LwMEM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "magazine malloc": [
+  {
+   "source": "github:apple-oss-distributions/libmalloc src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called scalable malloc, szone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mallocMC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called malloc MC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapmalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called libmapmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "memheap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RT-Thread memheap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "memsys5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SQLite memsys5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mozjemalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mozilla jemalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mtmalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called libmtmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nano malloc zone": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nano zone, nanomalloc, nanozone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "nano-malloc": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "newlib nano-malloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nano malloc, nano-mallocr, newlib-nano malloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nginx slab allocator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nginx slab, ngx_slab",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "o1heap": [
@@ -183,12 +713,74 @@
    "when": "2026-12-07"
   }
  ],
+ "oldmalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called musl oldmalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sys_heap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Zephyr sys_heap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tinyalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "uClibc malloc-simple": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called malloc-simple",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "uClibc malloc-standard": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called malloc-standard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "umm_malloc": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "wee_alloc": [
+  {
+   "source": "url:https://lib.rs/memory-management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called wee alloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xzone malloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called xzm, xzone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

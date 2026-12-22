@@ -1,0 +1,642 @@
+{
+ "cid": "mcmc-sampling-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Statistical-physics lattice, cluster and quantum Monte Carlo updates",
+   "why": "The two code libraries are Bayesian/ML samplers and the Wikipedia categories hold only the few physics algorithms with their own article, so named spin, polymer and quantum updates are missing.",
+   "answers": [
+    {
+     "name": "Kawasaki dynamics",
+     "aliases": [
+      "Kawasaki algorithm",
+      "spin-exchange dynamics"
+     ]
+    },
+    {
+     "name": "Niedermayer algorithm",
+     "aliases": [
+      "Niedermayer's algorithm",
+      "Niedermayer cluster algorithm"
+     ]
+    },
+    {
+     "name": "Invaded cluster algorithm",
+     "aliases": [
+      "invaded cluster",
+      "Machta algorithm"
+     ]
+    },
+    {
+     "name": "Loop algorithm",
+     "aliases": [
+      "quantum loop algorithm",
+      "Evertz loop algorithm"
+     ]
+    },
+    {
+     "name": "Directed loop algorithm",
+     "aliases": [
+      "directed loops",
+      "directed-loop update"
+     ]
+    },
+    {
+     "name": "Stochastic series expansion",
+     "aliases": [
+      "SSE",
+      "SSE quantum Monte Carlo"
+     ]
+    },
+    {
+     "name": "Creutz demon algorithm",
+     "aliases": [
+      "demon algorithm",
+      "microcanonical demon"
+     ]
+    },
+    {
+     "name": "Geometric cluster algorithm",
+     "aliases": [
+      "GCA",
+      "Liu-Luijten algorithm"
+     ]
+    },
+    {
+     "name": "Houdayer cluster algorithm",
+     "aliases": [
+      "Houdayer move",
+      "isoenergetic cluster move"
+     ]
+    },
+    {
+     "name": "Pivot algorithm",
+     "aliases": [
+      "pivot move"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/cond-mat/9707221",
+     "path": "",
+     "why": "Evertz review of loop and related cluster algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Monte Carlo methods",
+     "path": "",
+     "why": "parent category holding physics Monte Carlo articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Monte_Carlo_method_in_statistical_mechanics",
+     "path": "",
+     "why": "overview linking physics sampling methods"
+    }
+   ]
+  },
+  {
+   "kind": "Named samplers from R and applied-statistics packages",
+   "why": "Both code sources are Python/JAX libraries with a small modern kernel set, so the adaptive, ensemble and slice variants catalogued in R packages are not listed.",
+   "answers": [
+    {
+     "name": "t-walk",
+     "aliases": [
+      "twalk",
+      "traverse walk"
+     ]
+    },
+    {
+     "name": "DREAM",
+     "aliases": [
+      "Differential Evolution Adaptive Metropolis",
+      "DREAM(ZS)"
+     ]
+    },
+    {
+     "name": "Robust Adaptive Metropolis",
+     "aliases": [
+      "RAM"
+     ]
+    },
+    {
+     "name": "Hit-and-Run Metropolis",
+     "aliases": [
+      "HARM",
+      "hit-and-run sampler"
+     ]
+    },
+    {
+     "name": "Automated Factor Slice Sampler",
+     "aliases": [
+      "AFSS",
+      "factor slice sampler"
+     ]
+    },
+    {
+     "name": "Griddy Gibbs",
+     "aliases": [
+      "griddy-Gibbs sampler",
+      "Adaptive Griddy-Gibbs"
+     ]
+    },
+    {
+     "name": "Adaptive Metropolis-within-Gibbs",
+     "aliases": [
+      "AMWG"
+     ]
+    },
+    {
+     "name": "Interchain Adaptation",
+     "aliases": [
+      "INCA"
+     ]
+    },
+    {
+     "name": "Oblique Hyperrectangle Slice Sampler",
+     "aliases": [
+      "OHSS"
+     ]
+    },
+    {
+     "name": "Refractive Sampler",
+     "aliases": [
+      "refractive sampling"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "LaplacesDemonR/LaplacesDemon",
+     "path": "R/LaplacesDemon.R",
+     "why": "implements and names dozens of MCMC algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/packages/LaplacesDemon/LaplacesDemon.pdf",
+     "path": "",
+     "why": "manual lists every sampler by name"
+    }
+   ]
+  },
+  {
+   "kind": "Intractable-likelihood, pseudo-marginal and particle MCMC",
+   "why": "The sources cover samplers that evaluate a tractable log density, not methods built around estimated or simulated likelihoods.",
+   "answers": [
+    {
+     "name": "Particle marginal Metropolis-Hastings",
+     "aliases": [
+      "PMMH"
+     ]
+    },
+    {
+     "name": "Particle Gibbs with ancestor sampling",
+     "aliases": [
+      "PGAS"
+     ]
+    },
+    {
+     "name": "Particle independent Metropolis-Hastings",
+     "aliases": [
+      "PIMH"
+     ]
+    },
+    {
+     "name": "Pseudo-marginal Metropolis-Hastings",
+     "aliases": [
+      "pseudo-marginal MCMC",
+      "PMMCMC"
+     ]
+    },
+    {
+     "name": "Correlated pseudo-marginal method",
+     "aliases": [
+      "correlated pseudo-marginal",
+      "CPM"
+     ]
+    },
+    {
+     "name": "Exchange algorithm",
+     "aliases": [
+      "Murray exchange algorithm",
+      "single-variable exchange algorithm"
+     ]
+    },
+    {
+     "name": "ABC-MCMC",
+     "aliases": [
+      "approximate Bayesian computation MCMC",
+      "likelihood-free MCMC"
+     ]
+    },
+    {
+     "name": "Delayed-acceptance Metropolis-Hastings",
+     "aliases": [
+      "delayed acceptance",
+      "two-stage MCMC"
+     ]
+    },
+    {
+     "name": "Monte Carlo within Metropolis",
+     "aliases": [
+      "MCWM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nimble-dev/nimbleSMC",
+     "path": "",
+     "why": "particle MCMC samplers for NIMBLE"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pseudo-marginal_Metropolis%E2%80%93Hastings_algorithm",
+     "path": "",
+     "why": "describes the pseudo-marginal and particle family"
+    }
+   ]
+  },
+  {
+   "kind": "Stochastic-gradient and minibatch MCMC",
+   "why": "BlackJAX keeps these in a separate sgmcmc directory outside the harvested mcmc path, and few have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Stochastic Gradient Hamiltonian Monte Carlo",
+     "aliases": [
+      "SGHMC"
+     ]
+    },
+    {
+     "name": "Stochastic Gradient Nosé-Hoover Thermostat",
+     "aliases": [
+      "SGNHT"
+     ]
+    },
+    {
+     "name": "Preconditioned SGLD",
+     "aliases": [
+      "pSGLD"
+     ]
+    },
+    {
+     "name": "Cyclical SGLD",
+     "aliases": [
+      "cSGLD",
+      "cyclical SG-MCMC",
+      "cSG-MCMC"
+     ]
+    },
+    {
+     "name": "Stochastic Gradient Fisher Scoring",
+     "aliases": [
+      "SGFS"
+     ]
+    },
+    {
+     "name": "Stochastic Gradient Riemannian Langevin Dynamics",
+     "aliases": [
+      "SGRLD"
+     ]
+    },
+    {
+     "name": "Replica exchange SGLD",
+     "aliases": [
+      "reSGLD",
+      "replica exchange stochastic gradient Langevin dynamics"
+     ]
+    },
+    {
+     "name": "SGLD with control variates",
+     "aliases": [
+      "SGLD-CV",
+      "SGLDCV"
+     ]
+    },
+    {
+     "name": "Firefly Monte Carlo",
+     "aliases": [
+      "FlyMC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "blackjax-devs/blackjax",
+     "path": "blackjax/sgmcmc",
+     "why": "sibling directory of stochastic-gradient kernels"
+    },
+    {
+     "kind": "github",
+     "ref": "jeremiecoullon/SGMCMCJax",
+     "path": "",
+     "why": "library dedicated to SGMCMC samplers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1907.06986",
+     "path": "",
+     "why": "Nemeth and Fearnhead SGMCMC review"
+    }
+   ]
+  },
+  {
+   "kind": "Piecewise-deterministic and event-driven samplers",
+   "why": "These continuous-time, rejection-free methods do not fit the discrete accept/reject kernel interface of the harvested libraries and are mostly known from papers since 2009.",
+   "answers": [
+    {
+     "name": "Zig-Zag sampler",
+     "aliases": [
+      "zigzag sampler",
+      "Zig-Zag process"
+     ]
+    },
+    {
+     "name": "Bouncy Particle Sampler",
+     "aliases": [
+      "BPS"
+     ]
+    },
+    {
+     "name": "Boomerang sampler",
+     "aliases": [
+      "Boomerang"
+     ]
+    },
+    {
+     "name": "Coordinate sampler",
+     "aliases": [
+      "Coordinate Sampler PDMP"
+     ]
+    },
+    {
+     "name": "Event-chain Monte Carlo",
+     "aliases": [
+      "ECMC",
+      "event-chain algorithm"
+     ]
+    },
+    {
+     "name": "Sticky Zig-Zag sampler",
+     "aliases": [
+      "sticky PDMP sampler",
+      "sticky Zig-Zag"
+     ]
+    },
+    {
+     "name": "Zig-Zag with control variates",
+     "aliases": [
+      "ZZ-CV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mschauer/ZigZagBoomerang.jl",
+     "path": "README.md",
+     "why": "Julia package naming several PDMP samplers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1611.07873",
+     "path": "",
+     "why": "review of piecewise deterministic Monte Carlo"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2102.07217",
+     "path": "",
+     "why": "Krauth review of event-chain Monte Carlo"
+    }
+   ]
+  },
+  {
+   "kind": "Model-specific Gibbs and data-augmentation samplers",
+   "why": "The harvested libraries ship general-purpose kernels, while these are named for the model or authors and live in Bayesian statistics papers.",
+   "answers": [
+    {
+     "name": "Pólya-Gamma Gibbs sampler",
+     "aliases": [
+      "Polya-Gamma augmentation",
+      "Pólya-Gamma data augmentation"
+     ]
+    },
+    {
+     "name": "Albert-Chib sampler",
+     "aliases": [
+      "Albert and Chib algorithm",
+      "probit data augmentation"
+     ]
+    },
+    {
+     "name": "Stochastic search variable selection",
+     "aliases": [
+      "SSVS"
+     ]
+    },
+    {
+     "name": "Markov chain Monte Carlo model composition",
+     "aliases": [
+      "MC3",
+      "MC^3"
+     ]
+    },
+    {
+     "name": "Forward filtering backward sampling",
+     "aliases": [
+      "FFBS",
+      "Carter-Kohn algorithm"
+     ]
+    },
+    {
+     "name": "Neal's Algorithm 8",
+     "aliases": [
+      "Algorithm 8",
+      "Neal's auxiliary Gibbs algorithm"
+     ]
+    },
+    {
+     "name": "Jain-Neal split-merge sampler",
+     "aliases": [
+      "split-merge MCMC",
+      "split-merge sampler"
+     ]
+    },
+    {
+     "name": "Chinese restaurant process Gibbs sampler",
+     "aliases": [
+      "CRP Gibbs sampler",
+      "Pólya urn Gibbs sampler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1205.0310",
+     "path": "",
+     "why": "Pólya-Gamma paper comparing data-augmentation samplers"
+    },
+    {
+     "kind": "github",
+     "ref": "dm13450/dirichletprocess",
+     "path": "",
+     "why": "Dirichlet process samplers including Neal's algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Lattice QCD gauge and fermion algorithms",
+   "why": "These names live in particle-physics codes and papers, a field none of the current sources cover.",
+   "answers": [
+    {
+     "name": "Rational Hybrid Monte Carlo",
+     "aliases": [
+      "RHMC"
+     ]
+    },
+    {
+     "name": "Polynomial Hybrid Monte Carlo",
+     "aliases": [
+      "PHMC"
+     ]
+    },
+    {
+     "name": "Cabibbo-Marinari algorithm",
+     "aliases": [
+      "Cabibbo-Marinari heat bath",
+      "pseudo-heatbath"
+     ]
+    },
+    {
+     "name": "Kennedy-Pendleton heat bath",
+     "aliases": [
+      "Kennedy-Pendleton algorithm"
+     ]
+    },
+    {
+     "name": "Creutz heat bath",
+     "aliases": [
+      "Creutz heatbath algorithm"
+     ]
+    },
+    {
+     "name": "Overrelaxation",
+     "aliases": [
+      "over-relaxation",
+      "overrelaxed updates"
+     ]
+    },
+    {
+     "name": "Multiboson algorithm",
+     "aliases": [
+      "Lüscher multiboson algorithm",
+      "local bosonic algorithm"
+     ]
+    },
+    {
+     "name": "Hybrid R algorithm",
+     "aliases": [
+      "R algorithm",
+      "hybrid molecular dynamics R algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JeffersonLab/chroma",
+     "path": "lib/update",
+     "why": "gauge update code: heatbath and molecular dynamics"
+    },
+    {
+     "kind": "github",
+     "ref": "paboyle/Grid",
+     "path": "Grid/qcd/hmc",
+     "why": "HMC-family algorithms for lattice QCD"
+    }
+   ]
+  },
+  {
+   "kind": "Discrete-space gradient-informed and locally balanced samplers",
+   "why": "The harvested libraries focus on continuous targets, and these mostly 2017-and-later methods come from machine-learning papers without Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Gibbs-with-Gradients",
+     "aliases": [
+      "GWG",
+      "Gibbs with gradients"
+     ]
+    },
+    {
+     "name": "Discrete Metropolis-adjusted Langevin algorithm",
+     "aliases": [
+      "DMALA",
+      "discrete MALA"
+     ]
+    },
+    {
+     "name": "Discrete unadjusted Langevin algorithm",
+     "aliases": [
+      "DULA"
+     ]
+    },
+    {
+     "name": "Path Auxiliary Sampler",
+     "aliases": [
+      "PAS",
+      "path auxiliary proposal"
+     ]
+    },
+    {
+     "name": "Discrete Langevin Monte Carlo",
+     "aliases": [
+      "DLMC"
+     ]
+    },
+    {
+     "name": "Hamming ball sampler",
+     "aliases": [
+      "Hamming ball sampling"
+     ]
+    },
+    {
+     "name": "Locally balanced sampler",
+     "aliases": [
+      "locally-balanced proposals",
+      "Zanella sampler",
+      "locally informed proposals"
+     ]
+    },
+    {
+     "name": "Tempered Gibbs sampler",
+     "aliases": [
+      "TGS",
+      "tempered Gibbs sampling"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google-research/discs",
+     "path": "discs/samplers",
+     "why": "benchmark with one file per discrete sampler"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2206.09914",
+     "path": "",
+     "why": "Langevin-like sampler paper for discrete distributions"
+    }
+   ]
+  }
+ ]
+}

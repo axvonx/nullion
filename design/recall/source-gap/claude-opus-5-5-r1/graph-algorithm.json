@@ -1,0 +1,412 @@
+{
+ "cid": "graph-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "competitive-programming tree and graph techniques",
+   "why": "NetworkX and the Wikipedia category list library functions and encyclopedic algorithms, so they miss contest idioms that are named in e-maxx, cp-algorithms and Chinese and Russian contest culture.",
+   "answers": [
+    {
+     "name": "Heavy-light decomposition",
+     "aliases": [
+      "HLD",
+      "heavy-path decomposition"
+     ]
+    },
+    {
+     "name": "Centroid decomposition",
+     "aliases": [
+      "centroid decomposition of a tree"
+     ]
+    },
+    {
+     "name": "Binary lifting",
+     "aliases": [
+      "binary lifting LCA",
+      "jump pointers"
+     ]
+    },
+    {
+     "name": "Euler tour technique",
+     "aliases": [
+      "Euler tour tree flattening",
+      "ETT"
+     ]
+    },
+    {
+     "name": "Shortest Path Faster Algorithm",
+     "aliases": [
+      "SPFA"
+     ]
+    },
+    {
+     "name": "0-1 BFS",
+     "aliases": [
+      "zero-one BFS",
+      "deque BFS"
+     ]
+    },
+    {
+     "name": "Kuhn's algorithm",
+     "aliases": [
+      "Kuhn's matching algorithm"
+     ]
+    },
+    {
+     "name": "Dial's algorithm",
+     "aliases": [
+      "bucket Dijkstra"
+     ]
+    },
+    {
+     "name": "Small-to-large merging",
+     "aliases": [
+      "DSU on tree",
+      "sack technique"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cp-algorithms/cp-algorithms",
+     "path": "src/graph",
+     "why": "one page per contest graph technique"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-cp",
+     "path": "",
+     "why": "curated competitive-programming technique links"
+    }
+   ]
+  },
+  {
+   "kind": "road-network route-planning speedups and routing-protocol algorithms",
+   "why": "These are routing-engineering research methods, mostly from after 2005, and they live in OSRM-style engines and route-planning surveys rather than in NetworkX or the generic graph-algorithm category.",
+   "answers": [
+    {
+     "name": "Contraction hierarchies",
+     "aliases": [
+      "CH"
+     ]
+    },
+    {
+     "name": "Transit node routing",
+     "aliases": [
+      "TNR"
+     ]
+    },
+    {
+     "name": "Hub labeling",
+     "aliases": [
+      "hub labels",
+      "2-hop labeling"
+     ]
+    },
+    {
+     "name": "Arc flags",
+     "aliases": [
+      "arc-flag routing"
+     ]
+    },
+    {
+     "name": "ALT algorithm",
+     "aliases": [
+      "A*, landmarks and triangle inequality",
+      "ALT"
+     ]
+    },
+    {
+     "name": "Customizable route planning",
+     "aliases": [
+      "CRP"
+     ]
+    },
+    {
+     "name": "Highway hierarchies",
+     "aliases": [
+      "HH"
+     ]
+    },
+    {
+     "name": "Reach-based routing",
+     "aliases": [
+      "reach pruning"
+     ]
+    },
+    {
+     "name": "Diffusing Update Algorithm",
+     "aliases": [
+      "DUAL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Project-OSRM/osrm-backend",
+     "path": "src",
+     "why": "implements CH and MLD/CRP"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Routing algorithms",
+     "path": "",
+     "why": "routing-specific algorithm pages"
+    }
+   ]
+  },
+  {
+   "kind": "compiler control-flow and interference-graph algorithms",
+   "why": "These run inside compilers on CFGs and interference graphs, so they appear in LLVM and Go compiler sources and in compiler texts, not in graph libraries.",
+   "answers": [
+    {
+     "name": "Lengauer-Tarjan algorithm",
+     "aliases": [
+      "Lengauer–Tarjan dominator algorithm"
+     ]
+    },
+    {
+     "name": "Semi-NCA",
+     "aliases": [
+      "SemiNCA",
+      "semi-dominator NCA"
+     ]
+    },
+    {
+     "name": "Chaitin-Briggs algorithm",
+     "aliases": [
+      "Chaitin's algorithm",
+      "graph-colouring register allocation"
+     ]
+    },
+    {
+     "name": "Iterated register coalescing",
+     "aliases": [
+      "George-Appel coalescing"
+     ]
+    },
+    {
+     "name": "Havlak's loop nesting algorithm",
+     "aliases": [
+      "Havlak's algorithm"
+     ]
+    },
+    {
+     "name": "Cytron's dominance frontier algorithm",
+     "aliases": [
+      "Cytron et al. SSA construction"
+     ]
+    },
+    {
+     "name": "Sethi-Ullman algorithm",
+     "aliases": [
+      "Sethi–Ullman numbering"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/include/llvm/Support/GenericDomTreeConstruction.h",
+     "why": "Semi-NCA and Lengauer-Tarjan dominator construction"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/cmd/compile/internal/ssa",
+     "why": "dominators, loop nesting and register allocation in Go's SSA backend"
+    }
+   ]
+  },
+  {
+   "kind": "parallel and distributed graph algorithms",
+   "why": "NetworkX is sequential Python, so the PRAM, distributed and GPU graph algorithms found in HPC benchmarks and distributed-computing texts are absent.",
+   "answers": [
+    {
+     "name": "GHS algorithm",
+     "aliases": [
+      "Gallager-Humblet-Spira algorithm"
+     ]
+    },
+    {
+     "name": "Luby's algorithm",
+     "aliases": [
+      "Luby's MIS algorithm"
+     ]
+    },
+    {
+     "name": "Shiloach-Vishkin algorithm",
+     "aliases": [
+      "Shiloach–Vishkin connectivity"
+     ]
+    },
+    {
+     "name": "Delta-stepping",
+     "aliases": [
+      "Δ-stepping"
+     ]
+    },
+    {
+     "name": "Direction-optimizing BFS",
+     "aliases": [
+      "Beamer's BFS",
+      "bottom-up BFS"
+     ]
+    },
+    {
+     "name": "Afforest",
+     "aliases": []
+    },
+    {
+     "name": "Cole-Vishkin algorithm",
+     "aliases": [
+      "deterministic coin tossing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sbeamer/gapbs",
+     "path": "src",
+     "why": "GAP benchmark kernels: delta-stepping, direction-optimizing BFS, Afforest/SV"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed algorithms",
+     "path": "",
+     "why": "GHS, Luby and Cole-Vishkin pages"
+    }
+   ]
+  },
+  {
+   "kind": "theoretical complexity-record algorithms",
+   "why": "Research-paper algorithms that set complexity bounds are rarely implemented in libraries, and many lack their own Wikipedia page in the category.",
+   "answers": [
+    {
+     "name": "Thorup's algorithm",
+     "aliases": [
+      "Thorup's linear-time SSSP"
+     ]
+    },
+    {
+     "name": "Chazelle's algorithm",
+     "aliases": [
+      "Chazelle's MST algorithm",
+      "soft heap MST"
+     ]
+    },
+    {
+     "name": "Karger-Stein algorithm",
+     "aliases": [
+      "Karger–Stein min cut"
+     ]
+    },
+    {
+     "name": "Orlin's algorithm",
+     "aliases": [
+      "Orlin's max flow"
+     ]
+    },
+    {
+     "name": "Goldberg-Rao algorithm",
+     "aliases": [
+      "Goldberg–Rao max flow"
+     ]
+    },
+    {
+     "name": "Fredman-Tarjan algorithm",
+     "aliases": [
+      "Fredman–Tarjan MST"
+     ]
+    },
+    {
+     "name": "Gabow's algorithm",
+     "aliases": [
+      "path-based strong component algorithm"
+     ]
+    },
+    {
+     "name": "Bernstein-Nanongkai-Wulff-Nilsen algorithm",
+     "aliases": [
+      "negative-weight SSSP near-linear"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Minimum_spanning_tree",
+     "path": "",
+     "why": "algorithms section lists MST bounds"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Maximum_flow_problem",
+     "path": "",
+     "why": "table of max-flow algorithms by complexity"
+    }
+   ]
+  },
+  {
+   "kind": "graph isomorphism and subgraph matching algorithms",
+   "why": "NetworkX ships only VF2 and Weisfeiler-Leman hashing, so the older, newer and purely theoretical isomorphism algorithms are missed.",
+   "answers": [
+    {
+     "name": "Ullmann's algorithm",
+     "aliases": [
+      "Ullmann subgraph isomorphism"
+     ]
+    },
+    {
+     "name": "VF3",
+     "aliases": [
+      "VF3 algorithm"
+     ]
+    },
+    {
+     "name": "Babai's algorithm",
+     "aliases": [
+      "quasipolynomial graph isomorphism"
+     ]
+    },
+    {
+     "name": "Luks's algorithm",
+     "aliases": [
+      "Luks bounded-degree isomorphism"
+     ]
+    },
+    {
+     "name": "Hopcroft-Wong algorithm",
+     "aliases": [
+      "planar graph isomorphism"
+     ]
+    },
+    {
+     "name": "AHU algorithm",
+     "aliases": [
+      "Aho-Hopcroft-Ullman tree isomorphism"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Graph_isomorphism_problem",
+     "path": "",
+     "why": "history of isomorphism algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "MiviaLab/vf3lib",
+     "path": "README.md",
+     "why": "VF3 reference implementation"
+    }
+   ]
+  }
+ ]
+}

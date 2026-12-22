@@ -1,0 +1,542 @@
+{
+ "cid": "social-network",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "fediverse server software and forks",
+   "why": "Most have no Wikipedia article of their own, or are filed under microblogging or free software rather than social networking services.",
+   "answers": [
+    {
+     "name": "Misskey",
+     "aliases": []
+    },
+    {
+     "name": "Pleroma",
+     "aliases": []
+    },
+    {
+     "name": "Akkoma",
+     "aliases": []
+    },
+    {
+     "name": "Pixelfed",
+     "aliases": [
+      "Pixel Fed"
+     ]
+    },
+    {
+     "name": "Friendica",
+     "aliases": [
+      "Friendika"
+     ]
+    },
+    {
+     "name": "Hubzilla",
+     "aliases": [
+      "Red Matrix"
+     ]
+    },
+    {
+     "name": "GoToSocial",
+     "aliases": [
+      "GTS"
+     ]
+    },
+    {
+     "name": "Sharkey",
+     "aliases": []
+    },
+    {
+     "name": "Firefish",
+     "aliases": [
+      "Calckey"
+     ]
+    },
+    {
+     "name": "Socialhome",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fediverse",
+     "path": "",
+     "why": "fediverse platforms with articles"
+    },
+    {
+     "kind": "github",
+     "ref": "emilebosch/awesome-fediverse",
+     "path": "README.md",
+     "why": "curated list of fediverse software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fediverse",
+     "path": "",
+     "why": "table of fediverse software"
+    }
+   ]
+  },
+  {
+   "kind": "media-sharing and hobby tracking networks",
+   "why": "They are categorised by their medium (photo, video, music, books, film, sport), not as social networks.",
+   "answers": [
+    {
+     "name": "Letterboxd",
+     "aliases": []
+    },
+    {
+     "name": "Goodreads",
+     "aliases": [
+      "Good Reads"
+     ]
+    },
+    {
+     "name": "Strava",
+     "aliases": []
+    },
+    {
+     "name": "Untappd",
+     "aliases": []
+    },
+    {
+     "name": "Ravelry",
+     "aliases": []
+    },
+    {
+     "name": "500px",
+     "aliases": [
+      "500 px"
+     ]
+    },
+    {
+     "name": "DeviantArt",
+     "aliases": [
+      "Deviant Art",
+      "dA"
+     ]
+    },
+    {
+     "name": "SoundCloud",
+     "aliases": [
+      "Sound Cloud"
+     ]
+    },
+    {
+     "name": "Behance",
+     "aliases": []
+    },
+    {
+     "name": "LibraryThing",
+     "aliases": [
+      "Library Thing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Image-sharing websites",
+     "path": "",
+     "why": "photo and art networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Social cataloging applications",
+     "path": "",
+     "why": "book, film and hobby networks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
+     "path": "",
+     "why": "table includes niche networks"
+    }
+   ]
+  },
+  {
+   "kind": "defunct services filed only as defunct",
+   "why": "Closed services are often categorised by shutdown year, former owner or defunct websites instead of the live social networking categories.",
+   "answers": [
+    {
+     "name": "Path",
+     "aliases": []
+    },
+    {
+     "name": "Google Buzz",
+     "aliases": [
+      "Buzz"
+     ]
+    },
+    {
+     "name": "Yahoo! 360°",
+     "aliases": [
+      "Yahoo 360"
+     ]
+    },
+    {
+     "name": "Windows Live Spaces",
+     "aliases": [
+      "MSN Spaces",
+      "Live Spaces"
+     ]
+    },
+    {
+     "name": "Jaiku",
+     "aliases": []
+    },
+    {
+     "name": "Pownce",
+     "aliases": []
+    },
+    {
+     "name": "Dodgeball",
+     "aliases": []
+    },
+    {
+     "name": "iTunes Ping",
+     "aliases": [
+      "Ping",
+      "Apple Ping"
+     ]
+    },
+    {
+     "name": "Yik Yak",
+     "aliases": [
+      "YikYak"
+     ]
+    },
+    {
+     "name": "Gowalla",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct social networking services",
+     "path": "",
+     "why": "closed networks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_defunct_social_networking_services",
+     "path": "",
+     "why": "list of closed networks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archiveteam.org/index.php/Deathwatch",
+     "path": "",
+     "why": "log of site shutdowns"
+    }
+   ]
+  },
+  {
+   "kind": "recent apps and Twitter alternatives",
+   "why": "Services launched since about 2019 are thinly categorised, filed as mobile apps or microblogs, or lack an article.",
+   "answers": [
+    {
+     "name": "Threads",
+     "aliases": [
+      "Instagram Threads"
+     ]
+    },
+    {
+     "name": "BeReal",
+     "aliases": [
+      "Be Real"
+     ]
+    },
+    {
+     "name": "Lemon8",
+     "aliases": [
+      "Lemon 8"
+     ]
+    },
+    {
+     "name": "Spoutible",
+     "aliases": []
+    },
+    {
+     "name": "Post.news",
+     "aliases": [
+      "Post News",
+      "Post"
+     ]
+    },
+    {
+     "name": "Hive Social",
+     "aliases": [
+      "Hive"
+     ]
+    },
+    {
+     "name": "Pebble",
+     "aliases": [
+      "T2"
+     ]
+    },
+    {
+     "name": "Cara",
+     "aliases": []
+    },
+    {
+     "name": "Airchat",
+     "aliases": [
+      "Air Chat"
+     ]
+    },
+    {
+     "name": "Noplace",
+     "aliases": [
+      "No Place"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microblogging services",
+     "path": "",
+     "why": "Twitter-like services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Social media",
+     "path": "",
+     "why": "parent category for newer apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
+     "path": "",
+     "why": "includes recent launches"
+    }
+   ]
+  },
+  {
+   "kind": "regional networks known mainly outside English",
+   "why": "English Wikipedia categories under-cover services whose articles exist mainly in the local language or under country-specific website categories.",
+   "answers": [
+    {
+     "name": "StudiVZ",
+     "aliases": [
+      "Studi VZ",
+      "studiVZ"
+     ]
+    },
+    {
+     "name": "Nasza Klasa",
+     "aliases": [
+      "nk.pl",
+      "NK"
+     ]
+    },
+    {
+     "name": "Tuenti",
+     "aliases": []
+    },
+    {
+     "name": "iWiW",
+     "aliases": [
+      "WiW"
+     ]
+    },
+    {
+     "name": "Draugiem.lv",
+     "aliases": [
+      "Draugiem"
+     ]
+    },
+    {
+     "name": "Skyrock",
+     "aliases": [
+      "Skyblog"
+     ]
+    },
+    {
+     "name": "Grono.net",
+     "aliases": [
+      "Grono"
+     ]
+    },
+    {
+     "name": "Wer-kennt-wen",
+     "aliases": [
+      "WKW",
+      "wer kennt wen"
+     ]
+    },
+    {
+     "name": "Zing Me",
+     "aliases": [
+      "ZingMe"
+     ]
+    },
+    {
+     "name": "Arto",
+     "aliases": [
+      "Arto.com"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://de.wikipedia.org/wiki/Kategorie:Soziales_Netzwerk",
+     "path": "",
+     "why": "German-language category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://fr.wikipedia.org/wiki/Catégorie:Site_de_réseautage_social",
+     "path": "",
+     "why": "French-language category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
+     "path": "",
+     "why": "table covers many countries"
+    }
+   ]
+  },
+  {
+   "kind": "blogging and journal communities with friends lists",
+   "why": "They are filed under blog hosting services, although friends or follow lists are central to them.",
+   "answers": [
+    {
+     "name": "LiveJournal",
+     "aliases": [
+      "Live Journal",
+      "LJ"
+     ]
+    },
+    {
+     "name": "Dreamwidth",
+     "aliases": [
+      "Dreamwidth Studios"
+     ]
+    },
+    {
+     "name": "Xanga",
+     "aliases": []
+    },
+    {
+     "name": "DeadJournal",
+     "aliases": [
+      "Dead Journal"
+     ]
+    },
+    {
+     "name": "InsaneJournal",
+     "aliases": [
+      "Insane Journal"
+     ]
+    },
+    {
+     "name": "Vox",
+     "aliases": [
+      "Vox.com"
+     ]
+    },
+    {
+     "name": "Plurk",
+     "aliases": []
+    },
+    {
+     "name": "Open Diary",
+     "aliases": [
+      "OpenDiary"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Blog hosting services",
+     "path": "",
+     "why": "journal and blog communities"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LiveJournal",
+     "path": "",
+     "why": "LiveJournal and related sites"
+    }
+   ]
+  },
+  {
+   "kind": "decentralised protocol-native and blockchain networks",
+   "why": "They are known through apps, GitHub projects and crypto directories, and are rarely categorised as social networking services.",
+   "answers": [
+    {
+     "name": "Farcaster",
+     "aliases": [
+      "Warpcast"
+     ]
+    },
+    {
+     "name": "Lens",
+     "aliases": [
+      "Lens Protocol"
+     ]
+    },
+    {
+     "name": "Steemit",
+     "aliases": [
+      "Steem"
+     ]
+    },
+    {
+     "name": "Minds",
+     "aliases": [
+      "Minds.com"
+     ]
+    },
+    {
+     "name": "Damus",
+     "aliases": []
+    },
+    {
+     "name": "Primal",
+     "aliases": []
+    },
+    {
+     "name": "Scuttlebutt",
+     "aliases": [
+      "Secure Scuttlebutt",
+      "SSB"
+     ]
+    },
+    {
+     "name": "Twister",
+     "aliases": []
+    },
+    {
+     "name": "friend.tech",
+     "aliases": [
+      "friendtech"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aljazceru/awesome-nostr",
+     "path": "README.md",
+     "why": "Nostr clients and apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+     "path": "",
+     "why": "table of distributed networks"
+    }
+   ]
+  }
+ ]
+}

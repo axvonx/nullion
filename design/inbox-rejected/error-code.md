@@ -40,3 +40,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Product code (suggested: race) — Generic disambiguation title, not a specific named code.
+
+## 2026-12-22
+
+- ECC (suggested: off-by-one) — Generic abbreviation for error-correcting code; scope excludes generic words with no named scheme.

@@ -1,0 +1,383 @@
+{
+ "cid": "riscv-extension",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Profile-defined unprivileged extension names",
+   "why": "These names are defined in the RISC-V Profiles specification to capture mandatory behaviours, not in the ISA manual's src, so the manual listing does not name them.",
+   "answers": [
+    {
+     "name": "Za64rs",
+     "aliases": [
+      "za64rs"
+     ]
+    },
+    {
+     "name": "Za128rs",
+     "aliases": [
+      "za128rs"
+     ]
+    },
+    {
+     "name": "Zic64b",
+     "aliases": [
+      "zic64b"
+     ]
+    },
+    {
+     "name": "Ziccif",
+     "aliases": [
+      "ziccif"
+     ]
+    },
+    {
+     "name": "Ziccrse",
+     "aliases": [
+      "ziccrse"
+     ]
+    },
+    {
+     "name": "Ziccamoa",
+     "aliases": [
+      "ziccamoa"
+     ]
+    },
+    {
+     "name": "Zicclsm",
+     "aliases": [
+      "zicclsm"
+     ]
+    },
+    {
+     "name": "Zama16b",
+     "aliases": [
+      "zama16b"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-profiles",
+     "path": "src",
+     "why": "profiles spec defines these names"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/docs/RISCVUsage.rst",
+     "path": "",
+     "why": "LLVM's table of supported RISC-V extensions"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/devicetree/bindings/riscv/extensions.yaml",
+     "path": "",
+     "why": "kernel devicetree enumeration of extension names"
+    }
+   ]
+  },
+  {
+   "kind": "Profile-defined supervisor and hypervisor extension names",
+   "why": "The Ss/Sv/Sh profile-option names come from the Profiles spec, not the privileged manual chapters.",
+   "answers": [
+    {
+     "name": "Ssccptr",
+     "aliases": [
+      "ssccptr"
+     ]
+    },
+    {
+     "name": "Sstvecd",
+     "aliases": [
+      "sstvecd"
+     ]
+    },
+    {
+     "name": "Sstvala",
+     "aliases": [
+      "sstvala"
+     ]
+    },
+    {
+     "name": "Sscounterenw",
+     "aliases": [
+      "sscounterenw"
+     ]
+    },
+    {
+     "name": "Svbare",
+     "aliases": [
+      "svbare"
+     ]
+    },
+    {
+     "name": "Ssu64xl",
+     "aliases": [
+      "ssu64xl"
+     ]
+    },
+    {
+     "name": "Shcounterenw",
+     "aliases": [
+      "shcounterenw"
+     ]
+    },
+    {
+     "name": "Shvstvala",
+     "aliases": [
+      "shvstvala"
+     ]
+    },
+    {
+     "name": "Shtvala",
+     "aliases": [
+      "shtvala"
+     ]
+    },
+    {
+     "name": "Shgatpa",
+     "aliases": [
+      "shgatpa"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-profiles",
+     "path": "src",
+     "why": "RVA22/RVA23 profile definitions list these"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/docs/RISCVUsage.rst",
+     "path": "",
+     "why": "lists profile-option extensions LLVM accepts"
+    }
+   ]
+  },
+  {
+   "kind": "Interrupt, CSR-indirection and counter-delegation extensions from standalone specs",
+   "why": "AIA, indirect CSR access and counter delegation were ratified as separate specifications with their own repos, outside the ISA manual source tree.",
+   "answers": [
+    {
+     "name": "Smaia",
+     "aliases": [
+      "smaia"
+     ]
+    },
+    {
+     "name": "Ssaia",
+     "aliases": [
+      "ssaia"
+     ]
+    },
+    {
+     "name": "Smcsrind",
+     "aliases": [
+      "smcsrind"
+     ]
+    },
+    {
+     "name": "Sscsrind",
+     "aliases": [
+      "sscsrind"
+     ]
+    },
+    {
+     "name": "Smcdeleg",
+     "aliases": [
+      "smcdeleg"
+     ]
+    },
+    {
+     "name": "Ssccfg",
+     "aliases": [
+      "ssccfg"
+     ]
+    },
+    {
+     "name": "Ssqosid",
+     "aliases": [
+      "ssqosid"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-aia",
+     "path": "src",
+     "why": "AIA spec defines Smaia/Ssaia"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/devicetree/bindings/riscv/extensions.yaml",
+     "path": "",
+     "why": "enumerates the privileged extensions the kernel knows"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/docs/RISCVUsage.rst",
+     "path": "",
+     "why": "extension support table"
+    }
+   ]
+  },
+  {
+   "kind": "Pointer masking, debug and control-transfer-record extensions",
+   "why": "The pointer masking, debug and CTR specifications live in their own repositories, so a listing of the ISA manual's src does not cover them.",
+   "answers": [
+    {
+     "name": "Smmpm",
+     "aliases": [
+      "smmpm"
+     ]
+    },
+    {
+     "name": "Smnpm",
+     "aliases": [
+      "smnpm"
+     ]
+    },
+    {
+     "name": "Ssnpm",
+     "aliases": [
+      "ssnpm"
+     ]
+    },
+    {
+     "name": "Sspm",
+     "aliases": [
+      "sspm"
+     ]
+    },
+    {
+     "name": "Supm",
+     "aliases": [
+      "supm"
+     ]
+    },
+    {
+     "name": "Sdext",
+     "aliases": [
+      "sdext"
+     ]
+    },
+    {
+     "name": "Sdtrig",
+     "aliases": [
+      "sdtrig"
+     ]
+    },
+    {
+     "name": "Smctr",
+     "aliases": [
+      "smctr"
+     ]
+    },
+    {
+     "name": "Ssctr",
+     "aliases": [
+      "ssctr"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-j-extension",
+     "path": "",
+     "why": "pointer masking (Zjpm) spec"
+    },
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-debug-spec",
+     "path": "",
+     "why": "defines Sdext and Sdtrig"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/docs/RISCVUsage.rst",
+     "path": "",
+     "why": "lists these extensions"
+    }
+   ]
+  },
+  {
+   "kind": "Recently ratified extensions not yet merged into the manual",
+   "why": "Extensions ratified as standalone documents reach the manual's src only after a merge lag, so a snapshot of src misses the newest ones.",
+   "answers": [
+    {
+     "name": "Zilsd",
+     "aliases": [
+      "zilsd"
+     ]
+    },
+    {
+     "name": "Zclsd",
+     "aliases": [
+      "zclsd"
+     ]
+    },
+    {
+     "name": "Zalasr",
+     "aliases": [
+      "zalasr"
+     ]
+    },
+    {
+     "name": "Zfbfmin",
+     "aliases": [
+      "zfbfmin"
+     ]
+    },
+    {
+     "name": "Zvfbfmin",
+     "aliases": [
+      "zvfbfmin"
+     ]
+    },
+    {
+     "name": "Zvfbfwma",
+     "aliases": [
+      "zvfbfwma"
+     ]
+    },
+    {
+     "name": "Svvptc",
+     "aliases": [
+      "svvptc"
+     ]
+    },
+    {
+     "name": "Svadu",
+     "aliases": [
+      "svadu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/docs/RISCVUsage.rst",
+     "path": "",
+     "why": "tracks newly ratified extensions"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/riscv-opcodes",
+     "path": "",
+     "why": "per-extension opcode files such as rv_zilsd and rv_zalasr"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/devicetree/bindings/riscv/extensions.yaml",
+     "path": "",
+     "why": "kernel extension list"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,607 @@
+{
+ "cid": "template-engine",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Go, Rust and other young-ecosystem package engines",
+   "why": "Wikipedia has few articles on recent package-registry libraries and the source trees only hold standard libraries, so engines known only from GitHub, crates.io or pkg.go.dev are absent.",
+   "answers": [
+    {
+     "name": "Maud",
+     "aliases": [
+      "maud"
+     ]
+    },
+    {
+     "name": "MiniJinja",
+     "aliases": [
+      "minijinja",
+      "mini jinja"
+     ]
+    },
+    {
+     "name": "Sailfish",
+     "aliases": [
+      "sailfish rust"
+     ]
+    },
+    {
+     "name": "Rinja",
+     "aliases": [
+      "rinja"
+     ]
+    },
+    {
+     "name": "templ",
+     "aliases": [
+      "a-h/templ",
+      "go templ"
+     ]
+    },
+    {
+     "name": "Pongo2",
+     "aliases": [
+      "pongo"
+     ]
+    },
+    {
+     "name": "quicktemplate",
+     "aliases": [
+      "qtc",
+      "quick template"
+     ]
+    },
+    {
+     "name": "Jet",
+     "aliases": [
+      "CloudyKit Jet",
+      "jet template"
+     ]
+    },
+    {
+     "name": "Plush",
+     "aliases": [
+      "gobuffalo plush"
+     ]
+    },
+    {
+     "name": "Amber",
+     "aliases": [
+      "go amber"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Template Engines section"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Template engine section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crates.io/categories/template-engine",
+     "path": "",
+     "why": "crates.io category for template engines"
+    }
+   ]
+  },
+  {
+   "kind": "JVM engines known mainly from their repositories",
+   "why": "The only Java source is the OpenJDK tree, which ships no template engine library, and Wikipedia covers just the famous JVM ones.",
+   "answers": [
+    {
+     "name": "Pebble",
+     "aliases": [
+      "pebble templates"
+     ]
+    },
+    {
+     "name": "JTE",
+     "aliases": [
+      "Java Template Engine",
+      "jte"
+     ]
+    },
+    {
+     "name": "Rocker",
+     "aliases": [
+      "rocker templates"
+     ]
+    },
+    {
+     "name": "Jamon",
+     "aliases": [
+      "jamon"
+     ]
+    },
+    {
+     "name": "Beetl",
+     "aliases": [
+      "beetl"
+     ]
+    },
+    {
+     "name": "Qute",
+     "aliases": [
+      "Quarkus Qute"
+     ]
+    },
+    {
+     "name": "Jinjava",
+     "aliases": [
+      "HubSpot Jinjava"
+     ]
+    },
+    {
+     "name": "Scalate",
+     "aliases": [
+      "scalate"
+     ]
+    },
+    {
+     "name": "Twirl",
+     "aliases": [
+      "Play Twirl"
+     ]
+    },
+    {
+     "name": "Chunk Templates",
+     "aliases": [
+      "Chunk"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Template Engine section"
+    },
+    {
+     "kind": "github",
+     "ref": "mbosecke/template-benchmark",
+     "path": "README.md",
+     "why": "benchmark listing JVM engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://java-source.net/open-source/template-engines",
+     "path": "",
+     "why": "directory of older Java engines"
+    }
+   ]
+  },
+  {
+   "kind": "PHP and Python package engines",
+   "why": "Neither ecosystem has a package list among the sources, and the CPython tree covers only the standard library.",
+   "answers": [
+    {
+     "name": "Latte",
+     "aliases": [
+      "Nette Latte"
+     ]
+    },
+    {
+     "name": "Plates",
+     "aliases": [
+      "league/plates",
+      "PHP Plates"
+     ]
+    },
+    {
+     "name": "Dwoo",
+     "aliases": [
+      "dwoo"
+     ]
+    },
+    {
+     "name": "PHPTAL",
+     "aliases": [
+      "PHP TAL"
+     ]
+    },
+    {
+     "name": "Volt",
+     "aliases": [
+      "Phalcon Volt"
+     ]
+    },
+    {
+     "name": "Chameleon",
+     "aliases": [
+      "chameleon python"
+     ]
+    },
+    {
+     "name": "Kajiki",
+     "aliases": [
+      "kajiki"
+     ]
+    },
+    {
+     "name": "Tenjin",
+     "aliases": [
+      "pyTenjin"
+     ]
+    },
+    {
+     "name": "Chevron",
+     "aliases": [
+      "chevron mustache"
+     ]
+    },
+    {
+     "name": "Airspeed",
+     "aliases": [
+      "airspeed"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "Templating section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.python.org/moin/Templating",
+     "path": "",
+     "why": "Python wiki list of templating engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pypi.org/search/?q=template+engine",
+     "path": "",
+     "why": "package search for template engines"
+    }
+   ]
+  },
+  {
+   "kind": "Ruby, Perl and Lua engines",
+   "why": "These communities list their engines in gem, CPAN and LuaRocks catalogues, none of which is among the sources.",
+   "answers": [
+    {
+     "name": "Erubi",
+     "aliases": [
+      "erubi"
+     ]
+    },
+    {
+     "name": "Erubis",
+     "aliases": [
+      "erubis"
+     ]
+    },
+    {
+     "name": "Liquid",
+     "aliases": [
+      "Shopify Liquid"
+     ]
+    },
+    {
+     "name": "Tilt",
+     "aliases": [
+      "tilt"
+     ]
+    },
+    {
+     "name": "HTML::Template",
+     "aliases": [
+      "HTML Template"
+     ]
+    },
+    {
+     "name": "HTML::Mason",
+     "aliases": [
+      "Mason"
+     ]
+    },
+    {
+     "name": "Text::Xslate",
+     "aliases": [
+      "Xslate"
+     ]
+    },
+    {
+     "name": "Text::MicroTemplate",
+     "aliases": [
+      "MicroTemplate"
+     ]
+    },
+    {
+     "name": "etlua",
+     "aliases": [
+      "etlua"
+     ]
+    },
+    {
+     "name": "lua-resty-template",
+     "aliases": [
+      "resty template"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ruby-toolbox.com/categories/template_engines",
+     "path": "",
+     "why": "Ruby gem category"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "Template Engine section"
+    },
+    {
+     "kind": "github",
+     "ref": "LewisJEllis/awesome-lua",
+     "path": "README.md",
+     "why": "Templating section"
+    }
+   ]
+  },
+  {
+   "kind": ".NET and C++ engines",
+   "why": "No .NET source exists here, and the C++ trees present are compilers and base libraries that do not list third-party template engines.",
+   "answers": [
+    {
+     "name": "Scriban",
+     "aliases": [
+      "scriban"
+     ]
+    },
+    {
+     "name": "DotLiquid",
+     "aliases": [
+      "dot liquid"
+     ]
+    },
+    {
+     "name": "Fluid",
+     "aliases": [
+      "Fluid .NET"
+     ]
+    },
+    {
+     "name": "NVelocity",
+     "aliases": [
+      "Castle NVelocity"
+     ]
+    },
+    {
+     "name": "Spark",
+     "aliases": [
+      "Spark View Engine"
+     ]
+    },
+    {
+     "name": "NHaml",
+     "aliases": [
+      "nhaml"
+     ]
+    },
+    {
+     "name": "T4",
+     "aliases": [
+      "Text Template Transformation Toolkit",
+      "T4 templates"
+     ]
+    },
+    {
+     "name": "Jinja2Cpp",
+     "aliases": [
+      "Jinja2C++"
+     ]
+    },
+    {
+     "name": "Kainjow Mustache",
+     "aliases": [
+      "kainjow"
+     ]
+    },
+    {
+     "name": "Grantlee",
+     "aliases": [
+      "KTextTemplate"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Template Engine section"
+    },
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "lists C++ template engines"
+    }
+   ]
+  },
+  {
+   "kind": "Functional, Lisp and BEAM language engines",
+   "why": "Small-community languages rarely get Wikipedia articles for their libraries, and none of their package indexes was harvested.",
+   "answers": [
+    {
+     "name": "Selmer",
+     "aliases": [
+      "selmer clojure"
+     ]
+    },
+    {
+     "name": "Enlive",
+     "aliases": [
+      "enlive"
+     ]
+    },
+    {
+     "name": "Djula",
+     "aliases": [
+      "djula"
+     ]
+    },
+    {
+     "name": "CL-EMB",
+     "aliases": [
+      "cl-emb"
+     ]
+    },
+    {
+     "name": "EEx",
+     "aliases": [
+      "Embedded Elixir"
+     ]
+    },
+    {
+     "name": "HEEx",
+     "aliases": [
+      "HTML+EEx"
+     ]
+    },
+    {
+     "name": "ErlyDTL",
+     "aliases": [
+      "erlydtl"
+     ]
+    },
+    {
+     "name": "Heist",
+     "aliases": [
+      "Snap Heist"
+     ]
+    },
+    {
+     "name": "Hamlet",
+     "aliases": [
+      "Shakespeare",
+      "Yesod Hamlet"
+     ]
+    },
+    {
+     "name": "Ginger",
+     "aliases": [
+      "ginger haskell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "h4cc/awesome-elixir",
+     "path": "README.md",
+     "why": "Templating section"
+    },
+    {
+     "kind": "github",
+     "ref": "CodyReichert/awesome-cl",
+     "path": "README.md",
+     "why": "Common Lisp HTML and template libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.clojure-toolbox.com/",
+     "path": "",
+     "why": "HTML templates category"
+    }
+   ]
+  },
+  {
+   "kind": "Small and older JavaScript engines",
+   "why": "The awesome-javascript list keeps a short curated selection, so early 2010s npm and browser engines and company forks fall outside it.",
+   "answers": [
+    {
+     "name": "Eta",
+     "aliases": [
+      "eta.js"
+     ]
+    },
+    {
+     "name": "Swig",
+     "aliases": [
+      "swig templates"
+     ]
+    },
+    {
+     "name": "Marko",
+     "aliases": [
+      "marko.js"
+     ]
+    },
+    {
+     "name": "Dust",
+     "aliases": [
+      "dust.js",
+      "dustjs"
+     ]
+    },
+    {
+     "name": "art-template",
+     "aliases": [
+      "artTemplate"
+     ]
+    },
+    {
+     "name": "Squirrelly",
+     "aliases": [
+      "squirrelly.js"
+     ]
+    },
+    {
+     "name": "JsRender",
+     "aliases": [
+      "jsrender"
+     ]
+    },
+    {
+     "name": "ECT",
+     "aliases": [
+      "ect.js"
+     ]
+    },
+    {
+     "name": "Edge",
+     "aliases": [
+      "Edge.js",
+      "AdonisJS Edge"
+     ]
+    },
+    {
+     "name": "Velocity.js",
+     "aliases": [
+      "velocityjs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tj/consolidate.js",
+     "path": "Readme.md",
+     "why": "lists the supported JavaScript engines"
+    },
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome-nodejs",
+     "path": "readme.md",
+     "why": "Templating section"
+    }
+   ]
+  }
+ ]
+}

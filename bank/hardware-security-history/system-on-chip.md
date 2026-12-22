@@ -1706,3 +1706,5 @@ id: system-on-chip · domain: hardware-security-history · status: approved
 - i.MX21S (suggested: race)
 - i.MX27L (suggested: heisenbug)
 - i.MX31L (suggested: heisenbug)
+- A15 Bionic (suggested: leak)
+- Oberon | PS5 chip (suggested: race)

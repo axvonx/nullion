@@ -106,3 +106,138 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - HWiNFO (suggested: heisenbug) — Local hardware info/sensor viewer, not alerting monitoring system for hosts or services.
 - Network UPS Tools (suggested: race) — UPS power device control, not monitoring of hosts or services
 - smartmontools (suggested: race) — Disk utility toolkit; smartd is a component, not a monitoring system
+
+## 2026-12-22
+
+- Celery Nagios Plugin (suggested: heisenbug) — A Nagios plugin, out of scope.
+- Centreon Plugins | Centreon plugins github (suggested: heisenbug) — Plugins collection for Centreon, not a system itself.
+- Chaos Genius (suggested: race) — Business-metric anomaly detection, not monitoring of hosts or services
+- DNX (suggested: heisenbug) — DNX is a Nagios distributed execution addon, not a system.
+- Elastic Beats (suggested: leak) — Beats are shippers/agents, out of scope.
+- Express State Metrics (suggested: heisenbug) — Express State Metrics is an exporter-like component, not a system in its own right.
+- Grafana Alloy (suggested: race) — Grafana Alloy is a telemetry collector agent, excluded as an agent.
+- GreptimeDB (suggested: race) — GreptimeDB is a database; storage engines on their own are out.
+- IDOUtils | IDOUtils github (suggested: heisenbug) — IDOUtils is a Nagios database output addon, not a system itself.
+- Kepler (suggested: heisenbug) — Kepler is a Prometheus power-metrics exporter; exporters are out.
+- kube-state-metrics (suggested: race) — kube-state-metrics is an exporter, excluded by scope.
+- M3DB (suggested: race) — Distributed time-series database; storage engine, out of scope.
+- Checkmk Livestatus | MK Livestatus (suggested: race) — Query interface/broker module of Nagios/Checkmk, a component.
+- Metrictank (suggested: race) — Graphite-compatible time-series storage engine; storage engines out.
+- Micrometer (suggested: leak) — Metrics instrumentation library, not a monitoring system.
+- NCPA | NCPA github (suggested: leak) — NCPA is an agent for Nagios; agents are out of scope.
+- NDOUtils | NDOUtils github (suggested: heisenbug) — NDOUtils is a Nagios data-output add-on component.
+- NRDP | NRDP github (suggested: heisenbug) — NRDP is a Nagios data transport/agent component.
+- NRPE | NRPE github (suggested: leak) — NRPE is an agent, explicitly out of scope.
+- NRPE_NT | NRPE_NT SF (suggested: heisenbug) — NRPE_NT is a Windows NRPE agent; out of scope.
+- NSCA | NSCA github (suggested: heisenbug) — NSCA is a passive check transport add-on, not a system.
+- NSCA-ng (suggested: race) — NSCA-ng is a passive check transport add-on.
+- NSCP (suggested: race) — NSCP is a Nagios agent (NSClient++ related); out of scope.
+- NSTI github (suggested: heisenbug) — Nagios Status Tool Integration add-on fragment, not a system.
+- NVIDIA DCGM Exporter (suggested: race) — Exporter, explicitly out of scope.
+- NVTOP (suggested: leak) — GPU process viewer like htop; out of scope.
+- Nagios Plugins | Nagios Monitoring Addons (suggested: npe) — Plugin collection, explicitly out of scope.
+- Nagios chinese (suggested: npe) — Chinese Nagios resource site, not a system.
+- Node Exporter (suggested: leak) — Exporter, explicitly out of scope.
+- Novatec Service Dependency Graph Panel (suggested: race) — Grafana panel plugin, not a system.
+- OSX-Monitoring-Tools (suggested: race) — Generic collection name, not a named system.
+- Odigos (suggested: race) — Auto-instrumentation/telemetry pipeline tool; agents and instrumentation are out.
+- OpenCensus (suggested: race) — Instrumentation libraries/spec, not a monitoring system.
+- OpenLLMetry (suggested: heisenbug) — OpenLLMetry is an instrumentation library, not a monitoring system
+- OpenSRE.in (suggested: heisenbug) — OpenSRE.in appears to be a community/site, not a monitoring system
+- OpenTSDB (suggested: leak) — Time-series database; scope excludes storage engines on their own
+- OpenTelemetry eBPF Instrumentation (suggested: heisenbug) — Instrumentation component of OpenTelemetry, not a system in its own right
+- PFC-JSONL (suggested: heisenbug) — PFC-JSONL appears to be a log format/compression, not a monitoring system
+- PagerDuty (suggested: off-by-one) — Incident routing and on-call service; receives alerts, does not monitor
+- Promscale (suggested: heisenbug) — Prometheus storage backend on TimescaleDB; storage engine
+- PulsusDB (suggested: heisenbug) — Database by name; storage engines are out
+- Pyrra (suggested: heisenbug) — SLO rule generator for Prometheus, not a monitoring system
+- SNClient (suggested: leak) — SNClient is an agent (NSClient++ successor), agents are out of scope
+- SenHub Agent (suggested: heisenbug) — SenHub Agent is an agent, out of scope
+- Sensu Plugins | Sensu-plugins github (suggested: leak) — Sensu Plugins are plugins, out of scope; the system is Sensu
+- SiteWatch Action (suggested: heisenbug) — A GitHub Action, not a monitoring system in its own right
+- SkyAPM-dotnet (suggested: heisenbug) — SkyAPM-dotnet is an agent for SkyWalking; agents out of scope
+- Sleuth (suggested: race) — Spring Cloud Sleuth is a tracing instrumentation library
+- Sloth (suggested: race) — Generates Prometheus SLO rules; tooling, not a monitoring system
+- Soda SQL (suggested: leak) — Data quality testing tool; does not monitor hosts or services.
+- Stanza (suggested: race) — observIQ log collection agent; scope excludes agents.
+- tcollector (suggested: race) — tcollector is a data collection agent for OpenTSDB, not a system itself.
+- Telegraf (suggested: npe) — InfluxData metrics collection agent; scope excludes agents.
+- Vector (suggested: npe) — Datadog's observability data pipeline and agent, not a monitoring system.
+- Vizceral (suggested: heisenbug) — Netflix traffic visualization component, not a monitoring system.
+- X-Pack (suggested: leak) — Elastic Stack extension bundle, a component, not a system.
+- amlint (suggested: heisenbug) — amlint lints Alertmanager configs; not a monitoring system.
+- anypush-alertmanager (suggested: heisenbug) — Notification adapter for Alertmanager, not a monitoring system.
+- ceph-nagios-plugins (suggested: heisenbug) — Nagios plugins are individual checks, excluded.
+- check_db2_health | check_db2_health.pl (suggested: heisenbug) — Individual check plugin, excluded.
+- check_elasticsearch | check_elasticsearch.py (suggested: race) — Individual check plugin, excluded.
+- check_fujitsu_health | check_fujitsu_health.pl (suggested: heisenbug) — Individual check plugin, excluded.
+- check_generic (suggested: heisenbug) — Individual check plugin, excluded.
+- check_graphite_data.py (suggested: heisenbug) — Individual check plugin script, out of scope.
+- check_hpasm.pl (suggested: race) — Check plugin, out of scope.
+- check_logfiles.pl (suggested: race) — Check plugin, out of scope.
+- check_mailbox_health.pl (suggested: heisenbug) — Check plugin, out of scope.
+- check_mongodb.py (suggested: race) — Check plugin, out of scope.
+- check_mssql_health.pl (suggested: race) — Check plugin, out of scope.
+- check_multi (suggested: race) — Check plugin (aggregator), out of scope.
+- check_mysql_health.pl (suggested: race) — Check plugin, out of scope.
+- check_nwc_health.pl (suggested: heisenbug) — Check plugin, out of scope.
+- check_oracle_health.pl (suggested: race) — Check plugin, out of scope.
+- check_postgres.pl (suggested: race) — Check plugin, out of scope.
+- check_raid.pl (suggested: heisenbug) — Check plugin, out of scope.
+- check_sap_health.pl (suggested: heisenbug) — Check plugin, out of scope.
+- check_ssl_cert (suggested: race) — Check plugin, out of scope.
+- check_sstcam.pl (suggested: heisenbug) — Check plugin, out of scope.
+- check_tl_health.pl (suggested: heisenbug) — Check plugin, out of scope.
+- check_vmware_esx.pl (suggested: race) — Check plugin, out of scope.
+- check_wmi_plus.pl (suggested: race) — Check plugin, out of scope.
+- check_vmware_api.pl | check_wmware_api.pl (suggested: heisenbug) — Check plugin, out of scope.
+- Mod-Gearman | consol mod-gearman (suggested: race) — Nagios distribution add-on component, not a system itself.
+- contextpropagation.io (suggested: heisenbug) — Website about context propagation, not a monitoring system.
+- ctop (suggested: race) — Local container process viewer like top; out of scope.
+- duplicacy-exporter (suggested: heisenbug) — Exporter, out of scope.
+- Fluent Bit (suggested: leak) — Log/metrics processor and forwarder, not a monitoring system itself.
+- gha-deadman (suggested: race) — GitHub Action dead man's switch helper, not a system.
+- Graphios | graphios github (suggested: heisenbug) — Nagios-to-Graphite forwarder component, not a system.
+- htop (suggested: npe) — Process viewer, explicitly out of scope.
+- ingraind (suggested: heisenbug) — ingraind is an eBPF agent; agents are out of scope.
+- inspectIT Ocelot (suggested: race) — inspectIT Ocelot is a Java instrumentation agent; agents are out.
+- KairosDB (suggested: race) — Time-series database, storage engine only.
+- kspan (suggested: heisenbug) — kspan converts Kubernetes events to spans; a tool, not a monitoring system.
+- kubernetes-event-exporter (suggested: leak) — Exporter/agent component, excluded by scope.
+- ledbetter github (suggested: heisenbug) — Ledbetter is an alert-bridge tool for Prometheus/Nagios, not a system; line is a link label.
+- log10x-mcp (suggested: heisenbug) — MCP server integration, not a monitoring system.
+- mtail (suggested: leak) — mtail extracts metrics from logs; a log-to-metrics agent, not a system.
+- mod-livestatus | mod-livestaus github (suggested: heisenbug) — Livestatus module is a plugin/component.
+- mod-webui | mod-webui github (suggested: heisenbug) — Web UI module for Shinken, a component.
+- Monitoring Plugins (suggested: leak) — Collection of check plugins, excluded.
+- Naemon Addons | naemon-addons github (suggested: heisenbug) — Generic addons collection, not a system.
+- Naemon Livestatus | naemon-livestatus github (suggested: heisenbug) — Livestatus is a query plugin for Naemon, component.
+- NagFlux | nagflux github (suggested: heisenbug) — Nagflux is a data connector to InfluxDB, a component.
+- Nagios SNMP Plugins (suggested: heisenbug) — Plugins, excluded.
+- Nagios Addons | nagios-addons github (suggested: race) — Generic addons collection.
+- Nagios API | nagios-api github (suggested: race) — API add-on for Nagios, a component.
+- Nagios Herald (suggested: race) — Notification formatter add-on for Nagios, a component.
+- Nagios Jenkins Plugin (suggested: race) — A plugin, excluded.
+- Nagios MIB | nagios-mib github (suggested: heisenbug) — A MIB is a specification file, excluded.
+- nagios-plugins-rabbitmq (suggested: race) — Plugin collection, excluded.
+- nagiosBPI | nagiosBPI github (suggested: heisenbug) — Business process add-on for Nagios, a component.
+- nagios_erlang (suggested: heisenbug) — Plugin for Erlang monitoring, excluded.
+- Nagiosgraph (suggested: leak) — This is a Nagios add-on that graphs perfdata, not its own system.
+- nagiosharder | nagiosharder github (suggested: heisenbug) — Ruby library for Nagios, not a system.
+- nagiosvshell | nagiosvshell github (suggested: heisenbug) — Nagios web shell UI, a component.
+- Nagmap | nagmap github (suggested: heisenbug) — Map plugin/add-on, a component.
+- netwatch (suggested: race) — netwatch is an interactive local traffic viewer, like top.
+- nvidia_gpu_exporter (suggested: race) — Exporter, excluded.
+- nvitop (suggested: race) — Interactive GPU process viewer, like htop, excluded.
+- observability-mcp (suggested: race) — MCP server integration, not a monitoring system.
+- op5 Ninja (suggested: leak) — Ninja is a GUI component for op5 Monitor.
+- op5 Merlin (suggested: race) — Merlin is a distributed-monitoring module for Nagios, a component.
+- OpenStack Nagios Plugins (suggested: race) — Plugins, excluded.
+- otel-budget-check (suggested: heisenbug) — A check script/CI tool, not a monitoring system.
+- pktvisor (suggested: heisenbug) — pktvisor is a network observability agent feeding Orb; agents are out.
+- PNP4Nagios (suggested: race) — Graphing add-on for Nagios perfdata, a component.
+- prometheus-am-executor (suggested: race) — Alertmanager helper component that executes commands on alerts; not a system in its own right.
+- Promtail | promtail github (suggested: race) — Log-shipping agent for Loki; agents are out of scope.
+- RRDtool (suggested: leak) — Storage and graphing engine, explicitly out of scope.
+- slo-burn-rate-alerts (suggested: heisenbug) — Describes alert rules about SLO burn rate, not a named system.
+- sls-dev-tools (suggested: heisenbug) — Serverless developer tool, not a monitoring system.

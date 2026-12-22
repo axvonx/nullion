@@ -1,0 +1,302 @@
+{
+ "cid": "timekeeping-bug",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "end-of-range years in non-Unix date formats",
+   "why": "The trees are Unix kernels and runtimes and the wiki categories cover clocks, so problems named after the last year that Mac, mainframe, FAT, database or other epoch formats can hold are never enumerated.",
+   "answers": [
+    {
+     "name": "Year 2040 problem",
+     "aliases": [
+      "Mac HFS 2040 problem",
+      "classic Mac OS 2040 bug"
+     ]
+    },
+    {
+     "name": "Year 2042 problem",
+     "aliases": [
+      "IBM TOD clock 2042",
+      "S/370 2042 problem"
+     ]
+    },
+    {
+     "name": "Year 2079 problem",
+     "aliases": [
+      "smalldatetime 2079",
+      "SQL Server 2079 problem"
+     ]
+    },
+    {
+     "name": "Year 2106 problem",
+     "aliases": [
+      "Y2106",
+      "unsigned time_t 2106"
+     ]
+    },
+    {
+     "name": "Year 2108 problem",
+     "aliases": [
+      "FAT 2107 limit",
+      "DOS date 2108 problem"
+     ]
+    },
+    {
+     "name": "Year 10,000 problem",
+     "aliases": [
+      "Y10K",
+      "Year 10000 problem"
+     ]
+    },
+    {
+     "name": "Year 2286 problem",
+     "aliases": [
+      "Unix time 10 billion seconds",
+      "Y2286"
+     ]
+    },
+    {
+     "name": "Year 292,277,026,596 problem",
+     "aliases": [
+      "64-bit time_t overflow",
+      "Y292B"
+     ]
+    },
+    {
+     "name": "Year 2036 problem",
+     "aliases": [
+      "NTP era rollover",
+      "NTP 2036"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "lists each named year problem by year"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "has entries for Y2K-style year problems"
+    }
+   ]
+  },
+  {
+   "kind": "historical named date bugs before and after Y2K",
+   "why": "The wiki categories are about clock history rather than software bug history, and the code trees postdate most events, so the pre-2000 and post-2000 software date incidents are missing.",
+   "answers": [
+    {
+     "name": "DATE75",
+     "aliases": [
+      "Year 1975 problem",
+      "TOPS-10 DATE75 bug"
+     ]
+    },
+    {
+     "name": "9/9/99 problem",
+     "aliases": [
+      "9999 problem",
+      "September 9 1999 bug"
+     ]
+    },
+    {
+     "name": "Unix billennium",
+     "aliases": [
+      "Unix time 1 billion seconds",
+      "2001 billennium bug"
+     ]
+    },
+    {
+     "name": "Year 2010 problem",
+     "aliases": [
+      "Y2K10",
+      "German bank card 2010 bug"
+     ]
+    },
+    {
+     "name": "Year 2020 problem",
+     "aliases": [
+      "Y2K20",
+      "date windowing 2020 bug"
+     ]
+    },
+    {
+     "name": "Excel 1900 leap year bug",
+     "aliases": [
+      "Lotus 1-2-3 1900 leap year bug",
+      "Year 1900 problem"
+     ]
+    },
+    {
+     "name": "iPhone 1970 bug",
+     "aliases": [
+      "January 1 1970 iPhone brick",
+      "iOS 1970 date bug"
+     ]
+    },
+    {
+     "name": "PlayStation 3 leap year bug",
+     "aliases": [
+      "PS3 2010 clock bug",
+      "ApocalyPS3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "chronological list of named date bugs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File covers DATE75 and the billennium"
+    }
+   ]
+  },
+  {
+   "kind": "aviation, spacecraft and firmware counter overflows",
+   "why": "Avionics and drive firmware are closed and never appear in open-source trees, so uptime-counter overflows reported only in safety directives and vendor advisories are missed.",
+   "answers": [
+    {
+     "name": "Boeing 787 248-day bug",
+     "aliases": [
+      "787 GCU 248 day overflow",
+      "Boeing 787 power reset bug"
+     ]
+    },
+    {
+     "name": "Airbus A350 149-hour bug",
+     "aliases": [
+      "A350 reboot every 149 hours"
+     ]
+    },
+    {
+     "name": "Deep Impact time overflow",
+     "aliases": [
+      "Deep Impact 2013 clock bug",
+      "Deep Impact time tag rollover"
+     ]
+    },
+    {
+     "name": "HPE SSD 32,768-hour bug",
+     "aliases": [
+      "HPE SAS SSD 32768 hour failure"
+     ]
+    },
+    {
+     "name": "HPE SSD 40,000-hour bug",
+     "aliases": [
+      "HPE 40000 hour SSD failure"
+     ]
+    },
+    {
+     "name": "Crucial M4 5184-hour bug",
+     "aliases": [
+      "Crucial M4 5184 hour bug"
+     ]
+    },
+    {
+     "name": "Windows 95 49.7-day bug",
+     "aliases": [
+      "Windows 98 49.7 day hang",
+      "GetTickCount rollover"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Integer_overflow",
+     "path": "",
+     "why": "examples section lists the Boeing 787 and other counter overflows"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)",
+     "path": "",
+     "why": "documents the 2013 time-overflow loss"
+    }
+   ]
+  },
+  {
+   "kind": "leap-second and leap-day outages in web services",
+   "why": "These are known from post-mortems and press coverage of web services rather than from kernel source or clock categories, so the per-service incidents go unharvested.",
+   "answers": [
+    {
+     "name": "Reddit 2012 leap second outage",
+     "aliases": [
+      "Reddit leap second"
+     ]
+    },
+    {
+     "name": "Qantas 2012 leap second outage",
+     "aliases": [
+      "Amadeus leap second outage"
+     ]
+    },
+    {
+     "name": "Linux 2012 leap second livelock",
+     "aliases": [
+      "hrtimer leap second bug",
+      "futex leap second CPU spike"
+     ]
+    },
+    {
+     "name": "Azure leap day outage",
+     "aliases": [
+      "Azure 2012 leap day bug",
+      "Windows Azure February 29 outage"
+     ]
+    },
+    {
+     "name": "2024 leap day bug",
+     "aliases": [
+      "New Zealand fuel pump leap day",
+      "Feb 29 2024 payment outage"
+     ]
+    },
+    {
+     "name": "2015 leap second",
+     "aliases": [
+      "June 30 2015 leap second"
+     ]
+    },
+    {
+     "name": "2016 leap second",
+     "aliases": [
+      "New Year 2017 leap second"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "path": "",
+     "why": "post-mortem collection includes leap second incidents"
+    },
+    {
+     "kind": "local",
+     "ref": "src/post-mortems",
+     "path": "",
+     "why": "danluu post-mortems repository, time section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Leap_second",
+     "path": "",
+     "why": "lists the 2012 and later outages"
+    }
+   ]
+  }
+ ]
+}

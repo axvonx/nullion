@@ -1,0 +1,479 @@
+{
+ "cid": "web-server",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language-ecosystem app servers (Python, Ruby, ASGI/WSGI/Rack)",
+   "why": "These ship through pip and RubyGems rather than OS www categories, and Wikipedia rarely gives them their own server-software category.",
+   "answers": [
+    {
+     "name": "Gunicorn",
+     "aliases": [
+      "Green Unicorn",
+      "gunicorn"
+     ]
+    },
+    {
+     "name": "uWSGI",
+     "aliases": [
+      "uwsgi"
+     ]
+    },
+    {
+     "name": "Uvicorn",
+     "aliases": [
+      "uvicorn"
+     ]
+    },
+    {
+     "name": "Hypercorn",
+     "aliases": [
+      "hypercorn"
+     ]
+    },
+    {
+     "name": "Daphne",
+     "aliases": [
+      "daphne"
+     ]
+    },
+    {
+     "name": "Waitress",
+     "aliases": [
+      "waitress"
+     ]
+    },
+    {
+     "name": "Puma",
+     "aliases": [
+      "puma"
+     ]
+    },
+    {
+     "name": "Unicorn",
+     "aliases": [
+      "unicorn"
+     ]
+    },
+    {
+     "name": "Thin",
+     "aliases": [
+      "thin"
+     ]
+    },
+    {
+     "name": "Phusion Passenger",
+     "aliases": [
+      "Passenger",
+      "mod_rails"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "has a WSGI Servers section"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "has a Web Servers section"
+    }
+   ]
+  },
+  {
+   "kind": "Java EE application servers",
+   "why": "These are proprietary or vendor-distributed downloads, so they are absent from ports trees and only partly covered by the Java web-server category.",
+   "answers": [
+    {
+     "name": "WildFly",
+     "aliases": [
+      "wildfly"
+     ]
+    },
+    {
+     "name": "JBoss",
+     "aliases": [
+      "JBoss AS",
+      "JBoss EAP"
+     ]
+    },
+    {
+     "name": "GlassFish",
+     "aliases": [
+      "glassfish"
+     ]
+    },
+    {
+     "name": "Payara Server",
+     "aliases": [
+      "Payara"
+     ]
+    },
+    {
+     "name": "Apache TomEE",
+     "aliases": [
+      "TomEE"
+     ]
+    },
+    {
+     "name": "IBM WebSphere Application Server",
+     "aliases": [
+      "WebSphere",
+      "WAS"
+     ]
+    },
+    {
+     "name": "Oracle WebLogic Server",
+     "aliases": [
+      "WebLogic",
+      "BEA WebLogic"
+     ]
+    },
+    {
+     "name": "Resin",
+     "aliases": [
+      "Caucho Resin"
+     ]
+    },
+    {
+     "name": "Open Liberty",
+     "aliases": [
+      "WebSphere Liberty",
+      "Liberty"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Java enterprise platform",
+     "path": "",
+     "why": "lists Java EE app servers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_application_servers",
+     "path": "",
+     "why": "enumerates app servers by language"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary and commercial vendor web servers",
+   "why": "Closed-source vendor products never enter open-source package repositories.",
+   "answers": [
+    {
+     "name": "Sun Java System Web Server",
+     "aliases": [
+      "iPlanet Web Server",
+      "Sun ONE Web Server",
+      "Oracle iPlanet Web Server"
+     ]
+    },
+    {
+     "name": "Oracle HTTP Server",
+     "aliases": [
+      "OHS"
+     ]
+    },
+    {
+     "name": "IBM HTTP Server",
+     "aliases": [
+      "IHS"
+     ]
+    },
+    {
+     "name": "Lotus Domino",
+     "aliases": [
+      "IBM Domino",
+      "Domino"
+     ]
+    },
+    {
+     "name": "LiteSpeed Web Server",
+     "aliases": [
+      "LiteSpeed",
+      "LSWS"
+     ]
+    },
+    {
+     "name": "Zeus Web Server",
+     "aliases": [
+      "Zeus"
+     ]
+    },
+    {
+     "name": "O'Reilly WebSite",
+     "aliases": [
+      "WebSite Pro"
+     ]
+    },
+    {
+     "name": "Netscape Enterprise Server",
+     "aliases": [
+      "Netscape Commerce Server"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+     "path": "",
+     "why": "table of web servers, including proprietary ones"
+    }
+   ]
+  },
+  {
+   "kind": "Early-web and classic Mac OS servers",
+   "why": "These predate package repositories and are only thinly covered by Linux and free-software categories.",
+   "answers": [
+    {
+     "name": "MacHTTP",
+     "aliases": []
+    },
+    {
+     "name": "WebSTAR",
+     "aliases": [
+      "StarNine WebSTAR"
+     ]
+    },
+    {
+     "name": "CERN httpd",
+     "aliases": [
+      "W3C httpd"
+     ]
+    },
+    {
+     "name": "NCSA HTTPd",
+     "aliases": [
+      "NCSA httpd"
+     ]
+    },
+    {
+     "name": "Jigsaw",
+     "aliases": [
+      "W3C Jigsaw"
+     ]
+    },
+    {
+     "name": "Plexus",
+     "aliases": []
+    },
+    {
+     "name": "WN",
+     "aliases": []
+    },
+    {
+     "name": "Spinner",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS software",
+     "path": "",
+     "why": "includes MacHTTP and WebSTAR"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+     "path": "",
+     "why": "covers historical servers"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded and firmware HTTP servers",
+   "why": "These ship inside routers, SDKs and firmware rather than desktop or server distro www categories.",
+   "answers": [
+    {
+     "name": "uhttpd",
+     "aliases": [
+      "uHTTPd"
+     ]
+    },
+    {
+     "name": "GoAhead",
+     "aliases": [
+      "GoAhead WebServer",
+      "Embedthis GoAhead"
+     ]
+    },
+    {
+     "name": "Appweb",
+     "aliases": [
+      "Embedthis Appweb"
+     ]
+    },
+    {
+     "name": "BusyBox httpd",
+     "aliases": []
+    },
+    {
+     "name": "CivetWeb",
+     "aliases": [
+      "civetweb"
+     ]
+    },
+    {
+     "name": "RomPager",
+     "aliases": [
+      "Allegro RomPager"
+     ]
+    },
+    {
+     "name": "lwIP httpd",
+     "aliases": [
+      "httpd (lwIP)"
+     ]
+    },
+    {
+     "name": "mini_httpd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openwrt/openwrt",
+     "path": "package/network/services",
+     "why": "router firmware servers such as uhttpd"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+     "path": "",
+     "why": "lists embedded servers"
+    }
+   ]
+  },
+  {
+   "kind": "Servers in niche runtimes (Erlang, Tcl, Lisp, Haskell)",
+   "why": "These live in language package managers and are filed under their language, not under web-server categories.",
+   "answers": [
+    {
+     "name": "Yaws",
+     "aliases": [
+      "yaws"
+     ]
+    },
+    {
+     "name": "AOLserver",
+     "aliases": [
+      "NaviPress"
+     ]
+    },
+    {
+     "name": "NaviServer",
+     "aliases": []
+    },
+    {
+     "name": "tclhttpd",
+     "aliases": [
+      "Tcl Web Server"
+     ]
+    },
+    {
+     "name": "Hunchentoot",
+     "aliases": []
+    },
+    {
+     "name": "Warp",
+     "aliases": [
+      "warp"
+     ]
+    },
+    {
+     "name": "Inets httpd",
+     "aliases": [
+      "inets"
+     ]
+    },
+    {
+     "name": "MochiWeb",
+     "aliases": [
+      "mochiweb"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmed in Erlang",
+     "path": "",
+     "why": "includes Yaws"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Tcl software",
+     "path": "",
+     "why": "includes AOLserver and tclhttpd"
+    }
+   ]
+  },
+  {
+   "kind": "Recent high-performance servers",
+   "why": "They appeared after the older Wikipedia categories settled and before most distros packaged them.",
+   "answers": [
+    {
+     "name": "H2O",
+     "aliases": [
+      "h2o"
+     ]
+    },
+    {
+     "name": "Lwan",
+     "aliases": [
+      "lwan"
+     ]
+    },
+    {
+     "name": "Static Web Server",
+     "aliases": [
+      "SWS",
+      "static-web-server"
+     ]
+    },
+    {
+     "name": "Ferron",
+     "aliases": []
+    },
+    {
+     "name": "Granian",
+     "aliases": []
+    },
+    {
+     "name": "FrankenPHP",
+     "aliases": []
+    },
+    {
+     "name": "RoadRunner",
+     "aliases": [
+      "roadrunner"
+     ]
+    },
+    {
+     "name": "Falcon",
+     "aliases": [
+      "falcon (Ruby)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.techempower.com/benchmarks/",
+     "path": "",
+     "why": "enumerates modern servers by name"
+    }
+   ]
+  }
+ ]
+}

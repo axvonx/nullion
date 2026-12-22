@@ -1,0 +1,1300 @@
+# nullion missed guesses (source-gap finds)
+
+## bug · Name a type of bug
+- Y2K22 · ×1
+- Year 2036 problem · ×1
+- alloc-dealloc mismatch · ×1
+- arithmetic underflow · ×1
+- cache stampede · ×1
+- clipping · ×1
+- core leak · ×1
+- desync · ×1
+- dirty read · ×1
+- double encoding · ×1
+- endianness bug · ×1
+- goroutine leak · ×1
+- infinite recursion · ×1
+- leap second bug · ×1
+- lock inversion · ×1
+- lock order inversion · ×1
+- memory corruption glitch · ×1
+- memory smash · ×1
+- metastability · ×1
+- misaligned access · ×1
+- misaligned pointer · ×1
+- missing break statement · ×1
+- missing memory barrier · ×1
+- missing unlock · ×1
+- obi-wan error · ×1
+- operator precedence error · ×1
+- overrun screw · ×1
+- phantom read · ×1
+- precedence lossage · ×1
+- refcount leak · ×1
+- rowhammer · ×1
+- secondary damage · ×1
+- signed integer overflow · ×1
+- sleep in atomic context · ×1
+- soft error · ×1
+- split brain · ×1
+- stack exhaustion · ×1
+- stale closure · ×1
+- static initialization order fiasco · ×1
+- strict aliasing violation · ×1
+- stuck-at fault · ×1
+- truncation error · ×1
+- write hole · ×1
+- write skew · ×1
+
+## cad-software · Name a CAD program
+- AD-2000 · ×1
+- Advance Steel · ×1
+- Applicon BRAVO · ×1
+- Arcol · ×1
+- AutoCAD Mechanical · ×1
+- Autodesk Forma · ×1
+- Bentley OpenPlant · ×1
+- CADMATIC · ×1
+- CADWorx · ×1
+- CADian · ×1
+- CAXA · ×1
+- CGM · ×1
+- CLO 3D · ×1
+- Cascade Studio · ×1
+- Chili3D · ×1
+- Convergence Geometric Modeler · ×1
+- Curv · ×1
+- Dune 3D · ×1
+- EPLAN Electric P8 · ×1
+- Fornjot · ×1
+- Fujitsu ICAD · ×1
+- Generic CADD · ×1
+- Gerber AccuMark · ×1
+- Granite · ×1
+- Jw_cad · ×1
+- KLayout · ×1
+- ManifoldCAD · ×1
+- MatrixGold · ×1
+- Maxsurf · ×1
+- NAPA · ×1
+- Ondsel ES · ×1
+- OpenBuildings Designer · ×1
+- OpenPlant Modeler · ×1
+- Optitex · ×1
+- PDGS · ×1
+- Replicad · ×1
+- SDS/2 · ×1
+- SKiDL · ×1
+- STRIM · ×1
+- Seamly2D · ×1
+- ShipConstructor · ×1
+- Sketchpad III · ×1
+- Snaptrude · ×1
+- SolidPython · ×1
+- Tanner L-Edit · ×1
+- VersaCAD · ×1
+- Xschem · ×1
+- Zoo Design Studio · ×1
+- exocad · ×1
+- gdsfactory · ×1
+- nTop · ×1
+- openNURBS · ×1
+- pythonOCC · ×1
+
+## chatbot · Name a chatbot or AI assistant
+- Aider · ×1
+- Anima · ×1
+- Anna · ×1
+- Aria · ×1
+- Ask Anna · ×1
+- Ask Jenn · ×1
+- Aura · ×1
+- AutoTutor · ×1
+- Chip Vivant · ×1
+- Claude Code · ×1
+- Cline · ×1
+- Clova X · ×1
+- Cora · ×1
+- Djingo · ×1
+- Duck.ai · ×1
+- DuerOS · ×1
+- Einstein Copilot · ×1
+- Ellie · ×1
+- Emma · ×1
+- Fargo · ×1
+- Gemini Code Assist · ×1
+- GitHub Copilot · ×1
+- GitHub Copilot Chat · ×1
+- GitLab Duo Chat · ×1
+- JUPITER · ×1
+- Jabberwock · ×1
+- Jenn · ×1
+- Joule · ×1
+- Julie · ×1
+- Khoj · ×1
+- Kindroid · ×1
+- Leon · ×1
+- Rufus · ×1
+- SHRDLU · ×1
+- SUSI.AI · ×1
+- Slackbot · ×1
+- Sourcegraph Cody · ×1
+- SparkDesk · ×1
+- Suzette · ×1
+- TRAINS · ×1
+- Tess · ×1
+- Xiao AI · ×1
+- Youper · ×1
+- iFlytek Spark · ×1
+
+## ci-service · Name a continuous integration service
+- 0-Day CI · ×1
+- 0-day kernel test robot · ×1
+- Alibaba Cloud Flow · ×1
+- BK-CI · ×1
+- BuildHive · ×1
+- CI Joe · ×1
+- CKI · ×1
+- CODING CI · ×1
+- CruiseControl.rb · ×1
+- Cuirass · ×1
+- Draco.NET · ×1
+- Duty · ×1
+- ElectricCommander · ×1
+- Gaia · ×1
+- Garnix · ×1
+- Gitee Go · ×1
+- Harbormaster · ×1
+- IBM Cloud Continuous Delivery · ×1
+- JetBrains Space Automation · ×1
+- Kokoro · ×1
+- Launchpad build farm · ×1
+- Luntbuild · ×1
+- OCI DevOps Build · ×1
+- OCaml-CI · ×1
+- OfBorg · ×1
+- OpenShift Pipelines · ×1
+- PHP Censor · ×1
+- PHPCI · ×1
+- Parabuild · ×1
+- PostgreSQL Buildfarm · ×1
+- Radicle CI · ×1
+- Unity Build Automation · ×1
+- Yandex Cloud CI · ×1
+- buildbot-nix · ×1
+- debci · ×1
+- openQA · ×1
+
+## code-smell · Name a code smell
+- 31 Flavors · ×1
+- Admin by Default · ×1
+- Baklava Code · ×1
+- Broken Modularization · ×1
+- Busy Database · ×1
+- Busy Front End · ×1
+- Chain Indexing · ×1
+- Chatty I/O · ×1
+- Classitis · ×1
+- Constructor Initialization · ×1
+- Cyclic Hierarchy · ×1
+- Data Transmission Without Compression · ×1
+- Deficient Encapsulation · ×1
+- Distributed Monolith · ×1
+- Div Soup · ×1
+- Does More Than It Says · ×1
+- Duplicate Assert · ×1
+- Durable Wakelock · ×1
+- Empty Password · ×1
+- Empty Test · ×1
+- Excessive Setup · ×1
+- Extraneous Fetching · ×1
+- Functional Decomposition · ×1
+- Get Method Does Not Return · ×1
+- God Component · ×1
+- Gradients Not Cleared Before Backward Propagation · ×1
+- Hard-coded Secret · ×1
+- Hardcoded Endpoints · ×1
+- Heavy AsyncTask · ×1
+- Hub-Like Dependency · ×1
+- Hub-like Modularization · ×1
+- Hydra Code · ×1
+- Hyperparameter Not Explicitly Set · ×1
+- Ignored Test · ×1
+- Imperative Abstraction · ×1
+- Improper Instantiation · ×1
+- In-Place APIs Misused · ×1
+- Inappropriate Service Intimacy · ×1
+- Incomplete Conditional · ×1
+- Init OnDraw · ×1
+- Insufficient Modularization · ×1
+- Internal Getter/Setter · ×1
+- Is Returns More Than a Boolean · ×1
+- Leaking Inner Class · ×1
+- Leaky Encapsulation · ×1
+- Member Ignoring Method · ×1
+- Memory Not Freed · ×1
+- Method Name and Return Type Are Opposite · ×1
+- Microservice Greedy · ×1
+- Misplaced Attribute · ×1
+- Missing Abstraction · ×1
+- Monolithic Persistence · ×1
+- Multicolumn Attributes · ×1
+- Multifaceted Abstraction · ×1
+- NaN Equivalence Comparison Misused · ×1
+- Name Suggests Boolean But Type Does Not · ×1
+- Nanoservice · ×1
+- Nanoservices · ×1
+- No Caching · ×1
+- No Low Memory Resolver · ×1
+- No Scaling Before Scaling-sensitive Operation · ×1
+- Not Answered Question · ×1
+- Overqualified Selectors · ×1
+- Pokémon Exception Handling · ×1
+- Poor Man's Search Engine · ×1
+- Prop Drilling · ×1
+- Randomness Uncontrolled · ×1
+- Rebellious Hierarchy · ×1
+- Redundant Assertion · ×1
+- Redundant Print · ×1
+- Resource Optimism · ×1
+- Retry Storm · ×1
+- Says More Than It Does · ×1
+- Says One But Contains Many · ×1
+- Scattered Functionality · ×1
+- Set Method Returns · ×1
+- Shared Persistence · ×1
+- Sleepy Test · ×1
+- Smurf Naming Convention · ×1
+- Specificity Wars · ×1
+- Stovepipe Enterprise · ×1
+- Stringly Typed · ×1
+- Suspicious Comment · ×1
+- Tag Soup · ×1
+- The Liar · ×1
+- The Local Hero · ×1
+- The Mockery · ×1
+- Training / Evaluation Mode Improper Toggling · ×1
+- UI Overdraw · ×1
+- Undoing Styles · ×1
+- Unknown Test · ×1
+- Unnecessary Iteration · ×1
+- Unrestricted IP Address · ×1
+- Unstable Dependency · ×1
+- Unutilized Abstraction · ×1
+- Use of HTTP without TLS · ×1
+- Use of Weak Cryptography Algorithms · ×1
+- Wide Hierarchy · ×1
+- Wrong Cuts · ×1
+
+## database · Name a database
+- Bank Street Filer · ×1
+- Cardbox · ×1
+- Couchbase Lite · ×1
+- DB Master · ×1
+- DM · ×1
+- DMS-1100 · ×1
+- Dameng · ×1
+- HighGo · ×1
+- Hive · ×1
+- IDS/II · ×1
+- Isar · ×1
+- PFS:File · ×1
+- Peloton · ×1
+- Postgres Pro · ×1
+- RapidFile · ×1
+- ScarletDME · ×1
+- ShenTong · ×1
+- System 1022 · ×1
+- VAX DBMS · ×1
+- VP-Info · ×1
+- WatermelonDB · ×1
+- Zilliz Cloud · ×1
+
+## documentation-generator · Name a documentation generator
+- API Documenter · ×1
+- API Extractor · ×1
+- AutoGSDoc · ×1
+- DelphiCodeToDoc · ×1
+- Dgeni · ×1
+- DocFlex/Javadoc · ×1
+- Doctave · ×1
+- Document! X · ×1
+- Docus · ×1
+- Docz · ×1
+- Fumadocs · ×1
+- Help & Manual · ×1
+- HelpNDoc · ×1
+- HonKit · ×1
+- Literate.jl · ×1
+- MadCap Flare · ×1
+- Marginalia · ×1
+- Nextra · ×1
+- Quarkdown · ×1
+- RapiDoc · ×1
+- React Styleguidist · ×1
+- Retype · ×1
+- Rocco · ×1
+- SassDoc · ×1
+- Shocco · ×1
+- Spectacle · ×1
+- Sphinx-Gallery · ×1
+- Spring REST Docs · ×1
+- Stoplight Elements · ×1
+- Vocs · ×1
+- Writerside · ×1
+- Zensical · ×1
+- ansible-doctor · ×1
+- dumi · ×1
+- handsdown · ×1
+- helm-docs · ×1
+- jsdoc-to-markdown · ×1
+- lazydocs · ×1
+- pkgdown · ×1
+- portray · ×1
+- postgresql_autodoc · ×1
+- raml2html · ×1
+- shdoc · ×1
+- terraform-docs · ×1
+
+## fft-algorithm · Name an FFT algorithm
+- AAFFT · ×1
+- Additive FFT · ×1
+- Bergland real FFT · ×1
+- Binary-exchange FFT · ×1
+- Binary-exchange algorithm · ×1
+- Burrus-Eschenbacher algorithm · ×1
+- Cantor's additive FFT · ×1
+- Circle FFT · ×1
+- Dutt-Rokhlin algorithm · ×1
+- ECFFT · ×1
+- Exponential of semicircle NUFFT · ×1
+- FFAST · ×1
+- FMM-FFT · ×1
+- Fractional fast Fourier transform · ×1
+- Frobenius FFT · ×1
+- Gao-Mateer FFT · ×1
+- Gauss's FFT · ×1
+- Good's algorithm · ×1
+- Greengard-Lee NUFFT · ×1
+- Hopping DFT · ×1
+- Kolba-Parks algorithm · ×1
+- Lin-Chung-Han FFT · ×1
+- Markel's pruned FFT · ×1
+- Min-max NUFFT · ×1
+- Modulated sliding DFT · ×1
+- Nearly optimal sparse Fourier transform · ×1
+- Non-uniform fast Fourier transform · ×1
+- Nonuniform FFT · ×1
+- Pencil decomposition FFT · ×1
+- Polar FFT · ×1
+- Pseudo-polar FFT · ×1
+- R-FFAST · ×1
+- Radix-2/8 split-radix FFT · ×1
+- Radix-2^3 FFT · ×1
+- Recursive cyclotomic factorization · ×1
+- Runge-König algorithm · ×1
+- SOI FFT · ×1
+- Singleton's FFT · ×1
+- Skinner's pruned FFT · ×1
+- Slab decomposition FFT · ×1
+- Sliding Goertzel · ×1
+- Sorensen real-valued split-radix FFT · ×1
+- Split vector-radix FFT · ×1
+- Truncated Fourier transform · ×1
+
+## historical-cipher · Name a historical cipher
+- 5-UCO · ×1
+- Albam · ×1
+- Atbah · ×1
+- CORAL · ×1
+- Cadenus · ×1
+- Cadenus cipher · ×1
+- Cipher disk · ×1
+- Grandpré cipher · ×1
+- Gromark · ×1
+- Gromark cipher · ×1
+- KG-13 · ×1
+- KW-7 · ×1
+- KY-28 · ×1
+- KY-8 · ×1
+- KY-9 · ×1
+- Mexican Army cipher disk · ×1
+- Nicodemus · ×1
+- Nomenclator · ×1
+- Orange · ×1
+- Quagmire · ×1
+- Quagmire III · ×1
+- Ragbaby · ×1
+- Ragbaby cipher · ×1
+- Saint-Cyr slide · ×1
+- Swagman · ×1
+- Swagman cipher · ×1
+- Templar cipher · ×1
+- Type 97 Typewriter · ×1
+
+## linux-sysctl-key · Name a Linux sysctl key
+- abi.cp15_barrier · ×1
+- abi.riscv_v_default_allow · ×1
+- abi.setend · ×1
+- abi.sme_default_vector_length · ×1
+- abi.sve_default_vector_length · ×1
+- abi.swp · ×1
+- abi.tagged_addr_disabled · ×1
+- dev.cdrom.check_media · ×1
+- dev.cdrom.info · ×1
+- dev.i915.oa_max_sample_rate · ×1
+- dev.i915.perf_stream_paranoid · ×1
+- dev.tty.legacy_tiocsti · ×1
+- fs.aio-nr · ×1
+- fs.dir-notify-enable · ×1
+- fs.fuse.max_pages_limit · ×1
+- fs.lease-break-time · ×1
+- fs.leases-enable · ×1
+- fs.mqueue.msgsize_max · ×1
+- fs.mqueue.queues_max · ×1
+- fs.nfs.nlm_grace_period · ×1
+- fs.nfs.nlm_tcpport · ×1
+- fs.overflowuid · ×1
+- fs.xfs.error_level · ×1
+- fs.xfs.inherit_noatime · ×1
+- fs.xfs.panic_mask · ×1
+- fs.xfs.rotorstep · ×1
+- fs.xfs.xfssyncd_centisecs · ×1
+- kernel.keys.gc_delay · ×1
+- kernel.keys.maxkeys · ×1
+- kernel.keys.root_maxbytes · ×1
+- kernel.random.boot_id · ×1
+- kernel.random.entropy_avail · ×1
+- kernel.random.uuid · ×1
+- kernel.seccomp.actions_avail · ×1
+- kernel.seccomp.actions_logged · ×1
+- net.bridge.bridge-nf-call-ip6tables · ×1
+- net.bridge.bridge-nf-call-iptables · ×1
+- net.core.bpf_jit_harden · ×1
+- net.core.busy_read · ×1
+- net.core.dev_weight · ×1
+- net.core.rps_sock_flow_entries · ×1
+- net.ipv4.conf.all.accept_source_route · ×1
+- net.ipv4.conf.all.arp_announce · ×1
+- net.ipv4.conf.all.arp_ignore · ×1
+- net.ipv4.conf.all.log_martians · ×1
+- net.ipv4.conf.all.proxy_arp · ×1
+- net.ipv4.conf.all.route_localnet · ×1
+- net.ipv4.conf.all.rp_filter · ×1
+- net.ipv4.conf.all.send_redirects · ×1
+- net.ipv4.neigh.default.base_reachable_time_ms · ×1
+- net.ipv4.neigh.default.gc_thresh1 · ×1
+- net.ipv4.tcp_window_scaling · ×1
+- net.ipv6.anycast_src_echo_reply · ×1
+- net.ipv6.auto_flowlabels · ×1
+- net.ipv6.bindv6only · ×1
+- net.ipv6.conf.all.accept_ra · ×1
+- net.ipv6.conf.all.disable_ipv6 · ×1
+- net.ipv6.conf.all.forwarding · ×1
+- net.ipv6.conf.all.use_tempaddr · ×1
+- net.ipv6.fib_multipath_hash_policy · ×1
+- net.ipv6.flowlabel_consistency · ×1
+- net.ipv6.icmp.ratelimit · ×1
+- net.ipv6.idgen_retries · ×1
+- net.ipv6.ip_nonlocal_bind · ×1
+- net.ipv6.route.gc_thresh · ×1
+- net.ipv6.seg6_flowlabel · ×1
+- net.mpls.platform_labels · ×1
+- net.mptcp.add_addr_timeout · ×1
+- net.mptcp.checksum_enabled · ×1
+- net.mptcp.enabled · ×1
+- net.mptcp.scheduler · ×1
+- net.netfilter.nf_conntrack_acct · ×1
+- net.netfilter.nf_conntrack_buckets · ×1
+- net.netfilter.nf_conntrack_checksum · ×1
+- net.netfilter.nf_conntrack_count · ×1
+- net.netfilter.nf_conntrack_events · ×1
+- net.netfilter.nf_conntrack_helper · ×1
+- net.netfilter.nf_conntrack_log_invalid · ×1
+- net.netfilter.nf_conntrack_tcp_be_liberal · ×1
+- net.netfilter.nf_conntrack_tcp_loose · ×1
+- net.netfilter.nf_conntrack_tcp_timeout_established · ×1
+- net.netfilter.nf_conntrack_timestamp · ×1
+- net.sctp.addip_enable · ×1
+- net.sctp.auth_enable · ×1
+- net.sctp.hb_interval · ×1
+- net.sctp.rto_initial · ×1
+- net.unix.max_dgram_qlen · ×1
+- sunrpc.rpc_debug · ×1
+- sunrpc.tcp_slot_table_entries · ×1
+- vm.cmm_pages · ×1
+- vm.cmm_timeout · ×1
+
+## linux-system-call · Name a Linux system call
+- atomic_barrier · ×1
+- kern_features · ×1
+- old_adjtimex · ×1
+- osf_getdirentries · ×1
+- osf_getsysinfo · ×1
+- osf_mount · ×1
+- osf_select · ×1
+- osf_setsysinfo · ×1
+- osf_sigprocmask · ×1
+- osf_statfs · ×1
+- osf_usleep_thread · ×1
+- osf_utsname · ×1
+- riscv_hwprobe · ×1
+
+## logging-library · Name a logging library
+- Analog · ×1
+- ELMAH · ×1
+- KLogger · ×1
+- Kermit · ×1
+- LibLog · ×1
+- Logary · ×1
+- Logging Application Block · ×1
+- Lograge · ×1
+- Logs (OCaml) · ×1
+- MinLog · ×1
+- NSLogger · ×1
+- Napier · ×1
+- Pantheios · ×1
+- Willow · ×1
+- binlog · ×1
+- bole · ×1
+- co-log · ×1
+- defmt · ×1
+- fast-logger · ×1
+- fmtlog · ×1
+- go-logging · ×1
+- js-logger · ×1
+- log.c · ×1
+- log4cats · ×1
+- log4php · ×1
+- loguru (C++) · ×1
+- logxi · ×1
+- npmlog · ×1
+- onelog · ×1
+- pretty_env_logger · ×1
+- reckless · ×1
+- roarr · ×1
+- simple_logger · ×1
+- spdlog-rs · ×1
+
+## memory-allocator · Name a memory allocator
+- AllocSet · ×1
+- Fibonacci buddy · ×1
+- FreeGuard · ×1
+- FreeRTOS heap_5 · ×1
+- Guarder · ×1
+- Halloc · ×1
+- IsoHeap · ×1
+- Kingsley malloc · ×1
+- LRMalloc · ×1
+- LTalloc · ×1
+- NT Heap · ×1
+- OffsetAllocator · ×1
+- Ouroboros · ×1
+- ScatterAlloc · ×1
+- SlimGuard · ×1
+- TBBmalloc · ×1
+- XMalloc · ×1
+- Zig GeneralPurposeAllocator · ×1
+- address-ordered first fit · ×1
+- binary buddy · ×1
+- binary buddy system · ×1
+- boundary tag method · ×1
+- bsdmalloc · ×1
+- bumpalo · ×1
+- double buddy · ×1
+- embedded-alloc · ×1
+- emmalloc · ×1
+- ffmalloc · ×1
+- good-fit · ×1
+- heap_1 · ×1
+- heap_2 · ×1
+- heap_5 · ×1
+- kalloc · ×1
+- kmem · ×1
+- libmalloc · ×1
+- libpas · ×1
+- linked_list_allocator · ×1
+- lockfree-malloc · ×1
+- lwmem · ×1
+- magazine layer · ×1
+- magazine malloc · ×1
+- mallocMC · ×1
+- mapmalloc · ×1
+- memheap · ×1
+- memsys5 · ×1
+- mozjemalloc · ×1
+- mtmalloc · ×1
+- nano malloc · ×1
+- nano malloc zone · ×1
+- newlib nano-malloc · ×1
+- nginx slab allocator · ×1
+- oldmalloc · ×1
+- sequential fit · ×1
+- sys_heap · ×1
+- talc · ×1
+- tinyalloc · ×1
+- uClibc malloc-simple · ×1
+- uClibc malloc-standard · ×1
+- wee_alloc · ×1
+- weighted buddy · ×1
+- weighted buddy system · ×1
+- xzone malloc · ×1
+
+## memory-consistency-model · Name a memory consistency model
+- .NET memory model · ×1
+- C++20 memory model · ×1
+- Chapel memory consistency model · ×1
+- DRFx · ×1
+- Dag consistency · ×1
+- Delta consistency · ×1
+- Flowing model · ×1
+- GAM · ×1
+- IBM 370 memory model · ×1
+- IBM System/370 memory model · ×1
+- Kotlin memory model · ×1
+- MIPS memory model · ×1
+- MPI RMA memory model · ×1
+- Metal memory model · ×1
+- Modular relaxed dependencies · ×1
+- ORC11 · ×1
+- OpenSHMEM memory model · ×1
+- PA-RISC memory model · ×1
+- PLpc · ×1
+- POP model · ×1
+- PTSO · ×1
+- Pomsets with preconditions · ×1
+- Promising 2.0 · ×1
+- Promising-ARM · ×1
+- SYCL memory model · ×1
+- Strong release-acquire · ×1
+- Titanium memory model · ×1
+- WMM · ×1
+- WeakestMO · ×1
+- WebGPU memory model · ×1
+- local DRF · ×1
+- properly labeled · ×1
+- view-based consistency · ×1
+
+## monitoring-system · Name a monitoring system
+- AWS X-Ray · ×1
+- Alibaba CloudMonitor · ×1
+- Amazon Managed Service for Prometheus · ×1
+- Application Insights · ×1
+- Atlas · ×1
+- Azure Log Analytics · ×1
+- BMC Patrol · ×1
+- Beszel · ×1
+- Borgmon · ×1
+- CA Unicenter · ×1
+- CAT · ×1
+- Canopy · ×1
+- Chronosphere · ×1
+- Coroot · ×1
+- Cortex · ×1
+- Crashlytics · ×1
+- Dapper · ×1
+- DeepFlow · ×1
+- Errbit · ×1
+- Freshping · ×1
+- GlitchTip · ×1
+- Google Cloud Trace · ×1
+- Grafana Mimir · ×1
+- Grafana Tempo · ×1
+- HyperDX · ×1
+- IBM Cloud Monitoring · ×1
+- M3 · ×1
+- Mezmo · ×1
+- MonALISA · ×1
+- Monarch · ×1
+- NetIQ AppManager · ×1
+- OCI Monitoring · ×1
+- Open-Falcon · ×1
+- OpenObserve · ×1
+- Pixie · ×1
+- Scuba · ×1
+- Site24x7 · ×1
+- Spong · ×1
+- SunNet Manager · ×1
+- Supermon · ×1
+- Thanos · ×1
+- TrackJS · ×1
+
+## music-software · Name a music-making program
+- ACE Studio · ×1
+- AUM · ×1
+- Addictive Drums · ×1
+- Amped Studio · ×1
+- Arkos Tracker · ×1
+- Bars & Pipes · ×1
+- Battery · ×1
+- BeatMaker 3 · ×1
+- C-Lab Creator · ×1
+- CheeseCutter · ×1
+- Drambo · ×1
+- EZdrummer · ×1
+- Electroplankton · ×1
+- Estuary · ×1
+- Figure · ×1
+- GoatTracker · ×1
+- JummBox · ×1
+- Loopy Pro · ×1
+- MPC Beats · ×1
+- MPC Software · ×1
+- Mario Paint · ×1
+- Mercury · ×1
+- Music (Jester Interactive) · ×1
+- Music-X · ×1
+- Music: Music Creation for the PlayStation · ×1
+- NEUTRINO · ×1
+- NanoStudio · ×1
+- Nanoloop · ×1
+- Nexus · ×1
+- Online Sequencer · ×1
+- OpenUtau · ×1
+- Phase Plant · ×1
+- Piapro Studio · ×1
+- Pigments · ×1
+- Pixelh8 Music Tech · ×1
+- Renardo · ×1
+- Repro · ×1
+- Rytmik · ×1
+- SID-Wizard · ×1
+- Sequencer Plus · ×1
+- Steinberg Pro-24 · ×1
+- Superior Drummer · ×1
+- Synthesizer V · ×1
+- TAL-U-NO-LX · ×1
+- The Music Studio · ×1
+- Trilian · ×1
+- UTAU · ×1
+- UltraBox · ×1
+- VOCALOID Editor · ×1
+- Vortex Tracker II · ×1
+- Zebra2 · ×1
+- hUGETracker · ×1
+- iMaschine · ×1
+- klystrack · ×1
+- openDAW · ×1
+
+## operating-system · Name an operating system
+- ArceOS · ×1
+- Arrakis · ×1
+- CardOS · ×1
+- ClickOS · ×1
+- Comware · ×1
+- Corey · ×1
+- DISPAK · ×1
+- Diversi-DOS · ×1
+- DragonOS · ×1
+- Drawbridge · ×1
+- Dubna monitor system · ×1
+- Hermit · ×1
+- HermitCore · ×1
+- Kinibi · ×1
+- MultiDOS · ×1
+- MyDOS · ×1
+- OP-TEE · ×1
+- OS RV · ×1
+- QSEE · ×1
+- RAFOS · ×1
+- STARCOS · ×1
+- TencentOS Tiny · ×1
+- Unikraft · ×1
+- scmRTOS · ×1
+
+## payment-system · Name a payment system
+- Agent Payments Protocol · ×1
+- Agentic Commerce Protocol · ×1
+- BAHTNET · ×1
+- BI-FAST · ×1
+- BI-RTGS · ×1
+- BOJ-NET · ×1
+- BOK-Wire+ · ×1
+- Bakong · ×1
+- BankAxept · ×1
+- CAFE · ×1
+- Chipknip · ×1
+- CyberCoin · ×1
+- Cyclos · ×1
+- DCash · ×1
+- Drex · ×1
+- DuitNow · ×1
+- EMVCo QR · ×1
+- Express Elixir · ×1
+- ICOCA · ×1
+- JAM-DEX · ×1
+- L402 · ×1
+- Lynx · ×1
+- Mastercard Agent Pay · ×1
+- MicroMint · ×1
+- NetCash · ×1
+- NetCheque · ×1
+- PASMO · ×1
+- Payum · ×1
+- Project Nexus · ×1
+- RITS · ×1
+- RIX · ×1
+- SAMOS · ×1
+- SIC · ×1
+- SORBNET2 · ×1
+- Sand Dollar · ×1
+- Swiss Interbank Clearing · ×1
+- Visa Intelligent Commerce · ×1
+- Web Monetization · ×1
+- eNaira · ×1
+- iKP · ×1
+
+## penetration-testing-tool · Name a penetration testing tool
+- AADInternals · ×1
+- AntSword · ×1
+- Behinder · ×1
+- Certify · ×1
+- CloudBrute · ×1
+- CloudFox · ×1
+- Counterfit · ×1
+- Cycript · ×1
+- Detectify · ×1
+- GATTacker · ×1
+- Goby · ×1
+- Godzilla · ×1
+- GraphRunner · ×1
+- InsightAppSec · ×1
+- Intruder · ×1
+- MicroBurst · ×1
+- Nighthawk · ×1
+- PentAGI · ×1
+- PyRIT · ×1
+- Qualys VMDR · ×1
+- SafetyKatz · ×1
+- SharpDPAPI · ×1
+- SharpUp · ×1
+- SharpView · ×1
+- Stormspotter · ×1
+- Strix · ×1
+- Universal Radio Hacker · ×1
+- WebInspect · ×1
+- Whisker · ×1
+- Yakit · ×1
+- jadx · ×1
+- pywhisker · ×1
+
+## profiler · Name a profiler
+- 0x · ×1
+- ANTS Performance Profiler · ×1
+- ATOM · ×1
+- AlgoProf · ×1
+- Amazon CodeGuru Profiler · ×1
+- Android Studio Profiler · ×1
+- Caliper · ×1
+- Clinic.js · ×1
+- Coz · ×1
+- DCPI · ×1
+- DJXPerf · ×1
+- Elastic Universal Profiling · ×1
+- Google Cloud Profiler · ×1
+- Google-Wide Profiling · ×1
+- NVIDIA Nsight Graphics · ×1
+- Open|SpeedShop · ×1
+- PIX · ×1
+- Paradyn · ×1
+- Prodfiler · ×1
+- QPT · ×1
+- RAD Telemetry · ×1
+- Radeon GPU Profiler · ×1
+- SciTech .NET Memory Profiler · ×1
+- Simpleperf · ×1
+- Snapdragon Profiler · ×1
+- SpeedShop · ×1
+- Strobelight · ×1
+- Unreal Insights · ×1
+- Whodunit · ×1
+- easy_profiler · ×1
+- gProfiler · ×1
+- honest-profiler · ×1
+- microprofile · ×1
+- mpiP · ×1
+
+## shading-technique · Name a shading technique
+- Christensen-Burley · ×1
+- Marschner hair model · ×1
+- ReSTIR GI · ×1
+- Torrance-Sparrow model · ×1
+- Ward model · ×1
+- X-Toon · ×1
+- contact shadows · ×1
+- decoupled shading · ×1
+- deferred texturing · ×1
+- dipole approximation · ×1
+- dipole diffusion · ×1
+- distance field ambient occlusion · ×1
+- dual scattering · ×1
+- dynamic diffuse global illumination · ×1
+- energy redistribution path tracing · ×1
+- exponential shadow maps · ×1
+- exponential variance shadow maps · ×1
+- gradient-domain path tracing · ×1
+- ground-truth ambient occlusion · ×1
+- irradiance volumes · ×1
+- light space perspective shadow maps · ×1
+- line-sweep ambient obscurance · ×1
+- manifold exploration · ×1
+- moment shadow mapping · ×1
+- multi-resolution screen-space ambient occlusion · ×1
+- multi-scale volumetric obscurance · ×1
+- perspective shadow maps · ×1
+- photon beam diffusion · ×1
+- pre-integrated skin shading · ×1
+- primary sample space Metropolis light transport · ×1
+- progressive photon mapping · ×1
+- radiance cascades · ×1
+- ramp shading · ×1
+- random walk subsurface scattering · ×1
+- ray-traced shadows · ×1
+- scalable ambient obscurance · ×1
+- screen-space subsurface scattering · ×1
+- signed distance field global illumination · ×1
+- stippling · ×1
+- stochastic progressive photon mapping · ×1
+- surfel global illumination · ×1
+- texture-space diffusion · ×1
+- trapezoidal shadow maps · ×1
+- vertex connection and merging · ×1
+- voxel ambient occlusion · ×1
+
+## sigint-codename · Name a leaked NSA or GCHQ program codename
+- AUTOASSOC · ×1
+- BANANAGLEE · ×1
+- BENIGNCERTAIN · ×1
+- BLATSTING · ×1
+- BUZZDIRECTION · ×1
+- CHANGELING · ×1
+- CLEAN SWEEP · ×1
+- CONVEYANCE · ×1
+- DEWDROP · ×1
+- EARLYSHOVEL · ×1
+- EBBISLAND · ×1
+- ECHOWRECKER · ×1
+- ELIGIBLEBACHELOR · ×1
+- ELIGIBLECANDIDATE · ×1
+- ENVISIONCOLLISION · ×1
+- ESCALATEPLOWMAN · ×1
+- EXTREMEPARR · ×1
+- FALLOUT · ×1
+- GESTATOR · ×1
+- GHOSTHUNTER · ×1
+- GHOSTWOLF · ×1
+- GILGAMESH · ×1
+- HAVOK · ×1
+- MARBLED GECKO · ×1
+- MINIATURE HERO · ×1
+- NOPEN · ×1
+- OCTAVE · ×1
+- PITCHIMPAIR · ×1
+- QUANTUMBOT · ×1
+- QUANTUMDNS · ×1
+- QUANTUMSMACKDOWN · ×1
+- RAMPART-I · ×1
+- RAMPART-M · ×1
+- RAMPART-T · ×1
+- SALVAGERABBIT · ×1
+- SKIDROWE · ×1
+- SLIPSTREAM · ×1
+- SOCIAL ANTHROPOID · ×1
+- SPRING BISHOP · ×1
+- STOICSURGEON · ×1
+- SWAMP DONKEY · ×1
+- TRANSIENT THURIBLE · ×1
+- UNDERPASS · ×1
+- VICTORYDANCE · ×1
+- WARPATH · ×1
+
+## software-metric · Name a software metric
+- Access to foreign data · ×1
+- All-uses coverage · ×1
+- Attribute inheritance factor · ×1
+- Boolean expression complexity · ×1
+- Bus factor · ×1
+- CRAP score · ×1
+- Change entropy · ×1
+- Class fan-out complexity · ×1
+- Code age · ×1
+- Code ownership · ×1
+- Cumulative Layout Shift · ×1
+- FIT rate · ×1
+- First Contentful Paint · ×1
+- First Input Delay · ×1
+- First Meaningful Paint · ×1
+- Flow time · ×1
+- IFPUG function points · ×1
+- IOPS · ×1
+- Interaction to Next Paint · ×1
+- MTTA · ×1
+- Mean time to acknowledge · ×1
+- Multiple condition coverage · ×1
+- NESMA function points · ×1
+- Non-commenting source statements · ×1
+- Region coverage · ×1
+- Relative code churn · ×1
+- SQALE index · ×1
+- SQALE rating · ×1
+- Speed Index · ×1
+- Sum of coupling · ×1
+- Temporal coupling · ×1
+- Time to Interactive · ×1
+- Total Blocking Time · ×1
+- Weight of class · ×1
+- cost performance index · ×1
+- cost variance · ×1
+- data access metric · ×1
+- defect injection rate · ×1
+- defect rejection ratio · ×1
+- error budget burn rate · ×1
+- failed deployment recovery time · ×1
+- flow load · ×1
+- flow velocity · ×1
+- loop coverage · ×1
+- parameter value coverage · ×1
+- phase containment effectiveness · ×1
+- probability of failure on demand · ×1
+- queries per second · ×1
+- reliability rating · ×1
+- remediation effort · ×1
+- schedule performance index · ×1
+- schedule variance · ×1
+- security rating · ×1
+- unadjusted function points · ×1
+- work in progress · ×1
+- work item age · ×1
+
+## static-analysis-tool · Name a static analysis tool
+- 2LS · ×1
+- Aderyn · ×1
+- Amandroid · ×1
+- AndroBugs · ×1
+- Androguard · ×1
+- DroidSafe · ×1
+- Ethlint · ×1
+- IccTA · ×1
+- MadMax · ×1
+- Mariana Trench · ×1
+- MobSF · ×1
+- Mythril · ×1
+- NilAway · ×1
+- Oyente · ×1
+- Periphery · ×1
+- QARK · ×1
+- SMACK · ×1
+- Securify · ×1
+- SmartCheck · ×1
+- SpyGlass · ×1
+- Tailor · ×1
+- Terrascan · ×1
+- Vandal · ×1
+- Verible · ×1
+- exhaustive · ×1
+- sqlcheck · ×1
+- svlint · ×1
+
+## texture-compression-format · Name a texture compression format
+- 3Dc+ · ×1
+- BCPack · ×1
+- BTC · ×1
+- Block-Compressed Features · ×1
+- CCS · ×1
+- CTX1 · ×1
+- DCC · ×1
+- DXT3A · ×1
+- DXV · ×1
+- ETC1A4 · ×1
+- GST · ×1
+- Hap · ×1
+- Narrow Channel Compression · ×1
+- Neural Texture Block Compression · ×1
+- NotchLC · ×1
+- PVRIC · ×1
+- PowerVR VQ · ×1
+- RGBD · ×1
+- RXGB · ×1
+- TREC · ×1
+- Tex4x4 · ×1
+- Texture Set Neural Compression · ×1
+- UBWC · ×1
+- VQ · ×1
+- VQ texture compression · ×1
+- VTC · ×1
+- XUASTC LDR · ×1
+
+## time-series-database · Name a time-series database
+- Alibaba Cloud TSDB · ×1
+- ArcticDB · ×1
+- ByteSeries · ×1
+- CnosDB · ×1
+- Exaquantum · ×1
+- FactoryTalk Historian · ×1
+- FlashDB · ×1
+- GaussDB(for Influx) · ×1
+- Heracles · ×1
+- Hosted Graphite · ×1
+- InfoPlus.21 · ×1
+- KWDB · ×1
+- LittleTable · ×1
+- MarketStore · ×1
+- NetData dbengine · ×1
+- OneTick · ×1
+- Oracle TimeSeries · ×1
+- Peregreen · ×1
+- Shakti · ×1
+- TempoDB · ×1
+- Tencent CTSDB · ×1
+- TimeUnion · ×1
+- Vhayu Velocity · ×1
+- eDNA · ×1
+- tstorage · ×1
+
+## typeface · Name a font or typeface
+- 28 Days Later · ×1
+- Airbnb Cereal · ×1
+- Amazon Ember · ×1
+- Aniron · ×1
+- Antykwa Toruńska · ×1
+- Apercu · ×1
+- Atlas Grotesk · ×1
+- Avara · ×1
+- BBC Reith · ×1
+- Baby Teeth · ×1
+- Basteleur · ×1
+- Bera Mono · ×1
+- Bleeding Cowboys · ×1
+- Block Up · ×1
+- Bottleneck · ×1
+- Calibre · ×1
+- Cartograph CF · ×1
+- Chirp · ×1
+- Chopin Script · ×1
+- Circular · ×1
+- Comic Code · ×1
+- Countdown · ×1
+- Dank Mono · ×1
+- Dina · ×1
+- Fluxisch Else · ×1
+- Frankfurter · ×1
+- GT America · ×1
+- GT Walsheim · ×1
+- Gigi · ×1
+- Gintronic · ×1
+- Grandview · ×1
+- Happy Times at the IKOB · ×1
+- Harry P · ×1
+- IBM VGA · ×1
+- Intel Clear · ×1
+- Iwona · ×1
+- Karrik · ×1
+- Kp-Fonts · ×1
+- Kurier · ×1
+- MiSans · ×1
+- Minecraftia · ×1
+- MonoLisa · ×1
+- Netflix Sans · ×1
+- Phosphate · ×1
+- PingFang · ×1
+- Pricedown · ×1
+- Pump · ×1
+- Ravie · ×1
+- Ringbearer · ×1
+- SamsungOne · ×1
+- Seaford · ×1
+- Sharp Grotesk · ×1
+- Shatter · ×1
+- Skeena · ×1
+- Star Jedi · ×1
+- Sun 12x22 · ×1
+- Söhne · ×1
+- Tenorite · ×1
+- Terminal Grotesque · ×1
+- Tewi · ×1
+- Tiempos · ×1
+- Uber Move · ×1
+- Venturis ADF · ×1
+- Viner Hand ITC · ×1
+- Waltograph · ×1
+- YouTube Sans · ×1
+
+## video-game-console-1990s · Name a video game console from the 1990s
+- CPS Changer · ×1
+- Capcom Power System Changer · ×1
+- Dendy · ×1
+- Golden China · ×1
+- Koei PasoGo · ×1
+- Konami Picno · ×1
+- Pegasus · ×1
+- PolyStation · ×1
+- Sega Multi-Mega · ×1
+- Subor · ×1
+- Wondermega · ×1
+- Yamaha Copera · ×1
+
+## xr-headset · Name a VR or AR headset
+- Atheer AiR Glasses · ×1
+- BAE Striker · ×1
+- Baofeng Mojing · ×1
+- Durovis Dive · ×1
+- Elbit DASH · ×1
+- Even Realities G1 · ×1
+- Everysight Maverick · ×1
+- Everysight Raptor · ×1
+- F-35 Gen III HMDS · ×1
+- F-35 HMDS · ×1
+- FORM Smart Swim Goggles · ×1
+- Freefly VR · ×1
+- Garmin Varia Vision · ×1
+- Gentex Scorpion · ×1
+- Halliday · ×1
+- Holocake · ×1
+- Holocake 2 · ×1
+- Homido · ×1
+- IHADSS · ×1
+- INMO Air · ×1
+- Iristick · ×1
+- JHMCS · ×1
+- Joint Helmet Mounted Cueing System · ×1
+- Kaiser ProView · ×1
+- LEEP Cyberface · ×1
+- Lenovo ThinkReality A3 · ×1
+- MAD Gaze · ×1
+- MeganeX · ×1
+- Meizu MYVU · ×1
+- Mirror Lake · ×1
+- Nolo · ×1
+- Nolo Sonic · ×1
+- OPPO Air Glass · ×1
+- Optinvent ORA · ×1
+- Philips Scuba · ×1
+- Private Eye · ×1
+- RealWear HMT-1 · ×1
+- RealWear Navigator · ×1
+- Recon Jet · ×1
+- Recon Snow2 · ×1
+- Scorpion HMCS · ×1
+- Sensics piSight · ×1
+- Sensics zSight · ×1
+- Shiftall MeganeX · ×1
+- Skully AR-1 · ×1
+- Sony SmartEyeglass · ×1
+- Starburst · ×1
+- Striker · ×1
+- Super Cockpit · ×1
+- Thales Scorpion · ×1
+- Thales TopOwl · ×1
+- ThirdEye Gen X2 · ×1
+- ThirdEye X2 · ×1
+- TopOwl · ×1
+- Toshiba dynaEdge · ×1
+- VCASS · ×1
+- VR Box · ×1
+- VictorMaxx CyberMaxx · ×1
+- VictorMaxx StuntMaster · ×1
+- View-Master VR · ×1
+- Virtual Research V8 · ×1
+- Virtuality Visette · ×1
+- iQIYI Qiyu · ×1
+- n-Vision Datavisor · ×1

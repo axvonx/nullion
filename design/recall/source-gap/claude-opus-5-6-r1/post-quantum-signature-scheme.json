@@ -1,0 +1,572 @@
+{
+ "cid": "post-quantum-signature-scheme",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "NIST additional-signature on-ramp submissions (2023)",
+   "why": "liboqs implements only a handful of the 40 round-1 candidates, and most have no Wikipedia article.",
+   "answers": [
+    {
+     "name": "HAETAE",
+     "aliases": []
+    },
+    {
+     "name": "MQOM",
+     "aliases": [
+      "MQ on my Mind"
+     ]
+    },
+    {
+     "name": "SDitH",
+     "aliases": [
+      "SD-in-the-Head",
+      "Syndrome Decoding in the Head"
+     ]
+    },
+    {
+     "name": "PERK",
+     "aliases": []
+    },
+    {
+     "name": "RYDE",
+     "aliases": []
+    },
+    {
+     "name": "MiRitH",
+     "aliases": [
+      "MinRank in the Head"
+     ]
+    },
+    {
+     "name": "QR-UOV",
+     "aliases": [
+      "QRUOV"
+     ]
+    },
+    {
+     "name": "MEDS",
+     "aliases": [
+      "Matrix Equivalence Digital Signature"
+     ]
+    },
+    {
+     "name": "Raccoon",
+     "aliases": []
+    },
+    {
+     "name": "SQUIRRELS",
+     "aliases": [
+      "Squirrels signature"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/Projects/pqc-dig-sig/round-1-additional-signatures",
+     "path": "",
+     "why": "official list of all 40 candidates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pqshield.github.io/nist-sigs-zoo/",
+     "path": "",
+     "why": "comparison table of on-ramp schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Original NIST PQC submissions (2017) that were dropped",
+   "why": "liboqs removes eliminated or broken schemes from its current tree, and Wikipedia rarely covers the losers.",
+   "answers": [
+    {
+     "name": "qTESLA",
+     "aliases": []
+    },
+    {
+     "name": "MQDSS",
+     "aliases": []
+    },
+    {
+     "name": "LUOV",
+     "aliases": [
+      "Lifted Unbalanced Oil and Vinegar"
+     ]
+    },
+    {
+     "name": "Gui",
+     "aliases": []
+    },
+    {
+     "name": "HiMQ-3",
+     "aliases": [
+      "HiMQ3"
+     ]
+    },
+    {
+     "name": "DualModeMS",
+     "aliases": []
+    },
+    {
+     "name": "Gravity-SPHINCS",
+     "aliases": [
+      "Gravity SPHINCS"
+     ]
+    },
+    {
+     "name": "pqNTRUSign",
+     "aliases": []
+    },
+    {
+     "name": "WalnutDSA",
+     "aliases": [
+      "Walnut"
+     ]
+    },
+    {
+     "name": "RaCoSS",
+     "aliases": [
+      "Random Code-based Signature Scheme"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization/round-1-submissions",
+     "path": "",
+     "why": "official round-1 submission list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization",
+     "path": "",
+     "why": "tables of candidates by round and type"
+    }
+   ]
+  },
+  {
+   "kind": "Hash-based one-time, few-time and early many-time schemes",
+   "why": "These building blocks and academic predecessors are not standalone entries in a library's signature directory, and most lack their own Wikipedia page.",
+   "answers": [
+    {
+     "name": "Winternitz one-time signature",
+     "aliases": [
+      "WOTS",
+      "W-OTS",
+      "Winternitz signature"
+     ]
+    },
+    {
+     "name": "WOTS+",
+     "aliases": [
+      "W-OTS+"
+     ]
+    },
+    {
+     "name": "HORS",
+     "aliases": [
+      "Hash to Obtain Random Subset"
+     ]
+    },
+    {
+     "name": "HORST",
+     "aliases": [
+      "HORS with trees"
+     ]
+    },
+    {
+     "name": "FORS",
+     "aliases": [
+      "Forest of Random Subsets"
+     ]
+    },
+    {
+     "name": "BiBa",
+     "aliases": [
+      "Bins and Balls signature"
+     ]
+    },
+    {
+     "name": "GMSS",
+     "aliases": [
+      "Generalized Merkle Signature Scheme"
+     ]
+    },
+    {
+     "name": "CMSS",
+     "aliases": []
+    },
+    {
+     "name": "XMSS^MT",
+     "aliases": [
+      "XMSSMT",
+      "XMSS-MT",
+      "Multi-tree XMSS"
+     ]
+    },
+    {
+     "name": "SPHINCS+C",
+     "aliases": [
+      "SPHINCS+-C"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hash-based_cryptography",
+     "path": "",
+     "why": "names one-time, few-time and Merkle-tree schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc8391",
+     "path": "",
+     "why": "defines WOTS+, XMSS and XMSS^MT"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-NIST and academic lattice signatures",
+   "why": "They were proposed in papers outside the NIST process and were superseded or broken, so a current library omits them.",
+   "answers": [
+    {
+     "name": "BLISS",
+     "aliases": [
+      "Bimodal Lattice Signature Scheme"
+     ]
+    },
+    {
+     "name": "NTRUSign",
+     "aliases": [
+      "NTRU Signature Algorithm"
+     ]
+    },
+    {
+     "name": "GGH signature",
+     "aliases": [
+      "GGH",
+      "Goldreich-Goldwasser-Halevi signature"
+     ]
+    },
+    {
+     "name": "GPV signature",
+     "aliases": [
+      "GPV",
+      "Gentry-Peikert-Vaikuntanathan"
+     ]
+    },
+    {
+     "name": "GLP signature",
+     "aliases": [
+      "GLP",
+      "Güneysu-Lyubashevsky-Pöppelmann"
+     ]
+    },
+    {
+     "name": "ring-TESLA",
+     "aliases": [
+      "Ring TESLA"
+     ]
+    },
+    {
+     "name": "PASSSign",
+     "aliases": [
+      "PASS-Sign"
+     ]
+    },
+    {
+     "name": "Mitaka",
+     "aliases": []
+    },
+    {
+     "name": "Antrag",
+     "aliases": []
+    },
+    {
+     "name": "ModFalcon",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Lattice-based_cryptography",
+     "path": "",
+     "why": "has a list of lattice signature schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://bench.cr.yp.to/primitives-sign.html",
+     "path": "",
+     "why": "eBATS list of benchmarked signature systems, old ones included"
+    }
+   ]
+  },
+  {
+   "kind": "Korean and Chinese national competition schemes",
+   "why": "The sources follow the NIST process, while these came through KpqC or the Chinese CACR contest.",
+   "answers": [
+    {
+     "name": "AIMer",
+     "aliases": []
+    },
+    {
+     "name": "NCC-Sign",
+     "aliases": [
+      "NCCSign"
+     ]
+    },
+    {
+     "name": "MQ-Sign",
+     "aliases": [
+      "MQSign"
+     ]
+    },
+    {
+     "name": "SOLMAE",
+     "aliases": []
+    },
+    {
+     "name": "Peregrine",
+     "aliases": []
+    },
+    {
+     "name": "GCKSign",
+     "aliases": [
+      "GCK-Sign"
+     ]
+    },
+    {
+     "name": "Enhanced pqsigRM",
+     "aliases": [
+      "pqsigRM"
+     ]
+    },
+    {
+     "name": "Aigis-sig",
+     "aliases": [
+      "Aigis",
+      "Aigis signature"
+     ]
+    },
+    {
+     "name": "PKP-DSS",
+     "aliases": [
+      "PKPDSS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.kpqc.or.kr/competition.html",
+     "path": "",
+     "why": "KpqC candidate list"
+    },
+    {
+     "kind": "github",
+     "ref": "kpqc-cryptocraft/KPQClean",
+     "path": "",
+     "why": "clean implementations of KpqC candidates"
+    }
+   ]
+  },
+  {
+   "kind": "Historic multivariate schemes (1988 to 2000s)",
+   "why": "Most were broken long before liboqs existed, and they survive mainly in papers and the NESSIE project's records.",
+   "answers": [
+    {
+     "name": "SFLASH",
+     "aliases": [
+      "SFLASHv2"
+     ]
+    },
+    {
+     "name": "FLASH",
+     "aliases": []
+    },
+    {
+     "name": "QUARTZ",
+     "aliases": []
+    },
+    {
+     "name": "HFEv-",
+     "aliases": [
+      "HFEv minus"
+     ]
+    },
+    {
+     "name": "Matsumoto-Imai",
+     "aliases": [
+      "C*",
+      "C-star",
+      "MI"
+     ]
+    },
+    {
+     "name": "Oil and Vinegar",
+     "aliases": [
+      "Balanced Oil and Vinegar",
+      "OV"
+     ]
+    },
+    {
+     "name": "TTS",
+     "aliases": [
+      "Tame Transformation Signature"
+     ]
+    },
+    {
+     "name": "enTTS",
+     "aliases": [
+      "Enhanced TTS"
+     ]
+    },
+    {
+     "name": "MQQ-SIG",
+     "aliases": [
+      "MQQSIG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multivariate_cryptography",
+     "path": "",
+     "why": "history section names the classic schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://bench.cr.yp.to/primitives-sign.html",
+     "path": "",
+     "why": "eBATS list includes old multivariate signatures"
+    }
+   ]
+  },
+  {
+   "kind": "Isogeny signatures and recent SQIsign variants",
+   "why": "They are fast-moving research papers with neither a liboqs implementation nor a Wikipedia article.",
+   "answers": [
+    {
+     "name": "SQIsignHD",
+     "aliases": [
+      "SQIsign HD"
+     ]
+    },
+    {
+     "name": "SQIsign2D-West",
+     "aliases": [
+      "SQIsign2D West",
+      "SQIsign2D"
+     ]
+    },
+    {
+     "name": "SQIsign2D-East",
+     "aliases": [
+      "SQIsign2D East"
+     ]
+    },
+    {
+     "name": "SQIPrime",
+     "aliases": []
+    },
+    {
+     "name": "PRISM",
+     "aliases": []
+    },
+    {
+     "name": "CSI-SharK",
+     "aliases": [
+      "CSI-Shark"
+     ]
+    },
+    {
+     "name": "GPS signature",
+     "aliases": [
+      "GPS",
+      "Galbraith-Petit-Silva"
+     ]
+    },
+    {
+     "name": "Calamari",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://issikebrokenyet.github.io/",
+     "path": "",
+     "why": "table of isogeny schemes and their security status"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sqisign.org/",
+     "path": "",
+     "why": "links SQIsign papers and variants"
+    }
+   ]
+  },
+  {
+   "kind": "Academic code-based signatures outside competitions",
+   "why": "They exist only as papers, often named after their authors, so neither a code library nor a Wikipedia category lists them.",
+   "answers": [
+    {
+     "name": "KKS",
+     "aliases": [
+      "Kabatianskii-Krouk-Smeets"
+     ]
+    },
+    {
+     "name": "Stern signature",
+     "aliases": [
+      "Stern",
+      "Stern's scheme"
+     ]
+    },
+    {
+     "name": "Véron signature",
+     "aliases": [
+      "Veron",
+      "Véron"
+     ]
+    },
+    {
+     "name": "CVE signature",
+     "aliases": [
+      "CVE",
+      "Cayrel-Véron-El Yousfi Alaoui"
+     ]
+    },
+    {
+     "name": "Durandal",
+     "aliases": []
+    },
+    {
+     "name": "Parallel-CFS",
+     "aliases": [
+      "Parallel CFS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://bench.cr.yp.to/primitives-sign.html",
+     "path": "",
+     "why": "eBATS signature list, may include code-based entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code-based_cryptography",
+     "path": "",
+     "why": "overview that may name code-based signatures"
+    }
+   ]
+  }
+ ]
+}

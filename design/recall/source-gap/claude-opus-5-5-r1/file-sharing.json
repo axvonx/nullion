@@ -1,0 +1,434 @@
+{
+ "cid": "file-sharing",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "proprietary and Windows-only BitTorrent clients",
+   "why": "Repology categories list only Linux distro packages and the wiki categories list networks rather than clients, so closed-source or Windows-only torrent clients never appear.",
+   "answers": [
+    {
+     "name": "BitComet",
+     "aliases": [
+      "Bitcomet"
+     ]
+    },
+    {
+     "name": "Tixati",
+     "aliases": []
+    },
+    {
+     "name": "BitLord",
+     "aliases": []
+    },
+    {
+     "name": "BitTornado",
+     "aliases": []
+    },
+    {
+     "name": "ABC",
+     "aliases": [
+      "Yet Another BitTorrent Client"
+     ]
+    },
+    {
+     "name": "Halite",
+     "aliases": []
+    },
+    {
+     "name": "BitSpirit",
+     "aliases": []
+    },
+    {
+     "name": "Xtorrent",
+     "aliases": []
+    },
+    {
+     "name": "Folx",
+     "aliases": []
+    },
+    {
+     "name": "BitTorrent Mainline",
+     "aliases": [
+      "Mainline"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:BitTorrent clients",
+     "path": "",
+     "why": "enumerates torrent clients across platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients",
+     "path": "",
+     "why": "table of clients including proprietary ones"
+    }
+   ]
+  },
+  {
+   "kind": "Gnutella, FastTrack and eDonkey-era desktop clients",
+   "why": "The wiki categories name networks, not the many defunct Windows and Mac clients that ran on them, and distro repos never packaged those clients.",
+   "answers": [
+    {
+     "name": "BearShare",
+     "aliases": []
+    },
+    {
+     "name": "Gnucleus",
+     "aliases": []
+    },
+    {
+     "name": "Phex",
+     "aliases": []
+    },
+    {
+     "name": "XoloX",
+     "aliases": []
+    },
+    {
+     "name": "FrostWire",
+     "aliases": []
+    },
+    {
+     "name": "Cabos",
+     "aliases": []
+    },
+    {
+     "name": "Acquisition",
+     "aliases": []
+    },
+    {
+     "name": "Poisoned",
+     "aliases": []
+    },
+    {
+     "name": "Kazaa Lite",
+     "aliases": [
+      "K-Lite",
+      "Kazaa Lite K++"
+     ]
+    },
+    {
+     "name": "Grokster",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
+     "path": "",
+     "why": "lists clients per network"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Gnutella",
+     "path": "",
+     "why": "client list section"
+    }
+   ]
+  },
+  {
+   "kind": "East Asian file-sharing programs",
+   "why": "All the sources are English-language or Western distro lists, so Japanese, Korean and Chinese P2P software is missed.",
+   "answers": [
+    {
+     "name": "Winny",
+     "aliases": []
+    },
+    {
+     "name": "Share",
+     "aliases": []
+    },
+    {
+     "name": "Perfect Dark",
+     "aliases": []
+    },
+    {
+     "name": "Xunlei",
+     "aliases": [
+      "Thunder",
+      "Xunlei Thunder"
+     ]
+    },
+    {
+     "name": "Soribada",
+     "aliases": []
+    },
+    {
+     "name": "Vagaa",
+     "aliases": []
+    },
+    {
+     "name": "QQ Xuanfeng",
+     "aliases": [
+      "QQ Whirlwind"
+     ]
+    },
+    {
+     "name": "WinMX",
+     "aliases": []
+    },
+    {
+     "name": "Cabos",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:ファイル共有ソフト",
+     "path": "",
+     "why": "Japanese file-sharing software category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
+     "path": "",
+     "why": "includes Winny, Share, Perfect Dark"
+    }
+   ]
+  },
+  {
+   "kind": "recent direct, WebRTC and P2P sync tools",
+   "why": "These appeared recently and are filed under sync or transfer rather than file-sharing categories, so neither the wiki categories nor the old repology groups list them.",
+   "answers": [
+    {
+     "name": "Syncthing",
+     "aliases": []
+    },
+    {
+     "name": "Resilio Sync",
+     "aliases": [
+      "BitTorrent Sync",
+      "BTSync"
+     ]
+    },
+    {
+     "name": "LocalSend",
+     "aliases": []
+    },
+    {
+     "name": "PairDrop",
+     "aliases": []
+    },
+    {
+     "name": "Snapdrop",
+     "aliases": []
+    },
+    {
+     "name": "OnionShare",
+     "aliases": []
+    },
+    {
+     "name": "Magic Wormhole",
+     "aliases": [
+      "wormhole"
+     ]
+    },
+    {
+     "name": "WebTorrent",
+     "aliases": []
+    },
+    {
+     "name": "FilePizza",
+     "aliases": []
+    },
+    {
+     "name": "ShareDrop",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "File Transfer - Peer-to-peer Filesharing section"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/common",
+     "why": "pages for syncthing, magic-wormhole, onionshare and similar tools"
+    }
+   ]
+  },
+  {
+   "kind": "Direct Connect hub clients",
+   "why": "Direct Connect is listed as a network, but its many Windows-first ++ clients are clients and sit outside the network categories and the Linux package groups.",
+   "answers": [
+    {
+     "name": "DC++",
+     "aliases": [
+      "DCPlusPlus"
+     ]
+    },
+    {
+     "name": "AirDC++",
+     "aliases": []
+    },
+    {
+     "name": "ApexDC++",
+     "aliases": []
+    },
+    {
+     "name": "StrongDC++",
+     "aliases": []
+    },
+    {
+     "name": "EiskaltDC++",
+     "aliases": []
+    },
+    {
+     "name": "LinuxDC++",
+     "aliases": []
+    },
+    {
+     "name": "ShakesPeer",
+     "aliases": []
+    },
+    {
+     "name": "NMDC",
+     "aliases": [
+      "NeoModus Direct Connect"
+     ]
+    },
+    {
+     "name": "ADC",
+     "aliases": [
+      "Advanced Direct Connect"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+     "path": "",
+     "why": "enumerates DC clients and hubs"
+    }
+   ]
+  },
+  {
+   "kind": "friend-to-friend and private-group sharing programs",
+   "why": "These are closed-group or darknet tools that are seldom packaged and are filed outside the network categories, so the sources skip most of them.",
+   "answers": [
+    {
+     "name": "WASTE",
+     "aliases": []
+    },
+    {
+     "name": "GigaTribe",
+     "aliases": []
+    },
+    {
+     "name": "OneSwarm",
+     "aliases": []
+    },
+    {
+     "name": "Turtle F2F",
+     "aliases": []
+    },
+    {
+     "name": "ANts P2P",
+     "aliases": []
+    },
+    {
+     "name": "MUTE",
+     "aliases": []
+    },
+    {
+     "name": "StealthNet",
+     "aliases": []
+    },
+    {
+     "name": "iMule",
+     "aliases": []
+    },
+    {
+     "name": "I2PSnark",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Friend-to-friend",
+     "path": "",
+     "why": "lists F2F programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Anonymous_P2P",
+     "path": "",
+     "why": "list of anonymous P2P programs"
+    }
+   ]
+  },
+  {
+   "kind": "classic Mac and late-1990s music-sharing services",
+   "why": "The wiki categories favour later, well-documented networks, and Linux repos never carried classic Mac OS or the short-lived music swap services.",
+   "answers": [
+    {
+     "name": "Carracho",
+     "aliases": []
+    },
+    {
+     "name": "KDX",
+     "aliases": []
+    },
+    {
+     "name": "Aimster",
+     "aliases": [
+      "Madster"
+     ]
+    },
+    {
+     "name": "Scour Exchange",
+     "aliases": [
+      "Scour"
+     ]
+    },
+    {
+     "name": "OpenNap",
+     "aliases": []
+    },
+    {
+     "name": "Napigator",
+     "aliases": []
+    },
+    {
+     "name": "Blubster",
+     "aliases": [
+      "Piolet",
+      "MP2P",
+      "Manolito"
+     ]
+    },
+    {
+     "name": "Filetopia",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_file_sharing",
+     "path": "",
+     "why": "chronological list of early services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
+     "path": "",
+     "why": "includes defunct clients"
+    }
+   ]
+  }
+ ]
+}

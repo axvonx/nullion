@@ -1,0 +1,388 @@
+{
+ "cid": "bootloader",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Proprietary and freeware DOS/Windows-era boot managers",
+   "why": "The sources are Linux distro package repos and open source kernel trees, so closed or Windows/DOS-only boot managers sold or shared outside distros never show up.",
+   "answers": [
+    {
+     "name": "System Commander",
+     "aliases": [
+      "V Communications System Commander"
+     ]
+    },
+    {
+     "name": "BootMagic",
+     "aliases": [
+      "PowerQuest BootMagic"
+     ]
+    },
+    {
+     "name": "OS/2 Boot Manager",
+     "aliases": [
+      "IBM Boot Manager"
+     ]
+    },
+    {
+     "name": "XOSL",
+     "aliases": [
+      "Extended Operating System Loader"
+     ]
+    },
+    {
+     "name": "GAG",
+     "aliases": [
+      "Graphical Boot Manager"
+     ]
+    },
+    {
+     "name": "BootIt Next Generation",
+     "aliases": [
+      "BootIt NG",
+      "BootIt Bare Metal",
+      "BootIt"
+     ]
+    },
+    {
+     "name": "Smart BootManager",
+     "aliases": [
+      "SBM"
+     ]
+    },
+    {
+     "name": "Plop Boot Manager",
+     "aliases": [
+      "Plop"
+     ]
+    },
+    {
+     "name": "Acronis OS Selector",
+     "aliases": []
+    },
+    {
+     "name": "Grub4DOS",
+     "aliases": [
+      "GRUB for DOS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
+     "path": "",
+     "why": "table of PC loaders incl. commercial"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Boot loaders",
+     "path": "",
+     "why": "enumerates named loaders"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and smartphone boot chain stages",
+   "why": "Phone and tablet loaders are vendor firmware blobs that are never packaged in Linux distros and sit outside the kernel, BSD and XNU trees.",
+   "answers": [
+    {
+     "name": "iBoot",
+     "aliases": []
+    },
+    {
+     "name": "LLB",
+     "aliases": [
+      "Low Level Bootloader"
+     ]
+    },
+    {
+     "name": "iBSS",
+     "aliases": []
+    },
+    {
+     "name": "iBEC",
+     "aliases": []
+    },
+    {
+     "name": "Little Kernel",
+     "aliases": [
+      "LK",
+      "lk bootloader"
+     ]
+    },
+    {
+     "name": "HBOOT",
+     "aliases": [
+      "HTC HBOOT"
+     ]
+    },
+    {
+     "name": "XBL",
+     "aliases": [
+      "eXtensible Boot Loader",
+      "Qualcomm XBL"
+     ]
+    },
+    {
+     "name": "ABL",
+     "aliases": [
+      "Android Boot Loader",
+      "Qualcomm ABL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.theiphonewiki.com/wiki/Bootchain",
+     "path": "",
+     "why": "lists Apple iOS boot stages"
+    },
+    {
+     "kind": "github",
+     "ref": "littlekernel/lk",
+     "path": "README.md",
+     "why": "LK, base of Android loaders"
+    }
+   ]
+  },
+  {
+   "kind": "Loaders of non-Linux, non-BSD operating systems",
+   "why": "The repos package Linux loaders and the trees cover only Linux, FreeBSD, illumos, XNU and Windows driver docs, so loaders of Haiku, ReactOS, Plan 9, Minix and OS/2 are left out.",
+   "answers": [
+    {
+     "name": "FreeLoader",
+     "aliases": [
+      "FreeLdr",
+      "ReactOS FreeLoader"
+     ]
+    },
+    {
+     "name": "haiku_loader",
+     "aliases": [
+      "Haiku boot loader"
+     ]
+    },
+    {
+     "name": "9load",
+     "aliases": [
+      "Plan 9 9load"
+     ]
+    },
+    {
+     "name": "9boot",
+     "aliases": []
+    },
+    {
+     "name": "Minix boot monitor",
+     "aliases": [
+      "boot monitor"
+     ]
+    },
+    {
+     "name": "OS2LDR",
+     "aliases": [
+      "OS/2 loader"
+     ]
+    },
+    {
+     "name": "winload.exe",
+     "aliases": [
+      "winload",
+      "Windows Boot Loader"
+     ]
+    },
+    {
+     "name": "IO.SYS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
+     "path": "",
+     "why": "covers multi-OS loaders"
+    },
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "",
+     "why": "winload, Windows boot chain mentions"
+    }
+   ]
+  },
+  {
+   "kind": "Linux loaders for retro non-x86 machines",
+   "why": "The repology repos chosen are mostly x86 and ARM distros that dropped m68k, MIPS, PA-RISC and SPARC ports, so the loaders for those ports are missing.",
+   "answers": [
+    {
+     "name": "PALO",
+     "aliases": [
+      "PA-RISC Linux Loader"
+     ]
+    },
+    {
+     "name": "EMILE",
+     "aliases": [
+      "Early Mac Image LoadEr"
+     ]
+    },
+    {
+     "name": "Penguin",
+     "aliases": [
+      "Penguin booter"
+     ]
+    },
+    {
+     "name": "Amiboot",
+     "aliases": [
+      "amiga-boot"
+     ]
+    },
+    {
+     "name": "Ataboot",
+     "aliases": [
+      "atari-bootstrap"
+     ]
+    },
+    {
+     "name": "ARCLoad",
+     "aliases": [
+      "arcload"
+     ]
+    },
+    {
+     "name": "Arcboot",
+     "aliases": []
+    },
+    {
+     "name": "TILO",
+     "aliases": []
+    },
+    {
+     "name": "CoLo",
+     "aliases": [
+      "Cobalt loader"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
+     "path": "",
+     "why": "lists per-architecture Linux loaders"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "Documentation",
+     "why": "arch docs name m68k/parisc/mips loaders"
+    }
+   ]
+  },
+  {
+   "kind": "Hackintosh and Mac EFI boot managers",
+   "why": "Hackintosh loaders live in forums and GitHub releases rather than distro repos, and XNU's tree does not name the third-party loaders that start it.",
+   "answers": [
+    {
+     "name": "Chameleon",
+     "aliases": [
+      "Chameleon bootloader"
+     ]
+    },
+    {
+     "name": "Chimera",
+     "aliases": []
+    },
+    {
+     "name": "Enoch",
+     "aliases": []
+    },
+    {
+     "name": "rEFIt",
+     "aliases": []
+    },
+    {
+     "name": "XPC Bootloader",
+     "aliases": [
+      "XPC"
+     ]
+    },
+    {
+     "name": "Darwin boot-132",
+     "aliases": [
+      "boot-132"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Boot loaders",
+     "path": "",
+     "why": "enumerates Mac/EFI loaders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
+     "path": "",
+     "why": "includes Chameleon, rEFIt"
+    }
+   ]
+  },
+  {
+   "kind": "Hobby OS-dev and recent minimal loaders",
+   "why": "These are new or small projects built for hobby kernels or ZFS that have not reached the mainstream distro repos the plan samples.",
+   "answers": [
+    {
+     "name": "BOOTBOOT",
+     "aliases": []
+    },
+    {
+     "name": "Easyboot",
+     "aliases": []
+    },
+    {
+     "name": "Hyper",
+     "aliases": [
+      "UltraOS Hyper"
+     ]
+    },
+    {
+     "name": "Pure64",
+     "aliases": []
+    },
+    {
+     "name": "ZFSBootMenu",
+     "aliases": [
+      "zbm"
+     ]
+    },
+    {
+     "name": "Tboot",
+     "aliases": [
+      "Trusted Boot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.osdev.org/Bootloader",
+     "path": "",
+     "why": "lists hobby loaders"
+    },
+    {
+     "kind": "github",
+     "ref": "zbm-dev/zfsbootmenu",
+     "path": "README.md",
+     "why": "ZFSBootMenu project"
+    }
+   ]
+  }
+ ]
+}

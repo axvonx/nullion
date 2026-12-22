@@ -234,3 +234,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/monitoring-system.md: 0.
 - Left for you in the Inbox: 27 (26 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:19 UTC (Sonnet; its 157 unsure to Opus, which answered 64; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (116): AWS X-Ray, Alibaba Cloud CloudMonitor, Amazon Managed Service for Prometheus, Azure Application Insights, Netflix Atlas, Azure Log Analytics, BMC PATROL, Beszel, Borgmon, CA Unicenter, CAT, Canopy, Chronosphere, Coroot, Cortex, Firebase Crashlytics, Dapper, DeepFlow, Errbit, Freshping, GlitchTip, Google Cloud Trace, Grafana Mimir, Grafana Tempo, HyperDX, IBM Cloud Monitoring, M3, Mezmo, MonALISA, Monarch, NetIQ AppManager, OCI Monitoring, Open-Falcon, OpenObserve, Pixie, Scuba, Site24x7, Spong, SunNet Manager, Supermon, Thanos, TrackJS, Alibaba Cloud Simple Log Service, AppOptics, Arize Phoenix, Aspecto, Aternity, Axiom, BetterDB Monitor, Blue Matador, BlueWave Uptime, Cloudprober, ConSol OMD, CoreDash, CronAlive, Dash0, DataBuff, DataV, ElastAlert, Epsagon, ExplorViz, Flapjack, Geneos, Grafana Cloud, Grafterm, Guance, Helicone, Hubble, Instrumental, Kamon, Kapacitor, Kiali, Kieker, Kloudfuse, KubeEye, Kuberhealthy, Laminar, Langfuse, Langtrace, Latitude, Levitate, Measure, Micromegas, Monitive, Muscula, MyPerf4J, MyScale Telemetry, Netflix Vector, NexClipper, Observatorium, OpenLIT, Opik, Opserver, Opstrace, Opsview Core, Pydantic Logfire, Scouter, Server Density, Stagemonitor, Tencent Cloud Log Service, WhaTap, cAdvisor, coffeesaint, exit1.dev, JavaMelody, LogDNA, Nagdash, Nagstamon, qryn, RealOpInsight, Robusta, ServiceNow Cloud Observability, servicepilot, StatsD, swagger-stats, traceroot.
+- Folded into an existing answer as an alias (1): Zenoss Enterprise -> Zenoss.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/monitoring-system.md: 132.
+- Left for you in the Inbox: 121 (119 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,0 +1,482 @@
+{
+ "cid": "computational-geometry-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "mesh processing and surface reconstruction",
+   "why": "The wiki categories hold only the classic planar algorithms, and the CGAL listing covers only the 2D hull and triangulation headers, so geometry-processing methods from graphics and CAD are never reached.",
+   "answers": [
+    {
+     "name": "Poisson surface reconstruction",
+     "aliases": [
+      "screened Poisson reconstruction"
+     ]
+    },
+    {
+     "name": "ball-pivoting algorithm",
+     "aliases": [
+      "ball pivoting",
+      "BPA"
+     ]
+    },
+    {
+     "name": "dual contouring",
+     "aliases": []
+    },
+    {
+     "name": "surface nets",
+     "aliases": [
+      "naive surface nets"
+     ]
+    },
+    {
+     "name": "quadric error metrics",
+     "aliases": [
+      "Garland–Heckbert simplification",
+      "QEM"
+     ]
+    },
+    {
+     "name": "Loop subdivision",
+     "aliases": []
+    },
+    {
+     "name": "Catmull–Clark subdivision",
+     "aliases": [
+      "Catmull-Clark"
+     ]
+    },
+    {
+     "name": "Doo–Sabin subdivision",
+     "aliases": [
+      "Doo-Sabin"
+     ]
+    },
+    {
+     "name": "Lloyd's algorithm",
+     "aliases": [
+      "Lloyd relaxation",
+      "Voronoi relaxation"
+     ]
+    },
+    {
+     "name": "Chaikin's algorithm",
+     "aliases": [
+      "Chaikin corner cutting"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libigl/libigl",
+     "path": "include/igl",
+     "why": "one header per named mesh method"
+    },
+    {
+     "kind": "github",
+     "ref": "CGAL/cgal",
+     "path": "Surface_mesh_simplification/include/CGAL/Surface_mesh_simplification/Policies/Edge_collapse",
+     "why": "named simplification policies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Subdivision surfaces",
+     "path": "",
+     "why": "lists subdivision schemes"
+    }
+   ]
+  },
+  {
+   "kind": "real-time collision and intersection tests",
+   "why": "Only Bullet's narrowphase directory is listed, so broadphase methods and the ray and triangle tests in other physics engines are missed.",
+   "answers": [
+    {
+     "name": "Möller–Trumbore intersection algorithm",
+     "aliases": [
+      "Moller-Trumbore",
+      "Möller–Trumbore"
+     ]
+    },
+    {
+     "name": "separating axis test",
+     "aliases": [
+      "SAT",
+      "separating axis theorem test"
+     ]
+    },
+    {
+     "name": "sweep and prune",
+     "aliases": [
+      "sort and sweep",
+      "SAP"
+     ]
+    },
+    {
+     "name": "Minkowski portal refinement",
+     "aliases": [
+      "MPR",
+      "XenoCollide"
+     ]
+    },
+    {
+     "name": "V-Clip",
+     "aliases": [
+      "Voronoi clip"
+     ]
+    },
+    {
+     "name": "slab method",
+     "aliases": [
+      "ray-AABB slab test",
+      "Kay–Kajiya slab"
+     ]
+    },
+    {
+     "name": "watertight ray-triangle intersection",
+     "aliases": [
+      "Woop–Benthin–Wald"
+     ]
+    },
+    {
+     "name": "Möller triangle–triangle test",
+     "aliases": [
+      "Moller tri-tri",
+      "Guigue–Devillers"
+     ]
+    },
+    {
+     "name": "conservative advancement",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bulletphysics/bullet3",
+     "path": "src/BulletCollision/BroadphaseCollision",
+     "why": "broadphase methods such as sweep and prune"
+    },
+    {
+     "kind": "github",
+     "ref": "jrouwe/JoltPhysics",
+     "path": "Jolt/Geometry",
+     "why": "named ray, triangle and convex tests"
+    }
+   ]
+  },
+  {
+   "kind": "theoretical optimal-time algorithms",
+   "why": "These come from papers and textbooks, and most have no article in the top-level Wikipedia categories the plan reads.",
+   "answers": [
+    {
+     "name": "Kirkpatrick–Seidel algorithm",
+     "aliases": [
+      "ultimate planar convex hull"
+     ]
+    },
+    {
+     "name": "Chazelle's linear-time triangulation",
+     "aliases": [
+      "Chazelle's algorithm"
+     ]
+    },
+    {
+     "name": "Megiddo's linear programming algorithm",
+     "aliases": [
+      "Megiddo's algorithm",
+      "prune and search"
+     ]
+    },
+    {
+     "name": "Clarkson's randomized linear programming",
+     "aliases": [
+      "Clarkson's algorithm"
+     ]
+    },
+    {
+     "name": "Matoušek–Sharir–Welzl algorithm",
+     "aliases": [
+      "MSW algorithm"
+     ]
+    },
+    {
+     "name": "topological sweep",
+     "aliases": [
+      "Edelsbrunner–Guibas topological sweep"
+     ]
+    },
+    {
+     "name": "Overmars–van Leeuwen dynamic hull",
+     "aliases": [
+      "Overmars–van Leeuwen"
+     ]
+    },
+    {
+     "name": "Lo–Matoušek–Steiger ham sandwich algorithm",
+     "aliases": [
+      "ham sandwich cut algorithm"
+     ]
+    },
+    {
+     "name": "Clarkson–Shor randomized incremental construction",
+     "aliases": [
+      "Clarkson–Shor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Geometric algorithms",
+     "path": "",
+     "why": "subcategory not in the plan"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "has a computational geometry section"
+    }
+   ]
+  },
+  {
+   "kind": "GIS polyline simplification and polygon boolean methods",
+   "why": "GIS library methods are documented in JavaScript and C++ repos, not in Wikipedia categories or CGAL headers.",
+   "answers": [
+    {
+     "name": "Greiner–Hormann clipping",
+     "aliases": [
+      "Greiner-Hormann"
+     ]
+    },
+    {
+     "name": "Martínez–Rueda clipping",
+     "aliases": [
+      "Martinez polygon clipping"
+     ]
+    },
+    {
+     "name": "Reumann–Witkam algorithm",
+     "aliases": [
+      "Reumann-Witkam"
+     ]
+    },
+    {
+     "name": "Lang simplification",
+     "aliases": [
+      "Lang algorithm"
+     ]
+    },
+    {
+     "name": "Opheim simplification",
+     "aliases": [
+      "Opheim algorithm"
+     ]
+    },
+    {
+     "name": "Zhao–Saalfeld simplification",
+     "aliases": [
+      "sleeve-fitting"
+     ]
+    },
+    {
+     "name": "polylabel",
+     "aliases": [
+      "pole of inaccessibility algorithm"
+     ]
+    },
+    {
+     "name": "k-nearest concave hull",
+     "aliases": [
+      "Moreira–Santos concave hull"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-geospatial",
+     "path": "",
+     "why": "lists GIS algorithm libraries"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-geojson",
+     "path": "",
+     "why": "lists geometry tools by method"
+    }
+   ]
+  },
+  {
+   "kind": "point cloud registration",
+   "why": "The plan has no robotics or lidar repos, so methods that align point sets are never listed.",
+   "answers": [
+    {
+     "name": "iterative closest point",
+     "aliases": [
+      "ICP"
+     ]
+    },
+    {
+     "name": "Kabsch algorithm",
+     "aliases": [
+      "Kabsch"
+     ]
+    },
+    {
+     "name": "Umeyama's method",
+     "aliases": [
+      "Umeyama algorithm"
+     ]
+    },
+    {
+     "name": "generalized ICP",
+     "aliases": [
+      "GICP"
+     ]
+    },
+    {
+     "name": "normal distributions transform",
+     "aliases": [
+      "NDT"
+     ]
+    },
+    {
+     "name": "coherent point drift",
+     "aliases": [
+      "CPD"
+     ]
+    },
+    {
+     "name": "4PCS",
+     "aliases": [
+      "4-points congruent sets",
+      "Super4PCS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "PointCloudLibrary/pcl",
+     "path": "registration/include/pcl/registration",
+     "why": "one header per registration method"
+    },
+    {
+     "kind": "github",
+     "ref": "isl-org/Open3D",
+     "path": "cpp/open3d/pipelines/registration",
+     "why": "registration methods"
+    }
+   ]
+  },
+  {
+   "kind": "shortest paths and visibility in polygons",
+   "why": "Navigation and motion-planning geometry sits in game AI and robotics code, outside the hull, triangulation and graphics categories.",
+   "answers": [
+    {
+     "name": "funnel algorithm",
+     "aliases": [
+      "simple stupid funnel algorithm",
+      "string pulling",
+      "Lee–Preparata funnel"
+     ]
+    },
+    {
+     "name": "Hershberger–Suri shortest path",
+     "aliases": [
+      "Hershberger–Suri"
+     ]
+    },
+    {
+     "name": "Lee's visibility graph algorithm",
+     "aliases": [
+      "rotational sweep visibility graph"
+     ]
+    },
+    {
+     "name": "Overmars–Welzl visibility graph",
+     "aliases": []
+    },
+    {
+     "name": "Felkel–Obdržálek straight skeleton",
+     "aliases": [
+      "straight skeleton algorithm"
+     ]
+    },
+    {
+     "name": "Guibas–Hershberger shortest path",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "recastnavigation/recastnavigation",
+     "path": "Detour/Source",
+     "why": "funnel and string pulling code"
+    },
+    {
+     "kind": "github",
+     "ref": "CGAL/cgal",
+     "path": "Straight_skeleton_2/include/CGAL",
+     "why": "straight skeleton package"
+    }
+   ]
+  },
+  {
+   "kind": "unstructured mesh generation for FEM",
+   "why": "Engineering meshing methods are named in FEM and CAD literature, not in the CGAL 2D triangulation headers or the hull categories.",
+   "answers": [
+    {
+     "name": "advancing front method",
+     "aliases": [
+      "advancing front"
+     ]
+    },
+    {
+     "name": "paving",
+     "aliases": [
+      "paving algorithm"
+     ]
+    },
+    {
+     "name": "DistMesh",
+     "aliases": [
+      "Persson–Strang"
+     ]
+    },
+    {
+     "name": "Chew's first algorithm",
+     "aliases": []
+    },
+    {
+     "name": "sliver exudation",
+     "aliases": []
+    },
+    {
+     "name": "Bern–Eppstein–Gilbert quadtree meshing",
+     "aliases": [
+      "quadtree mesh generation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mesh generation",
+     "path": "",
+     "why": "lists meshing methods"
+    },
+    {
+     "kind": "github",
+     "ref": "CGAL/cgal",
+     "path": "Mesh_3/include/CGAL",
+     "why": "named refinement and exudation steps"
+    }
+   ]
+  }
+ ]
+}

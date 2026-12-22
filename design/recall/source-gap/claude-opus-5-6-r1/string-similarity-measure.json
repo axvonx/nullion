@@ -1,0 +1,606 @@
+{
+ "cid": "string-similarity-measure",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "text-generation and translation evaluation metrics",
+   "why": "The sources cover fuzzy-matching code and general similarity articles, not the NLP and speech evaluation field that scores a hypothesis string against a reference string.",
+   "answers": [
+    {
+     "name": "BLEU",
+     "aliases": [
+      "bilingual evaluation understudy",
+      "BLEU score"
+     ]
+    },
+    {
+     "name": "ROUGE",
+     "aliases": [
+      "Recall-Oriented Understudy for Gisting Evaluation",
+      "ROUGE score",
+      "ROUGE-L",
+      "ROUGE-N"
+     ]
+    },
+    {
+     "name": "METEOR",
+     "aliases": [
+      "Metric for Evaluation of Translation with Explicit ORdering"
+     ]
+    },
+    {
+     "name": "chrF",
+     "aliases": [
+      "character n-gram F-score",
+      "chrF++"
+     ]
+    },
+    {
+     "name": "Translation edit rate",
+     "aliases": [
+      "TER",
+      "translation error rate"
+     ]
+    },
+    {
+     "name": "Word error rate",
+     "aliases": [
+      "WER"
+     ]
+    },
+    {
+     "name": "Character error rate",
+     "aliases": [
+      "CER"
+     ]
+    },
+    {
+     "name": "NIST",
+     "aliases": [
+      "NIST metric",
+      "NIST score"
+     ]
+    },
+    {
+     "name": "CIDEr",
+     "aliases": [
+      "Consensus-based Image Description Evaluation"
+     ]
+    },
+    {
+     "name": "GLEU",
+     "aliases": [
+      "Google BLEU"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "huggingface/evaluate",
+     "path": "metrics",
+     "why": "one directory per metric"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Evaluation of machine translation",
+     "path": "",
+     "why": "articles on MT metrics"
+    },
+    {
+     "kind": "github",
+     "ref": "mjpost/sacrebleu",
+     "path": "README.md",
+     "why": "documents BLEU, chrF and TER"
+    }
+   ]
+  },
+  {
+   "kind": "binary association coefficients applied to n-gram sets",
+   "why": "RapidFuzz implements almost no set coefficients, and the wiki category holds only those few with their own article, while most come from ecology and taxonomy papers.",
+   "answers": [
+    {
+     "name": "Kulczynski similarity",
+     "aliases": [
+      "Kulczynski coefficient",
+      "Kulczynski"
+     ]
+    },
+    {
+     "name": "Rogers-Tanimoto similarity",
+     "aliases": [
+      "Rogers-Tanimoto coefficient",
+      "Rogers and Tanimoto"
+     ]
+    },
+    {
+     "name": "Russell-Rao similarity",
+     "aliases": [
+      "Russell-Rao coefficient",
+      "Russell and Rao"
+     ]
+    },
+    {
+     "name": "Sokal-Sneath similarity",
+     "aliases": [
+      "Sokal-Sneath coefficient",
+      "Sokal and Sneath"
+     ]
+    },
+    {
+     "name": "Simple matching coefficient",
+     "aliases": [
+      "SMC",
+      "Sokal-Michener",
+      "Rand similarity coefficient"
+     ]
+    },
+    {
+     "name": "Braun-Blanquet similarity",
+     "aliases": [
+      "Braun-Blanquet coefficient",
+      "Braun-Blanquet"
+     ]
+    },
+    {
+     "name": "Baroni-Urbani and Buser similarity",
+     "aliases": [
+      "Baroni-Urbani-Buser",
+      "Baroni-Urbani & Buser"
+     ]
+    },
+    {
+     "name": "Hamann similarity",
+     "aliases": [
+      "Hamann coefficient",
+      "Hamann"
+     ]
+    },
+    {
+     "name": "Yule's Q",
+     "aliases": [
+      "Yule Q",
+      "Yule's coefficient of association"
+     ]
+    },
+    {
+     "name": "Forbes similarity",
+     "aliases": [
+      "Forbes coefficient",
+      "Forbes index"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance",
+     "why": "one file per measure, many of them coefficients"
+    },
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance/__init__.py",
+     "why": "docstring lists all measures by name"
+    }
+   ]
+  },
+  {
+   "kind": "record-linkage and name-matching toolkit measures",
+   "why": "RapidFuzz is one modern edit-distance library, so measures from the older Java and academic entity-matching toolkits never appear.",
+   "answers": [
+    {
+     "name": "Generalized Jaccard",
+     "aliases": [
+      "generalized Jaccard similarity",
+      "soft Jaccard"
+     ]
+    },
+    {
+     "name": "Affine gap",
+     "aliases": [
+      "affine gap distance",
+      "affine gap measure"
+     ]
+    },
+    {
+     "name": "Chapman length deviation",
+     "aliases": [
+      "ChapmanLengthDeviation"
+     ]
+    },
+    {
+     "name": "Chapman mean length",
+     "aliases": [
+      "ChapmanMeanLength"
+     ]
+    },
+    {
+     "name": "Chapman ordered name compound similarity",
+     "aliases": [
+      "ChapmanOrderedNameCompoundSimilarity"
+     ]
+    },
+    {
+     "name": "Synoname",
+     "aliases": [
+      "Getty Synoname"
+     ]
+    },
+    {
+     "name": "Indice de Similitude-Guth",
+     "aliases": [
+      "ISG",
+      "Guth similarity index"
+     ]
+    },
+    {
+     "name": "Meta-Levenshtein",
+     "aliases": [
+      "Meta-Levenshtein distance"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "anhaidgroup/py_stringmatching",
+     "path": "py_stringmatching/similarity_measure",
+     "why": "one file per entity-matching measure"
+    },
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance",
+     "why": "includes Synoname, ISG and Meta-Levenshtein"
+    },
+    {
+     "kind": "github",
+     "ref": "Simmetrics/simmetrics",
+     "path": "",
+     "why": "Java library of string metrics"
+    }
+   ]
+  },
+  {
+   "kind": "alignment-free sequence comparison and information distances",
+   "why": "The sources reach bioinformatics only through classic alignment and compression topics, not the k-mer and common-substring measures published in genomics papers.",
+   "answers": [
+    {
+     "name": "Normalized information distance",
+     "aliases": [
+      "NID",
+      "similarity metric of Li and Vitanyi"
+     ]
+    },
+    {
+     "name": "Information distance",
+     "aliases": [
+      "Kolmogorov information distance"
+     ]
+    },
+    {
+     "name": "Average common substring distance",
+     "aliases": [
+      "ACS",
+      "average common substring"
+     ]
+    },
+    {
+     "name": "D2 statistic",
+     "aliases": [
+      "D2",
+      "D2 distance"
+     ]
+    },
+    {
+     "name": "D2S statistic",
+     "aliases": [
+      "D2S",
+      "d2S"
+     ]
+    },
+    {
+     "name": "D2* statistic",
+     "aliases": [
+      "D2*",
+      "D2 star",
+      "D2star"
+     ]
+    },
+    {
+     "name": "Feature frequency profile",
+     "aliases": [
+      "FFP"
+     ]
+    },
+    {
+     "name": "Lempel-Ziv complexity distance",
+     "aliases": [
+      "LZ complexity distance",
+      "Otu-Sayood distance"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aziele/alfpy",
+     "path": "",
+     "why": "library of alignment-free measures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Alignment-free_sequence_analysis",
+     "path": "",
+     "why": "surveys the methods by name"
+    }
+   ]
+  },
+  {
+   "kind": "phonetic-alignment and linguistic word distances",
+   "why": "These come from computational linguistics and dialectology papers, a field neither a general fuzzy-matching library nor the chosen categories cover.",
+   "answers": [
+    {
+     "name": "ALINE",
+     "aliases": [
+      "ALINE distance",
+      "Kondrak's ALINE"
+     ]
+    },
+    {
+     "name": "Covington distance",
+     "aliases": [
+      "Covington's alignment",
+      "Covington"
+     ]
+    },
+    {
+     "name": "Syllable Alignment Pattern Searching",
+     "aliases": [
+      "SAPS",
+      "syllable alignment distance"
+     ]
+    },
+    {
+     "name": "Phonetic edit distance",
+     "aliases": [
+      "phonetic Levenshtein distance"
+     ]
+    },
+    {
+     "name": "Feature edit distance",
+     "aliases": [
+      "articulatory feature edit distance",
+      "PanPhon feature edit distance"
+     ]
+    },
+    {
+     "name": "LDND",
+     "aliases": [
+      "Levenshtein distance normalized divided",
+      "ASJP distance"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "chrislit/abydos",
+     "path": "abydos/distance",
+     "why": "implements ALINE, Covington, SAPS and phonetic edit distance"
+    },
+    {
+     "kind": "github",
+     "ref": "dmort27/panphon",
+     "path": "panphon/distance.py",
+     "why": "defines feature-based edit distances"
+    }
+   ]
+  },
+  {
+   "kind": "string kernels",
+   "why": "They are similarity functions from the machine-learning literature and are named kernels, a head the pipeline does not search for.",
+   "answers": [
+    {
+     "name": "String subsequence kernel",
+     "aliases": [
+      "SSK",
+      "subsequence kernel",
+      "gap-weighted subsequence kernel"
+     ]
+    },
+    {
+     "name": "Spectrum kernel",
+     "aliases": [
+      "k-spectrum kernel",
+      "n-gram kernel"
+     ]
+    },
+    {
+     "name": "Mismatch kernel",
+     "aliases": [
+      "mismatch string kernel",
+      "(k,m)-mismatch kernel"
+     ]
+    },
+    {
+     "name": "Weighted degree kernel",
+     "aliases": [
+      "WD kernel",
+      "weighted degree string kernel"
+     ]
+    },
+    {
+     "name": "Local alignment kernel",
+     "aliases": [
+      "LA kernel"
+     ]
+    },
+    {
+     "name": "Gappy pair kernel",
+     "aliases": [
+      "gappy pair"
+     ]
+    },
+    {
+     "name": "Fisher kernel",
+     "aliases": [
+      "Fisher string kernel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "shogun-toolbox/shogun",
+     "path": "src/shogun/kernel/string",
+     "why": "one file per string kernel"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/String_kernel",
+     "path": "",
+     "why": "overview naming main kernels"
+    }
+   ]
+  },
+  {
+   "kind": "learned, embedding-based and code-aware text similarity metrics",
+   "why": "They are recent and semantic, while the sources list classic character-level and set-based measures.",
+   "answers": [
+    {
+     "name": "BERTScore",
+     "aliases": [
+      "BERT score"
+     ]
+    },
+    {
+     "name": "BLEURT",
+     "aliases": [
+      "BLEURT score"
+     ]
+    },
+    {
+     "name": "MoverScore",
+     "aliases": [
+      "Mover score"
+     ]
+    },
+    {
+     "name": "Word Mover's Distance",
+     "aliases": [
+      "WMD",
+      "word movers distance"
+     ]
+    },
+    {
+     "name": "BARTScore",
+     "aliases": [
+      "BART score"
+     ]
+    },
+    {
+     "name": "COMET",
+     "aliases": [
+      "Crosslingual Optimized Metric for Evaluation of Translation"
+     ]
+    },
+    {
+     "name": "CodeBLEU",
+     "aliases": [
+      "Code BLEU"
+     ]
+    },
+    {
+     "name": "CodeBERTScore",
+     "aliases": [
+      "Code BERT score"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "huggingface/evaluate",
+     "path": "metrics",
+     "why": "includes BERTScore, BLEURT and COMET"
+    },
+    {
+     "kind": "github",
+     "ref": "neulab/code-bert-score",
+     "path": "README.md",
+     "why": "names code similarity metrics"
+    }
+   ]
+  },
+  {
+   "kind": "rearrangement and permutation distances",
+   "why": "They come from genome-rearrangement and combinatorics theory, so string libraries omit them and Wikipedia files them outside similarity measures.",
+   "answers": [
+    {
+     "name": "Reversal distance",
+     "aliases": [
+      "inversion distance",
+      "sorting by reversals distance"
+     ]
+    },
+    {
+     "name": "Breakpoint distance",
+     "aliases": [
+      "breakpoint metric"
+     ]
+    },
+    {
+     "name": "Block edit distance",
+     "aliases": [
+      "edit distance with block moves",
+      "block move distance"
+     ]
+    },
+    {
+     "name": "Ulam distance",
+     "aliases": [
+      "Ulam metric",
+      "Ulam's distance"
+     ]
+    },
+    {
+     "name": "Cayley distance",
+     "aliases": [
+      "Cayley metric"
+     ]
+    },
+    {
+     "name": "Kendall tau distance",
+     "aliases": [
+      "Kendall's tau distance",
+      "bubble-sort distance"
+     ]
+    },
+    {
+     "name": "Swap distance",
+     "aliases": [
+      "adjacent swap distance"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:String metrics",
+     "path": "",
+     "why": "string distance articles, including theory ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Genome_rearrangement",
+     "path": "",
+     "why": "may name rearrangement distances"
+    }
+   ]
+  }
+ ]
+}

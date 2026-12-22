@@ -1,0 +1,533 @@
+{
+ "cid": "string-matching-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Handbook variants of Boyer-Moore, KMP and skip search",
+   "why": "Wikipedia has articles for only a few classical matchers and source trees ship just one or two, so the many variants catalogued in the Charras-Lecroq handbook never appear.",
+   "answers": [
+    {
+     "name": "Raita algorithm",
+     "aliases": [
+      "Raita"
+     ]
+    },
+    {
+     "name": "Zhu-Takaoka",
+     "aliases": [
+      "Zhu-Takaoka algorithm",
+      "ZT"
+     ]
+    },
+    {
+     "name": "Berry-Ravindran",
+     "aliases": [
+      "Berry-Ravindran algorithm",
+      "BR"
+     ]
+    },
+    {
+     "name": "Turbo-BM",
+     "aliases": [
+      "Turbo Boyer-Moore",
+      "TurboBM"
+     ]
+    },
+    {
+     "name": "Colussi",
+     "aliases": [
+      "Colussi algorithm"
+     ]
+    },
+    {
+     "name": "Reverse Colussi",
+     "aliases": [
+      "Reverse Colussi algorithm"
+     ]
+    },
+    {
+     "name": "Galil-Giancarlo",
+     "aliases": [
+      "Galil-Giancarlo algorithm"
+     ]
+    },
+    {
+     "name": "Not So Naive",
+     "aliases": [
+      "Not So Naive algorithm",
+      "NSN"
+     ]
+    },
+    {
+     "name": "Alpha Skip Search",
+     "aliases": [
+      "Alpha Skip Search algorithm"
+     ]
+    },
+    {
+     "name": "Apostolico-Crochemore",
+     "aliases": [
+      "Apostolico-Crochemore algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www-igm.univ-mlv.fr/~lecroq/string/index.html",
+     "path": "",
+     "why": "Charras-Lecroq handbook contents, one page per algorithm"
+    },
+    {
+     "kind": "github",
+     "ref": "smart-tool/smart",
+     "path": "source/algos",
+     "why": "one C file per exact matcher"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST dictionary lists several handbook matchers"
+    }
+   ]
+  },
+  {
+   "kind": "Factor-automaton and bit-parallel suffix matchers",
+   "why": "These come from stringology papers and are named by acronym, a level that Wikipedia categories and general-purpose source trees rarely reach.",
+   "answers": [
+    {
+     "name": "Backward Nondeterministic DAWG Matching",
+     "aliases": [
+      "BNDM",
+      "Backward Nondeterministic Dawg Matching algorithm"
+     ]
+    },
+    {
+     "name": "Backward Oracle Matching",
+     "aliases": [
+      "BOM",
+      "Backward Oracle Matching algorithm"
+     ]
+    },
+    {
+     "name": "Backward DAWG Matching",
+     "aliases": [
+      "BDM"
+     ]
+    },
+    {
+     "name": "Reverse Factor",
+     "aliases": [
+      "Reverse Factor algorithm",
+      "RF"
+     ]
+    },
+    {
+     "name": "Turbo Reverse Factor",
+     "aliases": [
+      "Turbo Reverse Factor algorithm",
+      "TRF"
+     ]
+    },
+    {
+     "name": "Forward DAWG Matching",
+     "aliases": [
+      "FDM",
+      "Forward Dawg Matching algorithm"
+     ]
+    },
+    {
+     "name": "Simon algorithm",
+     "aliases": [
+      "Simon",
+      "Simon's algorithm"
+     ]
+    },
+    {
+     "name": "Simplified BNDM",
+     "aliases": [
+      "SBNDM"
+     ]
+    },
+    {
+     "name": "Two-Way Nondeterministic DAWG Matching",
+     "aliases": [
+      "TNDM"
+     ]
+    },
+    {
+     "name": "Extended Backward Oracle Matching",
+     "aliases": [
+      "EBOM",
+      "Extended BOM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "smart-tool/smart",
+     "path": "source/algos",
+     "why": "automata and bit-parallel matchers, one file each"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www-igm.univ-mlv.fr/~lecroq/string/index.html",
+     "path": "",
+     "why": "handbook lists the DAWG and oracle matchers"
+    }
+   ]
+  },
+  {
+   "kind": "Approximate matching with k errors or k mismatches",
+   "why": "The source trees do exact search, and Wikipedia folds approximate methods into one general article instead of giving each its own page.",
+   "answers": [
+    {
+     "name": "Sellers algorithm",
+     "aliases": [
+      "Sellers",
+      "Sellers' algorithm"
+     ]
+    },
+    {
+     "name": "Ukkonen's cut-off algorithm",
+     "aliases": [
+      "Ukkonen cutoff",
+      "cut-off heuristic"
+     ]
+    },
+    {
+     "name": "Chang-Lawler",
+     "aliases": [
+      "Chang-Lawler algorithm"
+     ]
+    },
+    {
+     "name": "Chang-Marr",
+     "aliases": [
+      "Chang-Marr algorithm"
+     ]
+    },
+    {
+     "name": "Galil-Park",
+     "aliases": [
+      "Galil-Park algorithm"
+     ]
+    },
+    {
+     "name": "Tarhio-Ukkonen",
+     "aliases": [
+      "Tarhio-Ukkonen algorithm",
+      "approximate Boyer-Moore"
+     ]
+    },
+    {
+     "name": "Baeza-Yates-Perleberg",
+     "aliases": [
+      "Baeza-Yates-Perleberg algorithm",
+      "BYP"
+     ]
+    },
+    {
+     "name": "Baeza-Yates-Navarro",
+     "aliases": [
+      "Baeza-Yates-Navarro algorithm"
+     ]
+    },
+    {
+     "name": "Amir-Lewenstein-Porat",
+     "aliases": [
+      "Amir-Lewenstein-Porat algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Approximate_string_matching",
+     "path": "",
+     "why": "overview article with the main papers cited"
+    },
+    {
+     "kind": "url",
+     "ref": "https://users.dcc.uchile.cl/~gnavarro/ps/acmcs01.1.pdf",
+     "path": "",
+     "why": "Navarro's guided tour surveys these by author name"
+    }
+   ]
+  },
+  {
+   "kind": "Recent practical exact matchers (2000s onward)",
+   "why": "They were published after the textbooks and live mainly in benchmark suites, so encyclopedia categories and system source trees skip them.",
+   "answers": [
+    {
+     "name": "Franek-Jennings-Smyth",
+     "aliases": [
+      "FJS",
+      "FJS algorithm"
+     ]
+    },
+    {
+     "name": "SSABS",
+     "aliases": [
+      "SSABS algorithm"
+     ]
+    },
+    {
+     "name": "TVSBS",
+     "aliases": [
+      "TVSBS algorithm"
+     ]
+    },
+    {
+     "name": "Exact Packed String Matching",
+     "aliases": [
+      "EPSM"
+     ]
+    },
+    {
+     "name": "SSEF",
+     "aliases": [
+      "SSEF algorithm"
+     ]
+    },
+    {
+     "name": "Forward SBNDM",
+     "aliases": [
+      "FSBNDM",
+      "Forward Simplified BNDM"
+     ]
+    },
+    {
+     "name": "Fast Search",
+     "aliases": [
+      "Fast-Search",
+      "Fast Search algorithm"
+     ]
+    },
+    {
+     "name": "Weak Factor Recognition",
+     "aliases": [
+      "WFR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "smart-tool/smart",
+     "path": "source/algos",
+     "why": "benchmark suite covering the modern matchers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1012.2547",
+     "path": "",
+     "why": "Faro-Lecroq review of recent exact matchers"
+    }
+   ]
+  },
+  {
+   "kind": "Multi-pattern matchers from intrusion detection and SIMD libraries",
+   "why": "They are named in network security papers and in Hyperscan or Rust crate sources, none of which are in the harvested trees.",
+   "answers": [
+    {
+     "name": "Teddy",
+     "aliases": [
+      "Teddy algorithm"
+     ]
+    },
+    {
+     "name": "FDR",
+     "aliases": [
+      "FDR algorithm",
+      "Hyperscan FDR"
+     ]
+    },
+    {
+     "name": "Set Horspool",
+     "aliases": [
+      "Set Horspool algorithm",
+      "Set-wise Horspool"
+     ]
+    },
+    {
+     "name": "Set Backward Oracle Matching",
+     "aliases": [
+      "SBOM",
+      "Set BOM"
+     ]
+    },
+    {
+     "name": "MultiBDM",
+     "aliases": [
+      "Multi-BDM",
+      "Multiple BDM"
+     ]
+    },
+    {
+     "name": "DFC",
+     "aliases": [
+      "Direct Filter Classification"
+     ]
+    },
+    {
+     "name": "Setwise Boyer-Moore-Horspool",
+     "aliases": [
+      "SBMH",
+      "Set-wise Boyer-Moore-Horspool"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "BurntSushi/aho-corasick",
+     "path": "src/packed",
+     "why": "Teddy and packed Rabin-Karp with explanatory notes"
+    },
+    {
+     "kind": "github",
+     "ref": "intel/hyperscan",
+     "path": "src/fdr",
+     "why": "FDR and Teddy literal matchers"
+    }
+   ]
+  },
+  {
+   "kind": "Compressed and full-text index searches",
+   "why": "These come from succinct data structure and genomics research, which Wikipedia files under data structures or compression rather than string matching.",
+   "answers": [
+    {
+     "name": "Backward search",
+     "aliases": [
+      "Ferragina-Manzini backward search",
+      "FM-index backward search"
+     ]
+    },
+    {
+     "name": "r-index",
+     "aliases": [
+      "r index"
+     ]
+    },
+    {
+     "name": "RLFM-index",
+     "aliases": [
+      "Run-length FM-index",
+      "RLFM"
+     ]
+    },
+    {
+     "name": "LZ-index",
+     "aliases": [
+      "Lempel-Ziv index",
+      "Navarro's LZ-index"
+     ]
+    },
+    {
+     "name": "Bidirectional FM-index",
+     "aliases": [
+      "2FM-index",
+      "bidirectional BWT search"
+     ]
+    },
+    {
+     "name": "Sadakane's compressed suffix array",
+     "aliases": [
+      "Sadakane CSA"
+     ]
+    },
+    {
+     "name": "Alphabet-Friendly FM-index",
+     "aliases": [
+      "AF-index",
+      "AFFM-index"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://pizzachili.dcc.uchile.cl/indexes.html",
+     "path": "",
+     "why": "Pizza&Chili list of compressed indexes"
+    },
+    {
+     "kind": "github",
+     "ref": "simongog/sdsl-lite",
+     "path": "include/sdsl",
+     "why": "compressed suffix array and FM-index variants"
+    }
+   ]
+  },
+  {
+   "kind": "Theory results: parallel, streaming, real-time and wildcard matching",
+   "why": "They are known by author names in theory papers, are seldom implemented in system code, and rarely get an encyclopedia article.",
+   "answers": [
+    {
+     "name": "Karp-Miller-Rosenberg",
+     "aliases": [
+      "KMR",
+      "Karp-Miller-Rosenberg algorithm"
+     ]
+    },
+    {
+     "name": "Fischer-Paterson",
+     "aliases": [
+      "Fischer-Paterson algorithm"
+     ]
+    },
+    {
+     "name": "Breslauer-Galil",
+     "aliases": [
+      "Breslauer-Galil algorithm"
+     ]
+    },
+    {
+     "name": "Porat-Porat",
+     "aliases": [
+      "Porat-Porat algorithm",
+      "Porat and Porat streaming algorithm"
+     ]
+    },
+    {
+     "name": "Vishkin's algorithm",
+     "aliases": [
+      "Vishkin",
+      "Vishkin's parallel string matching"
+     ]
+    },
+    {
+     "name": "Clifford-Clifford",
+     "aliases": [
+      "Clifford-Clifford algorithm"
+     ]
+    },
+    {
+     "name": "Abrahamson's algorithm",
+     "aliases": [
+      "Abrahamson",
+      "Abrahamson-Kosaraju"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/String-searching_algorithm",
+     "path": "",
+     "why": "overview and references include theory results"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pattern_matching_with_wildcards",
+     "path": "",
+     "why": "wildcard matching results by author, if the article is present"
+    }
+   ]
+  }
+ ]
+}

@@ -26,6 +26,8 @@ id: documentation-generator · domain: languages-tools · status: approved
 - pod2man (auto)
 - phpDocumentor | phpdoc (auto)
 - VuePress (auto)
+- Spectacle (auto)
+- jsdoc-to-markdown | jsdoc2md (auto)
 
 ## Memory leak
 - Sandcastle | Sandcastle software | Sandcastle Help File Builder | SHFB (auto)
@@ -54,6 +56,11 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Ddoc (auto)
 - QDoc (auto)
 - roxygen2 (auto)
+- API Documenter (auto)
+- Sphinx-Gallery (auto)
+- helm-docs (auto)
+- pkgdown (auto)
+- terraform-docs (auto)
 
 ## Race condition
 - HeaderDoc (auto)
@@ -87,6 +94,17 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Valadoc (auto)
 - appledoc (auto)
 - gi-docgen (auto)
+- API Extractor (auto)
+- Dgeni (auto)
+- DocFlex/Javadoc (auto)
+- Docz (auto)
+- Literate.jl (auto)
+- React Styleguidist (auto)
+- SassDoc (auto)
+- dumi (auto)
+- Handsdown (auto)
+- lazydocs (auto)
+- Portray (auto)
 
 ## Heisenbug
 - mandown (auto)
@@ -136,6 +154,14 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Scribble (auto)
 - VSdocman (auto)
 - cldoc (auto)
+- AutoGSDoc (auto)
+- DelphiCodeToDoc (auto)
+- Doctave (auto)
+- Marginalia (auto)
+- Rocco (auto)
+- Shocco (auto)
+- ansible-doctor (auto)
+- shdoc (auto)
 
 ## Bit Flip
 - TestDox

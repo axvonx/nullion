@@ -1,0 +1,662 @@
+{
+ "cid": "quantum-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Variational and NISQ-era hybrid variants",
+   "why": "Wikipedia's category holds only the few variational algorithms with their own article (VQE, QAOA), not the many named variants from 2017 onward papers.",
+   "answers": [
+    {
+     "name": "ADAPT-VQE",
+     "aliases": [
+      "Adaptive Derivative-Assembled Pseudo-Trotter VQE",
+      "adaptive VQE"
+     ]
+    },
+    {
+     "name": "Variational quantum deflation",
+     "aliases": [
+      "VQD"
+     ]
+    },
+    {
+     "name": "Subspace-search VQE",
+     "aliases": [
+      "SSVQE",
+      "subspace-search variational quantum eigensolver"
+     ]
+    },
+    {
+     "name": "Variational quantum linear solver",
+     "aliases": [
+      "VQLS"
+     ]
+    },
+    {
+     "name": "Recursive QAOA",
+     "aliases": [
+      "RQAOA",
+      "recursive quantum approximate optimization algorithm"
+     ]
+    },
+    {
+     "name": "Quantum imaginary time evolution",
+     "aliases": [
+      "QITE"
+     ]
+    },
+    {
+     "name": "Variational quantum imaginary time evolution",
+     "aliases": [
+      "VarQITE",
+      "VQITE",
+      "variational imaginary time evolution"
+     ]
+    },
+    {
+     "name": "Variational fast forwarding",
+     "aliases": [
+      "VFF"
+     ]
+    },
+    {
+     "name": "Variational quantum state diagonalization",
+     "aliases": [
+      "VQSD"
+     ]
+    },
+    {
+     "name": "Quantum alternating operator ansatz",
+     "aliases": [
+      "QAOAnsatz"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-algorithms",
+     "path": "qiskit_algorithms",
+     "why": "modules for VQD, AdaptVQE, QITE and other hybrids"
+    },
+    {
+     "kind": "github",
+     "ref": "PennyLaneAI/qml",
+     "path": "demonstrations_v2",
+     "why": "one demo directory per variational algorithm"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2012.09265",
+     "path": "",
+     "why": "survey: Variational Quantum Algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Hamiltonian simulation and block-encoding methods",
+   "why": "Wikipedia folds these into one Hamiltonian simulation article, so the individually named methods are not page titles.",
+   "answers": [
+    {
+     "name": "Qubitization",
+     "aliases": [
+      "Hamiltonian simulation by qubitization"
+     ]
+    },
+    {
+     "name": "Quantum signal processing",
+     "aliases": [
+      "QSP"
+     ]
+    },
+    {
+     "name": "qDRIFT",
+     "aliases": [
+      "quantum stochastic drift protocol",
+      "Campbell's algorithm"
+     ]
+    },
+    {
+     "name": "Linear combination of unitaries",
+     "aliases": [
+      "LCU"
+     ]
+    },
+    {
+     "name": "Oblivious amplitude amplification",
+     "aliases": [
+      "OAA"
+     ]
+    },
+    {
+     "name": "Truncated Taylor series simulation",
+     "aliases": [
+      "Taylor series Hamiltonian simulation",
+      "BCCKS algorithm"
+     ]
+    },
+    {
+     "name": "Trotter–Suzuki simulation",
+     "aliases": [
+      "Trotterization",
+      "Suzuki-Trotter",
+      "product formula simulation"
+     ]
+    },
+    {
+     "name": "Quantum eigenvalue transformation",
+     "aliases": [
+      "QET",
+      "quantum eigenvalue transform"
+     ]
+    },
+    {
+     "name": "Linear combination of Hamiltonian simulation",
+     "aliases": [
+      "LCHS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hamiltonian_simulation",
+     "path": "",
+     "why": "names the simulation methods in its body"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2310.03011",
+     "path": "",
+     "why": "survey of quantum algorithms and their primitives"
+    },
+    {
+     "kind": "github",
+     "ref": "PennyLaneAI/pennylane",
+     "path": "pennylane/templates/subroutines",
+     "why": "one file per subroutine, including QDrift, Qubitization, QSVT"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum machine learning algorithms",
+   "why": "Wikipedia covers these mostly under a broad quantum machine learning article rather than as algorithm pages.",
+   "answers": [
+    {
+     "name": "Quantum support vector machine",
+     "aliases": [
+      "QSVM",
+      "quantum SVM"
+     ]
+    },
+    {
+     "name": "Quantum principal component analysis",
+     "aliases": [
+      "qPCA",
+      "quantum PCA"
+     ]
+    },
+    {
+     "name": "q-means",
+     "aliases": [
+      "quantum k-means"
+     ]
+    },
+    {
+     "name": "Quantum recommendation systems algorithm",
+     "aliases": [
+      "Kerenidis–Prakash algorithm",
+      "quantum recommendation algorithm"
+     ]
+    },
+    {
+     "name": "Quantum generative adversarial network",
+     "aliases": [
+      "QGAN",
+      "quantum GAN"
+     ]
+    },
+    {
+     "name": "Quantum convolutional neural network",
+     "aliases": [
+      "QCNN"
+     ]
+    },
+    {
+     "name": "Variational quantum classifier",
+     "aliases": [
+      "VQC"
+     ]
+    },
+    {
+     "name": "Quantum autoencoder",
+     "aliases": [
+      "QAE"
+     ]
+    },
+    {
+     "name": "Quantum kernel estimation",
+     "aliases": [
+      "QKE",
+      "quantum kernel estimator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_machine_learning",
+     "path": "",
+     "why": "surveys the named learning algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-machine-learning",
+     "path": "qiskit_machine_learning/algorithms",
+     "why": "implemented QML algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "PennyLaneAI/qml",
+     "path": "demonstrations_v2",
+     "why": "demos named after QML algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Phase, amplitude and ground-state estimation variants",
+   "why": "Wikipedia gives the parent algorithm one page and leaves out the variants, which are named in papers and SDK documentation.",
+   "answers": [
+    {
+     "name": "Iterative quantum phase estimation",
+     "aliases": [
+      "IQPE",
+      "iterative phase estimation",
+      "Kitaev's algorithm",
+      "IPE"
+     ]
+    },
+    {
+     "name": "Iterative quantum amplitude estimation",
+     "aliases": [
+      "IQAE",
+      "iterative amplitude estimation"
+     ]
+    },
+    {
+     "name": "Maximum likelihood amplitude estimation",
+     "aliases": [
+      "MLAE",
+      "MLQAE"
+     ]
+    },
+    {
+     "name": "Faster amplitude estimation",
+     "aliases": [
+      "FAE"
+     ]
+    },
+    {
+     "name": "Robust phase estimation",
+     "aliases": [
+      "RPE"
+     ]
+    },
+    {
+     "name": "Bayesian phase estimation",
+     "aliases": [
+      "Bayesian quantum phase estimation",
+      "BPE"
+     ]
+    },
+    {
+     "name": "Fixed-point amplitude amplification",
+     "aliases": [
+      "fixed-point quantum search",
+      "Yoder–Low–Chuang algorithm"
+     ]
+    },
+    {
+     "name": "Semiclassical quantum Fourier transform",
+     "aliases": [
+      "semiclassical QFT",
+      "Griffiths–Niu"
+     ]
+    },
+    {
+     "name": "Approximate quantum Fourier transform",
+     "aliases": [
+      "AQFT",
+      "approximate QFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-algorithms",
+     "path": "qiskit_algorithms/amplitude_estimators",
+     "why": "one file per amplitude estimation variant"
+    },
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-algorithms",
+     "path": "qiskit_algorithms/phase_estimators",
+     "why": "phase estimation variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2310.03011",
+     "path": "",
+     "why": "survey covering estimation primitives and variants"
+    }
+   ]
+  },
+  {
+   "kind": "Query, walk and graph algorithms known by author or problem",
+   "why": "These theory results are named in papers and surveys and seldom get their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "Ambainis's element distinctness algorithm",
+     "aliases": [
+      "element distinctness algorithm",
+      "Ambainis algorithm",
+      "quantum element distinctness"
+     ]
+    },
+    {
+     "name": "Brassard–Høyer–Tapp algorithm",
+     "aliases": [
+      "BHT algorithm",
+      "BHT",
+      "quantum collision finding"
+     ]
+    },
+    {
+     "name": "Dürr–Høyer algorithm",
+     "aliases": [
+      "Durr-Hoyer",
+      "quantum minimum finding"
+     ]
+    },
+    {
+     "name": "MNRS quantum walk search",
+     "aliases": [
+      "MNRS",
+      "Magniez–Nayak–Roland–Santha algorithm"
+     ]
+    },
+    {
+     "name": "Farhi–Goldstone–Gutmann NAND tree algorithm",
+     "aliases": [
+      "NAND tree algorithm",
+      "quantum NAND tree evaluation"
+     ]
+    },
+    {
+     "name": "Welded tree algorithm",
+     "aliases": [
+      "glued trees algorithm",
+      "welded trees quantum walk"
+     ]
+    },
+    {
+     "name": "Magniez–Santha–Szegedy triangle finding",
+     "aliases": [
+      "quantum triangle finding",
+      "triangle finding algorithm"
+     ]
+    },
+    {
+     "name": "Quantum backtracking",
+     "aliases": [
+      "Montanaro's backtracking algorithm",
+      "quantum backtracking algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://quantumalgorithmzoo.org/",
+     "path": "",
+     "why": "the standard catalogue of quantum algorithms by problem"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_algorithm",
+     "path": "",
+     "why": "overview sections on walks and query problems"
+    }
+   ]
+  },
+  {
+   "kind": "Number-theoretic and cryptanalytic algorithms after Shor",
+   "why": "Named follow-ups to Shor and quantum attacks appear in cryptography papers, some very recent, and lack category pages.",
+   "answers": [
+    {
+     "name": "Regev's factoring algorithm",
+     "aliases": [
+      "Regev's algorithm",
+      "Regev"
+     ]
+    },
+    {
+     "name": "Ekerå–Håstad algorithm",
+     "aliases": [
+      "Ekera-Hastad",
+      "Ekerå–Håstad factoring"
+     ]
+    },
+    {
+     "name": "Hallgren's algorithm",
+     "aliases": [
+      "Hallgren's algorithm for Pell's equation",
+      "quantum Pell's equation algorithm"
+     ]
+    },
+    {
+     "name": "Kuperberg's algorithm",
+     "aliases": [
+      "Kuperberg sieve",
+      "dihedral hidden subgroup algorithm"
+     ]
+    },
+    {
+     "name": "Grover-meets-Simon",
+     "aliases": [
+      "Grover meets Simon algorithm",
+      "Leander–May algorithm"
+     ]
+    },
+    {
+     "name": "Offline Simon's algorithm",
+     "aliases": [
+      "offline Simon"
+     ]
+    },
+    {
+     "name": "Quantum number field sieve",
+     "aliases": [
+      "low-resource quantum factoring algorithm",
+      "Bernstein–Biasse–Mosca algorithm"
+     ]
+    },
+    {
+     "name": "GEECM",
+     "aliases": [
+      "Grover plus EECM",
+      "quantum elliptic curve factoring"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://quantumalgorithmzoo.org/",
+     "path": "",
+     "why": "algebraic and number-theoretic section with references"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shor%27s_algorithm",
+     "path": "",
+     "why": "mentions successors and related factoring algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum subspace, Krylov and sampling-based eigensolvers",
+   "why": "These chemistry and utility-scale methods are recent and live in papers and vendor documentation, not encyclopedia categories.",
+   "answers": [
+    {
+     "name": "Sample-based quantum diagonalization",
+     "aliases": [
+      "SQD"
+     ]
+    },
+    {
+     "name": "Quantum-selected configuration interaction",
+     "aliases": [
+      "QSCI"
+     ]
+    },
+    {
+     "name": "Krylov quantum diagonalization",
+     "aliases": [
+      "KQD",
+      "quantum Krylov"
+     ]
+    },
+    {
+     "name": "Sample-based Krylov quantum diagonalization",
+     "aliases": [
+      "SKQD"
+     ]
+    },
+    {
+     "name": "Quantum subspace expansion",
+     "aliases": [
+      "QSE"
+     ]
+    },
+    {
+     "name": "Quantum Lanczos",
+     "aliases": [
+      "QLanczos"
+     ]
+    },
+    {
+     "name": "Quantum filter diagonalization",
+     "aliases": [
+      "QFD"
+     ]
+    },
+    {
+     "name": "Quantum equation of motion",
+     "aliases": [
+      "qEOM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Qiskit/qiskit-addon-sqd",
+     "path": "README.md",
+     "why": "documents SQD and cites its related methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms",
+     "path": "",
+     "why": "course covering VQE, Krylov, SQD and SKQD"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2312.00178",
+     "path": "",
+     "why": "review of quantum subspace methods"
+    }
+   ]
+  },
+  {
+   "kind": "Optimisation, annealing and sampling algorithms",
+   "why": "Optimisation and Gibbs-sampling algorithms are mostly descriptive names from papers, several of them too recent for the category.",
+   "answers": [
+    {
+     "name": "Decoded quantum interferometry",
+     "aliases": [
+      "DQI"
+     ]
+    },
+    {
+     "name": "Quantum adiabatic algorithm",
+     "aliases": [
+      "QAA",
+      "adiabatic quantum optimization"
+     ]
+    },
+    {
+     "name": "Quantum Metropolis sampling",
+     "aliases": [
+      "quantum Metropolis algorithm"
+     ]
+    },
+    {
+     "name": "Grover adaptive search",
+     "aliases": [
+      "GAS"
+     ]
+    },
+    {
+     "name": "Quantum Hamiltonian descent",
+     "aliases": [
+      "QHD"
+     ]
+    },
+    {
+     "name": "Jordan's gradient algorithm",
+     "aliases": [
+      "quantum gradient estimation",
+      "Jordan's algorithm"
+     ]
+    },
+    {
+     "name": "Quantum-enhanced Markov chain Monte Carlo",
+     "aliases": [
+      "QeMCMC",
+      "quantum-enhanced MCMC"
+     ]
+    },
+    {
+     "name": "Quantum simulated annealing",
+     "aliases": [
+      "QSA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://quantumalgorithmzoo.org/",
+     "path": "",
+     "why": "optimisation, numerics and simulation sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2312.02279",
+     "path": "",
+     "why": "survey of quantum optimisation algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "qiskit-community/qiskit-optimization",
+     "path": "qiskit_optimization/algorithms",
+     "why": "implements Grover adaptive search and other optimisers"
+    }
+   ]
+  }
+ ]
+}

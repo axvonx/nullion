@@ -1,0 +1,492 @@
+{
+ "cid": "complexity-class",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "TFNP search subclasses",
+   "why": "The zoo data file predates most total-search-problem classes defined after 2018, and the Wikipedia category files them under TFNP articles rather than as class pages.",
+   "answers": [
+    {
+     "name": "CLS",
+     "aliases": [
+      "Continuous Local Search"
+     ]
+    },
+    {
+     "name": "EOPL",
+     "aliases": [
+      "End of Potential Line",
+      "EndOfPotentialLine"
+     ]
+    },
+    {
+     "name": "UEOPL",
+     "aliases": [
+      "Unique End of Potential Line",
+      "UniqueEOPL"
+     ]
+    },
+    {
+     "name": "SOPL",
+     "aliases": [
+      "Sink of Potential Line"
+     ]
+    },
+    {
+     "name": "PLC",
+     "aliases": [
+      "Polynomial Long Choice"
+     ]
+    },
+    {
+     "name": "PPADS",
+     "aliases": [
+      "PPAD sink"
+     ]
+    },
+    {
+     "name": "PPA-k",
+     "aliases": [
+      "PPA_k",
+      "PPA-p"
+     ]
+    },
+    {
+     "name": "PPP",
+     "aliases": [
+      "Polynomial Pigeonhole Principle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/TFNP",
+     "path": "",
+     "why": "lists the TFNP subclass hierarchy"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2202.07761",
+     "path": "",
+     "why": "Further collapses in TFNP; names EOPL, SOPL, UEOPL, CLS"
+    }
+   ]
+  },
+  {
+   "kind": "Recent quantum classes",
+   "why": "The GitHub zoo mirror is a static snapshot older than the live Complexity Zoo, so it misses quantum classes defined after about 2015.",
+   "answers": [
+    {
+     "name": "PDQP",
+     "aliases": [
+      "Product Dynamical Quantum Polynomial time"
+     ]
+    },
+    {
+     "name": "NISQ",
+     "aliases": [
+      "NISQ complexity class"
+     ]
+    },
+    {
+     "name": "QPH",
+     "aliases": [
+      "quantum polynomial hierarchy"
+     ]
+    },
+    {
+     "name": "QCPH",
+     "aliases": [
+      "quantum-classical polynomial hierarchy"
+     ]
+    },
+    {
+     "name": "QMA+",
+     "aliases": [
+      "QMA plus"
+     ]
+    },
+    {
+     "name": "StoqMA",
+     "aliases": [
+      "stoquastic MA"
+     ]
+    },
+    {
+     "name": "QMA1",
+     "aliases": [
+      "QMA_1",
+      "perfect-completeness QMA"
+     ]
+    },
+    {
+     "name": "PreciseQMA",
+     "aliases": [
+      "precise QMA"
+     ]
+    },
+    {
+     "name": "MIPco",
+     "aliases": [
+      "MIP^co",
+      "MIP commuting operator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://complexityzoo.net/Complexity_Zoo",
+     "path": "",
+     "why": "live zoo, newer than the mirrored data file"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_complexity_theory",
+     "path": "",
+     "why": "enumerates quantum classes"
+    }
+   ]
+  },
+  {
+   "kind": "Parameterized complexity classes",
+   "why": "Parameterized classes live in a separate literature (Downey–Fellows, Flum–Grohe) that the zoo covers only sparsely, and newer ones such as XNLP postdate it.",
+   "answers": [
+    {
+     "name": "FPT",
+     "aliases": [
+      "fixed-parameter tractable"
+     ]
+    },
+    {
+     "name": "W[1]",
+     "aliases": [
+      "W1"
+     ]
+    },
+    {
+     "name": "W[2]",
+     "aliases": [
+      "W2"
+     ]
+    },
+    {
+     "name": "W[P]",
+     "aliases": [
+      "WP"
+     ]
+    },
+    {
+     "name": "W[SAT]",
+     "aliases": []
+    },
+    {
+     "name": "XP",
+     "aliases": [
+      "slicewise polynomial"
+     ]
+    },
+    {
+     "name": "para-NP",
+     "aliases": [
+      "paraNP"
+     ]
+    },
+    {
+     "name": "AW[*]",
+     "aliases": [
+      "AW*"
+     ]
+    },
+    {
+     "name": "XNLP",
+     "aliases": []
+    },
+    {
+     "name": "M[1]",
+     "aliases": [
+      "M1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Parameterized_complexity",
+     "path": "",
+     "why": "lists the W hierarchy, XP and para-NP"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Parameterized complexity",
+     "path": "",
+     "why": "class articles"
+    }
+   ]
+  },
+  {
+   "kind": "Communication complexity classes",
+   "why": "The zoo indexes Turing-machine and circuit classes; the communication analogues (^cc) from Babai–Frankl–Simon and Göös–Pitassi–Watson are mostly absent.",
+   "answers": [
+    {
+     "name": "P^cc",
+     "aliases": [
+      "Pcc"
+     ]
+    },
+    {
+     "name": "NP^cc",
+     "aliases": [
+      "NPcc"
+     ]
+    },
+    {
+     "name": "coNP^cc",
+     "aliases": [
+      "coNPcc"
+     ]
+    },
+    {
+     "name": "BPP^cc",
+     "aliases": [
+      "BPPcc"
+     ]
+    },
+    {
+     "name": "PP^cc",
+     "aliases": [
+      "PPcc"
+     ]
+    },
+    {
+     "name": "UPP^cc",
+     "aliases": [
+      "UPPcc"
+     ]
+    },
+    {
+     "name": "PH^cc",
+     "aliases": [
+      "PHcc"
+     ]
+    },
+    {
+     "name": "PSPACE^cc",
+     "aliases": [
+      "PSPACEcc"
+     ]
+    },
+    {
+     "name": "AM^cc",
+     "aliases": [
+      "AMcc"
+     ]
+    },
+    {
+     "name": "MA^cc",
+     "aliases": [
+      "MAcc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Communication_complexity",
+     "path": "",
+     "why": "names the cc classes"
+    }
+   ]
+  },
+  {
+   "kind": "Real-number and algebraic classes",
+   "why": "Real-RAM, BSS and Valiant algebraic classes come from computational geometry and algebraic complexity, and a Boolean-oriented zoo dump omits most of them.",
+   "answers": [
+    {
+     "name": "∃R",
+     "aliases": [
+      "ER",
+      "exists-R",
+      "ETR",
+      "existential theory of the reals"
+     ]
+    },
+    {
+     "name": "∀R",
+     "aliases": [
+      "forall-R"
+     ]
+    },
+    {
+     "name": "∃∀R",
+     "aliases": [
+      "exists-forall-R"
+     ]
+    },
+    {
+     "name": "∀∃R",
+     "aliases": [
+      "forall-exists-R"
+     ]
+    },
+    {
+     "name": "NP_R",
+     "aliases": [
+      "NP over the reals",
+      "BSS NP"
+     ]
+    },
+    {
+     "name": "VP",
+     "aliases": [
+      "Valiant's P"
+     ]
+    },
+    {
+     "name": "VNP",
+     "aliases": [
+      "Valiant's NP"
+     ]
+    },
+    {
+     "name": "VBP",
+     "aliases": []
+    },
+    {
+     "name": "VF",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Existential_theory_of_the_reals",
+     "path": "",
+     "why": "defines ∃R and its variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/VP_(complexity)",
+     "path": "",
+     "why": "Valiant algebraic classes"
+    }
+   ]
+  },
+  {
+   "kind": "Non-elementary fast-growing classes",
+   "why": "Classes above ELEMENTARY were systematized by Schmitz in 2016 for verification problems, a literature that neither the zoo nor the Wikipedia category tracks.",
+   "answers": [
+    {
+     "name": "TOWER",
+     "aliases": [
+      "F3"
+     ]
+    },
+    {
+     "name": "ACKERMANN",
+     "aliases": [
+      "F_omega",
+      "Fω"
+     ]
+    },
+    {
+     "name": "HYPERACKERMANN",
+     "aliases": [
+      "F_omega^omega",
+      "Fω^ω"
+     ]
+    },
+    {
+     "name": "F_omega^omega^omega",
+     "aliases": [
+      "Fω^ω^ω"
+     ]
+    },
+    {
+     "name": "F_epsilon0",
+     "aliases": [
+      "Fε0"
+     ]
+    },
+    {
+     "name": "PR",
+     "aliases": [
+      "primitive recursive"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1312.5686",
+     "path": "",
+     "why": "Complexity Hierarchies Beyond Elementary"
+    }
+   ]
+  },
+  {
+   "kind": "Logic-defined descriptive classes",
+   "why": "Descriptive complexity names classes by logics rather than machines, so a zoo keyed on acronyms lists few of them.",
+   "answers": [
+    {
+     "name": "FO",
+     "aliases": [
+      "first-order logic class"
+     ]
+    },
+    {
+     "name": "FO(LFP)",
+     "aliases": [
+      "FO[LFP]"
+     ]
+    },
+    {
+     "name": "FO(TC)",
+     "aliases": [
+      "FO[TC]"
+     ]
+    },
+    {
+     "name": "FO(DTC)",
+     "aliases": [
+      "FO[DTC]"
+     ]
+    },
+    {
+     "name": "FO(PFP)",
+     "aliases": [
+      "FO[PFP]"
+     ]
+    },
+    {
+     "name": "SO",
+     "aliases": [
+      "second-order logic class"
+     ]
+    },
+    {
+     "name": "SO(Horn)",
+     "aliases": [
+      "SO-Horn"
+     ]
+    },
+    {
+     "name": "SO(Krom)",
+     "aliases": [
+      "SO-Krom"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+     "path": "",
+     "why": "lists the logic-captured classes"
+    }
+   ]
+  }
+ ]
+}

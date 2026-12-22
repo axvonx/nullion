@@ -23,6 +23,39 @@
    "why": "Real service that monitors API status and alerts on outages."
   }
  ],
+ "AWS X-Ray": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "AWS X-Ray is a named distributed tracing/observability service"
+  }
+ ],
+ "Aether": [
+  {
+   "first_why": "Aether observability product unclear; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ambiguous name; cannot identify the observability product"
+  }
+ ],
+ "Agenta": [
+  {
+   "first_why": "Agenta is LLM ops/observability platform; borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "LLMOps platform; observability is only one feature"
+  }
+ ],
  "Aggregate Network Manager": [
   {
    "first_why": "Aggregate Network Manager is a real-sounding network monitor; unverified.",
@@ -35,6 +68,18 @@
    "why": "Real commercial network monitoring and management product."
   }
  ],
+ "Agnost AI": [
+  {
+   "first_why": "Agnost AI is AI analytics; unclear if monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "AI-agent analytics; cannot verify it is a monitoring system"
+  }
+ ],
  "Airbrake": [
   {
    "outcome": "accepted",
@@ -42,6 +87,36 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Airbrake is a real error-tracking and APM service, like Sentry."
+  }
+ ],
+ "Akmatori": [
+  {
+   "first_why": "Akmatori obscure AI ops tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Obscure AI ops tool; cannot verify"
+  }
+ ],
+ "Alibaba Cloud CloudMonitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Alibaba Cloud CloudMonitor is a commercial monitoring and alerting service"
+  }
+ ],
+ "Alibaba Cloud Simple Log Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Alibaba Cloud Simple Log Service is a real log monitoring service."
   }
  ],
  "Allegro Network Multimeter": [
@@ -56,6 +131,57 @@
    "why": "Allegro Packets network traffic monitoring appliance; real product."
   }
  ],
+ "Amazon Managed Service for Prometheus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Managed Prometheus service with metrics and alerting; named product"
+  }
+ ],
+ "Ambera Forge": [
+  {
+   "first_why": "Ambera Forge unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  }
+ ],
+ "AppOptics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "AppOptics is SolarWinds' APM and infrastructure monitoring product."
+  }
+ ],
+ "Arize Phoenix": [
+  {
+   "first_why": "Arize Phoenix is LLM observability; borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source LLM application tracing and observability platform"
+  }
+ ],
+ "Aspecto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Aspecto was a distributed tracing observability platform."
+  }
+ ],
  "Atera": [
   {
    "outcome": "accepted",
@@ -63,6 +189,15 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Atera is a commercial RMM platform with monitoring and alerting of hosts."
+  }
+ ],
+ "Aternity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Aternity is a digital experience monitoring product."
   }
  ],
  "AthTek NetWalk Enterprise Edition": [
@@ -77,6 +212,63 @@
    "why": "AthTek NetWalk network traffic monitor; edition name, no base answer present."
   }
  ],
+ "Axiom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Axiom is a log and event observability platform."
+  }
+ ],
+ "Azure Application Insights": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Azure Application Insights is a well-known APM product"
+  }
+ ],
+ "Azure Log Analytics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Azure Log Analytics is a log analysis and alerting service"
+  }
+ ],
+ "BMC PATROL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "BMC PATROL is a historical commercial monitoring product"
+  }
+ ],
+ "Beszel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Beszel is a lightweight server monitoring hub with alerts"
+  }
+ ],
+ "BetterDB Monitor": [
+  {
+   "first_why": "BetterDB Monitor obscure Redis/Valkey monitor; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Monitoring tool for Valkey and Redis, listed as an observability tool"
+  }
+ ],
  "BitDive": [
   {
    "first_why": "BitDive is obscure; cannot verify what it does.",
@@ -87,6 +279,87 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Java APM and observability tool listed on awesome-monitoring"
+  }
+ ],
+ "Blue Matador": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Blue Matador is a real cloud monitoring and alerting product."
+  }
+ ],
+ "BlueWave Uptime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "BlueWave Uptime is an open-source uptime monitor like Uptime Kuma."
+  }
+ ],
+ "Borgmon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Borgmon is Google's historical monitoring system, Prometheus's ancestor"
+  }
+ ],
+ "BrowserTrace": [
+  {
+   "first_why": "BrowserTrace obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  }
+ ],
+ "CA Unicenter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "CA Unicenter is a historical enterprise systems management/monitoring suite"
+  }
+ ],
+ "CAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "CAT (Dianping) is an open-source real-time APM/monitoring system"
+  }
+ ],
+ "Canopy": [
+  {
+   "first_why": "Facebook Canopy is a tracing system but little documented",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Facebook's end-to-end performance tracing system (SOSP 2017)"
+  }
+ ],
+ "Caprock": [
+  {
+   "first_why": "Caprock obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown tool; Wikipedia hit is geology"
   }
  ],
  "Capsa": [
@@ -129,6 +402,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:41 UTC",
    "why": "Colasoft Capsa: network analyzer with real-time monitoring and alarms; free edition."
+  },
+  {
+   "first_why": "Capsa is a packet analyzer; a network analyzer is not clearly a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Colasoft Capsa: network analyzer with real-time monitoring and alarms; free edition."
   }
  ],
  "Cedexis Radar": [
@@ -141,6 +424,36 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Real-user monitoring of CDN and cloud performance; a named measurement system"
+  }
+ ],
+ "Celery Nagios Plugin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "A Nagios plugin, out of scope."
+  }
+ ],
+ "Centreon Plugins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Plugins collection for Centreon, not a system itself."
+  }
+ ],
+ "Chaos Genius": [
+  {
+   "first_why": "Chaos Genius is data observability/anomaly tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Business-metric anomaly detection, not monitoring of hosts or services"
   }
  ],
  "CheckLink": [
@@ -167,6 +480,27 @@
    "why": "Checkmate by BlueWave Labs: open-source uptime and server monitor"
   }
  ],
+ "Checkmk Livestatus": [
+  {
+   "first_why": "Livestatus is a Nagios/Checkmk query interface; component, not clearly a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Query interface/broker module of Nagios/Checkmk, a component."
+  }
+ ],
+ "Chronosphere": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Chronosphere is a commercial observability platform"
+  }
+ ],
  "Circonus": [
   {
    "outcome": "accepted",
@@ -176,6 +510,27 @@
    "why": "Circonus is a real commercial monitoring and analytics platform."
   }
  ],
+ "Cloudprober": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cloudprober is an open-source probing-based monitoring system."
+  }
+ ],
+ "Cognipeer Observability": [
+  {
+   "first_why": "Cognipeer Observability obscure LLM tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  }
+ ],
  "Collectl": [
   {
    "outcome": "accepted",
@@ -183,6 +538,69 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Collectl is a real performance data collector/monitor, listed in Monitoring packages."
+  }
+ ],
+ "ConSol OMD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "ConSol OMD is the Open Monitoring Distribution bundling Nagios/Naemon."
+  }
+ ],
+ "CoreDash": [
+  {
+   "first_why": "CoreDash is web vitals monitoring; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Real-user monitoring of Core Web Vitals"
+  }
+ ],
+ "Coroot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Coroot is an open-source observability and APM tool"
+  }
+ ],
+ "Cortex": [
+  {
+   "first_why": "Cortex is a metrics storage backend; a component, not clearly a system",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "CNCF scalable Prometheus system with its own ruler and alerting"
+  }
+ ],
+ "CrashPilot": [
+  {
+   "first_why": "CrashPilot obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  }
+ ],
+ "CronAlive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "CronAlive is a cron job monitoring service."
   }
  ],
  "Cymphonix Network Composer": [
@@ -197,6 +615,111 @@
    "why": "Bandwidth shaping and content filtering appliance, not a monitoring system."
   }
  ],
+ "DNX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "DNX is a Nagios distributed execution addon, not a system."
+  }
+ ],
+ "Dapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Google Dapper is a famous distributed tracing system"
+  }
+ ],
+ "Dash0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Dash0 is an OpenTelemetry-native observability platform."
+  }
+ ],
+ "DataBuff": [
+  {
+   "first_why": "DataBuff is an observability platform but obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Commercial observability and APM platform"
+  }
+ ],
+ "DataV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Datav is an open-source observability visualization platform."
+  }
+ ],
+ "DeadBro": [
+  {
+   "first_why": "DeadBro obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  }
+ ],
+ "DeepFlow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "DeepFlow is an open-source observability platform"
+  }
+ ],
+ "Drumbeats": [
+  {
+   "first_why": "Drumbeats obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a cron and heartbeat monitor; not verified"
+  }
+ ],
+ "Edge Stream Hub": [
+  {
+   "first_why": "Edge Stream Hub obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  }
+ ],
+ "ElastAlert": [
+  {
+   "first_why": "ElastAlert is an alerting tool for Elasticsearch; component, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Yelp's alerting framework over Elasticsearch, widely named"
+  }
+ ],
  "Elastic APM": [
   {
    "outcome": "accepted",
@@ -204,6 +727,15 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Elastic APM is a real application performance monitoring product."
+  }
+ ],
+ "Elastic Beats": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Beats are shippers/agents, out of scope."
   }
  ],
  "Engineer's Toolkit": [
@@ -218,6 +750,45 @@
    "why": "SolarWinds bundle of network utilities, not one system"
   }
  ],
+ "Epsagon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Epsagon was a serverless monitoring and tracing platform."
+  }
+ ],
+ "Epure": [
+  {
+   "first_why": "Epure obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown observability tool; Wikipedia hit is a surname namesake."
+  }
+ ],
+ "Errbit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Errbit is an open-source error catcher like Sentry"
+  }
+ ],
+ "ExplorViz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "ExplorViz is a software visualization and monitoring tool."
+  }
+ ],
  "Express Metrix": [
   {
    "first_why": "Express Metrix is a Fluke/Network Instruments product; unverified.",
@@ -230,6 +801,15 @@
    "why": "Company making software asset management, not monitoring"
   }
  ],
+ "Express State Metrics": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Express State Metrics is an exporter-like component, not a system in its own right."
+  }
+ ],
  "Eye-on Bandwidth": [
   {
    "first_why": "Eye-on Bandwidth is a bandwidth monitor; obscure.",
@@ -240,6 +820,48 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Named bandwidth monitor on SLAC network monitoring list"
+  }
+ ],
+ "Fettle": [
+  {
+   "first_why": "Fettle is an obscure health-check tool; unclear if it counts as a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cannot confirm what Fettle does or whether it is a system."
+  }
+ ],
+ "Firebase Crashlytics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Crashlytics is a named crash reporting/error tracking product, like Sentry"
+  }
+ ],
+ "Flapjack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Flapjack is a real monitoring notification and alert routing system."
+  }
+ ],
+ "FlareWarden": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
   }
  ],
  "FlowMon": [
@@ -284,6 +906,34 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown product; may be DDoS detection, which is out of scope"
+  },
+  {
+   "first_why": "Flowtriq is obscure; likely DDoS detection, unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown product; may be DDoS detection, which is out of scope"
+  }
+ ],
+ "Fluent Bit": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Log/metrics processor and forwarder, not a monitoring system itself."
+  }
+ ],
+ "Freshping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Freshping is an uptime monitoring service with alerts"
   }
  ],
  "GEM Network Monitoring": [
@@ -315,6 +965,16 @@
    "run": "precision check 2/2",
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
+   "why": "Unknown product with a generic-sounding name"
+  },
+  {
+   "first_why": "GEM Network Monitoring is a generic descriptive name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
    "why": "Unknown product with a generic-sounding name"
   }
  ],
@@ -348,6 +1008,37 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Cannot identify product or vendor"
+  },
+  {
+   "first_why": "GMS Live Expert is a Gigamon/network analysis tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cannot identify product or vendor"
+  }
+ ],
+ "GenClass Runtime": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  }
+ ],
+ "Geneos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "ITRS Geneos is a well-known commercial monitoring product."
   }
  ],
  "GlassWire": [
@@ -362,6 +1053,15 @@
    "why": "Network usage monitor with graphs and alerts"
   }
  ],
+ "GlitchTip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "GlitchTip is open-source error tracking and uptime monitoring"
+  }
+ ],
  "Glowroot": [
   {
    "outcome": "accepted",
@@ -369,6 +1069,69 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Glowroot is a real open-source Java APM."
+  }
+ ],
+ "Google Cloud Trace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Google Cloud Trace is a named distributed tracing service"
+  }
+ ],
+ "Grafana Alloy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Grafana Alloy is a telemetry collector agent, excluded as an agent."
+  }
+ ],
+ "Grafana Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Grafana Cloud is a commercial hosted observability platform."
+  }
+ ],
+ "Grafana Mimir": [
+  {
+   "first_why": "Mimir is a metrics storage backend; component status unclear",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Grafana's scalable metrics system, named as a system in its own right"
+  }
+ ],
+ "Grafana Tempo": [
+  {
+   "first_why": "Tempo is a tracing backend; component status unclear",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Distributed tracing system, peer of Jaeger and Zipkin"
+  }
+ ],
+ "Grafterm": [
+  {
+   "first_why": "Grafterm is a terminal dashboard tool; borderline as a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Terminal metrics dashboard tool, like Grafana in the terminal."
   }
  ],
  "Graphical Network Monitor": [
@@ -401,6 +1164,43 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Generic descriptive name; cannot identify the specific product."
+  },
+  {
+   "first_why": "Descriptive name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Generic descriptive name; cannot identify the specific product."
+  }
+ ],
+ "Graphios": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagios-to-Graphite forwarder component, not a system."
+  }
+ ],
+ "GreptimeDB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "GreptimeDB is a database; storage engines on their own are out."
+  }
+ ],
+ "Guance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Guance is a commercial observability platform."
   }
  ],
  "HPE Network Node Manager i (NNMi)": [
@@ -423,6 +1223,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-22 05:41 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:19 UTC",
    "why": ""
   }
  ],
@@ -477,6 +1284,52 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown entry on a monitoring list; the bird article is a namesake"
+  },
+  {
+   "first_why": "Harpia listed on awesome-monitoring but I can't identify it confidently",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Listed on a monitoring list but cannot identify; Wikipedia hit is the eagle"
+  }
+ ],
+ "HauntOps": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  }
+ ],
+ "Helicone": [
+  {
+   "first_why": "Helicone is LLM observability; borderline fit for monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "LLM observability platform that monitors requests, costs and metrics."
+  }
+ ],
+ "Hubble": [
+  {
+   "first_why": "Cilium Hubble is network observability; component of Cilium.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cilium Hubble, a network observability platform named in its own right."
   }
  ],
  "Humio": [
@@ -488,6 +1341,24 @@
    "why": "Humio is a real log management and observability platform (now CrowdStrike Falcon LogScale)."
   }
  ],
+ "HyperDX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "HyperDX is an open-source observability platform"
+  }
+ ],
+ "IBM Cloud Monitoring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "IBM Cloud Monitoring is a commercial monitoring service"
+  }
+ ],
  "IBM Director": [
   {
    "outcome": "accepted",
@@ -495,6 +1366,15 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "IBM Director was a named systems management and monitoring product."
+  }
+ ],
+ "IDOUtils": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "IDOUtils is a Nagios database output addon, not a system itself."
   }
  ],
  "IPAudit": [
@@ -538,6 +1418,16 @@
    "run": "precision check 2/2",
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
+   "why": "Packet capture appliance; unclear if it monitors and alerts"
+  },
+  {
+   "first_why": "IPCopper is a network traffic monitoring product; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
    "why": "Packet capture appliance; unclear if it monitors and alerts"
   }
  ],
@@ -583,6 +1473,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "ISDN line tool; cannot confirm monitoring with alerts"
+  },
+  {
+   "first_why": "ISDN line monitor tool; obscure, can't confirm it's a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "ISDN line tool; cannot confirm monitoring with alerts"
   }
  ],
  "IT Search": [
@@ -595,6 +1495,15 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Generic phrase or tagline, not a product name"
+  }
+ ],
+ "Instrumental": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Instrumental is a real application monitoring service."
   }
  ],
  "InterMapper Flows": [
@@ -622,6 +1531,123 @@
    "why": "Freeware SNMP interface traffic monitor; real named tool."
   }
  ],
+ "JavaMelody": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "JavaMelody is a named Java application monitoring tool with graphs."
+  }
+ ],
+ "KairosDB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Time-series database, storage engine only."
+  }
+ ],
+ "Kamon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Kamon is a real JVM application monitoring toolkit."
+  }
+ ],
+ "Kapacitor": [
+  {
+   "first_why": "Kapacitor is InfluxData's alerting engine; component of TICK stack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "InfluxData's alerting and stream-processing system, named on its own."
+  }
+ ],
+ "Kepler": [
+  {
+   "first_why": "Kepler is an energy metrics exporter; likely a component.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Kepler is a Prometheus power-metrics exporter; exporters are out."
+  }
+ ],
+ "Kiali": [
+  {
+   "first_why": "Kiali is a service mesh observability console for Istio.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Istio service mesh observability console."
+  }
+ ],
+ "Kieker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Kieker is a real application performance monitoring framework."
+  }
+ ],
+ "Kilobat CLI": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  }
+ ],
+ "KittyTrace": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  }
+ ],
+ "Kloudfuse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Kloudfuse is a commercial observability platform."
+  }
+ ],
+ "KubeEye": [
+  {
+   "first_why": "KubeEye is a Kubernetes inspection tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Kubernetes cluster health inspection system that reports problems."
+  }
+ ],
  "KubeStellar Console": [
   {
    "first_why": "KubeStellar Console is a multi-cluster management console; borderline.",
@@ -632,6 +1658,99 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Multi-cluster Kubernetes management console, not a monitoring system."
+  }
+ ],
+ "Kuberhealthy": [
+  {
+   "first_why": "Kuberhealthy is a Kubernetes synthetic check operator; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Kubernetes synthetic health-check monitoring operator."
+  }
+ ],
+ "LLMBrake": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  }
+ ],
+ "Laminar": [
+  {
+   "first_why": "Laminar is LLM observability platform; borderline and ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Laminar (lmnr), an LLM observability and tracing platform."
+  }
+ ],
+ "Langfuse": [
+  {
+   "first_why": "Langfuse is LLM observability and tracing platform; borderline fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "LLM observability and tracing platform."
+  }
+ ],
+ "Langtrace": [
+  {
+   "first_why": "Langtrace is LLM observability; borderline fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source LLM observability and tracing platform."
+  }
+ ],
+ "LastPing": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  }
+ ],
+ "Latitude": [
+  {
+   "first_why": "Latitude is LLM observability/prompt tool; ambiguous and borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "AI engineering platform with LLM observability and tracing."
+  }
+ ],
+ "Levitate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Levitate is Last9's managed metrics and observability platform."
   }
  ],
  "Librato": [
@@ -673,6 +1792,73 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown tool with a descriptive name; cannot verify."
+  },
+  {
+   "first_why": "Link Quality at a Glance descriptive name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown tool with a descriptive name; cannot verify."
+  }
+ ],
+ "LogBrew": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  }
+ ],
+ "LogCompress": [
+  {
+   "first_why": "Unknown name; likely a log processing tool, not a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly a log processing tool, cannot verify."
+  }
+ ],
+ "LogDNA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "LogDNA is a commercial log management service (now Mezmo)."
+  }
+ ],
+ "LogDrop": [
+  {
+   "first_why": "Unknown name; likely a log processing tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly a log processing tool, cannot verify."
+  }
+ ],
+ "LogReducer": [
+  {
+   "first_why": "Unknown name; likely a log processing tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly a log processing tool, cannot verify."
   }
  ],
  "Logz.io": [
@@ -684,6 +1870,75 @@
    "why": "Logz.io is a real commercial log and observability platform."
   }
  ],
+ "Lookspan": [
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source shows what it does."
+  }
+ ],
+ "LynxDB": [
+  {
+   "first_why": "Unknown log database; cannot verify and borderline as a database.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown log database; may be a storage engine only."
+  }
+ ],
+ "M3": [
+  {
+   "first_why": "M3 is a metrics platform/storage; component status unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Uber's open-source metrics platform"
+  }
+ ],
+ "M3DB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Distributed time-series database; storage engine, out of scope."
+  }
+ ],
+ "MB3R Stack": [
+  {
+   "first_why": "Obscure; can't verify it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown stack; cannot verify."
+  }
+ ],
+ "MCPOp": [
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify."
+  }
+ ],
  "Mackerel": [
   {
    "outcome": "accepted",
@@ -691,6 +1946,72 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Mackerel is a real server monitoring service by Hatena."
+  }
+ ],
+ "Measure": [
+  {
+   "first_why": "Ambiguous name; possibly a Go/mobile observability tool, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Measure (measure.sh): open-source mobile app monitoring platform."
+  }
+ ],
+ "Merlonix": [
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify."
+  }
+ ],
+ "Metrictank": [
+  {
+   "first_why": "Metrictank is a TSDB for Graphite; storage engine, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Graphite-compatible time-series storage engine; storage engines out."
+  }
+ ],
+ "Mezmo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Mezmo (LogDNA) is a commercial log management and observability product"
+  }
+ ],
+ "Micromegas": [
+  {
+   "first_why": "Unified observability platform in Rust, obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source Rust unified observability platform; novel is a namesake."
+  }
+ ],
+ "Micrometer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Metrics instrumentation library, not a monitoring system."
   }
  ],
  "Microsoft Network Monitor": [
@@ -703,6 +2024,54 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Packet capture and analyzer tool, not an alerting monitoring system."
+  }
+ ],
+ "Mist": [
+  {
+   "first_why": "Ambiguous name; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly Mist.io cloud management; monitoring role unclear."
+  }
+ ],
+ "Mod-Gearman": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagios distribution add-on component, not a system itself."
+  }
+ ],
+ "MonALISA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "MonALISA is a real distributed monitoring framework from Caltech"
+  }
+ ],
+ "Monarch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Google Monarch is Google's in-memory time-series monitoring system"
+  }
+ ],
+ "Monitive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Monitive is a real commercial uptime/server monitoring service."
   }
  ],
  "Monitoring Genie": [
@@ -735,6 +2104,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Cannot identify this product"
+  },
+  {
+   "first_why": "Monitoring Genie is obscure; cannot confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cannot identify this product"
+  }
+ ],
+ "Monitoring Plugins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Collection of check plugins, excluded."
   }
  ],
  "Moon": [
@@ -767,6 +2155,49 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown entry on a monitoring list; can't confirm it is a system"
+  },
+  {
+   "first_why": "Moon on awesome-monitoring list; likely a real monitor but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown entry on a monitoring list; can't confirm it is a system"
+  }
+ ],
+ "Muscula": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Muscula is a real JavaScript error tracking service."
+  }
+ ],
+ "MyPerf4J": [
+  {
+   "first_why": "Java performance monitoring library; borderline APM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source Java APM tool with metrics dashboards."
+  }
+ ],
+ "MyScale Telemetry": [
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source LLM observability solution on MyScale with dashboards."
   }
  ],
  "N-able": [
@@ -781,6 +2212,249 @@
    "why": "Company name; its products are N-central and N-sight"
   }
  ],
+ "NCPA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NCPA is an agent for Nagios; agents are out of scope."
+  }
+ ],
+ "NDOUtils": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NDOUtils is a Nagios data-output add-on component."
+  }
+ ],
+ "NRDP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NRDP is a Nagios data transport/agent component."
+  }
+ ],
+ "NRPE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NRPE is an agent, explicitly out of scope."
+  }
+ ],
+ "NRPE_NT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NRPE_NT is a Windows NRPE agent; out of scope."
+  }
+ ],
+ "NSCA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NSCA is a passive check transport add-on, not a system."
+  }
+ ],
+ "NSCA-ng": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NSCA-ng is a passive check transport add-on."
+  }
+ ],
+ "NSCP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NSCP is a Nagios agent (NSClient++ related); out of scope."
+  }
+ ],
+ "NSTI github": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagios Status Tool Integration add-on fragment, not a system."
+  }
+ ],
+ "NVIDIA DCGM Exporter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Exporter, explicitly out of scope."
+  }
+ ],
+ "NVTOP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "GPU process viewer like htop; out of scope."
+  }
+ ],
+ "Naemon Addons": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Generic addons collection, not a system."
+  }
+ ],
+ "Naemon Livestatus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Livestatus is a query plugin for Naemon, component."
+  }
+ ],
+ "NagFlux": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagflux is a data connector to InfluxDB, a component."
+  }
+ ],
+ "Nagdash": [
+  {
+   "first_why": "Nagios dashboard aggregator; a dashboard, borderline component.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagdash is a standalone Nagios dashboard; dashboards are in scope."
+  }
+ ],
+ "Nagios API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "API add-on for Nagios, a component."
+  }
+ ],
+ "Nagios Addons": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Generic addons collection."
+  }
+ ],
+ "Nagios Herald": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Notification formatter add-on for Nagios, a component."
+  }
+ ],
+ "Nagios Jenkins Plugin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "A plugin, excluded."
+  }
+ ],
+ "Nagios MIB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "A MIB is a specification file, excluded."
+  }
+ ],
+ "Nagios Plugins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Plugin collection, explicitly out of scope."
+  }
+ ],
+ "Nagios SNMP Plugins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Plugins, excluded."
+  }
+ ],
+ "Nagios chinese": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Chinese Nagios resource site, not a system."
+  }
+ ],
+ "Nagiosgraph": [
+  {
+   "first_why": "Nagiosgraph graphs Nagios perfdata; component, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "This is a Nagios add-on that graphs perfdata, not its own system."
+  }
+ ],
+ "Nagmap": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Map plugin/add-on, a component."
+  }
+ ],
+ "Nagstamon": [
+  {
+   "first_why": "Desktop status tray client for monitors; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagstamon is a known desktop status monitor for Nagios-family systems."
+  }
+ ],
  "NeDi": [
   {
    "outcome": "accepted",
@@ -788,6 +2462,18 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "NeDi is a real open-source network discovery and monitoring tool."
+  }
+ ],
+ "NetCockpit": [
+  {
+   "first_why": "Obscure; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify."
   }
  ],
  "NetFlow Auditor": [
@@ -812,6 +2498,15 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Crannog/Fluke NetFlow Tracker: flow monitoring product"
+  }
+ ],
+ "NetIQ AppManager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "NetIQ AppManager is a commercial performance monitoring product"
   }
  ],
  "NetMedic": [
@@ -847,6 +2542,27 @@
    "why": "NetFlow traffic monitoring product with dashboards and alerts."
   }
  ],
+ "Netflix Atlas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Netflix Atlas is a time-series telemetry and monitoring system"
+  }
+ ],
+ "Netflix Vector": [
+  {
+   "first_why": "Netflix Vector is a host performance dashboard for PCP; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Netflix's host performance monitoring dashboard framework."
+  }
+ ],
  "Network Performance Advisor": [
   {
    "first_why": "Network Performance Advisor is a SolarWinds-style product name; unverified.",
@@ -876,6 +2592,16 @@
    "run": "precision check 2/2",
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
+   "why": "Likely a network diagnostic tool; monitoring role unclear."
+  },
+  {
+   "first_why": "Network Performance Advisor is a SolarWinds-style product name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
    "why": "Likely a network diagnostic tool; monitoring role unclear."
   }
  ],
@@ -909,6 +2635,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown; possibly a report rather than a system."
+  },
+  {
+   "first_why": "Network Performance Daily is likely a report tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly a report rather than a system."
   }
  ],
  "Network UPS Tools": [
@@ -923,6 +2659,42 @@
    "why": "UPS power device control, not monitoring of hosts or services"
   }
  ],
+ "NexClipper": [
+  {
+   "first_why": "NexClipper is an open-source monitoring platform; plausible but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source Kubernetes/cloud monitoring platform."
+  }
+ ],
+ "NextReset": [
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify."
+  }
+ ],
+ "Nika": [
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; disambiguation page is namesakes."
+  }
+ ],
  "Noction Flow Analyzer": [
   {
    "first_why": "Noction Flow Analyzer is a flow analytics product; borderline.",
@@ -933,6 +2705,66 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Noction flow-based network traffic monitoring product"
+  }
+ ],
+ "Node Exporter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Exporter, explicitly out of scope."
+  }
+ ],
+ "Novatec Service Dependency Graph Panel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Grafana panel plugin, not a system."
+  }
+ ],
+ "NthLayer": [
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify it is a monitoring system."
+  }
+ ],
+ "Nuberio": [
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify."
+  }
+ ],
+ "OCI Monitoring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "OCI Monitoring is Oracle Cloud's monitoring and alarm service"
+  }
+ ],
+ "OMD (Open Monitoring Distribution)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:19 UTC",
+   "why": ""
   }
  ],
  "OPNET Panorama": [
@@ -964,6 +2796,39 @@
    "why": "OSSMon is a real open-source network/system monitoring tool; the listed name is OSSMon 2."
   }
  ],
+ "OSX-Monitoring-Tools": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Generic collection name, not a named system."
+  }
+ ],
+ "Observability in a Box (OIB)": [
+  {
+   "first_why": "Observability stack bundle; unverified as a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a bundle of other systems; unverified."
+  }
+ ],
+ "Observatorium": [
+  {
+   "first_why": "Observatorium is an open-source multi-tenant observability platform; plausible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Red Hat-backed multi-tenant open-source observability platform."
+  }
+ ],
  "Observer": [
   {
    "first_why": "Observer is a network analyzer; name ambiguous.",
@@ -974,6 +2839,144 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Network Instruments/VIAVI Observer: network performance monitoring"
+  }
+ ],
+ "Odigos": [
+  {
+   "first_why": "Odigos is an observability/OpenTelemetry instrumentation tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Auto-instrumentation/telemetry pipeline tool; agents and instrumentation are out."
+  }
+ ],
+ "Odin": [
+  {
+   "first_why": "Odin monitoring tool unclear; possibly a namesake or obscure project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Wikipedia hit is the god; tool unknown."
+  }
+ ],
+ "Open-Falcon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-Falcon is an open-source enterprise monitoring system from Xiaomi"
+  }
+ ],
+ "OpenCensus": [
+  {
+   "first_why": "OpenCensus is an instrumentation library/specification, not a monitoring system itself",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Instrumentation libraries/spec, not a monitoring system."
+  }
+ ],
+ "OpenFault": [
+  {
+   "first_why": "OpenFault obscure; unclear if a monitoring system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; may be fault injection, not monitoring."
+  }
+ ],
+ "OpenLIT": [
+  {
+   "first_why": "OpenLIT is LLM observability tooling; borderline platform",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Open-source OpenTelemetry-native LLM observability platform with traces, metrics and dashboards"
+  }
+ ],
+ "OpenLLMetry": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "OpenLLMetry is an instrumentation library, not a monitoring system"
+  }
+ ],
+ "OpenObserve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "OpenObserve is an observability platform for logs, metrics, traces"
+  }
+ ],
+ "OpenSRE.in": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "OpenSRE.in appears to be a community/site, not a monitoring system"
+  }
+ ],
+ "OpenSpans": [
+  {
+   "first_why": "OpenSpans unclear; obscure tracing project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify what it is"
+  }
+ ],
+ "OpenStack Nagios Plugins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Plugins, excluded."
+  }
+ ],
+ "OpenTSDB": [
+  {
+   "first_why": "OpenTSDB is a time-series database; storage engines excluded, but often called a monitoring system",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Time-series database; scope excludes storage engines on their own"
+  }
+ ],
+ "OpenTelemetry eBPF Instrumentation": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Instrumentation component of OpenTelemetry, not a system in its own right"
   }
  ],
  "OpenXtra": [
@@ -1006,6 +3009,37 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Possibly a vendor name rather than a product; cannot verify."
+  },
+  {
+   "first_why": "OpenXtra was a network monitoring product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a vendor name rather than a product; cannot verify."
+  }
+ ],
+ "Opik": [
+  {
+   "first_why": "Opik is LLM evaluation/observability platform; borderline scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Comet's LLM tracing and observability platform"
+  }
+ ],
+ "Opserver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Opserver is Stack Exchange's monitoring dashboard system"
   }
  ],
  "Opservo": [
@@ -1038,6 +3072,34 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "Opservo listed on awesome-monitoring but I can't verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown product; cannot verify"
+  }
+ ],
+ "Opstrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Opstrace was an open-source observability platform"
+  }
+ ],
+ "Opsview Core": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Opsview Core is a Nagios-based monitoring system"
   }
  ],
  "Oracle Enterprise Manager Ops Center": [
@@ -1050,6 +3112,18 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Oracle systems management suite that monitors hosts and raises alerts."
+  }
+ ],
+ "OrcaReplay": [
+  {
+   "first_why": "OrcaReplay appears to be session replay; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly session replay, unverified"
   }
  ],
  "Orion IP SLA Monitor": [
@@ -1076,6 +3150,36 @@
    "verdict": "alias",
    "when": "2026-12-18 03:02 UTC",
    "why": "Module of SolarWinds Orion"
+  }
+ ],
+ "Oxynote": [
+  {
+   "first_why": "Oxynote obscure; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
+  }
+ ],
+ "PFC-JSONL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "PFC-JSONL appears to be a log format/compression, not a monitoring system"
+  }
+ ],
+ "PNP4Nagios": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Graphing add-on for Nagios perfdata, a component."
   }
  ],
  "PSentry": [
@@ -1108,6 +3212,28 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "PSentry is a server/process monitor I vaguely recall; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown product; cannot verify"
+  }
+ ],
+ "PagerDuty": [
+  {
+   "first_why": "PagerDuty is incident alerting/response, not metric collection; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Incident routing and on-call service; receives alerts, does not monitor"
   }
  ],
  "Papertrail": [
@@ -1158,6 +3284,27 @@
    "why": "Network latency and path monitor with alerts"
   }
  ],
+ "Pingstack": [
+  {
+   "first_why": "Pingstack obscure; likely uptime monitor but unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly uptime monitor, unverified"
+  }
+ ],
+ "Pixie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Pixie is a Kubernetes observability tool, CNCF project"
+  }
+ ],
  "Plenet Network Management": [
   {
    "first_why": "Plenet is a network management product; unverified.",
@@ -1188,6 +3335,40 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown network management product; cannot verify."
+  },
+  {
+   "first_why": "Plenet is a network management product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown network management product; cannot verify."
+  }
+ ],
+ "Preflight": [
+  {
+   "first_why": "Preflight too generic; unclear which project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Generic name; cannot identify the project"
+  }
+ ],
+ "Prismix": [
+  {
+   "first_why": "Prismix obscure; unclear if a monitoring system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
   }
  ],
  "Prognosis": [
@@ -1202,6 +3383,30 @@
    "why": "Integrated Research Prognosis is a real monitoring product"
   }
  ],
+ "PromPilot": [
+  {
+   "first_why": "PromPilot obscure Prometheus helper; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown Prometheus helper; cannot verify"
+  }
+ ],
+ "PromViz": [
+  {
+   "first_why": "PromViz obscure Prometheus visualiser; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown Prometheus visualiser; cannot verify"
+  }
+ ],
  "Prometheus Alertmanager": [
   {
    "outcome": "accepted",
@@ -1209,6 +3414,72 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Prometheus Alertmanager is a distinct alerting component experts name."
+  }
+ ],
+ "Promscale": [
+  {
+   "first_why": "Promscale is a Prometheus/TimescaleDB storage backend; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Prometheus storage backend on TimescaleDB; storage engine"
+  }
+ ],
+ "Promtail": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Log-shipping agent for Loki; agents are out of scope."
+  }
+ ],
+ "PulsusDB": [
+  {
+   "first_why": "PulsusDB appears a database; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Database by name; storage engines are out"
+  }
+ ],
+ "Pydantic Logfire": [
+  {
+   "first_why": "Pydantic Logfire is an observability platform; probably real, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Pydantic's OpenTelemetry-based observability platform"
+  }
+ ],
+ "Pyrra": [
+  {
+   "first_why": "Pyrra is SLO tooling for Prometheus; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "SLO rule generator for Prometheus, not a monitoring system"
+  }
+ ],
+ "RRDtool": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Storage and graphing engine, explicitly out of scope."
   }
  ],
  "Raritan PowerIQ": [
@@ -1230,6 +3501,39 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Raygun is a real crash reporting and APM product."
+  }
+ ],
+ "RealOpInsight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "RealOpInsight is a real monitoring dashboard for Nagios, Zabbix and Zenoss."
+  }
+ ],
+ "Replayowl": [
+  {
+   "first_why": "Replayowl obscure session replay; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly session replay, unverified"
+  }
+ ],
+ "Respan": [
+  {
+   "first_why": "Respan obscure; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
   }
  ],
  "ResponseNetworks": [
@@ -1262,6 +3566,49 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Possibly a vendor rather than a named system; unverified."
+  },
+  {
+   "first_why": "ResponseNetworks was a performance monitoring vendor; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a vendor rather than a named system; unverified."
+  }
+ ],
+ "Rius": [
+  {
+   "first_why": "Rius obscure; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; Wikipedia hit is a cartoonist"
+  }
+ ],
+ "Rivana": [
+  {
+   "first_why": "Rivana obscure; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
+  }
+ ],
+ "Robusta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Robusta is a real Kubernetes monitoring and alert troubleshooting platform."
   }
  ],
  "Rollbar": [
@@ -1285,6 +3632,18 @@
    "why": "Network management and monitoring system for SIP networks"
   }
  ],
+ "SLO-Tracker": [
+  {
+   "first_why": "SLO-Tracker obscure; SLO tool, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown SLO tool; cannot verify"
+  }
+ ],
  "SMARTHawk 4": [
   {
    "first_why": "SMARTHawk disk SMART monitor; narrow scope, uncertain.",
@@ -1295,6 +3654,24 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Disk health monitor with alerts; versioned product name"
+  }
+ ],
+ "SNClient": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "SNClient is an agent (NSClient++ successor), agents are out of scope"
+  }
+ ],
+ "Scouter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Scouter is an open-source APM monitoring tool"
   }
  ],
  "ScriptLogic Perspective": [
@@ -1327,6 +3704,40 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Cannot confirm what the product did"
+  },
+  {
+   "first_why": "ScriptLogic Perspective was a Windows monitoring tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cannot confirm what the product did"
+  }
+ ],
+ "Scuba": [
+  {
+   "first_why": "Facebook Scuba is an internal analysis datastore, not clearly monitoring",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Facebook real-time analysis system used for performance monitoring"
+  }
+ ],
+ "Seerlens": [
+  {
+   "first_why": "Seerlens obscure; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
   }
  ],
  "Seitendiff Watcher": [
@@ -1374,6 +3785,35 @@
    "verdict": "alias",
    "when": "2026-12-22 05:41 UTC",
    "why": "Logs component of Sematext Cloud"
+  },
+  {
+   "first_why": "Sematext Logs is a component of Sematext Cloud.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sematext",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Logs component of Sematext Cloud"
+  }
+ ],
+ "SenHub Agent": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "SenHub Agent is an agent, out of scope"
+  }
+ ],
+ "Sensu Plugins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Sensu Plugins are plugins, out of scope; the system is Sensu"
   }
  ],
  "Seq": [
@@ -1388,6 +3828,15 @@
    "why": "Datalust Seq: log server with dashboards and alerting; log analysis in scope."
   }
  ],
+ "Server Density": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Server Density is a commercial server monitoring service"
+  }
+ ],
  "Server Monitor": [
   {
    "first_why": "Generic title; unclear which product the article covers.",
@@ -1398,6 +3847,15 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Apple's Server Monitor remotely watched Xserve hardware health"
+  }
+ ],
+ "ServiceNow Cloud Observability": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "ServiceNow Cloud Observability (formerly Lightstep) is a commercial observability platform."
   }
  ],
  "SevOne NetFlow": [
@@ -1452,6 +3910,124 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown tool with a descriptive name; cannot verify."
+  },
+  {
+   "first_why": "Simple Infrastructure Capacity Monitor unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown tool with a descriptive name; cannot verify."
+  }
+ ],
+ "Site24x7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Site24x7 is a commercial monitoring service"
+  }
+ ],
+ "SiteWatch Action": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "A GitHub Action, not a monitoring system in its own right"
+  }
+ ],
+ "SiteWatcher": [
+  {
+   "first_why": "SiteWatcher generic name; unclear which project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Generic name; cannot identify the project"
+  }
+ ],
+ "SkyAPM-dotnet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "SkyAPM-dotnet is an agent for SkyWalking; agents out of scope"
+  }
+ ],
+ "Sleuth": [
+  {
+   "first_why": "Spring Cloud Sleuth is a tracing library; not clearly a system itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Spring Cloud Sleuth is a tracing instrumentation library"
+  }
+ ],
+ "Sloth": [
+  {
+   "first_why": "Sloth generates SLO rules for Prometheus; tooling, not a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Generates Prometheus SLO rules; tooling, not a monitoring system"
+  }
+ ],
+ "SnowOps Labs": [
+  {
+   "first_why": "Unknown company; cannot verify it is a monitoring product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms it is a monitoring product."
+  }
+ ],
+ "Soda SQL": [
+  {
+   "first_why": "Soda SQL is a data quality testing/monitoring tool; not infrastructure monitoring.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Data quality testing tool; does not monitor hosts or services."
+  }
+ ],
+ "SourceryKit": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  }
+ ],
+ "Spong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Spong is a historical Perl network monitoring system like Big Brother"
   }
  ],
  "Stackify": [
@@ -1461,6 +4037,69 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Stackify is a real APM product (Retrace)."
+  }
+ ],
+ "Stagemonitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Stagemonitor is an open-source Java application performance monitoring tool."
+  }
+ ],
+ "Stanza": [
+  {
+   "first_why": "Stanza is a log agent; unclear whether it counts as a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "observIQ log collection agent; scope excludes agents."
+  }
+ ],
+ "StatLite": [
+  {
+   "first_why": "Obscure; cannot verify it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  }
+ ],
+ "StatsD": [
+  {
+   "first_why": "StatsD is a metrics aggregation daemon; component versus system is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Etsy's standalone metrics aggregation daemon, widely named as a monitoring system with Graphite."
+  }
+ ],
+ "SunNet Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "SunNet Manager is a historical network management/monitoring system"
+  }
+ ],
+ "Supermon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Supermon is a real cluster monitoring system (Sandia/LANL)."
   }
  ],
  "SysUptime": [
@@ -1487,6 +4126,69 @@
    "why": "Alert notification and paging software, not a monitoring system"
   }
  ],
+ "Telegraf": [
+  {
+   "first_why": "Telegraf is a metrics collection agent; the scope excludes agents.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "InfluxData metrics collection agent; scope excludes agents."
+  }
+ ],
+ "Tencent Cloud Log Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Tencent Cloud Log Service is a named commercial log monitoring product."
+  }
+ ],
+ "Thanos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Thanos is a Prometheus-based long-term metrics system, widely named."
+  }
+ ],
+ "Traccia": [
+  {
+   "first_why": "Traccia is a tracing library; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a tracing library; cannot verify."
+  }
+ ],
+ "TraceKit": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Likely the JS stack-trace library; cannot confirm this entry."
+  }
+ ],
+ "TrackJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "TrackJS is a commercial JavaScript error monitoring product."
+  }
+ ],
  "UCD-SNMP": [
   {
    "first_why": "UCD-SNMP is an SNMP agent suite, later Net-SNMP; protocol tooling.",
@@ -1499,6 +4201,30 @@
    "why": "SNMP agent and tools suite; protocol tooling, out of scope."
   }
  ],
+ "Uncoil": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  }
+ ],
+ "Uptrack": [
+  {
+   "first_why": "Uptrack appears to be an uptime monitor, but cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly an uptime monitor; namesake Ksplice Uptrack is a kernel patcher."
+  }
+ ],
  "VSS Monitoring 5": [
   {
    "outcome": "rejected",
@@ -1506,6 +4232,30 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "VSS Monitoring is network packet broker hardware, versioned string."
+  }
+ ],
+ "Vector": [
+  {
+   "first_why": "Vector is a data pipeline agent; excluded as agent/router.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Datadog's observability data pipeline and agent, not a monitoring system."
+  }
+ ],
+ "Vessel": [
+  {
+   "first_why": "Ambiguous name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ambiguous name; cannot verify what it is."
   }
  ],
  "VictoriaMetrics": [
@@ -1550,6 +4300,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "Vigilix is a remote monitoring product, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown product; cannot verify"
   }
  ],
  "Visual Performance Manager": [
@@ -1564,6 +4324,18 @@
    "why": "Visual Networks network performance monitoring product."
   }
  ],
+ "Visual Sentinel": [
+  {
+   "first_why": "Cannot verify it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a website monitoring service; cannot verify."
+  }
+ ],
  "VisualPulse": [
   {
    "first_why": "VisualPulse is a network monitoring product; obscure, unverified.",
@@ -1574,6 +4346,42 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Visualware VisualPulse: network and service monitoring with alerts"
+  }
+ ],
+ "Vivere": [
+  {
+   "first_why": "Ambiguous name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ambiguous name; cannot verify what it is."
+  }
+ ],
+ "Vizceral": [
+  {
+   "first_why": "Vizceral is a traffic visualization component, not a full system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Netflix traffic visualization component, not a monitoring system."
+  }
+ ],
+ "Vobo": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
   }
  ],
  "WANGuard Flow": [
@@ -1610,6 +4418,30 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Real hosting uptime monitoring service with checks and alerts."
+  }
+ ],
+ "Waitcher": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  }
+ ],
+ "WatchFor": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
   }
  ],
  "WebMetrics": [
@@ -1654,6 +4486,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Generic name; several unrelated tools share it"
+  },
+  {
+   "first_why": "WebMon generic name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Generic name; several unrelated tools share it"
   }
  ],
  "WebPerform": [
@@ -1685,6 +4527,16 @@
    "run": "precision check 2/2",
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
+   "why": "Cannot identify the product"
+  },
+  {
+   "first_why": "WebPerform web performance tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
    "why": "Cannot identify the product"
   }
  ],
@@ -1718,6 +4570,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Obscure versioned site checker; unclear name"
+  },
+  {
+   "first_why": "Website up or down checker; versioned title, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Obscure versioned site checker; unclear name"
   }
  ],
  "WebWalk": [
@@ -1730,6 +4592,103 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Web performance monitoring tool listed by SLAC network monitoring task force."
+  }
+ ],
+ "WhaTap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "WhaTap is a commercial APM and infrastructure monitoring platform."
+  }
+ ],
+ "Whilo Trace": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  }
+ ],
+ "X-Pack": [
+  {
+   "first_why": "X-Pack is an Elastic extension including monitoring; a component, not a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Elastic Stack extension bundle, a component, not a system."
+  }
+ ],
+ "Yorker": [
+  {
+   "first_why": "Yorker appears to be a synthetic monitoring product, but cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly synthetic monitoring; Wikipedia match is the cricket term."
+  }
+ ],
+ "Zenoss Enterprise": [
+  {
+   "of": "Zenoss",
+   "outcome": "aliased to Zenoss",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Commercial edition of Zenoss."
+  }
+ ],
+ "agent-watch": [
+  {
+   "first_why": "Obscure tool; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Obscure tool; cannot verify what it is."
+  }
+ ],
+ "agenttrace": [
+  {
+   "first_why": "Obscure tool; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Obscure tool; cannot verify what it is."
+  }
+ ],
+ "amlint": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "amlint lints Alertmanager configs; not a monitoring system."
+  }
+ ],
+ "anypush-alertmanager": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Notification adapter for Alertmanager, not a monitoring system."
   }
  ],
  "arguspy": [
@@ -1754,6 +4713,322 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Interactive local bandwidth viewer, like top; process-viewer exclusion"
+  }
+ ],
+ "burn0": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  }
+ ],
+ "cAdvisor": [
+  {
+   "first_why": "cAdvisor is a container metrics agent; scope excludes agents.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Google's standalone container monitoring tool with its own web UI."
+  }
+ ],
+ "ceph-nagios-plugins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagios plugins are individual checks, excluded."
+  }
+ ],
+ "certfan": [
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source says what certfan does."
+  }
+ ],
+ "check_db2_health": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Individual check plugin, excluded."
+  }
+ ],
+ "check_elasticsearch": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Individual check plugin, excluded."
+  }
+ ],
+ "check_fujitsu_health": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Individual check plugin, excluded."
+  }
+ ],
+ "check_generic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Individual check plugin, excluded."
+  }
+ ],
+ "check_graphite_data.py": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Individual check plugin script, out of scope."
+  }
+ ],
+ "check_hpasm.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_logfiles.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_mailbox_health.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_mongodb.py": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_mssql_health.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_multi": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin (aggregator), out of scope."
+  }
+ ],
+ "check_mysql_health.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_nwc_health.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_oracle_health.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_postgres.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_raid.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_sap_health.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_ssl_cert": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_sstcam.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_tl_health.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_vmware_api.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_vmware_esx.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "check_wmi_plus.pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Check plugin, out of scope."
+  }
+ ],
+ "coffeesaint": [
+  {
+   "first_why": "CoffeeSaint is a Nagios status viewer; component, not clearly a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "CoffeeSaint is a standalone Nagios status dashboard; dashboards are in scope."
+  }
+ ],
+ "coffeesaint github": [
+  {
+   "of": "coffeesaint",
+   "outcome": "left: alias of 'coffeesaint', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Search-phrase variant of coffeesaint."
+  }
+ ],
+ "contextpropagation.io": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Website about context propagation, not a monitoring system."
+  }
+ ],
+ "ctop": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Local container process viewer like top; out of scope."
+  }
+ ],
+ "ctxflow.sh": [
+  {
+   "first_why": "Obscure; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot tell what it is."
+  }
+ ],
+ "devalerts": [
+  {
+   "first_why": "Obscure; unclear whether a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; no evidence of what it does."
   }
  ],
  "dpad": [
@@ -1786,6 +5061,268 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:41 UTC",
    "why": "Unknown entry on a monitoring list; the D-pad article is a namesake"
+  },
+  {
+   "first_why": "Unknown tool on awesome list; Wikipedia D-pad is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown entry on a monitoring list; the D-pad article is a namesake"
+  }
+ ],
+ "drainwatch": [
+  {
+   "first_why": "Obscure tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify."
+  }
+ ],
+ "duplicacy-exporter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Exporter, out of scope."
+  }
+ ],
+ "exit1.dev": [
+  {
+   "first_why": "Possibly an uptime monitoring service; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "exit1.dev is a website uptime monitoring service with alerts."
+  }
+ ],
+ "gha-deadman": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "GitHub Action dead man's switch helper, not a system."
+  }
+ ],
+ "grafana-llmops-forge": [
+  {
+   "first_why": "Obscure Grafana-related project; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a Grafana stack template rather than a system; unverified."
+  }
+ ],
+ "htop": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Process viewer, explicitly out of scope."
+  }
+ ],
+ "ingraind": [
+  {
+   "first_why": "eBPF-based metrics agent; component, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "ingraind is an eBPF agent; agents are out of scope."
+  }
+ ],
+ "inspectIT Ocelot": [
+  {
+   "first_why": "Java APM agent from inspectIT; agent vs system unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "inspectIT Ocelot is a Java instrumentation agent; agents are out."
+  }
+ ],
+ "kausa": [
+  {
+   "first_why": "Obscure; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Wikipedia hit is a town; the project itself is unverified."
+  }
+ ],
+ "kibbr": [
+  {
+   "first_why": "Obscure; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot tell what it is."
+  }
+ ],
+ "kspan": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "kspan converts Kubernetes events to spans; a tool, not a monitoring system."
+  }
+ ],
+ "kube-state-metrics": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "kube-state-metrics is an exporter, excluded by scope."
+  }
+ ],
+ "kubernetes-event-exporter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Exporter/agent component, excluded by scope."
+  }
+ ],
+ "ledbetter github": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ledbetter is an alert-bridge tool for Prometheus/Nagios, not a system; line is a link label."
+  }
+ ],
+ "log10x-mcp": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "MCP server integration, not a monitoring system."
+  }
+ ],
+ "logden": [
+  {
+   "first_why": "Obscure; unclear what logden is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot tell what it is."
+  }
+ ],
+ "mod-livestatus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Livestatus module is a plugin/component."
+  }
+ ],
+ "mod-webui": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Web UI module for Shinken, a component."
+  }
+ ],
+ "mtail": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "mtail extracts metrics from logs; a log-to-metrics agent, not a system."
+  }
+ ],
+ "nagios-plugins-rabbitmq": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Plugin collection, excluded."
+  }
+ ],
+ "nagiosBPI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Business process add-on for Nagios, a component."
+  }
+ ],
+ "nagios_erlang": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Plugin for Erlang monitoring, excluded."
+  }
+ ],
+ "nagiosharder": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ruby library for Nagios, not a system."
+  }
+ ],
+ "nagiosvshell": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Nagios web shell UI, a component."
+  }
+ ],
+ "netwatch": [
+  {
+   "first_why": "Ambiguous name; Repology lists it as monitoring but unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "netwatch is an interactive local traffic viewer, like top."
   }
  ],
  "ntopng": [
@@ -1795,6 +5332,72 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "ntopng is a named network traffic monitoring system with web dashboards and alerts."
+  }
+ ],
+ "nvidia_gpu_exporter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Exporter, excluded."
+  }
+ ],
+ "nvitop": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Interactive GPU process viewer, like htop, excluded."
+  }
+ ],
+ "observability-mcp": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "MCP server integration, not a monitoring system."
+  }
+ ],
+ "onWatch": [
+  {
+   "first_why": "Obscure tool; unclear whether it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify."
+  }
+ ],
+ "op5 Merlin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Merlin is a distributed-monitoring module for Nagios, a component."
+  }
+ ],
+ "op5 Ninja": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Ninja is a GUI component for op5 Monitor."
+  }
+ ],
+ "otel-budget-check": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "A check script/CI tool, not a monitoring system."
   }
  ],
  "pingometer": [
@@ -1809,6 +5412,75 @@
    "why": "Pingometer: uptime and ping monitoring service with alerts"
   }
  ],
+ "piqc": [
+  {
+   "first_why": "Obscure; unclear what piqc is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot tell what it is."
+  }
+ ],
+ "pktvisor": [
+  {
+   "first_why": "pktvisor is an observability agent for network traffic; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "pktvisor is a network observability agent feeding Orb; agents are out."
+  }
+ ],
+ "prometheus-am-executor": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Alertmanager helper component that executes commands on alerts; not a system in its own right."
+  }
+ ],
+ "qryn": [
+  {
+   "first_why": "Polyglot observability backend (formerly cLoki); obscure, may count as a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "qryn is a real observability platform for logs, metrics and traces."
+  }
+ ],
+ "realornoise": [
+  {
+   "first_why": "Obscure name; cannot confirm it is a real monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify."
+  }
+ ],
+ "ros2_pulse": [
+  {
+   "first_why": "Obscure ROS 2 tool; unclear whether it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown ROS 2 tool; scope unclear."
+  }
+ ],
  "sFlow-RT": [
   {
    "first_why": "sFlow-RT is real-time analytics engine for sFlow; borderline.",
@@ -1819,6 +5491,39 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "InMon real-time sFlow analytics engine with metrics and alerting"
+  }
+ ],
+ "secure-log2test": [
+  {
+   "first_why": "Obscure; seems a log-to-test tool, not clearly monitoring.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; the name suggests a log-to-test tool, unverified."
+  }
+ ],
+ "server-spy": [
+  {
+   "first_why": "Obscure name; cannot verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify."
+  }
+ ],
+ "servicepilot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "ServicePilot is a real commercial network and application monitoring product."
   }
  ],
  "skipole-monitor 1": [
@@ -1833,6 +5538,24 @@
    "why": "Name has a stray version suffix; not typable as a clean name"
   }
  ],
+ "slo-burn-rate-alerts": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Describes alert rules about SLO burn rate, not a named system."
+  }
+ ],
+ "sls-dev-tools": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Serverless developer tool, not a monitoring system."
+  }
+ ],
  "smartmontools": [
   {
    "first_why": "Disk SMART utilities with daemon alerts; borderline, a component-like tool.",
@@ -1843,6 +5566,84 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Disk utility toolkit; smartd is a component, not a monitoring system"
+  }
+ ],
+ "spantruth": [
+  {
+   "first_why": "Obscure; cannot verify it is a real monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify."
+  }
+ ],
+ "sunwatch": [
+  {
+   "first_why": "Obscure name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what sunwatch is."
+  }
+ ],
+ "super-devops": [
+  {
+   "first_why": "Obscure; unclear whether it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Likely the list author's own repo; unclear whether it is a monitoring system."
+  }
+ ],
+ "swagger-stats": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "swagger-stats is a real API monitoring and analytics tool."
+  }
+ ],
+ "tcollector": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "tcollector is a data collection agent for OpenTSDB, not a system itself."
+  }
+ ],
+ "telemetry.dev": [
+  {
+   "first_why": "Obscure; cannot verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Cannot verify what telemetry.dev offers."
+  }
+ ],
+ "traceroot": [
+  {
+   "first_why": "Traceroot appears to be an observability platform, but I cannot confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "TraceRoot: open-source observability platform for traces and logs, with AI debugging."
   }
  ],
  "trafd": [
@@ -1867,6 +5668,30 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Network traffic monitor in Wikipedia's System monitors category"
+  }
+ ],
+ "whatbroke": [
+  {
+   "first_why": "Obscure name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify."
+  }
+ ],
+ "zeroreads": [
+  {
+   "first_why": "Obscure name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify."
   }
  ]
 }

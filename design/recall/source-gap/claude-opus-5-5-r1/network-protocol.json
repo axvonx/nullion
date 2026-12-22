@@ -1,0 +1,499 @@
+{
+ "cid": "network-protocol",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "3GPP and SS7 telecom signalling protocols",
+   "why": "The Wireshark listing takes only top-level dissector files, so the ASN.1-generated telecom dissectors in subdirectories are missed, and Wikipedia files these protocols under telecom categories rather than network-protocol ones.",
+   "answers": [
+    {
+     "name": "ISUP",
+     "aliases": [
+      "ISDN User Part"
+     ]
+    },
+    {
+     "name": "TCAP",
+     "aliases": [
+      "Transaction Capabilities Application Part"
+     ]
+    },
+    {
+     "name": "SCCP",
+     "aliases": [
+      "Signalling Connection Control Part"
+     ]
+    },
+    {
+     "name": "MTP3",
+     "aliases": [
+      "Message Transfer Part 3"
+     ]
+    },
+    {
+     "name": "M3UA",
+     "aliases": []
+    },
+    {
+     "name": "GTP",
+     "aliases": [
+      "GPRS Tunnelling Protocol",
+      "GTP-U",
+      "GTP-C"
+     ]
+    },
+    {
+     "name": "PFCP",
+     "aliases": [
+      "Packet Forwarding Control Protocol"
+     ]
+    },
+    {
+     "name": "S1AP",
+     "aliases": [
+      "S1 Application Protocol"
+     ]
+    },
+    {
+     "name": "NGAP",
+     "aliases": [
+      "NG Application Protocol"
+     ]
+    },
+    {
+     "name": "X2AP",
+     "aliases": [
+      "X2 Application Protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wireshark/wireshark",
+     "path": "epan/dissectors/asn1",
+     "why": "one directory per ASN.1 telecom protocol"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Signaling System 7",
+     "path": "",
+     "why": "SS7 protocol articles"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial fieldbus and SCADA protocols",
+   "why": "Wikipedia files these under industrial and bus categories, not under Network protocols, and the kernel and FreeBSD trees carry no implementations.",
+   "answers": [
+    {
+     "name": "Modbus",
+     "aliases": [
+      "Modbus TCP",
+      "Modbus RTU"
+     ]
+    },
+    {
+     "name": "PROFIBUS",
+     "aliases": []
+    },
+    {
+     "name": "PROFINET",
+     "aliases": []
+    },
+    {
+     "name": "EtherCAT",
+     "aliases": []
+    },
+    {
+     "name": "DeviceNet",
+     "aliases": []
+    },
+    {
+     "name": "CC-Link",
+     "aliases": []
+    },
+    {
+     "name": "DNP3",
+     "aliases": [
+      "Distributed Network Protocol"
+     ]
+    },
+    {
+     "name": "BACnet",
+     "aliases": []
+    },
+    {
+     "name": "HART",
+     "aliases": [
+      "HART Protocol",
+      "Highway Addressable Remote Transducer"
+     ]
+    },
+    {
+     "name": "Ethernet Powerlink",
+     "aliases": [
+      "POWERLINK"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Industrial Ethernet",
+     "path": "",
+     "why": "industrial Ethernet protocols"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Serial buses",
+     "path": "",
+     "why": "fieldbus protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fieldbus",
+     "path": "",
+     "why": "lists fieldbus standards"
+    }
+   ]
+  },
+  {
+   "kind": "Home and building automation radio protocols",
+   "why": "These are vendor-alliance standards, not RFCs, and Wikipedia categorises them under home automation and wireless, not network protocols.",
+   "answers": [
+    {
+     "name": "Zigbee",
+     "aliases": [
+      "ZigBee"
+     ]
+    },
+    {
+     "name": "Z-Wave",
+     "aliases": [
+      "ZWave"
+     ]
+    },
+    {
+     "name": "Thread",
+     "aliases": []
+    },
+    {
+     "name": "Matter",
+     "aliases": [
+      "Project CHIP"
+     ]
+    },
+    {
+     "name": "KNX",
+     "aliases": []
+    },
+    {
+     "name": "X10",
+     "aliases": []
+    },
+    {
+     "name": "Insteon",
+     "aliases": []
+    },
+    {
+     "name": "LoRaWAN",
+     "aliases": []
+    },
+    {
+     "name": "EnOcean",
+     "aliases": []
+    },
+    {
+     "name": "DALI",
+     "aliases": [
+      "Digital Addressable Lighting Interface"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Home automation",
+     "path": "",
+     "why": "home automation protocol articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Building automation",
+     "path": "",
+     "why": "KNX, BACnet, DALI and similar"
+    }
+   ]
+  },
+  {
+   "kind": "Automotive and vehicle bus protocols",
+   "why": "These are ISO and SAE vehicle standards, filed by Wikipedia under serial buses and automotive topics, and mostly absent from the networking categories.",
+   "answers": [
+    {
+     "name": "CAN bus",
+     "aliases": [
+      "CAN",
+      "Controller Area Network"
+     ]
+    },
+    {
+     "name": "CAN FD",
+     "aliases": []
+    },
+    {
+     "name": "LIN",
+     "aliases": [
+      "Local Interconnect Network"
+     ]
+    },
+    {
+     "name": "FlexRay",
+     "aliases": []
+    },
+    {
+     "name": "SAE J1939",
+     "aliases": [
+      "J1939"
+     ]
+    },
+    {
+     "name": "SOME/IP",
+     "aliases": []
+    },
+    {
+     "name": "DoIP",
+     "aliases": [
+      "Diagnostics over IP"
+     ]
+    },
+    {
+     "name": "Unified Diagnostic Services",
+     "aliases": [
+      "UDS"
+     ]
+    },
+    {
+     "name": "KWP2000",
+     "aliases": [
+      "Keyword Protocol 2000"
+     ]
+    },
+    {
+     "name": "MOST",
+     "aliases": [
+      "Media Oriented Systems Transport"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vehicle_bus",
+     "path": "",
+     "why": "enumerates vehicle bus protocols"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "net/can",
+     "why": "kernel CAN protocols such as isotp and j1939"
+    }
+   ]
+  },
+  {
+   "kind": "Bluetooth stack protocols",
+   "why": "The Bluetooth SIG names its stack layers inside its core specification, and these layers rarely have their own articles in Wikipedia's Network protocols category.",
+   "answers": [
+    {
+     "name": "L2CAP",
+     "aliases": [
+      "Logical Link Control and Adaptation Protocol"
+     ]
+    },
+    {
+     "name": "RFCOMM",
+     "aliases": []
+    },
+    {
+     "name": "ATT",
+     "aliases": [
+      "Attribute Protocol"
+     ]
+    },
+    {
+     "name": "GATT",
+     "aliases": [
+      "Generic Attribute Profile"
+     ]
+    },
+    {
+     "name": "AVDTP",
+     "aliases": [
+      "Audio/Video Distribution Transport Protocol"
+     ]
+    },
+    {
+     "name": "AVCTP",
+     "aliases": [
+      "Audio/Video Control Transport Protocol"
+     ]
+    },
+    {
+     "name": "BNEP",
+     "aliases": [
+      "Bluetooth Network Encapsulation Protocol"
+     ]
+    },
+    {
+     "name": "OBEX",
+     "aliases": [
+      "Object Exchange"
+     ]
+    },
+    {
+     "name": "Security Manager Protocol",
+     "aliases": [
+      "SMP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/bluetooth",
+     "path": "",
+     "why": "BlueZ sources name each stack protocol"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "net/bluetooth",
+     "why": "kernel L2CAP, RFCOMM, BNEP, SMP"
+    }
+   ]
+  },
+  {
+   "kind": "Space and delay-tolerant networking protocols",
+   "why": "These are CCSDS agency standards or newer DTN RFCs, which sit outside both the Wikipedia networking categories and the kernel trees.",
+   "answers": [
+    {
+     "name": "Bundle Protocol",
+     "aliases": [
+      "BPv7",
+      "BP"
+     ]
+    },
+    {
+     "name": "Licklider Transmission Protocol",
+     "aliases": [
+      "LTP"
+     ]
+    },
+    {
+     "name": "CFDP",
+     "aliases": [
+      "CCSDS File Delivery Protocol"
+     ]
+    },
+    {
+     "name": "Space Packet Protocol",
+     "aliases": []
+    },
+    {
+     "name": "SCPS-TP",
+     "aliases": []
+    },
+    {
+     "name": "Proximity-1",
+     "aliases": [
+      "Proximity-1 Space Link Protocol"
+     ]
+    },
+    {
+     "name": "AOS Space Data Link Protocol",
+     "aliases": []
+    },
+    {
+     "name": "TC Space Data Link Protocol",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://public.ccsds.org/Publications/BlueBooks.aspx",
+     "path": "",
+     "why": "CCSDS recommended standards"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "Bundle Protocol and LTP RFC titles"
+    }
+   ]
+  },
+  {
+   "kind": "Amateur packet radio protocols",
+   "why": "These hobbyist radio protocols are documented by ARRL, TAPR and radio amateur groups rather than RFCs, and Wikipedia files them under amateur radio.",
+   "answers": [
+    {
+     "name": "AX.25",
+     "aliases": [
+      "AX25"
+     ]
+    },
+    {
+     "name": "NET/ROM",
+     "aliases": [
+      "NETROM"
+     ]
+    },
+    {
+     "name": "ROSE",
+     "aliases": []
+    },
+    {
+     "name": "APRS",
+     "aliases": [
+      "Automatic Packet Reporting System"
+     ]
+    },
+    {
+     "name": "KISS",
+     "aliases": [
+      "KISS TNC"
+     ]
+    },
+    {
+     "name": "FX.25",
+     "aliases": []
+    },
+    {
+     "name": "PACTOR",
+     "aliases": []
+    },
+    {
+     "name": "AMTOR",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Packet radio",
+     "path": "",
+     "why": "packet radio protocol articles"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "net",
+     "why": "ax25, netrom and rose directories"
+    }
+   ]
+  }
+ ]
+}

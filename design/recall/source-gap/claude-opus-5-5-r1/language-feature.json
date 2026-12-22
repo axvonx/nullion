@@ -1,0 +1,553 @@
+{
+ "cid": "language-feature",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Functional and type-theory features (Haskell, ML, dependently typed languages)",
+   "why": "The trees are Rust, CPython, OpenJDK and LLVM, so features found only in Haskell, OCaml/SML, Idris or Agda never appear in them.",
+   "answers": [
+    {
+     "name": "type class",
+     "aliases": [
+      "typeclass",
+      "type classes"
+     ]
+    },
+    {
+     "name": "generalized algebraic data type",
+     "aliases": [
+      "GADT",
+      "GADTs"
+     ]
+    },
+    {
+     "name": "higher-kinded type",
+     "aliases": [
+      "higher kinded types",
+      "HKT"
+     ]
+    },
+    {
+     "name": "lazy evaluation",
+     "aliases": [
+      "call-by-need",
+      "non-strict evaluation"
+     ]
+    },
+    {
+     "name": "currying",
+     "aliases": [
+      "curried functions"
+     ]
+    },
+    {
+     "name": "dependent type",
+     "aliases": [
+      "dependent types"
+     ]
+    },
+    {
+     "name": "linear type",
+     "aliases": [
+      "linear types"
+     ]
+    },
+    {
+     "name": "row polymorphism",
+     "aliases": [
+      "row types"
+     ]
+    },
+    {
+     "name": "rank-N types",
+     "aliases": [
+      "higher-rank polymorphism",
+      "RankNTypes"
+     ]
+    },
+    {
+     "name": "functor (ML module)",
+     "aliases": [
+      "ML functor",
+      "parameterized module"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ghc/ghc",
+     "path": "docs/users_guide/exts",
+     "why": "one file per GHC language extension"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Type theory",
+     "path": "",
+     "why": "type-system feature articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Functional programming",
+     "path": "",
+     "why": "FP constructs"
+    }
+   ]
+  },
+  {
+   "kind": "JavaScript and C# syntax features of the web era",
+   "why": "None of the trees is a JS or .NET implementation, and the heads miss small syntactic sugar such as operators and literals.",
+   "answers": [
+    {
+     "name": "optional chaining",
+     "aliases": [
+      "?.",
+      "safe navigation operator",
+      "null-conditional operator"
+     ]
+    },
+    {
+     "name": "nullish coalescing operator",
+     "aliases": [
+      "??",
+      "null coalescing"
+     ]
+    },
+    {
+     "name": "spread syntax",
+     "aliases": [
+      "spread operator",
+      "..."
+     ]
+    },
+    {
+     "name": "destructuring assignment",
+     "aliases": [
+      "destructuring"
+     ]
+    },
+    {
+     "name": "template literal",
+     "aliases": [
+      "template strings",
+      "string interpolation"
+     ]
+    },
+    {
+     "name": "async/await",
+     "aliases": [
+      "async await",
+      "async functions"
+     ]
+    },
+    {
+     "name": "LINQ",
+     "aliases": [
+      "language integrated query"
+     ]
+    },
+    {
+     "name": "extension method",
+     "aliases": [
+      "extension methods"
+     ]
+    },
+    {
+     "name": "arrow function",
+     "aliases": [
+      "fat arrow",
+      "=>"
+     ]
+    },
+    {
+     "name": "property (C#)",
+     "aliases": [
+      "properties",
+      "getter/setter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/proposals",
+     "path": "finished-proposals.md",
+     "why": "lists every adopted ECMAScript feature"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/csharplang",
+     "path": "proposals",
+     "why": "C# language feature specs"
+    }
+   ]
+  },
+  {
+   "kind": "Concurrency and message-passing constructs (Go, Erlang, Clojure)",
+   "why": "The heads cover only coroutines, and Go and Erlang language features sit outside the four trees.",
+   "answers": [
+    {
+     "name": "goroutine",
+     "aliases": [
+      "goroutines"
+     ]
+    },
+    {
+     "name": "channel",
+     "aliases": [
+      "channels",
+      "chan"
+     ]
+    },
+    {
+     "name": "select statement",
+     "aliases": [
+      "select"
+     ]
+    },
+    {
+     "name": "defer statement",
+     "aliases": [
+      "defer"
+     ]
+    },
+    {
+     "name": "actor model",
+     "aliases": [
+      "actors"
+     ]
+    },
+    {
+     "name": "message passing",
+     "aliases": [
+      "message-passing"
+     ]
+    },
+    {
+     "name": "software transactional memory",
+     "aliases": [
+      "STM"
+     ]
+    },
+    {
+     "name": "futures and promises",
+     "aliases": [
+      "future",
+      "promise"
+     ]
+    },
+    {
+     "name": "green thread",
+     "aliases": [
+      "green threads"
+     ]
+    },
+    {
+     "name": "hot code loading",
+     "aliases": [
+      "hot code swapping",
+      "hot swapping"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/doc/go_spec.html",
+     "path": "",
+     "why": "Go spec defines goroutines, channels, select, defer"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency control",
+     "path": "",
+     "why": "STM, futures and related articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "broad PL term dictionary"
+    }
+   ]
+  },
+  {
+   "kind": "Lisp and Smalltalk dynamic-language features",
+   "why": "The sources include no Lisp, Scheme or Smalltalk implementation, so image-based and homoiconic features are missed.",
+   "answers": [
+    {
+     "name": "homoiconicity",
+     "aliases": [
+      "homoiconic",
+      "code as data"
+     ]
+    },
+    {
+     "name": "metaobject protocol",
+     "aliases": [
+      "MOP"
+     ]
+    },
+    {
+     "name": "method combination",
+     "aliases": [
+      "CLOS method combination"
+     ]
+    },
+    {
+     "name": "condition system",
+     "aliases": [
+      "conditions and restarts",
+      "restarts"
+     ]
+    },
+    {
+     "name": "quasiquote",
+     "aliases": [
+      "quasiquotation",
+      "backquote"
+     ]
+    },
+    {
+     "name": "S-expression",
+     "aliases": [
+      "sexp",
+      "sexpr"
+     ]
+    },
+    {
+     "name": "doesNotUnderstand",
+     "aliases": [
+      "method_missing"
+     ]
+    },
+    {
+     "name": "image-based persistence",
+     "aliases": [
+      "system image",
+      "Smalltalk image"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "covers Lisp/Smalltalk terms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "hacker-culture Lisp terms"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy-language constructs (COBOL, Fortran, PL/I, BASIC)",
+   "why": "All four trees are modern codebases, and pre-1980 language constructs show up in none of them.",
+   "answers": [
+    {
+     "name": "COMMON block",
+     "aliases": [
+      "COMMON"
+     ]
+    },
+    {
+     "name": "EQUIVALENCE statement",
+     "aliases": [
+      "EQUIVALENCE"
+     ]
+    },
+    {
+     "name": "arithmetic IF",
+     "aliases": [
+      "three-way IF"
+     ]
+    },
+    {
+     "name": "computed GOTO",
+     "aliases": [
+      "computed go to"
+     ]
+    },
+    {
+     "name": "PICTURE clause",
+     "aliases": [
+      "PIC clause"
+     ]
+    },
+    {
+     "name": "REDEFINES clause",
+     "aliases": [
+      "REDEFINES"
+     ]
+    },
+    {
+     "name": "ALTER statement",
+     "aliases": [
+      "ALTER"
+     ]
+    },
+    {
+     "name": "ON condition",
+     "aliases": [
+      "ON-unit",
+      "ON statement"
+     ]
+    },
+    {
+     "name": "GOSUB",
+     "aliases": [
+      "GOSUB/RETURN"
+     ]
+    },
+    {
+     "name": "COME FROM",
+     "aliases": [
+      "COMEFROM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "old-language entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "COME FROM, computed goto lore"
+    }
+   ]
+  },
+  {
+   "kind": "Logic-programming features (Prolog, Datalog)",
+   "why": "No tree is a logic-language implementation, and none of the heads touches resolution-based features.",
+   "answers": [
+    {
+     "name": "unification",
+     "aliases": [
+      "unify"
+     ]
+    },
+    {
+     "name": "backtracking",
+     "aliases": [
+      "chronological backtracking"
+     ]
+    },
+    {
+     "name": "cut",
+     "aliases": [
+      "Prolog cut",
+      "!"
+     ]
+    },
+    {
+     "name": "negation as failure",
+     "aliases": [
+      "NAF"
+     ]
+    },
+    {
+     "name": "definite clause grammar",
+     "aliases": [
+      "DCG"
+     ]
+    },
+    {
+     "name": "constraint logic programming",
+     "aliases": [
+      "CLP"
+     ]
+    },
+    {
+     "name": "Horn clause",
+     "aliases": [
+      "Horn clauses"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Logic programming",
+     "path": "",
+     "why": "logic PL concept articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "Prolog terms"
+    }
+   ]
+  },
+  {
+   "kind": "Array-programming features (APL, J, NumPy-style)",
+   "why": "Array languages are outside the trees, and their features have names unlike any of the heads.",
+   "answers": [
+    {
+     "name": "broadcasting",
+     "aliases": [
+      "array broadcasting"
+     ]
+    },
+    {
+     "name": "rank polymorphism",
+     "aliases": [
+      "function rank"
+     ]
+    },
+    {
+     "name": "tacit programming",
+     "aliases": [
+      "point-free style",
+      "tacit"
+     ]
+    },
+    {
+     "name": "array slicing",
+     "aliases": [
+      "slicing"
+     ]
+    },
+    {
+     "name": "reduction operator",
+     "aliases": [
+      "reduce",
+      "APL reduce",
+      "/"
+     ]
+    },
+    {
+     "name": "outer product operator",
+     "aliases": [
+      "outer product",
+      "∘."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "feature flags per language"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "APL/array terms"
+    }
+   ]
+  }
+ ]
+}

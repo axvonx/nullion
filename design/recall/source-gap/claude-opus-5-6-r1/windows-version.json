@@ -1,0 +1,563 @@
+{
+ "cid": "windows-version",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Codenames of released desktop and NT versions",
+   "why": "The heads and categories list products by marketing name, and codenames sit in article text or redirects rather than as category members.",
+   "answers": [
+    {
+     "name": "Whistler",
+     "aliases": [
+      "Windows Whistler",
+      "Windows XP codename"
+     ]
+    },
+    {
+     "name": "Memphis",
+     "aliases": [
+      "Windows Memphis",
+      "Windows 98 codename"
+     ]
+    },
+    {
+     "name": "Daytona",
+     "aliases": [
+      "Windows NT Daytona",
+      "Windows NT 3.5 codename"
+     ]
+    },
+    {
+     "name": "Janus",
+     "aliases": [
+      "Windows Janus",
+      "Windows 3.1 codename"
+     ]
+    },
+    {
+     "name": "Windows Blue",
+     "aliases": [
+      "Blue",
+      "Windows 8.1 codename"
+     ]
+    },
+    {
+     "name": "Threshold",
+     "aliases": [
+      "Windows Threshold",
+      "Windows 10 codename"
+     ]
+    },
+    {
+     "name": "Redstone",
+     "aliases": [
+      "Windows Redstone"
+     ]
+    },
+    {
+     "name": "Sun Valley",
+     "aliases": [
+      "Windows Sun Valley",
+      "Windows 11 codename"
+     ]
+    },
+    {
+     "name": "Snowball",
+     "aliases": [
+      "Windows for Workgroups 3.11 codename"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
+     "path": "",
+     "why": "tables of Windows codenames"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "version tables with a codename column"
+    }
+   ]
+  },
+  {
+   "kind": "Codenames of CE, Pocket PC and phone releases",
+   "why": "The CE, Mobile and Phone heads match only names starting with the product brand, so bare project names are never harvested.",
+   "answers": [
+    {
+     "name": "Talisker",
+     "aliases": [
+      "Windows CE 4.0 codename",
+      "Windows CE .NET codename"
+     ]
+    },
+    {
+     "name": "McKendric",
+     "aliases": [
+      "Windows CE 4.2 codename"
+     ]
+    },
+    {
+     "name": "Macallan",
+     "aliases": [
+      "Windows CE 5.0 codename"
+     ]
+    },
+    {
+     "name": "Yamazaki",
+     "aliases": [
+      "Windows CE 6.0 codename"
+     ]
+    },
+    {
+     "name": "Rapier",
+     "aliases": [
+      "Pocket PC 2000 codename"
+     ]
+    },
+    {
+     "name": "Merlin",
+     "aliases": [
+      "Pocket PC 2002 codename"
+     ]
+    },
+    {
+     "name": "Magneto",
+     "aliases": [
+      "Windows Mobile 5.0 codename"
+     ]
+    },
+    {
+     "name": "Crossbow",
+     "aliases": [
+      "Windows Mobile 6 codename"
+     ]
+    },
+    {
+     "name": "Mango",
+     "aliases": [
+      "Windows Phone Mango",
+      "Windows Phone 7.5"
+     ]
+    },
+    {
+     "name": "Apollo",
+     "aliases": [
+      "Windows Phone Apollo",
+      "Windows Phone 8 codename"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
+     "path": "",
+     "why": "CE and mobile codename tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_Mobile",
+     "path": "",
+     "why": "version history with codenames"
+    }
+   ]
+  },
+  {
+   "kind": "Special-purpose server products",
+   "why": "The Windows Server head follows the numbered mainline, while these releases put another word between Windows and Server or use a different brand.",
+   "answers": [
+    {
+     "name": "Windows Home Server",
+     "aliases": [
+      "WHS"
+     ]
+    },
+    {
+     "name": "Windows Home Server 2011",
+     "aliases": [
+      "WHS 2011",
+      "Vail"
+     ]
+    },
+    {
+     "name": "Windows Small Business Server 2003",
+     "aliases": [
+      "SBS 2003",
+      "Small Business Server 2003"
+     ]
+    },
+    {
+     "name": "Windows Small Business Server 2011",
+     "aliases": [
+      "SBS 2011",
+      "Small Business Server 2011"
+     ]
+    },
+    {
+     "name": "Windows Essential Business Server 2008",
+     "aliases": [
+      "Windows Essential Business Server",
+      "EBS 2008"
+     ]
+    },
+    {
+     "name": "Windows MultiPoint Server 2012",
+     "aliases": [
+      "Windows MultiPoint Server",
+      "MultiPoint Server 2012"
+     ]
+    },
+    {
+     "name": "Windows Storage Server 2008",
+     "aliases": [
+      "Windows Storage Server",
+      "Storage Server 2008"
+     ]
+    },
+    {
+     "name": "Windows Compute Cluster Server 2003",
+     "aliases": [
+      "Windows Compute Cluster Server",
+      "WCCS"
+     ]
+    },
+    {
+     "name": "Windows HPC Server 2008",
+     "aliases": [
+      "HPC Server 2008",
+      "Windows HPC Server"
+     ]
+    },
+    {
+     "name": "Microsoft Hyper-V Server 2008",
+     "aliases": [
+      "Hyper-V Server",
+      "Hyper-V Server 2008"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Server",
+     "path": "",
+     "why": "server family articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "lists server and specialised releases"
+    }
+   ]
+  },
+  {
+   "kind": "Device and embedded releases outside the Windows Embedded prefix",
+   "why": "These carry one-off brands such as IoT, RT or Holographic, which none of the six heads match.",
+   "answers": [
+    {
+     "name": "Windows RT",
+     "aliases": [
+      "Windows on ARM",
+      "WOA"
+     ]
+    },
+    {
+     "name": "Windows RT 8.1",
+     "aliases": [
+      "RT 8.1"
+     ]
+    },
+    {
+     "name": "Windows 10 IoT Core",
+     "aliases": [
+      "Windows IoT Core",
+      "Windows IoT"
+     ]
+    },
+    {
+     "name": "Windows Holographic",
+     "aliases": [
+      "Windows 10 Holographic",
+      "HoloLens OS"
+     ]
+    },
+    {
+     "name": "Windows Fundamentals for Legacy PCs",
+     "aliases": [
+      "WinFLP",
+      "Eiger"
+     ]
+    },
+    {
+     "name": "Windows Preinstallation Environment",
+     "aliases": [
+      "Windows PE",
+      "WinPE"
+     ]
+    },
+    {
+     "name": "Windows Embedded POSReady 2009",
+     "aliases": [
+      "POSReady 2009"
+     ]
+    },
+    {
+     "name": "Windows Embedded Automotive 7",
+     "aliases": [
+      "Windows Embedded Automotive",
+      "Windows Automotive",
+      "Microsoft Auto"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "device and embedded sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_IoT",
+     "path": "",
+     "why": "embedded and IoT release history"
+    }
+   ]
+  },
+  {
+   "kind": "Pocket PC, Handheld PC and Smartphone brands",
+   "why": "Before 2003 these releases were sold under names without Windows Mobile or Windows CE in front, so the prefix heads skip them.",
+   "answers": [
+    {
+     "name": "Pocket PC 2000",
+     "aliases": [
+      "Windows for Pocket PC",
+      "PPC 2000"
+     ]
+    },
+    {
+     "name": "Pocket PC 2002",
+     "aliases": [
+      "Windows Powered Pocket PC 2002",
+      "PPC 2002"
+     ]
+    },
+    {
+     "name": "Smartphone 2002",
+     "aliases": [
+      "Windows Powered Smartphone 2002",
+      "Microsoft Smartphone 2002"
+     ]
+    },
+    {
+     "name": "Handheld PC 2000",
+     "aliases": [
+      "H/PC 2000",
+      "Windows for Handheld PC 2000"
+     ]
+    },
+    {
+     "name": "Handheld PC Professional",
+     "aliases": [
+      "Windows CE Handheld PC Professional",
+      "H/PC Pro"
+     ]
+    },
+    {
+     "name": "Palm-size PC",
+     "aliases": [
+      "Palm PC",
+      "Windows CE for Palm-size PC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_Mobile",
+     "path": "",
+     "why": "covers the Pocket PC and Smartphone releases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Handheld_PC",
+     "path": "",
+     "why": "lists Handheld PC versions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Palm-size_PC",
+     "path": "",
+     "why": "Palm-size PC platform"
+    }
+   ]
+  },
+  {
+   "kind": "Early 16-bit point releases and variants",
+   "why": "Wikipedia folds these into the parent version's article and the driver and API docs begin long after them.",
+   "answers": [
+    {
+     "name": "Windows/286",
+     "aliases": [
+      "Windows 286",
+      "Windows 2.1 286"
+     ]
+    },
+    {
+     "name": "Windows/386",
+     "aliases": [
+      "Windows 386",
+      "Windows 2.1 386"
+     ]
+    },
+    {
+     "name": "Windows 2.11",
+     "aliases": [
+      "Win 2.11"
+     ]
+    },
+    {
+     "name": "Windows 1.04",
+     "aliases": [
+      "Win 1.04"
+     ]
+    },
+    {
+     "name": "Windows 3.2",
+     "aliases": [
+      "Windows 3.2 Chinese",
+      "Win 3.2"
+     ]
+    },
+    {
+     "name": "Windows for Workgroups 3.11",
+     "aliases": [
+      "WfW 3.11",
+      "Windows for Workgroups"
+     ]
+    },
+    {
+     "name": "Windows for Pen Computing",
+     "aliases": [
+      "Windows 3.1 for Pen Computing",
+      "Pen Windows"
+     ]
+    },
+    {
+     "name": "Modular Windows",
+     "aliases": [
+      "Windows 3.1 Modular"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "early point releases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_3.1",
+     "path": "",
+     "why": "covers the 3.x variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_2.1",
+     "path": "",
+     "why": "covers 286, 386 and 2.11"
+    }
+   ]
+  },
+  {
+   "kind": "Cancelled projects without their own article",
+   "why": "The cancelled-projects category holds only standalone articles, and most dropped Windows projects are a paragraph or a redirect.",
+   "answers": [
+    {
+     "name": "Odyssey",
+     "aliases": [
+      "Windows Odyssey"
+     ]
+    },
+    {
+     "name": "Nashville",
+     "aliases": [
+      "Windows Nashville",
+      "Windows 96",
+      "Cleveland"
+     ]
+    },
+    {
+     "name": "Triton",
+     "aliases": [
+      "Windows Triton"
+     ]
+    },
+    {
+     "name": "Windows 10X",
+     "aliases": [
+      "10X",
+      "Santorini",
+      "Windows Lite"
+     ]
+    },
+    {
+     "name": "Windows Core OS",
+     "aliases": [
+      "WCOS",
+      "Core OS"
+     ]
+    },
+    {
+     "name": "Polaris",
+     "aliases": [
+      "Windows Polaris"
+     ]
+    },
+    {
+     "name": "Andromeda",
+     "aliases": [
+      "Andromeda OS",
+      "Windows Andromeda"
+     ]
+    },
+    {
+     "name": "Photon",
+     "aliases": [
+      "Windows Mobile 7",
+      "Windows Mobile Photon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
+     "path": "",
+     "why": "includes unreleased Windows projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "has a cancelled versions section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_10X",
+     "path": "",
+     "why": "covers 10X and related projects"
+    }
+   ]
+  }
+ ]
+}

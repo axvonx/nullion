@@ -1,0 +1,403 @@
+{
+ "cid": "gradient-based-optimizer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "community Adam/SGD variants from papers",
+   "why": "The sources are core framework folders and optax contrib, so the many paper variants in third-party packages and in optax's main alias module are never listed.",
+   "answers": [
+    {
+     "name": "AdaBound",
+     "aliases": [
+      "AMSBound"
+     ]
+    },
+    {
+     "name": "AdaBelief",
+     "aliases": []
+    },
+    {
+     "name": "Yogi",
+     "aliases": []
+    },
+    {
+     "name": "QHAdam",
+     "aliases": [
+      "quasi-hyperbolic Adam"
+     ]
+    },
+    {
+     "name": "QHM",
+     "aliases": [
+      "quasi-hyperbolic momentum"
+     ]
+    },
+    {
+     "name": "AggMo",
+     "aliases": [
+      "aggregated momentum"
+     ]
+    },
+    {
+     "name": "Ranger",
+     "aliases": []
+    },
+    {
+     "name": "Lookahead",
+     "aliases": []
+    },
+    {
+     "name": "AdaMod",
+     "aliases": []
+    },
+    {
+     "name": "diffGrad",
+     "aliases": [
+      "DiffGrad"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kozistr/pytorch_optimizer",
+     "path": "pytorch_optimizer/optimizer",
+     "why": "one file per paper optimizer, hundreds"
+    },
+    {
+     "kind": "github",
+     "ref": "jettify/pytorch-optimizer",
+     "path": "torch_optimizer",
+     "why": "classic collection of Adam/SGD variants"
+    },
+    {
+     "kind": "github",
+     "ref": "google-deepmind/optax",
+     "path": "optax/_src/alias.py",
+     "why": "optax core optimizers outside contrib"
+    }
+   ]
+  },
+  {
+   "kind": "recent LLM-era optimizers (2023–2026)",
+   "why": "These appeared after the harvested library snapshots, and most exist only as papers or research repos rather than in core frameworks.",
+   "answers": [
+    {
+     "name": "Adan",
+     "aliases": [
+      "adaptive Nesterov momentum"
+     ]
+    },
+    {
+     "name": "MARS",
+     "aliases": []
+    },
+    {
+     "name": "Cautious AdamW",
+     "aliases": [
+      "C-AdamW",
+      "cautious optimizer"
+     ]
+    },
+    {
+     "name": "Grams",
+     "aliases": []
+    },
+    {
+     "name": "SPAM",
+     "aliases": []
+    },
+    {
+     "name": "Scion",
+     "aliases": []
+    },
+    {
+     "name": "Dion",
+     "aliases": []
+    },
+    {
+     "name": "PSGD Kron",
+     "aliases": [
+      "Kron",
+      "PSGD"
+     ]
+    },
+    {
+     "name": "LaProp",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kozistr/pytorch_optimizer",
+     "path": "pytorch_optimizer/optimizer",
+     "why": "tracks new arXiv optimizers quickly"
+    },
+    {
+     "kind": "github",
+     "ref": "lixilinx/psgd_torch",
+     "path": "",
+     "why": "PSGD family, including Kron"
+    }
+   ]
+  },
+  {
+   "kind": "memory-efficient and low-precision optimizers",
+   "why": "These ship in quantization and fine-tuning libraries such as bitsandbytes, GaLore and LOMO, not in torch.optim, Keras or optax contrib.",
+   "answers": [
+    {
+     "name": "8-bit Adam",
+     "aliases": [
+      "Adam8bit",
+      "AdamW8bit"
+     ]
+    },
+    {
+     "name": "Paged AdamW",
+     "aliases": [
+      "PagedAdamW"
+     ]
+    },
+    {
+     "name": "GaLore",
+     "aliases": []
+    },
+    {
+     "name": "Adam-mini",
+     "aliases": []
+    },
+    {
+     "name": "CAME",
+     "aliases": []
+    },
+    {
+     "name": "SM3",
+     "aliases": []
+    },
+    {
+     "name": "LOMO",
+     "aliases": []
+    },
+    {
+     "name": "AdaLomo",
+     "aliases": []
+    },
+    {
+     "name": "APOLLO",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bitsandbytes-foundation/bitsandbytes",
+     "path": "bitsandbytes/optim",
+     "why": "8-bit and paged optimizer classes"
+    },
+    {
+     "kind": "github",
+     "ref": "jiaweizzhao/GaLore",
+     "path": "galore_torch",
+     "why": "GaLore optimizer variants"
+    },
+    {
+     "kind": "github",
+     "ref": "kozistr/pytorch_optimizer",
+     "path": "pytorch_optimizer/optimizer",
+     "why": "includes CAME, Adam-mini, SM3, APOLLO"
+    }
+   ]
+  },
+  {
+   "kind": "variance-reduced stochastic gradient methods",
+   "why": "These come from convex-optimization papers and solvers, and neither deep-learning framework folders nor the gradient-methods category enumerate them.",
+   "answers": [
+    {
+     "name": "SVRG",
+     "aliases": [
+      "stochastic variance reduced gradient"
+     ]
+    },
+    {
+     "name": "SAG",
+     "aliases": [
+      "stochastic average gradient"
+     ]
+    },
+    {
+     "name": "SAGA",
+     "aliases": []
+    },
+    {
+     "name": "SARAH",
+     "aliases": []
+    },
+    {
+     "name": "SPIDER",
+     "aliases": []
+    },
+    {
+     "name": "Katyusha",
+     "aliases": []
+    },
+    {
+     "name": "MISO",
+     "aliases": []
+    },
+    {
+     "name": "S2GD",
+     "aliases": [
+      "semi-stochastic gradient descent"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-learn-contrib/lightning",
+     "path": "lightning/impl",
+     "why": "SVRG, SAG, SAGA solver implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "scikit-learn/scikit-learn",
+     "path": "sklearn/linear_model/_sag.py",
+     "why": "SAG and SAGA solvers"
+    }
+   ]
+  },
+  {
+   "kind": "communication-efficient distributed optimizers",
+   "why": "They live in distributed-training systems such as DeepSpeed and in systems papers, not in single-device optimizer folders.",
+   "answers": [
+    {
+     "name": "1-bit Adam",
+     "aliases": [
+      "OneBitAdam"
+     ]
+    },
+    {
+     "name": "0/1 Adam",
+     "aliases": [
+      "ZeroOneAdam"
+     ]
+    },
+    {
+     "name": "1-bit LAMB",
+     "aliases": [
+      "OneBitLamb"
+     ]
+    },
+    {
+     "name": "QSGD",
+     "aliases": [
+      "quantized SGD"
+     ]
+    },
+    {
+     "name": "TernGrad",
+     "aliases": []
+    },
+    {
+     "name": "Local SGD",
+     "aliases": []
+    },
+    {
+     "name": "DiLoCo",
+     "aliases": []
+    },
+    {
+     "name": "EF-SGD",
+     "aliases": [
+      "error-feedback SGD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "microsoft/DeepSpeed",
+     "path": "deepspeed/runtime/fp16/onebit",
+     "why": "1-bit Adam, 0/1 Adam, 1-bit LAMB"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.deepspeed.ai/docs/config-json/",
+     "path": "",
+     "why": "lists supported optimizer types"
+    }
+   ]
+  },
+  {
+   "kind": "TF1-era online and proximal optimizers",
+   "why": "Keras 3 and torch.optim dropped the older TensorFlow online and proximal optimizers, and add-on packages hold the rest.",
+   "answers": [
+    {
+     "name": "FTRL-Proximal",
+     "aliases": [
+      "FTRL",
+      "follow the regularized leader"
+     ]
+    },
+    {
+     "name": "Proximal Adagrad",
+     "aliases": [
+      "ProximalAdagrad"
+     ]
+    },
+    {
+     "name": "Proximal gradient descent",
+     "aliases": [
+      "ProximalGradientDescent"
+     ]
+    },
+    {
+     "name": "LazyAdam",
+     "aliases": [
+      "lazy Adam"
+     ]
+    },
+    {
+     "name": "Regularized dual averaging",
+     "aliases": [
+      "RDA"
+     ]
+    },
+    {
+     "name": "FOBOS",
+     "aliases": [
+      "forward-backward splitting"
+     ]
+    },
+    {
+     "name": "Exponentiated gradient",
+     "aliases": [
+      "EG"
+     ]
+    },
+    {
+     "name": "Conditional gradient",
+     "aliases": [
+      "Frank-Wolfe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tensorflow/tensorflow",
+     "path": "tensorflow/python/training",
+     "why": "TF1 optimizer modules"
+    },
+    {
+     "kind": "github",
+     "ref": "tensorflow/addons",
+     "path": "tensorflow_addons/optimizers",
+     "why": "LazyAdam, ConditionalGradient, COCOB, Yogi"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "cid": "design-principle",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Eponymous laws of software and teams from developer folklore",
+   "why": "Wikipedia files these under adages or eponyms rather than design or OOP, and source trees rarely cite them by name.",
+   "answers": [
+    {
+     "name": "Hyrum's law",
+     "aliases": [
+      "Law of implicit interfaces",
+      "Hyrums law"
+     ]
+    },
+    {
+     "name": "Linus's law",
+     "aliases": [
+      "Linus' law",
+      "Given enough eyeballs, all bugs are shallow"
+     ]
+    },
+    {
+     "name": "Zawinski's law",
+     "aliases": [
+      "Law of software envelopment",
+      "Zawinski's law of software envelopment"
+     ]
+    },
+    {
+     "name": "Kernighan's law",
+     "aliases": [
+      "Kernighans law"
+     ]
+    },
+    {
+     "name": "Wirth's law",
+     "aliases": [
+      "Wirths law"
+     ]
+    },
+    {
+     "name": "Goodhart's law",
+     "aliases": [
+      "Goodharts law"
+     ]
+    },
+    {
+     "name": "Lehman's laws of software evolution",
+     "aliases": [
+      "Lehman's laws",
+      "Lehman's law"
+     ]
+    },
+    {
+     "name": "Law of leaky abstractions",
+     "aliases": [
+      "Leaky abstractions",
+      "Spolsky's law"
+     ]
+    },
+    {
+     "name": "Greenspun's tenth rule",
+     "aliases": [
+      "Greenspun's rule",
+      "Greenspun's tenth rule of programming"
+     ]
+    },
+    {
+     "name": "Hofstadter's law",
+     "aliases": [
+      "Hofstadters law"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dwmkerr/hacker-laws",
+     "path": "README.md",
+     "why": "curated list of laws and principles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer architecture statements",
+     "path": "",
+     "why": "groups eponymous computing laws"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Adages",
+     "path": "",
+     "why": "holds the general eponymous laws"
+    }
+   ]
+  },
+  {
+   "kind": "UX and interaction design laws",
+   "why": "The sources are systems code plus programming, security and data categories, so usability literature is absent.",
+   "answers": [
+    {
+     "name": "Fitts's law",
+     "aliases": [
+      "Fitts' law",
+      "Fitts law"
+     ]
+    },
+    {
+     "name": "Hick's law",
+     "aliases": [
+      "Hick-Hyman law",
+      "Hicks law"
+     ]
+    },
+    {
+     "name": "Jakob's law",
+     "aliases": [
+      "Jakob's law of the internet user experience",
+      "Jakobs law"
+     ]
+    },
+    {
+     "name": "Miller's law",
+     "aliases": [
+      "Seven plus or minus two",
+      "Millers law"
+     ]
+    },
+    {
+     "name": "Doherty threshold",
+     "aliases": [
+      "Doherty's threshold"
+     ]
+    },
+    {
+     "name": "Progressive disclosure",
+     "aliases": [
+      "Principle of progressive disclosure"
+     ]
+    },
+    {
+     "name": "Aesthetic-usability effect",
+     "aliases": [
+      "Aesthetic usability effect"
+     ]
+    },
+    {
+     "name": "Recognition rather than recall",
+     "aliases": [
+      "Recognition over recall"
+     ]
+    },
+    {
+     "name": "Visibility of system status",
+     "aliases": [
+      "System status visibility"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://lawsofux.com/",
+     "path": "",
+     "why": "enumerates UX laws"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+     "path": "",
+     "why": "Nielsen's ten heuristics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Usability",
+     "path": "",
+     "why": "usability principles and laws"
+    }
+   ]
+  },
+  {
+   "kind": "Unix philosophy rules",
+   "why": "They are named 'Rule of X' in a book, so the principle and law heads never match them.",
+   "answers": [
+    {
+     "name": "Rule of Modularity",
+     "aliases": [
+      "Modularity rule"
+     ]
+    },
+    {
+     "name": "Rule of Composition",
+     "aliases": [
+      "Composition rule"
+     ]
+    },
+    {
+     "name": "Rule of Silence",
+     "aliases": [
+      "Silence is golden",
+      "Silence rule"
+     ]
+    },
+    {
+     "name": "Rule of Repair",
+     "aliases": [
+      "Repair rule"
+     ]
+    },
+    {
+     "name": "Rule of Representation",
+     "aliases": [
+      "Representation rule"
+     ]
+    },
+    {
+     "name": "Rule of Parsimony",
+     "aliases": [
+      "Parsimony rule"
+     ]
+    },
+    {
+     "name": "Rule of Transparency",
+     "aliases": [
+      "Transparency rule"
+     ]
+    },
+    {
+     "name": "Rule of Generation",
+     "aliases": [
+      "Generation rule"
+     ]
+    },
+    {
+     "name": "Rule of Extensibility",
+     "aliases": [
+      "Extensibility rule"
+     ]
+    },
+    {
+     "name": "Do one thing and do it well",
+     "aliases": [
+      "Do one thing well",
+      "DOTADIW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.catb.org/~esr/writings/taoup/html/ch01s06.html",
+     "path": "",
+     "why": "Raymond's full list of rules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Unix_philosophy",
+     "path": "",
+     "why": "lists the rules and variants"
+    }
+   ]
+  },
+  {
+   "kind": "Package and component design principles",
+   "why": "They come from Robert C. Martin's papers and books, and Wikipedia covers them on one page rather than as category members.",
+   "answers": [
+    {
+     "name": "Common closure principle",
+     "aliases": [
+      "CCP",
+      "Common closure"
+     ]
+    },
+    {
+     "name": "Common reuse principle",
+     "aliases": [
+      "CRP",
+      "Common reuse"
+     ]
+    },
+    {
+     "name": "Reuse-release equivalence principle",
+     "aliases": [
+      "REP",
+      "Reuse/release equivalence principle"
+     ]
+    },
+    {
+     "name": "Acyclic dependencies principle",
+     "aliases": [
+      "ADP",
+      "Acyclic dependencies"
+     ]
+    },
+    {
+     "name": "Stable dependencies principle",
+     "aliases": [
+      "SDP",
+      "Stable dependencies"
+     ]
+    },
+    {
+     "name": "Stable abstractions principle",
+     "aliases": [
+      "SAP",
+      "Stable abstractions"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Package_principles",
+     "path": "",
+     "why": "lists all six"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming principles",
+     "path": "",
+     "why": "programming principle articles"
+    }
+   ]
+  },
+  {
+   "kind": "Classic security design principles with no 'principle' in the name",
+   "why": "They are items in the Saltzer and Schroeder paper and security guides, not titled articles or phrases a head-word search catches.",
+   "answers": [
+    {
+     "name": "Economy of mechanism",
+     "aliases": [
+      "Principle of economy of mechanism"
+     ]
+    },
+    {
+     "name": "Open design",
+     "aliases": [
+      "Principle of open design"
+     ]
+    },
+    {
+     "name": "Separation of privilege",
+     "aliases": [
+      "Privilege separation",
+      "Principle of separation of privilege"
+     ]
+    },
+    {
+     "name": "Least common mechanism",
+     "aliases": [
+      "Principle of least common mechanism"
+     ]
+    },
+    {
+     "name": "Psychological acceptability",
+     "aliases": [
+      "Principle of psychological acceptability"
+     ]
+    },
+    {
+     "name": "Work factor",
+     "aliases": [
+      "Principle of work factor"
+     ]
+    },
+    {
+     "name": "Compromise recording",
+     "aliases": [
+      "Principle of compromise recording"
+     ]
+    },
+    {
+     "name": "Kerckhoffs's principle",
+     "aliases": [
+      "Kerckhoffs' principle",
+      "Shannon's maxim"
+     ]
+    },
+    {
+     "name": "Secure by default",
+     "aliases": [
+      "Security by default",
+      "Secure defaults"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+     "path": "",
+     "why": "original paper's list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Saltzer_and_Schroeder%27s_design_principles",
+     "path": "",
+     "why": "lists the principles"
+    }
+   ]
+  },
+  {
+   "kind": "Modern practitioner maxims from web and framework communities",
+   "why": "They spread through blogs, framework docs and talks, which systems codebases and the chosen Wikipedia categories do not cover.",
+   "answers": [
+    {
+     "name": "Convention over configuration",
+     "aliases": [
+      "Coding by convention",
+      "CoC"
+     ]
+    },
+    {
+     "name": "Composition over inheritance",
+     "aliases": [
+      "Composite reuse principle",
+      "Favour composition over inheritance"
+     ]
+    },
+    {
+     "name": "Locality of behaviour",
+     "aliases": [
+      "Locality of behavior",
+      "LoB"
+     ]
+    },
+    {
+     "name": "AHA",
+     "aliases": [
+      "Avoid hasty abstractions",
+      "AHA programming"
+     ]
+    },
+    {
+     "name": "Rule of three",
+     "aliases": [
+      "Three strikes and you refactor"
+     ]
+    },
+    {
+     "name": "Boy scout rule",
+     "aliases": [
+      "Leave the campground cleaner than you found it"
+     ]
+    },
+    {
+     "name": "Progressive enhancement",
+     "aliases": [
+      "Principle of progressive enhancement"
+     ]
+    },
+    {
+     "name": "Worse is better",
+     "aliases": [
+      "New Jersey style"
+     ]
+    },
+    {
+     "name": "Parse, don't validate",
+     "aliases": [
+      "Parse dont validate"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "webpro/programming-principles",
+     "path": "README.md",
+     "why": "enumerates programming principles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming principles",
+     "path": "",
+     "why": "programming principle articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://htmx.org/essays/locality-of-behaviour/",
+     "path": "",
+     "why": "names it and compares with DRY and SoC"
+    }
+   ]
+  },
+  {
+   "kind": "Internet and web architecture principles",
+   "why": "They are stated in RFCs and W3C documents, and no networking or standards source was harvested.",
+   "answers": [
+    {
+     "name": "End-to-end principle",
+     "aliases": [
+      "End-to-end argument",
+      "E2E principle"
+     ]
+    },
+    {
+     "name": "Rule of least power",
+     "aliases": [
+      "Principle of least power"
+     ]
+    },
+    {
+     "name": "Fate-sharing",
+     "aliases": [
+      "Fate sharing",
+      "Fate-sharing principle"
+     ]
+    },
+    {
+     "name": "Simplicity principle",
+     "aliases": [
+      "RFC 3439 simplicity principle"
+     ]
+    },
+    {
+     "name": "Amplification principle",
+     "aliases": [
+      "RFC 3439 amplification principle"
+     ]
+    },
+    {
+     "name": "Coupling principle",
+     "aliases": [
+      "RFC 3439 coupling principle"
+     ]
+    },
+    {
+     "name": "Priority of constituencies",
+     "aliases": [
+      "Users over authors over implementors"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc3439.txt",
+     "path": "",
+     "why": "names simplicity, amplification and coupling principles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc1958.txt",
+     "path": "",
+     "why": "architectural principles of the Internet"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/TR/html-design-principles/",
+     "path": "",
+     "why": "W3C's named HTML design principles"
+    }
+   ]
+  },
+  {
+   "kind": "Privacy and data stewardship principles",
+   "why": "They come from regulation, privacy frameworks and research data policy rather than code or data-management articles.",
+   "answers": [
+    {
+     "name": "Privacy by design",
+     "aliases": [
+      "PbD",
+      "Data protection by design"
+     ]
+    },
+    {
+     "name": "Privacy by default",
+     "aliases": [
+      "Data protection by default"
+     ]
+    },
+    {
+     "name": "Data minimisation",
+     "aliases": [
+      "Data minimization",
+      "Principle of data minimisation"
+     ]
+    },
+    {
+     "name": "Purpose limitation",
+     "aliases": [
+      "Purpose limitation principle"
+     ]
+    },
+    {
+     "name": "Storage limitation",
+     "aliases": [
+      "Storage limitation principle"
+     ]
+    },
+    {
+     "name": "FAIR principles",
+     "aliases": [
+      "FAIR data",
+      "FAIR data principles"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gdpr-info.eu/art-5-gdpr/",
+     "path": "",
+     "why": "enumerates data processing principles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gdpr-info.eu/art-25-gdpr/",
+     "path": "",
+     "why": "data protection by design and by default"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.go-fair.org/fair-principles/",
+     "path": "",
+     "why": "lists the FAIR principles"
+    }
+   ]
+  }
+ ]
+}

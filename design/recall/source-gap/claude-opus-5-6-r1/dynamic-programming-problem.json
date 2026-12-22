@@ -1,0 +1,651 @@
+{
+ "cid": "dynamic-programming-problem",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "bioinformatics algorithms beyond basic pairwise alignment",
+   "why": "General-purpose teaching repos and systems source trees carry almost no computational biology, so RNA folding, phylogeny and refined alignment algorithms are absent.",
+   "answers": [
+    {
+     "name": "Nussinov algorithm",
+     "aliases": [
+      "Nussinov",
+      "RNA base pair maximization"
+     ]
+    },
+    {
+     "name": "Zuker algorithm",
+     "aliases": [
+      "Zuker",
+      "mfold algorithm",
+      "RNA minimum free energy folding"
+     ]
+    },
+    {
+     "name": "Gotoh algorithm",
+     "aliases": [
+      "Gotoh",
+      "affine gap alignment"
+     ]
+    },
+    {
+     "name": "Hirschberg's algorithm",
+     "aliases": [
+      "Hirschberg",
+      "Hirschberg algorithm"
+     ]
+    },
+    {
+     "name": "McCaskill algorithm",
+     "aliases": [
+      "McCaskill",
+      "RNA partition function"
+     ]
+    },
+    {
+     "name": "Sankoff algorithm",
+     "aliases": [
+      "Sankoff",
+      "Sankoff parsimony"
+     ]
+    },
+    {
+     "name": "Felsenstein's tree-pruning algorithm",
+     "aliases": [
+      "Felsenstein pruning",
+      "Felsenstein's algorithm"
+     ]
+    },
+    {
+     "name": "multiple sequence alignment",
+     "aliases": [
+      "MSA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dynamic programming",
+     "path": "",
+     "why": "broad list of named DP algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bioinformatics algorithms",
+     "path": "",
+     "why": "named alignment and phylogeny algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_RNA_structure_prediction_software",
+     "path": "",
+     "why": "names RNA folding methods"
+    }
+   ]
+  },
+  {
+   "kind": "interview and online-judge classics",
+   "why": "The listed algorithm repos favour textbook problems, while story-named interview problems live on judge sites and their solution repos.",
+   "answers": [
+    {
+     "name": "house robber",
+     "aliases": [
+      "house robber problem",
+      "maximum sum of non-adjacent elements"
+     ]
+    },
+    {
+     "name": "burst balloons",
+     "aliases": [
+      "balloon burst problem"
+     ]
+    },
+    {
+     "name": "decode ways",
+     "aliases": [
+      "count decodings"
+     ]
+    },
+    {
+     "name": "interleaving string",
+     "aliases": [
+      "interleaving strings",
+      "string interleaving"
+     ]
+    },
+    {
+     "name": "distinct subsequences",
+     "aliases": [
+      "count distinct subsequences"
+     ]
+    },
+    {
+     "name": "stone game",
+     "aliases": [
+      "stone game problem"
+     ]
+    },
+    {
+     "name": "dungeon game",
+     "aliases": []
+    },
+    {
+     "name": "cherry pickup",
+     "aliases": [
+      "cherry pickup problem"
+     ]
+    },
+    {
+     "name": "unique paths",
+     "aliases": [
+      "grid paths",
+      "robot paths in a grid"
+     ]
+    },
+    {
+     "name": "best time to buy and sell stock",
+     "aliases": [
+      "stock buy and sell",
+      "buy and sell stock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "neetcode-gh/leetcode",
+     "path": "python",
+     "why": "solution files named by problem"
+    },
+    {
+     "kind": "url",
+     "ref": "https://leetcode.com/tag/dynamic-programming/",
+     "path": "",
+     "why": "judge's own DP tag list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.geeksforgeeks.org/dynamic-programming/",
+     "path": "",
+     "why": "index of classic DP problems"
+    }
+   ]
+  },
+  {
+   "kind": "parsing, language and text layout algorithms",
+   "why": "The sources file parsers and typesetting outside their dynamic programming folders, and the source trees use hand-written or LR parsers instead of chart parsers.",
+   "answers": [
+    {
+     "name": "CYK algorithm",
+     "aliases": [
+      "CYK",
+      "Cocke–Younger–Kasami",
+      "CKY",
+      "CKY parsing"
+     ]
+    },
+    {
+     "name": "Earley parser",
+     "aliases": [
+      "Earley",
+      "Earley algorithm",
+      "Earley parsing"
+     ]
+    },
+    {
+     "name": "inside–outside algorithm",
+     "aliases": [
+      "inside-outside"
+     ]
+    },
+    {
+     "name": "Eisner's algorithm",
+     "aliases": [
+      "Eisner algorithm",
+      "projective dependency parsing"
+     ]
+    },
+    {
+     "name": "Knuth–Plass line-breaking algorithm",
+     "aliases": [
+      "Knuth-Plass",
+      "TeX line breaking"
+     ]
+    },
+    {
+     "name": "text justification",
+     "aliases": [
+      "word wrap problem",
+      "line wrapping",
+      "printing neatly"
+     ]
+    },
+    {
+     "name": "packrat parsing",
+     "aliases": [
+      "packrat parser"
+     ]
+    },
+    {
+     "name": "chart parsing",
+     "aliases": [
+      "chart parser"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Parsing algorithms",
+     "path": "",
+     "why": "named parsing algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "nltk/nltk",
+     "path": "nltk/parse",
+     "why": "chart, Earley, Viterbi and dependency parsers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "covers parsing algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "graph and tree DP algorithms from papers",
+   "why": "The graphs folder lists mostly traversal and shortest-path basics, not parameterized, tree-structured or surname-named DP results.",
+   "answers": [
+    {
+     "name": "Dreyfus–Wagner algorithm",
+     "aliases": [
+      "Dreyfus-Wagner",
+      "Steiner tree DP"
+     ]
+    },
+    {
+     "name": "Zhang–Shasha algorithm",
+     "aliases": [
+      "Zhang-Shasha",
+      "tree edit distance"
+     ]
+    },
+    {
+     "name": "Karp's minimum mean cycle algorithm",
+     "aliases": [
+      "minimum mean cycle",
+      "minimum mean weight cycle"
+     ]
+    },
+    {
+     "name": "bitonic tour",
+     "aliases": [
+      "bitonic travelling salesman problem",
+      "bitonic TSP"
+     ]
+    },
+    {
+     "name": "maximum independent set on a tree",
+     "aliases": [
+      "tree independent set",
+      "maximum weight independent set on trees"
+     ]
+    },
+    {
+     "name": "longest path in a DAG",
+     "aliases": [
+      "DAG longest path",
+      "critical path"
+     ]
+    },
+    {
+     "name": "Warshall's algorithm",
+     "aliases": [
+      "transitive closure",
+      "Warshall"
+     ]
+    },
+    {
+     "name": "minimum vertex cover on a tree",
+     "aliases": [
+      "tree vertex cover"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graph algorithms",
+     "path": "",
+     "why": "named graph algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "williamfiset/Algorithms",
+     "path": "src/main/java/com/williamfiset/algorithms",
+     "why": "graph, tree and DP implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dynamic_programming",
+     "path": "",
+     "why": "lists algorithms that use DP"
+    }
+   ]
+  },
+  {
+   "kind": "operations research, scheduling and control problems",
+   "why": "These come from management science and control theory literature, which programming repos and system source trees do not cover.",
+   "answers": [
+    {
+     "name": "weighted interval scheduling",
+     "aliases": [
+      "weighted job scheduling",
+      "weighted activity selection"
+     ]
+    },
+    {
+     "name": "Wagner–Whitin algorithm",
+     "aliases": [
+      "Wagner-Whitin",
+      "dynamic lot-size model",
+      "dynamic lot sizing"
+     ]
+    },
+    {
+     "name": "Lawler–Moore algorithm",
+     "aliases": [
+      "Lawler-Moore"
+     ]
+    },
+    {
+     "name": "stagecoach problem",
+     "aliases": [
+      "stage coach problem"
+     ]
+    },
+    {
+     "name": "equipment replacement problem",
+     "aliases": [
+      "machine replacement problem"
+     ]
+    },
+    {
+     "name": "cutting stock problem",
+     "aliases": [
+      "guillotine cutting",
+      "stock cutting"
+     ]
+    },
+    {
+     "name": "secretary problem",
+     "aliases": [
+      "optimal stopping",
+      "marriage problem"
+     ]
+    },
+    {
+     "name": "linear–quadratic regulator",
+     "aliases": [
+      "LQR",
+      "linear quadratic control"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dynamic programming",
+     "path": "",
+     "why": "includes operations research entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Optimal scheduling",
+     "path": "",
+     "why": "named scheduling problems and algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Optimal control",
+     "path": "",
+     "why": "control problems solved by DP"
+    }
+   ]
+  },
+  {
+   "kind": "speech, time-series, decoding and reinforcement learning algorithms",
+   "why": "Machine learning and signal processing algorithms are filed under their own fields, not under dynamic programming or graphs folders.",
+   "answers": [
+    {
+     "name": "dynamic time warping",
+     "aliases": [
+      "DTW"
+     ]
+    },
+    {
+     "name": "forward–backward algorithm",
+     "aliases": [
+      "forward-backward"
+     ]
+    },
+    {
+     "name": "BCJR algorithm",
+     "aliases": [
+      "BCJR",
+      "Bahl-Cocke-Jelinek-Raviv"
+     ]
+    },
+    {
+     "name": "connectionist temporal classification",
+     "aliases": [
+      "CTC",
+      "CTC loss"
+     ]
+    },
+    {
+     "name": "value iteration",
+     "aliases": [
+      "MDP value iteration"
+     ]
+    },
+    {
+     "name": "policy iteration",
+     "aliases": [
+      "Howard's policy iteration"
+     ]
+    },
+    {
+     "name": "segmented least squares",
+     "aliases": [
+      "segmented regression DP"
+     ]
+    },
+    {
+     "name": "discrete Fréchet distance",
+     "aliases": [
+      "Frechet distance",
+      "coupling distance"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Markov models",
+     "path": "",
+     "why": "HMM and decision process algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Error detection and correction",
+     "path": "",
+     "why": "trellis decoders such as BCJR"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "covers signal and learning algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "image, geometry and data-partition problems",
+   "why": "Vision, graphics and cartography use DP under application names that one-dimensional textbook folders rarely list.",
+   "answers": [
+    {
+     "name": "seam carving",
+     "aliases": [
+      "content-aware scaling",
+      "liquid rescaling"
+     ]
+    },
+    {
+     "name": "semi-global matching",
+     "aliases": [
+      "SGM",
+      "semi-global block matching"
+     ]
+    },
+    {
+     "name": "Jenks natural breaks optimization",
+     "aliases": [
+      "Jenks natural breaks",
+      "Fisher-Jenks algorithm"
+     ]
+    },
+    {
+     "name": "minimum-weight triangulation of a polygon",
+     "aliases": [
+      "minimum weight triangulation",
+      "minimum cost polygon triangulation"
+     ]
+    },
+    {
+     "name": "maximal square",
+     "aliases": [
+      "largest square submatrix",
+      "maximum square submatrix"
+     ]
+    },
+    {
+     "name": "maximal rectangle",
+     "aliases": [
+      "largest rectangle of ones"
+     ]
+    },
+    {
+     "name": "one-dimensional k-means",
+     "aliases": [
+      "1D k-means",
+      "Ckmeans.1d.dp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Seam_carving",
+     "path": "",
+     "why": "describes the DP seam computation"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer vision",
+     "path": "",
+     "why": "vision methods including stereo matching"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Geometric algorithms",
+     "path": "",
+     "why": "triangulation and related algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "database and compiler optimization problems",
+   "why": "The source trees implement these under internal function names, so harvesting by head words such as algorithm or problem misses the names used in papers.",
+   "answers": [
+    {
+     "name": "join order optimization",
+     "aliases": [
+      "join ordering",
+      "join ordering problem"
+     ]
+    },
+    {
+     "name": "Selinger algorithm",
+     "aliases": [
+      "Selinger optimizer",
+      "System R join ordering"
+     ]
+    },
+    {
+     "name": "DPccp",
+     "aliases": [
+      "DPccp algorithm"
+     ]
+    },
+    {
+     "name": "DPhyp",
+     "aliases": [
+      "DPhyp algorithm"
+     ]
+    },
+    {
+     "name": "DPsize",
+     "aliases": [
+      "DPsize algorithm"
+     ]
+    },
+    {
+     "name": "DPsub",
+     "aliases": [
+      "DPsub algorithm"
+     ]
+    },
+    {
+     "name": "Aho–Johnson algorithm",
+     "aliases": [
+      "Aho-Johnson",
+      "optimal code generation for expression trees"
+     ]
+    },
+    {
+     "name": "BURS instruction selection",
+     "aliases": [
+      "BURS",
+      "bottom-up rewrite system",
+      "tree-pattern instruction selection"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres/src/backend/optimizer/README",
+     "path": "",
+     "why": "describes the DP join search"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Query_optimization",
+     "path": "",
+     "why": "covers join ordering and Selinger's DP"
+    },
+    {
+     "kind": "github",
+     "ref": "duckdb/duckdb",
+     "path": "src/optimizer/join_order",
+     "why": "join order enumeration code citing DP algorithms"
+    }
+   ]
+  }
+ ]
+}

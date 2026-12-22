@@ -1,0 +1,617 @@
+{
+ "cid": "search-engine",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "defunct 1990s and early 2000s general web engines",
+   "why": "searx only carries engines that still answer queries, and the wiki categories chosen cover software and niches, not dead general web engines.",
+   "answers": [
+    {
+     "name": "Northern Light",
+     "aliases": [
+      "NorthernLight",
+      "Northern Light Search"
+     ]
+    },
+    {
+     "name": "HotBot",
+     "aliases": [
+      "Hot Bot"
+     ]
+    },
+    {
+     "name": "AlltheWeb",
+     "aliases": [
+      "All the Web",
+      "FAST Search"
+     ]
+    },
+    {
+     "name": "Teoma",
+     "aliases": []
+    },
+    {
+     "name": "WiseNut",
+     "aliases": [
+      "Wise Nut"
+     ]
+    },
+    {
+     "name": "Open Text Index",
+     "aliases": [
+      "OpenText Index",
+      "Open Text Web Index"
+     ]
+    },
+    {
+     "name": "World Wide Web Worm",
+     "aliases": [
+      "WWWW",
+      "WWW Worm"
+     ]
+    },
+    {
+     "name": "Snap",
+     "aliases": [
+      "Snap.com"
+     ]
+    },
+    {
+     "name": "Gigablast",
+     "aliases": [
+      "Giga Blast"
+     ]
+    },
+    {
+     "name": "GoTo.com",
+     "aliases": [
+      "GoTo",
+      "Overture"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct internet search engines",
+     "path": "",
+     "why": "enumerates dead engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Search_engine",
+     "path": "",
+     "why": "timeline table of engines by launch year"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "has a defunct engines section"
+    }
+   ]
+  },
+  {
+   "kind": "regional and national-language engines",
+   "why": "searx reflects mostly Western contributors' engines, and no harvested category is organised by country or language.",
+   "answers": [
+    {
+     "name": "Sogou",
+     "aliases": [
+      "Sogou Search"
+     ]
+    },
+    {
+     "name": "Rambler",
+     "aliases": [
+      "Rambler.ru"
+     ]
+    },
+    {
+     "name": "Sputnik",
+     "aliases": [
+      "Sputnik.ru"
+     ]
+    },
+    {
+     "name": "Daum",
+     "aliases": [
+      "Daum Search"
+     ]
+    },
+    {
+     "name": "Goo",
+     "aliases": [
+      "goo.ne.jp"
+     ]
+    },
+    {
+     "name": "Coc Coc",
+     "aliases": [
+      "Cốc Cốc",
+      "CocCoc"
+     ]
+    },
+    {
+     "name": "Parsijoo",
+     "aliases": []
+    },
+    {
+     "name": "Najdi.si",
+     "aliases": [
+      "Najdi"
+     ]
+    },
+    {
+     "name": "Walla!",
+     "aliases": [
+      "Walla"
+     ]
+    },
+    {
+     "name": "Youdao",
+     "aliases": [
+      "Youdao Search"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "lists engines by language and country"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet search engines",
+     "path": "",
+     "why": "parent category covering national engines"
+    }
+   ]
+  },
+  {
+   "kind": "academic and scientific literature engines",
+   "why": "searx wires up only a few scholarly engines, and none of the wiki categories covers academic search.",
+   "answers": [
+    {
+     "name": "CiteSeerX",
+     "aliases": [
+      "CiteSeer"
+     ]
+    },
+    {
+     "name": "BASE",
+     "aliases": [
+      "Bielefeld Academic Search Engine"
+     ]
+    },
+    {
+     "name": "Microsoft Academic",
+     "aliases": [
+      "Microsoft Academic Search"
+     ]
+    },
+    {
+     "name": "Scirus",
+     "aliases": []
+    },
+    {
+     "name": "Europe PMC",
+     "aliases": [
+      "EuropePMC",
+      "Europe PubMed Central"
+     ]
+    },
+    {
+     "name": "RefSeek",
+     "aliases": [
+      "Ref Seek"
+     ]
+    },
+    {
+     "name": "Dimensions",
+     "aliases": [
+      "Dimensions.ai"
+     ]
+    },
+    {
+     "name": "WorldWideScience",
+     "aliases": [
+      "WorldWideScience.org"
+     ]
+    },
+    {
+     "name": "Lens.org",
+     "aliases": [
+      "The Lens"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_academic_databases_and_search_engines",
+     "path": "",
+     "why": "table of academic engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Scholarly search services",
+     "path": "",
+     "why": "enumerates scholarly search"
+    }
+   ]
+  },
+  {
+   "kind": "AI-native answer engines that search the web",
+   "why": "They appeared from about 2021, after searx development slowed, and are filed under AI rather than the harvested categories.",
+   "answers": [
+    {
+     "name": "Perplexity",
+     "aliases": [
+      "Perplexity AI",
+      "Perplexity.ai"
+     ]
+    },
+    {
+     "name": "You.com",
+     "aliases": [
+      "You",
+      "YouChat"
+     ]
+    },
+    {
+     "name": "ChatGPT Search",
+     "aliases": [
+      "SearchGPT"
+     ]
+    },
+    {
+     "name": "Andi",
+     "aliases": [
+      "Andi Search",
+      "andisearch"
+     ]
+    },
+    {
+     "name": "Phind",
+     "aliases": [
+      "Hello Cognition"
+     ]
+    },
+    {
+     "name": "Komo",
+     "aliases": [
+      "Komo AI",
+      "Komo Search"
+     ]
+    },
+    {
+     "name": "iAsk",
+     "aliases": [
+      "iAsk.ai",
+      "iAsk AI"
+     ]
+    },
+    {
+     "name": "Consensus",
+     "aliases": [
+      "Consensus AI"
+     ]
+    },
+    {
+     "name": "Neeva",
+     "aliases": [
+      "NeevaAI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "felladrin/awesome-ai-web-search",
+     "path": "README.md",
+     "why": "list of AI web search tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "includes recent AI engines"
+    }
+   ]
+  },
+  {
+   "kind": "internet device, host and certificate search engines",
+   "why": "Security recon engines need accounts or keys, so searx mostly omits them, and no harvested category covers security.",
+   "answers": [
+    {
+     "name": "Censys",
+     "aliases": [
+      "Censys Search"
+     ]
+    },
+    {
+     "name": "ZoomEye",
+     "aliases": [
+      "Zoom Eye"
+     ]
+    },
+    {
+     "name": "FOFA",
+     "aliases": [
+      "fofa.info"
+     ]
+    },
+    {
+     "name": "BinaryEdge",
+     "aliases": [
+      "Binary Edge"
+     ]
+    },
+    {
+     "name": "Onyphe",
+     "aliases": []
+    },
+    {
+     "name": "Netlas",
+     "aliases": [
+      "Netlas.io"
+     ]
+    },
+    {
+     "name": "Criminal IP",
+     "aliases": [
+      "CriminalIP"
+     ]
+    },
+    {
+     "name": "GreyNoise",
+     "aliases": [
+      "Grey Noise"
+     ]
+    },
+    {
+     "name": "PublicWWW",
+     "aliases": [
+      "Public WWW"
+     ]
+    },
+    {
+     "name": "LeakIX",
+     "aliases": [
+      "Leak IX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "edoardottt/awesome-hacker-search-engines",
+     "path": "README.md",
+     "why": "enumerates security search engines by type"
+    }
+   ]
+  },
+  {
+   "kind": "independent small-web and privacy engines",
+   "why": "Many are recent one-person or small-company projects, newer than the searx tree and lacking Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Marginalia",
+     "aliases": [
+      "Marginalia Search"
+     ]
+    },
+    {
+     "name": "Mwmbl",
+     "aliases": []
+    },
+    {
+     "name": "Stract",
+     "aliases": []
+    },
+    {
+     "name": "Wiby",
+     "aliases": [
+      "wiby.me"
+     ]
+    },
+    {
+     "name": "Right Dao",
+     "aliases": [
+      "RightDao"
+     ]
+    },
+    {
+     "name": "Alexandria",
+     "aliases": [
+      "Alexandria.org"
+     ]
+    },
+    {
+     "name": "Yep",
+     "aliases": [
+      "Yep.com"
+     ]
+    },
+    {
+     "name": "Clew",
+     "aliases": [
+      "Clew Search"
+     ]
+    },
+    {
+     "name": "Search My Site",
+     "aliases": [
+      "searchmysite.net",
+      "searchmysite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+     "path": "",
+     "why": "long survey of engines with their own indexes"
+    },
+    {
+     "kind": "github",
+     "ref": "searxng/searxng",
+     "path": "searx/engines",
+     "why": "active fork with newer engine modules"
+    }
+   ]
+  },
+  {
+   "kind": "dark web and Tor search engines",
+   "why": "They live on onion services, so searx carries only a couple and the wiki categories have no dark web branch.",
+   "answers": [
+    {
+     "name": "Ahmia",
+     "aliases": [
+      "Ahmia.fi"
+     ]
+    },
+    {
+     "name": "Torch",
+     "aliases": [
+      "TorSearch",
+      "Tor Search"
+     ]
+    },
+    {
+     "name": "Haystak",
+     "aliases": [
+      "Haystack"
+     ]
+    },
+    {
+     "name": "Grams",
+     "aliases": [
+      "Grams Search"
+     ]
+    },
+    {
+     "name": "Not Evil",
+     "aliases": [
+      "notEvil"
+     ]
+    },
+    {
+     "name": "Candle",
+     "aliases": []
+    },
+    {
+     "name": "Kilos",
+     "aliases": []
+    },
+    {
+     "name": "DarkSearch",
+     "aliases": [
+      "Dark Search",
+      "DarkSearch.io"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Tor onion services",
+     "path": "",
+     "why": "includes onion search engines"
+    },
+    {
+     "kind": "github",
+     "ref": "megadose/OnionSearch",
+     "path": "README.md",
+     "why": "lists the onion engines it queries"
+    }
+   ]
+  },
+  {
+   "kind": "consumer vertical engines: jobs, travel, people, shopping, images",
+   "why": "The harvested verticals are only blogs, code and music, and searx skips commercial verticals without open result pages.",
+   "answers": [
+    {
+     "name": "Indeed",
+     "aliases": [
+      "Indeed.com"
+     ]
+    },
+    {
+     "name": "Kayak",
+     "aliases": [
+      "Kayak.com"
+     ]
+    },
+    {
+     "name": "Skyscanner",
+     "aliases": [
+      "Sky Scanner"
+     ]
+    },
+    {
+     "name": "TinEye",
+     "aliases": [
+      "Tin Eye"
+     ]
+    },
+    {
+     "name": "Pipl",
+     "aliases": []
+    },
+    {
+     "name": "Google Shopping",
+     "aliases": [
+      "Froogle",
+      "Google Product Search"
+     ]
+    },
+    {
+     "name": "Trovit",
+     "aliases": []
+    },
+    {
+     "name": "Blinkx",
+     "aliases": []
+    },
+    {
+     "name": "PimEyes",
+     "aliases": [
+      "Pim Eyes"
+     ]
+    },
+    {
+     "name": "BookFinder",
+     "aliases": [
+      "BookFinder.com"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_search_engines",
+     "path": "",
+     "why": "sections by content type: jobs, people, shopping, video"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Job search engines",
+     "path": "",
+     "why": "enumerates job engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Travel search engines",
+     "path": "",
+     "why": "enumerates travel engines"
+    }
+   ]
+  }
+ ]
+}

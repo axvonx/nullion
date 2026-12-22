@@ -1,0 +1,639 @@
+{
+ "cid": "distributed-hash-table",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Academic P2P overlay designs (2001-2010 papers)",
+   "why": "The sources are a Cassandra code folder and a hashing category, neither of which lists peer-to-peer research overlays from papers.",
+   "answers": [
+    {
+     "name": "Kelips",
+     "aliases": [
+      "Kelips DHT"
+     ]
+    },
+    {
+     "name": "P-Grid",
+     "aliases": [
+      "PGrid",
+      "P Grid"
+     ]
+    },
+    {
+     "name": "Symphony",
+     "aliases": [
+      "Symphony DHT"
+     ]
+    },
+    {
+     "name": "Bamboo",
+     "aliases": [
+      "Bamboo DHT"
+     ]
+    },
+    {
+     "name": "Cycloid",
+     "aliases": [
+      "Cycloid DHT"
+     ]
+    },
+    {
+     "name": "Accordion",
+     "aliases": [
+      "Accordion DHT"
+     ]
+    },
+    {
+     "name": "EpiChord",
+     "aliases": [
+      "Epi Chord"
+     ]
+    },
+    {
+     "name": "Broose",
+     "aliases": [
+      "Broose DHT"
+     ]
+    },
+    {
+     "name": "Kademlia",
+     "aliases": [
+      "Kad"
+     ]
+    },
+    {
+     "name": "DKS",
+     "aliases": [
+      "Distributed K-ary System",
+      "DKS(N,k,f)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed data storage",
+     "path": "",
+     "why": "Holds DHT protocol articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+     "path": "",
+     "why": "Lists DHT protocols and implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc4981.txt",
+     "path": "",
+     "why": "Survey of P2P search methods covering many DHTs"
+    }
+   ]
+  },
+  {
+   "kind": "File-sharing and anonymity network DHTs",
+   "why": "Deployed consumer P2P networks are filed under file sharing or anonymity, not hashing or database code.",
+   "answers": [
+    {
+     "name": "Mainline DHT",
+     "aliases": [
+      "BitTorrent DHT",
+      "MLDHT",
+      "BEP 5"
+     ]
+    },
+    {
+     "name": "Kad network",
+     "aliases": [
+      "Kad",
+      "eMule Kad"
+     ]
+    },
+    {
+     "name": "Overnet",
+     "aliases": [
+      "Overnet network"
+     ]
+    },
+    {
+     "name": "Vuze DHT",
+     "aliases": [
+      "Azureus DHT"
+     ]
+    },
+    {
+     "name": "I2P NetDB",
+     "aliases": [
+      "netDb",
+      "I2P network database"
+     ]
+    },
+    {
+     "name": "R5N",
+     "aliases": [
+      "GNUnet DHT",
+      "R5N DHT"
+     ]
+    },
+    {
+     "name": "Freenet",
+     "aliases": [
+      "Hyphanet",
+      "Freenet key routing"
+     ]
+    },
+    {
+     "name": "Tox DHT",
+     "aliases": [
+      "Tox"
+     ]
+    },
+    {
+     "name": "RetroShare DHT",
+     "aliases": [
+      "RetroShare"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Kademlia",
+     "path": "",
+     "why": "Lists networks using Kademlia"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+     "path": "",
+     "why": "Section on applications employing DHTs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File sharing networks",
+     "path": "",
+     "why": "Enumerates file-sharing networks"
+    }
+   ]
+  },
+  {
+   "kind": "Dynamo-style and hash-ring production stores",
+   "why": "The only database source is Cassandra's own dht folder, which names its partitioner classes and not rival systems.",
+   "answers": [
+    {
+     "name": "Amazon Dynamo",
+     "aliases": [
+      "Dynamo"
+     ]
+    },
+    {
+     "name": "Riak",
+     "aliases": [
+      "Riak KV"
+     ]
+    },
+    {
+     "name": "Voldemort",
+     "aliases": [
+      "Project Voldemort"
+     ]
+    },
+    {
+     "name": "ScyllaDB",
+     "aliases": [
+      "Scylla"
+     ]
+    },
+    {
+     "name": "Scalaris",
+     "aliases": [
+      "Scalaris key-value store"
+     ]
+    },
+    {
+     "name": "OpenStack Swift ring",
+     "aliases": [
+      "Swift ring",
+      "OpenStack Swift"
+     ]
+    },
+    {
+     "name": "GlusterFS DHT",
+     "aliases": [
+      "Gluster DHT",
+      "GlusterFS elastic hashing"
+     ]
+    },
+    {
+     "name": "Dynomite",
+     "aliases": [
+      "Netflix Dynomite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Consistent_hashing",
+     "path": "",
+     "why": "Lists systems using consistent hashing"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed data stores",
+     "path": "",
+     "why": "Enumerates distributed stores"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Key-value databases",
+     "path": "",
+     "why": "Enumerates key-value stores"
+    }
+   ]
+  },
+  {
+   "kind": "Blockchain and decentralized-web DHTs",
+   "why": "These are recent and documented in project repositories, outside a hashing category and the C source trees.",
+   "answers": [
+    {
+     "name": "IPFS DHT",
+     "aliases": [
+      "Amino DHT",
+      "IPFS Kademlia DHT"
+     ]
+    },
+    {
+     "name": "libp2p Kademlia DHT",
+     "aliases": [
+      "kad-dht",
+      "libp2p kad-dht"
+     ]
+    },
+    {
+     "name": "discv5",
+     "aliases": [
+      "Node Discovery Protocol v5",
+      "Discovery v5"
+     ]
+    },
+    {
+     "name": "discv4",
+     "aliases": [
+      "Node Discovery Protocol v4",
+      "Discovery v4"
+     ]
+    },
+    {
+     "name": "Hyperswarm",
+     "aliases": [
+      "HyperDHT",
+      "Hyperswarm DHT"
+     ]
+    },
+    {
+     "name": "Holochain",
+     "aliases": [
+      "Holochain DHT",
+      "rrDHT"
+     ]
+    },
+    {
+     "name": "TON DHT",
+     "aliases": [
+      "The Open Network DHT"
+     ]
+    },
+    {
+     "name": "Swarm",
+     "aliases": [
+      "Ethereum Swarm",
+      "DISC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libp2p/specs",
+     "path": "kad-dht",
+     "why": "libp2p and IPFS DHT spec"
+    },
+    {
+     "kind": "github",
+     "ref": "ethereum/devp2p",
+     "path": "README.md",
+     "why": "Names the discovery protocols"
+    },
+    {
+     "kind": "github",
+     "ref": "holepunchto/hyperdht",
+     "path": "README.md",
+     "why": "HyperDHT and Hyperswarm"
+    }
+   ]
+  },
+  {
+   "kind": "Modern consistent-hashing algorithms",
+   "why": "Most are known from papers and library implementations and have no Wikipedia article for a category to list.",
+   "answers": [
+    {
+     "name": "Jump consistent hash",
+     "aliases": [
+      "jump hash",
+      "jump consistent hashing"
+     ]
+    },
+    {
+     "name": "Maglev hashing",
+     "aliases": [
+      "Maglev",
+      "Maglev consistent hashing"
+     ]
+    },
+    {
+     "name": "AnchorHash",
+     "aliases": [
+      "Anchor hash"
+     ]
+    },
+    {
+     "name": "DxHash",
+     "aliases": [
+      "Dx hash"
+     ]
+    },
+    {
+     "name": "MementoHash",
+     "aliases": [
+      "Memento hash"
+     ]
+    },
+    {
+     "name": "Multi-probe consistent hashing",
+     "aliases": [
+      "multi-probe",
+      "MPCH"
+     ]
+    },
+    {
+     "name": "Consistent hashing with bounded loads",
+     "aliases": [
+      "bounded-load consistent hashing",
+      "CHWBL"
+     ]
+    },
+    {
+     "name": "CRUSH",
+     "aliases": [
+      "CRUSH algorithm",
+      "Controlled Replication Under Scalable Hashing"
+     ]
+    },
+    {
+     "name": "Ketama",
+     "aliases": [
+      "libketama",
+      "ketama hashing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SUPSI-DTI-ISIN/java-consistent-hashing-algorithms",
+     "path": "README.md",
+     "why": "Collects consistent-hashing algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Consistent_hashing",
+     "path": "",
+     "why": "Covers variants and extensions"
+    }
+   ]
+  },
+  {
+   "kind": "Range-query and order-preserving overlays",
+   "why": "They are published as skip-list or tree structures for P2P, so hash-oriented headings and categories pass over them.",
+   "answers": [
+    {
+     "name": "Skip Graphs",
+     "aliases": [
+      "Skip graph"
+     ]
+    },
+    {
+     "name": "SkipNet",
+     "aliases": [
+      "Skip Net"
+     ]
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Mercury overlay"
+     ]
+    },
+    {
+     "name": "BATON",
+     "aliases": [
+      "Balanced Tree Overlay Network",
+      "BATON overlay"
+     ]
+    },
+    {
+     "name": "Chord#",
+     "aliases": [
+      "Chord sharp",
+      "ChordSharp"
+     ]
+    },
+    {
+     "name": "Prefix Hash Tree",
+     "aliases": [
+      "PHT"
+     ]
+    },
+    {
+     "name": "P-Ring",
+     "aliases": [
+      "PRing"
+     ]
+    },
+    {
+     "name": "Znet",
+     "aliases": [
+      "ZNet overlay"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc4981.txt",
+     "path": "",
+     "why": "Survey covers range queries and skip graphs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Skip_graph",
+     "path": "",
+     "why": "Covers skip graphs and related overlays"
+    }
+   ]
+  },
+  {
+   "kind": "DHT services, storage layers and software libraries",
+   "why": "Named implementations live in project repositories and system papers, while the sources cover only Cassandra and general C code.",
+   "answers": [
+    {
+     "name": "OpenDHT",
+     "aliases": [
+      "Open DHT"
+     ]
+    },
+    {
+     "name": "Coral",
+     "aliases": [
+      "CoralCDN",
+      "Coral DSHT",
+      "Coral Content Distribution Network"
+     ]
+    },
+    {
+     "name": "DHash",
+     "aliases": [
+      "DHash++"
+     ]
+    },
+    {
+     "name": "PAST",
+     "aliases": [
+      "PAST storage"
+     ]
+    },
+    {
+     "name": "FreePastry",
+     "aliases": [
+      "Free Pastry"
+     ]
+    },
+    {
+     "name": "OceanStore",
+     "aliases": [
+      "Ocean Store"
+     ]
+    },
+    {
+     "name": "TomP2P",
+     "aliases": [
+      "Tom P2P"
+     ]
+    },
+    {
+     "name": "OverSim",
+     "aliases": [
+      "Over Sim"
+     ]
+    },
+    {
+     "name": "JXTA",
+     "aliases": [
+      "Juxtapose"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+     "path": "",
+     "why": "Lists implementations and applications"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed data storage",
+     "path": "",
+     "why": "Holds DHT systems and storage layers"
+    }
+   ]
+  },
+  {
+   "kind": "One-hop, hierarchical and security-hardened DHTs",
+   "why": "These variants are named only in research papers and standards, which none of the sources index.",
+   "answers": [
+    {
+     "name": "S/Kademlia",
+     "aliases": [
+      "SKademlia",
+      "Secure Kademlia"
+     ]
+    },
+    {
+     "name": "OneHop",
+     "aliases": [
+      "One-hop DHT",
+      "One Hop Lookups"
+     ]
+    },
+    {
+     "name": "D1HT",
+     "aliases": [
+      "D1HT DHT"
+     ]
+    },
+    {
+     "name": "Canon",
+     "aliases": [
+      "Crescendo",
+      "Canonical Chord"
+     ]
+    },
+    {
+     "name": "Whanau",
+     "aliases": [
+      "Whānau",
+      "Whanau DHT"
+     ]
+    },
+    {
+     "name": "RELOAD",
+     "aliases": [
+      "CHORD-RELOAD",
+      "REsource LOcation And Discovery",
+      "RFC 6940"
+     ]
+    },
+    {
+     "name": "Beehive",
+     "aliases": [
+      "Beehive DHT"
+     ]
+    },
+    {
+     "name": "Coral DSHT",
+     "aliases": [
+      "distributed sloppy hash table",
+      "DSHT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "Lists RELOAD and other P2P RFCs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+     "path": "",
+     "why": "Covers security and DHT variants"
+    }
+   ]
+  }
+ ]
+}

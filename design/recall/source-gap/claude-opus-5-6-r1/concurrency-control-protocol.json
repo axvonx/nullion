@@ -1,0 +1,610 @@
+{
+ "cid": "concurrency-control-protocol",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Multicore in-memory database protocols from research papers (2012 onwards)",
+   "why": "The code listings cover RocksDB, PostgreSQL, CockroachDB and libitm, and the wiki categories stop mostly at textbook methods, so prototype-engine protocols never appear.",
+   "answers": [
+    {
+     "name": "TicToc",
+     "aliases": [
+      "Tic Toc",
+      "TicToc OCC"
+     ]
+    },
+    {
+     "name": "Cicada",
+     "aliases": [
+      "Cicada MVCC"
+     ]
+    },
+    {
+     "name": "MOCC",
+     "aliases": [
+      "mostly-optimistic concurrency control",
+      "mostly optimistic concurrency control"
+     ]
+    },
+    {
+     "name": "Silo",
+     "aliases": [
+      "Silo OCC"
+     ]
+    },
+    {
+     "name": "Hekaton",
+     "aliases": [
+      "Hekaton MVCC",
+      "Hekaton optimistic MVCC"
+     ]
+    },
+    {
+     "name": "Bamboo",
+     "aliases": [
+      "Bamboo 2PL"
+     ]
+    },
+    {
+     "name": "Plor",
+     "aliases": [
+      "pessimistic locking and optimistic reading"
+     ]
+    },
+    {
+     "name": "IC3",
+     "aliases": [
+      "IC3 concurrency control"
+     ]
+    },
+    {
+     "name": "ERMIA",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "thawk105/ccbench",
+     "path": "README.md",
+     "why": "benchmark with one implementation per protocol"
+    },
+    {
+     "kind": "github",
+     "ref": "yxymit/DBx1000",
+     "path": "README.md",
+     "why": "lists its selectable CC_ALG protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.vldb.org/pvldb/vol8/p209-yu.pdf",
+     "path": "",
+     "why": "many-core evaluation comparing named protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Software transactional memory algorithms",
+   "why": "GCC's libitm names files after its own dispatch methods, not the published STM algorithms, and the wiki categories are database-centred.",
+   "answers": [
+    {
+     "name": "TL2",
+     "aliases": [
+      "Transactional Locking II",
+      "Transactional Locking 2"
+     ]
+    },
+    {
+     "name": "NOrec",
+     "aliases": [
+      "No ownership records",
+      "NOrec STM"
+     ]
+    },
+    {
+     "name": "TinySTM",
+     "aliases": [
+      "Tiny STM"
+     ]
+    },
+    {
+     "name": "SwissTM",
+     "aliases": [
+      "Swiss TM"
+     ]
+    },
+    {
+     "name": "DSTM",
+     "aliases": [
+      "Dynamic STM",
+      "dynamic software transactional memory"
+     ]
+    },
+    {
+     "name": "RingSTM",
+     "aliases": [
+      "Ring STM"
+     ]
+    },
+    {
+     "name": "InvalSTM",
+     "aliases": [
+      "Inval STM"
+     ]
+    },
+    {
+     "name": "Lazy Snapshot Algorithm",
+     "aliases": [
+      "LSA",
+      "LSA-STM"
+     ]
+    },
+    {
+     "name": "McRT-STM",
+     "aliases": [
+      "McRT STM"
+     ]
+    },
+    {
+     "name": "Transactional Mutex Lock",
+     "aliases": [
+      "TML",
+      "transactional mutex locks"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+     "path": "",
+     "why": "article listing STM designs and implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "pramalhe/ConcurrencyFreaks",
+     "path": "",
+     "why": "collects several STM implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed and geo-replicated transaction protocols",
+   "why": "The only distributed source is CockroachDB's own concurrency package, which does not name rival systems' protocols.",
+   "answers": [
+    {
+     "name": "Percolator",
+     "aliases": [
+      "Google Percolator",
+      "Percolator transaction model"
+     ]
+    },
+    {
+     "name": "TAPIR",
+     "aliases": [
+      "Transactional Application Protocol for Inconsistent Replication"
+     ]
+    },
+    {
+     "name": "ROCOCO",
+     "aliases": [
+      "Rococo"
+     ]
+    },
+    {
+     "name": "Janus",
+     "aliases": []
+    },
+    {
+     "name": "MDCC",
+     "aliases": [
+      "Multi-Data Center Consistency"
+     ]
+    },
+    {
+     "name": "MaaT",
+     "aliases": [
+      "MaaT OCC"
+     ]
+    },
+    {
+     "name": "Sundial",
+     "aliases": []
+    },
+    {
+     "name": "Clock-SI",
+     "aliases": [
+      "Clock SI"
+     ]
+    },
+    {
+     "name": "FaRM",
+     "aliases": [
+      "FaRM OCC"
+     ]
+    },
+    {
+     "name": "DrTM",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mitdbg/deneva",
+     "path": "config.h",
+     "why": "enumerates distributed CC_ALG options"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.vldb.org/pvldb/vol10/p553-harding.pdf",
+     "path": "",
+     "why": "evaluation of distributed concurrency control protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Deterministic and partition-ordered protocols",
+   "why": "None of the harvested engines orders transactions before execution, so no listing or directory names these designs.",
+   "answers": [
+    {
+     "name": "Calvin",
+     "aliases": [
+      "Calvin protocol"
+     ]
+    },
+    {
+     "name": "BOHM",
+     "aliases": [
+      "Bohm"
+     ]
+    },
+    {
+     "name": "Aria",
+     "aliases": [
+      "Aria deterministic concurrency control"
+     ]
+    },
+    {
+     "name": "PWV",
+     "aliases": [
+      "piece-wise visibility",
+      "early write visibility"
+     ]
+    },
+    {
+     "name": "QueCC",
+     "aliases": [
+      "queue-oriented concurrency control"
+     ]
+    },
+    {
+     "name": "Caracal",
+     "aliases": []
+    },
+    {
+     "name": "SLOG",
+     "aliases": []
+    },
+    {
+     "name": "Detock",
+     "aliases": []
+    },
+    {
+     "name": "Very Lightweight Locking",
+     "aliases": [
+      "VLL"
+     ]
+    },
+    {
+     "name": "Granola",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "luyi0619/aria",
+     "path": "",
+     "why": "implements Aria beside Calvin, BOHM and PWV"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.vldb.org/pvldb/vol13/p2047-lu.pdf",
+     "path": "",
+     "why": "Aria paper compares deterministic protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Classic textbook and 1980s-90s literature variants",
+   "why": "Wikipedia's categories hold only the few methods with their own articles, and engine source trees omit protocols that were never shipped.",
+   "answers": [
+    {
+     "name": "Serialization graph testing",
+     "aliases": [
+      "SGT",
+      "serialization graph checking"
+     ]
+    },
+    {
+     "name": "Backward-oriented optimistic concurrency control",
+     "aliases": [
+      "BOCC",
+      "backward validation"
+     ]
+    },
+    {
+     "name": "Forward-oriented optimistic concurrency control",
+     "aliases": [
+      "FOCC",
+      "forward validation"
+     ]
+    },
+    {
+     "name": "Altruistic locking",
+     "aliases": [
+      "AL"
+     ]
+    },
+    {
+     "name": "Escrow locking",
+     "aliases": [
+      "escrow method",
+      "O'Neil escrow method"
+     ]
+    },
+    {
+     "name": "Multiple granularity locking",
+     "aliases": [
+      "MGL",
+      "multigranularity locking",
+      "hierarchical locking"
+     ]
+    },
+    {
+     "name": "Wait-depth limited locking",
+     "aliases": [
+      "WDL",
+      "wait depth limited",
+      "wait-depth limitation"
+     ]
+    },
+    {
+     "name": "Cautious waiting",
+     "aliases": []
+    },
+    {
+     "name": "Primary copy locking",
+     "aliases": [
+      "primary copy 2PL",
+      "primary copy two-phase locking"
+     ]
+    },
+    {
+     "name": "Conservative timestamp ordering",
+     "aliases": [
+      "conservative TO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.microsoft.com/en-us/research/people/philbe/book/",
+     "path": "",
+     "why": "Bernstein, Hadzilacos and Goodman textbook, free online"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transaction processing",
+     "path": "",
+     "why": "neighbouring category with locking and scheduling articles"
+    }
+   ]
+  },
+  {
+   "kind": "Index and B-tree latching or key-locking protocols",
+   "why": "PostgreSQL's nbtree directory documents only its own Lehman-Yao variant, not the ARIES family or main-memory index protocols.",
+   "answers": [
+    {
+     "name": "ARIES/KVL",
+     "aliases": [
+      "ARIES KVL",
+      "key-value locking"
+     ]
+    },
+    {
+     "name": "ARIES/IM",
+     "aliases": [
+      "ARIES IM",
+      "ARIES index management"
+     ]
+    },
+    {
+     "name": "Optimistic lock coupling",
+     "aliases": [
+      "OLC"
+     ]
+    },
+    {
+     "name": "ROWEX",
+     "aliases": [
+      "read-optimized write exclusion"
+     ]
+    },
+    {
+     "name": "Lock coupling",
+     "aliases": [
+      "latch coupling",
+      "latch crabbing",
+      "crabbing",
+      "hand-over-hand locking"
+     ]
+    },
+    {
+     "name": "Lehman-Yao B-link protocol",
+     "aliases": [
+      "Lehman-Yao",
+      "B-link tree protocol"
+     ]
+    },
+    {
+     "name": "Bayer-Schkolnick B-tree locking",
+     "aliases": [
+      "Bayer-Schkolnick"
+     ]
+    },
+    {
+     "name": "Key-range locking",
+     "aliases": [
+      "key range locking"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.hpl.hp.com/techreports/2010/HPL-2010-9.pdf",
+     "path": "",
+     "why": "Graefe's survey of B-tree locking techniques"
+    },
+    {
+     "kind": "github",
+     "ref": "flode/ARTSynchronized",
+     "path": "",
+     "why": "implements OLC and ROWEX for the ART index"
+    }
+   ]
+  },
+  {
+   "kind": "Multiversion and serializable-snapshot variants",
+   "why": "PostgreSQL's heap and lock manager directories describe one SSI implementation, and Wikipedia covers MVCC only as a general scheme.",
+   "answers": [
+    {
+     "name": "Serial Safety Net",
+     "aliases": [
+      "SSN"
+     ]
+    },
+    {
+     "name": "Precisely Serializable Snapshot Isolation",
+     "aliases": [
+      "PSSI"
+     ]
+    },
+    {
+     "name": "Write-snapshot isolation",
+     "aliases": [
+      "WSI",
+      "write snapshot isolation"
+     ]
+    },
+    {
+     "name": "Multiversion two-phase locking",
+     "aliases": [
+      "MV2PL",
+      "multiversion 2PL"
+     ]
+    },
+    {
+     "name": "Two-version two-phase locking",
+     "aliases": [
+      "2V2PL",
+      "two-version 2PL"
+     ]
+    },
+    {
+     "name": "Multiversion timestamp ordering",
+     "aliases": [
+      "MVTO",
+      "Reed's multiversion timestamping"
+     ]
+    },
+    {
+     "name": "Multiversion optimistic concurrency control",
+     "aliases": [
+      "MVOCC",
+      "MV-OCC",
+      "multiversion OCC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.vldb.org/pvldb/vol10/p781-Wu.pdf",
+     "path": "",
+     "why": "empirical evaluation enumerating MVCC protocols"
+    },
+    {
+     "kind": "github",
+     "ref": "thawk105/ccbench",
+     "path": "",
+     "why": "directories include SI and ERMIA variants"
+    }
+   ]
+  },
+  {
+   "kind": "Real-time database protocols",
+   "why": "The sources are general-purpose engines and general categories, so deadline- and priority-aware protocols from the real-time literature are absent.",
+   "answers": [
+    {
+     "name": "2PL-HP",
+     "aliases": [
+      "two-phase locking high priority",
+      "2PL high priority",
+      "High Priority 2PL"
+     ]
+    },
+    {
+     "name": "WAIT-50",
+     "aliases": [
+      "OPT-WAIT-50",
+      "Wait 50"
+     ]
+    },
+    {
+     "name": "OPT-SACRIFICE",
+     "aliases": [
+      "optimistic sacrifice"
+     ]
+    },
+    {
+     "name": "OPT-WAIT",
+     "aliases": [
+      "optimistic wait"
+     ]
+    },
+    {
+     "name": "Speculative concurrency control",
+     "aliases": [
+      "SCC"
+     ]
+    },
+    {
+     "name": "Read/write priority ceiling protocol",
+     "aliases": [
+      "RWPCP",
+      "read-write priority ceiling protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Real-time_database",
+     "path": "",
+     "why": "overview article on real-time transaction handling"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Real-time computing",
+     "path": "",
+     "why": "neighbouring category for priority-based protocols"
+    }
+   ]
+  }
+ ]
+}

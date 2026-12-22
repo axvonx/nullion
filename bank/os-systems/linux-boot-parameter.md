@@ -79,6 +79,7 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - page_owner (auto)
 - ubi.mtd (auto)
 - zswap.enabled (auto)
+- amdgpu.dc | amdgpu.dc=1 (auto)
 
 ## Heisenbug
 - noapic (auto)

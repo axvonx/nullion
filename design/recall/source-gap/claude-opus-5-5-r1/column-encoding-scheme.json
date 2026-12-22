@@ -1,0 +1,432 @@
+{
+ "cid": "column-encoding-scheme",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "SIMD and academic integer codecs",
+   "why": "The listed repos implement only their own few integer encodings, so the integer-compression literature (IR posting lists, Lemire's libraries) never shows up.",
+   "answers": [
+    {
+     "name": "PForDelta",
+     "aliases": [
+      "PFOR-Delta",
+      "PFD"
+     ]
+    },
+    {
+     "name": "NewPFD",
+     "aliases": [
+      "NewPFOR"
+     ]
+    },
+    {
+     "name": "OptPFD",
+     "aliases": [
+      "OptPFOR"
+     ]
+    },
+    {
+     "name": "Simple-9",
+     "aliases": [
+      "Simple9",
+      "S9"
+     ]
+    },
+    {
+     "name": "Simple-16",
+     "aliases": [
+      "Simple16",
+      "S16"
+     ]
+    },
+    {
+     "name": "Simple-8b",
+     "aliases": [
+      "Simple8b"
+     ]
+    },
+    {
+     "name": "SIMD-BP128",
+     "aliases": [
+      "BP128",
+      "SIMD binary packing"
+     ]
+    },
+    {
+     "name": "Varint-G8IU",
+     "aliases": [
+      "G8IU"
+     ]
+    },
+    {
+     "name": "Stream VByte",
+     "aliases": [
+      "StreamVByte"
+     ]
+    },
+    {
+     "name": "Masked VByte",
+     "aliases": [
+      "MaskedVByte"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "lemire/FastPFor",
+     "path": "headers",
+     "why": "one header per integer codec"
+    },
+    {
+     "kind": "github",
+     "ref": "powturbo/TurboPFor-Integer-Compression",
+     "path": "README.md",
+     "why": "benchmark table naming many codecs"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary warehouse encodings",
+   "why": "Closed-source warehouses (Redshift, Vertica, SAP HANA) have no GitHub source tree and no Wikipedia category, so their named encodings are never harvested.",
+   "answers": [
+    {
+     "name": "AZ64",
+     "aliases": [
+      "AZ64 encoding"
+     ]
+    },
+    {
+     "name": "byte-dictionary encoding",
+     "aliases": [
+      "BYTEDICT"
+     ]
+    },
+    {
+     "name": "mostly encoding",
+     "aliases": [
+      "MOSTLY8",
+      "MOSTLY16",
+      "MOSTLY32"
+     ]
+    },
+    {
+     "name": "Text255",
+     "aliases": [
+      "TEXT255",
+      "TEXT32K"
+     ]
+    },
+    {
+     "name": "BLOCKDICT_COMP",
+     "aliases": [
+      "block dictionary compression"
+     ]
+    },
+    {
+     "name": "COMMONDELTA_COMP",
+     "aliases": [
+      "common delta compression"
+     ]
+    },
+    {
+     "name": "GCDDELTA",
+     "aliases": [
+      "GCD delta"
+     ]
+    },
+    {
+     "name": "sparse encoding",
+     "aliases": [
+      "HANA sparse encoding"
+     ]
+    },
+    {
+     "name": "cluster encoding",
+     "aliases": [
+      "HANA cluster encoding"
+     ]
+    },
+    {
+     "name": "indirect encoding",
+     "aliases": [
+      "HANA indirect encoding"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+     "path": "",
+     "why": "Redshift encoding list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.vertica.com/latest/en/sql-reference/statements/create-statements/create-projection/encoding-types/",
+     "path": "",
+     "why": "Vertica encoding types"
+    }
+   ]
+  },
+  {
+   "kind": "Recent float schemes from papers",
+   "why": "Schemes from 2020s papers postdate or sit outside DuckDB, ClickHouse and Arrow, which ship only a few float encodings.",
+   "answers": [
+    {
+     "name": "Elf",
+     "aliases": [
+      "Elf encoding",
+      "Elf compression"
+     ]
+    },
+    {
+     "name": "BUFF",
+     "aliases": [
+      "BUFF encoding"
+     ]
+    },
+    {
+     "name": "Chimp128",
+     "aliases": [
+      "Chimp 128"
+     ]
+    },
+    {
+     "name": "Sprintz",
+     "aliases": []
+    },
+    {
+     "name": "Pco",
+     "aliases": [
+      "pcodec",
+      "Quantile Compression",
+      "q_compress"
+     ]
+    },
+    {
+     "name": "TSXor",
+     "aliases": []
+    },
+    {
+     "name": "FPC",
+     "aliases": [
+      "FPC compressor"
+     ]
+    },
+    {
+     "name": "ALP-RD",
+     "aliases": [
+      "ALP real doubles",
+      "ALPRD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cwida/ALP",
+     "path": "README.md",
+     "why": "compares against many float schemes"
+    },
+    {
+     "kind": "github",
+     "ref": "pcodec/pcodec",
+     "path": "README.md",
+     "why": "lists the Pco and q_compress lineage"
+    }
+   ]
+  },
+  {
+   "kind": "Time-series database encodings",
+   "why": "No time-series database repo is in the listings, so TSDB-native encodings are missed.",
+   "answers": [
+    {
+     "name": "delta-of-delta",
+     "aliases": [
+      "double delta",
+      "DoubleDelta",
+      "delta of delta encoding"
+     ]
+    },
+    {
+     "name": "zigzag encoding",
+     "aliases": [
+      "ZigZag"
+     ]
+    },
+    {
+     "name": "Gorilla",
+     "aliases": [
+      "Gorilla encoding",
+      "XOR encoding"
+     ]
+    },
+    {
+     "name": "Simple-8b",
+     "aliases": [
+      "Simple8b"
+     ]
+    },
+    {
+     "name": "T64",
+     "aliases": []
+    },
+    {
+     "name": "array compression",
+     "aliases": [
+      "TimescaleDB array compression"
+     ]
+    },
+    {
+     "name": "run-length encoding",
+     "aliases": [
+      "RLE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "timescale/timescaledb",
+     "path": "tsl/src/compression/algorithms",
+     "why": "one file per TSDB algorithm"
+    },
+    {
+     "kind": "github",
+     "ref": "ClickHouse/ClickHouse",
+     "path": "src/Compression",
+     "why": "CompressionCodecDoubleDelta, Gorilla, T64"
+    }
+   ]
+  },
+  {
+   "kind": "String and order-preserving dictionary schemes",
+   "why": "The repos and wiki categories cover numeric encodings; text-column schemes from the string-compression literature are missed.",
+   "answers": [
+    {
+     "name": "FSST",
+     "aliases": [
+      "Fast Static Symbol Table"
+     ]
+    },
+    {
+     "name": "front coding",
+     "aliases": [
+      "front compression"
+     ]
+    },
+    {
+     "name": "incremental encoding",
+     "aliases": [
+      "prefix compression",
+      "prefix encoding"
+     ]
+    },
+    {
+     "name": "HOPE",
+     "aliases": [
+      "High-speed Order-Preserving Encoder"
+     ]
+    },
+    {
+     "name": "order-preserving dictionary encoding",
+     "aliases": [
+      "order-preserving dictionary"
+     ]
+    },
+    {
+     "name": "Re-Pair",
+     "aliases": [
+      "RePair"
+     ]
+    },
+    {
+     "name": "pseudodecimal encoding",
+     "aliases": [
+      "Pseudodecimal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cwida/fsst",
+     "path": "README.md",
+     "why": "FSST and comparisons"
+    },
+    {
+     "kind": "github",
+     "ref": "maxi-k/btrblocks",
+     "path": "btrblocks/scheme",
+     "why": "BtrBlocks scheme pool"
+    }
+   ]
+  },
+  {
+   "kind": "Bit-level layouts and universal codes",
+   "why": "Shuffle filters and bit-sliced scan layouts live in HPC libraries and papers, and universal codes sit under entropy-coding categories, neither of which was harvested.",
+   "answers": [
+    {
+     "name": "bitshuffle",
+     "aliases": []
+    },
+    {
+     "name": "byte shuffle",
+     "aliases": [
+      "shuffle filter"
+     ]
+    },
+    {
+     "name": "BitWeaving",
+     "aliases": [
+      "BitWeaving/H",
+      "BitWeaving/V"
+     ]
+    },
+    {
+     "name": "ByteSlice",
+     "aliases": []
+    },
+    {
+     "name": "Elias-Fano",
+     "aliases": [
+      "Elias–Fano encoding",
+      "partitioned Elias-Fano"
+     ]
+    },
+    {
+     "name": "Rice coding",
+     "aliases": [
+      "Golomb-Rice coding"
+     ]
+    },
+    {
+     "name": "Golomb coding",
+     "aliases": []
+    },
+    {
+     "name": "Elias gamma coding",
+     "aliases": [
+      "Elias gamma"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Blosc/c-blosc2",
+     "path": "blosc",
+     "why": "shuffle and bitshuffle filters"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless compression algorithms",
+     "path": "",
+     "why": "universal codes"
+    }
+   ]
+  }
+ ]
+}

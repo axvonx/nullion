@@ -1,0 +1,395 @@
+{
+ "cid": "state-management-library",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Flutter/Dart state management",
+   "why": "All three sources are JavaScript awesome lists, so libraries for Flutter, a client-side UI framework, never appear in them.",
+   "answers": [
+    {
+     "name": "Riverpod",
+     "aliases": [
+      "flutter_riverpod",
+      "hooks_riverpod"
+     ]
+    },
+    {
+     "name": "Provider",
+     "aliases": [
+      "provider (Flutter)"
+     ]
+    },
+    {
+     "name": "BLoC",
+     "aliases": [
+      "flutter_bloc",
+      "bloc library"
+     ]
+    },
+    {
+     "name": "GetX",
+     "aliases": [
+      "get"
+     ]
+    },
+    {
+     "name": "Fish Redux",
+     "aliases": [
+      "fish_redux"
+     ]
+    },
+    {
+     "name": "states_rebuilder",
+     "aliases": [
+      "states rebuilder"
+     ]
+    },
+    {
+     "name": "flutter_redux",
+     "aliases": [
+      "redux.dart"
+     ]
+    },
+    {
+     "name": "signals.dart",
+     "aliases": [
+      "signals (Dart)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Solido/awesome-flutter",
+     "path": "README.md",
+     "why": "has a State Management section"
+    }
+   ]
+  },
+  {
+   "kind": "Early Flux implementations (2014-2016)",
+   "why": "Awesome lists prune dead or archived projects, so most of the many Flux flavours from the Flux-wars era have dropped out of them.",
+   "answers": [
+    {
+     "name": "Marty.js",
+     "aliases": [
+      "Marty"
+     ]
+    },
+    {
+     "name": "McFly",
+     "aliases": [
+      "mcfly"
+     ]
+    },
+    {
+     "name": "Fluxible",
+     "aliases": [
+      "fluxible (Yahoo)"
+     ]
+    },
+    {
+     "name": "NuclearJS",
+     "aliases": [
+      "Nuclear"
+     ]
+    },
+    {
+     "name": "DeLorean.js",
+     "aliases": [
+      "DeLorean"
+     ]
+    },
+    {
+     "name": "Baobab",
+     "aliases": [
+      "baobab.js"
+     ]
+    },
+    {
+     "name": "Cerebral",
+     "aliases": [
+      "cerebral.js"
+     ]
+    },
+    {
+     "name": "Freezer.js",
+     "aliases": [
+      "freezer-js"
+     ]
+    },
+    {
+     "name": "Lux.js",
+     "aliases": [
+      "lux"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "voronianski/flux-comparison",
+     "path": "README.md",
+     "why": "side-by-side comparison of Flux implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Angular state libraries",
+   "why": "The sources cover React, Vue and generic JS, not the Angular ecosystem.",
+   "answers": [
+    {
+     "name": "NGXS",
+     "aliases": [
+      "@ngxs/store"
+     ]
+    },
+    {
+     "name": "Elf",
+     "aliases": [
+      "@ngneat/elf"
+     ]
+    },
+    {
+     "name": "NgRx Signal Store",
+     "aliases": [
+      "@ngrx/signals",
+      "SignalStore"
+     ]
+    },
+    {
+     "name": "NgRx ComponentStore",
+     "aliases": [
+      "@ngrx/component-store"
+     ]
+    },
+    {
+     "name": "RxAngular State",
+     "aliases": [
+      "@rx-angular/state"
+     ]
+    },
+    {
+     "name": "angular-redux",
+     "aliases": [
+      "@angular-redux/store"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "PatrickJS/awesome-angular",
+     "path": "README.md",
+     "why": "has a State Management section"
+    }
+   ]
+  },
+  {
+   "kind": "Recent framework-agnostic signal and store libraries",
+   "why": "Libraries that appeared recently are often not yet added to long-lived awesome lists.",
+   "answers": [
+    {
+     "name": "XState Store",
+     "aliases": [
+      "@xstate/store"
+     ]
+    },
+    {
+     "name": "TanStack Store",
+     "aliases": [
+      "@tanstack/store"
+     ]
+    },
+    {
+     "name": "alien-signals",
+     "aliases": []
+    },
+    {
+     "name": "Signia",
+     "aliases": [
+      "signia-react"
+     ]
+    },
+    {
+     "name": "Zedux",
+     "aliases": []
+    },
+    {
+     "name": "Starbeam",
+     "aliases": []
+    },
+    {
+     "name": "Overmind",
+     "aliases": [
+      "overmind.js"
+     ]
+    },
+    {
+     "name": "Statery",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.npmjs.com/search?q=keywords:state-management",
+     "path": "",
+     "why": "npm keyword listing of state-management packages"
+    }
+   ]
+  },
+  {
+   "kind": "ClojureScript and compile-to-JS state libraries",
+   "why": "Libraries for languages that compile to JS live in those languages' own lists, not in JavaScript awesome lists.",
+   "answers": [
+    {
+     "name": "re-frame",
+     "aliases": [
+      "reframe"
+     ]
+    },
+    {
+     "name": "Om",
+     "aliases": [
+      "om.core"
+     ]
+    },
+    {
+     "name": "Om Next",
+     "aliases": [
+      "om.next"
+     ]
+    },
+    {
+     "name": "Fulcro",
+     "aliases": []
+    },
+    {
+     "name": "Keechma",
+     "aliases": []
+    },
+    {
+     "name": "Citrus",
+     "aliases": [
+      "clj-commons/citrus"
+     ]
+    },
+    {
+     "name": "Javelin",
+     "aliases": [
+      "hoplon/javelin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "razum2um/awesome-clojure",
+     "path": "README.md",
+     "why": "has a ClojureScript section"
+    }
+   ]
+  },
+  {
+   "kind": "Native mobile unidirectional stores (Swift/Kotlin)",
+   "why": "These are client-side state libraries on the iOS and Android platforms, outside every JS list.",
+   "answers": [
+    {
+     "name": "ReSwift",
+     "aliases": []
+    },
+    {
+     "name": "The Composable Architecture",
+     "aliases": [
+      "TCA",
+      "swift-composable-architecture"
+     ]
+    },
+    {
+     "name": "ReactorKit",
+     "aliases": []
+    },
+    {
+     "name": "Mavericks",
+     "aliases": [
+      "MvRx"
+     ]
+    },
+    {
+     "name": "MVIKotlin",
+     "aliases": []
+    },
+    {
+     "name": "Orbit MVI",
+     "aliases": [
+      "Orbit"
+     ]
+    },
+    {
+     "name": "Workflow",
+     "aliases": [
+      "square/workflow"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matteocrippa/awesome-swift",
+     "path": "README.md",
+     "why": "lists architecture and state libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "JStumpp/awesome-android",
+     "path": "README.md",
+     "why": "lists Android architecture libraries"
+    }
+   ]
+  },
+  {
+   "kind": "JS finite-state-machine libraries",
+   "why": "The Wikipedia category lists automata concepts rather than npm libraries, and the awesome lists name only XState.",
+   "answers": [
+    {
+     "name": "javascript-state-machine",
+     "aliases": []
+    },
+    {
+     "name": "machina.js",
+     "aliases": [
+      "machina"
+     ]
+    },
+    {
+     "name": "Stent",
+     "aliases": []
+    },
+    {
+     "name": "react-automata",
+     "aliases": []
+    },
+    {
+     "name": "useStateMachine",
+     "aliases": [
+      "@cassiozen/usestatemachine"
+     ]
+    },
+    {
+     "name": "Finity",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.npmjs.com/search?q=keywords:state-machine",
+     "path": "",
+     "why": "npm keyword listing of state-machine packages"
+    }
+   ]
+  }
+ ]
+}

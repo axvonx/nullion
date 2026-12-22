@@ -7,6 +7,13 @@
    "verdict": "alias",
    "when": "2026-12-18 02:15 UTC",
    "why": "Plural of Abstract data type."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Alias (The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Abstract data types are a named language concept, supported by language constructs like modules and classes."
   }
  ],
  "Alias": [
@@ -16,6 +23,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "Alias is an SQL feature for renaming tables or columns."
+  },
+  {
+   "first_why": "SQL alias is a real feature, but the bare name 'Alias' is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Alias (The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Aliases are real language features (SQL AS, Ruby alias, type aliases)."
   }
  ],
  "Aspect": [
@@ -118,6 +135,15 @@
    "why": "Bare ambiguous adjective; fragment of dynamic typing or dispatch."
   }
  ],
+ "Encapsulation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Alias (The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Encapsulation is a standard OOP language capability described in manuals and specs."
+  }
+ ],
  "Exception handling syntax": [
   {
    "first_why": "Comparison article title, not a single feature name.",
@@ -182,6 +208,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "Descriptive article title; recursive CTE is the feature."
+  }
+ ],
+ "If statement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Alias (The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "If statement is a basic named control-flow construct in language specifications."
   }
  ],
  "Iteration in programming": [
@@ -322,6 +357,15 @@
    "why": "Predication is a conditional-execution technique, named in architecture and language papers."
   }
  ],
+ "Promise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Alias (The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Promise is a specified ECMAScript built-in feature for asynchronous operations."
+  }
+ ],
  "Repeat loop": [
   {
    "outcome": "accepted",
@@ -337,6 +381,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:15 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Alias (The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:09 UTC",
    "why": ""
   }
  ],
@@ -435,6 +486,16 @@
    "verdict": "alias",
    "when": "2026-12-18 02:15 UTC",
    "why": "Plural of Type system."
+  },
+  {
+   "first_why": "Broad concept; a type system is a language component, but may be too generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Alias (The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:09 UTC",
+   "why": "Type system is a core, documented language construct; plural form of 'type system'."
   }
  ],
  "Update": [

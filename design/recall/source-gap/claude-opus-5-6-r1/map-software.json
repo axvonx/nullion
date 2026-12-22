@@ -1,0 +1,658 @@
+{
+ "cid": "map-software",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "R, Python, Julia and Rust geospatial packages",
+   "why": "The awesome lists show only a sample of libraries, Wikipedia rarely has articles on packages, and the only package query is the Debian prefix osm.",
+   "answers": [
+    {
+     "name": "sf",
+     "aliases": [
+      "simple features for R",
+      "r-sf"
+     ]
+    },
+    {
+     "name": "terra",
+     "aliases": [
+      "r-terra"
+     ]
+    },
+    {
+     "name": "tmap",
+     "aliases": [
+      "r-tmap"
+     ]
+    },
+    {
+     "name": "ggmap",
+     "aliases": []
+    },
+    {
+     "name": "rgdal",
+     "aliases": []
+    },
+    {
+     "name": "rgeos",
+     "aliases": []
+    },
+    {
+     "name": "mapview",
+     "aliases": []
+    },
+    {
+     "name": "stars",
+     "aliases": [
+      "r-stars"
+     ]
+    },
+    {
+     "name": "spdep",
+     "aliases": []
+    },
+    {
+     "name": "lwgeom",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cran-task-views/Spatial",
+     "path": "Spatial.md",
+     "why": "CRAN task view source listing R spatial packages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/views/Spatial.html",
+     "path": "",
+     "why": "rendered CRAN Spatial task view"
+    }
+   ]
+  },
+  {
+   "kind": "OpenStreetMap editors, importers and contributor tools",
+   "why": "The Wikipedia category holds only notable projects and the Debian prefix catches only names starting with osm, so most of the contributor toolchain is missed.",
+   "answers": [
+    {
+     "name": "Vespucci",
+     "aliases": [
+      "Vespucci OSM editor"
+     ]
+    },
+    {
+     "name": "StreetComplete",
+     "aliases": [
+      "Street Complete"
+     ]
+    },
+    {
+     "name": "Every Door",
+     "aliases": [
+      "EveryDoor"
+     ]
+    },
+    {
+     "name": "Potlatch",
+     "aliases": [
+      "Potlatch 2",
+      "Potlatch 3"
+     ]
+    },
+    {
+     "name": "Merkaartor",
+     "aliases": []
+    },
+    {
+     "name": "Overpass Turbo",
+     "aliases": [
+      "overpass-turbo"
+     ]
+    },
+    {
+     "name": "MapRoulette",
+     "aliases": [
+      "Map Roulette"
+     ]
+    },
+    {
+     "name": "Imposm",
+     "aliases": [
+      "imposm3"
+     ]
+    },
+    {
+     "name": "HOT Tasking Manager",
+     "aliases": [
+      "Tasking Manager",
+      "OSM Tasking Manager"
+     ]
+    },
+    {
+     "name": "Rapid",
+     "aliases": [
+      "RapiD",
+      "Rapid editor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "osmlab/awesome-openstreetmap",
+     "path": "README.md",
+     "why": "curated list of OSM tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.openstreetmap.org/wiki/Editors",
+     "path": "",
+     "why": "OSM wiki list of editors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+     "path": "",
+     "why": "editor comparison table"
+    }
+   ]
+  },
+  {
+   "kind": "Outdoor, hiking, marine and aviation navigation apps",
+   "why": "The sources lean to road navigation and GIS, while trail, chart and flight apps are filed under sport, sailing or aviation.",
+   "answers": [
+    {
+     "name": "Gaia GPS",
+     "aliases": [
+      "GaiaGPS"
+     ]
+    },
+    {
+     "name": "AllTrails",
+     "aliases": [
+      "All Trails"
+     ]
+    },
+    {
+     "name": "Komoot",
+     "aliases": []
+    },
+    {
+     "name": "CalTopo",
+     "aliases": [
+      "Cal Topo"
+     ]
+    },
+    {
+     "name": "onX Hunt",
+     "aliases": [
+      "onX",
+      "onX Maps"
+     ]
+    },
+    {
+     "name": "Locus Map",
+     "aliases": [
+      "Locus"
+     ]
+    },
+    {
+     "name": "OruxMaps",
+     "aliases": [
+      "Orux Maps"
+     ]
+    },
+    {
+     "name": "OpenCPN",
+     "aliases": [
+      "Open CPN"
+     ]
+    },
+    {
+     "name": "Navionics",
+     "aliases": [
+      "Navionics Boating"
+     ]
+    },
+    {
+     "name": "ForeFlight",
+     "aliases": [
+      "ForeFlight Mobile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.openstreetmap.org/wiki/Android",
+     "path": "",
+     "why": "table of Android map apps, many for outdoor use"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.openstreetmap.org/wiki/Apple_iOS",
+     "path": "",
+     "why": "table of iOS map apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic navigation",
+     "path": "",
+     "why": "marine and aviation navigation articles"
+    }
+   ]
+  },
+  {
+   "kind": "Remote sensing, photogrammetry and LiDAR software",
+   "why": "The satellite imagery category covers imagery and providers rather than processing programs, and the image-analysis software has its own category that was not harvested.",
+   "answers": [
+    {
+     "name": "ERDAS IMAGINE",
+     "aliases": [
+      "ERDAS",
+      "Imagine"
+     ]
+    },
+    {
+     "name": "eCognition",
+     "aliases": [
+      "Trimble eCognition"
+     ]
+    },
+    {
+     "name": "Orfeo Toolbox",
+     "aliases": [
+      "OTB"
+     ]
+    },
+    {
+     "name": "PCI Geomatica",
+     "aliases": [
+      "Geomatica",
+      "CATALYST Professional"
+     ]
+    },
+    {
+     "name": "ILWIS",
+     "aliases": [
+      "Integrated Land and Water Information System"
+     ]
+    },
+    {
+     "name": "TerrSet",
+     "aliases": [
+      "IDRISI",
+      "TerrSet liberaGIS"
+     ]
+    },
+    {
+     "name": "PDAL",
+     "aliases": [
+      "Point Data Abstraction Library"
+     ]
+    },
+    {
+     "name": "LAStools",
+     "aliases": [
+      "LAS tools"
+     ]
+    },
+    {
+     "name": "OpenDroneMap",
+     "aliases": [
+      "ODM",
+      "WebODM"
+     ]
+    },
+    {
+     "name": "Pix4Dmapper",
+     "aliases": [
+      "Pix4D"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Remote sensing software",
+     "path": "",
+     "why": "image-analysis programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Photogrammetry software",
+     "path": "",
+     "why": "photogrammetry programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_photogrammetry_software",
+     "path": "",
+     "why": "comparison table"
+    }
+   ]
+  },
+  {
+   "kind": "Regional map apps from Asia, Russia and Europe",
+   "why": "English-language lists and categories favour US products, so national market leaders appear patchily or not at all.",
+   "answers": [
+    {
+     "name": "Amap",
+     "aliases": [
+      "Gaode Maps",
+      "AutoNavi",
+      "Gaode"
+     ]
+    },
+    {
+     "name": "Baidu Maps",
+     "aliases": [
+      "Baidu Map"
+     ]
+    },
+    {
+     "name": "KakaoMap",
+     "aliases": [
+      "Kakao Map",
+      "Daum Maps"
+     ]
+    },
+    {
+     "name": "Naver Map",
+     "aliases": [
+      "Naver Maps"
+     ]
+    },
+    {
+     "name": "2GIS",
+     "aliases": [
+      "2 GIS",
+      "DoubleGIS"
+     ]
+    },
+    {
+     "name": "Yandex Maps",
+     "aliases": [
+      "Yandex.Maps"
+     ]
+    },
+    {
+     "name": "Mapy.cz",
+     "aliases": [
+      "Mapy.com",
+      "Mapy"
+     ]
+    },
+    {
+     "name": "Petal Maps",
+     "aliases": [
+      "Huawei Petal Maps"
+     ]
+    },
+    {
+     "name": "Mappls",
+     "aliases": [
+      "MapmyIndia",
+      "Mappls MapmyIndia"
+     ]
+    },
+    {
+     "name": "Navitime",
+     "aliases": [
+      "NAVITIME"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
+     "path": "",
+     "why": "compares web map services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+     "path": "",
+     "why": "lists online maps, including national ones"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud-native tile servers and big-data spatial engines",
+   "why": "These recent projects mostly lack Wikipedia articles and are newer than much of the general awesome-list content.",
+   "answers": [
+    {
+     "name": "Planetiler",
+     "aliases": []
+    },
+    {
+     "name": "Martin",
+     "aliases": [
+      "Martin tile server"
+     ]
+    },
+    {
+     "name": "pg_tileserv",
+     "aliases": [
+      "pg tileserv"
+     ]
+    },
+    {
+     "name": "TiTiler",
+     "aliases": []
+    },
+    {
+     "name": "Apache Sedona",
+     "aliases": [
+      "Sedona",
+      "GeoSpark"
+     ]
+    },
+    {
+     "name": "DuckDB Spatial",
+     "aliases": [
+      "duckdb-spatial"
+     ]
+    },
+    {
+     "name": "Lonboard",
+     "aliases": []
+    },
+    {
+     "name": "T-Rex",
+     "aliases": [
+      "t-rex tile server"
+     ]
+    },
+    {
+     "name": "TileServer GL",
+     "aliases": [
+      "tileserver-gl"
+     ]
+    },
+    {
+     "name": "Tilemaker",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mapbox/awesome-vector-tiles",
+     "path": "README.md",
+     "why": "lists vector tile servers, generators and clients"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/vector-tiles",
+     "path": "",
+     "why": "GitHub topic listing tile projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/geospatial",
+     "path": "",
+     "why": "GitHub topic with newer geospatial engines"
+    }
+   ]
+  },
+  {
+   "kind": "Discontinued consumer map and trip-planning software",
+   "why": "The harvested categories centre on mobile, web and GIS software, so boxed desktop atlases and route planners of the 1980s to 2000s fall between them.",
+   "answers": [
+    {
+     "name": "Microsoft Streets & Trips",
+     "aliases": [
+      "Streets and Trips",
+      "Microsoft Streets and Trips"
+     ]
+    },
+    {
+     "name": "Microsoft MapPoint",
+     "aliases": [
+      "MapPoint"
+     ]
+    },
+    {
+     "name": "Microsoft AutoRoute",
+     "aliases": [
+      "AutoRoute",
+      "AutoRoute Express"
+     ]
+    },
+    {
+     "name": "DeLorme Street Atlas USA",
+     "aliases": [
+      "Street Atlas USA",
+      "Street Atlas"
+     ]
+    },
+    {
+     "name": "DeLorme Topo USA",
+     "aliases": [
+      "Topo USA",
+      "Topo North America"
+     ]
+    },
+    {
+     "name": "Rand McNally TripMaker",
+     "aliases": [
+      "TripMaker"
+     ]
+    },
+    {
+     "name": "Encarta Virtual Globe",
+     "aliases": [
+      "Microsoft Encarta Virtual Globe",
+      "Encarta World Atlas"
+     ]
+    },
+    {
+     "name": "Etak Navigator",
+     "aliases": [
+      "Etak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Route planning software",
+     "path": "",
+     "why": "desktop route planners"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Microsoft software",
+     "path": "",
+     "why": "includes Microsoft's retired map products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_commercial_GPS_software",
+     "path": "",
+     "why": "comparison of older GPS and map programs"
+    }
+   ]
+  },
+  {
+   "kind": "Pioneer mainframe, minicomputer and early PC GIS",
+   "why": "Systems from the 1960s to 1990s have few articles or repositories and survive mainly in GIS history texts.",
+   "answers": [
+    {
+     "name": "Canada Geographic Information System",
+     "aliases": [
+      "CGIS",
+      "Canada GIS"
+     ]
+    },
+    {
+     "name": "ODYSSEY",
+     "aliases": [
+      "Odyssey GIS",
+      "Harvard ODYSSEY"
+     ]
+    },
+    {
+     "name": "SYMVU",
+     "aliases": []
+    },
+    {
+     "name": "MOSS",
+     "aliases": [
+      "Map Overlay and Statistical System"
+     ]
+    },
+    {
+     "name": "Atlas GIS",
+     "aliases": [
+      "Atlas*GIS"
+     ]
+    },
+    {
+     "name": "SPANS",
+     "aliases": [
+      "SPANS GIS",
+      "Spatial Analysis System"
+     ]
+    },
+    {
+     "name": "PAMAP",
+     "aliases": [
+      "PAMAP GIS"
+     ]
+    },
+    {
+     "name": "ArcView",
+     "aliases": [
+      "ArcView GIS",
+      "ArcView 3.x"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Geographic_information_system",
+     "path": "",
+     "why": "history section names early systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Harvard_Laboratory_for_Computer_Graphics_and_Spatial_Analysis",
+     "path": "",
+     "why": "covers the Harvard lab's programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+     "path": "",
+     "why": "software list including older products"
+    }
+   ]
+  }
+ ]
+}

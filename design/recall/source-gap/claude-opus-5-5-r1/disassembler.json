@@ -1,0 +1,494 @@
+{
+ "cid": "disassembler",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JVM bytecode decompilers and GUI front ends",
+   "why": "The openjdk tree only ships javap, and the Wikipedia disassembler category barely covers third-party Java decompilers.",
+   "answers": [
+    {
+     "name": "JD-GUI",
+     "aliases": [
+      "JD",
+      "Java Decompiler"
+     ]
+    },
+    {
+     "name": "JAD",
+     "aliases": [
+      "Jad",
+      "Java Decompiler JAD"
+     ]
+    },
+    {
+     "name": "Fernflower",
+     "aliases": [
+      "FernFlower"
+     ]
+    },
+    {
+     "name": "Vineflower",
+     "aliases": [
+      "Quiltflower"
+     ]
+    },
+    {
+     "name": "Procyon",
+     "aliases": []
+    },
+    {
+     "name": "CFR",
+     "aliases": []
+    },
+    {
+     "name": "Krakatau",
+     "aliases": []
+    },
+    {
+     "name": "Bytecode Viewer",
+     "aliases": [
+      "BCV"
+     ]
+    },
+    {
+     "name": "Mocha",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Konloch/bytecode-viewer",
+     "path": "README.md",
+     "why": "names the Java decompilers it bundles"
+    },
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "curated reversing list with a Java section"
+    }
+   ]
+  },
+  {
+   "kind": "Android Dalvik/DEX disassemblers and decompilers",
+   "why": "None of the source trees contain the Android toolchain, and Android RE tools are rarely filed under Category:Disassemblers.",
+   "answers": [
+    {
+     "name": "baksmali",
+     "aliases": [
+      "smali"
+     ]
+    },
+    {
+     "name": "jadx",
+     "aliases": [
+      "jadx-gui"
+     ]
+    },
+    {
+     "name": "dexdump",
+     "aliases": []
+    },
+    {
+     "name": "oatdump",
+     "aliases": []
+    },
+    {
+     "name": "JEB",
+     "aliases": [
+      "JEB Decompiler",
+      "JEB Pro"
+     ]
+    },
+    {
+     "name": "apktool",
+     "aliases": [
+      "Apktool"
+     ]
+    },
+    {
+     "name": "GDA",
+     "aliases": [
+      "GJoy Dex Analyzer"
+     ]
+    },
+    {
+     "name": "Androguard",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ashishb/android-security-awesome",
+     "path": "README.md",
+     "why": "enumerates Android reversing tools"
+    },
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "has an Android section"
+    }
+   ]
+  },
+  {
+   "kind": ".NET CIL disassemblers and decompilers",
+   "why": "No .NET runtime or SDK tree is among the sources, so Windows-ecosystem CIL tools are absent.",
+   "answers": [
+    {
+     "name": "ildasm",
+     "aliases": [
+      "IL DASM",
+      "ILDasm"
+     ]
+    },
+    {
+     "name": "ILSpy",
+     "aliases": []
+    },
+    {
+     "name": "dnSpy",
+     "aliases": [
+      "dnSpyEx"
+     ]
+    },
+    {
+     "name": "dotPeek",
+     "aliases": [
+      "JetBrains dotPeek"
+     ]
+    },
+    {
+     "name": ".NET Reflector",
+     "aliases": [
+      "Reflector",
+      "Red Gate Reflector"
+     ]
+    },
+    {
+     "name": "JustDecompile",
+     "aliases": [
+      "Telerik JustDecompile"
+     ]
+    },
+    {
+     "name": "monodis",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "has a decompilers section"
+    },
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "lists .NET decompilers"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and academic native decompilers",
+   "why": "The Wikipedia category lags new projects, and research decompilers are named in papers, not in OS or compiler trees.",
+   "answers": [
+    {
+     "name": "rev.ng",
+     "aliases": [
+      "revng"
+     ]
+    },
+    {
+     "name": "angr",
+     "aliases": [
+      "angr decompiler",
+      "angr management"
+     ]
+    },
+    {
+     "name": "Reko",
+     "aliases": []
+    },
+    {
+     "name": "Cutter",
+     "aliases": []
+    },
+    {
+     "name": "DCC",
+     "aliases": [
+      "dcc decompiler"
+     ]
+    },
+    {
+     "name": "LLM4Decompile",
+     "aliases": []
+    },
+    {
+     "name": "Relyze",
+     "aliases": []
+    },
+    {
+     "name": "IDA Free",
+     "aliases": []
+    },
+    {
+     "name": "DREAM",
+     "aliases": [
+      "DREAM decompiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "lists disassemblers and decompilers"
+    },
+    {
+     "kind": "github",
+     "ref": "tylerha97/awesome-reversing",
+     "path": "README.md",
+     "why": "curated reversing tool list"
+    }
+   ]
+  },
+  {
+   "kind": "Retro and 8-bit machine disassemblers",
+   "why": "Capstone's arch list and modern OS trees skip 6502, Z80 and DOS-era tools, which come from hobbyist and emulator projects.",
+   "answers": [
+    {
+     "name": "da65",
+     "aliases": []
+    },
+    {
+     "name": "unidasm",
+     "aliases": []
+    },
+    {
+     "name": "dxa",
+     "aliases": []
+    },
+    {
+     "name": "dcc6502",
+     "aliases": []
+    },
+    {
+     "name": "z80dasm",
+     "aliases": []
+    },
+    {
+     "name": "dz80",
+     "aliases": []
+    },
+    {
+     "name": "Sourcer",
+     "aliases": [
+      "V Communications Sourcer"
+     ]
+    },
+    {
+     "name": "Regenerator",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65",
+     "path": "doc/da65.sgml",
+     "why": "da65 docs in the cc65 tree"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/tools/unidasm.cpp",
+     "why": "MAME's universal disassembler"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "Debian man page names include dxa and z80dasm"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor toolchain and GPU disassemblers",
+   "why": "The sources favour GNU, LLVM and BSD tools, missing disassemblers shipped with Solaris, Go, MSVC and GPU SDKs.",
+   "answers": [
+    {
+     "name": "dis",
+     "aliases": [
+      "Solaris dis",
+      "illumos dis"
+     ]
+    },
+    {
+     "name": "dumpbin",
+     "aliases": [
+      "dumpbin /disasm"
+     ]
+    },
+    {
+     "name": "go tool objdump",
+     "aliases": [
+      "go objdump"
+     ]
+    },
+    {
+     "name": "llvm-objdump",
+     "aliases": []
+    },
+    {
+     "name": "cuobjdump",
+     "aliases": []
+    },
+    {
+     "name": "nvdisasm",
+     "aliases": []
+    },
+    {
+     "name": "spirv-dis",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/cmd/dis",
+     "why": "illumos dis source"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/cmd/objdump",
+     "why": "go tool objdump source"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/tools/llvm-objdump",
+     "why": "llvm-objdump source"
+    }
+   ]
+  },
+  {
+   "kind": "Scripting-language bytecode decompilers",
+   "why": "The cpython tree ships only the dis module, and no Lua or PHP trees are among the sources.",
+   "answers": [
+    {
+     "name": "uncompyle6",
+     "aliases": []
+    },
+    {
+     "name": "decompyle3",
+     "aliases": []
+    },
+    {
+     "name": "pycdc",
+     "aliases": [
+      "Decompyle++"
+     ]
+    },
+    {
+     "name": "pycdas",
+     "aliases": []
+    },
+    {
+     "name": "PyLingual",
+     "aliases": []
+    },
+    {
+     "name": "luadec",
+     "aliases": [
+      "LuaDec"
+     ]
+    },
+    {
+     "name": "unluac",
+     "aliases": []
+    },
+    {
+     "name": "ChunkSpy",
+     "aliases": []
+    },
+    {
+     "name": "VLD",
+     "aliases": [
+      "Vulcan Logic Dumper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rocky/python-uncompyle6",
+     "path": "README.rst",
+     "why": "lists related Python decompilers"
+    },
+    {
+     "kind": "github",
+     "ref": "zrax/pycdc",
+     "path": "README.markdown",
+     "why": "pycdc and pycdas"
+    }
+   ]
+  },
+  {
+   "kind": "WebAssembly disassemblers and decompilers",
+   "why": "WebAssembly toolchains such as WABT and Binaryen are absent from the source trees and recent compared with the wiki category.",
+   "answers": [
+    {
+     "name": "wasm2wat",
+     "aliases": []
+    },
+    {
+     "name": "wasm-decompile",
+     "aliases": []
+    },
+    {
+     "name": "wasm-objdump",
+     "aliases": []
+    },
+    {
+     "name": "wasm-dis",
+     "aliases": []
+    },
+    {
+     "name": "wasm-tools print",
+     "aliases": [
+      "wasm-tools"
+     ]
+    },
+    {
+     "name": "JEB",
+     "aliases": [
+      "JEB WebAssembly decompiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "WebAssembly/wabt",
+     "path": "README.md",
+     "why": "lists wasm2wat, wasm-objdump, wasm-decompile"
+    },
+    {
+     "kind": "github",
+     "ref": "WebAssembly/binaryen",
+     "path": "README.md",
+     "why": "lists wasm-dis"
+    }
+   ]
+  }
+ ]
+}

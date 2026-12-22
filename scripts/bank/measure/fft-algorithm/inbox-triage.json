@@ -1,4 +1,59 @@
 {
+ "AAFFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "AAFFT is a named sparse FFT algorithm."
+  }
+ ],
+ "Additive FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Additive FFT is a named finite-field FFT family."
+  }
+ ],
+ "Bergland real FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Bergland's real-valued FFT is a named real-input algorithm."
+  }
+ ],
+ "Binary-exchange FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Binary-exchange is a named parallel FFT formulation."
+  }
+ ],
+ "Binary-exchange algorithm": [
+  {
+   "of": "Binary-exchange FFT",
+   "outcome": "left: alias of 'Binary-exchange FFT', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Same algorithm, different wording."
+  }
+ ],
+ "Burrus-Eschenbacher algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Burrus-Eschenbacher in-place in-order prime factor FFT is a named algorithm."
+  }
+ ],
  "Burrus-Eschenbacher in-place in-order PFA": [
   {
    "first_why": "Real Burrus-Eschenbacher PFA paper exists, but name is a long descriptive title.",
@@ -12,6 +67,25 @@
    "why": "Real 1981 in-place, in-order variant of the prime-factor (Good-Thomas) algorithm"
   }
  ],
+ "Cantor's additive FFT": [
+  {
+   "of": "Additive FFT",
+   "outcome": "left: alias of 'Additive FFT', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Cantor's additive FFT is the additive FFT."
+  }
+ ],
+ "Circle FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Circle FFT is a named FFT over the circle group."
+  }
+ ],
  "Conjugate-pair FFT": [
   {
    "outcome": "accepted",
@@ -19,6 +93,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Conjugate-pair split-radix FFT is a real named variant in the literature."
+  }
+ ],
+ "Dutt-Rokhlin algorithm": [
+  {
+   "first_why": "Named NUFFT algorithm; nonuniform scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Dutt-Rokhlin 1993 is a named NUFFT algorithm."
+  }
+ ],
+ "ECFFT": [
+  {
+   "first_why": "Elliptic curve FFT is real but not a DFT algorithm exactly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Elliptic curve FFT (Ben-Sasson et al.) is a named finite-field FFT."
+  }
+ ],
+ "Exponential of semicircle NUFFT": [
+  {
+   "first_why": "ES-kernel NUFFT; nonuniform scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "ES-kernel NUFFT (Barnett, FINUFFT) is a named NUFFT algorithm."
   }
  ],
  "Extended split-radix FFT": [
@@ -33,6 +143,70 @@
    "why": "Real named split-radix variant (Bouguezel, Ahmad, Swamy, 2004)"
   }
  ],
+ "FFAST": [
+  {
+   "first_why": "Sparse FFT algorithm; fit to scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "FFAST is a named sparse FFT algorithm that computes sparse DFTs."
+  }
+ ],
+ "FMM-FFT": [
+  {
+   "first_why": "FMM-based FFT is real but obscure; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "FMM-FFT (Edelman-McCorquodale-Toledo) is a named FFT algorithm."
+  }
+ ],
+ "Fractional FFT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Fractional Fourier transform is a different transform, not a DFT FFT."
+  }
+ ],
+ "Frobenius FFT": [
+  {
+   "first_why": "Frobenius additive FFT is real; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Frobenius additive FFT is a named finite-field FFT algorithm."
+  }
+ ],
+ "Gao-Mateer FFT": [
+  {
+   "of": "Additive FFT",
+   "outcome": "left: alias of 'Additive FFT', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Gao-Mateer is an additive FFT."
+  }
+ ],
+ "Gauss's FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Gauss's 1805 algorithm is a historical named FFT."
+  }
+ ],
  "Generalized Goertzel algorithm": [
   {
    "outcome": "accepted",
@@ -40,6 +214,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Generalized Goertzel algorithm is a real named variant (Goertzel family)."
+  }
+ ],
+ "Good's algorithm": [
+  {
+   "of": "Good-Thomas",
+   "outcome": "aliased to Good-Thomas algorithm",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Good's 1958 algorithm is Good-Thomas prime-factor."
+  }
+ ],
+ "Greengard-Lee NUFFT": [
+  {
+   "first_why": "Greengard-Lee NUFFT; nonuniform scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Greengard-Lee accelerated Gaussian-gridding NUFFT is a named algorithm."
   }
  ],
  "Group FFT": [
@@ -54,6 +250,95 @@
    "why": "Generic class of transforms over finite groups, not a named DFT algorithm"
   }
  ],
+ "Hopping DFT": [
+  {
+   "first_why": "Hopping DFT is a sliding-type DFT, not clearly an FFT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Named fast recursive DFT algorithm; the scope admits Goertzel-like algorithms."
+  }
+ ],
+ "Kolba-Parks algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Kolba-Parks is a named prime-factor Winograd-type FFT."
+  }
+ ],
+ "Lin-Chung-Han FFT": [
+  {
+   "first_why": "Lin-Chung-Han is an additive FFT variant; could be alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Lin-Chung-Han novel-polynomial-basis additive FFT is a named algorithm."
+  }
+ ],
+ "Markel's pruned FFT": [
+  {
+   "of": "Pruned FFT",
+   "outcome": "aliased to pruned FFT",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Markel's method is a pruned FFT."
+  }
+ ],
+ "Min-max NUFFT": [
+  {
+   "first_why": "Min-max NUFFT; nonuniform scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Fessler-Sutton min-max NUFFT is a named algorithm."
+  }
+ ],
+ "Modulated sliding DFT": [
+  {
+   "first_why": "Sliding DFT variant, not clearly an FFT.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "mSDFT is a named fast recursive DFT algorithm, like Goertzel."
+  }
+ ],
+ "Nearly optimal sparse Fourier transform (sFFT)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:08 UTC",
+   "why": ""
+  }
+ ],
+ "Non-uniform FFT (NUFFT)": [
+  {
+   "first_why": "NUFFT computes nonuniform DFT; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Nonuniform FFT",
+   "outcome": "left: alias of 'Nonuniform FFT', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Same transform under a different spelling."
+  }
+ ],
  "Nonuniform FFT": [
   {
    "first_why": "NUFFT computes non-equispaced transforms; arguably not a DFT FFT variant.",
@@ -64,6 +349,65 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "NUFFT is an established, named approximate FFT algorithm family"
+  },
+  {
+   "first_why": "NUFFT computes a nonuniform DFT; scope fit unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "NUFFT is a named approximate FFT algorithm, which the scope admits."
+  }
+ ],
+ "Pencil decomposition FFT": [
+  {
+   "first_why": "Parallel decomposition strategy, not clearly a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Named parallel multidimensional FFT form, like the four-step FFT."
+  }
+ ],
+ "Polar FFT": [
+  {
+   "first_why": "Polar FFT approximates polar-grid transform; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Named FFT algorithm for polar grids, comparable to NUFFT."
+  }
+ ],
+ "Pseudo-polar FFT": [
+  {
+   "first_why": "Pseudo-polar FFT is named but not a DFT proper.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Averbuch et al. pseudo-polar FFT is a named FFT algorithm."
+  }
+ ],
+ "R-FFAST": [
+  {
+   "first_why": "Robust sparse FFT variant; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "FFAST",
+   "outcome": "left: alias of 'FFAST', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Robust variant of FFAST."
   }
  ],
  "Rabiner-Schafer-Rader chirp z-transform": [
@@ -89,6 +433,15 @@
    "why": "Rader's reduction inside Winograd's small-n prime modules"
   }
  ],
+ "Radix-2/8 split-radix FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Radix-2/8 split-radix is a named split-radix variant."
+  }
+ ],
  "Radix-2^3": [
   {
    "outcome": "accepted",
@@ -96,6 +449,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Radix-2^3 is a real named radix-2^k FFT variant."
+  }
+ ],
+ "Radix-2^3 FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Radix-2^3 is a named radix FFT."
+  }
+ ],
+ "Recursive cyclotomic factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Recursive cyclotomic factorization is Martens' named FFT algorithm."
   }
  ],
  "Row-column FFT": [
@@ -107,6 +478,27 @@
    "why": "Row-column FFT is a named multidimensional FFT method."
   }
  ],
+ "Runge-König algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Runge-König is an early named FFT algorithm."
+  }
+ ],
+ "SOI FFT": [
+  {
+   "first_why": "Low-communication SOI FFT is real; approximate, scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Intel's low-communication SOI FFT is a named algorithm."
+  }
+ ],
  "Sande-Tukey": [
   {
    "of": "Cooley-Tukey decimation-in-frequency",
@@ -115,6 +507,66 @@
    "verdict": "alias",
    "when": "2026-12-22 05:26 UTC",
    "why": "Sande-Tukey is the name for the decimation-in-frequency FFT."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Sande-Tukey is the named decimation-in-frequency FFT."
+  }
+ ],
+ "Singleton's FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Singleton's mixed-radix FFT is a named algorithm."
+  }
+ ],
+ "Skinner's pruned FFT": [
+  {
+   "of": "Pruned FFT",
+   "outcome": "aliased to pruned FFT",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Skinner's method is a pruned FFT."
+  }
+ ],
+ "Slab decomposition FFT": [
+  {
+   "first_why": "Slab decomposition is a parallel strategy, not clearly an algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Named parallel multidimensional FFT form, like the four-step FFT."
+  }
+ ],
+ "Sliding Goertzel": [
+  {
+   "first_why": "Sliding Goertzel is real, but Goertzel is single-bin; sliding variant's FFT status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Goertzel algorithm",
+   "outcome": "aliased to Goertzel algorithm",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Sliding variant of the Goertzel algorithm."
+  }
+ ],
+ "Sorensen real-valued split-radix FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Sorensen et al. real-valued split-radix FFT is a real, named FFT variant (1987)."
   }
  ],
  "Sparse Fourier transform": [
@@ -129,6 +581,15 @@
    "why": "Named approximate fast DFT algorithm family; scope includes approximate transforms"
   }
  ],
+ "Split vector-radix FFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "Split vector-radix FFT (Pitas, Kamar) is a real named multidimensional FFT variant."
+  }
+ ],
  "Tangent FFT": [
   {
    "outcome": "accepted",
@@ -136,6 +597,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Tangent FFT is a real named split-radix variant (Bernstein)."
+  }
+ ],
+ "Truncated Fourier transform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:08 UTC",
+   "why": "van der Hoeven's truncated Fourier transform is a real named FFT variant for non-power-of-two lengths."
   }
  ],
  "Winograd large-n algorithm": [

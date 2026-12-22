@@ -1,0 +1,583 @@
+{
+ "cid": "linux-perf-event",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Intel core PMU event names",
+   "why": "Intel events live in per-microarchitecture JSON files under tools/perf/pmu-events, which head-word harvesting of kernel prose and wiki categories does not read.",
+   "answers": [
+    {
+     "name": "INST_RETIRED.ANY",
+     "aliases": [
+      "inst_retired.any"
+     ]
+    },
+    {
+     "name": "CPU_CLK_UNHALTED.THREAD",
+     "aliases": [
+      "cpu_clk_unhalted.thread"
+     ]
+    },
+    {
+     "name": "BR_MISP_RETIRED.ALL_BRANCHES",
+     "aliases": [
+      "br_misp_retired.all_branches"
+     ]
+    },
+    {
+     "name": "MEM_LOAD_RETIRED.L3_MISS",
+     "aliases": [
+      "mem_load_retired.l3_miss"
+     ]
+    },
+    {
+     "name": "UOPS_ISSUED.ANY",
+     "aliases": [
+      "uops_issued.any"
+     ]
+    },
+    {
+     "name": "CYCLE_ACTIVITY.STALLS_L3_MISS",
+     "aliases": [
+      "cycle_activity.stalls_l3_miss"
+     ]
+    },
+    {
+     "name": "MACHINE_CLEARS.COUNT",
+     "aliases": [
+      "machine_clears.count"
+     ]
+    },
+    {
+     "name": "DTLB_LOAD_MISSES.WALK_COMPLETED",
+     "aliases": [
+      "dtlb_load_misses.walk_completed"
+     ]
+    },
+    {
+     "name": "L1D_PEND_MISS.PENDING",
+     "aliases": [
+      "l1d_pend_miss.pending"
+     ]
+    },
+    {
+     "name": "OFFCORE_REQUESTS.ALL_DATA_RD",
+     "aliases": [
+      "offcore_requests.all_data_rd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/perf/pmu-events/arch/x86/skylake",
+     "why": "Intel Skylake event JSON"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/perf/pmu-events/arch/x86/icelake",
+     "why": "Intel Ice Lake event JSON"
+    }
+   ]
+  },
+  {
+   "kind": "Subsystem tracepoints beyond sched/block/irq",
+   "why": "Tracepoints are defined by TRACE_EVENT macros in headers, not named in prose, so the harvest catches only the few that docs cite.",
+   "answers": [
+    {
+     "name": "sched:sched_wakeup",
+     "aliases": [
+      "sched_wakeup"
+     ]
+    },
+    {
+     "name": "sched:sched_process_exec",
+     "aliases": [
+      "sched_process_exec"
+     ]
+    },
+    {
+     "name": "sched:sched_process_fork",
+     "aliases": [
+      "sched_process_fork"
+     ]
+    },
+    {
+     "name": "kmem:kmalloc",
+     "aliases": [
+      "kmalloc"
+     ]
+    },
+    {
+     "name": "kmem:mm_page_alloc",
+     "aliases": [
+      "mm_page_alloc"
+     ]
+    },
+    {
+     "name": "net:net_dev_xmit",
+     "aliases": [
+      "net_dev_xmit"
+     ]
+    },
+    {
+     "name": "tcp:tcp_retransmit_skb",
+     "aliases": [
+      "tcp_retransmit_skb"
+     ]
+    },
+    {
+     "name": "block:block_rq_complete",
+     "aliases": [
+      "block_rq_complete"
+     ]
+    },
+    {
+     "name": "timer:hrtimer_expire_entry",
+     "aliases": [
+      "hrtimer_expire_entry"
+     ]
+    },
+    {
+     "name": "power:cpu_idle",
+     "aliases": [
+      "cpu_idle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "include/trace/events",
+     "why": "one header per tracepoint subsystem"
+    }
+   ]
+  },
+  {
+   "kind": "Top-down and perf metric names",
+   "why": "Metrics come from *metrics.json files and the topdown docs, which carry no event or counter head word.",
+   "answers": [
+    {
+     "name": "tma_frontend_bound",
+     "aliases": [
+      "frontend bound"
+     ]
+    },
+    {
+     "name": "tma_backend_bound",
+     "aliases": [
+      "backend bound"
+     ]
+    },
+    {
+     "name": "tma_bad_speculation",
+     "aliases": [
+      "bad speculation"
+     ]
+    },
+    {
+     "name": "tma_retiring",
+     "aliases": []
+    },
+    {
+     "name": "tma_memory_bound",
+     "aliases": []
+    },
+    {
+     "name": "tma_core_bound",
+     "aliases": []
+    },
+    {
+     "name": "topdown-retiring",
+     "aliases": []
+    },
+    {
+     "name": "topdown-bad-spec",
+     "aliases": []
+    },
+    {
+     "name": "topdown-be-bound",
+     "aliases": []
+    },
+    {
+     "name": "CPI",
+     "aliases": [
+      "cycles per instruction"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/perf/pmu-events/arch/x86/skylake/skl-metrics.json",
+     "why": "TMA metric names"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/perf/Documentation/topdown.txt",
+     "why": "topdown-* events"
+    }
+   ]
+  },
+  {
+   "kind": "AMD Zen PMU event names",
+   "why": "AMD event names exist only in the amdzen JSON tables, outside any prose or wiki source.",
+   "answers": [
+    {
+     "name": "ex_ret_instr",
+     "aliases": []
+    },
+    {
+     "name": "ex_ret_ops",
+     "aliases": []
+    },
+    {
+     "name": "ex_ret_brn",
+     "aliases": []
+    },
+    {
+     "name": "ex_ret_brn_misp",
+     "aliases": []
+    },
+    {
+     "name": "ex_ret_brn_tkn",
+     "aliases": []
+    },
+    {
+     "name": "ls_not_halted_cyc",
+     "aliases": []
+    },
+    {
+     "name": "ls_dispatch.ld_dispatch",
+     "aliases": []
+    },
+    {
+     "name": "ic_tag_hit_miss.instruction_cache_miss",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/perf/pmu-events/arch/x86/amdzen3",
+     "why": "Zen 3 event JSON"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/perf/pmu-events/arch/x86/amdzen4",
+     "why": "Zen 4 event JSON"
+    }
+   ]
+  },
+  {
+   "kind": "Arm architectural PMU events",
+   "why": "Arm event names sit in arm64 JSON files and the Arm ARM, neither of which the harvest heads or wiki categories reach.",
+   "answers": [
+    {
+     "name": "CPU_CYCLES",
+     "aliases": [
+      "cpu_cycles"
+     ]
+    },
+    {
+     "name": "INST_RETIRED",
+     "aliases": [
+      "inst_retired"
+     ]
+    },
+    {
+     "name": "L1D_CACHE_REFILL",
+     "aliases": [
+      "l1d_cache_refill"
+     ]
+    },
+    {
+     "name": "BR_MIS_PRED",
+     "aliases": [
+      "br_mis_pred"
+     ]
+    },
+    {
+     "name": "STALL_FRONTEND",
+     "aliases": [
+      "stall_frontend"
+     ]
+    },
+    {
+     "name": "STALL_BACKEND",
+     "aliases": [
+      "stall_backend"
+     ]
+    },
+    {
+     "name": "L2D_CACHE",
+     "aliases": [
+      "l2d_cache"
+     ]
+    },
+    {
+     "name": "MEM_ACCESS",
+     "aliases": [
+      "mem_access"
+     ]
+    },
+    {
+     "name": "BUS_ACCESS",
+     "aliases": [
+      "bus_access"
+     ]
+    },
+    {
+     "name": "LL_CACHE_MISS_RD",
+     "aliases": [
+      "ll_cache_miss_rd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/perf/pmu-events/arch/arm64/common-and-microarch.json",
+     "why": "Arm common events"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/arm64/kernel/perf_event.c",
+     "why": "armv8_pmuv3 event attrs"
+    }
+   ]
+  },
+  {
+   "kind": "RAPL, MSR and C-state PMU events",
+   "why": "These are sysfs event attributes defined in C driver arrays, written as pmu/event/, which name-based harvesting does not match.",
+   "answers": [
+    {
+     "name": "power/energy-cores/",
+     "aliases": [
+      "energy-cores"
+     ]
+    },
+    {
+     "name": "power/energy-ram/",
+     "aliases": [
+      "energy-ram"
+     ]
+    },
+    {
+     "name": "power/energy-gpu/",
+     "aliases": [
+      "energy-gpu"
+     ]
+    },
+    {
+     "name": "power/energy-psys/",
+     "aliases": [
+      "energy-psys"
+     ]
+    },
+    {
+     "name": "msr/aperf/",
+     "aliases": [
+      "aperf"
+     ]
+    },
+    {
+     "name": "msr/mperf/",
+     "aliases": [
+      "mperf"
+     ]
+    },
+    {
+     "name": "msr/tsc/",
+     "aliases": [
+      "tsc"
+     ]
+    },
+    {
+     "name": "msr/smi/",
+     "aliases": [
+      "smi"
+     ]
+    },
+    {
+     "name": "cstate_core/c6-residency/",
+     "aliases": [
+      "c6-residency"
+     ]
+    },
+    {
+     "name": "cstate_pkg/c2-residency/",
+     "aliases": [
+      "c2-residency"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/x86/events/rapl.c",
+     "why": "RAPL event names"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/x86/events/msr.c",
+     "why": "msr PMU events"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/x86/events/intel/cstate.c",
+     "why": "cstate events"
+    }
+   ]
+  },
+  {
+   "kind": "Syscall tracepoints",
+   "why": "syscalls:sys_enter_*/sys_exit_* are generated by SYSCALL_DEFINE macros, so their names never appear literally in source or docs.",
+   "answers": [
+    {
+     "name": "raw_syscalls:sys_enter",
+     "aliases": [
+      "sys_enter"
+     ]
+    },
+    {
+     "name": "raw_syscalls:sys_exit",
+     "aliases": [
+      "sys_exit"
+     ]
+    },
+    {
+     "name": "syscalls:sys_enter_openat",
+     "aliases": [
+      "sys_enter_openat"
+     ]
+    },
+    {
+     "name": "syscalls:sys_exit_openat",
+     "aliases": [
+      "sys_exit_openat"
+     ]
+    },
+    {
+     "name": "syscalls:sys_enter_read",
+     "aliases": [
+      "sys_enter_read"
+     ]
+    },
+    {
+     "name": "syscalls:sys_enter_write",
+     "aliases": [
+      "sys_enter_write"
+     ]
+    },
+    {
+     "name": "syscalls:sys_enter_execve",
+     "aliases": [
+      "sys_enter_execve"
+     ]
+    },
+    {
+     "name": "syscalls:sys_enter_mmap",
+     "aliases": [
+      "sys_enter_mmap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "include/trace/events/syscalls.h",
+     "why": "raw_syscalls events"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "include/linux/syscalls.h",
+     "why": "SYSCALL_METADATA generates sys_enter_/sys_exit_"
+    }
+   ]
+  },
+  {
+   "kind": "KVM tracepoints",
+   "why": "KVM tracepoints are defined in arch-local trace.h files outside include/trace/events, so the harvest's tracepoint path misses them.",
+   "answers": [
+    {
+     "name": "kvm:kvm_exit",
+     "aliases": [
+      "kvm_exit"
+     ]
+    },
+    {
+     "name": "kvm:kvm_entry",
+     "aliases": [
+      "kvm_entry"
+     ]
+    },
+    {
+     "name": "kvm:kvm_mmio",
+     "aliases": [
+      "kvm_mmio"
+     ]
+    },
+    {
+     "name": "kvm:kvm_pio",
+     "aliases": [
+      "kvm_pio"
+     ]
+    },
+    {
+     "name": "kvm:kvm_page_fault",
+     "aliases": [
+      "kvm_page_fault"
+     ]
+    },
+    {
+     "name": "kvm:kvm_hypercall",
+     "aliases": [
+      "kvm_hypercall"
+     ]
+    },
+    {
+     "name": "kvm:kvm_msr",
+     "aliases": [
+      "kvm_msr"
+     ]
+    },
+    {
+     "name": "kvm:kvm_inj_virq",
+     "aliases": [
+      "kvm_inj_virq"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/x86/kvm/trace.h",
+     "why": "x86 KVM tracepoints"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "include/trace/events/kvm.h",
+     "why": "generic KVM tracepoints"
+    }
+   ]
+  }
+ ]
+}

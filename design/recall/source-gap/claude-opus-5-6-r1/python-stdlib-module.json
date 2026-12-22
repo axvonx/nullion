@@ -1,0 +1,467 @@
+{
+ "cid": "python-stdlib-module",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "submodules documented inside their parent package's page",
+   "why": "Doc/library is harvested by file name, and these submodules have only a section in the parent's .rst file and sit below the top level of Lib.",
+   "answers": [
+    {
+     "name": "multiprocessing.pool",
+     "aliases": [
+      "mp.pool"
+     ]
+    },
+    {
+     "name": "multiprocessing.managers",
+     "aliases": [
+      "mp.managers"
+     ]
+    },
+    {
+     "name": "multiprocessing.connection",
+     "aliases": [
+      "mp.connection"
+     ]
+    },
+    {
+     "name": "multiprocessing.sharedctypes",
+     "aliases": [
+      "mp.sharedctypes"
+     ]
+    },
+    {
+     "name": "multiprocessing.dummy",
+     "aliases": [
+      "mp.dummy"
+     ]
+    },
+    {
+     "name": "importlib.machinery",
+     "aliases": []
+    },
+    {
+     "name": "importlib.util",
+     "aliases": []
+    },
+    {
+     "name": "wsgiref.simple_server",
+     "aliases": []
+    },
+    {
+     "name": "curses.textpad",
+     "aliases": []
+    },
+    {
+     "name": "dbm.gnu",
+     "aliases": [
+      "gdbm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "path": "",
+     "why": "module index lists every documented submodule"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/py-modindex.html",
+     "path": "",
+     "why": "official current module index"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library/multiprocessing.rst",
+     "why": "module directives for the multiprocessing submodules"
+    }
+   ]
+  },
+  {
+   "kind": "Python 2 modules renamed or dropped in Python 3",
+   "why": "The sources are read from a current Python 3 tree, which no longer has files or pages under the Python 2 names.",
+   "answers": [
+    {
+     "name": "urllib2",
+     "aliases": []
+    },
+    {
+     "name": "urlparse",
+     "aliases": []
+    },
+    {
+     "name": "cPickle",
+     "aliases": []
+    },
+    {
+     "name": "cStringIO",
+     "aliases": []
+    },
+    {
+     "name": "StringIO",
+     "aliases": []
+    },
+    {
+     "name": "httplib",
+     "aliases": []
+    },
+    {
+     "name": "cookielib",
+     "aliases": []
+    },
+    {
+     "name": "sgmllib",
+     "aliases": []
+    },
+    {
+     "name": "popen2",
+     "aliases": []
+    },
+    {
+     "name": "anydbm",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/2.7/py-modindex.html",
+     "path": "",
+     "why": "official Python 2.7 module index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://peps.python.org/pep-3108/",
+     "path": "",
+     "why": "lists stdlib modules removed or renamed for Python 3"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/2.7/library/index.html",
+     "path": "",
+     "why": "Python 2.7 library contents"
+    }
+   ]
+  },
+  {
+   "kind": "Python 3 modules removed in 3.12 and 3.13",
+   "why": "Their code is gone from the current Lib and Modules, so only leftover removal stubs in the docs could supply them.",
+   "answers": [
+    {
+     "name": "telnetlib",
+     "aliases": []
+    },
+    {
+     "name": "cgi",
+     "aliases": []
+    },
+    {
+     "name": "cgitb",
+     "aliases": []
+    },
+    {
+     "name": "imghdr",
+     "aliases": []
+    },
+    {
+     "name": "nntplib",
+     "aliases": []
+    },
+    {
+     "name": "audioop",
+     "aliases": []
+    },
+    {
+     "name": "xdrlib",
+     "aliases": []
+    },
+    {
+     "name": "asyncore",
+     "aliases": []
+    },
+    {
+     "name": "smtpd",
+     "aliases": []
+    },
+    {
+     "name": "lib2to3",
+     "aliases": [
+      "2to3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3.11/py-modindex.html",
+     "path": "",
+     "why": "last module index before the removals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://peps.python.org/pep-0594/",
+     "path": "",
+     "why": "lists the dead batteries removed in 3.13"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/removed.html",
+     "path": "",
+     "why": "docs page of removed modules"
+    }
+   ]
+  },
+  {
+   "kind": "distutils and its submodules",
+   "why": "distutils was removed in 3.12, and its submodules were documented in a separate Doc/distutils manual rather than Doc/library.",
+   "answers": [
+    {
+     "name": "distutils.core",
+     "aliases": []
+    },
+    {
+     "name": "distutils.util",
+     "aliases": []
+    },
+    {
+     "name": "distutils.ccompiler",
+     "aliases": []
+    },
+    {
+     "name": "distutils.sysconfig",
+     "aliases": []
+    },
+    {
+     "name": "distutils.extension",
+     "aliases": []
+    },
+    {
+     "name": "distutils.version",
+     "aliases": []
+    },
+    {
+     "name": "distutils.spawn",
+     "aliases": []
+    },
+    {
+     "name": "distutils.dir_util",
+     "aliases": []
+    },
+    {
+     "name": "distutils.command.build_ext",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3.11/distutils/apiref.html",
+     "path": "",
+     "why": "API reference with an entry per distutils submodule"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3.11/py-modindex.html",
+     "path": "",
+     "why": "indexes the distutils submodules"
+    }
+   ]
+  },
+  {
+   "kind": "platform-only modules for classic Mac OS, SGI IRIX and SunOS",
+   "why": "They served platforms Python 3 dropped, so the current tree and docs have no trace of them.",
+   "answers": [
+    {
+     "name": "EasyDialogs",
+     "aliases": []
+    },
+    {
+     "name": "MacOS",
+     "aliases": []
+    },
+    {
+     "name": "macostools",
+     "aliases": []
+    },
+    {
+     "name": "findertools",
+     "aliases": []
+    },
+    {
+     "name": "FrameWork",
+     "aliases": []
+    },
+    {
+     "name": "autoGIL",
+     "aliases": []
+    },
+    {
+     "name": "imgfile",
+     "aliases": []
+    },
+    {
+     "name": "sunaudiodev",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/2.7/py-modindex.html",
+     "path": "",
+     "why": "index marks modules with (Mac), (IRIX) and (SunOS)"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/2.7/library/mac.html",
+     "path": "",
+     "why": "chapter on Mac-specific modules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/2.7/library/sgi.html",
+     "path": "",
+     "why": "chapter on IRIX-specific modules"
+    }
+   ]
+  },
+  {
+   "kind": "regression-test support submodules",
+   "why": "They are all documented inside the single test.rst page and live deep under Lib/test, so file listings yield only 'test'.",
+   "answers": [
+    {
+     "name": "test.support",
+     "aliases": []
+    },
+    {
+     "name": "test.support.os_helper",
+     "aliases": [
+      "os_helper"
+     ]
+    },
+    {
+     "name": "test.support.socket_helper",
+     "aliases": [
+      "socket_helper"
+     ]
+    },
+    {
+     "name": "test.support.script_helper",
+     "aliases": [
+      "script_helper"
+     ]
+    },
+    {
+     "name": "test.support.import_helper",
+     "aliases": [
+      "import_helper"
+     ]
+    },
+    {
+     "name": "test.support.warnings_helper",
+     "aliases": [
+      "warnings_helper"
+     ]
+    },
+    {
+     "name": "test.support.threading_helper",
+     "aliases": [
+      "threading_helper"
+     ]
+    },
+    {
+     "name": "test.support.bytecode_helper",
+     "aliases": [
+      "bytecode_helper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library/test.rst",
+     "why": "module directives for each support submodule"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Lib/test/support",
+     "why": "directory holding the helper modules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/test.html",
+     "path": "",
+     "why": "rendered docs for the test package"
+    }
+   ]
+  },
+  {
+   "kind": "new namespaced modules from Python 3.14",
+   "why": "They arrived recently as submodules, several sharing one docs page, so an older snapshot or a top-level file listing misses them.",
+   "answers": [
+    {
+     "name": "compression.zstd",
+     "aliases": [
+      "zstd"
+     ]
+    },
+    {
+     "name": "compression.gzip",
+     "aliases": []
+    },
+    {
+     "name": "compression.bz2",
+     "aliases": []
+    },
+    {
+     "name": "compression.lzma",
+     "aliases": []
+    },
+    {
+     "name": "compression.zlib",
+     "aliases": []
+    },
+    {
+     "name": "concurrent.interpreters",
+     "aliases": []
+    },
+    {
+     "name": "string.templatelib",
+     "aliases": [
+      "templatelib"
+     ]
+    },
+    {
+     "name": "pathlib.types",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3.14/py-modindex.html",
+     "path": "",
+     "why": "module index for 3.14"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/whatsnew/3.14.html",
+     "path": "",
+     "why": "describes the modules new in 3.14"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library/compression.rst",
+     "why": "lists the compression submodules"
+    }
+   ]
+  }
+ ]
+}

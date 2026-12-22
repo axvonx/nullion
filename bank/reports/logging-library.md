@@ -250,3 +250,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/logging-library.md: 0.
 - Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:13 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 9/10; flagged (stayed in the Inbox): Napier (I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (47): ELMAH, KLogger, Kermit, LibLog, Logary, Logging Application Block, Lograge, Logs, MinLog, NSLogger, Pantheios, Willow, binlog, bole, co-log, defmt, fast-logger, fmtlog, go-logging, js-logger, log.c, log4cats, log4php, logxi, npmlog, onelog, pretty_env_logger, reckless, roarr, simple_logger, spdlog-rs, alterable_logger, Android Log, call_logger, clang_log, context-logger, db_logger, ftail, log-to-defmt, Logforth, slog-stdlog, std-logger, stderrlog, structured-logger, systemd-journal-logger, win_dbg_logger, micrologger.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/logging-library.md: 6.
+- Left for you in the Inbox: 7 (6 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

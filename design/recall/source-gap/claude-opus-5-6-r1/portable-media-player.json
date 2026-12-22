@@ -1,0 +1,591 @@
+{
+ "cid": "portable-media-player",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese and boutique high-resolution DAP lines",
+   "why": "Most of these audiophile vendors have no Wikipedia article, so the categories and head terms reach only the few famous ones.",
+   "answers": [
+    {
+     "name": "iBasso",
+     "aliases": [
+      "iBasso Audio",
+      "iBasso DAP"
+     ]
+    },
+    {
+     "name": "Cayin",
+     "aliases": [
+      "Cayin DAP"
+     ]
+    },
+    {
+     "name": "Hidizs",
+     "aliases": [
+      "Hidizs AP80"
+     ]
+    },
+    {
+     "name": "Lotoo PAW Gold",
+     "aliases": [
+      "Lotoo",
+      "PAW Gold"
+     ]
+    },
+    {
+     "name": "Luxury & Precision",
+     "aliases": [
+      "L&P",
+      "Luxury and Precision"
+     ]
+    },
+    {
+     "name": "xDuoo",
+     "aliases": [
+      "xDuoo X3"
+     ]
+    },
+    {
+     "name": "Questyle",
+     "aliases": [
+      "Questyle QP1R"
+     ]
+    },
+    {
+     "name": "TempoTec",
+     "aliases": [
+      "TempoTec Variations"
+     ]
+    },
+    {
+     "name": "HifiMAN",
+     "aliases": [
+      "HiFiMAN DAP",
+      "Head-Direct HifiMAN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rockbox.org/wiki/TargetStatus",
+     "path": "",
+     "why": "lists ported players, including several Chinese DAPs"
+    },
+    {
+     "kind": "github",
+     "ref": "Rockbox/rockbox",
+     "path": "tools/builds.pm",
+     "why": "enumerates every build target with its vendor name"
+    }
+   ]
+  },
+  {
+   "kind": "First-wave MP3 players, 1998 to early 2000s",
+   "why": "Short-lived pioneers are mostly covered inside company or history articles, not as members of the media player categories.",
+   "answers": [
+    {
+     "name": "MPMan",
+     "aliases": [
+      "SaeHan MPMan",
+      "MPMan F10",
+      "Eiger Labs MPMan"
+     ]
+    },
+    {
+     "name": "Personal Jukebox",
+     "aliases": [
+      "PJB-100",
+      "HanGo Personal Jukebox",
+      "Compaq Personal Jukebox"
+     ]
+    },
+    {
+     "name": "RCA Lyra",
+     "aliases": [
+      "Lyra",
+      "Thomson Lyra"
+     ]
+    },
+    {
+     "name": "RaveMP",
+     "aliases": [
+      "Sensory Science RaveMP",
+      "Rave MP"
+     ]
+    },
+    {
+     "name": "I-Jam",
+     "aliases": [
+      "IJam",
+      "I-Jam MP3 player"
+     ]
+    },
+    {
+     "name": "Iomega HipZip",
+     "aliases": [
+      "HipZip"
+     ]
+    },
+    {
+     "name": "Intel Pocket Concert",
+     "aliases": [
+      "Pocket Concert"
+     ]
+    },
+    {
+     "name": "Nike PSA Play",
+     "aliases": [
+      "PSA Play",
+      "Nike psa[play"
+     ]
+    },
+    {
+     "name": "RioVolt",
+     "aliases": [
+      "Rio Volt",
+      "SonicBlue RioVolt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Portable_media_player",
+     "path": "",
+     "why": "history section names the early devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MP3_player",
+     "path": "",
+     "why": "may resolve to the same history; catches older link names"
+    }
+   ]
+  },
+  {
+   "kind": "Cassette-era Walkman rivals and precursors",
+   "why": "The sources are built around digital players and the Sony name, so competing analogue lines from the 1970s to 1990s are missed.",
+   "answers": [
+    {
+     "name": "Stereobelt",
+     "aliases": [
+      "Pavel Stereobelt",
+      "Stereo belt"
+     ]
+    },
+    {
+     "name": "Toshiba Walky",
+     "aliases": [
+      "Walky"
+     ]
+    },
+    {
+     "name": "KLH Solo",
+     "aliases": [
+      "Solo by KLH"
+     ]
+    },
+    {
+     "name": "Mura Hi-Stepper",
+     "aliases": [
+      "Hi Stepper",
+      "Hi-Stepper"
+     ]
+    },
+    {
+     "name": "Infinity Intimate",
+     "aliases": [
+      "Infinity Intimate Stereo"
+     ]
+    },
+    {
+     "name": "Panasonic Shockwave",
+     "aliases": [
+      "Panasonic Shock Wave",
+      "Shockwave"
+     ]
+    },
+    {
+     "name": "Boodo Khan",
+     "aliases": [
+      "Sony Boodo Khan",
+      "Boodo Khan Walkman"
+     ]
+    },
+    {
+     "name": "We Are Rewind",
+     "aliases": [
+      "We Are Rewind cassette player"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://walkman.land",
+     "path": "",
+     "why": "catalogue of portable cassette players by brand"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.walkman-archive.com",
+     "path": "",
+     "why": "collector archive of cassette portables"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese, Korean and Chinese 2000s player lines",
+   "why": "Lines sold mainly in Asia are documented in local-language pages, while the plan reads English categories and a few well-known heads.",
+   "answers": [
+    {
+     "name": "Kenwood Media Keg",
+     "aliases": [
+      "Media Keg"
+     ]
+    },
+    {
+     "name": "JVC Alneo",
+     "aliases": [
+      "Alneo",
+      "Victor Alneo"
+     ]
+    },
+    {
+     "name": "Panasonic D-Snap",
+     "aliases": [
+      "D-Snap",
+      "D-Snap Audio"
+     ]
+    },
+    {
+     "name": "Olympus m:robe",
+     "aliases": [
+      "m:robe",
+      "mrobe"
+     ]
+    },
+    {
+     "name": "MPIO",
+     "aliases": [
+      "Mpio player",
+      "DigitalWay MPIO"
+     ]
+    },
+    {
+     "name": "mobiBLU",
+     "aliases": [
+      "mobiBLU Cube",
+      "mobiBLU DAH-1500i"
+     ]
+    },
+    {
+     "name": "Meizu MiniPlayer",
+     "aliases": [
+      "Meizu M6",
+      "Meizu Mini Player"
+     ]
+    },
+    {
+     "name": "iRiver Clix",
+     "aliases": [
+      "Clix",
+      "iRiver U10"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/デジタルオーディオプレーヤー",
+     "path": "",
+     "why": "Japanese article naming domestic makers and lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rockbox.org/wiki/TargetStatus",
+     "path": "",
+     "why": "covers Olympus, MPIO, Meizu and iRiver hardware"
+    }
+   ]
+  },
+  {
+   "kind": "PC-maker, retailer and budget brand lines",
+   "why": "House-brand players rarely earn their own article and are mentioned only under the parent company.",
+   "answers": [
+    {
+     "name": "Dell DJ",
+     "aliases": [
+      "Dell Digital Jukebox",
+      "DJ Ditty"
+     ]
+    },
+    {
+     "name": "Philips GoGear",
+     "aliases": [
+      "GoGear"
+     ]
+    },
+    {
+     "name": "TrekStor i.Beat",
+     "aliases": [
+      "i.Beat",
+      "iBeat"
+     ]
+    },
+    {
+     "name": "TrekStor Vibez",
+     "aliases": [
+      "Vibez"
+     ]
+    },
+    {
+     "name": "Insignia Pilot",
+     "aliases": [
+      "Best Buy Insignia Pilot"
+     ]
+    },
+    {
+     "name": "Insignia Sport",
+     "aliases": [
+      "Best Buy Insignia Sport"
+     ]
+    },
+    {
+     "name": "AGPTEK",
+     "aliases": [
+      "AGPTEK MP3 player"
+     ]
+    },
+    {
+     "name": "RUIZU",
+     "aliases": [
+      "RUIZU MP3 player"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_portable_media_players",
+     "path": "",
+     "why": "comparison table across vendors"
+    },
+    {
+     "kind": "github",
+     "ref": "Rockbox/rockbox",
+     "path": "tools/builds.pm",
+     "why": "includes budget-brand targets"
+    }
+   ]
+  },
+  {
+   "kind": "Toy, children's and preloaded-content players",
+   "why": "These are classed as toys or audiobook products, not as portable media players.",
+   "answers": [
+    {
+     "name": "HitClips",
+     "aliases": [
+      "Hit Clips",
+      "Tiger HitClips"
+     ]
+    },
+    {
+     "name": "VideoNow",
+     "aliases": [
+      "Video Now",
+      "Hasbro VideoNow"
+     ]
+    },
+    {
+     "name": "Juice Box",
+     "aliases": [
+      "Mattel Juice Box",
+      "JuiceBox"
+     ]
+    },
+    {
+     "name": "Pocket Rockers",
+     "aliases": [
+      "Fisher-Price Pocket Rockers"
+     ]
+    },
+    {
+     "name": "Disney Mix Stick",
+     "aliases": [
+      "Mix Stick",
+      "Disney Mix Sticks"
+     ]
+    },
+    {
+     "name": "Playaway",
+     "aliases": [
+      "Playaway audiobook player"
+     ]
+    },
+    {
+     "name": "Yoto Mini",
+     "aliases": [
+      "Yoto",
+      "Yoto Player"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2000s toys",
+     "path": "",
+     "why": "holds the toy music and video players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic toys",
+     "path": "",
+     "why": "toy-side classification of the same devices"
+    }
+   ]
+  },
+  {
+   "kind": "Service-tied and streaming-only players",
+   "why": "They are filed under the music service or start-up behind them, and many vanished within a few years.",
+   "answers": [
+    {
+     "name": "PonoPlayer",
+     "aliases": [
+      "Pono",
+      "Pono Player"
+     ]
+    },
+    {
+     "name": "Mighty Vibe",
+     "aliases": [
+      "Mighty",
+      "Mighty Audio"
+     ]
+    },
+    {
+     "name": "Slacker Portable",
+     "aliases": [
+      "Slacker G2",
+      "Slacker Portable Radio Player"
+     ]
+    },
+    {
+     "name": "MusicGremlin",
+     "aliases": [
+      "Music Gremlin",
+      "MusicGremlin Gremlin"
+     ]
+    },
+    {
+     "name": "ibiza Rhapsody",
+     "aliases": [
+      "Haier ibiza Rhapsody",
+      "Haier ibiza"
+     ]
+    },
+    {
+     "name": "Audible MobilePlayer",
+     "aliases": [
+      "Audible Player",
+      "Audible Mobile Player"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_portable_media_players",
+     "path": "",
+     "why": "may list service-tied devices beside mainstream ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online music stores of the United States",
+     "path": "",
+     "why": "service articles that name their companion hardware"
+    }
+   ]
+  },
+  {
+   "kind": "Open-hardware, DIY and modding projects",
+   "why": "Hobby projects live on GitHub and maker sites, and the F-Droid and Mageia queries return phone and desktop apps instead.",
+   "answers": [
+    {
+     "name": "Tangara",
+     "aliases": [
+      "Cool Tech Zone Tangara"
+     ]
+    },
+    {
+     "name": "MintyMP3",
+     "aliases": [
+      "Minty MP3",
+      "Adafruit MintyMP3"
+     ]
+    },
+    {
+     "name": "Daisy MP3 Player",
+     "aliases": [
+      "Daisy",
+      "Daisy open source MP3 player"
+     ]
+    },
+    {
+     "name": "YAMPP",
+     "aliases": [
+      "Yet Another MP3 Player"
+     ]
+    },
+    {
+     "name": "emCORE",
+     "aliases": [
+      "freemyipod emCORE"
+     ]
+    },
+    {
+     "name": "podzilla",
+     "aliases": [
+      "podzilla2"
+     ]
+    },
+    {
+     "name": "Walkman One",
+     "aliases": [
+      "WalkmanOne",
+      "MrWalkman firmware"
+     ]
+    },
+    {
+     "name": "Wampy",
+     "aliases": [
+      "Wampy Walkman"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/mp3-player",
+     "path": "",
+     "why": "topic listing that includes hardware player projects"
+    },
+    {
+     "kind": "github",
+     "ref": "unknown321/wampy",
+     "path": "README.md",
+     "why": "names Walkman firmware mods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://freemyipod.org",
+     "path": "",
+     "why": "iPod firmware projects and related tools"
+    }
+   ]
+  }
+ ]
+}

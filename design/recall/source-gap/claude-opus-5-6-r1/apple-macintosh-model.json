@@ -1,0 +1,592 @@
+{
+ "cid": "apple-macintosh-model",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Performa consumer rebadges",
+   "why": "MAME files machines by logic board and lists mostly the Macintosh, LC or Quadra original, so the many retail Performa numbers for the same hardware are absent.",
+   "answers": [
+    {
+     "name": "Performa 475",
+     "aliases": [
+      "Macintosh Performa 475",
+      "Mac Performa 475"
+     ]
+    },
+    {
+     "name": "Performa 550",
+     "aliases": [
+      "Macintosh Performa 550",
+      "Mac Performa 550"
+     ]
+    },
+    {
+     "name": "Performa 578",
+     "aliases": [
+      "Macintosh Performa 578",
+      "Mac Performa 578"
+     ]
+    },
+    {
+     "name": "Performa 630",
+     "aliases": [
+      "Macintosh Performa 630",
+      "Mac Performa 630"
+     ]
+    },
+    {
+     "name": "Performa 5200CD",
+     "aliases": [
+      "Macintosh Performa 5200CD",
+      "Performa 5200"
+     ]
+    },
+    {
+     "name": "Performa 5400CD",
+     "aliases": [
+      "Macintosh Performa 5400CD",
+      "Performa 5400"
+     ]
+    },
+    {
+     "name": "Performa 6116CD",
+     "aliases": [
+      "Macintosh Performa 6116CD",
+      "Performa 6116"
+     ]
+    },
+    {
+     "name": "Performa 6200CD",
+     "aliases": [
+      "Macintosh Performa 6200CD",
+      "Performa 6200"
+     ]
+    },
+    {
+     "name": "Performa 6360",
+     "aliases": [
+      "Macintosh Performa 6360",
+      "Mac Performa 6360"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+     "path": "",
+     "why": "table of Performa models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://everymac.com/systems/apple/macintosh_performa/index-macintosh-performa.html",
+     "path": "",
+     "why": "index of every Performa"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/m68k/mac/config.c",
+     "why": "68k model table with Performa names"
+    }
+   ]
+  },
+  {
+   "kind": "Intel-era Macs by size or edition",
+   "why": "MAME does not emulate Intel Macs and the Asahi device trees cover only Apple silicon, so 2006-2020 machines have no enumerating source.",
+   "answers": [
+    {
+     "name": "MacBook Pro 17-inch",
+     "aliases": [
+      "17-inch MacBook Pro",
+      "MacBook Pro 17"
+     ]
+    },
+    {
+     "name": "MacBook Pro 15-inch",
+     "aliases": [
+      "15-inch MacBook Pro",
+      "MacBook Pro 15"
+     ]
+    },
+    {
+     "name": "MacBook Pro with Retina display",
+     "aliases": [
+      "Retina MacBook Pro",
+      "MacBook Pro Retina"
+     ]
+    },
+    {
+     "name": "MacBook 12-inch",
+     "aliases": [
+      "12-inch MacBook",
+      "Retina MacBook",
+      "MacBook (Retina, 12-inch)"
+     ]
+    },
+    {
+     "name": "MacBook Air 11-inch",
+     "aliases": [
+      "11-inch MacBook Air",
+      "MacBook Air 11"
+     ]
+    },
+    {
+     "name": "iMac Pro",
+     "aliases": [
+      "Apple iMac Pro"
+     ]
+    },
+    {
+     "name": "iMac with Retina 5K display",
+     "aliases": [
+      "iMac 5K",
+      "5K iMac",
+      "Retina 5K iMac"
+     ]
+    },
+    {
+     "name": "Mac mini Server",
+     "aliases": [
+      "Mac mini with Snow Leopard Server",
+      "Mac mini with Lion Server"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+     "path": "",
+     "why": "timeline of all models including Intel"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.apple.com/en-us/108052",
+     "path": "",
+     "why": "Apple's MacBook Pro model list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.apple.com/en-us/108054",
+     "path": "",
+     "why": "Apple's iMac model list"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Apple silicon Macs",
+   "why": "Asahi device trees trail Apple's releases and mainly describe M1 and M2 boards, so later machines are missing.",
+   "answers": [
+    {
+     "name": "MacBook Pro 14-inch (M3)",
+     "aliases": [
+      "M3 MacBook Pro",
+      "MacBook Pro M3"
+     ]
+    },
+    {
+     "name": "MacBook Air 13-inch (M3)",
+     "aliases": [
+      "M3 MacBook Air",
+      "MacBook Air M3"
+     ]
+    },
+    {
+     "name": "iMac 24-inch (M3)",
+     "aliases": [
+      "M3 iMac",
+      "iMac M3"
+     ]
+    },
+    {
+     "name": "iMac 24-inch (M4)",
+     "aliases": [
+      "M4 iMac",
+      "iMac M4"
+     ]
+    },
+    {
+     "name": "Mac mini (M4)",
+     "aliases": [
+      "M4 Mac mini",
+      "Mac mini M4",
+      "Mac mini 2024"
+     ]
+    },
+    {
+     "name": "MacBook Air 13-inch (M4)",
+     "aliases": [
+      "M4 MacBook Air",
+      "MacBook Air M4"
+     ]
+    },
+    {
+     "name": "Mac Studio (2025)",
+     "aliases": [
+      "Mac Studio M4 Max",
+      "Mac Studio M3 Ultra"
+     ]
+    },
+    {
+     "name": "MacBook Pro 14-inch (M5)",
+     "aliases": [
+      "M5 MacBook Pro",
+      "MacBook Pro M5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.apple.com/en-us/108052",
+     "path": "",
+     "why": "Apple's MacBook Pro model list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.apple.com/en-us/102869",
+     "path": "",
+     "why": "Apple's MacBook Air model list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+     "path": "",
+     "why": "timeline includes current models"
+    }
+   ]
+  },
+  {
+   "kind": "PowerPC G3 and G4 portables by variant",
+   "why": "MAME's Apple drivers centre on 68k and early PowerPC machines, and kernel trees use board identifiers instead of the names people used.",
+   "answers": [
+    {
+     "name": "PowerBook G3 Wallstreet",
+     "aliases": [
+      "Wallstreet PowerBook",
+      "PowerBook G3 Series"
+     ]
+    },
+    {
+     "name": "PowerBook G3 Lombard",
+     "aliases": [
+      "Lombard PowerBook",
+      "PowerBook G3 Bronze Keyboard"
+     ]
+    },
+    {
+     "name": "PowerBook G3 Pismo",
+     "aliases": [
+      "Pismo PowerBook",
+      "PowerBook G3 FireWire",
+      "PowerBook (FireWire)"
+     ]
+    },
+    {
+     "name": "PowerBook G4 12-inch",
+     "aliases": [
+      "12-inch PowerBook G4",
+      "PowerBook G4 12"
+     ]
+    },
+    {
+     "name": "PowerBook G4 17-inch",
+     "aliases": [
+      "17-inch PowerBook G4",
+      "PowerBook G4 17"
+     ]
+    },
+    {
+     "name": "PowerBook G4 Aluminum",
+     "aliases": [
+      "Aluminum PowerBook",
+      "AlBook",
+      "Aluminium PowerBook G4"
+     ]
+    },
+    {
+     "name": "iBook G3 Clamshell",
+     "aliases": [
+      "Clamshell iBook",
+      "iBook Clamshell"
+     ]
+    },
+    {
+     "name": "iBook G4",
+     "aliases": [
+      "Apple iBook G4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/powerpc/platforms/powermac/feature.c",
+     "why": "PowerMac board table with readable names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PowerBook_G3",
+     "path": "",
+     "why": "lists the G3 variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PowerBook_G4",
+     "path": "",
+     "why": "lists the G4 variants"
+    }
+   ]
+  },
+  {
+   "kind": "Apple server models",
+   "why": "Servers reuse desktop boards, so emulator and kernel sources fold them into the desktop, and neither wiki category covers servers.",
+   "answers": [
+    {
+     "name": "Workgroup Server 60",
+     "aliases": [
+      "Apple Workgroup Server 60",
+      "WGS 60"
+     ]
+    },
+    {
+     "name": "Workgroup Server 80",
+     "aliases": [
+      "Apple Workgroup Server 80",
+      "WGS 80"
+     ]
+    },
+    {
+     "name": "Workgroup Server 6150",
+     "aliases": [
+      "Apple Workgroup Server 6150",
+      "WGS 6150"
+     ]
+    },
+    {
+     "name": "Workgroup Server 8550",
+     "aliases": [
+      "Apple Workgroup Server 8550",
+      "WGS 8550"
+     ]
+    },
+    {
+     "name": "Workgroup Server 9150",
+     "aliases": [
+      "Apple Workgroup Server 9150",
+      "WGS 9150"
+     ]
+    },
+    {
+     "name": "Workgroup Server 9650",
+     "aliases": [
+      "Apple Workgroup Server 9650",
+      "WGS 9650"
+     ]
+    },
+    {
+     "name": "Macintosh Server G3",
+     "aliases": [
+      "Mac Server G3",
+      "Power Macintosh G3 Server"
+     ]
+    },
+    {
+     "name": "Xserve G5",
+     "aliases": [
+      "Apple Xserve G5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_Workgroup_Server",
+     "path": "",
+     "why": "lists the Workgroup Server models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Xserve",
+     "path": "",
+     "why": "lists Xserve generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+     "path": "",
+     "why": "timeline includes servers"
+    }
+   ]
+  },
+  {
+   "kind": "G3 and G4 desktops by edition nickname",
+   "why": "The sources name boards or whole families, while Apple and the press told these machines apart by case, colour or feature.",
+   "answers": [
+    {
+     "name": "Power Macintosh G3 Blue and White",
+     "aliases": [
+      "Blue and White G3",
+      "Power Mac G3 Blue & White",
+      "B&W G3"
+     ]
+    },
+    {
+     "name": "Power Macintosh G3 All-in-One",
+     "aliases": [
+      "Power Mac G3 All-in-One",
+      "Molar Mac"
+     ]
+    },
+    {
+     "name": "Power Mac G4 Quicksilver",
+     "aliases": [
+      "Quicksilver G4",
+      "Power Mac G4 (QuickSilver)"
+     ]
+    },
+    {
+     "name": "Power Mac G4 Mirrored Drive Doors",
+     "aliases": [
+      "Power Mac G4 MDD",
+      "MDD G4"
+     ]
+    },
+    {
+     "name": "Power Mac G4 Digital Audio",
+     "aliases": [
+      "Digital Audio G4",
+      "Power Mac G4 (Digital Audio)"
+     ]
+    },
+    {
+     "name": "iMac DV",
+     "aliases": [
+      "iMac G3 DV",
+      "iMac DV Special Edition"
+     ]
+    },
+    {
+     "name": "iMac G4",
+     "aliases": [
+      "iMac (Flat Panel)",
+      "Sunflower iMac",
+      "iLamp"
+     ]
+    },
+    {
+     "name": "iMac G5",
+     "aliases": [
+      "Apple iMac G5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Power_Mac_G4",
+     "path": "",
+     "why": "lists each G4 tower edition"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+     "path": "",
+     "why": "timeline separates the editions"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/powerpc/platforms/powermac/feature.c",
+     "why": "names G3 and G4 desktop boards"
+    }
+   ]
+  },
+  {
+   "kind": "Mid-1990s PowerPC portables and all-in-ones",
+   "why": "These sit between MAME's well-covered 68k Macs and the later machines kernel trees support, so few are listed individually.",
+   "answers": [
+    {
+     "name": "PowerBook 1400",
+     "aliases": [
+      "PowerBook 1400cs",
+      "PowerBook 1400c",
+      "Macintosh PowerBook 1400"
+     ]
+    },
+    {
+     "name": "PowerBook 2400c",
+     "aliases": [
+      "PowerBook 2400",
+      "Macintosh PowerBook 2400c"
+     ]
+    },
+    {
+     "name": "PowerBook 3400c",
+     "aliases": [
+      "PowerBook 3400",
+      "Macintosh PowerBook 3400c"
+     ]
+    },
+    {
+     "name": "PowerBook 5300",
+     "aliases": [
+      "PowerBook 5300cs",
+      "PowerBook 5300ce",
+      "Macintosh PowerBook 5300"
+     ]
+    },
+    {
+     "name": "PowerBook Duo 2300c",
+     "aliases": [
+      "Duo 2300c",
+      "PowerBook Duo 2300"
+     ]
+    },
+    {
+     "name": "Power Macintosh 5260",
+     "aliases": [
+      "Power Mac 5260"
+     ]
+    },
+    {
+     "name": "Power Macintosh 5500",
+     "aliases": [
+      "Power Mac 5500"
+     ]
+    },
+    {
+     "name": "Twentieth Anniversary Macintosh",
+     "aliases": [
+      "20th Anniversary Macintosh",
+      "TAM",
+      "20th Anniversary Mac"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+     "path": "",
+     "why": "timeline covers 1995-1998 models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PowerBook",
+     "path": "",
+     "why": "lists PowerBook models by generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Power_Macintosh",
+     "path": "",
+     "why": "lists Power Macintosh models"
+    }
+   ]
+  }
+ ]
+}

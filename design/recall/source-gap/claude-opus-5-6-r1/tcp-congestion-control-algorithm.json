@@ -1,0 +1,535 @@
+{
+ "cid": "tcp-congestion-control-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Classic research-paper algorithms never merged into a kernel (1989-2010)",
+   "why": "Kernel trees list only shipped modules and the Wikipedia page covers a selection, so simulation- and testbed-only TCP variants are missing.",
+   "answers": [
+    {
+     "name": "TCP Africa",
+     "aliases": [
+      "TCP-Africa",
+      "Adaptive and Fair Rapid Increase Rule for Scalable TCP"
+     ]
+    },
+    {
+     "name": "TCP Fusion",
+     "aliases": [
+      "TCP-Fusion"
+     ]
+    },
+    {
+     "name": "TCP Libra",
+     "aliases": [
+      "TCP-Libra"
+     ]
+    },
+    {
+     "name": "TCP Adaptive Reno",
+     "aliases": [
+      "TCP-AReno",
+      "ARENO",
+      "Adaptive Reno"
+     ]
+    },
+    {
+     "name": "TCP DUAL",
+     "aliases": [
+      "DUAL"
+     ]
+    },
+    {
+     "name": "Tri-S",
+     "aliases": [
+      "TCP Tri-S",
+      "Slow Start and Search"
+     ]
+    },
+    {
+     "name": "CARD",
+     "aliases": [
+      "Congestion Avoidance using Round-trip Delay"
+     ]
+    },
+    {
+     "name": "Sync-TCP",
+     "aliases": [
+      "Sync TCP"
+     ]
+    },
+    {
+     "name": "PERT",
+     "aliases": [
+      "Probabilistic Early Response TCP"
+     ]
+    },
+    {
+     "name": "Vegas-A",
+     "aliases": [
+      "TCP Vegas-A"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc6297.txt",
+     "path": "",
+     "why": "Survey RFC that names many delay-based research variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=tcp%20congestion%20control&h=1000&format=json",
+     "path": "",
+     "why": "Paper titles naming TCP variants"
+    }
+   ]
+  },
+  {
+   "kind": "Machine-learned and online-optimised algorithms",
+   "why": "These live in research papers and user-space prototypes, not in the net/ipv4 or FreeBSD module directories.",
+   "answers": [
+    {
+     "name": "Remy",
+     "aliases": [
+      "RemyCC",
+      "TCP ex Machina"
+     ]
+    },
+    {
+     "name": "PCC Allegro",
+     "aliases": [
+      "PCC",
+      "Performance-oriented Congestion Control"
+     ]
+    },
+    {
+     "name": "PCC Vivace",
+     "aliases": [
+      "Vivace"
+     ]
+    },
+    {
+     "name": "Aurora",
+     "aliases": [
+      "PCC-RL"
+     ]
+    },
+    {
+     "name": "Orca",
+     "aliases": [
+      "TCP Orca"
+     ]
+    },
+    {
+     "name": "Indigo",
+     "aliases": []
+    },
+    {
+     "name": "Sage",
+     "aliases": []
+    },
+    {
+     "name": "Astraea",
+     "aliases": []
+    },
+    {
+     "name": "QTCP",
+     "aliases": [
+      "Q-learning TCP"
+     ]
+    },
+    {
+     "name": "DeepCC",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "StanfordSNR/pantheon",
+     "path": "src/wrappers",
+     "why": "One wrapper per tested scheme, including PCC, Vivace and Indigo"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=congestion%20control%20learning&h=1000&format=json",
+     "path": "",
+     "why": "Titles of learned congestion control papers"
+    }
+   ]
+  },
+  {
+   "kind": "Wireless, cellular and satellite variants",
+   "why": "Mobile and satellite research produced mostly simulator or handset prototypes, while the kernel sources keep only a few such as Westwood, Veno and Hybla.",
+   "answers": [
+    {
+     "name": "TCP Peach",
+     "aliases": [
+      "TCP-Peach"
+     ]
+    },
+    {
+     "name": "TCP Peach+",
+     "aliases": [
+      "TCP-Peach+"
+     ]
+    },
+    {
+     "name": "TCP Jersey",
+     "aliases": [
+      "TCP-Jersey"
+     ]
+    },
+    {
+     "name": "TCP New Jersey",
+     "aliases": [
+      "TCP-New Jersey"
+     ]
+    },
+    {
+     "name": "JTCP",
+     "aliases": [
+      "Jitter-based TCP"
+     ]
+    },
+    {
+     "name": "TCP CERL",
+     "aliases": [
+      "CERL",
+      "Congestion control Enhancement for Random Loss"
+     ]
+    },
+    {
+     "name": "TCP Noordwijk",
+     "aliases": [
+      "TCP-Noordwijk"
+     ]
+    },
+    {
+     "name": "PropRate",
+     "aliases": []
+    },
+    {
+     "name": "ExLL",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=tcp%20wireless&h=1000&format=json",
+     "path": "",
+     "why": "Titles of wireless TCP papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=tcp%20satellite&h=1000&format=json",
+     "path": "",
+     "why": "Titles of satellite TCP papers"
+    }
+   ]
+  },
+  {
+   "kind": "Data-centre research algorithms after DCTCP",
+   "why": "Operators and academics published these as papers or private deployments, so upstream module directories show little beyond DCTCP.",
+   "answers": [
+    {
+     "name": "D2TCP",
+     "aliases": [
+      "Deadline-Aware Datacenter TCP",
+      "D²TCP"
+     ]
+    },
+    {
+     "name": "L2DCT",
+     "aliases": [
+      "Low Latency Data Center Transport"
+     ]
+    },
+    {
+     "name": "Swift",
+     "aliases": [
+      "Google Swift"
+     ]
+    },
+    {
+     "name": "PowerTCP",
+     "aliases": [
+      "Power TCP"
+     ]
+    },
+    {
+     "name": "TCP-Bolt",
+     "aliases": [
+      "TCP Bolt"
+     ]
+    },
+    {
+     "name": "DX",
+     "aliases": []
+    },
+    {
+     "name": "GEMINI",
+     "aliases": [
+      "Gemini congestion control"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=datacenter%20congestion%20control&h=1000&format=json",
+     "path": "",
+     "why": "Titles of data-centre congestion control papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=data%20center%20tcp&h=1000&format=json",
+     "path": "",
+     "why": "Titles of data-centre TCP variants"
+    }
+   ]
+  },
+  {
+   "kind": "Coupled algorithms for Multipath TCP",
+   "why": "They shipped in the out-of-tree MPTCP kernel's net/mptcp directory, not in the harvested net/ipv4 listing.",
+   "answers": [
+    {
+     "name": "LIA",
+     "aliases": [
+      "Linked Increases Algorithm",
+      "MPTCP coupled",
+      "RFC 6356"
+     ]
+    },
+    {
+     "name": "OLIA",
+     "aliases": [
+      "Opportunistic Linked Increases Algorithm"
+     ]
+    },
+    {
+     "name": "BALIA",
+     "aliases": [
+      "Balanced Linked Adaptation"
+     ]
+    },
+    {
+     "name": "wVegas",
+     "aliases": [
+      "Weighted Vegas",
+      "MPTCP wVegas"
+     ]
+    },
+    {
+     "name": "EWTCP",
+     "aliases": [
+      "Equally-Weighted TCP"
+     ]
+    },
+    {
+     "name": "XMP",
+     "aliases": [
+      "Explicit Multipath congestion control"
+     ]
+    },
+    {
+     "name": "MPCC",
+     "aliases": [
+      "Multipath PCC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "multipath-tcp/mptcp",
+     "path": "net/mptcp",
+     "why": "Holds the coupled, OLIA, BALIA and wVegas modules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multipath_TCP",
+     "path": "",
+     "why": "Discusses the MPTCP congestion control algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=multipath%20tcp%20congestion&h=1000&format=json",
+     "path": "",
+     "why": "Titles of multipath congestion control papers"
+    }
+   ]
+  },
+  {
+   "kind": "Low-priority and background transports beyond TCP-LP",
+   "why": "Mainline Linux carries only TCP-LP, while the others came from papers, IETF documents, and Microsoft or Apple stacks.",
+   "answers": [
+    {
+     "name": "LEDBAT",
+     "aliases": [
+      "Low Extra Delay Background Transport",
+      "RFC 6817"
+     ]
+    },
+    {
+     "name": "LEDBAT++",
+     "aliases": [
+      "LEDBAT plus plus"
+     ]
+    },
+    {
+     "name": "TCP Nice",
+     "aliases": [
+      "TCP-Nice"
+     ]
+    },
+    {
+     "name": "4CP",
+     "aliases": [
+      "Competitive and Considerate Congestion Control"
+     ]
+    },
+    {
+     "name": "NF-TCP",
+     "aliases": [
+      "Network Friendly TCP"
+     ]
+    },
+    {
+     "name": "PCC Proteus",
+     "aliases": [
+      "Proteus",
+      "Proteus-S"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc6297.txt",
+     "path": "",
+     "why": "Survey of lower-than-best-effort transports"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu/bsd/netinet",
+     "path": "",
+     "why": "Apple's TCP modules, including LEDBAT"
+    }
+   ]
+  },
+  {
+   "kind": "Recent model-based and delay-based designs",
+   "why": "They are newer than most mainline modules and live in vendor branches or paper repositories.",
+   "answers": [
+    {
+     "name": "BBRv3",
+     "aliases": [
+      "BBR3",
+      "TCP BBRv3"
+     ]
+    },
+    {
+     "name": "Copa",
+     "aliases": [
+      "TCP Copa"
+     ]
+    },
+    {
+     "name": "Nimbus",
+     "aliases": []
+    },
+    {
+     "name": "TCP LoLa",
+     "aliases": [
+      "LoLa"
+     ]
+    },
+    {
+     "name": "TCP Prague",
+     "aliases": [
+      "Prague"
+     ]
+    },
+    {
+     "name": "ABC",
+     "aliases": [
+      "Accel-Brake Control"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google/bbr",
+     "path": "",
+     "why": "Google's BBR releases, with v3 documented"
+    },
+    {
+     "kind": "github",
+     "ref": "L4STeam/linux",
+     "path": "net/ipv4",
+     "why": "L4S kernel tree with the Prague module"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=delay-based%20congestion%20control&h=1000&format=json",
+     "path": "",
+     "why": "Titles of delay-based designs"
+    }
+   ]
+  },
+  {
+   "kind": "Community out-of-tree Linux modules and BBR forks",
+   "why": "Hobbyist and VPS-tuning modules are distributed through personal GitHub repositories and never reach mainline or Wikipedia.",
+   "answers": [
+    {
+     "name": "TCP Brutal",
+     "aliases": [
+      "Brutal",
+      "tcp-brutal"
+     ]
+    },
+    {
+     "name": "BBRplus",
+     "aliases": [
+      "BBR Plus",
+      "bbrplus"
+     ]
+    },
+    {
+     "name": "BBR Tsunami",
+     "aliases": [
+      "tcp_tsunami",
+      "Tsunami"
+     ]
+    },
+    {
+     "name": "BBR nanqinlang",
+     "aliases": [
+      "tcp_nanqinlang",
+      "nanqinlang"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ylx2016/Linux-NetSpeed",
+     "path": "",
+     "why": "Installer script offering several BBR forks"
+    },
+    {
+     "kind": "github",
+     "ref": "apernet/tcp-brutal",
+     "path": "",
+     "why": "The Brutal kernel module"
+    }
+   ]
+  }
+ ]
+}

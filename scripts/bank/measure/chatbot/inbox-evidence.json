@@ -23,6 +23,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Aider": [
+  {
+   "source": "github:e2b-dev/awesome-ai-agents README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:sourcegraph/awesome-code-ai README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aider chat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Albert One": [
   {
    "source": "https://en.wikipedia.org/wiki/Albert_One",
@@ -73,6 +93,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Anima": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Anima AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anna": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ask Anna, IKEA Anna",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apertus": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
@@ -85,6 +121,52 @@
    "text": "Apertus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Aria": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Opera Aria",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ask Anna": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IKEA Anna",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ask Jenn": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Chatbot",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Alaska Airlines Jenn, Jenn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Aura": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Movistar Aura, Telefónica Aura",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AutoTutor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Auto Tutor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BINA48": [
@@ -138,6 +220,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Brother Jerome": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loebner_Prize",
+   "text": "Brother Jerome",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BuddhaBot": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
@@ -173,6 +263,14 @@
    "text": "CALO",
    "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "CLOVA X": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HyperCLOVA X, Naver CLOVA X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CarynAI": [
@@ -267,6 +365,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Chip Vivant": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Loebner_Prize",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Claude": [
   {
    "source": "https://en.wikipedia.org/wiki/Claude_Mythos",
@@ -281,6 +393,18 @@
    "text": "Claude Code",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:sourcegraph/awesome-code-ai README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Claude Cowork": [
@@ -291,12 +415,36 @@
    "when": "2026-12-20"
   }
  ],
+ "Cline": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Claude Dev",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cluely": [
   {
    "source": "https://en.wikipedia.org/wiki/Cluely",
    "text": "American AI assistant company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Converse": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loebner_Prize",
+   "text": "Converse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cora": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NatWest Cora, RBS Cora",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Devin AI": [
@@ -307,6 +455,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Djingo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Orange Djingo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Do-Much-More": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loebner_Prize",
+   "text": "Do-Much-More",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DoNotPay": [
   {
    "source": "https://en.wikipedia.org/wiki/DoNotPay",
@@ -315,12 +479,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Duck.ai": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DuckDuckGo AI Chat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Duer": [
   {
    "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
    "text": "Duer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DuerOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Baidu DuerOS, Xiaodu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ed": [
@@ -339,6 +519,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Einstein Copilot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Salesforce Einstein Copilot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Elbot": [
   {
    "source": "model memory",
@@ -347,12 +535,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Ella": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loebner_Prize",
+   "text": "Ella",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ElliQ": [
   {
    "source": "https://en.wikipedia.org/wiki/ElliQ",
    "text": "AI-powered companion robot",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ellie": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SimSensei, USC ICT Ellie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Emma": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called USCIS Emma",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Eno": [
@@ -383,6 +595,14 @@
    "text": "Evi",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fargo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wells Fargo Fargo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fred": [
@@ -439,6 +659,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Gemini Code Assist": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Duet AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Genspark": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
@@ -452,6 +680,42 @@
    "under": "Wikipedia Category:Chatbots (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GitHub Copilot": [
+  {
+   "source": "github:e2b-dev/awesome-ai-agents README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:GitHub Copilot",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Copilot Chat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GitHub Copilot Chat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Copilot Chat, GitHub Copilot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GitLab Duo Chat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GitLab Duo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Google Gemini": [
@@ -490,6 +754,14 @@
    "text": "Harvey",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HeX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loebner_Prize",
+   "text": "HeX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Humane AI Pin": [
@@ -532,6 +804,14 @@
    "when": "2026-12-07"
   }
  ],
+ "JUPITER": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MIT Jupiter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Jasper": [
   {
    "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
@@ -569,6 +849,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Jenn": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Virtual_assistant",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Alaska Airlines Jenn, Ask Jenn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Jibo": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
@@ -577,12 +871,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Joule": [
+  {
+   "source": "wiki:Joule (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SAP Joule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Julia": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Julie": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amtrak Julie, Ask Julie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Kagi Assistant": [
@@ -599,6 +915,28 @@
    "text": "https://github.com/kalliope-project",
    "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Khoj": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Khoj AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kindroid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Kruti": [
@@ -650,6 +988,20 @@
    "text": "Voice-enabled smart speaker developed by Lenovo",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Leon": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Leon AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lumo": [
@@ -931,6 +1283,14 @@
    "when": "2026-12-07"
   }
  ],
+ "PC Therapist": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loebner_Prize",
+   "text": "PC Therapist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Perplexity": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
@@ -991,6 +1351,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Rufus": [
+  {
+   "source": "wiki:Rufus (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amazon Rufus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ruuh": [
   {
    "source": "model memory",
@@ -1007,6 +1381,20 @@
    "when": "2026-12-07"
   }
  ],
+ "SHRDLU": [
+  {
+   "source": "wiki:SHRDLU",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SILVIA": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
@@ -1015,12 +1403,50 @@
    "when": "2026-12-07"
   }
  ],
+ "SUSI.AI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SUSI, SUSI AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sergeant STAR": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
    "text": "SGT STAR",
    "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Slackbot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Slack bot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sourcegraph Cody": [
+  {
+   "source": "github:sourcegraph/awesome-code-ai README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cody",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SparkDesk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Xinghuo, iFlytek Spark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Speaktoit Assistant": [
@@ -1045,6 +1471,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Suzette": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Loebner_Prize",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TRAINS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TRAINS-95",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Talkie": [
   {
    "source": "https://en.wikipedia.org/wiki/Talkie_%28language_model%29",
@@ -1065,6 +1513,14 @@
    "text": "Tencent Yuanbao",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tess": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called X2AI Tess",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tmall Genie": [
@@ -1142,6 +1598,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Xiao AI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Xiao Ai Tongxue, XiaoAI, XiaoAi, Xiaoai, 小爱同学",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Xiaoi": [
   {
    "source": "https://en.wikipedia.org/wiki/Xiao-i",
@@ -1156,6 +1620,22 @@
    "text": "Virtual assistant",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Youper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "iFlytek Spark": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SparkDesk, Xinghuo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

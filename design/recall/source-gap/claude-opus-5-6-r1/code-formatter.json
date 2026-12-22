@@ -1,0 +1,476 @@
+{
+ "cid": "code-formatter",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Historical pretty-printers (1970s to 1990s)",
+   "why": "The formatter list comes from a modern Neovim plugin, which only wires up tools people still install and run today.",
+   "answers": [
+    {
+     "name": "cb",
+     "aliases": [
+      "C beautifier",
+      "Unix cb"
+     ]
+    },
+    {
+     "name": "pxp",
+     "aliases": [
+      "Berkeley Pascal pretty-printer"
+     ]
+    },
+    {
+     "name": "bcpp",
+     "aliases": [
+      "C++ beautifier"
+     ]
+    },
+    {
+     "name": "NEATER2",
+     "aliases": [
+      "Neater 2"
+     ]
+    },
+    {
+     "name": "GRINDEF",
+     "aliases": [
+      "grind",
+      "Lisp grindef"
+     ]
+    },
+    {
+     "name": "GreatCode",
+     "aliases": [
+      "GC GreatCode"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pretty-printing",
+     "path": "",
+     "why": "history of pretty-printers, including early Lisp and PL/I tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Indent_(Unix)",
+     "path": "",
+     "why": "indent and related C formatters"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and IDE-extension formatters, mainly .NET",
+   "why": "The plugin calls command-line filters, so tools shipped as Visual Studio extensions or paid products are left out.",
+   "answers": [
+    {
+     "name": "CodeMaid",
+     "aliases": [
+      "Code Maid"
+     ]
+    },
+    {
+     "name": "ReSharper",
+     "aliases": [
+      "CleanupCode",
+      "JetBrains ReSharper",
+      "ReSharper command line tools"
+     ]
+    },
+    {
+     "name": "XAML Styler",
+     "aliases": [
+      "XamlStyler",
+      "xstyler"
+     ]
+    },
+    {
+     "name": "NArrange",
+     "aliases": []
+    },
+    {
+     "name": "dotnet-format",
+     "aliases": [
+      "dotnet format"
+     ]
+    },
+    {
+     "name": "CodeRush",
+     "aliases": [
+      "DevExpress CodeRush"
+     ]
+    },
+    {
+     "name": "PolyStyle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "lists .NET code tools and style extensions"
+    },
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "formatters grouped by language"
+    }
+   ]
+  },
+  {
+   "kind": "Java and Scala formatters run from builds or IDEs",
+   "why": "Build plugins and older Java products are not standalone editor filters, so an editor plugin's directory omits them.",
+   "answers": [
+    {
+     "name": "Spotless",
+     "aliases": [
+      "diffplug spotless"
+     ]
+    },
+    {
+     "name": "Jalopy",
+     "aliases": [
+      "Triemax Jalopy"
+     ]
+    },
+    {
+     "name": "Jindent",
+     "aliases": []
+    },
+    {
+     "name": "spring-javaformat",
+     "aliases": [
+      "Spring Java Format"
+     ]
+    },
+    {
+     "name": "Scalariform",
+     "aliases": []
+    },
+    {
+     "name": "prettier-java",
+     "aliases": [
+      "prettier-plugin-java"
+     ]
+    },
+    {
+     "name": "formatter-maven-plugin",
+     "aliases": [
+      "Maven formatter plugin"
+     ]
+    },
+    {
+     "name": "Eclipse JDT formatter",
+     "aliases": [
+      "Eclipse formatter",
+      "Eclipse code formatter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "diffplug/spotless",
+     "path": "plugin-gradle/README.md",
+     "why": "enumerates the formatters it runs per language"
+    },
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "lists Java code tools"
+    }
+   ]
+  },
+  {
+   "kind": "SQL formatters from database tool vendors and online services",
+   "why": "The plugin covers open-source SQL command-line tools, not Windows add-ins or web formatters.",
+   "answers": [
+    {
+     "name": "SQL Prompt",
+     "aliases": [
+      "Redgate SQL Prompt"
+     ]
+    },
+    {
+     "name": "Poor Man's T-SQL Formatter",
+     "aliases": [
+      "PoorMansTSqlFormatter",
+      "Poor SQL",
+      "poorsql"
+     ]
+    },
+    {
+     "name": "ApexSQL Refactor",
+     "aliases": [
+      "ApexSQL"
+     ]
+    },
+    {
+     "name": "SQLinForm",
+     "aliases": [
+      "SQL in Form"
+     ]
+    },
+    {
+     "name": "Instant SQL Formatter",
+     "aliases": [
+      "dpriver"
+     ]
+    },
+    {
+     "name": "dbForge SQL Complete",
+     "aliases": [
+      "SQL Complete"
+     ]
+    },
+    {
+     "name": "sqlparse",
+     "aliases": [
+      "sqlformat"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "may have a SQL section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/sql-formatter",
+     "path": "",
+     "why": "projects tagged as SQL formatters"
+    }
+   ]
+  },
+  {
+   "kind": "Pascal, Ada, Fortran, ABAP, VBA and MATLAB formatters",
+   "why": "These languages are mostly written in their own vendor IDEs, so Neovim users rarely contribute their formatters.",
+   "answers": [
+    {
+     "name": "JEDI Code Format",
+     "aliases": [
+      "JCF",
+      "Jedi Code Formatter"
+     ]
+    },
+    {
+     "name": "ptop",
+     "aliases": [
+      "Free Pascal ptop"
+     ]
+    },
+    {
+     "name": "pasfmt",
+     "aliases": []
+    },
+    {
+     "name": "gnatpp",
+     "aliases": [
+      "GNAT pretty-printer",
+      "gnat pretty"
+     ]
+    },
+    {
+     "name": "GNATformat",
+     "aliases": [
+      "gnatformat"
+     ]
+    },
+    {
+     "name": "ABAP Pretty Printer",
+     "aliases": [
+      "SAP Pretty Printer"
+     ]
+    },
+    {
+     "name": "ABAP cleaner",
+     "aliases": [
+      "abap-cleaner"
+     ]
+    },
+    {
+     "name": "Smart Indenter",
+     "aliases": [
+      "VBA Smart Indenter"
+     ]
+    },
+    {
+     "name": "MBeautifier",
+     "aliases": [
+      "MATLAB beautifier"
+     ]
+    },
+    {
+     "name": "SPAG",
+     "aliases": [
+      "plusFORT SPAG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Fr0sT-Brutal/awesome-pascal",
+     "path": "README.md",
+     "why": "lists Pascal and Delphi tools"
+    },
+    {
+     "kind": "github",
+     "ref": "ohenley/awesome-ada",
+     "path": "README.md",
+     "why": "lists Ada tools"
+    },
+    {
+     "kind": "github",
+     "ref": "lassik/emacs-format-all-the-code",
+     "path": "format-all.el",
+     "why": "formatter table covering many languages"
+    }
+   ]
+  },
+  {
+   "kind": "Older web formatters for HTML, CSS and JavaScript",
+   "why": "Most were abandoned once Prettier took over, before the plugin's list was started.",
+   "answers": [
+    {
+     "name": "HTML Tidy",
+     "aliases": [
+      "tidy",
+      "tidy-html5"
+     ]
+    },
+    {
+     "name": "CSScomb",
+     "aliases": [
+      "csscomb.js"
+     ]
+    },
+    {
+     "name": "CSSTidy",
+     "aliases": [
+      "CSS Tidy"
+     ]
+    },
+    {
+     "name": "esformatter",
+     "aliases": []
+    },
+    {
+     "name": "Pretty Diff",
+     "aliases": [
+      "prettydiff"
+     ]
+    },
+    {
+     "name": "jsfmt",
+     "aliases": []
+    },
+    {
+     "name": "perfectionist",
+     "aliases": [
+      "postcss perfectionist"
+     ]
+    },
+    {
+     "name": "cssbeautify",
+     "aliases": [
+      "CSS Beautify"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Glavin001/atom-beautify",
+     "path": "src/beautifiers",
+     "why": "one file per beautifier from the Atom era"
+    },
+    {
+     "kind": "github",
+     "ref": "sbdchd/neoformat",
+     "path": "autoload/neoformat/formatters",
+     "why": "older per-language formatter definitions"
+    }
+   ]
+  },
+  {
+   "kind": "Superseded formatters for scripting and functional languages",
+   "why": "A maintained plugin lists the current choice per language, so discontinued or displaced predecessors are often absent.",
+   "answers": [
+    {
+     "name": "brittany",
+     "aliases": [
+      "Haskell brittany"
+     ]
+    },
+    {
+     "name": "Floskell",
+     "aliases": []
+    },
+    {
+     "name": "refmt",
+     "aliases": [
+      "Reason refmt"
+     ]
+    },
+    {
+     "name": "PythonTidy",
+     "aliases": [
+      "Python Tidy"
+     ]
+    },
+    {
+     "name": "phptidy",
+     "aliases": [
+      "PHP Tidy"
+     ]
+    },
+    {
+     "name": "PHP_Beautifier",
+     "aliases": [
+      "PHP Beautifier"
+     ]
+    },
+    {
+     "name": "JuliaFormatter",
+     "aliases": [
+      "JuliaFormatter.jl"
+     ]
+    },
+    {
+     "name": "formatR",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sbdchd/neoformat",
+     "path": "autoload/neoformat/formatters",
+     "why": "keeps many older formatters per language"
+    },
+    {
+     "kind": "github",
+     "ref": "dense-analysis/ale",
+     "path": "supported-tools.md",
+     "why": "lists linters and fixers by language, including older ones"
+    },
+    {
+     "kind": "github",
+     "ref": "lassik/emacs-format-all-the-code",
+     "path": "format-all.el",
+     "why": "independent formatter table from the Emacs side"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,745 @@
+# Missed-guess triage: 2026-12-22-lists-b0-sigint.md (2026-12-22)
+
+## sigint-codename · Name a leaked NSA or GCHQ program codename
+
+- CONVEYANCE (×1): **in the Inbox only: still rejected in play until promoted**
+- FALLOUT (×1): **in the Inbox only: still rejected in play until promoted**
+- Gold Phone (×1): **in the Inbox only: still rejected in play until promoted**
+- PATTERNTRACER (×1): **in the Inbox only: still rejected in play until promoted**
+- SPINALTAP (×1): **in the Inbox only: still rejected in play until promoted**
+- TORUS (×1): **in the Inbox only: still rejected in play until promoted**
+- "About our Services" (×1): not an answer: This is generic website page text, not a codename for any NSA or GCHQ program.
+- "Anonoymous Travel" (×1): **to the Inbox** (judge unsure) as Anonoymous Travel (heisenbug): I don't recognise this as a documented NSA or GCHQ codename, so it goes to review.
+- "Anonymous Living" (×1): **to the Inbox** (judge unsure) as Anonymous Living (heisenbug): I don't recognise this as a leaked NSA or GCHQ codename; it reads as a hacktivist-style phrase rather than a program name.
+- "DHD Multimedia Gallery (×1): not an answer: DHD Multimedia Gallery is a Joomla photo-gallery extension, not an NSA or GCHQ surveillance, hacking or code-breaking program.
+- "Extradition" (×1): not an answer: It is an ordinary English word and not a known leaked NSA or GCHQ program codename.
+- "Inner workings of a top-secret spy program" (×1): not an answer: This is a descriptive phrase, not a codename of any NSA or GCHQ program.
+- "NSA Spying How It Works" (×1): not an answer: This is a descriptive article or page title about NSA surveillance, not the codename of a leaked program.
+- "New Identity" (×1): not an answer: A generic phrase (as in witness-protection or identity-change contexts), not a named NSA or GCHQ surveillance, hacking or code-breaking program.
+- "PRISM-Proof Security Considerations" (×1): not an answer: This is a document or page title that uses PRISM as an adjective, not the codename of an NSA or GCHQ program.
+- "Pr Management" (×1): not an answer: This is a fragment of the expansion of PRISM's acronym (Planning tool for Resource, Integration, Synchronization, and Management), not the codename itself.
+- "Social Rebranding" (×1): **to the Inbox** (judge unsure) as Social Rebranding (heisenbug): I don't recognise this as a codename from leaked NSA or GCHQ documents, and it reads more like a business phrase, so it needs reviewer checking.
+- "Surveillance Self-Defense" (×1): not an answer: Surveillance Self-Defense is an EFF privacy guide, not a leaked NSA or GCHQ program codename.
+- "The Government Is Profiling You" (×1): not an answer: This is a descriptive phrase, not a codename for any NSA or GCHQ program.
+- "Top Secret America" (×1): not an answer: It is the title of a 2010 Washington Post investigation and book about the US intelligence and security apparatus, not a leaked NSA or GCHQ program codename.
+- "Treaty Transfer" (×1): **to the Inbox** (judge unsure) as Treaty Transfer (heisenbug): I don't recognise this as a leaked NSA or GCHQ codename, so it needs reviewer checking.
+- "United States of Secrets (×1): not an answer: It is the title of a 2014 PBS Frontline documentary about the NSA leaks, not a codename for an NSA or GCHQ program or tool.
+- "What is known about NSA's PRISM program" (×1): not an answer: This is a question phrase rather than a codename, though it contains PRISM, which is a valid answer on its own.
+- 099B 853D 487D B2E9 576F DF71 B46B 4EF8 3656 EE20 (×1): **to the Inbox** (judge unsure) as 099B 853D 487D B2E9 576F DF71 B46B 4EF8 3656 EE20 (heisenbug): the judge's reply stayed malformed for this one name
+- 2001-2007 NSA warrantless surveillance (×1): not an answer: A date range plus a description of a program, not a codename.
+- 2013–present (×1): not an answer: A date range, not a codename.
+- ABC News (×1): not an answer: A news organisation, not a program codename.
+- ACLU v. Clapper (×1): not an answer: A court case name, not a program codename.
+- ACLU v. NSA (×1): not an answer: A court case name, not a program codename.
+- ANT catalog (×1): not an answer: Names a leaked catalog document and its unit, not a single program or tool codename.
+- AOL (×1): not an answer: A company, not an NSA or GCHQ program codename.
+- ARGON (×1): **to the Inbox** as ARGON (race): A GCHQ decryption capability revealed in the 2013 Snowden documents, alongside BULLRUN and EDGEHILL.
+- ASD (×1): not an answer: Australian Signals Directorate is an agency name, not a codename, and it is not NSA or GCHQ.
+- ASD CSE GCSB GCHQ NSA BND BSSN CNI DIH DGSE (×1): not an answer: A list of agency abbreviations, not a program codename.
+- ASIO (×1): not an answer: Australian Security Intelligence Organisation is an agency name, not a program codename.
+- AT&T's very rare Security-Plus Telephone (×1): not an answer: A joke phrase describing a telephone product, not a leaked NSA or GCHQ codename.
+- Abbreviations and Acronyms (×1): not an answer: Page text, not a codename.
+- About (×1): not an answer: Page text, not a codename.
+- About Intel (×1): not an answer: Page text about a company, not a codename.
+- Affected organizations (×1): not an answer: Page text, not a codename.
+- Agencies (×1): not an answer: A generic word for agencies, not a codename.
+- Ai Weiwei (×1): not an answer: A person's name, not a program codename.
+- Air Force One (×1): not an answer: A presidential aircraft, not an NSA or GCHQ program.
+- Al Qaeda (×1): not an answer: A militant organisation, not a codename.
+- Alan Rusbridger (×1): not an answer: A journalist's name, not a codename.
+- Alaska Mission Operations Center (×1): not an answer: An NSA facility name, which the prompt excludes.
+- Amash–Conyers Amendment (×1): not an answer: A piece of legislation, not a codename.
+- American Civil Liberties Union (×1): not an answer: An advocacy organisation, not a codename.
+- Angela Merkel (×1): not an answer: A person's name, not a codename.
+- Apple (×1): not an answer: A company name, not a program codename.
+- April (×1): not an answer: A month, not a codename.
+- April 14 (×1): not an answer: A date, not a codename.
+- April 15 (×1): not an answer: A date, not a codename.
+- April 2 (×1): not an answer: A date, not a codename.
+- Asylum in Russia (×1): not an answer: A political topic, not a codename.
+- Atom (×1): **to the Inbox** (judge unsure) as Atom (heisenbug): I cannot confirm whether ATOM was a leaked NSA or GCHQ program codename, so it goes to review.
+- Attorney General (×1): not an answer: A government office, not a surveillance or code-breaking program codename.
+- August (×1): not an answer: Not a program codename; it reads as a month or a date.
+- August 16 (×1): not an answer: A date, not a program codename.
+- August 18 (×1): not an answer: A date, not a program codename.
+- Australian Minister of Foreign Affairs (×1): not an answer: A government post, not a program codename.
+- Austria (×1): not an answer: A country, not a program codename.
+- Awards and honors (×1): not an answer: Page text, not a program codename.
+- BATON (×1): **to the Inbox** (judge unsure) as BATON (race): Could be a leaked NSA or GCHQ codename, but I cannot confirm it from memory.
+- BIGOT (×1): not an answer: A classification or handling caveat, which the question excludes.
+- BLACKBOOK (×1): **to the Inbox** (judge unsure) as BLACKBOOK (heisenbug): Possibly a leaked NSA system name, but I cannot confirm it.
+- BND (×1): not an answer: German intelligence service, not NSA or GCHQ.
+- BND Codewords and Abbreviations (×1): not an answer: A German BND document title, not an NSA or GCHQ program.
+- BND-Selectors (×1): not an answer: German BND surveillance selectors, not an NSA or GCHQ program.
+- BSSN (×1): not an answer: Indonesian cyber agency, not NSA or GCHQ.
+- BYEMAN (×1): not an answer: A US classification compartment, excluded by the question.
+- Barack Obama (×1): not an answer: A person, not a program codename.
+- Barton Gellman (×1): not an answer: A journalist, not a program codename.
+- Berlin (×1): not an answer: A city, not a program codename.
+- Bill Studeman (×1): not an answer: A person, not a program codename.
+- BlackBerry (×1): not an answer: A company and product, not a program codename.
+- Blogger (×1): not an answer: A Google service, not a program codename.
+- Bob Carr (×1): not an answer: A person, not a program codename.
+- Bobby Ray Inman (×1): not an answer: A person, not a program codename.
+- Boeing (×1): not an answer: A company, not a program codename.
+- Books (×1): not an answer: Page text, not a program codename.
+- Boston Marathon bombing (×1): not an answer: A 2013 terrorist attack, not a surveillance or code-breaking program.
+- Brazil (×1): not an answer: A country, not a program or tool.
+- Britain (×1): not an answer: A country, not a program or tool.
+- Bush Administration (×1): not an answer: A US government administration, not a program.
+- Business Insider (×1): not an answer: A news publication, not a program.
+- CATALYST (×1): **to the Inbox** (judge unsure) as CATALYST (race): Possibly a leaked NSA or GCHQ system name, but I cannot confirm it from the leaked documents, so a reviewer should check.
+- CIA (×1): not an answer: An agency, and CIA programs are excluded.
+- CIA Codewords and Abbreviations (×1): not an answer: A CIA document, and CIA material is excluded.
+- CIA cryptonym (×1): not an answer: A generic concept for CIA codenames, and CIA material is excluded.
+- CISEN (×1): not an answer: The Mexican intelligence agency, not NSA or GCHQ.
+- CNI (×1): not an answer: The Italian intelligence service, not NSA or GCHQ.
+- CNIL (×1): not an answer: The French data protection authority, not a surveillance program.
+- CNN (×1): not an answer: A news network, not a program.
+- CPI (×1): not an answer: An economic index or unrelated acronym, not an NSA or GCHQ program.
+- CSE (×1): not an answer: The Canadian Communications Security Establishment, an agency rather than a codename.
+- CSE Codewords and Abbreviations (×1): not an answer: A Canadian document, not an NSA or GCHQ program.
+- CSEC (×1): not an answer: The Canadian signals intelligence agency, not NSA or GCHQ.
+- CSS (×1): not an answer: The NSA's Central Security Service or Cascading Style Sheets, neither a program codename.
+- CSSG (×1): not an answer: Not a recognised NSA or GCHQ program codename.
+- CYBERCOM (×1): not an answer: US Cyber Command, a military organisation rather than a leaked program codename.
+- Cablegate (×1): not an answer: A WikiLeaks diplomatic cables leak, not an NSA or GCHQ program.
+- Calcalist (×1): not an answer: An Israeli business newspaper, not a program.
+- Canada (×1): not an answer: A country, not a program or tool.
+- Center for Internet and Society (×1): not an answer: A research organisation, not a program.
+- Center on National Security and the Law (×1): not an answer: A legal research centre, not a program.
+- Central Monitoring System (×1): not an answer: India's interception system, not an NSA or GCHQ program.
+- Central Security Service (×1): not an answer: The NSA's parent organisation, not a program codename.
+- Charles Krauthammer (×1): not an answer: A person, not a program.
+- Charles Rivkin (×1): not an answer: A person, not a program.
+- Chat (×1): not an answer: A generic word, not a known leaked codename.
+- Checkpoint Charlie (×1): not an answer: A Berlin Wall crossing point, not a surveillance program.
+- Chelsea Manning (×1): not an answer: A person, not a program.
+- Church Committee (×1): not an answer: A 1970s US Senate inquiry, not a codename.
+- Cisco Systems (×1): not an answer: A company, not a program.
+- Citizenfour (×1): not an answer: Snowden's name for his source contact and the film, not a surveillance program.
+- Citizenlab (×1): not an answer: A research group, not a program.
+- Clapper v. Amnesty (×1): not an answer: A Supreme Court case, not a codename.
+- Class action (×1): not an answer: A generic legal term.
+- Classification (×1): not an answer: A document marking, which the prompt excludes.
+- Claudia Mo (×1): not an answer: A person, not a program.
+- Cloud Security Alliance (×1): not an answer: An industry body, not a program.
+- Club de Berne (×1): not an answer: A European intelligence liaison forum, not a program codename.
+- Code Names for U.S. Military Projects and Operations (×1): not an answer: A reference document title, not a program.
+- Colombia Trafficking (×1): not an answer: A target or topic name, which the prompt excludes.
+- Colorado Cryptologic Center (×1): not an answer: A facility name, which the prompt excludes.
+- Columbus (×1): **to the Inbox** (judge unsure) as Columbus (heisenbug): I cannot confirm it as a leaked NSA or GCHQ codename, so it goes to review.
+- Communications Assistance for Law Enforcement Act (×1): not an answer: A US statute, not a program codename.
+- Communications Security (×1): not an answer: A generic field term (COMSEC), not a program codename.
+- Communications Security Establishment (×1): not an answer: Canada's signals agency, not NSA or GCHQ, and not a codename.
+- Concepts SIGINT Metadata (×1): not an answer: Appears to be a document title, not a program codename.
+- Congress (×1): not an answer: A legislative body, not a surveillance or code-breaking program.
+- Consolidated Intelligence Center (×1): not an answer: An NSA facility name, which the prompt excludes.
+- Constitution (×1): not an answer: A founding legal document, not a program codename.
+- Controversy (×1): not an answer: A general word, not a program or tool.
+- Crypto Museum (×1): not an answer: A website about cryptography history, not a program.
+- Cryptography (×1): not an answer: A general field of study, not a codename.
+- Current (×1): not an answer: A generic word, not a known leaked program codename.
+- Cyber (×1): not an answer: A generic prefix, not a program codename.
+- DARPA (×1): not an answer: A US defence research agency, not an NSA or GCHQ program.
+- DGSE (×1): not an answer: The French foreign intelligence service, not NSA or GCHQ.
+- DHS (×1): not an answer: The US Department of Homeland Security, an agency rather than a program.
+- DIH (×1): not an answer: Not a known NSA or GCHQ program codename.
+- DNI Review Group (×1): not an answer: An oversight group, not a program.
+- DOJ (×1): not an answer: The US Department of Justice, an agency rather than a program.
+- DRDO NETRA (×1): not an answer: An Indian defence research system, not NSA or GCHQ.
+- DRSN (×1): **to the Inbox** (judge unsure) as DRSN (heisenbug): I do not recognise this as an NSA or GCHQ program codename, so a reviewer should check it.
+- DRYAD (×1): **to the Inbox** (judge unsure) as DRYAD (race): I believe this may be a GCHQ codename from the Snowden documents but cannot confirm it, so a reviewer should check it.
+- Data Intercept Technology Unit (×1): not an answer: A UK police unit, not an NSA or GCHQ program codename.
+- Data Protection Act (×1): not an answer: A UK law, not a program codename.
+- Databases (×1): not an answer: A general concept, not a codename.
+- Dataflow diagrams (×1): not an answer: A general diagram type, not a codename.
+- Date (×1): not an answer: A general word, not a program codename.
+- David Brooks (×1): not an answer: A person's name, not a program.
+- David Cameron (×1): not an answer: A person's name, not a program.
+- David Omand (×1): not an answer: A person's name, not a program.
+- David Simon (×1): not an answer: A person, the creator of The Wire, not a program codename.
+- December (×1): not an answer: A month, not a surveillance codename.
+- Defense Red Switch Network (×1): not an answer: A DISA secure voice network, not a leaked NSA or GCHQ program codename.
+- Denmark (×1): not an answer: A country.
+- Der Spiegel (×1): not an answer: A news magazine that published leaks, not a program.
+- Designation (×1): not an answer: A generic word, not a codename.
+- Details of information collected via PRISM (×1): not an answer: Page text describing PRISM, not a codename.
+- Dianne Feinstein (×1): not an answer: A US senator, not a program.
+- Digitale Gesellschaft (×1): not an answer: A German digital-rights NGO, not a program.
+- Dilma Rousseff (×1): not an answer: A person who was a surveillance target, not a program.
+- Director of National Intelligence (×1): not an answer: A government office, not a codename.
+- Disclosures (×1): not an answer: A generic word, not a codename.
+- Discontinued (×1): not an answer: A generic word, not a codename.
+- Divisions (×1): not an answer: A generic word, not a codename.
+- Dossier herziening Wiv 2017 (×1): not an answer: A Dutch government review document, not a codename.
+- Dropbox (×1): not an answer: A company, not a program.
+- Dundee Society (×1): not an answer: Not a recognised NSA or GCHQ codename.
+- Dunk (×1): not an answer: A generic word, not a surveillance codename.
+- Dzhokhar Tsarnaev (×1): not an answer: A person, not a program.
+- EASYCHAIR (×1): not an answer: A conference management system, not an NSA or GCHQ program.
+- ECPA (×1): not an answer: A US law, the Electronic Communications Privacy Act, not a codename.
+- EIKANOL (×1): the model's name 'EIKONAL' is already in the bank: Likely a misspelling of EIKONAL, an NSA-linked BND cable-tapping operation, but I cannot confirm the spelling or that it came from leaked NSA or GCHQ documents.
+- EINSTEIN (×1): not an answer: A DHS network intrusion-detection program, not a leaked NSA or GCHQ codename.
+- EINSTEIN 2 (×1): not an answer: A DHS network intrusion-detection program, not a leaked NSA or GCHQ codename.
+- EINSTEIN 3 (×1): not an answer: A DHS network intrusion-detection program, not a leaked NSA or GCHQ codename.
+- ELINT (×1): not an answer: A generic intelligence category (electronic intelligence), not a program codename.
+- EQUATION (×1): not an answer: Equation Group is a researcher-named (Kaspersky) label for NSA-linked malware, which the criteria exclude.
+- Economic espionage (×1): not an answer: A generic activity type, not a codename.
+- Edward Snowden (×1): not an answer: A person, not a program codename.
+- Effects (×1): not an answer: A generic word, not a codename.
+- Electronic Frontier Foundation (×1): not an answer: A civil liberties organisation, not a program.
+- Elliott J. Schuchardt (×1): not an answer: A person's name, not a program codename.
+- Email (×1): not an answer: A generic technology, not a codename.
+- Energy (×1): not an answer: A generic word, not a codename.
+- European Commission (×1): not an answer: An EU institution, not a program.
+- European Cryptologic Center (×1): not an answer: A facility name, which the criteria exclude.
+- European Parliament (×1): not an answer: An EU institution, not a program.
+- European Technical Center (×1): not an answer: A facility name, which the criteria exclude.
+- European data protection law (×1): not an answer: A body of law, not a codename.
+- Evo Morales grounding incident (×1): not an answer: A historical event, not a program codename.
+- Ewan MacAskill (×1): not an answer: A journalist's name, not a codename.
+- ExSp00k (×1): **to the Inbox** (judge unsure) as ExSp00k (heisenbug): I do not recognise this as a documented NSA or GCHQ codename, so it needs review.
+- FAA702 Operations (×1): **to the Inbox** (judge unsure) as FAA702 Operations (race): It appears as a label on leaked NSA slides, but it reads more like a legal authority than a program codename.
+- FARC (×1): not an answer: A Colombian rebel group, not a program.
+- FBI (×1): not an answer: A US law enforcement agency, not an NSA or GCHQ program.
+- FETÖmeter (×1): not an answer: A Turkish government tool, not an NSA or GCHQ program.
+- FISA (×1): not an answer: A law and court system, not a program codename.
+- FISA Amendments Act (×1): not an answer: A piece of legislation, not a codename.
+- FISA Amendments Act of 2008 (×1): not an answer: A piece of legislation, not a codename.
+- FISA Court (×1): not an answer: A court, not a program codename.
+- FISA Improvements Act (×1): not an answer: A US law, not a leaked NSA or GCHQ program codename.
+- FISA amendments (×1): not an answer: Generic legal term for changes to FISA, not a program codename.
+- FISA-Court (×1): not an answer: A court, not a surveillance program codename.
+- FISC (×1): not an answer: The Foreign Intelligence Surveillance Court, a court rather than a program.
+- FISHBOWL (×1): **to the Inbox** (judge unsure) as FISHBOWL (heisenbug): I do not recognise this as a leaked NSA or GCHQ program codename, so a reviewer should check.
+- FROSTBURG (×1): **to the Inbox** (judge unsure) as FROSTBURG (heisenbug): I am not certain whether this is a leaked NSA or GCHQ program codename, so a reviewer should check.
+- FSB (×1): not an answer: The Russian Federal Security Service, not an NSA or GCHQ program.
+- Facebook (×1): not an answer: A company, not a program codename.
+- February (×1): not an answer: A month, not a program codename.
+- February 16 (×1): not an answer: A date, not a program codename.
+- February 18 (×1): not an answer: A date, not a program codename.
+- February 27 (×1): not an answer: A date, not a program codename.
+- Federal Aviation Administration (×1): not an answer: A US government agency unrelated to NSA or GCHQ programs.
+- Fifth Amendments (×1): not an answer: A part of the US Constitution, not a program codename.
+- File transfers (×1): not an answer: A generic activity, not a program codename.
+- Financial Times (×1): not an answer: A newspaper, not a program codename.
+- First (×1): not an answer: An ordinal word, not a program codename.
+- Five Eyes (×1): not an answer: An intelligence alliance, not a program codename.
+- Five Eyes UKUSA Agreement (×1): not an answer: A treaty between intelligence partners, not a program codename.
+- Foreign Intelligence Surveillance Act (×1): not an answer: A US law, not a program codename.
+- Foreign Intelligence Surveillance Court (×1): not an answer: A court, not a program codename.
+- Foreign Intelligence Surveillance Court of Review (×1): not an answer: An appellate court, not a program codename.
+- Foreign Ministry's (×1): not an answer: A generic government body reference, not a program codename.
+- Fort Meade (×1): not an answer: The NSA headquarters facility, which is excluded as a facility name.
+- Fourth (×1): not an answer: An ordinal word, not a program codename.
+- Fourth Amendment (×1): not an answer: A constitutional amendment, not a surveillance program.
+- Fourth Amendment to the United States Constitution (×1): not an answer: A constitutional amendment, not a surveillance program.
+- France (×1): not an answer: A country.
+- Freedoms (×1): not an answer: A generic word, not a program.
+- Frenchelon (×1): not an answer: A nickname for alleged French signals intelligence, not a leaked NSA or GCHQ codename.
+- Friendship Annex (×1): not an answer: A facility name, which the prompt excludes.
+- Frontline (×1): not an answer: Not a known leaked NSA or GCHQ program; it is better known as a PBS documentary series.
+- GAMBIT (×1): **to the Inbox** (judge unsure) as GAMBIT (heisenbug): Known mainly as a 1960s CIA/NRO reconnaissance satellite program; I cannot confirm a leaked NSA or GCHQ use.
+- GCHQ (×1): not an answer: The agency itself, not a program codename.
+- GCHQ Codewords and Abbreviations (×1): not an answer: A reference document, not a program.
+- GCSB (×1): not an answer: The New Zealand signals agency, not NSA or GCHQ.
+- GLOMAR (×1): not an answer: The Glomar response, a legal non-denial term, not a program.
+- GRIZZLY STEPPE (×1): not an answer: A US government label for Russian malware, not a leaked NSA or GCHQ program.
+- GSM (×1): not an answer: A mobile telephony standard, not a program.
+- Gary Fan (×1): not an answer: A person's name, not a program.
+- Geheimdienstliche Akronyme und Codenamen (×1): not an answer: A German title meaning 'intelligence acronyms and codenames', i.e. a reference work, not a program.
+- General Dynamics (×1): not an answer: A defence contractor.
+- General Keith Alexander (×1): not an answer: A person, the former NSA director.
+- General Secretary of the Chinese Communist Party (×1): not an answer: A political office.
+- George W. Bush Administration (×1): not an answer: A government administration, not a program.
+- Georgetown University Law Center (×1): not an answer: A university institution.
+- Georgia Cryptologic Center (×1): not an answer: An NSA facility, which the prompt excludes.
+- German Chancellor (×1): not an answer: A political office.
+- German Parliamentary Committee (×1): not an answer: A legislative body, not a program.
+- Germany (×1): not an answer: A country.
+- Gert-René Polli (×1): not an answer: A person (a former Austrian intelligence official), not a program codename.
+- Glenn Greenwald (×1): not an answer: A journalist who published the Snowden leaks, not a program codename.
+- Google (×1): not an answer: A company, not a program codename.
+- Gordon Blake (×1): not an answer: A person (a former GCHQ official), not a program codename.
+- Government Communications Headquarters (×1): not an answer: The name of the agency itself, not a program codename.
+- Government officials (×1): not an answer: A generic phrase, not a program codename.
+- HARVEST (×1): **to the Inbox** (judge unsure) as HARVEST (heisenbug): Possibly an NSA tool from Snowden-era documents, but I cannot confirm it, so it goes to review.
+- HAVE QUICK (×1): not an answer: A US military frequency-hopping radio waveform, not an NSA or GCHQ surveillance or hacking tool.
+- HEMISPHERE (×1): not an answer: A DEA telephone-records program revealed by Reuters, not an NSA or GCHQ program.
+- HEXAGON (×1): not an answer: A NRO satellite reconnaissance program, not an NSA or GCHQ leaked surveillance tool.
+- Hamdan v. Rumsfeld (×1): not an answer: A US Supreme Court case, not a program codename.
+- Hawaii Cryptologic Center (×1): not an answer: A facility name, which the question excludes.
+- Hepting v. AT&T (×1): not an answer: A lawsuit over NSA surveillance, not a program codename.
+- Hewlett Packard (×1): not an answer: A company, not a program codename.
+- Home (×1): not an answer: Generic page text, not a program codename.
+- Homeland Security Act (×1): not an answer: A US law, not a program codename.
+- Hong Kong (×1): not an answer: A place, not a program codename.
+- Hotline (×1): not an answer: A generic term, not a program codename.
+- How Codes Names Are Assigned (×1): not an answer: A document title, not a program codename.
+- How Obama's BlackBerry got secured (×1): not an answer: A news article title, not a program codename.
+- Human Rights (×1): not an answer: A generic phrase, not a program codename.
+- IAO (×1): not an answer: An NSA organizational unit, not a program or tool codename.
+- IBM (×1): not an answer: A company, not a program codename.
+- IC Off the record (×1): **to the Inbox** (judge unsure) as IC Off the record (heisenbug): Possibly a leaked document title rather than a program, but I cannot confirm it, so it goes to review.
+- IGLOO WHITE (×1): not an answer: A US Vietnam-era sensor program, not an NSA or GCHQ leaked tool.
+- INDECT (×1): not an answer: An EU-funded research project on surveillance, not an NSA or GCHQ program revealed through leaks.
+- INDRA (×1): **to the Inbox** (judge unsure) as INDRA (race): I don't recognise this as a leaked NSA or GCHQ codename, so it needs review.
+- INTRUDER (×1): **to the Inbox** (judge unsure) as INTRUDER (race): Possibly an intelligence codename, but I can't confirm a leaked NSA or GCHQ program by this name.
+- ISAF (×1): not an answer: The International Security Assistance Force was a NATO military mission in Afghanistan.
+- IST (×1): not an answer: Too generic to be a named program; not a known leaked codename.
+- IVY BELLS (×1): **to the Inbox** as IVY BELLS (leak): An NSA program for tapping undersea cables, publicised in 2014 through reporting based on leaked material.
+- Iain Lobban (×1): not an answer: A person, the former GCHQ director, not a program codename.
+- In popular culture (×1): not an answer: Page text, not a codename.
+- Information Awareness Office (×1): not an answer: A DARPA office, not a leaked program codename.
+- Information Commissioner's Office (×1): not an answer: The UK data protection regulator, not a program.
+- Information Technology and Innovation Foundation (×1): not an answer: A think tank, not a program.
+- Insider Threat Program (×1): not an answer: A descriptive government program name, not a leaked codename.
+- Inspire (×1): not an answer: An al-Qaeda in the Arabian Peninsula magazine, not an NSA or GCHQ program.
+- Institute for Defense Analyses (×1): not an answer: A US research organisation, not a program.
+- Intel (×1): not an answer: A company name and generic term, not a codename.
+- Intelligence and Security Committee (×1): not an answer: A UK parliamentary oversight body, not a program.
+- Interagency Training Center (×1): not an answer: A facility name, which the prompt excludes.
+- Internal Security (×1): not an answer: A generic term, not a codename.
+- Internet Engineering Task Force (×1): not an answer: A standards body, not a program.
+- Internet abbreviations (×1): not an answer: Not a codename.
+- Investigatory Powers Act 2016 (×1): not an answer: A UK law, not a leaked program codename.
+- Israel (×1): not an answer: A country, not a program.
+- J. Edgar Hoover (×1): not an answer: A person, the former FBI director.
+- JOURNEYMAN (×1): **to the Inbox** (judge unsure) as JOURNEYMAN (heisenbug): I can't confirm whether this is a leaked NSA or GCHQ tool, so it needs review.
+- Jacob Appelbaum (×1): not an answer: A person, a security researcher, not a program.
+- James Bamford (×1): not an answer: A journalist and author who wrote about the NSA, not a program codename.
+- James Clapper (×1): not an answer: A person (former US Director of National Intelligence), not a program codename.
+- James Costos (×1): not an answer: A person (former US ambassador), not a program codename.
+- James Robertson (×1): not an answer: A person name (a judge in NSA cases), not a program codename.
+- Janine Gibson (×1): not an answer: A person (Guardian editor), not a program codename.
+- January (×1): not an answer: A month name, not a program codename.
+- January 12 (×1): not an answer: A date, not a program codename.
+- January 13 (×1): not an answer: A date, not a program codename.
+- January 5 (×1): not an answer: A date, not a program codename.
+- January 6 (×1): not an answer: A date, not a program codename.
+- Jennifer Stoddart (×1): not an answer: A person (Canadian privacy commissioner), not a program codename.
+- Jewel v. NSA (×1): not an answer: A court case name, not a program codename.
+- Jim Sensenbrenner (×1): not an answer: A person (US congressman), not a program codename.
+- Joe Lieberman (×1): not an answer: A person (US senator), not a program codename.
+- John A. Samford (×1): not an answer: A person name, not a program codename.
+- John McCain (×1): not an answer: A person (US senator), not a program codename.
+- John Michael McConnell (×1): not an answer: A person (former US Director of National Intelligence), not a program codename.
+- Joseph Wilson (×1): not an answer: A person (US diplomat), not a program codename.
+- Journalists (×1): not an answer: A group of people, not a program codename.
+- Julian Assange (×1): not an answer: A person (WikiLeaks founder), not a program codename.
+- July (×1): not an answer: A month name, not a program codename.
+- July 25 (×1): not an answer: A date, not a program codename.
+- June (×1): not an answer: A month name, not a program codename.
+- June 11 (×1): not an answer: A date, not a program codename.
+- June 2 (×1): not an answer: A date, not a program codename.
+- KODA (×1): **to the Inbox** (judge unsure) as KODA (heisenbug): I don't recognise KODA as an NSA or GCHQ program codename, so it needs a reviewer.
+- Kapil Sibal (×1): not an answer: A person, an Indian politician, not a program codename.
+- Keith Alexander (×1): not an answer: A person, the NSA director, not a program codename.
+- Keith B. Alexander (×1): not an answer: A person, the NSA director, not a program codename.
+- Kenneth Minihan (×1): not an answer: A person, an NSA official, not a program codename.
+- Kent Island (×1): not an answer: A place and NSA facility name, which the criteria exclude.
+- Killswitch (×1): **to the Inbox** (judge unsure) as Killswitch (race): I'm not certain whether a Snowden-era NSA or GCHQ tool bore this name, so it needs a reviewer.
+- Kim Dotcom (×1): not an answer: A person, the Megaupload founder, not a program codename.
+- Klayman v. Obama (×1): not an answer: A court case, not a program codename.
+- Kremlin (×1): not an answer: A place and government seat, not a program codename.
+- LACONIC (×1): **to the Inbox** (judge unsure) as LACONIC (race): I can't confirm LACONIC as a leaked NSA or GCHQ program, so it needs a reviewer.
+- LANYARD (×1): **to the Inbox** (judge unsure) as LANYARD (race): I can't confirm LANYARD as a leaked NSA or GCHQ program, so it needs a reviewer.
+- LOVEINT (×1): **to the Inbox** as LOVEINT (leak): A leaked NSA practice name for staff misusing surveillance access on partners, documented in the Snowden files.
+- Laura Poitras (×1): not an answer: A person, a documentary filmmaker who reported on the leaks.
+- Laurence Hugh Frost (×1): not an answer: A person's name, not a program codename.
+- Laurent Fabius (×1): not an answer: A person, a French politician, not a program codename.
+- Lavabit (×1): not an answer: A private email company Snowden used, not a government program codename.
+- Law Enforcement Information Exchange (×1): not an answer: A US law enforcement data-sharing body, not an NSA or GCHQ codename.
+- Lawful interception (×1): not an answer: A generic term for legal wiretapping, not a codename.
+- Laws (×1): not an answer: A generic word, not a codename.
+- Laws and treaties (×1): not an answer: A generic phrase, not a codename.
+- Le Monde (×1): not an answer: A newspaper, not a program codename.
+- Leaders (×1): not an answer: A generic word, not a codename.
+- Lew Allen (×1): not an answer: A person, an NSA director, not a program codename.
+- Liberation Daily (×1): not an answer: A newspaper, not a program codename.
+- Lincoln D. Faurer (×1): not an answer: A person (former NSA director), not a program codename.
+- Lindsay Mills (×1): not an answer: A person (Snowden's partner), not a codename.
+- Links (×1): not an answer: A generic word, not a named program.
+- Locations (×1): not an answer: Generic word, not a named program.
+- Luis Gutierrez (×1): not an answer: A person's name, not a codename.
+- Lustre (×1): **to the Inbox** (judge unsure) as Lustre (race): Known mainly as a filesystem; I cannot confirm an NSA or GCHQ leaked codename by this name.
+- MAGIC LANTERN (×1): not an answer: An FBI keylogging tool, not NSA or GCHQ.
+- MAGNUM (×1): **to the Inbox** (judge unsure) as MAGNUM (race): I cannot confirm whether this is an NSA or GCHQ leaked program, or a CIA one, which is excluded.
+- MALLARD (×1): **to the Inbox** (judge unsure) as MALLARD (race): I think this may be a GCHQ tool, but I cannot confirm it from leaked documents.
+- MERCURY (×1): **to the Inbox** (judge unsure) as MERCURY (race): I cannot tell whether this is a leaked NSA or GCHQ codename or a generic term.
+- MINARET (×1): not an answer: A real NSA program, but it became public through the Church Committee hearings, not leaked documents.
+- MONKEYROCKET (×1): **to the Inbox** (judge unsure) as MONKEYROCKET (heisenbug): I do not recognise this as a leaked NSA or GCHQ codename.
+- MP (×1): not an answer: An abbreviation for Member of Parliament, not a program codename.
+- MSS (×1): not an answer: The Chinese Ministry of State Security, not NSA or GCHQ.
+- MYSTIC STAR (×1): **to the Inbox** (judge unsure) as MYSTIC STAR (race): It sounds related to the NSA's MYSTIC program family, but I cannot confirm it as a leaked codename.
+- Mail tracking (×1): not an answer: A generic description, not a codename.
+- Main Pages (×1): not an answer: Wiki page text, not a codename.
+- Malcolm Rifkind (×1): not an answer: A UK politician, not a codename.
+- Many more links (×1): not an answer: Page text, not a codename.
+- March (×1): not an answer: A generic word, not a codename.
+- Mariano Rajoy (×1): not an answer: A Spanish politician, not a codename.
+- Marjorie-Wiki (×1): **to the Inbox** (judge unsure) as Marjorie-Wiki (heisenbug): This looks like wiki page text, but I cannot rule out a leaked program name.
+- Mark Udall (×1): not an answer: A US senator, not a codename.
+- Marshall Carter (×1): not an answer: A person (former NSA deputy director), not a codename.
+- Martin Dempsey (×1): not an answer: A person (former Joint Chiefs chairman), not a codename.
+- Mass surveillance (×1): not an answer: A general practice description, not a codename.
+- Mass surveillance in the United Kingdom (×1): not an answer: A topic description, not a codename.
+- Mass surveillance in the United States (×1): not an answer: A topic description, not a codename.
+- Matthew Aid (×1): not an answer: A person (an author and historian of NSA history), not a program.
+- May (×1): not an answer: Too vague to be a program codename, and not a known NSA or GCHQ tool.
+- May 29 (×1): not an answer: A date, not a codename.
+- McClatchy Washington Bureau (×1): not an answer: A news organisation that reported on leaks, not a program.
+- Media (×1): not an answer: A generic word, not a codename.
+- Medium.com (×1): not an answer: A publishing website, not a program.
+- Member of the European Parliament (×1): not an answer: A political office, not a codename.
+- Metadata (×1): not an answer: A generic data term, not a codename.
+- Mexico Narcotics (×1): not an answer: A target or subject area, not a program codename.
+- Michael Hayden (×1): not an answer: A person (former NSA and CIA director), not a program.
+- Michael S. Rogers (×1): not an answer: A person (former NSA director), not a program.
+- Microsoft (×1): not an answer: A company, not a codename.
+- Microsoft Word (×1): not an answer: A commercial word processor, not an NSA or GCHQ program.
+- Mike Rogers (×1): not an answer: A person (former NSA director), not a program.
+- Minister of Communications and Information Technology (×1): not an answer: A government office, not a codename.
+- Minister of External Affairs (×1): not an answer: A government office, not a codename.
+- Ministry of Foreign Affairs of China (×1): not an answer: A foreign government body, a surveillance target rather than a program.
+- Misawa Security Operations Center (×1): not an answer: A facility name, which the prompt excludes.
+- Multiprogram Research Facility (×1): not an answer: A facility name, which the prompt excludes.
+- NATO (×1): not an answer: An alliance, not a program codename.
+- NEPTUNE SPEAR (×1): not an answer: The military operation name for the bin Laden raid, not an NSA or GCHQ program.
+- NETEZZA (×1): not an answer: An IBM commercial data-warehouse product, not a leaked NSA or GCHQ codename.
+- NOCON (×1): **to the Inbox** (judge unsure) as NOCON (race): I don't recognise this as a leaked NSA or GCHQ program codename, so it needs a reviewer.
+- NSA (×1): not an answer: This is the agency itself, not a program codename.
+- NSA Code Names Revealed (×1): not an answer: This is a document or page title, not a program.
+- NSA Glossary (×1): not an answer: This is a reference document, not a program.
+- NSA Hall of Honor (×1): not an answer: This is an NSA recognition facility or award, not a surveillance or hacking program.
+- NSA Nicknames and Codewords (×1): not an answer: This is a page or document title, not a program.
+- NSA Partnerships (×1): not an answer: This is a topic about NSA relationships, not a program.
+- NSA call database (×1): not an answer: This is a generic description, not a codename.
+- NSA covernames (×1): not an answer: This is a general category, not a specific program codename.
+- NSA warrantless surveillance (×1): not an answer: This is a generic description of a practice, not a codename.
+- NSA's Legal Authorities (×1): not an answer: This is a topic about legal authority, not a program.
+- NSA's TAO Division Codewords (×1): not an answer: This is a category of codewords, not a specific program.
+- NSA's organizational designations (×1): not an answer: This refers to internal organisation labels, which are excluded.
+- NYMROD (×1): **to the Inbox** (judge unsure) as NYMROD (race): I'm not confident this is a leaked NSA or GCHQ program, so it needs a reviewer.
+- Najibullah Zazi (×1): not an answer: This is a person, not a program.
+- Narus (×1): not an answer: This is a company whose equipment was used for surveillance, not a program codename.
+- National Cryptologic Museum (×1): not an answer: This is a facility, which is excluded.
+- National Cryptologic School (×1): not an answer: This is a training facility, which is excluded.
+- National Security Agency (×1): not an answer: This is the agency's full name, not a program codename.
+- National Security Council (×1): not an answer: This is a US government body, not a program.
+- National Security Letter (×1): not an answer: This is a legal instrument, not a program codename.
+- National Security Operations Center (×1): not an answer: This is a facility, which is excluded.
+- National Vigilance Park (×1): not an answer: This is a park, not a surveillance program.
+- Netherlands (×1): not an answer: This is a country, not a program.
+- New York City Subway (×1): not an answer: This is a transit system, not a program.
+- New York Stock Exchange (×1): not an answer: A real exchange, not a surveillance or hacking codename.
+- New Zealand (×1): not an answer: A country, not a program codename.
+- New phones aboard Air Force One (×1): not an answer: A descriptive phrase, not a codename.
+- Newspapers (×1): not an answer: A generic noun, not a codename.
+- Nick Xenophon (×1): not an answer: A person, not a program.
+- Nineteen Eighty-Four (×1): not an answer: George Orwell's novel, not a program.
+- No Place to Hide (×1): not an answer: Glenn Greenwald's book about the Snowden leaks, not a program codename.
+- Noam Chomsky (×1): not an answer: A person, not a program.
+- Noel Gayler (×1): not an answer: A former NSA director, not a program.
+- Non-Snowden-leaks (×1): not an answer: A phrase, not a codename.
+- North Korea (×1): not an answer: A country, not a program codename.
+- Notifications of target activity (×1): not an answer: A descriptive phrase, not a codename.
+- November (×1): not an answer: A month, not a codename.
+- November 14 (×1): not an answer: A date, not a codename.
+- November 15 (×1): not an answer: A date, not a codename.
+- November 21 (×1): not an answer: A date, not a codename.
+- November 27 (×1): not an answer: A date, not a codename.
+- November 28 (×1): not an answer: A date, not a codename.
+- November 5 (×1): not an answer: A date, not a codename.
+- OLYMPIA (×1): **to the Inbox** as OLYMPIA (race): An NSA cyber-espionage program, reported from Snowden documents in 2013, that targeted Brazil's energy ministry.
+- ONYX (×1): **to the Inbox** (judge unsure) as ONYX (race): I may recognise this as a leaked NSA codename, but I cannot confirm it.
+- OUTBOARD (×1): **to the Inbox** (judge unsure) as OUTBOARD (race): I cannot tell whether this is a leaked NSA or GCHQ program name.
+- OXCART (×1): not an answer: A declassified CIA spy plane program, which the prompt excludes.
+- Obama (×1): not an answer: A person, not a program.
+- October (×1): not an answer: A month, not a codename.
+- October 4 (×1): not an answer: A date, not a codename.
+- October 6 (×1): not an answer: A date, not a codename.
+- Oil (×1): not an answer: A common word, not a program codename.
+- Online Social Networking details (×1): not an answer: A slide title from the leaked documents, not a codename.
+- Onyx (×1): already added to the Inbox earlier in this run: Possibly an intelligence program name, but I cannot confirm it was a leaked NSA or GCHQ codename.
+- Opinion Research Corporation (×1): not an answer: A polling company, not a program.
+- Other (×1): not an answer: A generic word, not a codename.
+- Other proposals (×1): not an answer: Generic text, not a codename.
+- Others (×1): not an answer: Generic word, not a codename.
+- P/K (×1): not an answer: Not a recognised program name.
+- PATHFINDER (×1): **to the Inbox** (judge unsure) as PATHFINDER (race): Possibly an intelligence program name, but I cannot confirm a leaked NSA or GCHQ origin.
+- PBS (×1): not an answer: A broadcaster, not a program codename.
+- PDDGs (×1): **to the Inbox** (judge unsure) as PDDGs (race): Looks like an acronym that could be from intelligence documents, but I cannot identify it.
+- POTUS (×1): not an answer: Refers to the US President, not a program.
+- PROMIS (×1): not an answer: A 1980s case-management software package, not a leaked NSA or GCHQ codename.
+- Paltalk (×1): not an answer: A chat service named in PRISM slides, not a program codename.
+- Paris (×1): not an answer: A city, not a codename.
+- Part of a series on the (×1): not an answer: Page text, not a codename.
+- Patriot Act (×1): not an answer: A US law, not a program codename.
+- Paul Nakasone (×1): not an answer: A person, not a program.
+- People (×1): not an answer: A generic word, not a codename.
+- Permanent Record (×1): not an answer: Edward Snowden's memoir, not a program codename.
+- Permanent Select Committee on Intelligence (×1): not an answer: A US congressional committee, not a program.
+- Pike Committee (×1): not an answer: A 1975 US congressional committee, not a program.
+- Pine Gap (×1): not an answer: A facility name, which the criteria exclude.
+- Political Affairs (×1): not an answer: A generic phrase, not a surveillance or hacking program codename.
+- Politics portal (×1): not an answer: Wikipedia page navigation text, not a codename.
+- Portals (×1): not an answer: Wikipedia page navigation text, not a codename.
+- Post a Comment (×1): not an answer: Blog page UI text, not a codename.
+- Posts (×1): not an answer: Generic web term, not a codename.
+- President Bush (×1): not an answer: A person, not a program codename.
+- President Obama (×1): not an answer: A person, not a program codename.
+- Privacy Act of 1974 (×1): not an answer: A US law, not a codename of an NSA or GCHQ program.
+- Privacy Commissioner (×1): not an answer: A government office title, not a codename.
+- Privacy and Civil Liberties Oversight Board (×1): not an answer: A US oversight body, not a program codename.
+- Proceso (×1): **to the Inbox** (judge unsure) as Proceso (heisenbug): I do not recognise this as an NSA or GCHQ codename, so it needs review.
+- Programs (×1): not an answer: A generic word used in the disclosures, not a specific codename.
+- Programs mentioned in disclosures (×1): not an answer: A descriptive phrase, not a codename.
+- Protect America Act (×1): not an answer: A US law that authorised surveillance, not a program codename.
+- Protect America Act of 2007 (×1): not an answer: A US law, not a program codename.
+- QUASAR (×1): **to the Inbox** (judge unsure) as QUASAR (race): I am not certain whether this is a leaked NSA or GCHQ codename or a researcher-named tool, so it needs review.
+- Quai d'Orsay (×1): not an answer: The French foreign ministry, a place name rather than a codename.
+- RAF Menwith Hill (×1): not an answer: A GCHQ and NSA facility, which the prompt excludes.
+- RAINFALL (×1): **to the Inbox** (judge unsure) as RAINFALL (race): I cannot confirm whether this is a leaked NSA or GCHQ codename, so it needs review.
+- RSS-feed (×1): not an answer: A web technology term, not a codename.
+- Rajya Sabha (×1): not an answer: The upper house of the Indian Parliament, not a codename.
+- Ralph Canine (×1): not an answer: A person's name or a joke, not a program codename.
+- Rand Paul (×1): not an answer: A politician, not a program codename.
+- Reactions (×1): not an answer: Generic page text, not a codename.
+- Red Phone (×1): not an answer: A generic term for a hotline, not a codename.
+- Reggie Walton (×1): not an answer: A US federal judge who presided over FISC matters, not a program codename.
+- Restore the Fourth (×1): not an answer: A civil-liberties advocacy movement, not a program.
+- Review and Redaction Guide (×1): not an answer: A document title, not a program codename.
+- Roaring Creek (×1): **to the Inbox** (judge unsure) as Roaring Creek (heisenbug): I do not recognise this as a leaked NSA or GCHQ program name; it may be a place or facility.
+- Rob (×1): not an answer: A generic name with no known link to a leaked NSA or GCHQ program.
+- Robert Mueller (×1): not an answer: A person (FBI director and special counsel), not a program.
+- Ron Paul (×1): not an answer: A politician, not a program.
+- Ron Wyden (×1): not an answer: A senator, not a program.
+- Room 641A (×1): not an answer: An AT&T facility name, which the criteria exclude.
+- Russ Tice (×1): not an answer: An NSA whistleblower, a person rather than a program.
+- Russia (×1): not an answer: A country, not a program.
+- SENIOR SCOUT (×1): **to the Inbox** (judge unsure) as SENIOR SCOUT (heisenbug): I think this is a SIGINT-related name, but I cannot confirm it became public through a leak.
+- SENIOR SPAN (×1): **to the Inbox** (judge unsure) as SENIOR SPAN (heisenbug): I think this is a SIGINT collection system name, but I cannot confirm it became public through a leak.
+- SHAMROCK (×1): **to the Inbox** (judge unsure) as SHAMROCK (leak): A real NSA predecessor program, but it became public via Church Committee disclosures rather than clearly through leaked documents.
+- SIDtoday newsletters (×1): not an answer: The name of an internal publication, not a program codename.
+- SIGABA (×1): not an answer: A WWII US cipher machine that became public through declassification, not a leak.
+- SIGAD (×1): not an answer: A SIGINT Activity Designator, an identifier category the criteria exclude.
+- SIGADs (×1): not an answer: Plural of SIGAD, an identifier category the criteria exclude.
+- SIGINT (×1): not an answer: A generic term for signals intelligence, not a codename.
+- SIGINT Activity Designators (×1): not an answer: An identifier scheme, not a program codename.
+- SIGINT Summaries (×1): not an answer: A type of report, not a program codename.
+- SIGINT and COMSEC (×1): not an answer: A pair of general discipline names, not a program codename.
+- SIGSALY (×1): not an answer: A WWII secure voice system that became public through declassification, not a leak.
+- SKIPJACK (×1): not an answer: An NSA cipher algorithm that became public through declassification in 1998, not a leak.
+- SNICK (×1): **to the Inbox** (judge unsure) as SNICK (heisenbug): I do not recognise this as a leaked NSA or GCHQ program name.
+- SORM (×1): not an answer: SORM is a Russian lawful-interception system, not an NSA or GCHQ program.
+- SPEARGUN (×1): **to the Inbox** (judge unsure) as SPEARGUN (race): I can't place this as a leaked NSA or GCHQ codename.
+- STE (×1): not an answer: STE is the Secure Terminal Equipment encrypted phone, a device rather than a surveillance or hacking program.
+- STONEGHOST (×1): **to the Inbox** (judge unsure) as STONEGHOST (race): I can't confirm this as a leaked NSA or GCHQ codename and it may be a researcher-named malware family.
+- STU-I (×1): not an answer: STU-I is a secure telephone hardware model, not a surveillance or code-breaking program.
+- STU-II (×1): not an answer: STU-II is a secure telephone hardware model, not a surveillance or code-breaking program.
+- STU-III (×1): not an answer: STU-III is a secure telephone hardware model, not a surveillance or code-breaking program.
+- SYNAPSE (×1): **to the Inbox** (judge unsure) as SYNAPSE (race): I can't identify this as a leaked NSA or GCHQ program codename.
+- Saab Group (×1): not an answer: Saab Group is a defence company, not a program codename.
+- Safe Streets Act (×1): not an answer: The Safe Streets Act is a US crime-control law, not a codename.
+- Safe and Free (×1): not an answer: This is a slogan or policy phrase, not a program codename.
+- Salman Khurshid (×1): not an answer: Salman Khurshid is an Indian politician, not a program.
+- Salt Creek (×1): not an answer: Salt Creek reads as a place or facility name, which the criteria exclude.
+- Samuel C. Phillips (×1): not an answer: Samuel C. Phillips was a USAF general, not a program codename.
+- Sarah Harrison (×1): not an answer: Sarah Harrison is a WikiLeaks editor, not a program codename.
+- SatCom (×1): not an answer: SatCom is a generic term for satellite communications, not a codename.
+- Schneier on Security (×1): not an answer: This is Bruce Schneier's blog, not a program.
+- Seal of the NSA (×1): not an answer: The seal is an emblem, not a program codename.
+- Secret Service codename (×1): not an answer: This is a generic phrase and the Secret Service is not NSA or GCHQ.
+- Section 215 (×1): not an answer: Section 215 is a PATRIOT Act statutory provision, not a codename.
+- Sectra (×1): not an answer: Sectra is a Swedish company that makes crypto equipment, not a program codename.
+- Secure Terminal Equipment (×1): not an answer: This is the generic name for the STE phone, not a surveillance or hacking program.
+- Secure voice (×1): not an answer: This is a generic description, not a codename.
+- Security Clearances and Classifications (×1): not an answer: This is page text or a topic heading, not a program codename.
+- Senate Intelligence Committee (×1): not an answer: This is a legislative body, not a program.
+- September (×1): not an answer: A plain word, not a named NSA or GCHQ codename.
+- September 11 attacks (×1): not an answer: A historical event, not a surveillance program codename.
+- September 28 (×1): not an answer: A date, not a program codename.
+- Signals Intelligence (×1): not an answer: The generic discipline name, not a specific codename.
+- Signals intelligence (×1): not an answer: The generic discipline name, not a specific codename.
+- Situation Room (×1): not an answer: The White House facility, not a program codename.
+- Skype (×1): not an answer: A commercial service that was a PRISM target, not a codename.
+- Slate (×1): **to the Inbox** (judge unsure) as Slate (heisenbug): I cannot confirm a Snowden-era NSA or GCHQ program called Slate, so a reviewer should check the source.
+- Slide showing PRISM case numbers (×1): not an answer: A description of a slide, which is page text rather than a codename.
+- Slide showing PRISM's tasking process (×1): not an answer: A description of a slide, which is page text rather than a codename.
+- Slide showing some PRISM targets (×1): not an answer: A description of a slide, which is page text rather than a codename.
+- Slide showing the PRISM collection dataflow (×1): not an answer: A description of a slide, which is page text rather than a codename.
+- Slide showing the REPRISMFISA Web app (×1): not an answer: A description of a slide, which is page text rather than a codename.
+- Snowchive (×1): not an answer: A website that archives the Snowden documents, not a program.
+- Snowden (×1): not an answer: A person, Edward Snowden, not a program codename.
+- Snowden disclosures (×1): not an answer: A set of leaks, not a program codename.
+- Snowden effect (×1): not an answer: A phrase about public reaction, not a program codename.
+- Sophie in 't Veld (×1): not an answer: A Dutch politician, not a program codename.
+- Spanish Agency of data protection (×1): not an answer: A Spanish regulator, not a program codename.
+- Special Collection Service (×1): not an answer: A joint NSA and CIA organisation, not a program codename.
+- Special Requests (×1): not an answer: A generic phrase, not a program codename.
+- Special Source Operations (×1): not an answer: An NSA division name, not a program codename.
+- Stanford Law School (×1): not an answer: A university school, not a program codename.
+- Stasi (×1): not an answer: The East German secret police, not an NSA or GCHQ program.
+- Steffen Seibert (×1): not an answer: A German government spokesman, not a program codename.
+- Stop Watching Us (×1): not an answer: Name of a 2013 campaign and coalition, not a surveillance program or tool.
+- Stored data (×1): not an answer: Generic phrase, not a codename.
+- Sugar Grove (×1): not an answer: Name of an NSA facility in West Virginia, which is excluded.
+- Supreme Court (×1): not an answer: US judicial body, not a program.
+- Surveillance (×1): not an answer: Generic word, not a codename.
+- Surveillance of reporters (×1): not an answer: Description of an activity, not a codename.
+- Susan Collins (×1): not an answer: US senator, not a program.
+- Susan Illston (×1): not an answer: US federal judge, not a program.
+- Switzerland (×1): not an answer: Country, not a program.
+- Systems (×1): not an answer: Generic word, not a codename.
+- TAO codewords listing (×1): not an answer: Description of a leaked document, not a program codename.
+- TEMPEST (×1): not an answer: NSA emissions-security standard that became public through declassification and public disclosure, not through leaked documents.
+- THINTREAD (×1): the model's name 'ThinThread' is already in the bank: NSA bulk-data analysis program, publicly described through whistleblower disclosures and leaked material.
+- TROJAN SPIRIT (×1): **to the Inbox** (judge unsure) as TROJAN SPIRIT (heisenbug): Possibly a Snowden-era NSA or GCHQ tool name, but I cannot confirm it.
+- Tailored Access Operations (×1): not an answer: Name of an NSA hacking unit rather than a program or tool.
+- Taliban (×1): not an answer: Militant group, not a program.
+- Tamerlan Tsarnaev (×1): not an answer: Person's name, not a program.
+- Targeted surveillance (×1): not an answer: Generic description, not a codename.
+- TechCrunch (×1): not an answer: Technology news outlet, not a program.
+- Technology (×1): not an answer: Generic word, not a codename.
+- Telephony Abbreviations (×1): not an answer: Name of a leaked document, not a program codename.
+- Texas Cryptologic Center (×1): not an answer: NSA facility, which is excluded.
+- The British classification marking STRAP (×1): not an answer: Classification marking, which is excluded.
+- The Daily Beast (×1): not an answer: News website, not a program.
+- The Day We Fight Back (×1): not an answer: Advocacy campaign name, not a program.
+- The Guardian (×1): not an answer: A newspaper, not a surveillance program codename.
+- The Guardian The Washington Post Der Spiegel The Intercept (×1): not an answer: A list of news outlets, not a codename.
+- The Intercept (×1): not an answer: A news outlet, not a codename.
+- The Libroot collective launched a new archive cont (×1): not an answer: A truncated sentence about an archive, not a codename.
+- The New York Times (×1): not an answer: A newspaper, not a codename.
+- The Register (×1): not an answer: A tech news site, not a codename.
+- The Snowden Files (×1): not an answer: A book or documentary title about leaks, not a program codename.
+- The Times of India (×1): not an answer: A newspaper, not a codename.
+- The US Classification System (×1): not an answer: A classification scheme, explicitly excluded as a classification name.
+- The US classification system (×1): not an answer: A classification scheme, explicitly excluded as a classification name.
+- The Washington Post (×1): not an answer: A newspaper, not a codename.
+- The Wire (×1): not an answer: A TV series, not a surveillance program codename.
+- The phones in president Biden's Oval Office (×1): not an answer: A description of devices, not a program codename.
+- Things the NSA doesn't want you to know (×1): not an answer: A phrase or joke, not a codename.
+- Thomas Andrews Drake (×1): not an answer: A person, the NSA whistleblower, not a program codename.
+- Thomas Drake (×1): not an answer: A person, the NSA whistleblower, not a program codename.
+- Thomas L. Friedman (×1): not an answer: A journalist, not a codename.
+- Thomas Tamm (×1): not an answer: A person, a former DOJ official, not a program codename.
+- Tim Berners-Lee (×1): not an answer: The inventor of the World Wide Web, not a program codename.
+- Timeline (×1): not an answer: A generic word, not a codename.
+- Timeline Reactions (×1): not an answer: A social media term, not a codename.
+- Todd Rokita (×1): not an answer: A politician, not a codename.
+- Total Information Awareness (×1): not an answer: A DARPA program publicly announced in 2002, not revealed through leaked documents and not NSA or GCHQ.
+- Trump (×1): not an answer: A person, not a codename.
+- Trump risked a compromise of his strike against Venezuela (×1): not an answer: A news headline, not a codename.
+- Trump's new gold-trimmed phones in historical perspective (×1): not an answer: Article title, not a program codename.
+- U.S. Constitution (×1): not an answer: Founding legal document, not a surveillance codename.
+- U.S. FISA Improvements Act (×1): not an answer: Legislation, not a leaked program codename.
+- U.S. Foreign Intelligence Surveillance Court (×1): not an answer: A court, not a program codename.
+- U.S. National Security Agency (×1): not an answer: An agency name, not a program codename.
+- U.S. Senate Select Committee on Intelligence (×1): not an answer: A legislative committee, not a program codename.
+- U.S. USA Freedom Act (×1): not an answer: Legislation, not a leaked program codename.
+- U.S. president (×1): not an answer: A political office, not a codename.
+- UK David Cameron (×1): not an answer: A person, not a program codename.
+- UK Parliament (×1): not an answer: A legislature, not a program codename.
+- UKUSA Agreement (×1): not an answer: A 1946 intelligence alliance treaty, not a program codename, and it was declassified rather than leaked.
+- UMTS (×1): not an answer: A mobile telecom standard, not a surveillance codename.
+- UN General Assembly (×1): not an answer: A UN body, not a program codename.
+- UN diplomatic spying (×1): not an answer: A topic from a 2013 leak, not a program codename.
+- UPA (×1): not an answer: Not a known NSA or GCHQ program codename.
+- US (×1): not an answer: A country abbreviation, not a codename.
+- US Barack Obama (×1): not an answer: A person, not a program codename.
+- US v. Moalin (×1): not an answer: A court case, not a program codename.
+- USA (×1): not an answer: A country name, not a codename.
+- USA Freedom Act (×1): not an answer: Legislation, not a leaked program codename.
+- USSR (×1): not an answer: A former country, not a codename.
+- Ukraine (×1): not an answer: A country, not a codename.
+- United Kingdom (×1): not an answer: A country, not a codename.
+- United States portal (×1): not an answer: A Wikipedia portal page, not a codename.
+- University of Otago (×1): not an answer: A university, not a program codename.
+- Unknown (×1): not an answer: Not a codename of any program or tool.
+- Upstream collection BLARNEY (×1): the model's name 'BLARNEY' is already in the bank: BLARNEY is an NSA upstream collection program revealed in the Snowden documents.
+- Utah Data Center (×1): not an answer: This is a facility name, not a program codename.
+- VENONA (×1): not an answer: VENONA was a Cold War codebreaking project against Soviet messages, declassified rather than leaked.
+- VORTEX (×1): **to the Inbox** (judge unsure) as VORTEX (heisenbug): I can't confirm an NSA or GCHQ program called VORTEX from leaked documents.
+- Valerie Plame Wilson (×1): not an answer: This is a person's name, not a program codename.
+- Vatican (×1): not an answer: This is a place or institution, not a program codename.
+- Venezuela Military procurement (×1): not an answer: This is a surveillance target or subject, not a program codename.
+- VentureBeat (×1): not an answer: This is a news website, not a program codename.
+- Verax (×1): not an answer: This is a pseudonym used in the press, not a program codename.
+- Verint Systems (×1): not an answer: This is a company name, not a program codename.
+- Verizon Communications (×1): not an answer: This is a company name, not a program codename.
+- Video Conferencing (×1): not an answer: This is a generic technology category, not a codename.
+- Videos (×1): not an answer: This is a generic word, not a codename.
+- Vienna convention on diplomatic relations (×1): not an answer: This is a treaty, not a program codename.
+- VoIP (×1): not an answer: This is a generic technology term, not a codename.
+- Vulnerabilities Equities Process (×1): not an answer: This is an internal government process, not a program or tool codename.
+- WGBH (×1): not an answer: This is a broadcaster, not a program codename.
+- Washington-Moscow Hotline (×1): not an answer: This is a communications link, not a program codename.
+- What the NSA’s Massive Org Chart (×1): not an answer: This is the title of a leaked document, not a program codename.
+- White House (×1): not an answer: This is a building or institution, not a program codename.
+- Wikimedia v. NSA (×1): not an answer: This is a lawsuit, not a program codename.
+- William Binney (×1): not an answer: This is a person's name, not a program codename.
+- William Eldridge Odom (×1): not an answer: This is a person's name, not a program codename.
+- William Hague (×1): not an answer: This is a person's name, not a program codename.
+- Wireless (×1): not an answer: Generic word, not a codename.
+- World Wide Web (×1): not an answer: Internet technology, not a surveillance program codename.
+- Xi Jinping (×1): not an answer: A person, not a program.
+- Yahoo! (×1): not an answer: A company name, not a codename.
+- Yale Law School (×1): not an answer: An institution, not a program.
+- YouTube (×1): not an answer: A website, not a codename.
+- Zone d'Intérêt (×1): not an answer: A film title and historical place name, not an NSA or GCHQ codename.
+- audits (×1): not an answer: Generic word, not a codename.
+- back door (×1): not an answer: Generic security term, not a program codename.
+- back to top (×1): not an answer: Page text, not a codename.
+- big data (×1): not an answer: Generic term, not a codename.
+- call detail information (×1): not an answer: Descriptive phrase for data type, not a codename.
+- chairman of the Joint Chiefs of Staff (×1): not an answer: A military office, not a program.
+- chilling effects (×1): not an answer: A legal and social concept, not a codename.
+- clarification needed (×1): not an answer: Page or workflow text, not a codename.
+- classification levels (×1): not an answer: Classification names are excluded by the prompt.
+- cloud computing (×1): not an answer: Generic computing term, not a codename.
+- code name (×1): not an answer: Generic term describing codenames, not a codename itself.
+- compliance (×1): not an answer: Generic word, not a codename.
+- contempt of court (×1): not an answer: A legal concept, not a program.
+- crypto machine designators (×1): not an answer: Descriptive category of crypto equipment identifiers, not a named program codename.
+- digital-rights (×1): not an answer: A general advocacy category, not a codename.
+- electrospaces.bsky.social (×1): not an answer: A social media handle, not a codename.
+- emptywheel (×1): not an answer: A blog and pseudonym, not a program codename.
+- executive (×1): not an answer: Generic word, not a codename.
+- external ministry (×1): not an answer: A generic government department description, not a codename.
+- fact sheet (×1): not an answer: A document type, not a program codename.
+- foreign secretary (×1): not an answer: A government office, not a program codename.
+- further explanation needed (×1): not an answer: Page text, not a codename.
+- gag order (×1): not an answer: A legal term, not a program codename.
+- government of India (×1): not an answer: A country's government, not an NSA or GCHQ program.
+- graffiti (×1): not an answer: A common word, not a codename (the NSA tool name is unrelated).
+- internet (×1): not an answer: A general network term, not a program codename.
+- internet backbone (×1): not an answer: A generic network concept, not a codename.
+- judicial (×1): not an answer: An adjective for courts, not a codename.
+- legislative (×1): not an answer: An adjective for lawmaking bodies, not a codename.
+- libertarian (×1): not an answer: A political label, not a codename.
+- mass surveillance (×1): not an answer: A generic description of the practice, not a codename.
+- mastodon.social/@Electrospaces (×1): not an answer: A social media handle, not a program codename.
+- metadata (×1): not an answer: A generic data term, not a codename.
+- op-ed (×1): not an answer: A newspaper article type, not a codename.
+- probable cause (×1): not an answer: A legal standard, not a codename.
+- revelations about a far-reaching spying program (×1): not an answer: A description of the leaks, not a codename.
+- rubber stamps (×1): not an answer: An idiom, not a codename.
+- ssh (×1): not an answer: A general protocol, not a leaked NSA or GCHQ codename.
+- state visit (×1): not an answer: A diplomatic event, not a codename.
+- surveillance (×1): not an answer: A generic term, not a codename.
+- telecommunications (×1): not an answer: A generic industry term, not a codename.
+- telephony (×1): not an answer: A generic technology term, not a codename.
+- terrorism (×1): not an answer: A generic concept, not a codename.
+- the Netherlands (×1): not an answer: A country name, not a codename for any NSA or GCHQ program.
+- the original (×1): not an answer: A phrase, not a program codename.
+- this list (×1): not an answer: Page text, not a codename.
+- transparency report (×1): not an answer: A generic document type published by companies, not a codename.
+- twitter.com/electrospaces (×1): not an answer: A URL for a social media account, not a program codename.
+- under seal (×1): not an answer: A legal term, not a codename.
+- v t e (×1): not an answer: Wikipedia navbox template text (view, talk, edit), not a codename.
+- warrant (×1): not an answer: A generic legal term, not a codename.
+- writ of certiorari (×1): not an answer: A legal term from US court procedure, not a codename.
+- Íñigo Méndez de Vigo (×1): not an answer: A person's name (a Spanish politician), not a codename.

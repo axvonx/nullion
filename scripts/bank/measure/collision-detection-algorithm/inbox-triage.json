@@ -84,6 +84,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:14 UTC",
    "why": "Montaut et al.'s accelerated variant of GJK."
+  },
+  {
+   "first_why": "Nesterov-accelerated GJK is a real 2023 paper variant of GJK; naming by variant uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gilbert–Johnson–Keerthi (GJK)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's linear-time convex polygon intersection is a real algorithm (Computational Geometry in C), but it computes the intersection region of two polygons, and it is a single pairwise test rather than a named collision detection method. No source line or article supports it, and the evidence is only a model's memory. The scope also excludes single pair tests.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:03 UTC",
+   "why": "Montaut et al.'s accelerated variant of GJK."
   }
  ],
  "O'Rourke convex polygon intersection": [
@@ -93,6 +104,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "O'Rourke's convex polygon intersection is a real named linear-time algorithm."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (O'Rourke's linear-time convex polygon intersection is a real algorithm (Computational Geometry in C), but it computes the intersection region of two polygons, and it is a single pairwise test rather than a named collision detection method. No source line or article supports it, and the evidence is only a model's memory. The scope also excludes single pair tests.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's linear-time convex polygon intersection is a real algorithm (Computational Geometry in C), but it computes the intersection region of two polygons, and it is a single pairwise test rather than a named collision detection method. No source line or article supports it, and the evidence is only a model's memory. The scope also excludes single pair tests.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:03 UTC",
+   "why": "Real named linear-time convex polygon intersection algorithm (O'Rourke et al.); fits the accepts line."
   }
  ],
  "Optimized spatial hashing": [

@@ -24,3 +24,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Group FFT | Group FFTs (suggested: race) — Generic class of transforms over finite groups, not a named DFT algorithm
+
+## 2026-12-22
+
+- Fractional FFT | Fractional fast Fourier transform (suggested: race) — Fractional Fourier transform is a different transform, not a DFT FFT.

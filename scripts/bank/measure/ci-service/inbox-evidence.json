@@ -1,4 +1,20 @@
 {
+ "0-day CI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Intel 0-Day, LKP, kernel test robot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "0-day kernel test robot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 0day bot, LKP, kernel test robot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Abstruse CI": [
   {
    "source": "https://www.github.com/ligurio/awesome-ci",
@@ -19,6 +35,14 @@
    "text": "Agola CI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Alibaba Cloud Flow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Apsara DevOps Flow, Yunxiao, Yunxiao Flow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Azure DevOps": [
@@ -51,12 +75,50 @@
    "when": "2026-12-06"
   }
  ],
+ "BK-CI": [
+  {
+   "source": "github:TencentBlueKing/bk-ci README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BlueKing CI, Tencent BK-CI, bk-ci",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BuildHive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called CloudBees BuildHive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CDS": [
   {
    "source": "https://github.com/ligurio/awesome-ci",
    "text": "CDS",
    "via": "authority-finds.py (ci-service.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "CKI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Continuous Kernel Integration, Red Hat CKI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CODING CI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called CODING Continuous Integration, Tencent CODING",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Capawesome Cloud": [
@@ -123,6 +185,36 @@
    "when": "2026-12-21"
   }
  ],
+ "CruiseControl.rb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CCRB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cuirass": [
+  {
+   "source": "url:https://guix.gnu.org/manual/en/html_node/Continuous-Integration.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GNU Guix Cuirass, Guix Cuirass",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Draco.NET": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Draco",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EAS Build": [
   {
    "source": "model memory",
@@ -137,6 +229,14 @@
    "text": "Earthly CI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ElectricCommander": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called CloudBees Flow, Electric Cloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Evergreen": [
@@ -155,6 +255,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Gaia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gaia Pipeline",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Garnix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called garnix CI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gitee Go": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called GiteeGo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Harbormaster": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Phabricator Harbormaster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Harness": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
@@ -169,6 +301,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "IBM Cloud Continuous Delivery": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called IBM Toolchain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IBM Rational Team Concert": [
@@ -215,12 +355,28 @@
    "when": "2026-12-21"
   }
  ],
+ "JetBrains Space Automation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Space Automation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "KernelCI": [
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Kokoro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google Kokoro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Kraken CI": [
@@ -251,12 +407,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Launchpad build farm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Launchpad CI, Launchpad builds, lpci",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LayerCI": [
   {
    "source": "https://github.com/watson/ci-info",
    "text": "LayerCI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Luntbuild": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Magnum CI": [
@@ -281,6 +453,30 @@
    "when": "2026-12-06"
   }
  ],
+ "OCI DevOps Build": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called Oracle Cloud DevOps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OCaml-CI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ocaml-ci",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OfBorg": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ofborg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OneDev": [
   {
    "source": "model memory",
@@ -295,6 +491,58 @@
    "text": "OpenMake Software Meister",
    "via": "authority-finds.py (ci-service.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OpenShift Pipelines": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Red Hat OpenShift Pipelines",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PHP Censor": [
+  {
+   "source": "github:awesome-foss/awesome-sysadmin README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cicdops/awesome-ciandcd README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called PHPCI, PHPCensor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PHPCI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PHP CI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parabuild": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PostgreSQL Buildfarm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called Buildfarm, buildfarm, pgbuildfarm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Probo.CI": [
@@ -317,6 +565,14 @@
    "text": "RWX",
    "via": "authority-finds.py (ci-service.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Radicle CI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Radicle CI broker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sail CI": [
@@ -377,6 +633,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Unity Build Automation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Unity Cloud Build",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Vela": [
   {
    "source": "https://www.github.com/ligurio/awesome-ci",
@@ -417,6 +681,14 @@
    "text": "continuousphp",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "debci": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Debian CI, ci.debian.net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "dsari": [

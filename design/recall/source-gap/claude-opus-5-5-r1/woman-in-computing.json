@@ -1,0 +1,468 @@
+{
+ "cid": "woman-in-computing",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "theoretical computer scientists",
+   "why": "Software-engineering and research categories list practitioners and methods, not complexity, algorithms or distributed-computing theorists.",
+   "answers": [
+    {
+     "name": "Shafi Goldwasser",
+     "aliases": [
+      "Goldwasser"
+     ]
+    },
+    {
+     "name": "Cynthia Dwork",
+     "aliases": [
+      "Dwork"
+     ]
+    },
+    {
+     "name": "Éva Tardos",
+     "aliases": [
+      "Eva Tardos",
+      "Tardos"
+     ]
+    },
+    {
+     "name": "Nancy Lynch",
+     "aliases": [
+      "Nancy A. Lynch"
+     ]
+    },
+    {
+     "name": "Lenore Blum",
+     "aliases": []
+    },
+    {
+     "name": "Dana Angluin",
+     "aliases": []
+    },
+    {
+     "name": "Sheila Greibach",
+     "aliases": [
+      "Greibach"
+     ]
+    },
+    {
+     "name": "Toniann Pitassi",
+     "aliases": [
+      "Toni Pitassi"
+     ]
+    },
+    {
+     "name": "Ronitt Rubinfeld",
+     "aliases": []
+    },
+    {
+     "name": "Virginia Vassilevska Williams",
+     "aliases": [
+      "Virginia Williams"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Theoretical computer scientists",
+     "path": "",
+     "why": "enumerates theorists"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Gödel Prize laureates",
+     "path": "",
+     "why": "major theory prize winners"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American women computer scientists",
+     "path": "",
+     "why": "women-specific enumeration"
+    }
+   ]
+  },
+  {
+   "kind": "AI and machine learning researchers",
+   "why": "AI researchers are classified as computer scientists or AI researchers, rarely as software engineers or under the generic Research category.",
+   "answers": [
+    {
+     "name": "Fei-Fei Li",
+     "aliases": [
+      "Li Fei-Fei"
+     ]
+    },
+    {
+     "name": "Daphne Koller",
+     "aliases": []
+    },
+    {
+     "name": "Timnit Gebru",
+     "aliases": []
+    },
+    {
+     "name": "Joy Buolamwini",
+     "aliases": []
+    },
+    {
+     "name": "Cynthia Breazeal",
+     "aliases": []
+    },
+    {
+     "name": "Regina Barzilay",
+     "aliases": []
+    },
+    {
+     "name": "Barbara Grosz",
+     "aliases": [
+      "Barbara J. Grosz"
+     ]
+    },
+    {
+     "name": "Manuela Veloso",
+     "aliases": []
+    },
+    {
+     "name": "Joelle Pineau",
+     "aliases": [
+      "Joëlle Pineau"
+     ]
+    },
+    {
+     "name": "Raia Hadsell",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial intelligence researchers",
+     "path": "",
+     "why": "enumerates AI researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine learning researchers",
+     "path": "",
+     "why": "enumerates ML researchers"
+    }
+   ]
+  },
+  {
+   "kind": "1940s-50s pioneer programmers",
+   "why": "Early programmers predate the term software engineer and sit under ENIAC, codebreaking or early-computer categories instead.",
+   "answers": [
+    {
+     "name": "Jean Bartik",
+     "aliases": [
+      "Betty Jean Jennings",
+      "Jean Jennings Bartik"
+     ]
+    },
+    {
+     "name": "Betty Holberton",
+     "aliases": [
+      "Frances Elizabeth Holberton",
+      "Betty Snyder"
+     ]
+    },
+    {
+     "name": "Kathleen Antonelli",
+     "aliases": [
+      "Kay McNulty",
+      "Kathleen McNulty"
+     ]
+    },
+    {
+     "name": "Frances Spence",
+     "aliases": [
+      "Frances Bilas"
+     ]
+    },
+    {
+     "name": "Marlyn Meltzer",
+     "aliases": [
+      "Marlyn Wescoff"
+     ]
+    },
+    {
+     "name": "Ruth Teitelbaum",
+     "aliases": [
+      "Ruth Lichterman"
+     ]
+    },
+    {
+     "name": "Adele Goldstine",
+     "aliases": []
+    },
+    {
+     "name": "Kathleen Booth",
+     "aliases": [
+      "Kathleen Britten"
+     ]
+    },
+    {
+     "name": "Klára Dán von Neumann",
+     "aliases": [
+      "Klara Dan von Neumann"
+     ]
+    },
+    {
+     "name": "Dorothy Vaughan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:ENIAC",
+     "path": "",
+     "why": "lists the six ENIAC programmers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "path": "",
+     "why": "broad women enumeration incl. pioneers"
+    }
+   ]
+  },
+  {
+   "kind": "networking and internet pioneers",
+   "why": "Network researchers are filed as internet pioneers or computer scientists, not as software engineers.",
+   "answers": [
+    {
+     "name": "Elizabeth Feinler",
+     "aliases": [
+      "Jake Feinler"
+     ]
+    },
+    {
+     "name": "Sally Floyd",
+     "aliases": []
+    },
+    {
+     "name": "Lixia Zhang",
+     "aliases": []
+    },
+    {
+     "name": "Deborah Estrin",
+     "aliases": []
+    },
+    {
+     "name": "Judith Estrin",
+     "aliases": [
+      "Judy Estrin"
+     ]
+    },
+    {
+     "name": "Marian Croak",
+     "aliases": []
+    },
+    {
+     "name": "Erna Schneider Hoover",
+     "aliases": [
+      "Erna Hoover"
+     ]
+    },
+    {
+     "name": "Susan Estrada",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet pioneers",
+     "path": "",
+     "why": "enumerates internet pioneers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "path": "",
+     "why": "women-specific cross-check"
+    }
+   ]
+  },
+  {
+   "kind": "hardware, chip and VLSI engineers",
+   "why": "Hardware designers are classified as electrical engineers or computer designers, outside the software categories harvested.",
+   "answers": [
+    {
+     "name": "Lynn Conway",
+     "aliases": []
+    },
+    {
+     "name": "Sophie Wilson",
+     "aliases": []
+    },
+    {
+     "name": "Mary Lou Jepsen",
+     "aliases": []
+    },
+    {
+     "name": "Lisa Su",
+     "aliases": []
+    },
+    {
+     "name": "Evelyn Berezin",
+     "aliases": []
+    },
+    {
+     "name": "Mary Allen Wilkes",
+     "aliases": [
+      "Mary Wilkes"
+     ]
+    },
+    {
+     "name": "Kathleen Booth",
+     "aliases": []
+    },
+    {
+     "name": "Margaret Martonosi",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer designers",
+     "path": "",
+     "why": "enumerates computer designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American women electrical engineers",
+     "path": "",
+     "why": "women hardware engineers"
+    }
+   ]
+  },
+  {
+   "kind": "cryptographers and security researchers",
+   "why": "Security and cryptography people are filed under cryptographers or security specialists, not software engineering.",
+   "answers": [
+    {
+     "name": "Dorothy E. Denning",
+     "aliases": [
+      "Dorothy Denning"
+     ]
+    },
+    {
+     "name": "Susan Landau",
+     "aliases": []
+    },
+    {
+     "name": "Anna Lysyanskaya",
+     "aliases": []
+    },
+    {
+     "name": "Tal Rabin",
+     "aliases": []
+    },
+    {
+     "name": "Joanna Rutkowska",
+     "aliases": []
+    },
+    {
+     "name": "Parisa Tabriz",
+     "aliases": []
+    },
+    {
+     "name": "Katie Moussouris",
+     "aliases": []
+    },
+    {
+     "name": "Window Snyder",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Women cryptographers",
+     "path": "",
+     "why": "enumerates women cryptographers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security specialists",
+     "path": "",
+     "why": "enumerates security specialists"
+    }
+   ]
+  },
+  {
+   "kind": "British and European computing pioneers",
+   "why": "Many non-US women sit only under national computer-scientist or programmer categories that the harvested categories do not reach.",
+   "answers": [
+    {
+     "name": "Stephanie Shirley",
+     "aliases": [
+      "Steve Shirley",
+      "Dame Stephanie Shirley"
+     ]
+    },
+    {
+     "name": "Wendy Hall",
+     "aliases": [
+      "Dame Wendy Hall"
+     ]
+    },
+    {
+     "name": "Ursula Martin",
+     "aliases": []
+    },
+    {
+     "name": "Sue Black",
+     "aliases": [
+      "Susan Black"
+     ]
+    },
+    {
+     "name": "Mary Lee Berners-Lee",
+     "aliases": [
+      "Mary Lee Woods"
+     ]
+    },
+    {
+     "name": "Dina St Johnston",
+     "aliases": [
+      "Dina Vaughan"
+     ]
+    },
+    {
+     "name": "Muffy Calder",
+     "aliases": []
+    },
+    {
+     "name": "Mary Coombs",
+     "aliases": []
+    },
+    {
+     "name": "Karen Spärck Jones",
+     "aliases": [
+      "Karen Sparck Jones"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:British women computer scientists",
+     "path": "",
+     "why": "enumerates British women"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:English computer programmers",
+     "path": "",
+     "why": "early UK programmers"
+    }
+   ]
+  }
+ ]
+}

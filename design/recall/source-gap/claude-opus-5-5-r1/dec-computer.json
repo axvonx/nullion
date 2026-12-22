@@ -1,0 +1,548 @@
+{
+ "cid": "dec-computer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Specific VAX models and series",
+   "why": "The sources are mainly MAME drivers and OS kernel trees, so they name a few VAX boards and families rather than DEC's full lineup of VAX-11, 8000, 6000, 4000 and MicroVAX models.",
+   "answers": [
+    {
+     "name": "VAX-11/750",
+     "aliases": [
+      "VAX 11/750",
+      "11/750"
+     ]
+    },
+    {
+     "name": "VAX-11/730",
+     "aliases": [
+      "VAX 11/730",
+      "11/730"
+     ]
+    },
+    {
+     "name": "VAX-11/785",
+     "aliases": [
+      "VAX 11/785",
+      "11/785"
+     ]
+    },
+    {
+     "name": "VAX 8200",
+     "aliases": [
+      "VAX-8200"
+     ]
+    },
+    {
+     "name": "VAX 8350",
+     "aliases": [
+      "VAX-8350"
+     ]
+    },
+    {
+     "name": "VAX 8550",
+     "aliases": [
+      "VAX-8550"
+     ]
+    },
+    {
+     "name": "VAX 6000",
+     "aliases": [
+      "VAX-6000",
+      "VAX 6000-400"
+     ]
+    },
+    {
+     "name": "VAX 4000",
+     "aliases": [
+      "VAX-4000",
+      "VAX 4000-90"
+     ]
+    },
+    {
+     "name": "MicroVAX I",
+     "aliases": [
+      "MicroVAX 1"
+     ]
+    },
+    {
+     "name": "MicroVAX 3100",
+     "aliases": [
+      "MicroVAX 3100-90"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/VAX",
+     "path": "",
+     "why": "model history lists VAX-11, 8000, 6000, 4000 and MicroVAX lines"
+    },
+    {
+     "kind": "github",
+     "ref": "simh/simh",
+     "path": "VAX",
+     "why": "simulator files are named per emulated VAX model"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/vax/vax",
+     "why": "per-model support files for VAX machines"
+    }
+   ]
+  },
+  {
+   "kind": "Individual PDP-11 models",
+   "why": "Harvesting by the head 'PDP' gives the family and a few famous models, but none of the sources enumerate the dozens of numbered PDP-11 models.",
+   "answers": [
+    {
+     "name": "PDP-11/45",
+     "aliases": [
+      "PDP 11/45",
+      "11/45"
+     ]
+    },
+    {
+     "name": "PDP-11/40",
+     "aliases": [
+      "PDP 11/40",
+      "11/40"
+     ]
+    },
+    {
+     "name": "PDP-11/34",
+     "aliases": [
+      "PDP 11/34",
+      "11/34"
+     ]
+    },
+    {
+     "name": "PDP-11/44",
+     "aliases": [
+      "PDP 11/44",
+      "11/44"
+     ]
+    },
+    {
+     "name": "PDP-11/23",
+     "aliases": [
+      "PDP 11/23",
+      "11/23"
+     ]
+    },
+    {
+     "name": "PDP-11/73",
+     "aliases": [
+      "PDP 11/73",
+      "11/73"
+     ]
+    },
+    {
+     "name": "PDP-11/83",
+     "aliases": [
+      "PDP 11/83",
+      "11/83"
+     ]
+    },
+    {
+     "name": "PDP-11/60",
+     "aliases": [
+      "PDP 11/60",
+      "11/60"
+     ]
+    },
+    {
+     "name": "PDP-11/05",
+     "aliases": [
+      "PDP 11/05",
+      "11/05"
+     ]
+    },
+    {
+     "name": "PDT-11/150",
+     "aliases": [
+      "PDT-11",
+      "PDT 11/150"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PDP-11",
+     "path": "",
+     "why": "models table lists every numbered PDP-11"
+    },
+    {
+     "kind": "github",
+     "ref": "simh/simh",
+     "path": "PDP11",
+     "why": "CPU model table names PDP-11 variants"
+    }
+   ]
+  },
+  {
+   "kind": "Numbered Alpha systems and early AXP models",
+   "why": "The kernel trees use internal codenames, and the head-based harvest keeps only the AlphaServer and AlphaStation family names, so the numbered DEC-era models and the DEC n000 AXP machines are missed.",
+   "answers": [
+    {
+     "name": "DEC 2000 AXP",
+     "aliases": [
+      "Jensen",
+      "DECpc AXP 150"
+     ]
+    },
+    {
+     "name": "DEC 4000 AXP",
+     "aliases": [
+      "Cobra"
+     ]
+    },
+    {
+     "name": "DEC 7000 AXP",
+     "aliases": [
+      "Ruby"
+     ]
+    },
+    {
+     "name": "DEC 10000 AXP",
+     "aliases": []
+    },
+    {
+     "name": "AlphaServer 8400",
+     "aliases": [
+      "TurboLaser"
+     ]
+    },
+    {
+     "name": "AlphaServer 4100",
+     "aliases": [
+      "Rawhide"
+     ]
+    },
+    {
+     "name": "AlphaServer 2100",
+     "aliases": [
+      "Sable"
+     ]
+    },
+    {
+     "name": "AlphaServer 1000",
+     "aliases": [
+      "Mikasa"
+     ]
+    },
+    {
+     "name": "AlphaStation 200",
+     "aliases": [
+      "Mustang"
+     ]
+    },
+    {
+     "name": "Digital Personal Workstation",
+     "aliases": [
+      "Miata",
+      "PWS 433au"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AlphaServer",
+     "path": "",
+     "why": "model list for AlphaServers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AlphaStation",
+     "path": "",
+     "why": "model list for AlphaStations"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/alpha/alpha",
+     "why": "dec_*.c files name each supported Alpha system"
+    }
+   ]
+  },
+  {
+   "kind": "DEC-branded x86 PCs and laptops",
+   "why": "MAME and the kernels have no reason to name commodity x86 PCs, and none of the heads match DEC's PC brands.",
+   "answers": [
+    {
+     "name": "Digital Celebris",
+     "aliases": [
+      "Celebris"
+     ]
+    },
+    {
+     "name": "Digital Venturis",
+     "aliases": [
+      "Venturis"
+     ]
+    },
+    {
+     "name": "Digital HiNote",
+     "aliases": [
+      "HiNote"
+     ]
+    },
+    {
+     "name": "Digital HiNote Ultra",
+     "aliases": [
+      "HiNote Ultra"
+     ]
+    },
+    {
+     "name": "Digital Prioris",
+     "aliases": [
+      "Prioris"
+     ]
+    },
+    {
+     "name": "DECpc 433",
+     "aliases": [
+      "DECpc"
+     ]
+    },
+    {
+     "name": "DECpc LPx",
+     "aliases": []
+    },
+    {
+     "name": "Digital Starion",
+     "aliases": [
+      "Starion"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Digital_Equipment_Corporation",
+     "path": "",
+     "why": "product history covers the PC lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DEC_HiNote",
+     "path": "",
+     "why": "HiNote laptop models"
+    }
+   ]
+  },
+  {
+   "kind": "36-bit DECsystem-10 and -20 models",
+   "why": "The kernels and MAME do not cover 36-bit systems, and the sources name the PDP-10 family but not DEC's numbered DECsystem models.",
+   "answers": [
+    {
+     "name": "DECsystem-1090",
+     "aliases": [
+      "DECsystem 1090",
+      "KL10 1090"
+     ]
+    },
+    {
+     "name": "DECsystem-1091",
+     "aliases": [
+      "DECsystem 1091"
+     ]
+    },
+    {
+     "name": "DECsystem-1080",
+     "aliases": [
+      "DECsystem 1080"
+     ]
+    },
+    {
+     "name": "DECsystem-1070",
+     "aliases": [
+      "DECsystem 1070"
+     ]
+    },
+    {
+     "name": "DECsystem-1050",
+     "aliases": [
+      "DECsystem 1050"
+     ]
+    },
+    {
+     "name": "DECsystem-1040",
+     "aliases": [
+      "DECsystem 1040"
+     ]
+    },
+    {
+     "name": "DECSYSTEM-2020",
+     "aliases": [
+      "DECSYSTEM 2020",
+      "DEC-2020"
+     ]
+    },
+    {
+     "name": "DECSYSTEM-2060",
+     "aliases": [
+      "DECSYSTEM 2060",
+      "DEC-2060"
+     ]
+    },
+    {
+     "name": "DECSYSTEM-2050",
+     "aliases": [
+      "DECSYSTEM 2050"
+     ]
+    },
+    {
+     "name": "DECSYSTEM-2040",
+     "aliases": [
+      "DECSYSTEM 2040"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PDP-10",
+     "path": "",
+     "why": "lists DECsystem-10 and DECSYSTEM-20 models"
+    },
+    {
+     "kind": "github",
+     "ref": "simh/simh",
+     "path": "PDP10",
+     "why": "KS10 and DECSYSTEM-2020 emulation"
+    }
+   ]
+  },
+  {
+   "kind": "PDP-8 variants and lab configurations",
+   "why": "The sources name PDP-8 as a family, but slash-suffixed variants and lab systems appear only in hardware histories, not in emulator or kernel trees.",
+   "answers": [
+    {
+     "name": "PDP-8/S",
+     "aliases": [
+      "PDP 8/S"
+     ]
+    },
+    {
+     "name": "PDP-8/L",
+     "aliases": [
+      "PDP 8/L"
+     ]
+    },
+    {
+     "name": "PDP-8/A",
+     "aliases": [
+      "PDP 8/A"
+     ]
+    },
+    {
+     "name": "PDP-8/M",
+     "aliases": [
+      "PDP 8/M"
+     ]
+    },
+    {
+     "name": "PDP-8/F",
+     "aliases": [
+      "PDP 8/F"
+     ]
+    },
+    {
+     "name": "LINC-8",
+     "aliases": [
+      "LINC 8"
+     ]
+    },
+    {
+     "name": "LAB-8/E",
+     "aliases": [
+      "LAB-8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PDP-8",
+     "path": "",
+     "why": "versions section lists every PDP-8 variant"
+    },
+    {
+     "kind": "github",
+     "ref": "simh/simh",
+     "path": "PDP8",
+     "why": "PDP-8 simulator documents its variants"
+    }
+   ]
+  },
+  {
+   "kind": "MIPS-based DECstation and DECsystem models",
+   "why": "The kernel tree names these by board type (KN01, KN02 and so on), and the harvest keeps the DECstation family rather than each numbered model or the DECsystem server versions.",
+   "answers": [
+    {
+     "name": "DECstation 2100",
+     "aliases": [
+      "DS2100"
+     ]
+    },
+    {
+     "name": "DECstation 5000/200",
+     "aliases": [
+      "DS5000/200"
+     ]
+    },
+    {
+     "name": "DECstation 5000/240",
+     "aliases": [
+      "DS5000/240"
+     ]
+    },
+    {
+     "name": "Personal DECstation 5000/25",
+     "aliases": [
+      "DECstation 5000/25",
+      "MAXine"
+     ]
+    },
+    {
+     "name": "DECsystem 5400",
+     "aliases": [
+      "DECsystem-5400"
+     ]
+    },
+    {
+     "name": "DECsystem 5500",
+     "aliases": [
+      "DECsystem-5500"
+     ]
+    },
+    {
+     "name": "DECsystem 3100",
+     "aliases": [
+      "DECsystem-3100"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DECstation",
+     "path": "",
+     "why": "model table of MIPS DECstations and DECsystems"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/mips/dec",
+     "path": "",
+     "why": "per-board DECstation support"
+    }
+   ]
+  }
+ ]
+}
