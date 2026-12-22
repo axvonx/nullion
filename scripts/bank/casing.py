@@ -6,8 +6,8 @@ Usage: python3 -I scripts/bank/casing.py [<id>... | --all]    propose and check;
        python3 -I scripts/bank/casing.py --keep-unticked      the owner read the sheet: every unticked line keeps its capital
 
 The rule (owner, 2026-12-03, docs/decisions.md "Answer-key casing"): an answer is written as a careful technical
-writer would write it in the middle of a sentence. It matters in play: only the name exactly as written submits at
-once, so "Skip list" makes a player who types "skip list" press Enter twice.
+writer would write it in the middle of a sentence. Case no longer matters in play
+(`isNonCanonical` in src/core/match.ts ignores it); it is how the name reads when shown.
 
 Three readers, and a rename goes ahead unseen only when none of them objects:
   1. Sonnet reads every tiered name that has a capital and proposes renames that change letter case and nothing else.

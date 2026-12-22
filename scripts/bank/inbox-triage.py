@@ -407,7 +407,7 @@ def triage(cid: str, dry: bool) -> str:
         by["unsure"].append(r)
         outcome[r["i"]] = proposal(r["target"])
         proposed.append(f"{r['names'][0]} -> {r['target']}")
-    if proposed:  # the rule's place for proposals (docs/answer-bank.md, "Aliases on confirmed lines")
+    if proposed:  # the rule's place for proposals (docs/bank-names.md, "Aliases on confirmed lines")
         pf = REPO / "design" / "aliases" / "inbox-triage-proposals.md"
         head = pf.read_text().rstrip("\n") + "\n" if pf.exists() else (
             "# Aliases inbox-triage proposes for confirmed lines\n\nScripts propose, the owner applies (2026-12-14). Each "

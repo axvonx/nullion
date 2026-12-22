@@ -3,7 +3,7 @@
 
   python3 -I scripts/bank/chips.py draft [--sheet <path>] [--only <id,id>] [--jobs N]
       Sonnet drafts chips for every approved category from its prompt, subtitle and Accepts line, in batches, and
-      writes the review sheet (default REVIEW-chips.md at the repo root; sheets are untracked, docs/review-sheets.md).
+      writes the review sheet (default REVIEW-chips.md at the repo root; sheets are tracked, docs/review-sheets.md).
   python3 -I scripts/bank/chips.py ship [--sheet <path>] [--dry-run]
       The ticked items -> bank/chips.json (rewritten from the sheet each run, so unticking removes a category's chips).
 

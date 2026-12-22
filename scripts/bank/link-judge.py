@@ -4,7 +4,7 @@ move a tier; with --tags, the same question of every Stack Exchange tag whose qu
 
 Usage: python3 -I scripts/bank/link-judge.py <id>... | --approved  [--tags | --phrases] [--apply]
 
-Why (owner, 2026-12-04): an article counts only when it is the answer's own (docs/answer-bank.md). The malware
+Why (owner, 2026-12-04): an article counts only when it is the answer's own (docs/bank-scoring.md). The malware
 Mozart was linked to the composer, the EGO engine to Codemasters, AF_ATM to Asynchronous Transfer Mode: a
 namesake's, a maker's or a parent topic's readers lifted the answer's tier. The recency reports' section 5 found 75
 such pairs, but only among answers nobody on Hacker News ever mentioned; this pass looks at all of them.

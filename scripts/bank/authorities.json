@@ -1,5 +1,5 @@
 {
- "_doc": "Each category's authority: the document that defines membership (docs/answer-bank.md, 'Finding sources'). file is under ~/nullion-corpora/refs; format tsv (group and name columns), lines (one name per line) or regex (a regex with a `name` group, optionally `alias`, over the whole file; `drop` skips names it matches); subkinds optionally maps names to a sub-kind (tsv: name, sub-kind).",
+ "_doc": "Each category's authority: the document that defines membership (docs/bank-harvest.md, 'Finding sources'). file is under ~/nullion-corpora/refs; format tsv (group and name columns), lines (one name per line) or regex (a regex with a `name` group, optionally `alias`, over the whole file; `drop` skips names it matches); subkinds optionally maps names to a sub-kind (tsv: name, sub-kind).",
  "x86-instruction": {
   "label": "Intel SDM instruction pages (felixcloutier.com/x86)",
   "file": "x86-sdm-index.tsv",

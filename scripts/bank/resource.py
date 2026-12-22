@@ -17,7 +17,7 @@ Steps (resumable: runs/<id>/resource.json records each one; a rerun continues wh
   names      pipeline stages aliases (aliases + search queries in one call), links, search (only lines still lacking)
   recall     the memory call's probe against the tiers, before vs after, by script. Gate: recall did not drop.
              (The absolute 85% gate is for new categories: a re-source's long tail is often in no source.)
-  precision  a Haiku review of up to 10 of the ADDED answers. Gate: >= 90% members. Below: the flagged names go
+  precision  a Sonnet review of up to 10 of the ADDED answers. Gate: >= 90% members. Below: the flagged names go
              to the Inbox and a second sample of the other additions decides; a second fail restores the bank file
              from the snapshot (nothing promoted stays) and stops
   report     "## Re-source report" in bank/reports/<id>.md: what was added (flagged first), recall, sources, cost
@@ -351,7 +351,7 @@ class Resource:
         self.run.gate("recall", "head recall (re-source: no drop)", "pass" if hit >= b["hit"] else "fail", detail)
 
     def sample_review(self, names: list[str], tag: str) -> tuple[list[dict], dict]:
-        """One seeded sample of up to PRECISION_SAMPLE of `names` and the Haiku reviewer's verdicts on it."""
+        """One seeded sample of up to PRECISION_SAMPLE of `names` and the Sonnet reviewer's verdicts on it."""
         names_f = self.run.dir / f"resource-{tag}.json"
         P.write_json(names_f, names)
         P.py(self.run, "precision", "sample-precision.py", self.cid, "sample", str(PRECISION_SAMPLE), "--names", str(names_f))
