@@ -366,7 +366,7 @@
 | linux-network-interface-type | Name a Linux network interface type | os-systems | approved | 68 | 67 | 0 |
 | linux-perf-event | Name a Linux perf event | os-systems | approved | 110 | 109 | 0 |
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | approved | 318 | 316 | 3 |
-| linux-system-call | Name a Linux system call | os-systems | approved | 556 | 554 | 0 |
+| linux-system-call | Name a Linux system call | os-systems | approved | 666 | 664 | 0 |
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 258 | 248 | 13 |
 | lock | Name a type of lock | os-systems | approved | 125 | 19 | 2 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
@@ -377,7 +377,7 @@
 | monitoring-system | Name a monitoring system | os-systems | approved | 443 | 442 | 121 |
 | network-protocol | Name a network protocol | os-systems | approved | 1303 | 1301 | 46 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
-| operating-system | Name an operating system | os-systems | approved | 3113 | 3091 | 35 |
+| operating-system | Name an operating system | os-systems | approved | 3113 | 3091 | 37 |
 | routing-protocol | Name a routing protocol | os-systems | approved | 108 | 106 | 5 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 158 | 156 | 2 |
 | self-hosted-app | Name a self-hosted app | os-systems | draft | 296 | 295 | 3 |

@@ -1,34 +1,130 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "ActivateActCtx": [
+   "activateactctx",
+   1
+  ],
+  "AddVectoredExceptionHandler": [
+   "addvectoredexceptionhandler",
+   2
+  ],
+  "AdjustWindowRectEx": [
+   "adjustwindowrectex",
+   1
+  ],
+  "AllocConsole": [
+   "allocconsole",
+   3
+  ],
+  "AllowSetForegroundWindow": [
+   "allowsetforegroundwindow",
+   1
+  ],
   "BitBlt": [
    "bitblt",
    29
+  ],
+  "CancelIoEx": [
+   "cancelioex",
+   2
   ],
   "CloseHandle": [
    "closehandle",
    6
   ],
+  "CloseThreadpoolIo": [
+   "closethreadpoolio",
+   1
+  ],
   "CoCreateInstance": [
    "cocreateinstance",
+   1
+  ],
+  "CoGetMalloc": [
+   "cogetmalloc",
+   1
+  ],
+  "CoTaskMemAlloc": [
+   "cotaskmemalloc",
    1
   ],
   "CoTaskMemFree": [
    "cotaskmemfree",
    1
   ],
+  "CoUninitialize": [
+   "couninitialize",
+   2
+  ],
+  "CommandLineToArgvW": [
+   "commandlinetoargvw",
+   2
+  ],
+  "ConnectNamedPipe": [
+   "connectnamedpipe",
+   2
+  ],
+  "CreateActCtx": [
+   "createactctxa",
+   1
+  ],
+  "CreateCompatibleDC": [
+   "createcompatibledc",
+   1
+  ],
+  "CreateDIBSection": [
+   "createdibsection",
+   2
+  ],
+  "CreateDirectory": [
+   "createdirectoryw",
+   1
+  ],
   "CreateEvent": [
    "createeventa",
+   1
+  ],
+  "CreateEventEx": [
+   "createeventex",
    1
   ],
   "CreateFile": [
    "createfile",
    12
   ],
+  "CreateFile2": [
+   "createfile2",
+   2
+  ],
+  "CreateFile3": [
+   "createfile3",
+   1
+  ],
+  "CreateFileMapping": [
+   "createfilemapping",
+   1
+  ],
+  "CreateMemoryResourceNotification": [
+   "creatememoryresourcenotification",
+   1
+  ],
+  "CreateMutex": [
+   "createmutex",
+   1
+  ],
   "CreateProcess": [
    "createprocess",
    21
+  ],
+  "CreateProcessAsUser": [
+   "createprocessasuser",
+   2
+  ],
+  "CreateProcessWithLogonW": [
+   "createprocesswithlogonw",
+   1
   ],
   "CreateRemoteThread": [
    "createremotethread",
@@ -38,13 +134,81 @@
    "createthread",
    7
   ],
+  "CreateThreadpoolIo": [
+   "createthreadpoolio",
+   1
+  ],
+  "CreateThreadpoolTimer": [
+   "createthreadpooltimer",
+   2
+  ],
+  "CreateTimerQueueTimer": [
+   "createtimerqueuetimer",
+   3
+  ],
   "CreateToolhelp32Snapshot": [
    "createtoolhelp32snapshot",
+   1
+  ],
+  "CreateWaitableTimerW": [
+   "createwaitabletimerw",
    1
   ],
   "CreateWindowEx": [
    "createwindowex",
    7
+  ],
+  "CryptGenRandom": [
+   "cryptgenrandom",
+   3
+  ],
+  "CryptUnprotectData": [
+   "cryptunprotectdata",
+   1
+  ],
+  "D3D11CreateDevice": [
+   "d3d11createdevice",
+   1
+  ],
+  "DbgBreakPoint": [
+   "dbgbreakpoint",
+   1
+  ],
+  "DebugActiveProcess": [
+   "debugactiveprocess",
+   1
+  ],
+  "DebugBreak": [
+   "debugbreak",
+   4
+  ],
+  "DefWindowProc": [
+   "defwindowproc",
+   2
+  ],
+  "DeferWindowPos": [
+   "deferwindowpos",
+   1
+  ],
+  "DeleteObject": [
+   "deleteobject",
+   4
+  ],
+  "DispatchMessage": [
+   "dispatchmessage",
+   4
+  ],
+  "DllRegisterServer": [
+   "dllregisterserver",
+   1
+  ],
+  "DllUnregisterServer": [
+   "dllunregisterserver",
+   1
+  ],
+  "DrawTextEx": [
+   "drawtextex",
+   2
   ],
   "DuplicateHandle": [
    "duplicatehandle",
@@ -52,6 +216,18 @@
   ],
   "EnterCriticalSection": [
    "entercriticalsection",
+   2
+  ],
+  "EnumChildWindows": [
+   "enumchildwindows",
+   1
+  ],
+  "EnumDisplaySettingsW": [
+   "enumdisplaysettings",
+   1
+  ],
+  "EnumWindows": [
+   "enumwindows",
    2
   ],
   "ExAllocatePool": [
@@ -62,9 +238,109 @@
    "exallocatepool2",
    1
   ],
+  "ExitProcess": [
+   "exitprocess",
+   2
+  ],
+  "FillRect": [
+   "fillrect",
+   10
+  ],
+  "FindFirstChangeNotification": [
+   "findfirstchangenotification",
+   1
+  ],
   "FindFirstFile": [
    "findfirstfile",
    1
+  ],
+  "FindNextFile": [
+   "findnextfile",
+   1
+  ],
+  "FindWindow": [
+   "findwindow",
+   2
+  ],
+  "FindWindowEx": [
+   "findwindowex",
+   1
+  ],
+  "FlushFileBuffers": [
+   "flushfilebuffers",
+   5
+  ],
+  "FlushInstructionCache": [
+   "flushinstructioncache",
+   2
+  ],
+  "FreeEnvironmentStrings": [
+   "freeenvironmentstrings",
+   1
+  ],
+  "FreeLibrary": [
+   "freelibrary",
+   2
+  ],
+  "GetActiveProcessorCount": [
+   "getactiveprocessorcount",
+   1
+  ],
+  "GetActiveWindow": [
+   "getactivewindow",
+   1
+  ],
+  "GetAddrInfoEx": [
+   "getaddrinfoexw",
+   3
+  ],
+  "GetAddrInfoExCancel": [
+   "getaddrinfoexcancel",
+   1
+  ],
+  "GetClientRect": [
+   "getclientrect",
+   2
+  ],
+  "GetCommandLine": [
+   "getcommandlinew",
+   2
+  ],
+  "GetDiskFreeSpaceEx": [
+   "getdiskfreespaceexw",
+   1
+  ],
+  "GetDynamicTimeZoneInformation": [
+   "getdynamictimezoneinformation",
+   2
+  ],
+  "GetEnvironmentStrings": [
+   "getenvironmentstrings",
+   1
+  ],
+  "GetFileAttributes": [
+   "getfileattributes",
+   1
+  ],
+  "GetFileAttributesEx": [
+   "getfileattributesex",
+   1
+  ],
+  "GetFileInformationByHandle": [
+   "getfileinformationbyhandle",
+   1
+  ],
+  "GetFileInformationByHandleEx": [
+   "getfileinformationbyhandleex",
+   2
+  ],
+  "GetForegroundWindow": [
+   "getforegroundwindow",
+   1
+  ],
+  "GetKeyState": [
+   "getkeystate",
+   2
   ],
   "GetLastError": [
    "getlasterror",
@@ -74,17 +350,129 @@
    "getoverlappedresult",
    1
   ],
+  "GetPointerInfo": [
+   "getpointerinfo",
+   1
+  ],
+  "GetPrivateProfileString": [
+   "getprivateprofilestring",
+   1
+  ],
   "GetProcAddress": [
    "getprocaddress",
    8
+  ],
+  "GetProcessTimes": [
+   "getprocesstimes",
+   1
+  ],
+  "GetQueuedCompletionStatus": [
+   "getqueuedcompletionstatus",
+   1
+  ],
+  "GetSystemDirectory": [
+   "getsystemdirectory",
+   1
+  ],
+  "GetSystemTimeAsFileTime": [
+   "getsystemtimeasfiletime",
+   3
+  ],
+  "GetTempFileName": [
+   "gettempfilename",
+   1
+  ],
+  "GetThreadContext": [
+   "getthreadcontext",
+   1
+  ],
+  "GetTickCount": [
+   "gettickcount",
+   3
+  ],
+  "GetWindowLong": [
+   "getwindowlonga",
+   2
+  ],
+  "GetWindowLongPtr": [
+   "getwindowlongptr",
+   2
+  ],
+  "GetWindowPlacement": [
+   "getwindowplacement",
+   1
+  ],
+  "GetWindowRect": [
+   "getwindowrect",
+   1
+  ],
+  "GetWriteWatch": [
+   "getwritewatch",
+   1
+  ],
+  "GlobalAlloc": [
+   "globalalloc",
+   7
   ],
   "HeapAlloc": [
    "heapalloc",
    7
   ],
+  "HeapFree": [
+   "heapfree",
+   1
+  ],
+  "HeapReAlloc": [
+   "heaprealloc",
+   1
+  ],
+  "InitNetworkAddressControl": [
+   "initnetworkaddresscontrol",
+   1
+  ],
+  "InitializeCriticalSection": [
+   "initializecriticalsection",
+   1
+  ],
+  "IsDebuggerPresent": [
+   "isdebuggerpresent",
+   2
+  ],
+  "IsTextUnicode": [
+   "istextunicode",
+   1
+  ],
+  "LeaveCriticalSection": [
+   "leavecriticalsection",
+   2
+  ],
   "LoadLibrary": [
    "loadlibrary",
    18
+  ],
+  "LoadLibraryEx": [
+   "loadlibraryexw",
+   1
+  ],
+  "LocalAlloc": [
+   "localalloc",
+   2
+  ],
+  "LocalFree": [
+   "localfree",
+   1
+  ],
+  "LockWorkStation": [
+   "lockworkstation",
+   1
+  ],
+  "MFStartup": [
+   "mfstartup",
+   1
+  ],
+  "MapUserPhysicalPages": [
+   "mapuserphysicalpages",
+   1
   ],
   "MapViewOfFile": [
    "mapviewoffile",
@@ -94,29 +482,241 @@
    "messageboxa",
    3
   ],
+  "MsgWaitForMultipleObjectsEx": [
+   "msgwaitformultipleobjectsex",
+   1
+  ],
+  "NetUserAdd": [
+   "netuseradd",
+   1
+  ],
+  "NtDeviceIoControlFile": [
+   "ntdeviceiocontrolfile",
+   1
+  ],
   "NtQueryInformationProcess": [
    "ntqueryinformationprocess",
+   1
+  ],
+  "NtQuerySystemInformation": [
+   "ntquerysysteminformation",
+   2
+  ],
+  "ObRegisterCallbacks": [
+   "obregistercallbacks",
    1
   ],
   "OpenProcess": [
    "openprocess",
    3
   ],
+  "OutputDebugString": [
+   "outputdebugstring",
+   3
+  ],
+  "PeekMessage": [
+   "peekmessage",
+   1
+  ],
+  "PostQuitMessage": [
+   "postquitmessage",
+   1
+  ],
+  "PsSetCreateProcessNotifyRoutineEx": [
+   "pssetcreateprocessnotifyroutineex",
+   1
+  ],
+  "PtInRect": [
+   "ptinrect",
+   1
+  ],
+  "QueryDosDevice": [
+   "querydosdevicew",
+   1
+  ],
+  "QueryPerformanceCounter": [
+   "queryperformancecounter",
+   2
+  ],
   "QueueUserAPC": [
    "queueuserapc",
    6
+  ],
+  "QueueUserAPC2": [
+   "queueuserapc2",
+   1
+  ],
+  "ReadDirectoryChangesW": [
+   "readdirectorychangesw",
+   3
   ],
   "ReadProcessMemory": [
    "readprocessmemory",
    3
   ],
+  "RegDeleteKey": [
+   "regdeletekeyw",
+   1
+  ],
+  "RegLoadAppKey": [
+   "regloadappkey",
+   1
+  ],
+  "RegisterClass": [
+   "registerclassw",
+   1
+  ],
+  "RegisterTouchWindow": [
+   "registertouchwindow",
+   1
+  ],
+  "RtlCharToInteger": [
+   "rtlchartointeger",
+   1
+  ],
+  "RtlGenRandom": [
+   "systemfunction036",
+   1
+  ],
+  "RtlRandom": [
+   "rtlrandom",
+   1
+  ],
+  "RtlRandomEx": [
+   "rtlrandomex",
+   1
+  ],
+  "RtlUnicodeStringToAnsiString": [
+   "rtlunicodestringtoansistring",
+   1
+  ],
+  "RtlZeroMemory": [
+   "zeromemory",
+   6
+  ],
+  "SHFileOperation": [
+   "shfileoperationw",
+   1
+  ],
   "SHGetKnownFolderPath": [
    "shgetknownfolderpath",
+   1
+  ],
+  "SeAccessCheck": [
+   "seaccesscheck",
+   1
+  ],
+  "SetBkColor": [
+   "setbkcolor",
+   1
+  ],
+  "SetCoalescableTimer": [
+   "setcoalescabletimer",
+   1
+  ],
+  "SetCursorPos": [
+   "setcursorpos",
+   1
+  ],
+  "SetDIBits": [
+   "setdibits",
+   1
+  ],
+  "SetEnvironmentVariable": [
+   "setenvironmentvariable",
+   5
+  ],
+  "SetFileInformationByHandle": [
+   "setfileinformationbyhandle",
+   1
+  ],
+  "SetFileSecurity": [
+   "setfilesecurity",
+   2
+  ],
+  "SetLayeredWindowAttributes": [
+   "setlayeredwindowattributes",
+   1
+  ],
+  "SetProcessDPIAware": [
+   "setprocessdpiaware",
+   1
+  ],
+  "SetProcessDpiAwarenessContext": [
+   "setprocessdpiawarenesscontext",
+   1
+  ],
+  "SetProcessMitigationPolicy": [
+   "setprocessmitigationpolicy",
+   1
+  ],
+  "SetSystemTimeAdjustment": [
+   "setsystemtimeadjustment",
+   1
+  ],
+  "SetThreadAffinityMask": [
+   "setthreadaffinitymask",
+   1
+  ],
+  "SetThreadContext": [
+   "setthreadcontext",
+   1
+  ],
+  "SetThreadDescription": [
+   "setthreaddescription",
+   2
+  ],
+  "SetThreadDpiAwarenessContext": [
+   "setthreaddpiawarenesscontext",
+   1
+  ],
+  "SetThreadExecutionState": [
+   "setthreadexecutionstate",
+   1
+  ],
+  "SetThreadPriority": [
+   "setthreadpriority",
+   1
+  ],
+  "SetUnhandledExceptionFilter": [
+   "setunhandledexceptionfilter",
+   1
+  ],
+  "SetWindowDisplayAffinity": [
+   "setwindowdisplayaffinity",
+   7
+  ],
+  "SetWindowLong": [
+   "setwindowlong",
+   3
+  ],
+  "SetWindowLongPtr": [
+   "setwindowlongptr",
+   1
+  ],
+  "SetWindowPlacement": [
+   "setwindowplacement",
+   1
+  ],
+  "SetWindowPos": [
+   "setwindowpos",
+   5
+  ],
+  "SetWindowRgn": [
+   "setwindowrgn",
+   1
+  ],
+  "SetWindowText": [
+   "setwindowtext",
    1
   ],
   "SetWindowsHookEx": [
    "setwindowshookex",
    5
+  ],
+  "ShellAbout": [
+   "shellabout",
+   1
   ],
   "ShellExecute": [
    "shellexecute",
@@ -126,17 +726,109 @@
    "shellexecuteex",
    1
   ],
+  "ShowWindow": [
+   "showwindow",
+   2
+  ],
   "SignalObjectAndWait": [
    "signalobjectandwait",
+   1
+  ],
+  "SleepConditionVariableSRW": [
+   "sleepconditionvariablesrw",
+   1
+  ],
+  "SleepEx": [
+   "sleepex",
+   1
+  ],
+  "StartThreadpoolIo": [
+   "startthreadpoolio",
+   1
+  ],
+  "StrCmpLogicalW": [
+   "strcmplogicalw",
+   1
+  ],
+  "StretchBlt": [
+   "stretchblt",
+   1
+  ],
+  "StrokePath": [
+   "strokepath",
+   1
+  ],
+  "SuspendThread": [
+   "suspendthread",
+   2
+  ],
+  "SystemParametersInfo": [
+   "systemparametersinfo",
+   1
+  ],
+  "TerminateProcess": [
+   "terminateprocess",
+   2
+  ],
+  "TerminateThread": [
+   "terminatethread",
+   6
+  ],
+  "TlsAlloc": [
+   "tlsalloc",
+   2
+  ],
+  "TlsFree": [
+   "tlsfree",
+   1
+  ],
+  "TranslateMessage": [
+   "translatemessage",
+   5
+  ],
+  "UnhookWindowsHookEx": [
+   "unhookwindowshookex",
    1
   ],
   "VirtualAlloc": [
    "virtualalloc",
    21
   ],
+  "VirtualAlloc2": [
+   "virtualalloc2",
+   2
+  ],
   "VirtualAllocEx": [
    "virtualallocex",
    2
+  ],
+  "VirtualFree": [
+   "virtualfree",
+   2
+  ],
+  "VirtualFreeEx": [
+   "virtualfreeex",
+   1
+  ],
+  "VirtualProtect": [
+   "virtualprotect",
+   6
+  ],
+  "VirtualProtectEx": [
+   "virtualprotectex",
+   4
+  ],
+  "VirtualQueryEx": [
+   "virtualqueryex",
+   1
+  ],
+  "WSAPoll": [
+   "wsapoll",
+   1
+  ],
+  "WSARecv": [
+   "wsarecv",
+   1
   ],
   "WSAStartup": [
    "wsastartup",
@@ -146,25 +838,161 @@
    "wsawaitformultipleevents",
    1
   ],
+  "WaitForMultipleObjects": [
+   "waitformultipleobjects",
+   16
+  ],
+  "WaitForMultipleObjectsEx": [
+   "waitformultipleobjectsex",
+   1
+  ],
   "WaitForSingleObject": [
    "waitforsingleobject",
    7
+  ],
+  "WaitForSingleObjectEx": [
+   "waitforsingleobjectex",
+   2
+  ],
+  "WaitForThreadpoolIoCallbacks": [
+   "waitforthreadpooliocallbacks",
+   1
   ],
   "WaitOnAddress": [
    "waitonaddress",
    13
   ],
+  "WideCharToMultiByte": [
+   "widechartomultibyte",
+   3
+  ],
   "WriteProcessMemory": [
    "writeprocessmemory",
    4
+  ],
+  "ZwAllocateVirtualMemory": [
+   "ntallocatevirtualmemory",
+   1
   ],
   "ZwCreateFile": [
    "zwcreatefile",
    1
   ],
+  "ZwCreateSection": [
+   "zwcreatesection",
+   1
+  ],
+  "ZwMapViewOfSection": [
+   "zwmapviewofsection",
+   2
+  ],
+  "ZwQueryInformationProcess": [
+   "ntqueryinformationprocess",
+   1
+  ],
+  "ZwQueryInformationToken": [
+   "ntqueryinformationtoken",
+   1
+  ],
+  "ZwQuerySymbolicLinkObject": [
+   "ntquerysymboliclinkobject",
+   1
+  ],
+  "ZwQuerySystemInformation": [
+   "ntquerysysteminformation",
+   2
+  ],
+  "ZwReadFile": [
+   "ntreadfile",
+   2
+  ],
+  "ZwWriteFile": [
+   "ntwritefile",
+   2
+  ],
+  "_lopen": [
+   "_lopen",
+   3
+  ],
+  "freeaddrinfo": [
+   "freeaddrinfo",
+   3
+  ],
   "getaddrinfo": [
    "getaddrinfo",
    71
+  ],
+  "gethostbyname": [
+   "gethostbyname",
+   18
+  ],
+  "gethostname": [
+   "gethostname",
+   1
+  ],
+  "getnameinfo": [
+   "getnameinfo",
+   1
+  ],
+  "getprotobyname": [
+   "getprotobyname",
+   1
+  ],
+  "getservbyname": [
+   "getservbyname",
+   3
+  ],
+  "getsockname": [
+   "getsockname",
+   4
+  ],
+  "getsockopt": [
+   "getsockopt",
+   4
+  ],
+  "htonl": [
+   "htonl",
+   5
+  ],
+  "htons": [
+   "htons",
+   10
+  ],
+  "inet_addr": [
+   "inet_addr",
+   3
+  ],
+  "inet_ntop": [
+   "inet_ntop",
+   4
+  ],
+  "inet_pton": [
+   "inet_pton",
+   5
+  ],
+  "ntohl": [
+   "ntohl",
+   4
+  ],
+  "ntohs": [
+   "ntohs",
+   1
+  ],
+  "recvfrom": [
+   "recvfrom",
+   6
+  ],
+  "setsockopt": [
+   "setsockopt",
+   24
+  ],
+  "timeBeginPeriod": [
+   "timebeginperiod",
+   2
+  ],
+  "timeGetTime": [
+   "timegettime",
+   1
   ]
  },
  "since": "2024-12-01"

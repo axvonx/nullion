@@ -3168,3 +3168,5 @@ id: operating-system · domain: os-systems · status: approved
 - HermitCore (suggested: heisenbug)
 - OP-TEE (suggested: race)
 - ErlangOnXen | erlangonxen.org (suggested: heisenbug)
+- DIPS (suggested: heisenbug)
+- RSX-11S (suggested: heisenbug)
