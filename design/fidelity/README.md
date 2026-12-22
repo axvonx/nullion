@@ -11,5 +11,8 @@ licence and source URL), built pages (`index.html`, `out/`, `assets/`) and super
 `build.py` cannot run from here without those images.
 
 Refreshed 2026-12-22 (critters, second pass): `full.js` (the fullscreen prototype: each layer redrawn at a finer pixel
-size), the size-independent critter fixes, and `ideas/` with `critter-ideas.html` (five proposed critters, sketches only;
-the sprites come from `ideas/shoot.mjs`, and its reference pictures are linked on the page, not stored here).
+size), the size-independent critter fixes, and `ideas/` with `critter-ideas.html`: 67 proposed creatures in 111 forms, three or four per layer, sketches only,
+nothing in the game. `ideas/a0` to `a10` each hold `sketches.js` (the drawings) and `final.json` (texts, rarities, duplicate
+checks, reference credits); `ideas/lib/shoot.mjs` renders the sprites, `ideas/lib/build.py` checks the set and writes the
+page, `ideas/lib/pagecheck.mjs` tests the page. `BRIEF-IDEAS.md` is the brief they were drawn from. Sprites and reference
+pictures are not stored here.

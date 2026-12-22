@@ -1,0 +1,170 @@
+[
+ {
+  "id": "cat",
+  "name": "Cat",
+  "tagline": "Fits where it sits, and never quite decides.",
+  "look": "A cream cat with bright green eyes, plum ears and a ringed tail. The face and tail stay the same everywhere, while its shape and habits change with the place.",
+  "why": "A cat is read at a glance by anyone, and cats are famous for filling containers, walking through ink and hovering on fences. Each of those habits matches something a computer really does.",
+  "source": "checked: https://en.wikipedia.org/wiki/Responsive_web_design ; https://docs.kernel.org/admin-guide/tainted-kernels.html ; https://en.wikipedia.org/wiki/Metastability_(electronics) ; https://en.wikipedia.org/wiki/Landauer%27s_principle",
+  "dup": "No cat among the current critters or props (the Card Catalogue is a cabinet). An unbuilt \"taint indicators\" lamp panel was once suggested for the kernel.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Drawn as a big round head, pointed ears and a long banded tail so it reads at small size.",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "Responsive cat",
+    "differs": "It pours itself to fit a window: long and flat in a wide one, a tall column in a narrow one, a round loaf in a square one, like a web page that reshapes to fit the screen.",
+    "rarity": "common",
+    "sketch": "cat-application"
+   },
+   {
+    "layer": "kernel",
+    "form": "Tainted cat",
+    "differs": "One paw is inked. It sits and licks it, it never comes clean, and it leaves violet prints: once the kernel loads code it cannot vouch for, it stays marked until restart.",
+    "rarity": "uncommon",
+    "sketch": "cat-kernel"
+   },
+   {
+    "layer": "rtl",
+    "form": "Fence Cat",
+    "differs": "Stretched long and thin, back arched high and tail up as a balancing pole, it wavers along a fence between a 0 and a 1, drops to one side and climbs back: a circuit asked to decide at the wrong moment can hang in between for an unbounded time.",
+    "rarity": "rare",
+    "sketch": "cat-rtl"
+   },
+   {
+    "layer": "landauer",
+    "form": "Ridge Sleeper",
+    "differs": "It sleeps curled on a ridge between two hollows. A nudge rolls it into one and it climbs back, keeping no trace of which side it was on: erasing a bit throws that away, and costs a little heat.",
+    "rarity": "rare",
+    "sketch": "cat-landauer"
+   }
+  ]
+ },
+ {
+  "id": "heron",
+  "name": "Heron",
+  "tagline": "Stands very still until there is no room left.",
+  "look": "A tall blue-grey heron on one leg, with a long striped neck and a yellow dagger beak. It looks over a row of parcels, spears only the fattest and swallows it as a lump that slides down its neck.",
+  "why": "When memory runs out and nothing can be freed, the kernel picks one program and kills it to save the rest, usually a big one. A patient hunter that takes one large catch shows that in a single movement.",
+  "source": "checked: https://docs.kernel.org/admin-guide/mm/concepts.html",
+  "dup": "No heron, stork or crane bird among the current critters or props. The crash-report stone in the kernel is a different idea.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Long thin legs, a curved neck and a beak longer than the head are what make it a heron.",
+  "layers": [
+   {
+    "layer": "kernel",
+    "form": "Reaper heron",
+    "differs": "It stands on one leg, then reaches out, spears the fattest parcel and gulps it down.",
+    "rarity": "mythic",
+    "sketch": "heron-kernel"
+   }
+  ]
+ },
+ {
+  "id": "mudskipper",
+  "name": "Mudskipper",
+  "tagline": "A fish with one bag for the water and one for the shore.",
+  "look": "A green fish that walks on its front fins, with big eyes on top of its head and an orange crest. It swaps a little stack of blue pebbles for a stack of amber ones each time it crosses from water to floor.",
+  "why": "A running program keeps one stack of notes for its own work and a separate one for when the kernel is working on its behalf. A fish that lives in two worlds is the natural crosser of that line.",
+  "source": "checked: https://docs.kernel.org/arch/x86/kernel-stacks.html (each thread has a kernel stack); the switch on every call is inferred from https://docs.kernel.org/core-api/entry.html",
+  "dup": "No fish among the current critters, and no prop at the entry about separate stacks.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Eyes bulging above the head, propping front fins and a tall back crest.",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "Two-pocket mudskipper",
+    "differs": "It hops out of a trough, sets its own stack down at the edge, piles a second one on its back ashore, then picks the first up again on the way home.",
+    "rarity": "common",
+    "sketch": "mudskipper-kernel-entry"
+   }
+  ]
+ },
+ {
+  "id": "ring-lizard",
+  "name": "Ring lizard",
+  "tagline": "Bites its tail and delivers without stopping.",
+  "look": "A spiny sand-and-brown lizard curled into a wheel with its tail in its mouth. It rolls back and forth through a gate with beads riding round its back, which change colour as they pass.",
+  "why": "Modern Linux lets a program and the kernel pass work through two shared ring-shaped queues, one for requests and one for results, without a separate call for each item. The armadillo lizard really does bite its tail to make a ring.",
+  "source": "checked: https://man7.org/linux/man-pages/man7/io_uring.7.html (the lizard habit is from memory)",
+  "dup": "No rolling or armoured lizard among the current critters; the gecko is a different shape.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. The closed ring, the spikes on the outside and the head clamped on the tail.",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "Ring lizard",
+    "differs": "Blue beads ride in and green ones ride out, and it never stops at the gate.",
+    "rarity": "uncommon",
+    "sketch": "ring-lizard-kernel-entry"
+   }
+  ]
+ },
+ {
+  "id": "signal-jack",
+  "name": "Jack-in-the-box",
+  "tagline": "Waits until you are on your way out.",
+  "look": "A pink and blue box on two stubby yellow feet, with eyes peering from under its lid. It lets a visitor go in without a stir, then springs open with a note when the visitor is heading back.",
+  "why": "A message sent to a running program waits, and is handed over at the moment the kernel is about to give control back to it. A wound-up toy that holds its surprise until the right moment shows that wait.",
+  "source": "checked: https://man7.org/linux/man-pages/man7/signal.7.html",
+  "dup": "No jack-in-the-box among the current critters. The signals flagpole in userspace is a prop in another layer.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. A square box, a hinged lid, a crank and a head on a coiled spring.",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "Signal jack",
+    "differs": "It waddles up beside the gate, stays shut for the way in and pops for the way out.",
+    "rarity": "rare",
+    "sketch": "signal-jack-kernel-entry"
+   }
+  ]
+ },
+ {
+  "id": "beaver",
+  "name": "Beaver",
+  "tagline": "Writes it down before building it.",
+  "look": "A ginger-brown beaver with orange teeth and a broad flat tail. It gnaws notches into a stick, carries it to the dam, slaps its tail, takes a tumble and then reads the notches back.",
+  "why": "Many file systems write down what they are about to change before changing it, so that after a crash they can replay the note instead of guessing. A beaver with a notched log is a keeper of logs, which is what that note is called.",
+  "source": "checked: https://docs.kernel.org/filesystems/ext4/journal.html",
+  "dup": "No beaver among the current critters. The log ticker in userspace records messages, which is a different idea.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Flat crosshatched tail, two big front teeth, round heavy body.",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "Journal beaver",
+    "differs": "It notches the plan, hauls it over, rolls head over heels and checks the notches again.",
+    "rarity": "common",
+    "sketch": "beaver-kernel-vfs"
+   }
+  ]
+ },
+ {
+  "id": "puffer",
+  "name": "Pufferfish",
+  "tagline": "Round, yellow and held by strings.",
+  "look": "A yellow pufferfish with big white eyes and orange fins. In one place it is a spiny ball held by name tags, in the other a pleated bellows hanging from puppet strings.",
+  "why": "A file can have several names and lasts until the last name is gone and nothing still holds it open. In a virtual machine, a driver can swell up to claim memory so the real machine can hand it elsewhere.",
+  "source": "checked: https://man7.org/linux/man-pages/man2/unlink.2.html ; https://en.wikipedia.org/wiki/Memory_ballooning",
+  "dup": "No pufferfish among the current critters. The memory balloon idea already has two props (Balloon Pump in the virtual machine monitor, Balloon Compactor one ring down).",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Round body, outsized eyes, small fluttering fins and short spines.",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "Tethered pufferfish",
+    "differs": "Its name strings snap one by one, but it stays put until a small claw also lets go; only then does it drift off and go flat.",
+    "rarity": "uncommon",
+    "sketch": "puffer-kernel-vfs"
+   },
+   {
+    "layer": "vmm",
+    "form": "Bellows puffer",
+    "differs": "No spines, a body of accordion folds: it swims in thin, gulps air in stages and swells to several times the size against the strings.",
+    "rarity": "rare",
+    "sketch": "puffer-vmm"
+   }
+  ]
+ }
+]

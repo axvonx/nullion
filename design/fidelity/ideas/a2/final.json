@@ -1,0 +1,163 @@
+[
+ {
+  "id": "newt",
+  "name": "Newt",
+  "tagline": "At home on the boards and in the millrace.",
+  "look": "A teal newt with an orange belly and two big eyes on top of its head walks the floorboards on four short legs. At the edge it plops into the water, raises its tail fin and swims a loop before climbing back out.",
+  "why": "Bytecode is written once and runs on any machine that has a virtual machine for it, much as a newt gets along both on land and in water. It also suits a layer built around a water mill.",
+  "source": "checked: https://en.wikipedia.org/wiki/Java_bytecode ; https://webassembly.org/",
+  "dup": "No newt, axolotl, salamander or frog found in writing/manual, src/layers or design/naming; no portability idea found.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: a flat paddle tail, a broad head with high eyes and a bright belly.",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "Mill Newt",
+    "differs": "Walks the boards on four legs, drops into the millrace and swims with a raised tail fin.",
+    "rarity": "uncommon",
+    "sketch": "newt-bytecode"
+   }
+  ]
+ },
+ {
+  "id": "hound",
+  "name": "Hound",
+  "tagline": "Nothing gets past without a good sniff.",
+  "look": "A cream dog with a slate-blue saddle, a white blaze and a big black nose, in three builds: a low sniffer, a tall one on a chain and a big shaggy guard. Each one checks what arrives before letting it through.",
+  "why": "Before code is allowed to run, something checks that it is safe, and the deeper the place the more that check matters. The guard at the bottom remembers a real flaw where an empty password was accepted.",
+  "source": "checked: https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html (4.10) ; https://docs.kernel.org/bpf/verifier.html | checked: https://en.wikipedia.org/wiki/Intel_Active_Management_Technology ('Silent Bob is Silent', CVE-2017-5689) ; https://svn.nmap.org/nmap-releases/nmap-7.94/scripts/http-vuln-cve2017-5689.nse (blank digest response)",
+  "dup": "No dog as a critter; the two watchdog props (me-minix) are a bell and a clock about restarting, not checking. No guard dog in the game (checked: kernel.ts notes a literal watchdog dog was replaced by a timer rack; a 'hound' is only a naming proposal).",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: long ears and short legs for the sniffer, pricked ears and long legs for the gate dog, a thick ruff for the guard.",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "Proof Hound",
+    "differs": "Low and long with floppy ears, nose down along a row of instruction tiles; ticks each one and sits when the row passes.",
+    "rarity": "common",
+    "sketch": "hound-bytecode"
+   },
+   {
+    "layer": "kernel-entry",
+    "form": "Gate Hound",
+    "differs": "Tall on long legs with pricked ears, a studded red collar and a chain that yanks him up short: the kernel's checker is stricter and will not let a program loop forever.",
+    "rarity": "rare",
+    "sketch": "hound-kernel-entry"
+   },
+   {
+    "layer": "ring-3",
+    "form": "Silent Bob's Guard Dog",
+    "differs": "Big and shaggy with a white ruff; growls at a speech bubble full of letters, then rolls belly up and aside for an empty one.",
+    "rarity": "mythic",
+    "sketch": "hound-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "sloth",
+  "name": "Sloth",
+  "tagline": "In no hurry, on purpose.",
+  "look": "A sloth with a pale face and dark eye stripes, hanging either upright from a window's title bar or flat beneath a mill beam. One waits for the noise to stop before pressing a button, and the other sleeps, stirs one arm and sleeps again.",
+  "why": "Programs often wait for a burst of events to end before acting once, which is called debouncing. Machines also have an instruction that does nothing at all, called a no-op.",
+  "source": "checked: https://developer.mozilla.org/en-US/docs/Glossary/Debounce (debouncing in programming) | checked: https://en.wikipedia.org/wiki/NOP_(code)",
+  "dup": "No sloth or debounce item found. drivers has Key Matrix and DIP Switch props; this is the waiting, not the switch. No sloth and no NOP found; other agents' microcode or security ideas may overlap on NOP.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: the eye stripes, long arms with three hooked claws and a slow sway.",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "Debounce sloth",
+    "differs": "Hangs upright from a title bar; while things keep falling it only sways, and once all is still it opens its eyes and presses the button once.",
+    "rarity": "uncommon",
+    "sketch": "sloth-application"
+   },
+   {
+    "layer": "bytecode",
+    "form": "No-op Sloth",
+    "differs": "Hangs flat beneath a beam by all four limbs, asleep; opens one eye, shifts one arm, sleeps again.",
+    "rarity": "rare",
+    "sketch": "sloth-bytecode"
+   }
+  ]
+ },
+ {
+  "id": "chameleon",
+  "name": "Chameleon",
+  "tagline": "Guesses what comes next and dresses for it.",
+  "look": "A bright green chameleon with yellow stripes, turret eyes and a curled tail sits on a post. After a box goes by it turns itself square, then springs back to a lizard when a ball arrives instead.",
+  "why": "A just-in-time compiler guesses that a spot in the program will keep seeing the same kind of value and shapes the code to fit it. When the guess is wrong it has to change back.",
+  "source": "checked: https://en.wikipedia.org/wiki/Inline_caching (objects at a call site are often the same type)",
+  "dup": "No chameleon found. Related props: Uncommon Trap (jit-deopt, the bail-out) and Hot Key Hook (jit-inline-cache, the remembered lookup).",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: independently turning eyes, a coiled tail, a back crest and a flicking tongue.",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "Guessing Chameleon",
+    "differs": "Turns into a block to match the box that just passed, then snaps back to lizard when a ball comes.",
+    "rarity": "rare",
+    "sketch": "chameleon-jit"
+   }
+  ]
+ },
+ {
+  "id": "pack-rat",
+  "name": "Pack rat",
+  "tagline": "Might need that later.",
+  "look": "A grey rat with big pink ears hauls a patched sack that carries bits of old junk. It grabs another box off the belt, tosses it in, and the sack swells until the rat can barely drag it.",
+  "why": "A program leaks memory when it keeps hold of things it will never use again, so the cleaner is not allowed to take them. The pile only grows.",
+  "source": "checked: https://en.wikipedia.org/wiki/Memory_leak (reachable memory cannot be freed)",
+  "dup": "No rat or mouse animal (dr-mouse is a computer mouse); no leak prop found. 'Memory leak' is also a tier name.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: large round ears, a pointed snout, whiskers and a long bare tail.",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "Pack Rat",
+    "differs": "Four legs and a long tail, drags a sack that swells with every box it snatches off the belt.",
+    "rarity": "common",
+    "sketch": "pack-rat-runtime"
+   }
+  ]
+ },
+ {
+  "id": "fern",
+  "name": "Fern",
+  "tagline": "Curled up, brown and not finished yet.",
+  "look": "A potted fern rides the belt towards the furnace as a dry brown ball. Just short of the fire it opens into green fronds, blinks two eyes and walks back the way it came on its roots.",
+  "why": "In some languages an object that is being cleaned up can make itself reachable again during its last moments, and survive. The resurrection fern is a real plant that looks dead when dry and greens again.",
+  "source": "checked: https://en.wikipedia.org/wiki/Object_resurrection",
+  "dup": "No fern and no resurrection found. Prop Finalizer Queue (rt-finalizer) is where it happens.",
+  "refs": [],
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: fronds curled into a ball when dry and spread with paired leaflets when open.",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "Lazarus Fern",
+    "differs": "Rides towards the furnace as a curled brown ball, unfurls, opens two eyes and walks back on its roots.",
+    "rarity": "mythic",
+    "sketch": "fern-runtime"
+   }
+  ]
+ },
+ {
+  "id": "lobster",
+  "name": "Lobster",
+  "tagline": "Takes it all back, newest first.",
+  "look": "A red lobster walks forward across a page, leaving a blue mark with every few steps. Then it flicks its tail and shoots backwards, and the marks vanish one by one, the last one first.",
+  "why": "Undo steps back through your changes starting with the newest. Lobsters really do escape backwards with a flick of the tail.",
+  "source": "checked: https://en.wikipedia.org/wiki/Undo and, for the backward tail flip, https://en.wikipedia.org/wiki/Caridoid_escape_reaction",
+  "dup": "No lobster found. Undo Spike prop (app-undospindle) has the same idea, but it is filed under internet, not application. Named in case the props are swapped.",
+  "refs": [],
+  "took": "From the market photo: long whip antennae, two heavy claws held forward and a ridged, segmented back ending in a tail. Coloured red rather than its live dark blue-black, to stand out.",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "Undo lobster",
+    "differs": "Walks forward leaving marks, then tail-flicks backwards and each mark vanishes, last one first.",
+    "rarity": "rare",
+    "sketch": "lobster-application"
+   }
+  ]
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "cow",
+  "name": "Cow",
+  "tagline": "Shares everything until one of you changes it.",
+  "look": "A cream cow with black patches, yellow horns and a pink muzzle, built as one long body with a head at each end. It pulls apart into two cows when one head changes something, and the same animals walk back into each other elsewhere.",
+  "why": "Computers let two programs share one copy of memory and only make a second copy when one of them writes to it. You can watch that happen without knowing the word, and the initials spell cow.",
+  "source": "checked: https://en.wikipedia.org/wiki/Copy-on-write (shared until a write) and https://docs.kernel.org/mm/ksm.html (identical pages merged into one)",
+  "dup": "No cow, and no copy-on-write creature or prop, found in the game.",
+  "refs": [],
+  "took": "The one picture fetched showed no clear cow, so it was not used; drawn from memory (patches, muzzle, horns, tail tuft).",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "Copy-on-write cow",
+    "differs": "One body, two heads. One head bends to graze, the middle stretches and tears into two full cows, the grazer gains an orange patch of its own, then they close up again.",
+    "rarity": "rare",
+    "sketch": "cow-kernel-mm"
+   },
+   {
+    "layer": "ept",
+    "form": "Merged cow",
+    "differs": "Two identical cows walk into each other; their heads sink into the seam and one head comes out facing you, on a single body with a tail at each end. Then they part.",
+    "rarity": "rare",
+    "sketch": "cow-ept"
+   }
+  ]
+ },
+ {
+  "id": "hedgehog",
+  "name": "Hedgehog",
+  "tagline": "Why make three trips?",
+  "look": "A violet-spined hedgehog that curls up and rolls over teal crates lying side by side. It unrolls with them joined into one long load on its back and sends it off, leaving the far-off crate behind.",
+  "why": "Before asking a disk for data, the system glues requests for neighbouring places into one bigger request. Only neighbours join, which is why the lone crate stays.",
+  "source": "checked: https://docs.kernel.org/block/blk-mq.html",
+  "dup": "No hedgehog and no request-merging creature or prop found. The layer’s crates and coupling wagons are about the same requests.",
+  "refs": [],
+  "took": "Drawn from memory. No reference picture: the picture archive refused the requests, so it is drawn from memory.",
+  "layers": [
+   {
+    "layer": "kernel-block",
+    "form": "Request-merging hedgehog",
+    "differs": "Rolls in a ball, picks up crates on its spines, and unrolls wearing them as one block.",
+    "rarity": "common",
+    "sketch": "hedgehog-kernel-block"
+   }
+  ]
+ },
+ {
+  "id": "jumping-spider",
+  "name": "Jumping spider",
+  "tagline": "Ties the line first, then jumps.",
+  "look": "A fat bright green spider with two enormous front eyes, on a ledge beside a gap. It fastens a thread, leaps, falls short, swings below the edge and climbs back up to try again.",
+  "why": "Databases and file systems write down what they are about to do before doing it, so a crash halfway can be recovered from. Real jumping spiders really do lay a safety line before they leap.",
+  "source": "checked: https://en.wikipedia.org/wiki/Write-ahead_logging and https://en.wikipedia.org/wiki/Jumping_spider",
+  "dup": "No spider found. The userspace layer has a journal printer prop on a related idea; this form lives in another layer.",
+  "refs": [],
+  "took": "Drawn from memory. No reference picture: the picture archive refused the requests, so it is drawn from memory.",
+  "layers": [
+   {
+    "layer": "kernel-block",
+    "form": "Write-ahead spider",
+    "differs": "Ties a thread, then jumps; a missed jump leaves it hanging and it climbs back to where it started.",
+    "rarity": "uncommon",
+    "sketch": "jumping-spider-kernel-block"
+   }
+  ]
+ },
+ {
+  "id": "sheep",
+  "name": "Sheep",
+  "tagline": "Everyone up. There is one tuft of grass.",
+  "look": "Five small woolly sheep in different pale colours doze around a single tuft. All five leap up and pile into it, one eats it, and the other four trudge back to sleep.",
+  "why": "A computer can wake many waiting workers for one job that only one of them can take, wasting everyone’s effort. This is known as the thundering herd, so the animals name the problem.",
+  "source": "checked: https://en.wikipedia.org/wiki/Thundering_herd_problem",
+  "dup": "No sheep or herd creature found.",
+  "refs": [],
+  "took": "Drawn from memory. No reference picture: the picture archive refused the requests, so it is drawn from memory.",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "Thundering herd",
+    "differs": "Doze with eyes shut, leap and collide over one tuft, one chews, four lie down again.",
+    "rarity": "uncommon",
+    "sketch": "sheep-kernel-sched"
+   }
+  ]
+ },
+ {
+  "id": "moulting-snake",
+  "name": "Moulting snake",
+  "tagline": "The old skin stays until the last reader leaves.",
+  "look": "A green snake with yellow spots, orange eyes and a forked red tongue, leaving a papery old skin behind. Small round readers are still on or in the old skin, and it only falls apart once they have gone.",
+  "why": "The kernel can put a new version of some data in place at once, while programs that are still reading the old one carry on undisturbed. The old version is thrown away only after the last of them has finished.",
+  "source": "checked: https://docs.kernel.org/RCU/whatisRCU.html and https://docs.kernel.org/filesystems/path-lookup.html",
+  "dup": "No snake found. The interrupts layer has a grace-period switch prop on the same idea; the file system layer has nothing for it.",
+  "refs": [],
+  "took": "Drawn from memory. No reference picture: the picture archive refused the requests, so it is drawn from memory.",
+  "layers": [
+   {
+    "layer": "kernel-arch",
+    "form": "Grace-period snake",
+    "differs": "Lies flat and slides out of its sleeve of old skin while three passengers ride on top; they hop off one by one and the empty skin crumples.",
+    "rarity": "rare",
+    "sketch": "moulting-snake-kernel-arch"
+   },
+   {
+    "layer": "kernel-vfs",
+    "form": "Path moulter",
+    "differs": "Coils up a signpost; the old skin lies below as three separate rings of pipe that a reader passes through one at a time, the way a file’s address is read one folder at a time.",
+    "rarity": "rare",
+    "sketch": "moulting-snake-kernel-vfs"
+   }
+  ]
+ },
+ {
+  "id": "tick-clock",
+  "name": "Alarm clock",
+  "tagline": "Ring, ring, your turn is over.",
+  "look": "A round teal alarm clock with eyes on its face, two brass bells and stubby legs. It marches in place slapping its own bells, then sits down and nods off with its eyes shut.",
+  "why": "A timer interrupts the processor at a steady beat so the system gets control back. When there is nothing to do, it can stop ticking and let the processor rest.",
+  "source": "checked: https://docs.kernel.org/timers/no_hz.html",
+  "dup": "No clock creature found. Watchdog timers are props elsewhere and the scheduler’s scene has a time-slice clock.",
+  "refs": [],
+  "took": "Drawn from memory. No reference picture: the picture archive refused the requests, so it is drawn from memory.",
+  "layers": [
+   {
+    "layer": "kernel-arch",
+    "form": "Timer tick",
+    "differs": "Marches and rings at a steady beat, then dozes, silent.",
+    "rarity": "common",
+    "sketch": "tick-clock-kernel-arch"
+   }
+  ]
+ },
+ {
+  "id": "hamster",
+  "name": "Hamster",
+  "tagline": "Always a little more in the cheeks.",
+  "look": "A ginger and cream hamster with a pink nose and big black eyes, the same face everywhere. It runs a glowing wheel in one place, stuffs pages into its cheeks in another, and sleeps on a chip with electrons stowed away in a third.",
+  "why": "Each home shows a different way a computer works ahead or holds on: speeding up code that runs often, reading pages before they are asked for, and keeping data with the power off. A hamster’s habit of running and hoarding covers all three.",
+  "source": "checked: https://en.wikipedia.org/wiki/Tracing_just-in-time_compilation (counting loop rounds), https://en.wikipedia.org/wiki/Page_cache, https://en.wikipedia.org/wiki/Floating-gate_MOSFET (an isolated gate that holds charge for long periods without power). Read-ahead itself is named in the memory layer’s own code.",
+  "dup": "No hamster found. Related props: the just-in-time layer’s heating-up hearth and bellows, the memory layer’s read-ahead hopper and page shelves.",
+  "refs": [
+   {
+    "file": "refs/hamster-wheel.jpg",
+    "title": "File:Hamster standing in exercise wheel.jpg",
+    "author": "Rlicul",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hamster_standing_in_exercise_wheel.jpg"
+   }
+  ],
+  "took": "From the photo: a round pale-bellied body, small round ears, black bead eyes, a pink nose and paws, sitting in a blue open-fronted spoked wheel.",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "Hot-loop hamster",
+    "differs": "Runs inside an open wheel, faster each turn, until the wheel turns orange and it shoots out; it counts the loop, then takes the fast way.",
+    "rarity": "common",
+    "sketch": "hamster-jit"
+   },
+   {
+    "layer": "kernel-mm",
+    "form": "Readahead hamster",
+    "differs": "Packs square pages into swelling cheeks before anyone asks, then empties them the moment something bumps in and needs the room.",
+    "rarity": "common",
+    "sketch": "hamster-kernel-mm"
+   },
+   {
+    "layer": "cmos",
+    "form": "Floating-gate hamster",
+    "differs": "Sits on a chip, catches glowing electrons in its cheeks, and sleeps through a power cut with them still there.",
+    "rarity": "uncommon",
+    "sketch": "hamster-cmos"
+   }
+  ]
+ }
+]

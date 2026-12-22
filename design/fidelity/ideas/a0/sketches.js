@@ -1,17 +1,5 @@
-<!doctype html><meta charset="utf-8"><body><script type="module">
-// Sketch models for the critter proposals (2026-12-22): shapes and one motion each, not game models. ideas/shoot.mjs renders them.
-import * as THREE from '../three/three.module.min.js';
-const W = 150, H = 120, TAU = Math.PI * 2, { sin, cos, max, min, floor } = Math, S = (a, b, v) => { const k = min(1, max(0, (v - a) / (b - a))); return k * k * (3 - 2 * k); };
-const ramp = new THREE.DataTexture(new Uint8Array([90, 150, 215, 255]), 4, 1, THREE.RedFormat); ramp.minFilter = ramp.magFilter = THREE.NearestFilter; ramp.needsUpdate = true;
-const mc = new Map(), m = (c) => { if (!mc.has(c)) mc.set(c, new THREE.MeshToonMaterial({ color: c, gradientMap: ramp, side: THREE.DoubleSide })); return mc.get(c); };
-const grp = (p, x = 0, y = 0, z = 0) => { const g = new THREE.Group(); g.position.set(x, y, z); p?.add(g); return g; };
-const add = (p, geo, c, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(geo, m(c)); o.position.set(x, y, z); p.add(o); return o; };
-const ball = (p, c, r, x, y, z, sx = 1, sy = 1, sz = 1) => { const o = add(p, new THREE.SphereGeometry(r, 16, 12), c, x, y, z); o.scale.set(sx, sy, sz); return o; };
-const bx = (p, c, w, h, d, x, y, z) => add(p, new THREE.BoxGeometry(w, h, d), c, x, y, z);
-const rod = (p, c, a, b, r, r2 = r) => { const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), o = add(p, new THREE.CylinderGeometry(r2, r, d.length(), 8), c); o.position.copy(A).addScaledVector(d, 0.5); o.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); return o; };
-const tube = (p, c, pts, r) => add(p, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((q) => new THREE.Vector3(...q))), 20, r, 6), c);
-const INK = '#0b0c12', PALE = '#efe9d6';
-
+// The first five ideas (coordinator). The worked example for the others.
+import { THREE, W, H, TAU, sin, cos, max, min, floor, S, m, grp, add, ball, bx, rod, tube, INK, PALE, sketch } from '../lib/kit.js';
 // ---- 1. hermit crab: the same crab, a different shell per layer. Faces +x.
 const SHELLS = {
   window(s) { bx(s, '#4a78c8', 0.95, 0.85, 0.5, 0, 0.45, 0); bx(s, '#e8edf5', 0.83, 0.56, 0.54, 0, 0.36, 0); bx(s, '#2f5597', 0.95, 0.15, 0.56, 0, 0.8, 0); for (const [i, c] of ['#e0604f', '#e6b84a', '#6cc06a'].entries()) bx(s, c, 0.09, 0.08, 0.6, -0.36 + i * 0.14, 0.8, 0); for (const y of [0.48, 0.34, 0.22]) bx(s, '#8fa3c4', 0.55, 0.05, 0.57, -0.08, y, 0); },
@@ -92,31 +80,38 @@ function looper() {
   } };
 }
 // ---- 5. gecko on a wall (the wall is the picture plane), head to the right
-function gecko() {
+function gecko(kind) {
   const G = new THREE.Group(), a = '#3cc3cf', b = '#22808f', p = '#e04fa8', q = '#f6a6d6';
   const wall = bx(G, '#262b3c', 3.3, 2.1, 0.08, 0, 0, -0.1); for (const [x, y, w, h] of [[-0.9, 0.72, 1.5, 0.05], [0.9, -0.75, 1.5, 0.05], [1.35, 0.2, 0.05, 1.5], [-1.4, -0.3, 0.05, 1.2]]) bx(G, '#4a4f78', w, h, 0.03, x, y, -0.05);
   const B = grp(G, 0.15, 0, 0.12); ball(B, a, 0.24, 0, 0, 0, 1.9, 0.95, 0.6); ball(B, a, 0.2, 0.4, 0, 0, 1.2, 0.9, 0.65); for (const [x, y] of [[-0.25, 0.08], [0, -0.07], [0.22, 0.09], [-0.1, 0.12]]) ball(B, p, 0.055, x, y, 0.125, 1, 1, 0.5);
   const H = grp(B, 0.68, 0, 0.02); ball(H, a, 0.2, 0, 0, 0, 1.35, 1, 0.65); ball(H, a, 0.12, 0.2, 0, 0, 1.2, 1, 0.7); for (const s of [-1, 1]) { ball(H, '#ffe07a', 0.085, 0.04, s * 0.14, 0.08); ball(H, INK, 0.045, 0.06, s * 0.15, 0.15, 0.6, 1.4, 1); }
   const legs = [[0.34, 1], [0.34, -1], [-0.3, 1], [-0.3, -1]].map(([x, s], i) => { const g = grp(B, x, s * 0.14, -0.02), f = x > 0 ? 1 : -1; rod(g, a, [0, 0, 0], [0.1 * f, s * 0.26, 0.02], 0.07); rod(g, b, [0.1 * f, s * 0.26, 0.02], [0.24 * f, s * 0.42, -0.02], 0.06, 0.045); for (let k = -1.5; k <= 1.5; k++) { const an = s * (0.9 + k * 0.5) * 1, ex = 0.24 * f + cos(an) * 0.17 * f, ey = s * 0.42 + sin(an) * 0.17; rod(g, b, [0.24 * f, s * 0.42, -0.02], [ex, ey, -0.02], 0.025); ball(g, q, 0.05, ex, ey, -0.02, 1, 1, 0.5); } return { g, s, ph: (i === 0 || i === 3) ? 0 : Math.PI }; });
-  const mk = (n) => { const T = new THREE.Group(), seg = []; for (let i = 0; i < n; i++) seg.push(ball(T, i % 2 ? p : a, 0.135 * (1 - i / (n + 1.5)), 0, 0, 0, 1.15, 1, 0.8)); return { T, seg }; };
+  const mk = (n) => { const T = new THREE.Group(), seg = []; if (kind === 'card') { const c = grp(T, -0.5, 0, 0); bx(c, '#2f7d5a', 0.62, 0.42, 0.07, -0.42, 0, 0); bx(c, '#1c2030', 0.2, 0.2, 0.05, -0.36, 0.03, 0.05); for (let i = 0; i < 5; i++) bx(c, '#f0c75a', 0.13, 0.05, 0.09, -0.06, -0.16 + i * 0.08, 0); bx(c, '#c9cfd8', 0.05, 0.5, 0.1, -0.74, 0, 0); T.card = c; } for (let i = 0; i < n; i++) seg.push(ball(T, i % 2 ? p : a, 0.135 * (1 - i / (n + 1.5)), 0, 0, 0, 1.15, 1, 0.8)); if (kind === 'card') seg.forEach((q, i) => { if (i > 0) T.remove(q); }); return { T, seg }; };
   const tail = mk(9), loose = mk(9), stub = mk(9); B.add(tail.T, stub.T); G.add(loose.T); const seat = (t, amp, u, k = 1) => t.seg.forEach((s, i) => s.position.set(-0.46 - i * 0.105 * k, amp * (i / 8) * sin(u * TAU * 3 - i * 0.6), 0));
   return { G, tick(u) {
     const off = u > 0.4 && u < 0.97, w = u < 0.36 ? sin(u * TAU * 7) : 0, dash = S(0.38, 0.46, u) * (1 - S(0.84, 1, u));
     B.position.x = 0.05 + 0.46 * dash; B.rotation.z = 0.07 * w; legs.forEach((l) => { l.g.rotation.z = 0.25 * (u < 0.36 ? sin(u * TAU * 7 + l.ph) : u < 0.5 && u > 0.4 ? sin(u * TAU * 16 + l.ph) : 0); });
     tail.T.visible = !off; seat(tail, 0.18, u); const grow = S(0.62, 0.96, u); stub.T.visible = off && grow > 0.03; stub.T.scale.setScalar(1); stub.seg.forEach((s, i) => { s.visible = grow * 9 > i; s.position.set(-0.46 - i * 0.105 * grow, 0.18 * (i / 8) * sin(u * TAU * 3 - i * 0.6), 0); s.scale.set(1.15 * grow, grow, 0.8 * grow); });
-    loose.T.visible = off && u < 0.8; const f = S(0.4, 0.8, u); loose.T.position.set(0.05, -0.55 * f * f, 0.12); loose.seg.forEach((s, i) => s.position.set(-0.46 - i * 0.105, (0.12 + 0.12 * (1 - f)) * sin(u * TAU * 14 - i * 0.9), 0));
+    loose.T.visible = off && u < 0.8; const f = S(0.4, 0.8, u); if (kind === 'card') { tail.T.card.rotation.z = 0.08 * sin(u * TAU * 3); stub.T.card.scale.setScalar(max(0.01, grow)); loose.T.rotation.z = -0.5 * f; } loose.T.position.set(0.05, -0.55 * f * f, 0.12); loose.seg.forEach((s, i) => s.position.set(-0.46 - i * 0.105, (0.12 + 0.12 * (1 - f)) * sin(u * TAU * 14 - i * 0.9), 0));
   } };
 }
-const MODELS = { 'hermit-window': [() => hermit('window')], 'hermit-container': [() => hermit('container')], 'hermit-page': [() => hermit('page')], 'hermit-guest': [() => hermit('guest')], 'hermit-nested': [() => hermit('nested')], rabbit: [rabbit, 1.7, 0.7], boot: [boot, 1.45, 1.05], looper: [looper, 1.45, 0.4], gecko: [gecko, 1.45, 0, 1] };
-const R = new THREE.WebGLRenderer({ alpha: true, antialias: false, preserveDrawingBuffer: true }); R.setSize(W, H); R.setClearColor(0, 0);
-function shot(o, half, cy, yaw, pitch) { // orthographic: `half` is half the picture's height in model units
-  const s = new THREE.Scene(); s.add(o, new THREE.AmbientLight('#8d95c0', 0.9)); const key = new THREE.DirectionalLight('#fff2dc', 2.6); key.position.set(2, 4, 3.5); s.add(key); const rim = new THREE.DirectionalLight('#7fa8ff', 0.7); rim.position.set(-3, 2, -2); s.add(rim);
-  const c = new THREE.OrthographicCamera(-half * W / H, half * W / H, half, -half, 0.1, 50), d = 12; c.position.set(d * sin(yaw) * cos(pitch), cy + d * sin(pitch), d * cos(yaw) * cos(pitch)); c.lookAt(0, cy, 0); R.render(s, c);
-  const k = document.createElement('canvas'); k.width = W; k.height = H; const g = k.getContext('2d'); g.drawImage(R.domElement, 0, 0); const im = g.getImageData(0, 0, W, H), src = im.data.slice(); // the game's 1 px dark outline
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = (y * W + x) * 4; if (src[i + 3] > 127) { im.data[i + 3] = 255; continue; } const hit = [[1, 0], [-1, 0], [0, 1], [0, -1]].some(([a, b]) => { const X = x + a, Y = y + b; return X >= 0 && Y >= 0 && X < W && Y < H && src[(Y * W + X) * 4 + 3] > 127; }); im.data.set(hit ? [7, 8, 14, 255] : [0, 0, 0, 0], i); }
-  g.putImageData(im, 0, 0); return k;
+// ---- the other forms: no creature is the same in two layers
+function rabbitQueue() { // three in a line, one hop at a time, left to right
+  const G = new THREE.Group(), N = [-1.25, 0, 1.25].map((x) => { const b = bunny(); G.add(b.G); b.x = x; return b; });
+  const sign = bx(G, '#d9b44a', 0.62, 0.05, 0.62, 0, 0.0, 0);
+  return { G, tick(u) { N.forEach((b, i) => { const k = (u * 3 - i + 3) % 3, h = k < 1 ? sin(Math.PI * S(0.1, 0.9, k)) : 0, sq = k > 0.9 && k < 1.2 ? 0.14 : 0; b.G.position.set(b.x, 0.03 + h * 0.8, 0); b.G.scale.set(1 + sq * 0.6, 1 - sq, 1 + sq * 0.6); b.ears.forEach((e, s) => { e.rotation.z = 0.25 + 0.6 * h; e.rotation.x = (s ? 1 : -1) * 0.16; }); }); sign.position.x = N[floor(u * 3) % 3].x; } };
 }
-window.strip = (id, N, turn) => { const [mkm, half = 0.95, cy = 0.5, flat] = MODELS[id], M = mkm(), out = document.createElement('canvas'); out.width = W * N; out.height = H; const g = out.getContext('2d');
-  for (let i = 0; i < N; i++) { M.tick(turn ? 0.2 : i / N); const yaw = flat ? (turn ? (i / (N - 1) - 0.5) * 2.2 : -0.25) : turn ? 0.6 + (i / N) * TAU : 0.55; g.drawImage(shot(M.G, half, cy, yaw, flat ? 0.12 : turn && i === N - 1 ? 1.2 : 0.32), i * W, 0); } return out.toDataURL('image/png'); };
-window.IDS = Object.keys(MODELS); window.SP_BUILD_ALL = () => 1; window.SP_READY = true;
-</script>
+function bootee() { // squat and wide: it strains, and manages a hop
+  const b = boot(), G = new THREE.Group(), Q = grp(G); Q.add(b.G); Q.scale.set(1.12, 0.62, 1.3); b.G.traverse((o) => { if (o.material && o.material.color.getHexString() === '8c4a34') o.material = m('#4f7a5a'); else if (o.material && o.material.color.getHexString() === '5e2e24') o.material = m('#2f4d3a'); }); bx(b.G.children[0], '#2f4d3a', 0.42, 0.24, 0.5, 0.52, 0.18, 0);
+  return { G, tick(u) { const v = (u * 2) % 1; b.tick(0.1 + 0.62 * (v < 0.5 ? S(0, 0.5, v) * 0.45 : 0.45 + S(0.5, 0.7, v) * 0.55)); Q.rotation.z = 0.05 * sin(u * TAU * 8) * (v < 0.5 ? 1 : 0); } };
+}
+function looperClimb() { // the same chain up a post of the lattice
+  const l = looper(), G = new THREE.Group(), Q = grp(G, 0.25, 1, 0); Q.add(l.G); Q.rotation.z = Math.PI / 2; for (const o of l.G.children[1].children) if (Math.abs(o.position.z) > 0.1) o.visible = false;
+  return { G, tick: l.tick };
+}
+function geckoWire() { // an emulated device: only the outline of one
+  const g = gecko(), line = new THREE.LineBasicMaterial({ color: '#6fe08f' }), swap = []; g.G.traverse((o) => { if (o.isMesh) swap.push(o); });
+  for (const o of swap) { const q = o.geometry.parameters, small = o.geometry.type === 'SphereGeometry' && q.radius < 0.07; if (o.position.z === -0.1 && o.geometry.type === 'BoxGeometry') { o.material = m('#10201a'); continue; } if (small) { o.material = new THREE.MeshBasicMaterial({ visible: false }); continue; } const geo = o.geometry.type === 'SphereGeometry' ? new THREE.SphereGeometry(q.radius, 6, 4) : o.geometry; const e = new THREE.LineSegments(new THREE.EdgesGeometry(geo, 1), line); o.material = new THREE.MeshBasicMaterial({ visible: false }); o.add(e); }
+  return g;
+}
+for (const [id, a] of Object.entries({ 'hermit-window': [() => hermit('window')], 'hermit-container': [() => hermit('container')], 'hermit-page': [() => hermit('page')], 'hermit-guest': [() => hermit('guest')], 'hermit-nested': [() => hermit('nested')], rabbit: [rabbit, 1.7, 0.7], boot: [boot, 1.45, 1.05], looper: [looper, 1.75, 0.4], gecko: [gecko, 1.45, 0, 1], 'rabbit-queue': [rabbitQueue, 1.7, 0.8], 'boot-small': [bootee, 1.2, 0.6], 'looper-climb': [looperClimb, 2.15, 1.0], 'gecko-card': [() => gecko('card'), 1.45, 0, 1], 'gecko-wire': [geckoWire, 1.45, 0, 1] })) sketch(id, ...a);

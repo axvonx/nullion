@@ -1,0 +1,158 @@
+[
+ {
+  "id": "tortoise",
+  "name": "Tortoise",
+  "tagline": "One slow face, five shells.",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the shell and what the body does: it gets a crown, turns into a brick, stretches its neck, grows a second head or bites a wire.",
+  "why": "A tortoise is slow, patient and hard to move, which suits things that are stuck, stalled or hiding inside a shell. Everyone can tell what it is, so each new shell reads as a change to someone already known.",
+  "source": "Checked: https://en.wikipedia.org/wiki/Priority_inversion ; https://en.wikipedia.org/wiki/Brick_(electronics) ; https://synacktiv.com/publications/code-checkmate-in-smm ; https://chipsec.github.io/modules/chipsec.modules.common.smm_code_chk.html ; https://en.wikipedia.org/wiki/Hyper-threading ; https://en.wikipedia.org/wiki/Latch-up (links for the first four forms come from the settled list and were not reopened).",
+  "dup": "No turtle or tortoise is in the game; only unused name proposals mention one. The firmware capsule prop is the update itself, not the failed one.",
+  "refs": [],
+  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "Priority-inheritance tortoise",
+    "differs": "Plods with a key in its mouth until a crown drops onto its shell; then it hurries, drops the key and loses the crown. It stands for a slow task borrowing an urgent one's priority until it lets go of what the urgent one needs.",
+    "rarity": "rare",
+    "sketch": "tortoise-kernel-sched"
+   },
+   {
+    "layer": "firmware",
+    "form": "Brick tortoise",
+    "differs": "Its shell is a plain brick with a progress light that stops halfway, and it pulls everything in until only the brick is left. It stands for a device that never starts again after a broken update.",
+    "rarity": "uncommon",
+    "sketch": "tortoise-firmware"
+   },
+   {
+    "layer": "smram",
+    "form": "Callout turtle",
+    "differs": "Stretches a long neck past the edge of its rug toward a bait, thinks better of it and snaps back. It stands for protected code that must never reach outside its locked room.",
+    "rarity": "rare",
+    "sketch": "tortoise-smram"
+   },
+   {
+    "layer": "uarch",
+    "form": "Two-headed turtle",
+    "differs": "A sea turtle with two heads on one shell that look different ways; it can only paddle properly for one at a time. It stands for one processor core that presents itself as two.",
+    "rarity": "rare",
+    "sketch": "tortoise-uarch"
+   },
+   {
+    "layer": "cmos",
+    "form": "Latch-up snapper",
+    "differs": "A spiked, hook-beaked snapping turtle that clamps on to a wire that glows hotter and hotter, and only lets go when the lights blink off and on. It stands for an accidental short circuit inside a chip that stays until the power is cut.",
+    "rarity": "mythic",
+    "sketch": "tortoise-cmos"
+   }
+  ]
+ },
+ {
+  "id": "salamander",
+  "name": "Salamander",
+  "tagline": "Wherever it has walked, things are back in place.",
+  "look": "A long black fire salamander with yellow blotches crawls over a floor of crystal blocks. The blocks ahead of it are crooked, and they are straight again once it has passed over them.",
+  "why": "Firing atoms into silicon knocks its crystal out of order, and warming it lets the atoms settle back (annealing). The salamander is the old animal of fire, so it makes a natural mender by heat.",
+  "source": "Checked: https://en.wikipedia.org/wiki/Ion_implantation",
+  "dup": "No salamander and no annealing prop in the game.",
+  "refs": [],
+  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Annealing salamander",
+    "differs": "Crawls with a swaying body, mending the crooked blocks under it.",
+    "rarity": "uncommon",
+    "sketch": "salamander-litho"
+   }
+  ]
+ },
+ {
+  "id": "firefly",
+  "name": "Firefly",
+  "tagline": "Carries the only light that is safe here.",
+  "look": "A plump firefly with clear wings and a big yellow lamp for a tail loops in the air and settles on a printing plate. Its eyes are large and pale, and the lamp flickers as it flies.",
+  "why": "The coating used to print chips reacts to blue and ultraviolet light, so those rooms are lit yellow. A yellow-tailed insect can sit right on the plate and spoil nothing.",
+  "source": "Checked: https://en.wikipedia.org/wiki/Safelight",
+  "dup": "No firefly; the photoresist trench and mask props are about the printing itself, not the safe light.",
+  "refs": [
+   {
+    "file": "refs/firefly.jpg",
+    "title": "File:Fireflies (35082682316).jpg",
+    "author": "Bernd Thaller from Graz, Austria",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fireflies_(35082682316).jpg"
+   }
+  ],
+  "took": "From the photograph: the glow draws loose, curving paths through the dark, and the lamp is by far the brightest thing, so the flight loops and the tail is large.",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Safelight firefly",
+    "differs": "Hovers, lands on a plate and leaves it untouched by its glow.",
+    "rarity": "rare",
+    "sketch": "firefly-litho"
+   }
+  ]
+ },
+ {
+  "id": "coil",
+  "name": "Coil spring",
+  "tagline": "A shiver that walks.",
+  "look": "A rainbow coil-spring toy with two eyes on its top coil walks end over end. A squeeze travels along its coils with every step.",
+  "why": "Heat and sound cross a crystal as little packets of vibration that can be counted like particles (phonons). The spring is the toy everyone has watched pass a wobble along.",
+  "source": "Checked: https://en.wikipedia.org/wiki/Phonon",
+  "dup": "No spring critter and no phonon prop.",
+  "refs": [],
+  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "Phonon spring",
+    "differs": "Steps end over end, its eyes riding whichever coil is highest.",
+    "rarity": "rare",
+    "sketch": "coil-bandgap"
+   }
+  ]
+ },
+ {
+  "id": "jellyfish",
+  "name": "Jellyfish",
+  "tagline": "It has never once held still.",
+  "look": "A pale blue jellyfish with round eyes and ragged violet tentacles swims in pulses and trembles all the time. It shakes hard beside the hot disk and grows nearly calm out in the dark.",
+  "why": "Anything warmer than the coldest possible temperature jitters, so even an idle wire carries a faint random signal (thermal noise). A creature that cannot keep still shows that without a word.",
+  "source": "Checked: https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise",
+  "dup": "No jellyfish; the thermometer prop is about temperature setting the cost of erasing, a neighbouring idea.",
+  "refs": [],
+  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "layers": [
+   {
+    "layer": "landauer",
+    "form": "Noise jelly",
+    "differs": "Drifts toward the heat and away again, shaking more the closer it gets.",
+    "rarity": "uncommon",
+    "sketch": "jellyfish-landauer"
+   }
+  ]
+ },
+ {
+  "id": "peacock",
+  "name": "Peacock",
+  "tagline": "The more it has to show, the longer it takes.",
+  "look": "A blue peacock flicks up one tail feather in a snap, then three a little slower, then strains to raise the whole fan. Once a feather is up, the eye on its tip lights.",
+  "why": "In a chip one gate can feed several others, and each extra one it feeds slows it down (fan-out). A tail full of eyes is one bird driving many, and the word fan is already in it.",
+  "source": "Checked: https://en.wikipedia.org/wiki/Fan-out",
+  "dup": "No peacock and no fan-out prop or critter found in the game; the other logic-gate props do not cover it.",
+  "refs": [],
+  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "layers": [
+   {
+    "layer": "rtl",
+    "form": "Fan-out peacock",
+    "differs": "Three tries, each with more feathers and each slower than the last.",
+    "rarity": "uncommon",
+    "sketch": "peacock-rtl"
+   }
+  ]
+ }
+]

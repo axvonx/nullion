@@ -1,0 +1,172 @@
+[
+ {
+  "id": "silverfish",
+  "name": "Silverfish",
+  "tagline": "It eats the paper your data is written on.",
+  "look": "A long silver-blue silverfish with big eyes, two sweeping feelers and three tail bristles wriggles along a shelf. It stops at a red book, bites a notch out of the spine and wriggles back.",
+  "why": "Stored data can slowly go bad on its own, which people call bit rot. A silverfish really does eat old books, so the damage is easy to see.",
+  "source": "checked: https://en.wikipedia.org/wiki/Data_degradation (the term); https://en.wikipedia.org/wiki/Silverfish (it eats paper and book glue)",
+  "dup": "No silverfish or bit rot in the manual or layer code. Unused naming-desk proposals mention both: a 'Notched Silverfish' (me-minix-kern) and a 'Bit Rot' name for cracks (smram).",
+  "refs": [],
+  "took": "No reference picture: the picture library refused or returned nothing, so this one is drawn from memory.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Page Silverfish",
+    "differs": "long silver body that wriggles; nibbles a book spine and leaves a notch",
+    "rarity": "uncommon",
+    "sketch": "silverfish-libraries"
+   }
+  ]
+ },
+ {
+  "id": "ant",
+  "name": "Ant",
+  "tagline": "Small ant, very large consequences.",
+  "look": "A small blue ant holds up a tower of coloured blocks many times its height. When it wanders out, the whole tower drops and sways until it hurries back under.",
+  "why": "In 2016 one tiny shared package was withdrawn and thousands of projects stopped building. The ant shows how much can rest on something nobody looks at.",
+  "source": "checked: https://en.wikipedia.org/wiki/Npm_left-pad_incident",
+  "dup": "No ant and no left-pad anywhere. Nearest prop is Diamond Dependency (libraries/lib-tangle), a graph shape, not this.",
+  "refs": [],
+  "took": "No reference picture: the picture library refused or returned nothing, so this one is drawn from memory.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "The Load-Bearing Ant",
+    "differs": "ant with a teetering tower; now and then it steps out and the whole tower wobbles, then it ducks back under",
+    "rarity": "mythic",
+    "sketch": "ant-libraries"
+   }
+  ]
+ },
+ {
+  "id": "kangaroo",
+  "name": "Kangaroo",
+  "tagline": "Brings its own copy.",
+  "look": "A teal kangaroo takes big hops with a red book riding in its pouch. The book has eyes of its own and bobs up to look around.",
+  "why": "Some projects keep a private copy of a library inside themselves instead of borrowing the shared one, which is called vendoring. A pouch is the plainest picture of carrying your own.",
+  "source": "checked: https://go.dev/ref/mod (go mod vendor)",
+  "dup": "No kangaroo in the game. An unused naming-desk proposal 'Vendored Pile' (libraries) is a prop stack. The static binder props (libraries/lib-press, lib-ar-binder) are about binding, not keeping a private copy.",
+  "refs": [],
+  "took": "No reference picture: the picture library refused or returned nothing, so this one is drawn from memory.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Vendor Kangaroo",
+    "differs": "big hind legs and tail; a small joey-book with eyes looks out of the pouch",
+    "rarity": "rare",
+    "sketch": "kangaroo-libraries"
+   }
+  ]
+ },
+ {
+  "id": "cuckoo",
+  "name": "Cuckoo chick",
+  "tagline": "Answers calls that were not for it.",
+  "look": "A huge lilac chick with a barred chest overflows a small nest and shoves the little yellow owner over the side. When a call rings out, it is the one that opens its enormous mouth.",
+  "why": "A library that is loaded first can quietly answer calls meant for another one. Cuckoos do the same thing in a nest that is not theirs.",
+  "source": "checked: https://man7.org/linux/man-pages/man8/ld.so.8.html (LD_PRELOAD)",
+  "dup": "No cuckoo or preload anywhere. The songbird and pigeon are different birds and ideas. Symbol Switchboard (linker/ld-switchboard) is the honest lookup this one jumps ahead of.",
+  "refs": [],
+  "took": "No reference picture: the picture library refused or returned nothing, so this one is drawn from memory.",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "Preload Cuckoo",
+    "differs": "sits in another's nest, shoves the little owner over the rim, answers when the call comes",
+    "rarity": "rare",
+    "sketch": "cuckoo-linker"
+   }
+  ]
+ },
+ {
+  "id": "missing-piece",
+  "name": "Missing piece",
+  "tagline": "Looking everywhere for where it fits.",
+  "look": "A bright green jigsaw piece with a worried face walks on two stubby legs between two gaps. It tries each one, shakes its head at a red light and turns round.",
+  "why": "A program that asks for something nobody provides cannot be put together until that missing part is found. A jigsaw piece with nowhere to go says it without any computing.",
+  "source": "checked: https://sourceware.org/binutils/docs/ld.html (unresolved symbol and undefined references)",
+  "dup": "No jigsaw or puzzle piece in the game. Related props: Symbol Switchboard (linker/ld-switchboard) and Relocation Splicer (linker/ld-splicer) join things; neither is something unmatched.",
+  "refs": [],
+  "took": "No reference picture: the picture library refused or returned nothing, so this one is drawn from memory.",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "Lost Piece",
+    "differs": "walks up to sockets, tries one, turns round, tries the next; knobs and notches on its sides, eyes on its face",
+    "rarity": "uncommon",
+    "sketch": "missing-piece-linker"
+   }
+  ]
+ },
+ {
+  "id": "mole",
+  "name": "Mole",
+  "tagline": "Never comes up in the same place twice.",
+  "look": "A plum-coloured mole with a big pink nose, small bright eyes and pink digging paws. In one place it pops out of floor hatches; in the other it wears goggles, tunnels into a fence, sees stars and goes through the gate.",
+  "why": "Libraries are put at a random address each time a program runs, so an attacker cannot know where they are. Deeper down, a fence limits which memory a device may dig into.",
+  "source": "checked: https://en.wikipedia.org/wiki/Address_space_layout_randomization | checked: https://en.wikipedia.org/wiki/DMA_attack (an IOMMU can block memory transfers that have not been allowed)",
+  "dup": "No mole, ASLR or randomisation creature or prop. | No mole found. Same idea as ept prop ept-switchstand (DMA Switchstand), ring-1 prop r1-iommu (DMA Gatekeeper), vmm prop vmm-vfio (Passthrough Coupler) and drivers prop dr-dma (DMA Channel). bus-fabric also shows dr-dma.",
+  "refs": [
+   {
+    "file": "refs/mole.jpg",
+    "title": "File:Talpa europaea MHNT.jpg",
+    "author": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Talpa_europaea_MHNT.jpg"
+   }
+  ],
+  "took": "From a museum mole: a long low body, broad pale spade paws with claws, a pointed pink snout and a short tail. The eyes are enlarged on purpose so it reads at a glance.",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "Shuffle Mole",
+    "differs": "round and upright; pops up through a floor hatch, looks about, drops out of sight and comes up at a different hatch",
+    "rarity": "common",
+    "sketch": "mole-linker"
+   },
+   {
+    "layer": "ept",
+    "form": "Fenced mole",
+    "differs": "long low body with goggles; travels as a moving mound, bumps a fence, surfaces dazed and walks through the permitted gate",
+    "rarity": "common",
+    "sketch": "mole-ept"
+   }
+  ]
+ },
+ {
+  "id": "duck",
+  "name": "Ducks",
+  "tagline": "Somebody always ends up following somebody.",
+  "look": "A lost yellow duckling peeps, looks about and then waddles to a tower that takes it in. Deeper down, a white mother duck circles a glowing lens while a file of ducklings hatches behind her.",
+  "why": "When a program ends before the ones it started, the first program on the system adopts them. Inside the processor, one instruction is carried out as a string of small steps, like ducklings in a line.",
+  "source": "checked: https://man7.org/linux/man-pages/man2/wait.2.html (adopted by init) | checked: https://en.wikipedia.org/wiki/Microcode (microprograms are series of microinstructions)",
+  "dup": "No duckling or duck. Init Spire (userspace/us-pid1) is the adopter, and the duckling should waddle toward it. An unused desk proposal 'Orphan Reaper' names that prop. | Animal and name not found in writing/manual, src/layers or design/naming. Songbird and carrier pigeon are birds but not this one. The ducklings are the idea of the critter and prop 'Micro-Op' (crit-uarch), which they would join or replace.",
+  "refs": [
+   {
+    "file": "refs/duck.jpg",
+    "title": "File:Mother duck and ducklings - When Mother Lets Us Tell Stories (1917) - Enos B. Comstock.jpg",
+    "author": "Enos B. Comstock",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Mother_duck_and_ducklings_-_When_Mother_Lets_Us_Tell_Stories_(1917)_-_Enos_B._Comstock.jpg"
+   }
+  ],
+  "took": "From an old storybook drawing: an upright mother with her bill open, and ducklings as round fluffy balls crowding close behind.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "Orphan Duckling",
+    "differs": "one small duckling on its own: looks around lost, peeps, then waddles to the init tower and is taken in",
+    "rarity": "common",
+    "sketch": "duck-userspace"
+   },
+   {
+    "layer": "microcode",
+    "form": "Micro-op ducks",
+    "differs": "a big white mother duck with a file of up to five ducklings that hatch behind her and follow her round the lens",
+    "rarity": "common",
+    "sketch": "duck-microcode"
+   }
+  ]
+ }
+]

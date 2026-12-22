@@ -1,0 +1,142 @@
+[
+ {
+  "id": "dormouse",
+  "name": "Dormouse",
+  "tagline": "The sleeper that knows exactly how it was sleeping.",
+  "look": "A round ginger dormouse with a dark mask, pink ears and a fat striped tail with a white tip. It curls, stirs and curls again, and what it sleeps in changes from layer to layer.",
+  "why": "Computers are full of things that sleep in different ways: waiting tasks, suspended and hibernating machines, parked virtual processors, and a hidden processor that never quite sleeps. One animal that everyone knows as a sleeper lets a player tell those apart by how it lies.",
+  "source": "Scheduler: checked, https://docs.kernel.org/kernel-hacking/hacking.html (wait queues; from the merged list, not reopened). Suspend: checked, https://en.wikipedia.org/wiki/ACPI (from the merged list, not reopened). Hibernation: checked, https://en.wikipedia.org/wiki/Hibernation_(computing). Steal time: checked, https://docs.kernel.org/virt/kvm/x86/msr.html. Management Engine: checked, https://en.wikipedia.org/wiki/Intel_Management_Engine.",
+  "dup": "No dormouse in the game (searched; the drivers layer has a computer mouse prop, a different thing). Nearest props: the ACPI Power Relay (a switch, not sleep), the vCPU Cartridge and the Escapement Watchdog. The sleeping theme is close to the layer sound that stands for the reader going to sleep.",
+  "refs": [
+   {
+    "file": "refs/dormouse.jpg",
+    "title": "File:Haselmaus.jpg",
+    "author": "Danielle Schwarz",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Haselmaus.jpg"
+   }
+  ],
+  "took": "Big black bead eyes, rounded thin ears with pale insides, ginger-brown fur and a small pink nose. The striped, white-tipped tail and the mask are my own, to keep it recognisable.",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "Blocked dormouse",
+    "differs": "Asleep in a teacup; an envelope drops in, both eyes pop open, it runs one lap of the saucer and curls up again: a waiting task uses no processor time until something wakes it.",
+    "rarity": "common",
+    "sketch": "dormouse-kernel-sched"
+   },
+   {
+    "layer": "firmware",
+    "form": "Suspend dormouse",
+    "differs": "A small lamp breathes on its back; it opens one eye, stretches out long and low, then curls up exactly where it was: in suspend only the memory stays powered.",
+    "rarity": "common",
+    "sketch": "dormouse-firmware"
+   },
+   {
+    "layer": "kernel",
+    "form": "Hibernating dormouse",
+    "differs": "Fat and wrapped in a scarf, packed in a tin with a hoard of acorns and its written notes beside it; the lid shuts, all is still, the lid lifts and nothing has moved: hibernation writes memory to disk and switches off.",
+    "rarity": "rare",
+    "sketch": "dormouse-kernel"
+   },
+   {
+    "layer": "ring-1",
+    "form": "Parked dormouse",
+    "differs": "Asleep in a chip socket in a nightcap; it is lifted onto a shelf, a stranger uses the socket, and it is put back still asleep: a virtual processor can be set aside and never see the time pass, though the lost time is counted.",
+    "rarity": "uncommon",
+    "sketch": "dormouse-ring-1"
+   },
+   {
+    "layer": "me-minix-user",
+    "form": "One-eye dormouse",
+    "differs": "Head up, one ear tall and one eye open on a warm mat, now and then padding to the other one: the hidden processor in the chipset keeps running while the computer is off, as long as there is power.",
+    "rarity": "common",
+    "sketch": "dormouse-me-minix-user"
+   }
+  ]
+ },
+ {
+  "id": "cricket",
+  "name": "Cricket",
+  "tagline": "There was a whole operating system in the matchbox.",
+  "look": "A green cricket with huge eyes and long feelers, living in a matchbox. It lifts the lid, leaps to a rooftop, chirps a few notes and ducks home again.",
+  "why": "The small MINIX system shipped inside enormous numbers of computers without their owners, or even its author, knowing. A cricket is the lodger you hear and never see.",
+  "source": "Checked: https://www.cs.vu.nl/~ast/intel/ (the author says he learned of it from a press report).",
+  "dup": "No cricket or grasshopper in the game (searched).",
+  "refs": [
+   {
+    "file": "refs/cricket.jpg",
+    "title": "File:Feldgrille 6915.JPG",
+    "author": "Hedwig Storch",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Feldgrille_6915.JPG"
+   }
+  ],
+  "took": "A big round head and the habit of peeping out of its own hole, which became the matchbox. The real field cricket is black with orange wing bases; I drew it green so it stands off the amber layer.",
+  "layers": [
+   {
+    "layer": "me-minix-user",
+    "form": "Stowaway cricket",
+    "differs": "Peeps from under the matchbox lid, hops to the roof, sings, and is gone again.",
+    "rarity": "uncommon",
+    "sketch": "cricket-me-minix-user"
+   }
+  ]
+ },
+ {
+  "id": "monkeys",
+  "name": "Monkeys",
+  "tagline": "Nothing changes hands until both hands are ready.",
+  "look": "Two small monkeys, one teal and one purple, hanging by their tails from a rail. One waits with a parcel; the other swings in, takes it, swings away and comes back with an answer.",
+  "why": "In MINIX a message is passed only when the sender and receiver are both ready, so whoever arrives first waits. The pair shows the waiting itself, then the reply.",
+  "source": "Checked through a search summary of course notes, page not opened: https://condor.depaul.edu/glancast/443class/docs/slides/Feb26/slide9.html.",
+  "dup": "No monkey in the game (searched). Near the Endpoint Jack and Pneumatic Tube props; the Fixed-Size Mite is the message, the monkeys are the waiting.",
+  "refs": [
+   {
+    "file": "refs/monkeys.jpg",
+    "title": "File:Opicka.jpg",
+    "author": "English Wikipedia user (as credited on Commons)",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Opicka.jpg"
+   }
+  ],
+  "took": "Very long thin arms and legs and a small head on a spider monkey. The pale face and the gripping tail are exaggerated so they read small.",
+  "layers": [
+   {
+    "layer": "me-minix-kern",
+    "form": "Rendezvous monkeys",
+    "differs": "One hangs waiting, the other swings in, they clasp and the parcel passes; next time the reply comes back the same way.",
+    "rarity": "common",
+    "sketch": "monkeys-me-minix-kern"
+   }
+  ]
+ },
+ {
+  "id": "coelacanth",
+  "name": "Coelacanth",
+  "tagline": "Not in any catalogue, and there all along.",
+  "look": "A heavy blue fish with fins on stalks like legs, pale flecks and one glowing eye, rowing slowly through the air. Its colours show only while the beam of the lens passes behind it.",
+  "why": "Processors carry instructions their makers never wrote down, and people have found them by trying byte patterns one after another. The coelacanth is the famous animal nobody knew was still there until someone looked.",
+  "source": "Checked through a search summary: https://github.com/rene0/sandsifter and the Black Hat 2017 paper \"Breaking the x86 ISA\".",
+  "dup": "No fish of this kind and no prop for the idea (searched).",
+  "refs": [
+   {
+    "file": "refs/coelacanth.jpg",
+    "title": "File:Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png",
+    "author": "Bruce A.S. Henderson",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png"
+   }
+  ],
+  "took": "White flecks on dark blue, the arm-like lobed front fin, extra lobed fins near the tail, the broad rounded tail and a yellow eye.",
+  "layers": [
+   {
+    "layer": "microcode",
+    "form": "Undocumented coelacanth",
+    "differs": "Rows in front of the glazing, nearly invisible until the light sweeps across it.",
+    "rarity": "mythic",
+    "sketch": "coelacanth-microcode"
+   }
+  ]
+ }
+]

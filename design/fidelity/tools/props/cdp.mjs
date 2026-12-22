@@ -1,6 +1,6 @@
 // cdp.mjs: tiny helper: open a built page headless and give ev(expr). Run only through ../../slot.sh.
 import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
-export async function open(pagePath) {
+export async function open(pagePath, plain = false) { // plain: an ordinary page, not a set-piece build
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'a10-'));
   const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--mute-audio', '--no-first-run', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--window-size=1280,900', '--allow-file-access-from-files', 'about:blank'], { stdio: 'ignore' });
   const exited = new Promise((r) => chrome.once('exit', r));
@@ -15,6 +15,7 @@ export async function open(pagePath) {
   await send('Runtime.enable'); await send('Page.enable');
   await send('Page.addScriptToEvaluateOnNewDocument', { source: `try{localStorage.setItem('nullion.fidelity.dim','game');localStorage.setItem('nullion.fidelity.depth','2')}catch{}` });
   await send('Page.navigate', { url: 'file://' + path.resolve(pagePath) });
+  if (plain) { await new Promise((r) => setTimeout(r, 1500)); return { ev, errs, close, send }; }
   let ok = false; for (let k = 0; k < 600 && !ok; k++) { await new Promise((r) => setTimeout(r, 200)); ok = await ev('!!window.SP_READY').catch(() => false); }
   if (!ok) { await close(); throw new Error('page never ready: ' + errs.slice(0, 3).join(' | ')); }
   await ev('window.SP_BUILD_ALL()');

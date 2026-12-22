@@ -1,0 +1,205 @@
+[
+ {
+  "id": "mayfly",
+  "name": "Mayfly",
+  "tagline": "Every hop costs it a piece of tail.",
+  "look": "A golden mayfly with big clear wings and a tail of bright beads. Each time a relay passes under it one bead drops off, and when none are left it fades and a fresh one rises.",
+  "why": "Every piece of data crossing the internet carries a count of how many more stops it may make. Each router takes one off, so a lost packet cannot wander forever.",
+  "source": "https://en.wikipedia.org/wiki/Time_to_live",
+  "dup": "No mayfly or hop-limit item found in the game. The bird on this layer is the pigeon-like carrier.",
+  "refs": [
+   {
+    "file": "refs/mayfly.jpg",
+    "title": "Callibaetis pictus male imago side.jpg",
+    "author": "JerryFriedman",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Callibaetis_pictus_male_imago_side.jpg"
+   }
+  ],
+  "took": "Large eyes, upright see-through wings, a curved banded abdomen and very long tail threads.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Hop mayfly",
+    "differs": "Loses one tail bead at each relay; after the last it fades and a new one rises.",
+    "rarity": "common",
+    "sketch": "mayfly-internet"
+   }
+  ]
+ },
+ {
+  "id": "possum",
+  "name": "Possum",
+  "tagline": "One face out front, many riding behind.",
+  "look": "A grey possum with a white face, black eye patches and a long pink tail. On the internet she wears a carnival mask and carries her young; deeper down she lies on her back with a ticket on her toe.",
+  "why": "A home router shows the world a single address for every device behind it and remembers who asked for what. A finished program stays on the books, neither running nor gone, until its parent picks up the result.",
+  "source": "https://en.wikipedia.org/wiki/Network_address_translation and https://man7.org/linux/man-pages/man2/wait.2.html",
+  "dup": "No possum or zombie found in the game. The Horned Daemon is a running background program, the opposite state.",
+  "refs": [
+   {
+    "file": "refs/possum.jpg",
+    "title": "Didelphis virginiana with young.JPG",
+    "author": "Specialjake",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Didelphis_virginiana_with_young.JPG"
+   },
+   {
+    "file": "refs/possum-2.jpg",
+    "title": "PlayingPossum.jpg",
+    "author": "Cale",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PlayingPossum.jpg"
+   }
+  ],
+  "took": "The young ride in a row along the mother's back. The white face, pointed snout and thin bare tail carry the animal even when it is flopped on the ground.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Masquerade opossum",
+    "differs": "Stands masked with three young on her back; one runs out, and the parcel that comes back is passed to that same one.",
+    "rarity": "uncommon",
+    "sketch": "possum-internet"
+   },
+   {
+    "layer": "userspace",
+    "form": "Zombie Possum",
+    "differs": "Lies stiff, paws up, peeking with one eye; when a parent comes to collect the ticket she springs up and vanishes.",
+    "rarity": "rare",
+    "sketch": "possum-userspace"
+   }
+  ]
+ },
+ {
+  "id": "marmot",
+  "name": "Marmot",
+  "tagline": "Bonk, wait, wait longer.",
+  "look": "A plump brown marmot with buck teeth and a red collar, sharing a ledge with a neighbour in a blue one. They pop up together, knock heads and duck, staying down twice as long each time until one gets through alone.",
+  "why": "When two machines talk at once on a shared line, each pauses a random while before trying again. The pause range doubles after every new clash, which soon lets one of them through.",
+  "source": "https://en.wikipedia.org/wiki/Exponential_backoff",
+  "dup": "No marmot or backoff item found in the game. Not the rabbit already proposed.",
+  "refs": [
+   {
+    "file": "refs/marmot.jpg",
+    "title": "Yellow-bellied Marmot on Tundra Rocks (52350661431).jpg",
+    "author": "Great Sand Dunes National Park and Preserve",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Yellow-bellied_Marmot_on_Tundra_Rocks_(52350661431).jpg"
+   }
+  ],
+  "took": "Rust-brown coat, pale muzzle, small round ears and the upright lookout pose over a ledge.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Backoff marmot",
+    "differs": "Two heads pop from two burrows and collide; dots count the growing wait.",
+    "rarity": "rare",
+    "sketch": "marmot-internet"
+   }
+  ]
+ },
+ {
+  "id": "fetch-dog",
+  "name": "Fetching dog",
+  "tagline": "Already fetching what you have not asked for.",
+  "look": "A golden dog with floppy brown ears and a brown patch over one eye, always the same face. It is a plump retriever with a page in its mouth, a long-legged racer on a forked jetty, or a round puppy chasing its own tail.",
+  "why": "Computers like to get ahead of you: a browser loads the next page early, and a processor guesses which way a program will go. Waiting can look just as busy, as when a processor spins in a loop asking whether it may go yet.",
+  "source": "https://en.wikipedia.org/wiki/Link_prefetching, https://en.wikipedia.org/wiki/Speculative_execution, https://en.wikipedia.org/wiki/Spectre_(security_vulnerability) and https://en.wikipedia.org/wiki/Spinlock",
+  "dup": "No dog creature found in the game. The guessing idea is close to the Switchman's Lever prop, and the spinning puppy shares its idea with the Busy Wheel prop.",
+  "refs": [
+   {
+    "file": "refs/fetch-dog.jpg",
+    "title": "Happy 2.jpg",
+    "author": "carollindenbr",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Happy_2.jpg"
+   }
+  ],
+  "took": "Ears flying, tongue out and a front paw lifted mid-run.",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "Prefetch retriever",
+    "differs": "Runs ahead, brings back a whole little page and sits with it; this time nobody wants it.",
+    "rarity": "common",
+    "sketch": "fetch-dog-browser"
+   },
+   {
+    "layer": "uarch",
+    "form": "Eager dog",
+    "differs": "Bolts down one arm of the jetty before the stick is thrown the other way, trots back and leaves glowing pawprints behind.",
+    "rarity": "common",
+    "sketch": "fetch-dog-uarch"
+   },
+   {
+    "layer": "kernel-arch",
+    "form": "Spinlock pup",
+    "differs": "Spins after its tail until it blurs into a ring, stops when the bone is let out, then trots off with it.",
+    "rarity": "uncommon",
+    "sketch": "fetch-dog-kernel-arch"
+   }
+  ]
+ },
+ {
+  "id": "angler",
+  "name": "Anglerfish",
+  "tagline": "That padlock is not on your side.",
+  "look": "A deep-purple anglerfish swimming through the air, with bright eyes, a mouth full of teeth and a glowing padlock dangling in front. A mouse pointer drifts up to the padlock and the jaws swing open.",
+  "why": "A fake page copies the signs you trust so that you hand over your password. A padlock alone does not tell you who is behind it.",
+  "source": "https://en.wikipedia.org/wiki/Phishing",
+  "dup": "No anglerfish or phishing item found in the game.",
+  "refs": [
+   {
+    "file": "refs/angler.jpg",
+    "title": "Hal - Melanocetus johnsonii - 4.jpg",
+    "author": "Emőke Dénes",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hal_-_Melanocetus_johnsonii_-_4.jpg"
+   }
+  ],
+  "took": "The huge underslung jaw with needle teeth, the small eye, the back fin and the single stalk on the forehead.",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "Phishing angler",
+    "differs": "Dangles a padlock lure, then lunges at the pointer that comes to click it.",
+    "rarity": "rare",
+    "sketch": "angler-browser"
+   }
+  ]
+ },
+ {
+  "id": "hoop-snake",
+  "name": "Hoop snake",
+  "tagline": "Round and round, with no way out.",
+  "look": "A banded snake with big amber eyes that holds a tail in its mouth and rolls like a hoop. On its own it finally lets go and sits dizzy; as a pair, each holds the other's tail and they never stop.",
+  "why": "A web page that keeps sending you back to itself goes round until the browser gives up. Two objects that point at each other can keep each other alive for a computer that only counts who is pointing.",
+  "source": "https://en.wikipedia.org/wiki/URL_redirection, https://docs.python.org/3/library/gc.html and https://doc.rust-lang.org/book/ch15-06-reference-cycles.html",
+  "dup": "No snake found in the game. The Reference Counter and Weak Reference props cover neighbouring ideas but do not show the loop.",
+  "refs": [
+   {
+    "file": "refs/hoop-snake.jpg",
+    "title": "Ouroboros on a cemetery door (cropped).jpg",
+    "author": "Swiertz",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ouroboros_on_a_cemetery_door_(cropped).jpg"
+   }
+  ],
+  "took": "A closed ring with the head resting over the tail, the body thinning towards it.",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "Redirect hoop snake",
+    "differs": "One snake rolls to and fro, lets go of its tail, flops and sees stars.",
+    "rarity": "mythic",
+    "sketch": "hoop-snake-browser"
+   },
+   {
+    "layer": "runtime",
+    "form": "Hoop Snakes",
+    "differs": "Two snakes of different colours, joined head to tail in one ring, rolling along a gallery.",
+    "rarity": "rare",
+    "sketch": "hoop-snake-runtime"
+   }
+  ]
+ }
+]

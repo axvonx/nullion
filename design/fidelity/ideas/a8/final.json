@@ -1,0 +1,171 @@
+[
+ {
+  "id": "meerkats",
+  "name": "Roll-Call Meerkats",
+  "tagline": "Nobody starts until everybody is up.",
+  "look": "Meerkats pop out of their burrows one at a time and stand stock still. When the last one is up they all turn to look, then duck together.",
+  "why": "When a computer drops into its hidden mode, it usually waits for every processor core to arrive before the work starts. A roll call is the same thing: the early ones can only stand and wait.",
+  "source": "checked (search summary, not the full page): https://www.nccgroup.com/research/a-rendezvous-with-system-management-interrupts/ ; how long it waits varies between machines",
+  "dup": "No meerkat found in writing/manual, src/layers or design/naming. No rendezvous prop in ring-2; the 'Sendrec Bridge' naming proposal in me-minix-kern is a different rendezvous.",
+  "refs": [
+   {
+    "file": "refs/meerkats.jpg",
+    "title": "File:Meerkat standing on a rock.jpg",
+    "author": "Dimitrijemat",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Meerkat_standing_on_a_rock.jpg"
+   }
+  ],
+  "took": "From the photo: the upright stance, paws hanging in front of a pale chest, the dark eye patches, small dark ears and pointed snout.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "Roll-Call Meerkats",
+    "differs": "Four burrows in a row; heads rise one by one, hold, turn, and drop together.",
+    "rarity": "common",
+    "sketch": "meerkats-ring-2"
+   }
+  ]
+ },
+ {
+  "id": "magpie",
+  "name": "Tick Thief",
+  "tagline": "Your clock is missing a few.",
+  "look": "A magpie struts along the foot of a dial, plucks off one of the gold minute marks and tucks it under its wing. Then it struts off looking innocent.",
+  "why": "The hidden mode takes time away from the operating system without telling it. All that shows afterwards is a gap in the clock.",
+  "source": "checked (search summary): https://kernel.org/doc/html/v5.10/trace/hwlat_detector.html",
+  "dup": "No magpie found. Shares the idea of time you cannot see with the Frozen TSC prop (r2-stopwatch) in ring-2.",
+  "refs": [],
+  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "Tick Thief",
+    "differs": "Black and white with blue wings and a long tail; walks, plucks a mark, raises a wing to stow it, walks back.",
+    "rarity": "rare",
+    "sketch": "magpie-ring-2"
+   }
+  ]
+ },
+ {
+  "id": "water-bear",
+  "name": "Water Bear",
+  "tagline": "Curls up, sits it out, carries on.",
+  "look": "A plump mint-green water bear with eight stubby legs and a round pink snout. It can curl into a tight little barrel and later unroll, none the worse.",
+  "why": "Real water bears can dry into a barrel and come back to life, which is what a computer does when it tucks away its work and restores it. A small, tough animal also suits a system kept deliberately small so there is little to break.",
+  "source": "checked: https://www.felixcloutier.com/x86/rsm and https://pmc.ncbi.nlm.nih.gov/articles/PMC7062702 (search summaries); the small-kernel claim is from https://en.wikipedia.org/wiki/MINIX_3 as given in the settled list, not rechecked",
+  "dup": "No tardigrade found in writing/manual, src/layers or design/naming. Same idea as the Save-State Drawer prop (sm-savestate) in smram; near the Tanenbaum Switch prop (mk-microkern) in me-minix-kern.",
+  "refs": [],
+  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "Save-State Water Bear",
+    "differs": "Long, four segments; walks up to a drawer, curls, hops in while the lid shuts, hops out and walks on.",
+    "rarity": "common",
+    "sketch": "water-bear-smram"
+   },
+   {
+    "layer": "me-minix-kern",
+    "form": "Pocket Water Bear",
+    "differs": "Tiny and short; a big bell rings, it curls into a barrel that bounces, then unrolls unharmed.",
+    "rarity": "rare",
+    "sketch": "water-bear-me-minix-kern"
+   }
+  ]
+ },
+ {
+  "id": "clam",
+  "name": "Latch Clam",
+  "tagline": "Open early, shut for good.",
+  "look": "A ribbed purple giant clam with a pearl inside and a brass padlock hanging from its lip. It opens just wide enough to peek out with two eyes on stalks, and clamps shut when something pokes near.",
+  "why": "The hidden memory is left open while the machine starts up, then latched shut. Only a full reset opens the latch again.",
+  "source": "checked (search summary): https://portablemedia.manualsonline.com/manuals/mfg/intel/845.html?p=63",
+  "dup": "No clam or oyster found. Same idea as the One-Way Latch (sm-dlck) and D_OPEN Keyway (sm-dopen) props in smram.",
+  "refs": [],
+  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "Latch Clam",
+    "differs": "Hasped shell that opens a crack, eyes peeking, slams when a probe comes close.",
+    "rarity": "uncommon",
+    "sketch": "clam-smram"
+   }
+  ]
+ },
+ {
+  "id": "dolphin",
+  "name": "One-Eye Dolphin",
+  "tagline": "Asleep, but only half.",
+  "look": "A dolphin leaps in slow arcs from dark water. On one pass its eye is shut and it snores, on the next the eye is wide open.",
+  "why": "A second small computer inside stays awake, with its own way onto the network, while yours looks switched off but is still plugged in. Dolphins sleep with half their brain in much the same way.",
+  "source": "checked (search summaries): https://en.wikipedia.org/wiki/Intel_Management_Engine and https://scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open",
+  "dup": "No dolphin found. Near the AMT Sidecar prop (r3-amt-nic) idea in ring-3.",
+  "refs": [],
+  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "One-Eye Dolphin",
+    "differs": "Two leaps per loop: eye closed with floating z letters, then eye open.",
+    "rarity": "uncommon",
+    "sketch": "dolphin-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "snail",
+  "name": "Snail",
+  "tagline": "Same snail, a different house on every floor.",
+  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Its shell changes with where it lives: a melting pot, a patched coil or a tall glittering spire.",
+  "why": "Each shell carries one idea: code that is filled or run but never both at once, a fix that has to be stuck on again at every start, and work tidied away by running it backwards. A snail takes its house with it and leaves a trail, which suits all three.",
+  "source": "from the settled list, not rechecked by me: https://en.wikipedia.org/wiki/W%5EX ; https://wiki.debian.org/Microcode ; https://en.wikipedia.org/wiki/Uncomputation",
+  "dup": "No snail animal in the game (an unused 'Flux Snail' name proposal in rtl). No patch or writable-or-runnable prop found; the Ballistic Pendulum and Phase Bellows props (la-pendulum, la-bellows) touch reversibility.",
+  "refs": [],
+  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "Either-Or Snail",
+    "differs": "Shell is a crucible: open, glowing and soft while drops pour in, or lidded, hard and crawling.",
+    "rarity": "uncommon",
+    "sketch": "snail-jit"
+   },
+   {
+    "layer": "microcode",
+    "form": "Patched Snail",
+    "differs": "Flat coiled shell with a crossed plaster, climbing a pane; the lamp dies, it slips back and the plaster drops; a new one flies on when the lamp returns.",
+    "rarity": "uncommon",
+    "sketch": "snail-microcode"
+   },
+   {
+    "layer": "landauer",
+    "form": "Uncompute Snail",
+    "differs": "Tall pointed spire shell; draws a glittering trail, lets go of one bright dot, then backs up and takes the trail in again.",
+    "rarity": "mythic",
+    "sketch": "snail-landauer"
+   }
+  ]
+ },
+ {
+  "id": "goat",
+  "name": "Barge-In Goat",
+  "tagline": "No sign has ever stopped him.",
+  "look": "A rust-red goat with big curled golden horns paws the ground before a striped barrier. He lowers his head, walks straight through it and trots out the other side, then does it again on the way back.",
+  "why": "The signal that starts the hidden mode cannot be blocked or refused by the operating system. It goes through whatever the system was doing, just as he does.",
+  "source": "checked (search summary; secondary sources, not the Intel manual itself): https://wiki.linuxfoundation.org/realtime/documentation/howto/debugging/smi-latency/smi",
+  "dup": "No goat found in writing/manual, src/layers or design/naming, and not on the taken list. Near the Trap Hook (r2-hook) and SMI Pin Latch (r2-smi-latch) props, which are about the signal itself, not about it being unstoppable.",
+  "refs": [],
+  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "Barge-In Goat",
+    "differs": "Four legs, curled horns, bursts a barrier in both directions.",
+    "rarity": "uncommon",
+    "sketch": "goat-ring-2"
+   }
+  ]
+ }
+]

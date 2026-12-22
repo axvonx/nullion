@@ -1,0 +1,235 @@
+[
+ {
+  "id": "hermit",
+  "name": "Hermit crab",
+  "tagline": "lives in whatever the layer gives it",
+  "look": "One pink crab that trots along with its shell, takes fright, pulls itself in, peeps and comes back out. The crab never changes, so you notice what it is wearing this time.",
+  "why": "It answers “share critters across layers in different form” most directly. Programs really do move between machines and containers and carry on.",
+  "dup": "No crab or shell animal in the game. OS userspace has a shipping container prop, which the crab’s shell copies on purpose.",
+  "refs": [
+   {
+    "file": "../refs/H1.jpg",
+    "title": "Hermit crab (1922 illustration).jpg",
+    "author": "unknown",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Hermit_crab_(1922_illustration).jpg"
+   },
+   {
+    "file": "../refs/H2.jpg",
+    "title": "FMIB 32925 Group of Hermit Crabs.jpeg",
+    "author": "Frederick Whymper",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:FMIB_32925_Group_of_Hermit_Crabs.jpeg"
+   }
+  ],
+  "took": "Beaded feelers, one claw much bigger than the other, eyes on stalks.",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "Window crab",
+    "differs": "Wears an app window.",
+    "rarity": "uncommon",
+    "sketch": "hermit-window"
+   },
+   {
+    "layer": "userspace",
+    "form": "Container crab",
+    "differs": "Wears a shipping container.",
+    "rarity": "common",
+    "sketch": "hermit-container"
+   },
+   {
+    "layer": "kernel-mm",
+    "form": "Page crab",
+    "differs": "Wears a stack of pages.",
+    "rarity": "uncommon",
+    "sketch": "hermit-page"
+   },
+   {
+    "layer": "vmm",
+    "form": "Guest crab",
+    "differs": "Wears a machine with a tiny crab inside.",
+    "rarity": "common",
+    "sketch": "hermit-guest"
+   },
+   {
+    "layer": "ept",
+    "form": "Nested crab",
+    "differs": "Wears a box in a box.",
+    "rarity": "uncommon",
+    "sketch": "hermit-nested"
+   }
+  ]
+ },
+ {
+  "id": "rabbit",
+  "name": "Fork rabbit",
+  "tagline": "one becomes two becomes three",
+  "look": "A pale rabbit squashes down and an identical rabbit hops out of it, then a third. The copies shrink away and it starts again, so it never fills the room.",
+  "why": "“Wabbit” is old hacker slang for a program that does nothing but copy itself. Catching it at three is a small event.",
+  "dup": "No rabbit in the game. Runtime’s Heap Hopper hops too, but it is a blob that crosses the room. Userspace has a fork signpost prop for the same idea.",
+  "refs": [
+   {
+    "file": "../refs/R1.jpg",
+    "title": "Side view close up of rabbit sitting on gravel under brush.jpg",
+    "author": "Ryan Hagerty",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Side_view_close_up_of_rabbit_sitting_on_gravel_under_brush.jpg"
+   },
+   {
+    "file": "../refs/R2.jpg",
+    "title": "Chouju sumou.jpg",
+    "author": "Toba Sōjō (attributed)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Chouju_sumou.jpg"
+   }
+  ],
+  "took": "Ears straight up, a big haunch, a small upright chest.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "Fork rabbit",
+    "differs": "Multiplies to three, then starts again.",
+    "rarity": "rare",
+    "sketch": "rabbit"
+   },
+   {
+    "layer": "kernel-sched",
+    "form": "Queueing rabbits",
+    "differs": "The copies line up and take turns hopping, only one moving at a time.",
+    "rarity": "rare",
+    "sketch": "rabbit-queue"
+   }
+  ]
+ },
+ {
+  "id": "boot",
+  "name": "Bootstrapper",
+  "tagline": "lifts itself by its own laces",
+  "look": "An old brown boot with two eyes in its collar. Its laces work as arms: they haul, the boot hangs just off the floor, then drops.",
+  "why": "This is where the word “booting” comes from: a computer has to start itself with nothing running yet. In Firmware it would replace a drone, not add to the crowd.",
+  "dup": "No boot or shoe in the game.",
+  "refs": [
+   {
+    "file": "../refs/B2.jpg",
+    "title": "Schoenen - s0011V1962 - Van Gogh Museum.jpg",
+    "author": "Vincent van Gogh",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Schoenen_-_s0011V1962_-_Van_Gogh_Museum.jpg"
+   },
+   {
+    "file": "../refs/B1.jpg",
+    "title": "Post medieval, 19th century leather boot. (FindID 204108).jpg",
+    "author": "Surrey County Council",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Post_medieval,_19th_century_leather_boot._(FindID_204108).jpg"
+   }
+  ],
+  "took": "The slumped collar and the loose lace of Van Gogh’s boots.",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "Bootstrapper",
+    "differs": "A tall old work boot.",
+    "rarity": "uncommon",
+    "sketch": "boot"
+   },
+   {
+    "layer": "me-minix-user",
+    "form": "Bootee",
+    "differs": "A small, squat ankle boot that manages only a hop.",
+    "rarity": "rare",
+    "sketch": "boot-small"
+   }
+  ]
+ },
+ {
+  "id": "looper",
+  "name": "Lattice looper",
+  "tagline": "the hump moves, the chain stays the same length",
+  "look": "An inchworm made of atoms. It draws its tail up into a loop, then reaches forward along the crystal.",
+  "why": "Heat and sound cross a crystal as a ripple passed from atom to atom, called a phonon. It brings colour and a living shape to very bare places.",
+  "dup": "Only the word “worm” overlaps with the Bookworm Blob in Libraries.",
+  "refs": [
+   {
+    "file": "../refs/W1.jpg",
+    "title": "Geometrid caterpillar.jpg",
+    "author": "Keith Edkins",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Geometrid_caterpillar.jpg"
+   },
+   {
+    "file": "../refs/W2.jpg",
+    "title": "Brown Inchworm Looper (218929337).jpeg",
+    "author": "Greg Peterson",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Brown_Inchworm_Looper_(218929337).jpeg"
+   }
+  ],
+  "took": "The tight loop, then the body stretched out flat.",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "Lattice looper",
+    "differs": "Walks along the crystal floor.",
+    "rarity": "common",
+    "sketch": "looper"
+   },
+   {
+    "layer": "litho",
+    "form": "Climbing looper",
+    "differs": "Climbs a post of the lattice, upright.",
+    "rarity": "uncommon",
+    "sketch": "looper-climb"
+   }
+  ]
+ },
+ {
+  "id": "gecko",
+  "name": "Hot-plug gecko",
+  "tagline": "drops its tail and grows another",
+  "look": "A cyan and magenta gecko on the wall. Startled, it darts off and leaves its tail wriggling; the tail drops away and a new one grows.",
+  "why": "Hardware can be pulled out while the machine runs, and the system carries on. It brings magenta and cyan back to Drivers as a creature.",
+  "dup": "No lizard in the game. Close to two props: a drive bay in Drivers and a hot-plug latch in PCI Express.",
+  "refs": [
+   {
+    "file": "../refs/G2.jpg",
+    "title": "Hemidactylus platyurus (Flat-tailed House Gecko) on white background, focus stacking.jpg",
+    "author": "Basile Morin",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hemidactylus_platyurus_(Flat-tailed_House_Gecko)_on_white_background,_focus_stacking.jpg"
+   },
+   {
+    "file": "../refs/G1.jpg",
+    "title": "Foot of Hemidactylus frenatus.jpg",
+    "author": "Wee Hong",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Foot_of_Hemidactylus_frenatus.jpg"
+   }
+  ],
+  "took": "Fan-shaped toe pads, sprawled legs, a banded tail.",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "Hot-plug gecko",
+    "differs": "Cyan with a magenta banded tail.",
+    "rarity": "common",
+    "sketch": "gecko"
+   },
+   {
+    "layer": "bus-fabric",
+    "form": "Card-edge gecko",
+    "differs": "Its tail is a card with gold contacts, and it unplugs that.",
+    "rarity": "uncommon",
+    "sketch": "gecko-card"
+   },
+   {
+    "layer": "vmm",
+    "form": "Emulated gecko",
+    "differs": "A wire outline of a gecko: there is no real one.",
+    "rarity": "rare",
+    "sketch": "gecko-wire"
+   }
+  ]
+ }
+]

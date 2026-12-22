@@ -1,0 +1,183 @@
+[
+ {
+  "id": "horse",
+  "name": "Pantomime horse",
+  "tagline": "One driver, two halves",
+  "look": "A blue pantomime horse with two performers inside. It splits down the middle, the front half tosses a parcel to the back half, and it closes up again.",
+  "why": "A virtual machine often talks to its pretend hardware through a driver cut in two, one half inside the machine and one half outside. A two-person horse is that same arrangement, readable at a glance.",
+  "source": "checked (web search summary, page not opened): https://projectacrn.github.io/2.7/developer-guides/hld/hld-virtio-devices.html",
+  "dup": "No horse or pantomime animal found in writing/manual, src/layers or design/naming. Same idea as vmm prop vmm-virtio (Ring Conveyor) and ring-1 prop r1-paravirt (Virtio Belt Chute).",
+  "refs": [
+   {
+    "file": "refs/horse.jpg",
+    "title": "The Chaser pantomime horse stunt (5 September 2007, Sydney).jpg",
+    "author": "damian 78",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Chaser_pantomime_horse_stunt_(5_September_2007,_Sydney).jpg"
+   }
+  ],
+  "took": "From the reference (a black and white photo of a two-person horse costume): a long head with a big white patch, round spots sewn on the cloth, and a body that hangs straight down like a sack.",
+  "layers": [
+   {
+    "layer": "vmm",
+    "form": "Stage horse",
+    "differs": "Four stockinged legs under a long cloth body; the two halves pull apart, pass a parcel over the gap and close up.",
+    "rarity": "common",
+    "sketch": "horse-vmm"
+   }
+  ]
+ },
+ {
+  "id": "trapdoor-spider",
+  "name": "Trapdoor spider",
+  "tagline": "It does the forbidden bit for you",
+  "look": "An orange spider waits under a round lid. When a red instruction drops by, it springs out, takes it, tosses back a green answer and ducks under again.",
+  "why": "Some instructions are not allowed to run inside a virtual machine. The program underneath catches them, does the job itself and lets the machine carry on.",
+  "source": "checked (web search summary, page not opened): https://web.mit.edu/6.033/2012/wwwdocs/papers/agesen.pdf",
+  "dup": "No spider found. Same idea as ring-1 prop r1-trapdoor (Trap-and-Emulate, a hatch) and, for the ept form, ring-1 prop r1-eptfault (EPT Trip Breaker); ept-fault-reel is a related log.",
+  "refs": [],
+  "took": "No reference picture could be fetched; drawn from memory.",
+  "layers": [
+   {
+    "layer": "ring-1",
+    "form": "Trap spider",
+    "differs": "Eight legs, two large and two small eyes, a hinged lid over a burrow.",
+    "rarity": "common",
+    "sketch": "trapdoor-spider-ring-1"
+   }
+  ]
+ },
+ {
+  "id": "woodlouse",
+  "name": "Woodlouse",
+  "tagline": "It moved your house while you slept",
+  "look": "A violet woodlouse creeps up to a sleeping house, hoists it onto its back and carries it off. When it thinks it is watched, it curls into a capsule.",
+  "why": "A famous experiment called Blue Pill slid a hidden layer underneath a running computer, which carried on without noticing. Real woodlice turn blue when a virus takes hold of them.",
+  "source": "checked (web search summary, pages not opened): https://en.wikipedia.org/wiki/Blue_Pill_(software) ; real blue woodlice: https://en.wikipedia.org/wiki/Invertebrate_iridescent_virus_31",
+  "dup": "No woodlouse, pill bug or Blue Pill found. Silhouette is nearer the bus-beetle than the rest of this list. Its blue has to lean violet or it vanishes into the ice-blue hall.",
+  "refs": [
+   {
+    "file": "refs/woodlouse.jpg",
+    "title": "Porcellio scaber (AU)-left 01.jpg",
+    "author": "Yug",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Porcellio_scaber_(AU)-left_01.jpg"
+   }
+  ],
+  "took": "From the reference (a rough woodlouse seen from above and the side): overlapping armour plates that shrink toward both ends, bent feelers, short legs tucked under and two small prongs at the tail.",
+  "layers": [
+   {
+    "layer": "ring-1",
+    "form": "Blue pill louse",
+    "differs": "Ringed violet armour, many small legs and stalked eyes; carries a house, or rolls into a capsule.",
+    "rarity": "mythic",
+    "sketch": "woodlouse-ring-1"
+   }
+  ]
+ },
+ {
+  "id": "octopus",
+  "name": "Octopus",
+  "tagline": "Eight arms, one job each place",
+  "look": "A violet octopus with gold eyes and pale spots on its brow. In each place its arms do something different: plugs, numbered parcels, sleeping chores or a tidy row of crates.",
+  "why": "An animal with many arms is a natural picture of many things handled at once. The same face turns up wherever the computer is juggling.",
+  "source": "checked: https://en.wikipedia.org/wiki/Device_driver ; checked: https://docs.kernel.org/block/blk-mq.html ; checked: https://en.wikipedia.org/wiki/Intel_Management_Engine (own processor, MINIX 3 from version 11) and https://oist.jp/node/35601 (arm neurons) ; checked: https://en.wikipedia.org/wiki/Out-of-order_execution",
+  "dup": "No octopus in writing/manual, src/layers or design/naming (grep). No translator creature; the EPT Gear Translator is address translation, a prop elsewhere. No octopus found. Same idea as the layer's blk-mq tag board (src/layers/kernel-block.ts). No octopus found (checked). No prop with this idea in ring-3. Animal and name not found in writing/manual, src/layers or design/naming. Near props 'In-Order Ticket Rail' (ua-rob) and 'Brass Arithmometer' (ua-alu).",
+  "refs": [
+   {
+    "file": "refs/octopus.jpg",
+    "title": "Octopus vulgaris Merculiano.jpg",
+    "author": "Comingio Merculiano (1845-1915) in Jatta Giuseppe (1860-1903)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_Merculiano.jpg"
+   }
+  ],
+  "took": "From the reference (a painted common octopus): a bag-shaped head behind the eyes, thick arm roots tapering to curls, and a row of pale suckers along each arm.",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "Plug octopus",
+    "differs": "Walks on its arms, every arm ending in a different plug; raises one and drives it into a socket.",
+    "rarity": "rare",
+    "sketch": "octopus-drivers"
+   },
+   {
+    "layer": "kernel-block",
+    "form": "Many-queue octopus",
+    "differs": "Sits upright with its arms fanned like a juggler, each holding a numbered parcel that it lets go in a jumbled order.",
+    "rarity": "rare",
+    "sketch": "octopus-kernel-block"
+   },
+   {
+    "layer": "ring-3",
+    "form": "Second-Brain Octopus",
+    "differs": "Sprawled flat on the shore rocks with its eyes shut, while loose arms sort pebbles and throw switches.",
+    "rarity": "rare",
+    "sketch": "octopus-ring-3"
+   },
+   {
+    "layer": "uarch",
+    "form": "Out-of-order octopus",
+    "differs": "Sits on a plank jetty, finishes crates in any order and sets each into its numbered place.",
+    "rarity": "uncommon",
+    "sketch": "octopus-uarch"
+   }
+  ]
+ },
+ {
+  "id": "axolotl",
+  "name": "Axolotl",
+  "tagline": "Loses a part, grows it back",
+  "look": "A pink axolotl with feathery gills plods along. A back leg and a gill vanish, leave a stump, and bud back while it keeps walking.",
+  "why": "The MINIX system checks on its drivers and starts a fresh copy when one stops answering. An axolotl can regrow a lost leg.",
+  "source": "checked: https://en.wikipedia.org/wiki/MINIX_3",
+  "dup": "Animal and name not found in writing/manual, src/layers or design/naming. The idea is the props 'Reincarnation Crank' (mx-rs-starter) here and 'Reincarnation Bell' (mk-watchdog) in the kernel layer: the axolotl is their living version. Gecko is taken, so no lizard is used.",
+  "refs": [
+   {
+    "file": "refs/axolotl.jpg",
+    "title": "Ambystoma mexicanum 1.jpg",
+    "author": "Stan Shebs",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_1.jpg"
+   }
+  ],
+  "took": "From the reference (a dark axolotl seen head on): a very wide flat head, small eyes set far apart, a mouth line right across, three frilly gills a side and thin bent front legs. Ours is the pink kind.",
+  "layers": [
+   {
+    "layer": "me-minix-user",
+    "form": "Regrowing axolotl",
+    "differs": "Long body, paddle tail and six feathery gills; a leg and a gill drop away and grow back.",
+    "rarity": "rare",
+    "sketch": "axolotl-me-minix-user"
+   }
+  ]
+ },
+ {
+  "id": "nautilus",
+  "name": "Nautilus",
+  "tagline": "One room floods, it floats on",
+  "look": "A striped nautilus drifts with its shell cut away to show sealed rooms. Two rooms go dark and it carries on swimming.",
+  "why": "A small-kernel system keeps each part sealed off from the others. One part failing does not sink the rest.",
+  "source": "checked: https://en.wikipedia.org/wiki/MINIX_3 (drivers are separate unprivileged processes)",
+  "dup": "Animal and name not found in writing/manual, src/layers or design/naming. The idea is near prop 'sandbox' (mk-sandbox). Hermit crab is taken and also lives in containers: the coordinator may prefer to keep only the base form.",
+  "refs": [
+   {
+    "file": "refs/nautilus.jpg",
+    "title": "Nautilus pompilius photo.jpg",
+    "author": "Hans Hillewaert",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius_photo.jpg"
+   }
+  ],
+  "took": "From the reference (a chambered nautilus): brown stripes on a cream shell, a spotted hood over one large eye, and a bundle of thin pale tentacles.",
+  "layers": [
+   {
+    "layer": "me-minix-kern",
+    "form": "Bulkhead nautilus",
+    "differs": "A coiled shell cut away into sealed rooms, a big gold eye and short waving tentacles.",
+    "rarity": "uncommon",
+    "sketch": "nautilus-me-minix-kern"
+   }
+  ]
+ }
+]

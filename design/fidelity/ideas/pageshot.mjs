@@ -1,2 +1,0 @@
-import fs from 'node:fs'; import { spawnSync } from 'node:child_process'; import os from 'node:os';
-const [out, w, h] = process.argv.slice(2); const r = spawnSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--mute-audio', '--no-first-run', `--user-data-dir=${fs.mkdtempSync(os.tmpdir() + '/p-')}`, `--window-size=${w},${h}`, '--virtual-time-budget=1500', `--screenshot=${out}`, 'file://' + new URL('../critter-ideas.html', import.meta.url).pathname], { timeout: 40000 }); if (!fs.existsSync(out)) throw new Error(String(r.stderr));
