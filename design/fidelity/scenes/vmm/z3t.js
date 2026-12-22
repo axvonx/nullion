@@ -1,0 +1,348 @@
+// vmm/z3t (version Z): the puppet theatre below deck. A small marionette stage set up in a ship's hold: three fake devices
+// (a disk, a network card, a screen) hang from control bars on strings, worked from above by a camshaft and trolleys on a rail
+// (no hands: the rig is the puppeteer). Footlights along the stage lip are the working light: sodium bulbs in tin troughs
+// that throw the puppets' shadows up a painted sea backdrop. The hold is steel ribs and plank deck; the audience floor is bare.
+// Light plan: three footlight point lights (the middle one casts shadows), two sconces on the proscenium posts; the brightest
+// place is the puppets' faces from below; the roof, the ribs and the audience floor fall to black.
+{
+const K = T3, { THREE, V, box, mat } = K;
+const D = '#0c0900', B = '#544206', G = '#c4a020', Pl = '#fff096';
+const NAMES = { dark: [D, D, B], hull: [D, D, B, G], plank: [D, B, G, Pl], timber: [D, B, G, Pl], canvas: [D, B, G, Pl], paint: [D, B, G, Pl], lamp: [G, Pl, Pl], string: [D, B, G, Pl], screen: [B, G, Pl, Pl], brass: [D, B, G, Pl], platter: [D, B, G, Pl], floor: [D, B, G, Pl], board: [D, B, G, Pl] };
+const R = Object.fromEntries(Object.entries(NAMES).map(([n, r]) => [n, r]));
+for (const n of Object.keys(NAMES)) R[n + '~s2'] = NAMES[n].map((h, i) => (i < 2 ? D : h === Pl ? G : B));
+const BANDS = Object.keys(NAMES).map((n) => ({ name: n, ramp: n, ramps: [NAMES[n]], cool: false, s2To: D, s2k: 0.12, s2s: n === 'lamp' ? 0.98 : 0.93 }));
+const h2 = K.hash2, vn = K.vnoise, tn = K.tnoise;
+const W0 = (Math.PI * 2) / 12;                       // the whole show loops in 12 s
+let PAL = null, MT = null;
+const GLY = { D: ['1110', '1001', '1001', '1001', '1001', '1001', '1110'], I: ['111', '010', '010', '010', '010', '010', '111'], S: ['0111', '1000', '1000', '0110', '0001', '0001', '1110'], K: ['1001', '1010', '1100', '1100', '1010', '1001', '1001'], N: ['1001', '1101', '1101', '1011', '1011', '1001', '1001'], C: ['0110', '1001', '1000', '1000', '1000', '1001', '0110'], 0: ['0110', '1001', '1011', '1101', '1001', '1001', '0110'], ' ': ['00', '00', '00', '00', '00', '00', '00'] };
+function stencilTex(text, on = 0.1, off = 0.92) {
+  const cols = []; for (const ch of text) { const g = GLY[ch]; for (let x = 0; x < g[0].length; x++) cols.push(g.map((r) => r[x] === '1')); cols.push(null); }
+  const Wp = 32, Hp = 12;
+  return K.canvasTex(Wp, (x, y) => {
+    if (x === 0 || y === 0 || x === Wp - 1 || y === Hp - 1) return 0.5;
+    const cx = x - Math.floor((Wp - cols.length) / 2), cy = y - 2;
+    return cy >= 0 && cy < 7 && cols[cx] && cols[cx][cy] ? on : off;
+  }, { h: Hp });
+}
+function init() {
+  if (PAL) return;
+  PAL = K.palette(BANDS, { mode: 'sodium' });
+  const M = (band, colour, o) => { const m = mat(PAL.band(band), colour, o); m.userData.bandName = band; return m; };
+  const px = (f, s = 64) => K.canvasTex(s, f);
+  // calm, low-frequency surfaces: boards, plates, canvas
+  const planks = px((x, y) => { const bi = Math.floor(x / 16), v = x % 16; if (v === 0) return 0.35; let t = 0.84 + (h2(bi, 3) - 0.5) * 0.16 + (tn(x / 24, y / 9, 3) - 0.5) * 0.1; if ((y + h2(bi, 1) * 64) % 64 < 2) t -= 0.3; return Math.max(0.15, t); });
+  const deck = px((x, y) => { const bi = Math.floor(y / 16), v = y % 16; if (v === 0) return 0.3; let t = 0.78 + (h2(bi, 5) - 0.5) * 0.18 + (tn(x / 14, y / 20, 3) - 0.5) * 0.14; if ((x + h2(bi, 2) * 64) % 64 < 2) t -= 0.28; return Math.max(0.1, t); });
+  const stage = px((x, y) => { const bi = Math.floor(y / 16), v = y % 16; if (v === 0) return 0.4; let t = 0.9 + (h2(bi, 7) - 0.5) * 0.1 + (tn(x / 18, y / 18, 4) - 0.5) * 0.12; if ((x + h2(bi, 4) * 64) % 64 < 2) t -= 0.25; return Math.max(0.2, t); });
+  const plate = px((x, y) => { const u = x % 32, v = y % 32; if (u < 1 || v < 1) return 0.28; const rv = (Math.abs(u - 3) < 1.2 || Math.abs(u - 29) < 1.2) && (Math.abs(v - 3) < 1.2 || Math.abs(v - 29) < 1.2); let t = 0.72 + (h2((x / 32) | 0, ((y / 32) | 0) + 3) - 0.5) * 0.16 + (tn(x / 14, y / 22, 4) - 0.5) * 0.14; if (tn(x / 30 + 3, y / 8, 4) > 0.74) t -= 0.18; if (rv) t += 0.2; return Math.max(0.12, t); });
+  const canvas = px((x, y) => 0.82 + ((x + y) % 4 < 2 ? 0.04 : -0.03) + (tn(x / 22, y / 22, 3) - 0.5) * 0.12);
+  const iron = px((x, y) => 0.76 + (h2(x >> 2, y >> 2) - 0.5) * 0.1 + (tn(x / 12, y / 12, 5) - 0.5) * 0.12);
+  // the painted sea: a night, a moon, a schooner, rows of waves that shrink toward the horizon
+  const sea = K.canvasTex(128, (x, y) => {
+    const u = x / 128, v = 1 - y / 128; // v up
+    const hz = 0.55; let t = v > hz ? 0.14 + v * 0.06 : 0.3;
+    const mx = 0.68, my = 0.8, md = Math.hypot((u - mx) * 2.1, v - my);
+    if (md < 0.11) t = 0.98; else if (md < 0.15) t = 0.55;
+    if (v < hz) { const k = (hz - v) / hz, row = k * k * 9, fr = row - Math.floor(row); const wav = Math.sin(u * (30 + 40 * k) + Math.floor(row) * 1.7); if (fr < 0.22 + k * 0.1 && wav > 0.1) t = 0.7 - k * 0.18; if (Math.abs(u - mx) < 0.07 + 0.06 * (1 - k) && fr > 0.45 && fr < 0.6) t = 0.92; }
+    // a schooner: hull, two masts, three sails
+    const sx = 0.3;
+    if (v > hz - 0.02 && v < hz + 0.045 && Math.abs(u - sx) < 0.14 - (hz + 0.045 - v) * 1.4) t = 0.05;
+    for (const [mxx, h] of [[sx - 0.05, 0.3], [sx + 0.06, 0.26]]) { if (Math.abs(u - mxx) < 0.004 && v > hz && v < hz + h) t = 0.05; if (v > hz + 0.05 && v < hz + h - 0.02 && u > mxx - 0.005 && u < mxx + 0.07 * (1 - (v - hz - 0.05) / (h - 0.06))) t = 0.72; }
+    return t + (h2(x, y) - 0.5) * 0.02;
+  });
+  const scallop = px((x, y) => { const c = Math.abs((x % 16) - 8) / 8, drop = 20 + (1 - c * c) * 28; return y < drop ? 0.8 + (tn(x / 10, y / 12, 6) - 0.5) * 0.1 - (y % 12 === 0 ? 0.08 : 0) : 0.14; });
+  const platter = K.canvasTex(64, (x, y) => {
+    const dx = (x + 0.5) / 64 - 0.5, dy = (y + 0.5) / 64 - 0.5, r = Math.hypot(dx, dy) * 2, a = Math.atan2(dy, dx);
+    if (r > 1) return 0.2; if (r < 0.14) return 0.95; if (r < 0.34) return 0.34;
+    const ring = Math.floor(r * 18) % 3 === 0 ? 0.62 : 0.8;
+    const wedge = ((a + Math.PI) / (Math.PI * 2) % 1) < 0.07 ? 0.98 : 1; // a bright sector so the spin shows
+    return Math.min(1, ring * wedge * (wedge > 0.99 ? 1.25 : 1) + (h2(x, y) - 0.5) * 0.03);
+  });
+  const screenT = px((x, y) => { const row = (y / 5) | 0; if (y % 5 === 4) return 0.3; if (row === 8 && x > 8 && x < 14) return 1; return h2(row, 1) > 0.35 && x > 6 && x < 8 + h2(row, 2) * 46 ? 0.95 : 0.5; });
+  const pcb = px((x, y) => { let t = 0.7 + (tn(x / 24, y / 24, 3) - 0.5) * 0.1; const ty = Math.floor(y / 8), tx = Math.floor(x / 8); if (h2(ty, 3) > 0.55 && y % 8 < 2) t = 0.95; if (h2(tx, 9) > 0.6 && x % 8 < 2) t = 0.92; return t; });
+  const fingers = px((x, y) => (x % 8 < 5 ? 0.95 : 0.3));
+  MT = {
+    wall: M('hull', '#8c7414', { map: plate, side: THREE.DoubleSide }), rib: M('hull', '#6c5810', { map: iron, side: THREE.DoubleSide }),
+    deck: M('floor', '#8a7020', { map: deck }), stageF: M('plank', '#a88c2c', { map: stage }), plank: M('plank', '#9c8024', { map: planks, side: THREE.DoubleSide }),
+    timber: M('timber', '#a08428', { map: planks }), postT: M('timber', '#705c1c', { map: planks }), canvas: M('canvas', '#a89030', { map: canvas, side: THREE.DoubleSide }), sea: (() => { const m = M('paint', '#d8bc48', { map: sea, side: THREE.DoubleSide, flat: '#8a7420' }); m.emissive = new THREE.Color(0x70581a); m.emissiveMap = sea; return m; })(),
+    valance: M('canvas', '#8c7420', { map: scallop, side: THREE.DoubleSide }), dark: M('dark', '#0c0900', { side: THREE.DoubleSide }),
+    iron: M('hull', '#6a5818', { map: iron, phong: true, shininess: 18, specular: 0x221a06 }), steel: M('hull', '#a08828', { phong: true, shininess: 40, specular: 0x554410 }),
+    brass: M('brass', '#d0aa30', { phong: true, shininess: 80, specular: 0xffe080 }), lamp: M('lamp', '#fff096', { emissive: '#fff096' }), deadlamp: M('dark', '#201808'),
+    string: M('string', '#fff0a0', { emissive: '#8a7420' }), cord: M('string', '#c4a020', { emissive: '#40300a' }),
+    platter: M('platter', '#e8c850', { map: platter, phong: true, shininess: 60, specular: 0x665014, side: THREE.DoubleSide }),
+    screenM: M('screen', '#c4a020', { emissive: '#d8c060', map: screenT }), board: M('board', '#b09020', { map: pcb }), fingers: M('brass', '#e0b838', { map: fingers, phong: true, shininess: 70, specular: 0xffe080 }),
+    chip: M('dark', '#14100a'), cable: M('hull', '#3a2e0a'),
+    label: (t, on, off) => M('paint', '#fff096', { map: stencilTex(t, on, off), emissive: '#40300a' }),
+  };
+}
+const UP = new THREE.Vector3(0, 1, 0);
+const ptr = (A, Bp) => { const a = V(...A), b = V(...Bp), d = b.clone().sub(a); return [a, d]; };
+function rodBox(G, A, Bp, w, m) { const [a, d] = ptr(A, Bp), l = d.length(); const me = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(w, l, w), m)); me.position.copy(a).addScaledVector(d, 0.5); me.quaternion.setFromUnitVectors(UP, d.normalize()); G.add(me); return me; }
+function cyl(G, A, Bp, r, m, seg = 10) { const [a, d] = ptr(A, Bp), l = d.length(); const me = K.shadowed(new THREE.Mesh(new THREE.CylinderGeometry(r, r, l, seg), m)); me.position.copy(a).addScaledVector(d, 0.5); me.quaternion.setFromUnitVectors(UP, d.normalize()); G.add(me); return me; }
+// a thin rod that follows two moving points (strings, cords, push rods)
+function link(G, m, w, shadow = false) {
+  const me = new THREE.Mesh(new THREE.BoxGeometry(w, 1, w), m); me.castShadow = shadow; G.add(me);
+  return { me, set(a, b) { const d = b.clone().sub(a), l = d.length(); me.position.copy(a).addScaledVector(d, 0.5); me.scale.y = Math.max(0.001, l); me.quaternion.setFromUnitVectors(UP, d.normalize()); } };
+}
+// a flat quad between two profile points (x, y) over z0..z1: the hold's plating
+function slab(G, p0, p1, z0, z1, m, tile = 1.6) {
+  const g = new THREE.BufferGeometry(), len = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]);
+  const vs = [V(p0[0], p0[1], z0), V(p0[0], p0[1], z1), V(p1[0], p1[1], z1), V(p1[0], p1[1], z0)];
+  g.setFromPoints(vs); g.setIndex([0, 1, 2, 0, 2, 3]);
+  g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array([0, 0, (z1 - z0) / tile, 0, (z1 - z0) / tile, len / tile, 0, len / tile]), 2)); g.computeVertexNormals();
+  const me = new THREE.Mesh(g, m); me.receiveShadow = true; G.add(me); return me;
+}
+const HW = 6.5, HH = 6.3, Z0 = -3, Z1 = 19.5;
+const PROF = [[0, 0], [0, 2.8], [1.0, 4.9], [2.1, HH]]; // from the wall out to the ceiling: x offset inward, y
+function hold(G) {
+  G.add(box(-HW, HW, -0.4, 0, Z0, Z1, MT.deck, { uv: [2.04, 2.04] }));
+  for (const s of [-1, 1]) {
+    for (let i = 0; i < PROF.length - 1; i++) {
+      const a = PROF[i], b = PROF[i + 1];
+      slab(G, [s * (HW - a[0]), a[1]], [s * (HW - b[0]), b[1]], Z0, Z1, MT.wall);
+    }
+    for (let z = Z0 + 0.5; z < Z1; z += 2.1) {
+      for (let i = 0; i < PROF.length - 1; i++) { const a = PROF[i], b = PROF[i + 1]; rodBox(G, [s * (HW - a[0] - 0.12), a[1], z], [s * (HW - b[0] - 0.12), b[1], z], 0.22, MT.rib); }
+      G.add(box(s * (HW - 0.34) - 0.0, s * (HW - 0.12), 0.0, 0.6, z - 0.12, z + 0.12, MT.rib)); // bracket at the foot
+    }
+    // a stringer along the wall at the knee of the hull
+    rodBox(G, [s * (HW - 0.12), 2.75, Z0], [s * (HW - 0.12), 2.75, Z1], 0.2, MT.rib);
+  }
+  // the deck above: planks on beams
+  G.add(box(-HW + 2.1, HW - 2.1, HH, HH + 0.14, Z0, Z1, MT.plank, { uv: [1.6, 1.6] }));
+  for (let z = Z0; z < Z1; z += 1.05) G.add(box(-HW + 2.1, HW - 2.1, HH - 0.32, HH, z, z + 0.24, MT.timber, { uv: [1, 1] }));
+  G.add(box(-0.14, 0.14, HH - 0.55, HH - 0.3, Z0, Z1, MT.rib));
+  // the aft bulkhead and a hatchway ladder on the left wall
+  G.add(box(-HW, HW, 0, HH + 0.1, Z1, Z1 + 0.3, MT.wall, { uv: [1.6, 1.6] }));
+  rodBox(G, [-HW + 0.45, 0, 4.4], [-HW + 0.45, 4.2, 4.4], 0.07, MT.iron); rodBox(G, [-HW + 0.45, 0, 5.0], [-HW + 0.45, 4.2, 5.0], 0.07, MT.iron);
+  for (let y = 0.4; y < 4.2; y += 0.38) rodBox(G, [-HW + 0.45, y, 4.4], [-HW + 0.45, y, 5.0], 0.05, MT.iron);
+  // hold clutter, kept clear of the audience floor: crates and a barrel on the right, beyond the stage corner
+  G.add(box(5.0, 6.2, 0, 1.1, 5.2, 6.4, MT.timber, { uv: [1, 1] }), box(5.2, 6.2, 1.1, 1.9, 5.4, 6.3, MT.timber, { uv: [1, 1] }), box(5.1, 6.1, 0, 0.9, 7.0, 7.9, MT.timber, { uv: [1, 1] }));
+  cyl(G, [-5.6, 0, 7.4], [-5.6, 1.0, 7.4], 0.42, MT.timber, 14); cyl(G, [-5.6, 0.25, 7.4], [-5.6, 0.3, 7.4], 0.44, MT.iron, 14); cyl(G, [-5.6, 0.7, 7.4], [-5.6, 0.75, 7.4], 0.44, MT.iron, 14);
+}
+// ---- the theatre
+const SZ0 = 9, SZ1 = 16, SH = 0.7, BZ = 16;                  // stage depth range and height; backdrop plane
+const RAILY = 5.5, BARY = 4.6, SHAFTZ = 14.3, SHAFTY = 5.8, PS = 1.3;
+function theatre(G, anim, lights) {
+  G.add(box(-5, 5, 0, SH, SZ0, SZ1, MT.stageF, { uv: [2.04, 2.04] }));
+  G.add(box(-5.05, 5.05, 0, SH + 0.02, SZ0 - 0.06, SZ0, MT.timber, { uv: [1, 1] }));
+  // the painted sea, battened, and two wings
+  G.add(box(-4.9, 4.9, SH, 5.4, BZ, BZ + 0.05, MT.sea, { uv: [9.8, 4.7] }));
+  G.add(box(-5.0, 5.0, SH, 5.5, BZ + 0.05, BZ + 0.22, MT.timber, { uv: [1.2, 1.2] }));
+  for (const [x, z, sx] of [[-5.15, 11.0, -1], [5.15, 11.0, 1], [-5.2, 13.6, -1], [5.2, 13.6, 1]]) G.add(box(x - 0.4, x + 0.4, SH, 5.0, z, z + 0.07, MT.canvas, { uv: [1.5, 1.5] }), box(x - 0.4 - 0.02, x - 0.4 + 0.06, SH, 5.0, z - 0.04, z + 0.1, MT.timber), box(x + 0.4 - 0.06, x + 0.4 + 0.02, SH, 5.0, z - 0.04, z + 0.1, MT.timber));
+  // proscenium: two posts, a swagged valance, a sconce on each post
+  for (const s of [-1, 1]) {
+    G.add(box(s * 5.3 - 0.22, s * 5.3 + 0.22, 0, HH, SZ0 - 0.1, SZ0 + 0.3, MT.postT, { uv: [1, 1] }));
+    const sc = new THREE.Group(); sc.position.copy(V(s * 5.3 - s * 0.3, 2.5, SZ0 - 0.2)); G.add(sc);
+    sc.add(box(-0.12, 0.12, -0.2, 0.0, -0.08, 0.08, MT.brass)); const gl = new THREE.Mesh(new THREE.SphereGeometry(0.13, 10, 8), MT.lamp); gl.position.y = 0.1; sc.add(gl);
+    const pl = new THREE.PointLight(0xffd070, 4, 6, 2); pl.position.set(-s * 0.1, 0.1, 0.2); sc.add(pl); lights.push(pl);
+  }
+  G.add(box(-5.4, 5.4, 5.45, HH, SZ0 - 0.06, SZ0 + 0.04, MT.valance, { uv: [3.6, 0.85] }));
+  G.add(box(-5.45, 5.45, HH - 0.12, HH, SZ0 - 0.1, SZ0 + 0.1, MT.timber));
+  // a low spill from the footlights onto the audience floor and the stage front, and a work lamp behind the backdrop
+  const fill = new THREE.PointLight(0xffd070, 6, 7, 2); fill.position.copy(V(0, 0.5, SZ0 - 1.4)); G.add(fill); lights.push(fill);
+  const back = new THREE.PointLight(0xffd070, 12, 9, 2); back.position.copy(V(1.5, 2.6, BZ + 1.6)); G.add(back); lights.push(back);
+  G.add(box(1.35, 1.65, 2.5, 2.7, BZ + 1.5, BZ + 1.7, MT.lamp)); rodBox(G, [1.5, 2.7, BZ + 1.6], [1.5, HH, BZ + 1.6], 0.03, MT.iron);
+  // footlights: a tin trough along the lip, nine bulbs (the pair nearest the cursor lane is dead), a reflector behind each
+  G.add(box(-4.6, 4.6, SH, SH + 0.1, SZ0 + 0.05, SZ0 + 0.5, MT.iron));
+  for (let k = 0; k < 9; k++) {
+    const x = -3.6 + k * 0.9, dead = k === 3 || k === 4;
+    const gl = new THREE.Mesh(new THREE.SphereGeometry(0.14, 10, 8), dead ? MT.deadlamp : MT.lamp); gl.position.copy(V(x, SH + 0.24, SZ0 + 0.26)); G.add(gl);
+    G.add(box(x - 0.17, x + 0.17, SH + 0.1, SH + 0.5, SZ0 + 0.43, SZ0 + 0.47, MT.brass));
+  }
+  for (const [x, I, sh] of [[-3.2, 36, false], [0, 38, true], [3.2, 36, false]]) {
+    const pl = new THREE.PointLight(0xffd870, I, 15, 2); pl.position.copy(V(x, SH + 0.4, SZ0 + 0.7)); G.add(pl); lights.push(pl);
+    if (sh) { pl.castShadow = true; pl.shadow.mapSize.set(512, 512); pl.shadow.bias = -0.002; pl.shadow.normalBias = 0.03; pl.shadow.camera.near = 0.3; }
+  }
+  // ---- the rig: end girders, the rail, trolleys, three control bars, a camshaft with cranks, a flywheel and a drive motor
+  for (const s of [-1, 1]) G.add(box(s * 5.0 - 0.1, s * 5.0 + 0.1, RAILY - 0.1, RAILY + 0.2, SZ0 + 0.8, SZ1 - 0.4, MT.iron));
+  G.add(box(-5.0, 5.0, RAILY - 0.04, RAILY + 0.2, 12.5, 12.64, MT.iron)); G.add(box(-5.0, 5.0, RAILY + 0.16, RAILY + 0.2, 12.38, 12.76, MT.iron)); G.add(box(-5.0, 5.0, RAILY - 0.1, RAILY - 0.04, 12.4, 12.74, MT.iron));
+  G.add(box(-5.0, 5.0, RAILY - 0.1, RAILY + 0.2, SZ1 - 0.5, SZ1 - 0.3, MT.iron));
+  const X0S = [-3.8, 0.1, 3.6], units = [];
+  X0S.forEach((x0, i) => {
+    const ph = i * 2.1, kind = ['disk', 'screen', 'nic'][i];
+    const trolley = new THREE.Group(); G.add(trolley); trolley.position.copy(V(x0, RAILY - 0.25, 12.57));
+    trolley.add(box(-0.4, 0.4, -0.15, 0.15, -0.2, 0.2, MT.iron)); for (const sx of [-0.3, 0.3]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.05, 10), MT.brass); w.rotation.x = Math.PI / 2; w.position.set(sx, 0.2, 0); trolley.add(w); }
+    const bar = new THREE.Group(); G.add(bar);
+    bar.add(box(-0.62, 0.62, -0.035, 0.035, -0.035, 0.035, MT.timber), box(-0.035, 0.035, -0.035, 0.035, -0.34, 0.34, MT.timber), box(-0.06, 0.06, 0.035, 0.12, -0.06, 0.06, MT.brass));
+    const cord = link(G, MT.cord, 0.05), P = puppet(G, kind, x0, anim);
+    // crank on the camshaft and its push rod to the back of the bar
+    const crank = new THREE.Group(); crank.position.copy(V(x0, SHAFTY, SHAFTZ)); G.add(crank);
+    const disc = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.08, 16), MT.brass); disc.rotation.z = Math.PI / 2; crank.add(disc);
+    const pin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.16, 6), MT.steel); pin.rotation.z = Math.PI / 2; pin.position.set(0, 0.2, 0); crank.add(pin);
+    const rod = link(G, MT.iron, 0.07, true);
+    units.push({ x0, ph, trolley, bar, cord, P, crank, pin, rod });
+  });
+  // camshaft, bearings, flywheel with spokes, drive belt to a motor box on the right girder
+  cyl(G, [-5.0, SHAFTY, SHAFTZ], [5.7, SHAFTY, SHAFTZ], 0.07, MT.steel, 8);
+  for (const x of [-4.6, -1.8, 1.8, 4.6]) G.add(box(x - 0.1, x + 0.1, SHAFTY - 0.3, SHAFTY + 0.04, SHAFTZ - 0.1, SHAFTZ + 0.1, MT.iron), box(x - 0.1, x + 0.1, SHAFTY + 0.04, SHAFTY + 0.3, SHAFTZ - 0.02, SHAFTZ + 0.02, MT.iron));
+  const fly = new THREE.Group(); fly.position.copy(V(5.3, SHAFTY, SHAFTZ)); G.add(fly);
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.07, 8, 24), MT.iron); rim.rotation.y = Math.PI / 2; fly.add(rim);
+  for (let k = 0; k < 6; k++) { const sp = new THREE.Mesh(new THREE.BoxGeometry(0.07, 1.1, 0.07), MT.iron); sp.rotation.x = (k * Math.PI) / 6; fly.add(sp); }
+  const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 0.18, 10), MT.brass); hub.rotation.z = Math.PI / 2; fly.add(hub);
+  G.add(box(5.0, 5.9, 3.5, 4.4, 14.0, 14.9, MT.iron)); rodBox(G, [5.45, 4.4, 14.45], [5.3, SHAFTY - 0.55, SHAFTZ], 0.05, MT.cable);
+  anim.push((t) => {
+    fly.rotation.x = W0 * t * 2;
+    G.updateMatrixWorld(true);
+    const inv = G.matrixWorld.clone().invert(), wp = (o, v) => o.localToWorld(v.clone()).applyMatrix4(inv);
+    for (const u of units) {
+      const th = W0 * t * 2 + u.ph, sw = Math.sin(W0 * t + u.ph);
+      const tx = u.x0 + 0.2 * sw;
+      u.trolley.position.x = tx;
+      u.bar.position.copy(V(tx, BARY, 12.57)); u.bar.rotation.z = 0.1 * Math.sin(W0 * t * 2 + u.ph); u.bar.rotation.x = 0.07 * Math.sin(th);
+      u.crank.rotation.x = th;
+      u.P.pose(t, tx, u.ph);
+      G.updateMatrixWorld(true);
+      const b = (x, z) => wp(u.bar, V(x, 0, z)), c0 = b(0, 0);
+      u.cord.set(V(tx, RAILY - 0.4, 12.57), c0);
+      const S = u.P.pts(wp);
+      u.P.strings[0].set(c0, S.top); u.P.strings[1].set(b(-0.58, -0.28), S.handL); u.P.strings[2].set(b(0.58, -0.28), S.handR); u.P.strings[3].set(b(-0.2, 0.3), S.kneeL); u.P.strings[4].set(b(0.2, 0.3), S.kneeR);
+      u.rod.set(wp(u.crank, new THREE.Vector3(0, 0.2, 0)), b(0, 0.34));
+    }
+  });
+}
+// ---- the puppets: a disk, a screen and a network card on wooden limbs
+function limbs(pg, S, anim, strs) {
+  const arms = [], legs = [];
+  for (const s of [-1, 1]) {
+    const a = new THREE.Group(); a.position.copy(V(s * S.sx, S.sy, 0)); pg.add(a);
+    const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.8, 6), MT.timber); rod.position.y = -0.4; rod.castShadow = true; a.add(rod);
+    const jt = new THREE.Mesh(new THREE.SphereGeometry(0.1, 8, 6), MT.brass); a.add(jt);
+    const mt = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.28, 0.1), MT.timber); mt.position.y = -0.9; mt.castShadow = true; a.add(mt);
+    arms.push(a);
+    const l = new THREE.Group(); l.position.copy(V(s * S.hx, S.hy, 0)); pg.add(l);
+    const lr = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, S.legL, 6), MT.timber); lr.position.y = -S.legL / 2; lr.castShadow = true; l.add(lr);
+    const lj = new THREE.Mesh(new THREE.SphereGeometry(0.11, 8, 6), MT.brass); l.add(lj);
+    const bt = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.16, 0.4), MT.iron); bt.position.set(0, -S.legL - 0.06, -0.06); bt.castShadow = true; l.add(bt);
+    legs.push(l);
+  }
+  return { arms, legs };
+}
+function puppet(G, kind, x0, anim) {
+  const pg = new THREE.Group(); pg.scale.setScalar(PS); G.add(pg);
+  const strings = [0, 1, 2, 3, 4].map(() => link(G, MT.string, 0.045));
+  const S = { disk: { sx: 0.88, sy: 1.8, hx: 0.32, hy: 0.7, legL: 0.5, top: 2.42 }, screen: { sx: 0.86, sy: 1.75, hx: 0.3, hy: 0.9, legL: 0.68, top: 2.3 }, nic: { sx: 0.98, sy: 1.75, hx: 0.34, hy: 0.98, legL: 0.76, top: 2.28 } }[kind];
+  const { arms, legs } = limbs(pg, S);
+  const m = (g, mt, x, y, z) => { const me = K.shadowed(new THREE.Mesh(g, mt)); me.position.set(x, y, -z); pg.add(me); return me; };
+  const bx = (w, h, d, mt, x, y, z) => m(new THREE.BoxGeometry(w, h, d), mt, x, y, z);
+  let spin = null, arm = null;
+  if (kind === 'disk') {
+    bx(1.6, 1.6, 0.34, MT.iron, 0, 1.5, 0.02);
+    spin = m(new THREE.CylinderGeometry(0.66, 0.66, 0.1, 28), MT.platter, 0, 1.5, -0.2); spin.rotation.x = Math.PI / 2; spin.castShadow = false;
+    m(new THREE.CylinderGeometry(0.12, 0.12, 0.14, 10), MT.brass, 0, 1.5, -0.27).rotation.x = Math.PI / 2;
+    arm = new THREE.Group(); arm.position.copy(V(0.62, 2.0, -0.34)); pg.add(arm);
+    arm.add(rodBoxLocal(0, 0, 0, -0.55, -0.62, 0, 0.06, MT.steel), rodBoxLocal(-0.55, -0.62, 0, -0.62, -0.72, 0, 0.1, MT.brass));
+    bx(0.9, 0.2, 0.04, MT.label('DISK 0', 0.1, 0.92), 0, 0.82, -0.17);
+    bx(0.14, 0.2, 0.2, MT.brass, 0, 2.38, 0);
+  } else if (kind === 'screen') {
+    bx(1.6, 1.3, 0.55, MT.iron, 0, 1.55, 0.18);
+    bx(1.0, 0.9, 0.7, MT.iron, 0, 1.55, 0.7);
+    bx(1.28, 0.98, 0.05, MT.screenM, 0, 1.6, -0.12);
+    bx(0.16, 0.12, 0.08, MT.brass, 0.5, 1.0, -0.12); bx(0.16, 0.12, 0.08, MT.brass, 0.7, 1.0, -0.12);
+    bx(0.14, 0.2, 0.2, MT.brass, 0, 2.28, 0.3);
+  } else {
+    bx(1.9, 1.3, 0.08, MT.board, 0, 1.6, 0);
+    for (const [x, y, w, h] of [[-0.55, 1.95, 0.55, 0.4], [0.35, 2.0, 0.65, 0.4], [0.1, 1.4, 0.4, 0.4]]) bx(w, h, 0.14, MT.chip, x, y, -0.08);
+    for (let k = 0; k < 9; k++) bx(0.11, 0.26, 0.04, MT.fingers, -0.78 + k * 0.2, 1.1, -0.0);
+    bx(0.08, 1.4, 0.3, MT.steel, -0.99, 1.65, -0.04);
+    bx(0.42, 0.32, 0.36, MT.iron, 1.0, 1.5, -0.06); bx(0.3, 0.2, 0.02, MT.dark, 1.0, 1.5, -0.25);
+    bx(0.9, 0.2, 0.05, MT.label('NIC 0', 0.1, 0.92), -0.05, 1.3, -0.07);
+    bx(0.14, 0.2, 0.2, MT.brass, 0, 2.26, 0);
+    // the network cable: out of the port, round behind the card and down toward the floor
+    const cb = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V(1.2, 1.5, 0.0), V(1.55, 1.35, 0.3), V(1.5, 0.9, 0.6), V(1.2, 0.3, 0.4), V(0.9, 0.1, 0.2)]), 20, 0.05, 6, false), MT.cable); cb.castShadow = true; pg.add(cb);
+  }
+  function rodBoxLocal(x0, y0, z0, x1, y1, z1, w, mt) { const a = new THREE.Vector3(x0, y0, z0), b = new THREE.Vector3(x1, y1, z1), d = b.clone().sub(a); const me = new THREE.Mesh(new THREE.BoxGeometry(w, d.length(), w), mt); me.position.copy(a).addScaledVector(d, 0.5); me.quaternion.setFromUnitVectors(UP, d.normalize()); return me; }
+  const zc = 12.5;
+  return {
+    pg, strings,
+    pose(t, tx, ph) {
+      pg.position.copy(V(tx, SH + 0.06 + 0.05 * Math.sin(W0 * t * 2 + ph), zc)); pg.rotation.y = 0.12 * Math.sin(W0 * t + ph);
+      arms[0].rotation.z = 0.3 + 0.35 * Math.sin(W0 * t * 3 + ph); arms[1].rotation.z = -0.3 - 0.35 * Math.sin(W0 * t * 3 + ph + 1.7);
+      legs[0].rotation.x = 0.2 * Math.sin(W0 * t * 2 + ph); legs[1].rotation.x = -0.2 * Math.sin(W0 * t * 2 + ph);
+      if (spin) spin.rotation.y = -W0 * t * 2;
+      if (arm) arm.rotation.z = 0.06 * Math.sin(W0 * t * 2 + ph);
+    },
+    pts(wp) { return { top: wp(pg, V(0, S.top + 0.12, 0)), handL: wp(arms[0], new THREE.Vector3(0, -0.95, 0)), handR: wp(arms[1], new THREE.Vector3(0, -0.95, 0)), kneeL: wp(legs[0], new THREE.Vector3(0, -S.legL * 0.7, 0)), kneeR: wp(legs[1], new THREE.Vector3(0, -S.legL * 0.7, 0)) }; },
+  };
+}
+const worlds = new Map();
+function world(P) {
+  init();
+  const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
+  const scene = new THREE.Scene(), G = new THREE.Group(), anim = [], lights = []; scene.add(G);
+  hold(G); theatre(G, anim, lights);
+  scene.add(new THREE.AmbientLight(0xffd070, 0.1));
+  scene.fog = new THREE.Fog(0x0c0900, 15, 34);
+  const cm = new THREE.Matrix4().compose(V(P.cx, P.eye, P.cz), new THREE.Quaternion().setFromAxisAngle(UP, P.yaw), new THREE.Vector3(1, 1, 1));
+  G.matrixAutoUpdate = false; G.matrix.copy(new THREE.Matrix4().makeTranslation(0, P.eye, 0).multiply(cm.clone().invert())); G.matrixWorldNeedsUpdate = true;
+  const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, near: 0.1, far: 80 });
+  const w = { scene, cam, update: (t) => { for (const a of anim) a(t); } };
+  worlds.set(key, w); return w;
+}
+const DEF = { cx: 0, cz: 2, yaw: 0, eye: 1.3, vx: 180, vy: 85, f: 190 };
+function paint(img, fl, P, t, mask) {
+  const p = { ...DEF, ...P }, w = world(p), on = fl.motion !== false;
+  w.update(on ? t : 0);
+  return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.08, grain: 0.012, edge: 0.45, crease: 0.2, ao: 0.4 });
+}
+SCENES['vmm/z3t'] = {
+  title: 'VMM: the puppet theatre below deck (three.js)',
+  name: 'The puppet theatre below deck: Z (three.js)',
+  card: 'NEW (three.js): a small marionette stage set up in a ship\u2019s hold, below the mine: a disk, a screen and a network card, each a real device made into a puppet (a platter that spins, a stencilled label, a cable tail), hang by strings from three control bars on a rail overhead. No hands work them: a camshaft with cranks, a flywheel and a motor drive the bars, so the fake devices dance by themselves. Sodium footlights along the stage lip light them from below and throw their shadows on a painted night-sea backdrop; steel ribs, plank deck and a swagged valance close the hold. Loops every 12 s.',
+  layer: 'vmm', mode: 'sodium', customPal: null,
+  s2: { default: 0.85, lamp: 0.98 },
+  ramps: R,
+  takes: [
+    { id: 'Z1', name: 'A theatre in a hold', area: 'form', refs: ['r1', 'r2', 'r3'],
+      seen: 'A marionette stage is a shallow box under a pelmet with strings rising out of frame (r1); a ship\u2019s hold is ribs and a plated floor (r2); a proscenium is posts and a swagged valance (r3).',
+      rule: 'A stage inside a hold reads at once: a framed lit box in a dark ribbed space.',
+      apply: 'Steel ribs and plank deck round a raised stage with two posts, a scalloped valance and wings.' },
+    { id: 'Z2', name: 'Fake devices on strings', area: 'subject', refs: ['r1', 'r7'],
+      seen: 'The Bain stage shows jointed figures hung on strings (r1); the R.U.R. poster makes a machine into a character (r7).',
+      rule: 'The hypervisor shows guests devices that are only performed: a puppet is a device that moves because something above pulls.',
+      apply: 'A spinning-platter disk, a lit screen and a network card with a cable tail, each with wooden arms, legs and a stencilled label.' },
+    { id: 'Z3', name: 'No hands on the rig', area: 'form', refs: ['r5', 'r7'],
+      seen: 'Line shafting runs a whole room from one motor (r5); the poster\u2019s machine has gears and no maker in sight (r7).',
+      rule: 'The puppeteer is the machine: say it with the drive, not a person.',
+      apply: 'A rail with trolleys, three control bars, a camshaft with cranks and push rods, a flywheel and a motor.' },
+    { id: 'Z4', name: 'Footlights as the sun', area: 'light', refs: ['r3', 'r6'],
+      seen: 'Piranesi lights a vault from one low lamp (r6); the Morosco stage is black beyond the arch (r3).',
+      rule: 'Light from below, in a row, is the stage\u2019s own: faces glow, shadows leap up the back wall, the hold stays black.',
+      apply: 'Nine sodium bulbs in a trough, three point lights (the middle casts), two sconces; the roof falls to black.' },
+    { id: 'Z5', name: 'A painted sea behind', area: 'texture', refs: ['r1', 'r8'],
+      seen: 'Stage flats are painted cloth with one pale light source in them (r1); the hive is a few near-blacks and one amber (r8).',
+      rule: 'A painted sea on a flat is the fake of the real one outside the hull.',
+      apply: 'A night-sea backdrop: moon, schooner and shrinking wave rows, framed by battens.' },
+    { id: 'Z7', name: 'A rig that runs by itself', area: 'motion', refs: ['r5', 'r7'],
+      seen: 'Shafting and belts drive a whole floor with nobody in sight (r5); the R.U.R. machine is all gear and teeth (r7).',
+      rule: 'Motion is the puppeteer: slow, mechanical, looping, and calm at the cursor lane.',
+      apply: 'Flywheel and camshaft turn, cranks push the bars to roll and nod, puppets swing arms and legs, the disk platter spins; loops every 12 s.' },
+    { id: 'Z6', name: 'Sodium, mostly black', area: 'palette', refs: ['r8', 'r9'],
+      seen: 'The hive is near-black with amber (r8); plywood has pale warm grain (r9).',
+      rule: 'Black carries the room; gold only where light lands; pale only in bulbs, strings and the screen.',
+      apply: 'Sodium four colours; strings and the screen are the palest things after the bulbs.' },
+  ],
+  thumbs: [
+    { label: 'the stage from the audience: three puppets, strings, footlights (the pick)', cx: 0, cz: 2, yaw: 0, eye: 1.3, vx: 180, vy: 85, f: 190, floor: [0, 300, 124, 168] },
+    { label: 'the rig from the side: bars, cords, camshaft', cx: -4.6, cz: 9.9, yaw: -1.0, eye: 2.2, vx: 150, vy: 80, f: 100, floor: [0, 300, 126, 168] },
+    { label: 'up close: the disk and the screen', cx: -1.2, cz: 7.4, yaw: -0.1, eye: 1.7, vx: 180, vy: 90, f: 260, floor: [0, 300, 138, 168] },
+    { label: 'from the hold\u2019s far end', cx: 3.5, cz: -2.4, yaw: 0.18, eye: 1.6, vx: 160, vy: 84, f: 120, floor: [0, 300, 126, 168] },
+    { label: 'worm\u2019s eye at the footlights', cx: 1.0, cz: 6.0, yaw: -0.1, eye: 0.55, vx: 170, vy: 100, f: 200, floor: [0, 300, 148, 168] },
+    { label: 'behind the backdrop: the unpainted back', cx: 0.5, cz: 18.8, yaw: Math.PI + 0.1, eye: 1.5, vx: 160, vy: 88, f: 150, floor: [0, 300, 130, 168] },
+    { label: 'the network card and its cable', cx: 3.6, cz: 8.0, yaw: 0.35, eye: 1.5, vx: 150, vy: 90, f: 230, floor: [0, 300, 138, 168] },
+    { label: 'from the gantry above the stage', cx: 0, cz: 5.5, yaw: 0, eye: 4.6, vx: 190, vy: 58, f: 130, floor: [0, 300, 120, 168] },
+  ],
+  pick: 0, pickWhy: 'Frontal from the audience the whole idea shows at once: a lit stage, three device puppets on strings, the rig above them, an empty floor in front for props.',
+  landed: {
+    Z1: 'yes: a framed, lit stage with posts, a scalloped valance and wings sits inside a ribbed hold with a plank deck overhead; the audience floor in front is bare',
+    Z2: 'yes: a platter disk that spins, a lit screen with text lines and a network card with a cable tail hang as puppets with wooden arms and legs; the stencils read at close range, less so in the pick',
+    Z3: 'yes: trolleys on a rail, three control bars, cords and strings, a camshaft with cranks and a flywheel are visible above the stage; no person anywhere',
+    Z4: 'partly: nine sodium footlights (the two nearest the cursor lane dead) light the puppets from below and the roof falls to black; the shadows on the backdrop are weak',
+    Z5: 'partly: the painted night-sea backdrop shows its moon and a few wave rows between the puppets, but is mostly dark in the pick',
+    Z6: 'yes: dark values dominate, gold only where the footlights land, pale only in bulbs, strings and the screen',
+    Z7: 'yes: the platter turns, the bars roll and nod, arms and legs swing and the flywheel spins; it loops every 12 s; the cursor lane holds the dark apron and floor',
+  },
+  render() { return { L: { amb: 0.1, key: { dir: [0, -1, 0.2], i: 0 }, points: [], haze: null }, keepOut: [], notes: [] }; },
+  postSnap(img, fl, P, t, ex) { paint(img, fl, P, t, ex?.propMask); },
+  paint,
+};
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Market day in three.js</title>
+<style>html,body{margin:0;background:#0b0d14}canvas{display:block;width:900px;height:510px;image-rendering:pixelated}#err{color:#f77;font:13px monospace;white-space:pre-wrap}</style>
+</head><body><canvas id="c" width="300" height="170"></canvas><div id="err"></div>
+<script type="module">
+// Standalone view of scenes/browser/b3t.js (the review page builds it into index.html too). ?t=2 freezes time.
+import * as T3 from './three/kit.js';
+window.T3 = T3; window.SCENES = {}; window.W = T3.W; window.H = T3.H;
+const fail = (e) => { document.getElementById('err').textContent = String(e?.stack ?? e); window.__err = String(e); };
+window.addEventListener('error', (e) => fail(e.error ?? e.message));
+const s = document.createElement('script'); s.src = 'scenes/browser/b3t.js';
+s.onload = () => {
+  try {
+    const sc = SCENES['browser/b3t'], c = document.getElementById('c'), g = c.getContext('2d'), img = g.createImageData(300, 170);
+    const q = new URLSearchParams(location.search), fixed = q.has('t') ? Number(q.get('t')) : null;
+    const P = sc.thumbs[Number(q.get('shot') ?? sc.pick)], fl = { light: q.get('light') !== '0', tex: q.get('tex') !== '0', motion: true, s2: q.has('s2') };
+    const draw = (t) => { const ms = sc.paint(img, fl, P, t); g.putImageData(img, 0, 0); return ms; };
+    draw(fixed ?? 0);
+    window.__bench = (n = 60) => { const t0 = performance.now(); for (let k = 0; k < n; k++) draw(1 + k / 12); const ms = (performance.now() - t0) / n; draw(fixed ?? 0); return ms; };
+    window.__ready = true;
+    if (fixed === null) { const loop = (now) => { draw(now / 1000); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+  } catch (e) { fail(e); }
+};
+document.head.append(s);
+</script></body></html>

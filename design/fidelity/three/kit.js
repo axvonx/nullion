@@ -1,0 +1,591 @@
+// three/kit.js: the shared kit for "textured" (<v>3t) set pieces rendered with three.js. Spike code, this page only.
+// One WebGL renderer for the whole page renders a scene at 300 × 170, then a post pass turns it into pixel art:
+// cheap AO, a 1 px dark edge from depth and normal breaks, faint static grain, and a Bayer 4×4 ordered dither onto a
+// small palette per material band (each band = the scene's own ramps, plus cool and in-game (S2) variants).
+// Read THREE-PORT.md before using it. Scene coordinates everywhere: x right, y up, z AWAY from the camera (metres).
+import * as THREE from './three.module.js';
+export { THREE };
+export const W = 300, H = 170;
+
+// ---- noise and colour ------------------------------------------------------------------------------------------------
+export const hash2 = (x, y) => { let h = (x * 374761393 + y * 668265263) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+export function vnoise(x, y) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = hash2(xi, yi), b = hash2(xi + 1, yi), c = hash2(xi, yi + 1), d = hash2(xi + 1, yi + 1);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+// tileable value noise: period p cells
+export function tnoise(x, y, p) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const m = (k) => ((k % p) + p) % p, h = (i, j) => hash2(m(i), m(j) + 977);
+  const a = h(xi, yi), b = h(xi + 1, yi), c = h(xi, yi + 1), d = h(xi + 1, yi + 1);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+export function rng(seed) { let s = seed >>> 0 || 1; return () => { s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+export const hx = (h) => { if (!/^#[0-9a-f]{6}$/i.test(h)) throw new Error(`three kit: expected #rrggbb, got ${h}`); return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; };
+export const toHex = (c) => '#' + c.map((v) => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
+export const mix3 = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+// the page's ramp builder (same as the 3d takes' mk): shadow → mid → highlight in n steps
+export function ramp(sh, mid, hi, n = 7) {
+  const a = hx(sh), b = hx(mid), c = hx(hi), m = Math.round(0.68 * (n - 1)), out = [];
+  for (let k = 0; k < n; k++) out.push(toHex(k <= m ? mix3(a, b, k / m) : mix3(b, c, (k - m) / (n - 1 - m))));
+  return out;
+}
+// a face turned from the sun: the ramp mixed toward a cool tint (the 3d takes' `_c` ramps)
+export const coolOf = (r, to = '#3c5090', k = 0.34, sc = 0.9) => r.map((h) => toHex(mix3(hx(h), hx(to), k).map((v) => v * sc)));
+// the in-game dim (rule S2): quieter, same hue family (the 3d takes' `~s2` ramps)
+export const quietOf = (r, to = '#4d4844', k = 0.4, sc = 0.84) => r.map((h) => toHex(mix3(hx(h), hx(to), k).map((v) => v * sc)));
+
+// ---- palette: bands of colours the post pass may use -------------------------------------------------------------------
+// bands: [{ name, ramps: [[hex…], …], cool = true, s2To = '#4d4844' }]. Band 0 is the background (sky): no edges, no AO.
+// A band holds every colour of its ramps (+ their cool variants), at most 32; its S2 row holds the same colours quieted.
+const PCOLS = 128, PROWS = 64, BASE_COLS = 32;
+// Colour depth (the page's Colours, per layer: 0 as the game, 2 richer, 3 most; owner 2026-12-21: "more color depth
+// options per-layer ... i still cannot tell what things really are"). The page sets it before each draw; at depth d
+// every gap between neighbouring colours of a ramp gets 2^d - 1 in-between shades mixed in linear light, like the
+// drawn versions' compileRamps. Depth 0 is byte-for-byte the old palette. Every colour a texture holds is added to
+// window.SP_KIT_COLOURS so the checker accepts the in-between shades as palette colours.
+let KDEPTH = 0;
+export function setDepth(d) { if (!(Number.isInteger(d) && d >= 0 && d <= 3)) throw new Error(`three kit: colour depth ${d}, want 0..3`); KDEPTH = d; }
+const lin = (v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; };
+const unlin = (v) => Math.round(255 * (v <= 0.0031308 ? v * 12.92 : 1.055 * v ** (1 / 2.4) - 0.055));
+function denseRamp(cs, steps) { // cs: [[r,g,b]…] -> with steps-1 mixes in each gap
+  if (steps <= 1 || cs.length < 2) return cs;
+  const out = [cs[0]];
+  for (let i = 1; i < cs.length; i++) {
+    const a = cs[i - 1], b = cs[i];
+    for (let s = 1; s < steps; s++) { const t = s / steps; out.push([0, 1, 2].map((c) => unlin(lin(a[c]) + (lin(b[c]) - lin(a[c])) * t))); }
+    out.push(b);
+  }
+  return out;
+}
+// mode: the scene's palette mode; anything but 'full' snaps every colour to the layer palette (the checker demands it)
+export function palette(bands, { mode = 'full' } = {}) {
+  if (bands.length > 32) throw new Error(`three kit: ${bands.length} bands, at most 32`);
+  const snap = mode === 'full' ? (h) => h : (h) => { const P = window.NULLION?.pal; if (!P) throw new Error('three kit: a palette mode needs window.NULLION.pal (the review page)'); return P.snapColor(h, mode); };
+  const index = {};
+  // per band: its ramps (and their cool variants), each as snapped colours and as snapped quiet (S2) colours
+  const rows = bands.map((b, i) => {
+    index[b.name] = i;
+    const ramps = b.cool !== false ? b.ramps.concat(b.ramps.map((r) => coolOf(r))) : b.ramps;
+    const n = ramps.reduce((s, r) => s + r.length, 0);
+    if (n > BASE_COLS) throw new Error(`three kit: band ${b.name} has ${n} colours, at most ${BASE_COLS}`);
+    return ramps.map((r) => ({ base: r.map((h) => hx(snap(h))), s2: quietOf(r, b.s2To ?? '#4d4844', b.s2k ?? 0.4, b.s2s ?? 0.84).map((h) => hx(snap(h))) }));
+  });
+  const texes = new Map();
+  window.SP_KIT_COLOURS ??= new Set();
+  const texFor = (depth) => {
+    if (texes.has(depth)) return texes.get(depth);
+    const data = new Uint8Array(PCOLS * PROWS * 4), colours = [];
+    rows.forEach((ramps, i) => {
+      let d = depth, base, s2;
+      for (;; d--) { // a band too full for this depth takes fewer in-between shades
+        const steps = 2 ** d;
+        base = ramps.flatMap((r) => denseRamp(r.base, steps)); s2 = ramps.flatMap((r) => denseRamp(r.s2, steps));
+        if (base.length <= PCOLS) break;
+      }
+      base.forEach((c, k) => { data.set([...c, 255], (i * PCOLS + k) * 4); data.set([...s2[k], 255], ((i + 32) * PCOLS + k) * 4); colours.push(c, s2[k]); });
+    });
+    for (const c of colours) window.SP_KIT_COLOURS.add((c[0] << 16) | (c[1] << 8) | c[2]);
+    const tex = new THREE.DataTexture(data, PCOLS, PROWS, THREE.RGBAFormat);
+    tex.magFilter = tex.minFilter = THREE.NearestFilter; tex.needsUpdate = true;
+    const out = { tex, colours: new Set(colours.map((c) => toHex(c))) }; texes.set(depth, out); return out;
+  };
+  return { bands, index, get tex() { return texFor(KDEPTH).tex; }, get colours() { return texFor(KDEPTH).colours; },
+    band: (n) => { const i = index[n]; if (i === undefined) throw new Error(`three kit: unknown band ${n}`); return i; } };
+}
+
+// ---- noisy canvas textures (64–128 px, nearest filtering, tile in world metres via worldUV) ------------------------------
+// fn(x, y) returns a grey value 0..1 (a multiplier for the material colour) or [r, g, b] 0..255.
+export function canvasTex(size, fn, { h = size, colour = false } = {}) {
+  const c = document.createElement('canvas'); c.width = size; c.height = h;
+  const g = c.getContext('2d'), img = g.createImageData(size, h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < size; x++) {
+    const v = fn(x, y), p = (y * size + x) * 4;
+    if (typeof v === 'number') { const q = Math.max(0, Math.min(255, Math.round(v * 255))); img.data[p] = img.data[p + 1] = img.data[p + 2] = q; }
+    else { img.data[p] = v[0]; img.data[p + 1] = v[1]; img.data[p + 2] = v[2]; }
+    img.data[p + 3] = 255;
+  }
+  g.putImageData(img, 0, 0);
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.magFilter = THREE.NearestFilter; t.minFilter = THREE.NearestMipmapNearestFilter;
+  t.colorSpace = THREE.SRGBColorSpace; t.generateMipmaps = true; t.userData.colour = colour;
+  return t;
+}
+const fr = (v) => v - Math.floor(v);
+export const tex = {
+  // setts in staggered courses: per-stone tone, dark joints, a lit upper edge, specks
+  cobbles({ size = 128, cols = 10, rows = 10, seed = 1, joint = 0.55, vary = 0.16 } = {}) {
+    const cw = size / cols, ch = size / rows;
+    return canvasTex(size, (x, y) => {
+      const r = Math.floor(y / ch), off = r & 1 ? cw / 2 : 0, c = Math.floor((x + off) / cw), u = fr((x + off) / cw), v = fr(y / ch);
+      const e = Math.min(u, 1 - u) * cw, f = Math.min(v, 1 - v) * ch, cc = ((c % cols) + cols) % cols;
+      if (e < 1 || f < 1) return joint + hash2(x, y + seed) * 0.08;
+      const st = hash2(cc + seed * 31, r + seed * 7);
+      let t = 0.86 + (st - 0.5) * vary * 2 + (tnoise(x / 6, y / 6, size / 6) - 0.5) * 0.08 + (hash2(x * 3 + seed, y) - 0.5) * 0.06;
+      if (e < 2.2 || f < 2.2) t -= 0.07; if (v < 0.28 && f >= 1) t += 0.05; if (hash2(cc * 7 + seed, r * 3) > 0.93) t -= 0.14;
+      return t;
+    });
+  },
+  // big flags: seams, slow mottling, a few cracks
+  flagstones({ size = 128, n = 2, seed = 2 } = {}) {
+    const s = size / n;
+    return canvasTex(size, (x, y) => {
+      const i = Math.floor(x / s), j = Math.floor(y / s), u = fr(x / s), v = fr(y / s);
+      if (u * s < 1 || v * s < 1) return 0.62;
+      let t = 0.9 + (hash2(i + seed, j) - 0.5) * 0.12 + (tnoise(x / 9, y / 9, size / 9) - 0.5) * 0.1 + (hash2(x, y * 7 + seed) - 0.5) * 0.06;
+      if (Math.abs(fr(u * 1.7 + v * 0.6 + hash2(i, j)) - 0.5) < 0.012 && hash2(i * 5, j + seed) > 0.5) t -= 0.12;
+      return t;
+    });
+  },
+  // plaster: soft mottling, patched repairs, rain stains running down from the top, a few cracks
+  plaster({ size = 128, seed = 3, patches = 7, stains = 6 } = {}) {
+    const R = rng(seed), P = [], S = [];
+    for (let k = 0; k < patches; k++) P.push([R() * size, R() * size, 6 + R() * 16, 4 + R() * 10, (R() - 0.5) * 0.16]);
+    for (let k = 0; k < stains; k++) S.push([R() * size, 3 + R() * 3, 20 + R() * 50]);
+    return canvasTex(size, (x, y) => {
+      let t = 0.92 + (tnoise(x / 10, y / 10, size / 10) - 0.5) * 0.08 + (tnoise(x / 3, y / 3, size / 3) - 0.5) * 0.05 + (hash2(x + seed, y) - 0.5) * 0.04;
+      for (const [px, py, w, h, d] of P) if (Math.abs(x - px) < w && Math.abs(y - py) < h) t += d * (Math.abs(x - px) > w - 1 || Math.abs(y - py) > h - 1 ? 0.5 : 1);
+      for (const [sx, sw, sl] of S) { const dx = Math.abs(x - sx + Math.sin(y * 0.2) * 1.2); if (dx < sw && y < sl) t -= 0.1 * (1 - y / sl) * (1 - dx / sw); }
+      return t;
+    });
+  },
+  // roof tiles in courses: each course a dark lap line, each tile lighter at its top
+  tiles({ size = 64, rows = 4, cols = 4, seed = 4 } = {}) {
+    const rh = size / rows, cw = size / cols;
+    return canvasTex(size, (x, y) => {
+      const r = Math.floor(y / rh), off = r & 1 ? cw / 2 : 0, c = Math.floor((x + off) / cw), v = fr(y / rh), u = fr((x + off) / cw);
+      if (v > 0.84) return 0.5; if (u * cw < 1) return 0.7;
+      return 0.84 + (hash2(c + seed, r) - 0.5) * 0.2 + (0.5 - v) * 0.12 + (hash2(x, y + seed) - 0.5) * 0.06;
+    });
+  },
+  // planks: n boards with grain streaks and dark joints
+  planks({ size = 64, n = 8, seed = 5 } = {}) {
+    const bh = size / n;
+    return canvasTex(size, (x, y) => {
+      const b = Math.floor(y / bh), v = fr(y / bh);
+      if (v * bh < 1) return 0.55;
+      return 0.86 + (hash2(b + seed, 1) - 0.5) * 0.16 + (tnoise(x / 10, y * 1.5, size / 10) - 0.5) * 0.14 + (hash2(x * 5, b) - 0.5) * 0.05;
+    });
+  },
+  // louvred shutter slats (for a box face mapped 0..1)
+  slats({ size = 32, n = 8 } = {}) {
+    const s = size / n;
+    return canvasTex(size, (x, y) => (x < 2 || x > size - 3 ? 0.78 : fr(y / s) < 0.3 ? 0.62 : 0.92 + (hash2(x, y) - 0.5) * 0.06));
+  },
+  // dressed stone blocks with mortar
+  ashlar({ size = 64, rows = 8, cols = 4, seed = 6 } = {}) {
+    const rh = size / rows, cw = size / cols;
+    return canvasTex(size, (x, y) => {
+      const r = Math.floor(y / rh), off = r & 1 ? cw / 2 : 0, c = Math.floor((x + off) / cw);
+      if (fr(y / rh) * rh < 1 || fr((x + off) / cw) * cw < 1) return 1.0;
+      return 0.86 + (hash2(c + seed, r) - 0.5) * 0.14 + (hash2(x, y * 3 + seed) - 0.5) * 0.06;
+    });
+  },
+  // striped canvas (colour): two stripes across u, a faint weave
+  stripes(c0, c1, { size = 64, h = 16 } = {}) {
+    const a = hx(c0), b = hx(c1);
+    return canvasTex(size, (x, y) => { const k = 1 + (((x + y) & 1) ? -0.04 : 0.02) + (hash2(x, y) - 0.5) * 0.05; return (x < size / 2 ? a : b).map((v) => v * k); }, { h, colour: true });
+  },
+  // fruit on a tray (colour): round fruits in clumps of one colour, lit from the upper left, dark gaps
+  produce(colours, { size = 64, cell = 8, seed = 7 } = {}) {
+    const cs = colours.map(hx), n = size / cell;
+    return canvasTex(size, (x, y) => {
+      const i = Math.floor(x / cell), j = Math.floor(y / cell), u = fr(x / cell) - 0.5, v = fr(y / cell) - 0.5, r = Math.hypot(u, v);
+      const col = cs[Math.floor(hash2(Math.floor(i / 2) % (n / 2) + seed, Math.floor(j / 2) % (n / 2)) * cs.length)];
+      if (r > 0.46) return [28, 22, 18];
+      const k = 0.78 + (0.46 - r) * 0.5 + (u + v < 0 ? 0.12 : -0.08) + (hash2(i, j + seed) - 0.5) * 0.1 + (r < 0.12 && u < 0 && v < 0 ? 0.25 : 0);
+      return col.map((c) => c * k);
+    }, { colour: true });
+  },
+  // basket weave
+  weave({ size = 32 } = {}) { return canvasTex(size, (x, y) => (((Math.floor(x / 4) + Math.floor(y / 3)) & 1) ? 0.72 : 0.95) + (hash2(x, y) - 0.5) * 0.08); },
+  // water: soft ripple rings
+  ripples({ size = 64 } = {}) { return canvasTex(size, (x, y) => 0.85 + 0.12 * Math.sin((tnoise(x / 8, y / 8, size / 8) * 6 + x / size * Math.PI * 4)) ); },
+  // window glass: mullion cross and a lighter pane corner
+  glass({ size = 16 } = {}) { return canvasTex(size, (x, y) => (x < 1 || y < 1 || x === size / 2 || y === size / 2 ? 0.55 : x + y < size * 0.6 ? 1.0 : 0.82)); },
+};
+
+// ---- geometry in scene coordinates (z away) --------------------------------------------------------------------------
+export const V = (x, y, z) => new THREE.Vector3(x, y, -z);
+// world-space UVs so textures tile at a fixed size in metres: su × sv metres per texture repeat.
+// The face's dominant normal axis picks the plane; swap exchanges u and v (e.g. tile rows on a roof).
+export function worldUV(geo, su, sv = su, { swap = false } = {}) {
+  geo.computeVertexNormals?.();
+  const p = geo.attributes.position, n = geo.attributes.normal, uv = new Float32Array(p.count * 2);
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), y = p.getY(i), z = -p.getZ(i), ax = Math.abs(n.getX(i)), ay = Math.abs(n.getY(i)), az = Math.abs(n.getZ(i));
+    let a, b;
+    if (ax >= ay && ax >= az) { a = z; b = y; } else if (ay >= az) { a = x; b = z; } else { a = x; b = y; }
+    if (swap) [a, b] = [b, a];
+    uv[i * 2] = a / su; uv[i * 2 + 1] = b / sv;
+  }
+  geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  return geo;
+}
+// an axis-aligned box from x0..x1, y0..y1, z0..z1 (scene coords), shadows on
+export function box(x0, x1, y0, y1, z0, z1, mat, { uv = null, swap = false } = {}) {
+  const g = new THREE.BoxGeometry(Math.abs(x1 - x0), Math.abs(y1 - y0), Math.abs(z1 - z0));
+  g.translate((x0 + x1) / 2, (y0 + y1) / 2, -(z0 + z1) / 2);
+  if (uv) worldUV(g, uv[0], uv[1] ?? uv[0], { swap });
+  return shadowed(new THREE.Mesh(g, mat));
+}
+// a flat polygon from scene points (convex, in order); uvs from the given fn(p) -> [u, v], or world-mapped
+// face: a scene-coord direction the front side should face (the winding is flipped to match)
+export function poly(pts, mat, { uv = null, uvFn = null, face = null, swap = false } = {}) {
+  if (face) {
+    const [a, b, c] = pts, u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], v = [c[0] - a[0], c[1] - a[1], c[2] - a[2]];
+    // normal in three coords (z flipped) vs face in three coords
+    const n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
+    if (n[0] * face[0] + n[1] * face[1] + n[2] * face[2] > 0) pts = [...pts].reverse(); // scene-space handedness is mirrored
+  }
+  const pos = [], uvs = [];
+  for (let k = 1; k < pts.length - 1; k++) for (const p of [pts[0], pts[k], pts[k + 1]]) { pos.push(p[0], p[1], -p[2]); if (uvFn) uvs.push(...uvFn(p)); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.computeVertexNormals();
+  if (uvFn) g.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2)); else if (uv) worldUV(g, uv[0], uv[1] ?? uv[0], { swap });
+  return shadowed(new THREE.Mesh(g, mat));
+}
+export function shadowed(m) { m.castShadow = true; m.receiveShadow = true; return m; }
+// instanced unit boxes: add(x0, x1, y0, y1, z0, z1) then build() -> InstancedMesh (box UVs 0..1 per face)
+export function boxes(mat) {
+  const list = [];
+  return {
+    add(x0, x1, y0, y1, z0, z1) { list.push([x0, x1, y0, y1, z0, z1]); },
+    build() {
+      const m = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat, Math.max(1, list.length)), o = new THREE.Object3D();
+      list.forEach(([x0, x1, y0, y1, z0, z1], i) => { o.position.set((x0 + x1) / 2, (y0 + y1) / 2, -(z0 + z1) / 2); o.scale.set(Math.abs(x1 - x0), Math.abs(y1 - y0), Math.abs(z1 - z0)); o.updateMatrix(); m.setMatrixAt(i, o.matrix); });
+      m.count = list.length; return shadowed(m);
+    },
+  };
+}
+
+// ---- materials ------------------------------------------------------------------------------------------------------
+// mat(band, colour, { map, flat, side, phong }): a Lambert (or Phong) material tagged with its palette band.
+// `flat` is the colour shown when textures are off (defaults to colour; give one for colour textures like stripes).
+export function mat(band, colour, o = {}) {
+  const M = o.phong ? THREE.MeshPhongMaterial : THREE.MeshLambertMaterial;
+  const m = new M({ color: colour, map: o.map ?? null, side: o.side ?? THREE.FrontSide, ...(o.phong ? { shininess: o.shininess ?? 40, specular: o.specular ?? 0x333333 } : {}) });
+  if (o.emissive) m.emissive = new THREE.Color(o.emissive);
+  m.userData.band = band; m.userData.flat = o.flat ?? (o.map?.userData.colour ? null : colour);
+  if (m.userData.flat === null) throw new Error(`three kit: band ${band}: a colour texture needs a flat colour for the untextured passes`);
+  return m;
+}
+/**
+ * Water that reads as water (owner, 2026-12-21: water kept reading as plain floor). Darker than the floor it sits in,
+ * glossy so every point light leaves a mirrored glint on it, a moving ripple texture, and a bright edge where it meets
+ * walls. `waterSurface` builds the sheet and its edges; call `tick(t)` from the scene's motion (freeze t for stills).
+ *   const w = waterSurface(-4, 4, 2, 30, 0.1, water('pool', '#2a4a66'), mat('foam', '#cfe8f0'));
+ *   scene.add(w.group); ... w.tick(t);
+ */
+export function water(band, colour, { shine = 90, dark = 0.6, size = 64 } = {}) {
+  const map = tex.ripples({ size }); map.wrapS = map.wrapT = THREE.RepeatWrapping; map.repeat.set(6, 6);
+  const c = toHex(hx(colour).map((v) => v * dark));
+  return mat(band, c, { phong: true, shininess: shine, specular: 0xffffff, map });
+}
+export function waterSurface(x0, x1, z0, z1, y, waterMat, edgeMat, { edgeW = 0.18, edges = 'nsew' } = {}) {
+  if (!waterMat?.map) throw new Error('three kit: waterSurface wants a water() material');
+  const g = new THREE.Group();
+  const sheet = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, z1 - z0), waterMat);
+  sheet.rotation.x = -Math.PI / 2; sheet.position.copy(V((x0 + x1) / 2, y, (z0 + z1) / 2)); sheet.receiveShadow = true; g.add(sheet);
+  const e = edgeW, h = 0.02;
+  if (edges.includes('n')) g.add(box(x0, x1, y, y + h, z1 - e, z1, edgeMat));
+  if (edges.includes('s')) g.add(box(x0, x1, y, y + h, z0, z0 + e, edgeMat));
+  if (edges.includes('w')) g.add(box(x0, x0 + e, y, y + h, z0, z1, edgeMat));
+  if (edges.includes('e')) g.add(box(x1 - e, x1, y, y + h, z0, z1, edgeMat));
+  return { group: g, tick(t) { waterMat.map.offset.set((t * 0.021) % 1, (t * 0.013) % 1); } };
+}
+
+// the pass flags (light, tex) choose a variant of every material; motion is the scene's job (freeze t)
+function variant(m, fl) {
+  if (m.userData.onFlags) { m.userData.onFlags(fl); return m; }
+  if (m.userData.band === undefined) throw new Error('three kit: a material without a band (use mat())');
+  const key = fl.light === false ? 'flat' : fl.tex === false ? 'untex' : 'full';
+  if (key === 'full') return m;
+  const vs = (m.userData.variants ??= {});
+  if (!vs[key]) {
+    const colour = m.map ? m.userData.flat : m.color.getHex();
+    const v = key === 'flat' ? new THREE.MeshBasicMaterial({ color: colour, side: m.side }) : m.clone();
+    if (key === 'untex') { v.map = null; v.color = new THREE.Color(colour); }
+    v.userData = { band: m.userData.band };
+    vs[key] = v;
+  }
+  return vs[key];
+}
+
+// ---- the stage: one renderer, render targets and the post pass, shared by every 3t scene on the page -------------------
+let STAGE = null;
+const ID_VS = `varying vec3 vN;
+void main() {
+  vec3 n = normal; vec4 p = vec4(position, 1.0);
+  #ifdef USE_INSTANCING
+    p = instanceMatrix * p; n = mat3(instanceMatrix) * n;
+  #endif
+  vN = normalize(normalMatrix * n);
+  gl_Position = projectionMatrix * modelViewMatrix * p;
+}`;
+const ID_FS = `uniform float band; varying vec3 vN;
+void main() { vec3 n = normalize(vN); if (!gl_FrontFacing) n = -n; gl_FragColor = vec4(n * 0.5 + 0.5, band / 255.0); }`;
+const POST_FS = `
+uniform sampler2D tColor, tId, tDepth, tPal;
+uniform mat4 invProj; uniform vec2 res;
+uniform float spread, grain, edge, crease, ao, s2, lit;
+varying vec2 vUv;
+vec3 vpos(vec2 p) { vec2 uv = (p + 0.5) / res; float d = texture2D(tDepth, uv).x; vec4 v = invProj * vec4(uv * 2.0 - 1.0, d * 2.0 - 1.0, 1.0); return v.xyz / v.w; }
+float iz(vec2 p) { return 1.0 / max(1e-4, -vpos(p).z); }
+vec4 idAt(vec2 p) { return texture2D(tId, (p + 0.5) / res); }
+float band(vec2 p) { return floor(idAt(p).a * 255.0 + 0.5); }
+vec3 nrm(vec2 p) { return idAt(p).rgb * 2.0 - 1.0; }
+float bayer2(vec2 a) { a = floor(a); return fract(dot(a, vec2(0.5, a.y * 0.75))); }
+float bayer4(vec2 a) { return bayer2(0.5 * a) * 0.25 + bayer2(a); }
+float h21(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+vec3 toSRGB(vec3 c) { c = max(c, 0.0); return mix(c * 12.92, 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, c)); }
+void main() {
+  vec2 p = floor(gl_FragCoord.xy);
+  vec3 c = toSRGB(texture2D(tColor, vUv).rgb);
+  float b = band(p);
+  if (b > 0.5) {
+    // silhouettes: this pixel is the near side of a depth jump (inverse depth is planar in screen space, so planes give 0)
+    float z0 = iz(p), lx = 2.0 * z0 - iz(p - vec2(1, 0)) - iz(p + vec2(1, 0)), ly = 2.0 * z0 - iz(p - vec2(0, 1)) - iz(p + vec2(0, 1));
+    float sil = step(0.12 * z0, max(lx, ly));
+    // creases: a normal break against a neighbour at about the same depth (one side only, so 1 px)
+    vec3 n0 = nrm(p); float cr = 0.0;
+    for (int k = 0; k < 2; k++) { vec2 q = p + (k == 0 ? vec2(1, 0) : vec2(0, -1)); if (band(q) > 0.5 && abs(iz(q) - z0) < 0.08 * z0 && dot(n0, nrm(q)) < 0.72) cr = 1.0; }
+    // cheap AO: neighbours in front of this pixel's tangent plane, within a metre or so
+    vec3 P0 = vpos(p); float occ = 0.0;
+    for (int k = 0; k < 8; k++) {
+      float a = float(k) * 0.785398 + 0.4, r = k < 4 ? 2.0 : 4.0;
+      vec3 d = vpos(p + floor(vec2(cos(a), sin(a)) * r + 0.5)) - P0; float l = length(d);
+      occ += max(0.0, dot(n0, d / max(l, 1e-4)) - 0.15) * (1.0 - smoothstep(0.3, 1.6, l));
+    }
+    c *= 1.0 - ao * clamp(occ / 4.0, 0.0, 1.0);
+    c *= 1.0 - edge * sil; c *= 1.0 - crease * cr * (1.0 - sil);
+  }
+  // the background (band 0) gets no grain and a gentler dither: a sky should stay quiet
+  c += (h21(p) - 0.5) * grain * step(0.5, b);
+  vec3 q = c + (bayer4(p) - 0.5) * spread * (b > 0.5 ? 1.0 : 0.6);
+  float row = b + (s2 > 0.5 ? 32.0 : 0.0), best = 1e9; vec3 outc = vec3(1.0, 0.0, 1.0);
+  for (int i = 0; i < 128; i++) {
+    vec4 e = texture2D(tPal, vec2((float(i) + 0.5) / 128.0, (row + 0.5) / 64.0));
+    if (e.a < 0.5) continue;
+    vec3 dd = q - e.rgb; float dist = dd.r * dd.r * 3.0 + dd.g * dd.g * 4.0 + dd.b * dd.b * 2.0;
+    if (dist < best) { best = dist; outc = e.rgb; }
+  }
+  gl_FragColor = vec4(outc, 1.0);
+}`;
+function stage(scale = 1) {
+  if (scale !== 1) return scaledStage(scale);
+  if (STAGE) return STAGE;
+  const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H;
+  const r = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, powerPreference: 'high-performance' });
+  if (!r.capabilities.isWebGL2) throw new Error('three kit: WebGL2 unavailable');
+  r.setPixelRatio(1); r.setSize(W, H, false);
+  r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; r.shadowMap.autoUpdate = false;
+  r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.NoToneMapping;
+  const nearest = { magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter };
+  const rtColor = new THREE.WebGLRenderTarget(W, H, { ...nearest, type: THREE.HalfFloatType });
+  rtColor.depthTexture = new THREE.DepthTexture(W, H); rtColor.depthTexture.type = THREE.UnsignedIntType;
+  const rtId = new THREE.WebGLRenderTarget(W, H, { ...nearest, type: THREE.UnsignedByteType });
+  rtId.depthTexture = new THREE.DepthTexture(W, H); rtId.depthTexture.type = THREE.UnsignedIntType;
+  const rtOut = new THREE.WebGLRenderTarget(W, H, { ...nearest, type: THREE.UnsignedByteType });
+  const post = new THREE.ShaderMaterial({
+    uniforms: { tColor: { value: rtColor.texture }, tId: { value: rtId.texture }, tDepth: { value: rtColor.depthTexture }, tPal: { value: null },
+      invProj: { value: new THREE.Matrix4() }, res: { value: new THREE.Vector2(W, H) },
+      spread: { value: 0.07 }, grain: { value: 0.03 }, edge: { value: 0.45 }, crease: { value: 0.18 }, ao: { value: 0.35 }, s2: { value: 0 }, lit: { value: 1 } },
+    vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
+    fragmentShader: POST_FS, depthTest: false, depthWrite: false,
+  });
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), post); quad.frustumCulled = false;
+  const postScene = new THREE.Scene(); postScene.add(quad);
+  const postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+  const idMats = new Map();
+  const idMat = (band, side) => {
+    const k = band + '|' + side;
+    if (!idMats.has(k)) idMats.set(k, new THREE.ShaderMaterial({ uniforms: { band: { value: band } }, vertexShader: ID_VS, fragmentShader: ID_FS, side }));
+    return idMats.get(k);
+  };
+  const buf = new Uint8Array(W * H * 4);
+  return (STAGE = { r, rtColor, rtId, rtOut, post, postScene, postCam, idMat, buf });
+}
+// a finer frame (the page's pixel size, owner 2026-12-20): the same renderer, its own targets and post pass at
+// round(W*s) x round(H*s); the camera is unchanged (same aspect), so the picture is the same framing in more pixels
+const SCALED = new Map();
+function scaledStage(scale) {
+  if (SCALED.has(scale)) return SCALED.get(scale);
+  const base = stage(1), w = Math.round(W * scale), h = Math.round(H * scale);
+  if (Math.abs(w / h - W / H) > 0.01) throw new Error(`three kit: scale ${scale} changes the frame's shape (${w}x${h})`);
+  const nearest = { magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter };
+  const rtColor = new THREE.WebGLRenderTarget(w, h, { ...nearest, type: THREE.HalfFloatType });
+  rtColor.depthTexture = new THREE.DepthTexture(w, h); rtColor.depthTexture.type = THREE.UnsignedIntType;
+  const rtId = new THREE.WebGLRenderTarget(w, h, { ...nearest, type: THREE.UnsignedByteType });
+  rtId.depthTexture = new THREE.DepthTexture(w, h); rtId.depthTexture.type = THREE.UnsignedIntType;
+  const rtOut = new THREE.WebGLRenderTarget(w, h, { ...nearest, type: THREE.UnsignedByteType });
+  const post = base.post.clone();
+  post.uniforms = THREE.UniformsUtils.clone(base.post.uniforms);
+  post.uniforms.tColor.value = rtColor.texture; post.uniforms.tId.value = rtId.texture; post.uniforms.tDepth.value = rtColor.depthTexture;
+  post.uniforms.res.value = new THREE.Vector2(w, h);
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), post); quad.frustumCulled = false;
+  const postScene = new THREE.Scene(); postScene.add(quad);
+  const S = { r: base.r, rtColor, rtId, rtOut, post, postScene, postCam: base.postCam, idMat: base.idMat, buf: new Uint8Array(w * h * 4), w, h, scale };
+  SCALED.set(scale, S); return S;
+}
+// setScale(s): the page asks for finer frames (1 = the game's size, the default); lastHi() is the last finer frame
+// drawn ({ w, h, data: RGBA top row first }) or null. frame() still writes the game-size img as always (each game
+// pixel takes the finer pixel at its centre), so scenes and the engine behave the same at any scale.
+let SCALE = 1, HI = null;
+export function setScale(s) { if (!(s >= 1 && s <= 4)) throw new Error(`three kit: scale ${s}, want 1..4`); SCALE = s; }
+export const lastHi = () => HI;
+export const renderer = () => stage().r;
+
+// ---- material ids for the page (grade.js scopes ripple and haze by the engine's ramp ids) ----------------------------
+// The page calls target(F, ids, ramps) around a 3t scene's postSnap: F is the engine frame whose F.ramp the page
+// reads, ids the engine's ramp name -> id, ramps the scene's source ramps (name -> [hex…]). frame() then writes each
+// pixel's ramp id from the id pass. A band's ramp name: band.ramp if given, else the band's name if it names a ramp,
+// else the scene ramp equal to the band's first ramp, else the scene ramp sharing most of the band's colours. A band
+// sharing no colour with any scene ramp throws.
+let TARGET = null;
+// shadows (optional): the props lab's contact shadows, [[pixel, tone offset], …] as PL.shadow gives them; frame()
+// darkens those pixels of the 3t frame within their own band (the canvas path adds the offset before its light pass)
+export function target(F, ids, ramps, shadows = null) { TARGET = F ? { F, ids, ramps, shadows } : null; }
+const bandIds = new WeakMap();
+function idsFor(pal, T) {
+  let per = bandIds.get(pal); if (!per) bandIds.set(pal, (per = new Map()));
+  if (per.has(T.ids)) return per.get(T.ids);
+  const src = Object.entries(T.ramps ?? {}), out = new Int16Array(64).fill(-1);
+  (pal.bands ?? []).forEach((b, i) => {
+    let name = b.ramp ?? (b.name in T.ids ? b.name : null);
+    if (!name) { const r0 = b.ramps[0], j = JSON.stringify(r0); name = (src.find(([, r]) => r === r0) ?? src.find(([, r]) => JSON.stringify(r) === j))?.[0] ?? null; }
+    if (!name) { // a band built from slices of a ramp: the scene ramp sharing the most of its colours (first wins a tie)
+      const want = new Set(b.ramps.flat().map((h) => h.toLowerCase())); let best = 0;
+      for (const [n, r] of src) { if (!Array.isArray(r) || !(n in T.ids)) continue; const k = r.filter((h) => want.has(String(h).toLowerCase())).length; if (k > best) { best = k; name = n; } }
+    }
+    if (!name || !(name in T.ids)) throw new Error(`three kit: band ${b.name} shares no colour with any ramp of the scene (give the band ramp: '<ramp name>')`);
+    out[i] = T.ids[name];
+  });
+  per.set(T.ids, out); return out;
+}
+
+// frame(scene, camera, img, o): render, post-process, and write the pixels into img (an ImageData W × H).
+// o: { fl (pass flags), pal (from palette()), mask (Uint8Array W*H: 1 = leave that pixel alone), spread, grain, edge,
+//      crease, ao, s2 (override: true/false; default fl.s2) }. Returns the frame time in ms.
+export function frame(scene, camera, img, o) {
+  const S = stage(SCALE), { r, post } = S, fl = o.fl ?? {}, sw = S.w ?? W, sh = S.h ?? H;
+  // a game pixel's finer source: the finer pixel at its centre (identity at scale 1); rows of the targets run bottom-up
+  const cx = (x) => (sw === W ? x : Math.min(sw - 1, Math.floor(((x + 0.5) * sw) / W))), cy = (y) => (sh === H ? y : Math.min(sh - 1, Math.floor(((y + 0.5) * sh) / H)));
+  HI = null;
+  const t0 = performance.now();
+  const meshes = [];
+  scene.traverse((m) => { if (m.isMesh) meshes.push(m); });
+  for (const m of meshes) {
+    m.userData.mat ??= m.material;
+    m.material = Array.isArray(m.userData.mat) ? m.userData.mat.map((x) => variant(x, fl)) : variant(m.userData.mat, fl);
+  }
+  r.shadowMap.needsUpdate = true;
+  r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); r.render(scene, camera);
+  const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b; };
+  for (const m of meshes) m.material = Array.isArray(m.material) ? m.material.map((x) => S.idMat(bandOf(x), x.side)) : S.idMat(bandOf(m.material), m.material.side);
+  const fog = scene.fog; scene.fog = null;
+  r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); r.render(scene, camera);
+  scene.fog = fog;
+  for (const m of meshes) m.material = m.userData.mat;
+  const U = post.uniforms;
+  U.tPal.value = o.pal.tex; U.invProj.value.copy(camera.projectionMatrixInverse);
+  for (const k of ['spread', 'grain', 'edge', 'crease', 'ao']) if (o[k] !== undefined) U[k].value = o[k];
+  const dim = typeof DIM === 'function' ? DIM() : 'game';
+  U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0;
+  if (TARGET) { // the band of every pixel, as the engine's ramp id
+    const map = idsFor(o.pal, TARGET), ramp = TARGET.F.ramp, mask = o.mask, ib = (S.ibuf ??= new Uint8Array(sw * sh * 4));
+    r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ib);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const i = y * W + x; if (mask?.[i]) continue;
+      const id = map[ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3]]; if (id < 0) throw new Error('three kit: a pixel with an unknown band'); ramp[i] = id;
+    }
+    ramp.kitIds = true;
+  }
+  r.setRenderTarget(S.rtOut); r.render(S.postScene, S.postCam);
+  r.readRenderTargetPixels(S.rtOut, 0, 0, sw, sh, S.buf);
+  r.setRenderTarget(null);
+  const d = img.data, mask = o.mask;
+  if (sw !== W) { // keep the finer frame for the page, top row first; the game-size img takes each pixel's centre
+    const hd = new Uint8ClampedArray(sw * sh * 4);
+    for (let y = 0; y < sh; y++) hd.set(S.buf.subarray((sh - 1 - y) * sw * 4, (sh - y) * sw * 4), y * sw * 4);
+    HI = { w: sw, h: sh, data: hd };
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      if (mask?.[y * W + x]) continue;
+      const a = (cy(y) * sw + cx(x)) * 4, b = (y * W + x) * 4; d[b] = hd[a]; d[b + 1] = hd[a + 1]; d[b + 2] = hd[a + 2]; d[b + 3] = 255;
+    }
+  }
+  const shade = TARGET?.shadows?.length ? TARGET.shadows : null;
+  if (sw === W) for (let y = 0; y < H; y++) {
+    const src = (H - 1 - y) * W * 4, dst = y * W * 4;
+    if (!mask) { d.set(S.buf.subarray(src, src + W * 4), dst); continue; }
+    for (let x = 0; x < W; x++) if (!mask[y * W + x]) { const a = src + x * 4, b = dst + x * 4; d[b] = S.buf[a]; d[b + 1] = S.buf[a + 1]; d[b + 2] = S.buf[a + 2]; d[b + 3] = 255; }
+  }
+  if (shade) { // contact shadows under the props: the colour of the pixel's own band nearest to it scaled by 1 + offset, and darker
+    const pd = o.pal.tex.image.data, rowOff = U.s2.value ? 32 : 0, ib = S.ibuf, lum = (r, g, b) => 0.3 * r + 0.59 * g + 0.11 * b;
+    for (const [i, dt] of shade) {
+      if (mask?.[i]) continue;
+      const x = i % W, y = (i / W) | 0, band = ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3], p = i * 4, k = Math.max(0.35, 1 + dt * 1.1);
+      const r0 = d[p], g0 = d[p + 1], b0 = d[p + 2], l0 = lum(r0, g0, b0), tr = r0 * k, tg = g0 * k, tb = b0 * k;
+      let best = -1, bd = 1e9;
+      const pick = (row) => { for (let c = 0; c < PCOLS; c++) {
+        const q = (row * PCOLS + c) * 4; if (!pd[q + 3]) continue;
+        if (lum(pd[q], pd[q + 1], pd[q + 2]) >= l0 - 1) continue;
+        const e = 3 * (pd[q] - tr) ** 2 + 4 * (pd[q + 1] - tg) ** 2 + 2 * (pd[q + 2] - tb) ** 2; if (e < bd) { bd = e; best = q; }
+      } };
+      pick(band + rowOff);
+      if (best < 0) for (let row = rowOff; row < rowOff + 32; row++) pick(row); // the band has nothing darker: any colour of the scene's palette
+      if (best >= 0) { d[p] = pd[best]; d[p + 1] = pd[best + 1]; d[p + 2] = pd[best + 2]; }
+    }
+  }
+  return performance.now() - t0;
+}
+
+// ---- camera and light ---------------------------------------------------------------------------------------------------
+// the 3d takes' pinhole: eye at (ex, eye, ez) looking along +z, vanishing point at (vx, vy) px, focal f px
+export function pinhole(cam, { vx, vy, f, eye, ex = 0, ez = 0, near = 0.3, far = 400 }) {
+  const fw = 2 * Math.max(vx, W - vx), fh = 2 * Math.max(vy, H - vy);
+  cam.fov = (2 * Math.atan(fh / 2 / f) * 180) / Math.PI; cam.aspect = fw / fh; cam.near = near; cam.far = far;
+  cam.setViewOffset(fw, fh, fw / 2 - vx, fh / 2 - vy, W, H);
+  cam.position.set(ex, eye, -ez); cam.lookAt(ex, eye, -ez - 10); cam.updateMatrixWorld(); cam.updateProjectionMatrix();
+  return cam;
+}
+// a sun: toSun is the direction toward the sun in scene coords; the shadow box (ortho, light space) covers `size` metres
+// around `centre`. Returns the light (already added with its target).
+export function sun(scene, { toSun, colour = 0xfff1dc, intensity = 3.2, centre = [0, 0, 30], size = 40, depth = 160, mapSize = 2048, bias = -0.0004, normalBias = 0.02 }) {
+  const L = new THREE.DirectionalLight(colour, intensity), d = new THREE.Vector3(toSun[0], toSun[1], -toSun[2]).normalize();
+  const c = V(...centre);
+  L.position.copy(c).addScaledVector(d, depth / 2); L.target.position.copy(c);
+  L.castShadow = true; L.shadow.mapSize.set(mapSize, mapSize); L.shadow.bias = bias; L.shadow.normalBias = normalBias; L.shadow.radius = 2;
+  Object.assign(L.shadow.camera, { left: -size, right: size, top: size, bottom: -size, near: 0.5, far: depth });
+  L.shadow.camera.updateProjectionMatrix();
+  scene.add(L, L.target);
+  return L;
+}
+// a sky dome: vertical gradient between three colours plus drifting value-noise cumulus (shader; band 0 = background)
+export function skyDome(scene, { top, mid, horizon, cloud, cloudShade, cover = 0.55, band = 0 }) {
+  const m = new THREE.ShaderMaterial({
+    side: THREE.BackSide, depthWrite: false, fog: false,
+    uniforms: { cTop: { value: new THREE.Color(top) }, cMid: { value: new THREE.Color(mid) }, cHor: { value: new THREE.Color(horizon) }, cCl: { value: new THREE.Color(cloud) }, cClS: { value: new THREE.Color(cloudShade) }, t: { value: 0 }, cover: { value: cover }, tex: { value: 1 } },
+    vertexShader: 'varying vec3 vD; void main() { vD = normalize(position); vec4 p = projectionMatrix * modelViewMatrix * vec4(position, 1.0); gl_Position = p.xyww; }',
+    fragmentShader: `uniform vec3 cTop, cMid, cHor, cCl, cClS; uniform float t, cover, tex; varying vec3 vD;
+      float h(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+      float n(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h(i), h(i + vec2(1, 0)), f.x), mix(h(i + vec2(0, 1)), h(i + vec2(1, 1)), f.x), f.y); }
+      void main() {
+        float e = clamp(vD.y, 0.0, 1.0);
+        vec3 c = mix(cHor, cMid, smoothstep(0.0, 0.12, e)); c = mix(c, cTop, smoothstep(0.12, 0.6, e));
+        if (tex > 0.5 && e > 0.04) {
+          vec2 q = vD.xz / (vD.y + 0.15) * 2.2 + vec2(t * 0.02, 0.0);
+          float v = n(q) * 0.55 + n(q * 2.1 + 3.0) * 0.28 + n(q * 4.3 + 7.0) * 0.17;
+          float m = smoothstep(cover, cover + 0.12, v) * smoothstep(0.04, 0.12, e);
+          c = mix(c, mix(cClS, cCl, smoothstep(cover, cover + 0.3, v)), m);
+        }
+        gl_FragColor = vec4(c, 1.0);
+        #include <colorspace_fragment>
+      }`,
+  });
+  m.userData.band = band;
+  m.userData.onFlags = (fl) => { m.uniforms.tex.value = fl.tex === false ? 0 : 1; };
+  const dome = new THREE.Mesh(new THREE.SphereGeometry(300, 24, 12), m); dome.frustumCulled = false; dome.renderOrder = -1;
+  scene.add(dome);
+  return { dome, set t(v) { m.uniforms.t.value = v; } };
+}

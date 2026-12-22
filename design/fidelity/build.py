@@ -1,0 +1,109 @@
+# Build the Lavish page (index.html) or a one-scene preview, inlining everything (Lavish can't load sibling files).
+#   python3 -I build.py                          -> index.html, every scene in ORDER, plus the fire lab
+#   python3 -I build.py --only ring-3/b --out P  -> a page with just that version (or a whole layer: --only ring-3)
+#   python3 -I build.py --only kernel,libraries --props --out P  -> those layers plus the props section (props/*.js)
+import fnmatch, argparse, base64, io, json, pathlib, re
+from PIL import Image
+d = pathlib.Path(__file__).parent
+# every layer, top to bottom; the full page wants every one of them
+ORDER = ['internet', 'browser', 'application', 'bytecode', 'jit', 'runtime', 'libraries', 'linker', 'userspace', 'kernel',
+         'kernel-entry', 'kernel-vfs', 'kernel-mm', 'kernel-block', 'kernel-sched', 'kernel-arch', 'drivers', 'bus-fabric',
+         'firmware', 'vmm', 'ring-1', 'ept', 'ring-2', 'smram', 'ring-3', 'me-minix-user', 'me-minix-kern', 'microcode',
+         'uarch', 'rtl', 'cmos', 'litho', 'bandgap', 'landauer']  # the Endless stack, with Daily's kernel before its six parts
+ap = argparse.ArgumentParser(); ap.add_argument('--only'); ap.add_argument('--out'); ap.add_argument('--props', action='store_true')
+ap.add_argument('--skip', help='comma list of versions to leave out, globs allowed (e.g. kernel-*/c3*): drafts still being written')
+ap.add_argument('--index', action='store_true', help='with --only: write index.html anyway (a preliminary owner page); layers left out show as being drafted')
+a = ap.parse_args()
+OUT_DIR = (pathlib.Path(a.out).resolve().parent if a.out and not a.index else d)
+strays = sorted(p.name for p in (d / 'scenes').iterdir() if p.is_dir() and p.name not in ORDER)
+if strays: raise SystemExit(f'scenes/ has layers not in ORDER: {strays}')
+order = a.only.split(',') if a.only else ORDER
+if a.only and not a.out and not a.index: raise SystemExit('--only needs --out, or --index for a preliminary owner page')
+KINDS = {'real', 'master', 'cg', 'material'}
+
+# Images are written once, resized, into assets/ (named by content) and referenced by relative path: Lavish serves
+# the page's sibling files, so the page stays small however many boards it shows.
+ASSETS_DIR = d / 'assets'
+def uri(path, width):
+    import hashlib, os
+    raw = pathlib.Path(path).read_bytes()
+    name = hashlib.sha1(raw + str(width).encode()).hexdigest()[:16] + '.jpg'
+    dst = ASSETS_DIR / name
+    if not dst.exists():
+        ASSETS_DIR.mkdir(exist_ok=True)
+        im = Image.open(io.BytesIO(raw)).convert('RGB')
+        if im.width > width: im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+        im.save(dst, 'JPEG', quality=82)
+    return os.path.relpath(dst, OUT_DIR)
+
+# A scene is a version of a layer's set piece: scenes/<layer>/<v>.js registers SCENES['<layer>/<v>'] and keeps its
+# board in scenes/<layer>/<v>/ (refs.json, refs/); scenes/<layer>/now.jpg is the game today, shared by its versions.
+def versions_of(layer):
+    return sorted(p.stem for p in (d / 'scenes' / layer).glob('*.js'))
+wanted = {}  # layer -> [versions]
+for item in order:
+    layer, _, v = item.partition('/')
+    vs = [v] if v else versions_of(layer)
+    if a.skip: vs = [x for x in vs if not any(fnmatch.fnmatch(f'{layer}/{x}', pat) for pat in a.skip.split(','))]
+    if not vs and v: raise SystemExit(f'no version {item}')
+    wanted.setdefault(layer, []).extend(vs)  # a layer with no versions yet shows today's shot as "being drafted"; the checker fails on it
+assets, js = {}, [(d / 'palettes.js').read_text(), (d / 'engine.js').read_text(), (d / 'grade.js').read_text()]  # palettes.js: the muted layer palettes; grade.js: the in-game grade and effects
+# Textured versions (<v>3t.js, see THREE-PORT.md) render with three.js through three/kit.js. Both are inlined as
+# blob modules: Lavish serves the page sandboxed (opaque origin), where importing a sibling file is a CORS request
+# its server refuses, and that killed the whole page. The kit's `./three.module.js` import is rewritten to the blob.
+import os
+if any(v.endswith('3t') for vs in wanted.values() for v in vs):
+    three_src = (d / 'three' / 'three.module.min.js').read_text()
+    kit_src = (d / 'three' / 'kit.js').read_text()
+    spec = "'./three.module.js'"
+    if kit_src.count(spec) != 1: raise SystemExit(f'three/kit.js must import {spec} exactly once')
+    js.append('const T3 = await (async () => {\n'
+              f'  const u3 = URL.createObjectURL(new Blob([{json.dumps(three_src)}], {{ type: "text/javascript" }}));\n'
+              f'  const kit = {json.dumps(kit_src)}.replace({json.dumps(spec)}, JSON.stringify(u3));\n'
+              '  return import(URL.createObjectURL(new Blob([kit], { type: "text/javascript" })));\n'
+              '})();')
+for layer, vs in wanted.items():
+    assets[layer] = {'now': uri(d / 'scenes' / layer / 'now.jpg', 900), 'versions': {}}
+    for v in vs:
+        sid, sd, src = f'{layer}/{v}', d / 'scenes' / layer / v, d / 'scenes' / layer / f'{v}.js'
+        if not src.exists(): raise SystemExit(f'missing {src}')
+        refs = json.loads((sd / 'refs.json').read_text())
+        out = []
+        for r in refs:
+            for k in ('id', 'file', 'title', 'author', 'licence', 'url', 'kind'):
+                if not r.get(k): raise SystemExit(f'{sid}: ref {r.get("id")} has no {k}')
+            if r['kind'] not in KINDS: raise SystemExit(f'{sid}: ref {r["id"]} kind {r["kind"]!r} not in {sorted(KINDS)}')
+            out.append({**{k: r[k] for k in ('id', 'title', 'author', 'licence', 'url', 'kind')}, 'src': uri(sd / 'refs' / r['file'], 420)})
+        assets[layer]['versions'][v] = {'refs': out}
+        js.append(f'// ==== scenes/{sid}.js ====\n' + src.read_text())
+js.append((d / 'page.js').read_text())
+# the props section (props/*.js, owned by the props work): only with --props (settled, off the owner page since 2026-12-21)
+# The props kit (props/0*-3*.js) is always in, since every version's "In the game, new props" pass uses it; each built
+# layer's own props (props/layers/<layer>.js: materials, 4-5 models, a map per version) come with it; the props section
+# itself (props/90-page.js) only on the full page or with --props.
+for f in sorted((d / 'props').glob('*.js')):
+    if f.name.startswith('9') and not a.props: continue  # the props section: settled (owner, 2026-12-21), off the page; --props for its check
+    js.append(f'// ==== props/{f.name} ====\n' + f.read_text())
+for layer in wanted:
+    lf = d / 'props' / 'layers' / f'{layer}.js'
+    if lf.exists(): js.append(f'// ==== props/layers/{layer}.js ====\n' + lf.read_text())
+js = '\n'.join(js)
+if '</script' in js.lower(): raise SystemExit('a scene contains </script')
+frag = (d / 'setpieces.html').read_text()
+sp_order = {l: [f'{l}/{v}' for v in vs] for l, vs in wanted.items()}
+if a.index: sp_order = {l: sp_order.get(l, []) for l in ORDER}
+else: sp_order = {l: vs for l, vs in sp_order.items() if vs or not a.only}  # empty = being drafted (the checker fails on it)
+frag = frag.replace('__ASSETS__', json.dumps({'layers': assets})).replace('__ORDER__', json.dumps(sp_order)).replace('__JS__', js)
+base = (d / 'base.html').read_text()
+if base.count('<!--SETPIECES-->') != 1: raise SystemExit('base.html needs exactly one <!--SETPIECES--> marker')
+if a.only and not a.index:
+    bundle = re.search(r'<script>/\* nullion palettes.*?</script>', base, re.S).group(0)
+    head = base.split('<body>')[0]
+    page = f'{head}<body>\n<div id="err"></div>\n{bundle}\n{frag}\n</body></html>'
+    pathlib.Path(a.out).write_text(page)
+    print('built', a.out, len(page), 'bytes')
+else:
+    # a full page goes to --out when given (a scratch copy for checks), else to the owner's index.html
+    dest = pathlib.Path(a.out) if a.out and not a.index else d / 'index.html'
+    dest.write_text(base.replace('<!--SETPIECES-->', frag))
+    print('built', dest, dest.stat().st_size, 'bytes')

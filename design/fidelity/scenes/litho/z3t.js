@@ -1,0 +1,258 @@
+// litho/z3t: version Z (Y with the middle machine made a laser drill: emitter barrel on struts, a tight white-hot beam with bright pulses racing down it, and a spark-throwing impact on the floor). Y was: version Y (X made richer: trace-veined strata, wafer-ruled floor with alignment marks, basalt columns, haze, rim lights). X was: version X, the mountain's mineral band. The EUV scanner becomes a quartz cavern: a hexagonal stepped funnel of
+// amethyst grown down from the roof pours one beam through a hanging quartz reticle and focuses it on a polished crystal floor
+// ruled into dies; the dies near the beam are already printed with the letter N, the one under the beam is being printed as a
+// slit sweeps across. Light lives inside the stone: glowing crystal tips and lamps in the clusters, one shadow-casting light
+// under the funnel. Pure three.js (three/kit.js), euv palette. Needs `T3` (the kit) in scope.
+{
+const K = T3, { THREE, mat } = K;
+const C0 = '#080412', C1 = '#3a1876', C2 = '#8e4ee8', C3 = '#f4ecff';
+const hx = K.hx, mixc = (a, b, t) => K.toHex(K.mix3(hx(a), hx(b), t));
+const RAMPS = { sky: [C0, C1], rock: [C0, C1, C2], quartz: [C0, C1, C2, C3], glow: [C2, C3], floor: [C0, C1, C2, C3], beam: [C1, C2, C3] };
+const DROP = { cool: false, s2To: C0, s2k: 0.4, s2s: 1 };
+const BANDS = [
+  { name: 'void', ramp: 'sky', ramps: [RAMPS.sky], cool: false },
+  { name: 'rock', ramps: [RAMPS.rock], ...DROP }, { name: 'quartz', ramps: [RAMPS.quartz], ...DROP }, { name: 'floor', ramps: [RAMPS.floor], ...DROP },
+  { name: 'glow', ramps: [RAMPS.glow], cool: false }, { name: 'beam', ramps: [RAMPS.beam], cool: false },
+];
+const DIE = 1.75, ND = 32, TS = 512, PX = TS / ND;               // die size (m), dies across, floor texture size, px per die
+const YF = 20, YP = 9.5;                                          // roof height at the hole, reticle height
+let PAL = null, MT = null, FIELD = null;
+const flat = (g) => { const q = g.toNonIndexed(); q.computeVertexNormals(); return q; };
+const flatMat = (band, hex, o = {}) => { const m = new THREE.MeshBasicMaterial({ color: o.map ? 0xffffff : hex, map: o.map ?? null, side: o.side ?? THREE.FrontSide }); m.userData.band = PAL.band(band); m.userData.flat = hex; return m; };
+// the N: left stroke, right stroke, diagonal, on an 8 x 8 grid
+const glyphN = (a, b) => a === 0 || a === 1 || a === 6 || a === 7 || Math.abs(a - b) <= 0.6;
+function init() {
+  if (PAL) return;
+  PAL = K.palette(BANDS, { mode: 'euv' });
+  const M = (band, colour, o) => mat(PAL.band(band), colour, o);
+  const h2 = K.hash2, tn = K.tnoise;
+  // rock: strata, one thickness per course, a few pale veins slanting through
+  const strata = K.canvasTex(64, (x, y) => {
+    const c = Math.floor(y / 7) + Math.floor(x / 64), edge = y % 7 === 0 ? 0.78 : 1, bx = Math.floor(x / 11 + (c % 2) * 0.5);
+    let v = (0.58 + 0.34 * h2(c, 9)) * edge + (tn(x / 7, y / 7, 9) - 0.5) * 0.16 + (x % 11 === 0 ? -0.1 : 0) + (h2(bx, c) - 0.5) * 0.12;
+    if (((x * 2 + y * 3) % 61) < 1 && tn(x / 20, y / 20, 3) > 0.5) v = 1.1;
+    // ore veins that run like traces: horizontal runs that step at right angles, with pads
+    const tr = Math.floor(y / 16), ty = 4 + Math.floor(h2(tr, 21) * 8) + (x > 30 + h2(tr, 5) * 20 ? 3 : 0);
+    if (h2(tr, 33) < 0.45 && y % 16 === ty) v = 1.15;
+    if (h2(tr, 33) < 0.45 && x % 32 === 8 && y % 16 >= 4 && y % 16 <= ty) v = 1.1;
+    return Math.min(1, v);
+  });
+  const quartz = K.canvasTex(32, (x, y) => 0.9 + (tn(x / 5 + 2, y / 9, 6) - 0.5) * 0.16);
+  // the floor: 32 x 32 dies, scribe lines between; the dies near the middle printed with the N, further out fewer, the middle blank (the plate prints it live)
+  const floor = K.canvasTex(TS, (x, y) => {
+    const dx = Math.floor((x + PX / 2) / PX), dy = Math.floor((y + PX / 2) / PX), lx = (x + PX / 2) % PX, ly = (y + PX / 2) % PX;
+    if (lx < 1 || ly < 1) return 0.3;
+    if ((dx % 8 === 0 && dy % 8 === 0) && (Math.abs(lx - 8) < 1 || Math.abs(ly - 8) < 1) && Math.abs(lx - 8) + Math.abs(ly - 8) < 6) return 0.95;
+    const vd = (h2(dx + 40, dy + 7) - 0.5) * 0.12;
+    const rr = Math.hypot(dx - ND / 2, dy - ND / 2), jit = (h2(x, y) - 0.5) * 0.05;
+    const printed = rr > 0.5 && h2(dx, dy) < 0.95 - rr * 0.055;
+    if (!printed) return 0.5 + vd + jit + (tn(x / 10, y / 10, 7) - 0.5) * 0.12 + (ly > 13 ? -0.06 : 0) + ((lx + ly) % 6 === 0 ? 0.05 : 0);
+    const a = lx - 4, b = ly - 4;
+    if (a >= 0 && a < 8 && b >= 0 && b < 8 && glyphN(a, b)) return 1.0;
+    return 0.66 + vd + jit + (lx > 2 && lx < 13 && ly > 2 && ly < 13 ? 0.1 : 0);
+  });
+  // the exposure field and the plate's face are flat colour textures drawn from palette colours only
+  const fieldTex = K.canvasTex(32, () => [0, 0, 0], { colour: true });
+  fieldTex.generateMipmaps = false; fieldTex.minFilter = THREE.NearestFilter;
+  FIELD = { tex: fieldTex, g: fieldTex.image.getContext('2d'), last: -1 };
+  const plateTex = K.canvasTex(88, (x, y) => {
+    if (x < 3 || y < 3 || x > 84 || y > 60) return hx(C1);
+    const gx = (x - 22) / 5.2, gy = (y - 12) / 5.4;
+    if (gx >= 0 && gx < 8 && gy >= 0 && gy < 8 && glyphN(Math.floor(gx), Math.floor(gy))) return hx(C0);
+    return (x + y) % 9 === 0 ? hx(C1) : hx(C3);
+  }, { h: 64, colour: true });
+  plateTex.generateMipmaps = false; plateTex.minFilter = THREE.NearestFilter;
+  MT = {
+    rock: M('rock', '#a07cd4', { map: strata, side: THREE.DoubleSide, emissive: '#10062a' }), rockD: M('rock', '#5a4090', { map: strata }),
+    quartz: M('quartz', '#c8aaff', { map: quartz, phong: true, shininess: 60, specular: 0x8a60c8, emissive: '#1c0e40' }),
+    glass: M('quartz', '#e8d8ff', { phong: true, shininess: 90, specular: 0xb090ff, emissive: '#2a1060' }),
+    floor: M('floor', '#e0ccff', { map: floor, phong: true, shininess: 120, specular: 0xb090ff }),
+    brass: M('floor', '#ffe8c0', { phong: true, shininess: 150, specular: 0xffffff, emissive: '#200c48' }), marble: M('floor', '#d8c4ff', { map: strata, phong: true, shininess: 90, specular: 0xe0d0ff }),
+    pool: M('rock', '#4a2c88', { phong: true, shininess: 200, specular: 0xffffff, emissive: '#14083a' }),
+    tip: flatMat('glow', mixc(C2, C3, 0.35)), hot: flatMat('glow', C3), ring: flatMat('glow', C3),
+    wedge: flatMat('beam', C3), core: flatMat('beam', C3), inner: flatMat('beam', C3),
+    plate: flatMat('beam', C3, { map: plateTex }), field: flatMat('beam', C3, { map: fieldTex }),
+  };
+}
+const rnd = (seed) => K.rng(seed);
+const ceilY = (x, z) => { const r = Math.hypot(x, z); return r < 1.6 ? YF : YF - Math.min(1, (r - 1.6) / 4) * 1.0 - 5.2 * Math.pow(r / 27, 2) - 1.4 * K.vnoise(x * 0.18 + 5, z * 0.18) * Math.min(1, r / 6); };
+function wall() {
+  const g = new THREE.CylinderGeometry(26, 26, 28, 72, 16, true); g.translate(0, 12, 0);
+  const p = g.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i), r = Math.hypot(x, z), a = Math.atan2(z, x);
+    const n = K.vnoise(x * 0.16 + y * 0.12, z * 0.16 + y * 0.3), k = (r - 5.5 * n - 1.8 * Math.sin(a * 5 + y * 0.25) - 1.2 * Math.round(y / 4) * 0.2 * 0) / r;
+    p.setXYZ(i, x * k, y, z * k);
+  }
+  g.computeVertexNormals(); K.worldUV(g, 7, 7);
+  const m = new THREE.Mesh(g, MT.rock); m.material.side = THREE.BackSide; m.receiveShadow = true; return m;
+}
+function roof() {
+  const g = new THREE.RingGeometry(1.6, 28, 56, 12); g.rotateX(Math.PI / 2);
+  const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, ceilY(p.getX(i), p.getZ(i)));
+  g.computeVertexNormals(); K.worldUV(g, 7, 7);
+  const m = new THREE.Mesh(g, MT.rock); m.receiveShadow = true; return m;
+}
+function cluster(G, x, z, s, seed, lamp) {
+  const q = rnd(seed), g = new THREE.Group(); g.position.set(x, 0, -z);
+  const n = 6 + Math.floor(q() * 4);
+  for (let k = 0; k < n; k++) {
+    const big = k === 0, h = s * (big ? 3.6 : 1.1 + q() * 2.4), r = s * (big ? 0.34 : 0.14 + q() * 0.14);
+    const piv = new THREE.Group(), body = flat(new THREE.CylinderGeometry(r * 0.86, r, h, 6)), tip = flat(new THREE.ConeGeometry(r * 0.86, r * 1.7, 6));
+    body.translate(0, h / 2, 0); tip.translate(0, h + r * 0.85, 0);
+    const a = K.shadowed(new THREE.Mesh(body, MT.quartz)), b = new THREE.Mesh(tip, k % 3 === 0 ? MT.hot : MT.tip);
+    piv.add(a, b);
+    const tilt = big ? 0.12 * (q() - 0.5) : 0.25 + q() * 0.5, spin = q() * 6.28;
+    piv.rotation.set(Math.cos(spin) * tilt, q() * 3, Math.sin(spin) * tilt);
+    piv.position.set((q() - 0.5) * s * 0.9, -0.05, (q() - 0.5) * s * 0.9); g.add(piv);
+  }
+  G.add(g);
+  if (lamp) { const l = new THREE.PointLight(0xb888ff, lamp, 12, 1.5); l.position.set(x, s * 2.2, -z); G.add(l); return l; }
+  return null;
+}
+const CLUSTERS = [[-9, 6, 1.3, true], [8.5, 9.5, 1.5, true], [-14, -3, 1.8, true], [13, -8, 1.2, false], [5, 17, 2.1, true], [-6, 18, 1.9, false], [-18, 12, 2.4, true], [19, 5, 2.4, true],
+  [0, 22, 2.6, false], [-21, -2, 2.1, false], [17, -16, 1.9, false], [-12, -16, 1.5, false], [10, -3.2, 0.5, false], [-4.6, 7, 0.55, false], [-24, 5, 2.8, false], [23, 13, 2.5, false]];
+function build() {
+  init();
+  const scene = new THREE.Scene(), G = new THREE.Group(), anim = []; scene.add(G);
+  G.add(wall(), roof());
+  // the floor
+  const fg = new THREE.PlaneGeometry(ND * DIE, ND * DIE); fg.rotateX(-Math.PI / 2);
+  const fl = new THREE.Mesh(fg, MT.floor); fl.receiveShadow = true; G.add(fl);
+  // stalactites
+  const q = rnd(11);
+  for (let k = 0; k < 16; k++) {
+    const a = q() * 6.28, r = 6 + q() * 17, x = Math.cos(a) * r, z = Math.sin(a) * r, h = 2.2 + q() * 5, w = 0.5 + q() * 1.2;
+    const c = flat(new THREE.ConeGeometry(w, h, 6)); c.rotateX(Math.PI); c.translate(x, ceilY(x, z) - h / 2 + 0.4, -z); G.add(K.shadowed(new THREE.Mesh(c, MT.rockD)));
+  }
+  // clusters of crystal, each with a lamp in the stone
+  const lamps = [];
+  CLUSTERS.forEach(([x, z, s, on], k) => { const l = cluster(G, x, z, s, 100 + k, on ? 26 + s * 6 : 0); if (l) lamps.push(l); });
+  // hex basalt columns standing against the far wall, stepped heights, and shards hung in the haze
+  { const q2 = rnd(77); for (let k = 0; k < 18; k++) { const a = -0.15 - q2() * 2.9 + 0, r = 20 + q2() * 3, h = 4 + q2() * 9, rr = 1.1 + q2() * 0.8, x = Math.cos(a + 3.14) * r, z = -Math.abs(Math.sin(a + 3.14)) * r - 4;
+      const c = K.shadowed(new THREE.Mesh(flat(new THREE.CylinderGeometry(rr, rr * 1.05, h, 6)), MT.rockD)); c.position.set(x, h / 2, z); c.rotation.y = q2() * 3; G.add(c);
+      const t = new THREE.Mesh(flat(new THREE.CircleGeometry(rr * 0.9, 6)), MT.tip); t.rotation.x = -Math.PI / 2; t.position.set(x, h + 0.02, z); t.rotation.z = c.rotation.y; if (k % 3 === 0) G.add(t); }
+    for (let k = 0; k < 14; k++) { const a = q2() * 6.28, r = 6 + q2() * 14, sh = new THREE.Mesh(flat(new THREE.OctahedronGeometry(0.25 + q2() * 0.35)), k % 2 ? MT.quartz : MT.tip); sh.scale.y = 2.2; sh.position.set(Math.cos(a) * r, 3 + q2() * 9, Math.sin(a) * r); sh.rotation.set(q2() * 3, q2() * 3, 0); G.add(sh); } }
+  // the beam: above the reticle a hex wedge, below it a square pyramid onto the field
+  // a beam shell: vertex colours run from the bright end (the plate) to a dimmer end, so the shaft reads as light fading toward its ends
+  const cyl = (rt, rb, y0, y1, seg, m, rot = 0, c0 = C3, c1 = C2) => {
+    const g = new THREE.CylinderGeometry(rt, rb, y1 - y0, seg, 1, true), p = g.attributes.position, col = [];
+    for (let i = 0; i < p.count; i++) { const k = p.getY(i) > 0 ? 0 : 1, c = new THREE.Color(k ? c1 : c0); col.push(c.r, c.g, c.b); }
+    g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+    const mm = m.clone(); mm.vertexColors = true; mm.userData = { ...m.userData }; mm.color.set(0xffffff);
+    const c = new THREE.Mesh(g, mm); c.position.y = (y0 + y1) / 2; c.rotation.y = rot; c.material.side = THREE.DoubleSide; G.add(c); return c;
+  };
+  // the laser drill: a heavy finned head slung from the roof on cables, aimed diagonally down at the die under the strike point
+  const H = new THREE.Vector3(-7.5, 10.5, 1.0), S = new THREE.Vector3(0, 0.05, 0), dirv = S.clone().sub(H).normalize();
+  const dark = mat(PAL.band('rock'), '#9a78e0', { phong: true, shininess: 80, specular: 0xc8a0ff, emissive: '#3c2480' });
+  const head = new THREE.Group(); head.position.copy(H); head.lookAt(S); G.add(head);
+  { const box = (w, h, d, m, x, y, z) => { const b = K.shadowed(new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m)); b.position.set(x, y, z); head.add(b); return b; };
+    box(3.0, 2.6, 5.2, dark, 0, 0, -0.4);
+    for (let k = 0; k < 7; k++) box(4.2, 0.14, 0.6, dark, 0, 1.0, -2.2 + k * 0.7); // cooling fins on top
+    for (let k = 0; k < 7; k++) box(0.14, 3.6, 0.6, dark, 0, 0, -2.2 + k * 0.7);
+    const bar = K.shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.75, 1.1, 2.4, 8), dark)); bar.rotation.x = Math.PI / 2; bar.position.z = 3.1; head.add(bar);
+    const ap = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, 0.2, 8), MT.hot); ap.rotation.x = Math.PI / 2; ap.position.z = 4.35; head.add(ap);
+    const lr = new THREE.Mesh(new THREE.TorusGeometry(0.85, 0.13, 5, 8), MT.brass); lr.position.z = 4.3; head.add(lr);
+    for (const sx of [-1, 1]) box(0.3, 0.3, 4.4, MT.glass, sx * 1.7, -1.5, -0.4); }
+  for (const sx of [-1.2, 1.2]) { const p0 = new THREE.Vector3(H.x + sx, H.y + 1.4, H.z - 1.0), p1 = new THREE.Vector3(H.x + sx * 2.4, ceilY(H.x, H.z) + 0.6, H.z - 1.0), d = p1.clone().sub(p0);
+    const c = K.shadowed(new THREE.Mesh(flat(new THREE.CylinderGeometry(0.16, 0.16, d.length(), 5)), dark)); c.position.copy(p0).addScaledVector(d, 0.5); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize()); G.add(c); }
+  const A = H.clone().addScaledVector(dirv, 4.5), BL = S.clone().sub(A).length();
+  const beamM = flatMat('beam', C3), beam = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, BL, 5), beamM); beam.position.copy(A).addScaledVector(S.clone().sub(A), 0.5); beam.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), S.clone().sub(A).normalize()); G.add(beam);
+  const dashes = []; for (let k = 0; k < 6; k++) { const d = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 1.1, 5), MT.hot); d.quaternion.copy(beam.quaternion); G.add(d); dashes.push([d, k]); }
+  const spot = new THREE.Mesh(new THREE.CircleGeometry(1.5, 10), MT.hot); spot.rotation.x = -Math.PI / 2; spot.position.y = 0.07; G.add(spot);
+  const flareM = flatMat('beam', C3); const flare = new THREE.Mesh(new THREE.OctahedronGeometry(0.9), flareM); flare.scale.y = 0.8; flare.position.set(0, 0.5, 0); G.add(flare);
+  const shock = new THREE.Mesh(new THREE.TorusGeometry(1, 0.09, 4, 14), MT.ring); shock.rotation.x = Math.PI / 2; G.add(shock);
+  { const sc = new THREE.Mesh(new THREE.RingGeometry(1.7, 2.2, 16), MT.ring); sc.rotation.x = -Math.PI / 2; sc.position.y = 0.05; G.add(sc); }
+  const sparks = []; for (let k = 0; k < 22; k++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.1, 1.0), MT.hot); G.add(m); sparks.push([m, k]); }
+  // the reticle: a thin quartz plate with the N on its face, on a rail, slid by the scan
+  const plate = new THREE.Group(); plate.position.y = YP;
+  const pb = new THREE.Mesh(new THREE.BoxGeometry(4.4, 3.2, 0.3), [MT.glass, MT.glass, MT.glass, MT.glass, MT.plate, MT.glass]); pb.castShadow = false; plate.add(pb);
+  // materials mix: a marble stage with a brass inlay ring around the field, brass frame on the reticle, still pools of water mirroring the funnel
+  { const st = K.shadowed(new THREE.Mesh(flat(new THREE.CylinderGeometry(3.2, 3.5, 0.18, 6)), MT.marble)); st.position.y = 0.08; st.receiveShadow = true; G.add(st);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(2.7, 0.06, 4, 6), MT.brass); ring.rotation.set(Math.PI / 2, 0, 0); ring.position.y = 0.2; G.add(ring);
+    const fr = new THREE.Mesh(new THREE.BoxGeometry(4.7, 3.5, 0.12), MT.brass); fr.position.set(0, 0, -0.18); plate.add(fr);
+    for (const [px, pz, r] of [[-8, 5, 3], [9, -7, 2.4], [-3, -12, 3.4]]) { const w = new THREE.Mesh(new THREE.CircleGeometry(r, 18), MT.pool); w.rotation.x = -Math.PI / 2; w.position.set(px, 0.03, pz); G.add(w); } }
+  // the field and the slit on the floor
+  const field = new THREE.Mesh(new THREE.PlaneGeometry(DIE, DIE), MT.field); field.rotation.x = -Math.PI / 2; field.position.y = 0.02; G.add(field);
+  const slit = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.06, DIE), MT.inner); slit.position.y = 0.05; G.add(slit);
+  // dust rising through the beam
+  const motes = []; for (let k = 0; k < 22; k++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.07, 0.07), MT.hot); G.add(m); motes.push([m, k]); }
+  // lights: the key under the funnel (shadows), a pool at the field, the lamps in the clusters
+  const key = new THREE.PointLight(0xe0ccff, 70, 40, 1.3); key.position.set(-5, 9, 0); key.castShadow = true; key.shadow.mapSize.set(512, 512); key.shadow.bias = -0.002; key.shadow.normalBias = 0.05; key.shadow.camera.near = 0.5; G.add(key);
+  const pool = new THREE.PointLight(0xcaa8ff, 26, 14, 1.4); pool.position.set(0, 1.0, 0); G.add(pool);
+  const strike = new THREE.PointLight(0xf0e0ff, 90, 16, 1.3); strike.position.set(0, 1.6, 0); G.add(strike); const noz = new THREE.PointLight(0xe0ccff, 90, 14, 1.3); noz.position.set(-3.5, 7.5, 3.5); G.add(noz);
+  const up = new THREE.PointLight(0xb890ff, 20, 10, 1.4); up.position.set(-7, 13, -3.5); G.add(up);
+  const rimA = new THREE.PointLight(0x9a68f0, 40, 26, 1.4); rimA.position.set(-14, 7, -16); G.add(rimA);
+  const rimB = new THREE.PointLight(0xc8a0ff, 34, 24, 1.4); rimB.position.set(15, 8, 5); G.add(rimB);
+  scene.add(new THREE.HemisphereLight(0xb890ff, 0x2a1060, 0.18));
+  scene.add(new THREE.AmbientLight(0x7a50c0, 0.3));
+  scene.fog = new THREE.Fog(0x1a0c3a, 18, 70);
+  const paintField = (prog) => {
+    const g = FIELD.g, c = Math.round(prog * 32); if (c === FIELD.last) return; FIELD.last = c;
+    for (let y = 0; y < 32; y++) for (let x = 0; x < 32; x++) {
+      const on = x < c, gx = (x - 4) / 3.2, gy = (y - 4) / 3.2, gl = gx >= 0 && gx < 8 && gy >= 0 && gy < 8 && glyphN(Math.floor(gx), Math.floor(gy));
+      g.fillStyle = on ? (gl ? C3 : C2) : (gl ? C2 : C1); g.fillRect(x, y, 1, 1);
+    }
+    FIELD.tex.needsUpdate = true;
+  };
+  anim.push((t, m) => {
+    const u = m ? (t % 12) / 12 : 0.55, prog = 0.5 - 0.5 * Math.cos(u * Math.PI * 2), sx = (prog - 0.5) * (DIE - 0.2);
+    slit.position.x = sx; plate.position.x = -(prog - 0.5) * 1.8;
+    paintField(Math.max(0, Math.min(1, prog)));
+    { const T = m ? t : 0.6, P1 = (T / 1.5) % 1, q = 0.5 + 0.5 * Math.sin(T * 40), tp = S.clone().sub(A);
+      for (const [d, k] of dashes) { const ph = (T / 0.9 + k / 6) % 1; d.position.copy(A).addScaledVector(tp, ph); d.visible = true; }
+      spot.scale.setScalar(0.9 + 0.2 * q + 0.5 * Math.pow(1 - P1, 3)); flare.scale.set(1 + 0.25 * q, 0.8, 1 + 0.25 * q); shock.position.y = 0.08; const ss = 0.6 + P1 * 3.4; shock.scale.set(ss, ss, ss); shock.visible = P1 < 0.85;
+      for (const [mm, k] of sparks) { const ph = (T / 0.8 + K.hash2(k, 11)) % 1, a2 = -0.9 + 1.8 * K.hash2(k, 13) + 1.57, v = 3 + 4 * K.hash2(k, 17), up = 5 + 5 * K.hash2(k, 19), tt = ph * 1.1;
+        const px = Math.cos(a2) * v * tt, py = 0.1 + up * tt - 9 * tt * tt, pz = Math.sin(a2) * v * tt; const vx = Math.cos(a2) * v, vy = up - 18 * tt, vz = Math.sin(a2) * v;
+        mm.position.set(px, py, pz); mm.lookAt(px + vx, py + vy, pz + vz); mm.visible = py > 0.08; mm.scale.set(1, 1, 1.2 * (1 - ph * 0.5)); } }
+    key.intensity = 120 * (1 + (m ? 0.05 * Math.sin(t * 1.3) : 0)); pool.intensity = 26 * (1 + (m ? 0.12 * Math.sin(t * 2.1) : 0));
+    lamps.forEach((l, k) => { l.intensity = (l.userData.i0 ??= l.intensity) * (1 + (m ? 0.12 * Math.sin(t * 0.9 + k * 1.7) : 0)); });
+    for (const [mm, k] of motes) { const ph = ((m ? t * 0.07 : 0) + K.hash2(k, 3)) % 1; const a = K.hash2(k, 5) * 6.28, r = 0.4 + 1.6 * K.hash2(k, 7) * (1 - ph * 0.5); mm.position.set(Math.cos(a + (m ? t * 0.2 : 0)) * r, 0.6 + ph * 11, Math.sin(a + (m ? t * 0.2 : 0)) * r); mm.visible = ph > 0.02; }
+  });
+  return { scene, anim, update: (t, m) => { for (const a of anim) a(t, m); } };
+}
+let WORLD = null; const cams = new Map();
+const world = () => (WORLD ??= build());
+const camOf = (P) => { const k = JSON.stringify([P.vx, P.vy, P.f, P.eye, P.ex, P.ez]); if (!cams.has(k)) cams.set(k, K.pinhole(new THREE.PerspectiveCamera(), { vx: P.vx, vy: P.vy, f: P.f, eye: P.eye, ex: P.ex, ez: P.ez, near: 0.15, far: 120 })); return cams.get(k); };
+function paint(img, fl, P, t, mask) {
+  const w = world(), on = fl.motion !== false;
+  w.update(on ? t : 0, on);
+  return K.frame(w.scene, camOf(P), img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.012, edge: 0.4, crease: 0.2, ao: 0.35 });
+}
+SCENES['litho/z3t'] = {
+  title: 'Lithography: the quartz cavern with a laser drill that prints light (three.js)',
+  name: 'The quartz cavern, laser drill (Z)',
+  card: 'Z = Y with the big middle machine made unmistakably a laser drill (owner on shot 3: no idea what the big thing is; make it a drill/laser with a distinct beam, momentum, energy). The funnel is now a barrel slung from the roof on four struts with cooling fins and a glowing lens nozzle; the beam is a thin white-hot core in a violet shell that narrows to a point; bright energy pulses race down it every 1.5 s; at the floor it strikes a white-hot spot with an expanding shock ring and a fountain of sparks. Y = X made richer: rock strata carry glowing right-angle ore veins that read as traces, the floor has varied dies, alignment crosses and a wet-polished sheen, hex basalt columns and hanging shards add depth, violet haze separates the planes, plus rim lights. NEW (three.js), version X, band 6 (mineral and crystal). A cavern under the mountain, rock in strata and clusters of amethyst quartz, where one beam of light is focused and printed: a stepped hexagonal funnel of crystal grown from the roof pours light through a hanging quartz plate carrying the letter N, and the beam narrows onto a polished crystal floor ruled into dies. A slit sweeps across the die under the beam, printing the N as it goes; the dies around it are already printed, fewer and fainter further out. The only light is inside the stone: the funnel, glowing crystal tips and lamps in the clusters, and the beam itself. Seen from below, from a ledge above, from the side and from among the crystals.',
+  layer: 'litho', mode: 'euv', customPal: null,
+  s2: { default: 0.8 },
+  ramps: RAMPS,
+  takes: [
+    { id: 'X1', name: 'A funnel of crystal, a beam, a floor of dies', area: 'form', refs: ['r1', 'r3', 'r7'], seen: 'A wall of square mirrors all pointing at one focus (r1); a great stone wheel hung in a dark vault (r3); one slanting beam through a dark hall (r7).', rule: 'The scanner is one vertical axis: source above, plate halfway, print below; every other form (crystal, rock) points at or frames that axis.', apply: 'Stepped hex funnel, reticle plate, pyramid beam, field and slit on the floor.' },
+    { id: 'X2', name: 'Light from inside the stone', area: 'light', refs: ['r4', 'r5', 'r8'], seen: 'Ice that glows from within against dark rock (r4, r5); giant icicles lit from behind in a cave (r8).', rule: 'No light from outside: crystal tips are emissive, lamps sit inside the clusters, one shadow light hangs under the funnel.', apply: 'Glow band on tips and funnel rings, point lights in the clusters, key under the funnel.' },
+    { id: 'X3', name: 'Raw rock and polished crystal', area: 'texture', refs: ['r2', 'r6'], seen: 'Etched oxide with terraces and dies (r2); layered, pitted rock (r6).', rule: 'Rock is rough and in strata; crystal and floor are smooth and cut into facets or ruled squares.', apply: 'Strata texture on the cavern, flat hexagonal facets on quartz, die grid with scribe lines on the floor.' },
+    { id: 'X4', name: 'Four violets only', area: 'palette', refs: ['r2', 'r10'], seen: 'A crystal chandelier throws a cold violet-white sparkle on dark (r10).', rule: 'The euv four: black violet, deep violet, amethyst, near-white; the brightest is reserved for the beam, tips and printed glyphs.', apply: 'Bands for rock, quartz, floor, glow and beam, each a slice of the four.' },
+    { id: 'Z1', name: 'A drill has a head, a stream and a strike', area: 'form', refs: ['r1', 'r7', 'r3'], seen: 'One slanting beam through a dark hall (r7); a great wheel hung from a dark vault by its mounts (r3).', rule: 'A drill reads from three parts in a column: a machine head hung from above, a visibly moving stream, a violent strike at the bottom.', apply: 'Barrel on four struts with fins and a lens mouth; white-hot core in a violet shell; pulse rings racing down at 1.5 s; strike spot, shock ring and a spark fountain.' },
+    { id: 'X5', name: 'The slit prints the N', area: 'motion', refs: ['r1', 'r7'], seen: 'Light moves along a fixed path and the world stays still (r1, r7).', rule: 'The only large motion is the scan: the plate slides one way while the slit crosses the die and the N appears behind it; crystal lamps breathe slowly.', apply: 'Plate offset, slit, field texture redrawn per column, lamp intensities, dust rising in the beam.' },
+  ],
+  thumbs: [
+    { label: 'worm\u2019s eye at the foot of the beam', ex: 4.2, ez: -13, eye: 1.0, vx: 120, vy: 125, f: 85, pm: { floors: [{ sy: [138, 168], sx: [4, 296], n: 3 }] } },
+    { label: 'from a ledge, down onto the dies', ex: -5.5, ez: -14, eye: 12, vx: 150, vy: -60, f: 200, pm: { floors: [{ sy: [100, 168], sx: [4, 296], n: 3 }] } },
+    { label: 'from the side, the whole stack', ex: -6, ez: -22, eye: 7, vx: 150, vy: 110, f: 190, pm: { floors: [{ sy: [132, 168], sx: [4, 150], n: 4 }] } },
+    { label: 'close on the printed dies', ex: -1.5, ez: -4.5, eye: 1.3, vx: 150, vy: 40, f: 280, pm: { floors: [{ sy: [100, 168], sx: [4, 296], n: 3 }] } },
+    { label: 'through the crystals', ex: -3.5, ez: -9, eye: 1.6, vx: 140, vy: 95, f: 150, pm: { floors: [{ sy: [120, 168], sx: [90, 296], n: 3 }] } },
+    { label: 'the whole cavern, small', ex: 0, ez: -22, eye: 2.5, vx: 215, vy: 100, f: 120, pm: { floors: [{ sy: [114, 168], sx: [4, 296], n: 3 }] } },
+  ],
+  pick: 2, pickWhy: 'The owner picked this one (the side view of the whole stack): barrel on struts, beam, plate and strike are all in frame, so the machine reads as one drill.',
+  landed: {
+    X1: 'yes: a hex stepped funnel with glowing rims hangs from the roof, a plate with a dark N under it, a pale pyramid of light down to a floor ruled into dies',
+    X2: 'partly: crystal tips and funnel rings glow and the beam is the brightest thing, but the cluster lamps only lift the floor in dim pools',
+    X3: 'yes: banded cavern rock against smooth faceted crystal and a scribed die floor with printed N dies',
+    X4: 'yes: four violets, near-white kept for the funnel, beam, tips and printed glyphs',
+    Z1: 'yes: a finned dark barrel with a lens mouth hangs over a bright narrowing beam, ringed pulses stack down it like a drill bit, and it lands in a white pool on the floor; partly: the sparks and shock ring are small at 300 px and the strike sits behind the hand prop',
+    X5: 'partly: the plate slides and the slit sweeps while the field fills in; small at 75 px, lamps and dust add slow life',
+  },
+  render(F, fl, P) { return { L: { amb: 0.1, key: { dir: [0, -1, 0.2], i: 0 }, points: [], haze: null }, keepOut: [], notes: [] }; },
+  postSnap(img, fl, P, t, ex) { paint(img, fl, P, t, ex?.propMask); },
+  paint,
+};
+}
