@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.27.1-alpha — 2026-12-21
+
 - The Landauer black hole's disk now turns the same way as the bodies orbiting it in the finale, so its brighter side is the side coming toward you (it turned backwards and counter to them). (patch)
 
 ## 0.27.0-alpha — 2026-12-21
