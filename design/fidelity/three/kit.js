@@ -78,7 +78,8 @@ export function palette(bands, { mode = 'full' } = {}) {
     const ramps = b.cool !== false ? b.ramps.concat(b.ramps.map((r) => coolOf(r))) : b.ramps;
     const n = ramps.reduce((s, r) => s + r.length, 0);
     if (n > BASE_COLS) throw new Error(`three kit: band ${b.name} has ${n} colours, at most ${BASE_COLS}`);
-    return ramps.map((r) => ({ base: r.map((h) => hx(snap(h))), s2: quietOf(r, b.s2To ?? '#4d4844', b.s2k ?? 0.4, b.s2s ?? 0.84).map((h) => hx(snap(h))) }));
+    const snapB = b.own ? (h) => h : snap; // own: a band that keeps its colours in a one-colour palette mode (critters)
+    return ramps.map((r) => ({ base: r.map((h) => hx(snapB(h))), s2: quietOf(r, b.s2To ?? '#4d4844', b.s2k ?? 0.4, b.s2s ?? 0.84).map((h) => hx(snapB(h))) }));
   });
   const texes = new Map();
   window.SP_KIT_COLOURS ??= new Set();
@@ -441,13 +442,14 @@ function scaledStage(scale) {
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), post); quad.frustumCulled = false;
   const postScene = new THREE.Scene(); postScene.add(quad);
   const S = { r: base.r, rtColor, rtId, rtOut, post, postScene, postCam: base.postCam, idMat: base.idMat, buf: new Uint8Array(w * h * 4), w, h, scale };
+  for (const [k, o] of SCALED) if (SCALED.size > 1) { for (const t of [o.rtColor, o.rtId, o.rtOut]) { t.depthTexture?.dispose(); t.dispose(); } o.post.dispose(); SCALED.delete(k); } // fullscreen sizes are big: keep only the last two
   SCALED.set(scale, S); return S;
 }
 // setScale(s): the page asks for finer frames (1 = the game's size, the default); lastHi() is the last finer frame
 // drawn ({ w, h, data: RGBA top row first }) or null. frame() still writes the game-size img as always (each game
 // pixel takes the finer pixel at its centre), so scenes and the engine behave the same at any scale.
 let SCALE = 1, HI = null;
-export function setScale(s) { if (!(s >= 1 && s <= 4)) throw new Error(`three kit: scale ${s}, want 1..4`); SCALE = s; }
+export function setScale(s) { if (!(s >= 1 && s <= 8)) throw new Error(`three kit: scale ${s}, want 1..8`); SCALE = s; }
 export const lastHi = () => HI;
 // lastPropMask(): the last frame's prop pixels (Uint8Array W*H, 1 = a prop, 2 = a critter), or null when it showed none
 let PROPMASK = null, FXMASK = null;
@@ -509,11 +511,12 @@ export function frame(scene, camera, img, o) {
   scene.fog = fog;
   for (const m of meshes) m.material = m.userData.mat;
   // the props' pixels (game size), for the page's bloom: read from the id pass when the scene holds any prop
-  PROPMASK = null; FXMASK = null;
+  PROPMASK = null; FXMASK = null; let hiProp = null, hiFx = null; // the finer frame's own masks (fullscreen)
   if (meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop))) {
     const ib = (S.ibuf ??= new Uint8Array(sw * sh * 4)); r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ib);
     PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H);
-    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const a = ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3]; const i = y * W + x; PROPMASK[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; FXMASK[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; } // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const a = ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3]; const i = y * W + x; PROPMASK[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; FXMASK[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; }
+    if (sw !== W) { hiProp = new Uint8Array(sw * sh); hiFx = new Uint8Array(sw * sh); for (let y = 0; y < sh; y++) for (let x = 0; x < sw; x++) { const a = ib[((sh - 1 - y) * sw + x) * 4 + 3], i = y * sw + x; hiProp[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; hiFx[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; } } // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
   }
   const U = post.uniforms;
   U.tPal.value = o.pal.tex; U.invProj.value.copy(camera.projectionMatrixInverse);
@@ -536,7 +539,7 @@ export function frame(scene, camera, img, o) {
   if (sw !== W) { // keep the finer frame for the page, top row first; the game-size img takes each pixel's centre
     const hd = new Uint8ClampedArray(sw * sh * 4);
     for (let y = 0; y < sh; y++) hd.set(S.buf.subarray((sh - 1 - y) * sw * 4, (sh - y) * sw * 4), y * sw * 4);
-    HI = { w: sw, h: sh, data: hd };
+    HI = { w: sw, h: sh, data: hd, prop: hiProp, fx: hiFx, lo: null };
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
       if (mask?.[y * W + x]) continue;
       const a = (cy(y) * sw + cx(x)) * 4, b = (y * W + x) * 4; d[b] = hd[a]; d[b + 1] = hd[a + 1]; d[b + 2] = hd[a + 2]; d[b + 3] = 255;
@@ -565,6 +568,7 @@ export function frame(scene, camera, img, o) {
       if (best >= 0) { d[p] = pd[best]; d[p + 1] = pd[best + 1]; d[p + 2] = pd[best + 2]; }
     }
   }
+  if (HI) HI.lo = new Uint8ClampedArray(d); // the game-size frame as drawn: what a scene paints on it afterwards is the difference (Ring −2's shafts)
   return performance.now() - t0;
 }
 

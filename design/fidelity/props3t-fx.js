@@ -29,7 +29,8 @@ Object.assign(FX.RECOMMENDED, { hint: 'glint', name: 'pill', newlayer: 'blink', 
 // the Field Manual's rarity colours (src/game/manual.ts MANUAL_RARITIES); the page's preview select sets FX.rarity
 FX.RARITY = { common: [142, 168, 195], uncommon: [89, 192, 138], rare: [180, 120, 240], mythic: [255, 226, 90] };
 FX.rarity = 'rare';
-const W = 300, H = 170, TAU = Math.PI * 2;
+let W = 300, H = 170, Q = 1; // the frame the pixel passes run at (Q: its pixels per game pixel); FX.post sets them for a finer frame and puts them back
+const TAU = Math.PI * 2;
 const hsv = (h, s, v) => { h = ((h % 1) + 1) % 1; const i = Math.floor(h * 6), f = h * 6 - i, p = v * (1 - s), q = v * (1 - f * s), t = v * (1 - (1 - f) * s); return [[v, t, p], [q, v, p], [p, v, t], [p, q, v], [t, p, v], [v, p, q]][i % 6].map((x) => x * 255); };
 const now = () => performance.now() / 1000;
 const ease = (x) => 1 - (1 - Math.min(1, Math.max(0, x))) ** 3;
@@ -59,11 +60,11 @@ function floorRing(ctx, g, b, r0, segs = 6) {
 
 // ---- the post: rings just outside flagged pixels, tints over them ------------------------------------------------------
 function centroid(fx, which) { let sx = 0, sy = 0, n = 0; for (let i = 0; i < W * H; i++) if (fx[i] && (which & fx[i])) { sx += i % W; sy += (i / W) | 0; n++; } return n ? [sx / n, sy / n] : null; }
-function ring(P, col, which, amt) { // col(x, y) -> [r, g, b]; a 1 px ring outside the flagged pixels
-  const { d, fx } = P, src = P.src;
+function ring(P, col, which, amt) { // col(x, y) -> [r, g, b]; a ring outside the flagged pixels, 1 px (about half a game pixel in a finer frame)
+  const { d, fx, src } = P, R = Math.max(1, Math.round(Q / 2));
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
     const i = y * W + x; if (fx[i] && (which & fx[i])) continue;
-    let on = false; for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const xx = x + dx, yy = y + dy; if (xx >= 0 && yy >= 0 && xx < W && yy < H && fx[yy * W + xx] && (which & fx[yy * W + xx])) { on = true; break; } }
+    let on = false; for (let r = 1; r <= R && !on; r++) for (const [dx, dy] of [[r, 0], [-r, 0], [0, r], [0, -r]]) { const xx = x + dx, yy = y + dy; if (xx >= 0 && yy >= 0 && xx < W && yy < H && fx[yy * W + xx] && (which & fx[yy * W + xx])) { on = true; break; } }
     if (!on) continue;
     const c = col(x, y); for (let k = 0; k < 3; k++) d[i * 4 + k] = src[i * 4 + k] + (c[k] - src[i * 4 + k]) * amt;
   }
@@ -86,9 +87,9 @@ T.unseen = { name: 'Not yet seen', game: 'today: a “???” pill flashing in th
   ring: { name: 'Spinning rainbow outline', how: 'A one-pixel outline round the prop whose colours turn round it, the whole rainbow every two seconds.', dur: null,
     start(c) { c.mark(true); }, post(P) { ring(P, spin(P), 1, 1); } },
   shimmer: { name: 'Rainbow sheen', how: 'A band of rainbow light slides across the prop’s own surfaces, keeping their shading.', dur: null,
-    start(c) { c.mark(true); }, post(P) { tint(P, (x, y) => hsv((x + y) / 70 - P.now * 0.45, 0.8, 1), 1, 0.5); } },
+    start(c) { c.mark(true); }, post(P) { tint(P, (x, y) => hsv((x + y) / (70 * Q) - P.now * 0.45, 0.8, 1), 1, 0.5); } },
   sheenline: { name: 'Sheen and soft outline', how: 'The rainbow sheen slides over the prop, with a softer spinning rainbow outline round it: paler colours, at about half strength.', dur: null,
-    start(c) { c.mark(true); }, post(P) { tint(P, (x, y) => hsv((x + y) / 70 - P.now * 0.45, 0.8, 1), 1, 0.45); const sp = spin(P); ring(P, (x, y) => { const c = sp(x, y); return c.map((v) => v * 0.8 + 40); }, 1, 0.55); } },
+    start(c) { c.mark(true); }, post(P) { tint(P, (x, y) => hsv((x + y) / (70 * Q) - P.now * 0.45, 0.8, 1), 1, 0.45); const sp = spin(P); ring(P, (x, y) => { const c = sp(x, y); return c.map((v) => v * 0.8 + 40); }, 1, 0.55); } },
 } };
 T.hover = { name: 'Pointed at', game: 'today: white corner brackets round it and its name in a pill (grey if seen, the flashing “???” if not)', on: 'prop', options: {
   brackets: { name: 'Corner brackets in the room', how: 'Eight small L-shaped corners stand round the prop in 3D, breathing in and out; the room hides them where it is in front.', dur: null,
@@ -169,7 +170,7 @@ function ppuAt(c, wp) {
 function rightTop(c) { const T3 = c.THREE, ctr = c.b.getCenter(new T3.Vector3()), toCam = c.cam.clone().sub(ctr).setY(0).normalize(), right = new T3.Vector3(toCam.z, 0, -toCam.x); return ctr.add(right.multiplyScalar(0.5 * Math.max(c.sz.x, c.sz.z))).setY(c.b.max.y - 0.1 * c.sz.y); }
 /** A soft glow round the flagged pixels: added light falling off over 3 pixels. */
 function glow(P, col, which, amt) {
-  const { d, fx } = P, R = 3, add = new Float32Array(W * H);
+  const { d, fx } = P, R = Math.round(3 * Q), add = new Float32Array(W * H);
   for (let i = 0; i < W * H; i++) { if (!fx[i] || !(which & fx[i])) continue; const x = i % W, y = (i / W) | 0;
     for (let dy = -R; dy <= R; dy++) for (let dx = -R; dx <= R; dx++) { const xx = x + dx, yy = y + dy; if (xx < 0 || yy < 0 || xx >= W || yy >= H) continue; const k = 1 - Math.hypot(dx, dy) / (R + 1); if (k > 0) { const j = yy * W + xx; if (k > add[j]) add[j] = k; } } }
   for (let i = 0; i < W * H; i++) if (add[i]) for (let k = 0; k < 3; k++) d[i * 4 + k] = Math.min(255, d[i * 4 + k] + col[k] * add[i] * amt);
@@ -228,10 +229,10 @@ T.hint = { name: 'Now and then, a hint', game: 'today: every few seconds a bobbi
   glint: { name: 'Sweep and glint', how: 'A rainbow sheen sweeps across it left to right, and as it reaches the right edge a small glowing four-pointed glint flares there and fades.', dur: 1.5,
     start(c) { c.mark(true); const T3 = c.THREE, s = 0.085 * Math.max(0.8, c.big); c.st.g = new T3.Group(); c.g.add(c.st.g); for (const [w, h] of [[s * 2, s * 0.3], [s * 0.3, s * 2]]) mesh(c, new T3.BoxGeometry(w, h, s * 0.3), c.st.g); c.st.g.visible = false; },
     update(c, t, p) { const q = (p - 0.5) / 0.45; c.st.g.visible = q > 0 && q < 1; const r = rightTop(c); c.st.g.position.copy(r); c.st.g.lookAt(c.camW); c.st.g.rotateZ(q * 1.2); c.st.g.scale.setScalar(0.3 + Math.sin(Math.PI * Math.max(0, Math.min(1, q)))); },
-    post(P) { const b = bbox(P.fx, 1); if (b) { const at = b[0] - 10 + (b[2] - b[0] + 20) * Math.min(1, P.p / 0.6); tint(P, (x, y) => (Math.abs(x + (y - b[1]) * 0.4 - at) < 6 ? hsv((y - b[1]) / 12, 0.8, 1) : null), 1, 0.75 * (P.p < 0.6 ? 1 : 0)); }
+    post(P) { const b = bbox(P.fx, 1); if (b) { const at = b[0] - 10 * Q + (b[2] - b[0] + 20 * Q) * Math.min(1, P.p / 0.6); tint(P, (x, y) => (Math.abs(x + (y - b[1]) * 0.4 - at) < 6 * Q ? hsv((y - b[1]) / (12 * Q), 0.8, 1) : null), 1, 0.75 * (P.p < 0.6 ? 1 : 0)); }
       tint(P, solid(WHITE), 2, 1); glow(P, [255, 250, 220], 2, 0.6); } },
   sweep: { name: 'One sheen sweep', how: 'The rainbow sheen crosses the prop once, left to right, and is gone.', dur: 1.2,
-    start(c) { c.mark(true); }, post(P) { const b = bbox(P.fx, 1); if (!b) return; const at = b[0] - 12 + (b[2] - b[0] + 24) * P.p; tint(P, (x, y) => { const d = Math.abs(x + (y - b[1]) * 0.4 - at); return d < 6 ? hsv((y - b[1]) / 12, 0.8, 1) : null; }, 1, 0.75); } },
+    start(c) { c.mark(true); }, post(P) { const b = bbox(P.fx, 1); if (!b) return; const at = b[0] - 12 * Q + (b[2] - b[0] + 24 * Q) * P.p; tint(P, (x, y) => { const d = Math.abs(x + (y - b[1]) * 0.4 - at); return d < 6 * Q ? hsv((y - b[1]) / (12 * Q), 0.8, 1) : null; }, 1, 0.75); } },
   hop: { name: 'A little hop', how: 'The prop hops once on the spot, like something tapped it from below.', dur: 0.7,
     start() {}, update(c, t, p) { c.obj.position.y = c.base.py + 0.18 * c.big * Math.sin(Math.PI * p) ** 2; } },
 } };
@@ -248,7 +249,7 @@ function letters(P, m, x0, y0, rgb, a = 1, outline = null) {
   if (outline) for (let y = -1; y <= m.h; y++) for (let x = -1; x <= m.w; x++) if (!on(x, y) && (on(x - 1, y) || on(x + 1, y) || on(x, y - 1) || on(x, y + 1))) blend(P, x0 + x, y0 + y, outline, a);
   for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) if (on(x, y)) blend(P, x0 + x, y0 + y, rgb, a);
 }
-const nameMask = (c) => (c.st.m ??= TK.mask(c.name, { font: 'Silkscreen', px: 8 }));
+const nameMask = (c) => { const k = Math.max(1, Math.round(Q * 0.6)); c.st.ms ??= {}; return (c.st.ms[k] ??= k === 1 ? TK.mask(c.name, { font: 'Silkscreen', px: 8 }) : TK.scale(TK.mask(c.name, { font: 'Silkscreen', px: 8 }), k)); };
 const clampX = (x, w) => Math.max(2, Math.min(W - w - 2, x));
 const fadeIn = (P, c) => Math.min(1, (P.now - c.st.t0) / 0.18);
 const INK = [235, 230, 214], SHADE = [12, 11, 18];
@@ -289,7 +290,7 @@ T.rarity = { name: 'How rare a first sighting is', game: 'today: the “Logged!�
       c.st.m = mesh(c, new T3.CylinderGeometry(r, r * 0.28, 1, 12, 1, true), c.g); c.st.m.material = c.matDouble; },
     update(c, t, p) { const hgt = 4.5 * c.big * ease(Math.min(1, p / 0.4)), k = 1 - 0.6 * Math.max(0, (p - 0.5) / 0.5); c.st.m.scale.set(k, hgt, k); c.st.m.position.set(c.st.top.x, c.st.top.y + hgt / 2 + 0.005, c.st.top.z); },
     post(P) { const b = bbox(P.fx, 2), col = rar(), fade = 1 - Math.max(0, (P.p - 0.6) / 0.4);
-      tint(P, (x, y) => { const q = ((x + y) / 50 - P.now * 0.8) % 1; return [...col.map((v) => Math.min(255, v + 60 * Math.max(0, 1 - Math.abs(q < 0 ? q + 1 : q) * 4))), 1]; }, 1, 0.55 * Math.sin(Math.PI * Math.min(1, P.p * 1.1)));
+      tint(P, (x, y) => { const q = ((x + y) / (50 * Q) - P.now * 0.8) % 1; return [...col.map((v) => Math.min(255, v + 60 * Math.max(0, 1 - Math.abs(q < 0 ? q + 1 : q) * 4))), 1]; }, 1, 0.55 * Math.sin(Math.PI * Math.min(1, P.p * 1.1)));
       if (b) tint(P, (x, y) => [...col, 1 - 0.75 * (b[3] - y) / Math.max(1, b[3] - b[1])], 2, 0.9 * fade); glow(P, col, 1, 0.35 * fade); } },
   outline: { name: 'The rarity’s outline', how: 'The outline turns the rarity’s colour and holds a moment before fading.', dur: 1.4,
     start(c) { c.mark(true); }, post(P) { ring(P, solid(rar()), 1, P.p < 0.6 ? 1 : 1 - (P.p - 0.6) / 0.4); } },
@@ -371,8 +372,10 @@ const isIn = (m, g) => { for (let o = m; o; o = o.parent) if (o === g) return tr
 /** After the page's other passes: the active option's colour over its flagged pixels (fx: the kit's lastFxMask()). */
 FX.post = (layer, canvas, fx) => {
   const a = FX.active[layer]; if (!a?.c || !fx || window.SP_FX_OFF) return;
-  const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, W, H);
-  a.fx.post?.({ d: img.data, src: img.data.slice(), fx, now: now(), p: a.p ?? 0, text: a.c.name }, a.c);
+  const w = canvas.width, h = canvas.height; if (fx.length !== w * h) throw new Error(`props fx: a mask of ${fx.length} for a ${w}x${h} frame`);
+  const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, w, h);
+  W = w; H = h; Q = w / 300;
+  try { a.fx.post?.({ d: img.data, src: img.data.slice(), fx, now: now(), p: a.p ?? 0, text: a.c.name }, a.c); } finally { W = 300; H = 170; Q = 1; }
   g.putImageData(img, 0, 0);
 };
 }

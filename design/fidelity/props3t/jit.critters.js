@@ -97,7 +97,7 @@ function slab(w, y0, y1, d, m) {
   return sh(new THREE.Mesh(g, m));
 }
 P3.def('crit-jit', { layer: L, name: 'Cinder Dart', game: 'Cinder Dart', mount: 'roam', count: 3,
-  how: 'A square ember of hot code, orange-red with a stepped top and a bright yellow notch in its face, a single gold spark trailing behind it; it skids across the foundry sand in bursts that stop dead, and now and then sits and cools for a moment.',
+  how: 'A square ember of hot code, orange-red with a stepped top and a bright yellow notch in its face and two dark eyes under it, a single gold spark trailing behind it; it skids across the foundry sand in bursts that stop dead, and now and then sits and cools for a moment.',
   build: ({ M, k }) => {
     const mk = (colour, emissive, o = {}) => { const m = M('critter', { colour, emissive, fill: 0, ...o }); m.userData.critter = true; return m; };
     const body = mk('#ff6633', '#993300'), bodyCool = mk('#cc3300', '#330000');
@@ -115,7 +115,9 @@ P3.def('crit-jit', { layer: L, name: 'Cinder Dart', game: 'Cinder Dart', mount: 
     plate(-U, U, 6 * U - 0.02, 6 * U + 0.012, -0.8 * U, 0.8 * U, core, cores);   // and on the crown
     // embers glowing in cracks low on its flanks
     for (const s of [-1, 1]) plate(s > 0 ? 3 * U - 0.02 : -3 * U - 0.008, s > 0 ? 3 * U + 0.008 : -3 * U + 0.02, U, 1.5 * U, -0.09, 0.09, crack);
-    const P = new THREE.Mesh(new THREE.BoxGeometry(U, U, U), spark); P.userData.noShadow = true; G.add(P);
+    // two dark eyes under the notch (owner, 2026-12-22: "give it some eyes")
+    const ink = mk('#330000', '#000000'), eyes = [-1, 1].map((sx) => { const e = box(-0.42 * U, 0.42 * U, -0.62 * U, 0.62 * U, -hd - 0.016, -hd + 0.02, ink); e.position.set(sx * 1.45 * U, 2.0 * U, 0); e.userData.noShadow = true; B.add(e); return e; });
+    const P = new THREE.Mesh(new THREE.BoxGeometry(U, U, U), spark); P.userData.noShadow = true; P.userData.detached = true; G.add(P); // detached in the game's sprite too
     const tick = (t) => {
       const s = state(k, t);
       F.rotation.y = s.yaw / DEG;
@@ -133,6 +135,8 @@ P3.def('crit-jit', { layer: L, name: 'Cinder Dart', game: 'Cinder Dart', mount: 
       for (const me of skin) me.material = cool ? bodyCool : body;
       const fl = !cool && Math.floor(t * 9 + k * 2) % 5 === 0;
       for (const c of cores) c.material = cool ? coreCool : fl ? coreLow : core;
+      const wink = ((t + k * 1.7) % 2.9 + 2.9) % 2.9 < 0.13;
+      for (const e of eyes) e.scale.y = cool ? 0.35 : wink ? 0.15 : s.mode === 'dash' ? 0.75 : 1; // half shut as it cools
       const d = 4.5 * U + 0.05 * s.s;
       P.position.copy(V(-s.dir[0] * d, 2.5 * U + 0.035 * Math.sin(t * 11 + k * 2), -s.dir[1] * d));
       P.rotation.y = t * 3 + k;

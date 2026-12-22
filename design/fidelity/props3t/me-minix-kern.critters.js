@@ -74,10 +74,11 @@ const rbox = (THREE, w, h, d, r) => { // a closed rounded box (BoxGeometry pushe
 };
 P3.def('crit-me-minix-kern', {
   layer: L, name: 'Courier bug on the hub flags', game: 'Fixed-Size Mite', mount: 'roam', count: 3,
-  how: 'The mite as a plated little courier: an amber box body under a pale lid plate, two black eyes, a pale message pouch buckled to its back side. It dashes across the near flags and stops dead, always the same size.',
+  how: 'The mite as a plated little courier: a box body in its own colour (steel, green or rose) under a pale lid plate, two black eyes, a pale message pouch buckled to its back side. It dashes across the near flags and stops dead, always the same size.',
   build({ THREE, M, k }) {
     const lit = (hex, glow) => M('critter', { colour: hex, emissive: '#' + new THREE.Color(hex).multiplyScalar(glow).getHexString(), fill: 0 });
-    const grey = lit(C.grey, 0.5), white = lit(C.white, 0.75), dark = lit(C.dark, 0.35), ink = lit(C.ink, 0);
+    const of = (band, hex, glow) => M(band, { colour: hex, emissive: '#' + new THREE.Color(hex).multiplyScalar(glow).getHexString(), fill: 0 });
+    const grey = of('mite-' + k, ['#9aa0a8', '#3fae9f', '#c4588a'][k], 0.4), white = of('mite-lid', '#ead9ae', 0.6), dark = lit(C.dark, 0.35), ink = lit(C.ink, 0);
     const obj = new THREE.Group(), body = new THREE.Group(); obj.add(body);
     const add = (g, m, x, y, z, to = body) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); to.add(o); return o; };
     const top = LEG + BH;

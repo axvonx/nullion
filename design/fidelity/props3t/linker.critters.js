@@ -100,7 +100,7 @@ const mats = (M) => {
   return {
     brown: mk('#aa5500', '#3a1800', gloss), seam: mk('#550000', '#000000'),
     ridge: mk('#ffff55', '#ccbb00', gloss), blade: mk('#ffff55', '#eeee33'), pale: mk('#ffffaa', '#8a8a50', gloss),
-    leg: mk('#aaaaaa', '#333333'), sole: mk('#555555', '#000000'),
+    pupil: mk('#000000', '#000000'), leg: mk('#aaaaaa', '#333333'), sole: mk('#555555', '#000000'),
   };
 };
 // the beetle (metres; front is scene -z): 0.5 wide, 0.66 long with the prong 0.24 ahead, 0.62 tall on its legs
@@ -124,6 +124,8 @@ P3.def('crit-linker', { layer: L, name: 'Bind-Time Beetle', game: 'Bind-Time Bee
     // the plug prong: a pale head out of the front face, two pins ahead of it
     B.add(box(-0.1, 0.1, LEG + 0.07, LEG + 0.23, -BL / 2 - 0.13, -BL / 2 + 0.03, m.pale));
     for (const sx of [-0.05, 0.05]) B.add(box(sx - 0.022, sx + 0.022, LEG + 0.115, LEG + 0.19, -BL / 2 - 0.235, -BL / 2 - 0.11, m.pale));
+    // pale eyes with dark pupils, above the prong (owner, 2026-12-22: "a bunch of non-blind critters don't have eyes")
+    for (const sx of [-0.14, 0.14]) { B.add(box(sx - 0.058, sx + 0.058, LEG + 0.235, LEG + 0.345, -BL / 2 - 0.014, -BL / 2 + 0.03, m.pale)); B.add(box(sx - 0.028, sx + 0.028, LEG + 0.245, LEG + 0.32, -BL / 2 - 0.024, -BL / 2 - 0.006, m.pupil)); }
     const tick = (t) => {
       const s = beetle(k, t), stepping = s.hop < 0 && !s.turning;
       const ph = (s.walked / 0.2) * Math.PI; // a step every 0.2 m
@@ -148,6 +150,7 @@ P3.def('crit-linker-alt', { layer: L, name: 'Brass plug', game: 'Brass Plug', mo
     B.add(box(-PW / 2 + 0.03, PW / 2 - 0.03, 0.18, 0.4, -PL / 2 - 0.03, -PL / 2 + 0.02, m.seam));    // the face plate the blades stand in
     for (const sx of [-0.072, 0.072]) B.add(box(sx - 0.032, sx + 0.032, 0.2, 0.38, -PL / 2 - 0.22, -PL / 2 - 0.02, m.blade)); // the two blades
     B.add(box(-0.12, 0.02, PHGT - 0.02, PHGT + 0.014, -0.1, 0.03, m.pale));                            // the glint on top
+    for (const sx of [-0.09, 0.09]) { B.add(box(sx - 0.05, sx + 0.05, 0.415, 0.505, -PL / 2 - 0.014, -PL / 2 + 0.03, m.pale)); B.add(box(sx - 0.024, sx + 0.024, 0.422, 0.488, -PL / 2 - 0.024, -PL / 2 - 0.006, m.pupil)); } // its eyes, over the blades
     const tick = (t) => {
       const s = plug(t);
       let sy;

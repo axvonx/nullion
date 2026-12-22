@@ -8,6 +8,7 @@ const K = T3, { THREE, V, mat } = K;
 const A0 = '#060100', A1 = '#4a1604', A2 = '#b04a0a', A3 = '#ffa83a';
 const h2 = K.hash2, vn = K.vnoise, TAU = Math.PI * 2, DEG = Math.PI / 180;
 const NQ = { cool: false, s2To: A1, s2k: 0.1, s2s: 0.9 };
+const MITES = { 'mite-0': ['#14161a', '#565b64', '#9aa0a8', '#d3d7da'], 'mite-1': ['#06201f', '#1f6e68', '#3fae9f', '#9fe6d2'], 'mite-2': ['#2a0a1c', '#7d2f58', '#c4588a', '#f2a5c4'], 'mite-lid': ['#4a3a22', '#a98d5c', '#ead9ae', '#fff6dc'] };
 const BANDS = [
   { name: 'brick', ramps: [[A0, A1, A2]], ...NQ },
   { name: 'void', ramps: [[A0, A1]], cool: false, s2k: 0, s2s: 1 },
@@ -15,6 +16,8 @@ const BANDS = [
   { name: 'iron', ramps: [[A0, A1, A2]], ...NQ }, { name: 'brass', ramps: [[A1, A2, A3]], ...NQ },
   { name: 'lamp', ramps: [[A2, A3]], cool: false, s2k: 0, s2s: 1 }, { name: 'flame', ramps: [[A2, A3]], cool: false, s2k: 0, s2s: 1 },
   { name: 'critter', ramps: [[A0, A1, A2, A3]], ...NQ },
+  // the Mites' shells, one colour each, and their pale lids (owner, 2026-12-22: "rather hard to see. more color diversity could help"); props page only
+  ...Object.entries(MITES).map(([name, r]) => ({ name, ramp: 'critter', ramps: [r], cool: false, own: true })),
 ];
 const HUB = { x: 0, z: 27, r: 14.5, rw: 15.5, hw: 21, mouthH: 5.6, mouthW: 2.8 };    // hub centre, floor radius, rock wall radius, wall height, mouth size (half width)
 const SPOKES = [-98, -49, 0, 49, 98].map((a) => a * DEG);                           // from +z, toward +x
@@ -377,7 +380,7 @@ function paint(img, fl, P, t, mask) {
   if (!w.titles[cur]) throw new Error(`me-minix-kern/z6-3t: no title variant ${cur}`);
   for (const id in w.titles) w.titles[id].visible = id === cur;
   w.update(fl.motion !== false ? t : 0);
-  if (window.SP_MODE === 'props') P3.furnish('me-minix-kern/z6-3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL, R: SCENES['me-minix-kern/z6-3t'].ramps }); // the props page: its critters (props3t/me-minix-kern.critters.js)
+  if (window.SP_MODE === 'props') P3.furnish('me-minix-kern/z6-3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL, R: { ...SCENES['me-minix-kern/z6-3t'].ramps, ...MITES } }); // the props page: its critters (props3t/me-minix-kern.critters.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.08, grain: 0, edge: 0.45, crease: 0.25, ao: 0.4 });
 }
 SCENES['me-minix-kern/z6-3t'] = {

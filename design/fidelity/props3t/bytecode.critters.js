@@ -96,6 +96,8 @@ P3.def('crit-bytecode', { layer: L, name: 'Gilded Nodelet', game: 'Gilded Nodele
     B.add(slab(W, H, D, navy, 0, [0.22, 0.44]));
     B.add(slab(0.25, 0.47, 0.17, core, (H - 0.47) / 2, null, 0.012));
     B.add(block(W - 0.08, 0.02, D - 0.06, navyL, 0, H + 0.004, 0));                  // a lit strip on the frame's top
+    // two navy eyes on the glowing core, front and back (owner, 2026-12-22: "a bunch of non-blind critters don't have eyes")
+    const eyes = []; for (const z of [-1, 1]) for (const sx of [-1, 1]) { const e = block(0.042, 0.1, 0.02, navy, sx * 0.05, 0.41, z * 0.09); e.userData.noShadow = true; B.add(e); eyes.push(e); }
     const tabs = [];
     for (const sx of [-1, 1]) {
       const h = new THREE.Group(); h.position.set(sx * 0.19, H / 2, 0); B.add(h);
@@ -111,6 +113,7 @@ P3.def('crit-bytecode', { layer: L, name: 'Gilded Nodelet', game: 'Gilded Nodele
         flap = 0.12 * Math.sin(t * 2.3 + k * 2.1);
       }
       B.scale.set(1 / Math.sqrt(sy), sy, 1 / Math.sqrt(sy));
+      const wink = ((t + k * 1.9) % 3.3 + 3.3) % 3.3 < 0.13; for (const e of eyes) e.scale.y = wink ? 0.15 : 1;
       for (const { h, sx } of tabs) h.rotation.z = sx * flap;
     };
     tick(0);

@@ -115,6 +115,16 @@
   #pickbar button { background: #6fd08c; color: #0c0f16; border: 0; border-radius: 4px; padding: 8px 16px; font: inherit; font-weight: 600; cursor: pointer; }
   #pickbar button:disabled { background: #2a3245; color: #6b7488; cursor: default; }
   #pickbar .queued { color: #6fd08c; }
+  #pickbar:has(.full-bar) { flex-wrap: wrap; row-gap: 6px; }
+  #pickbar .full-bar { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; justify-content: center; border-top: 1px solid #222a3a; padding-top: 7px; }
+  .full-bar select, #full select { background: #161b27; color: #e6ebf5; border: 1px solid #2a3245; border-radius: 4px; padding: 4px; font: inherit; margin-left: 4px; }
+  #pickbar .full-bar button, .f-one, #full button { background: #1d2433; color: #dde3ee; border: 1px solid #34405a; border-radius: 4px; padding: 5px 10px; font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; }
+  #pickbar .full-bar button:hover, .f-one:hover, #full button:hover { border-color: #6fd08c; }
+  .f-one { margin-left: 10px; vertical-align: middle; }
+  #full { position: fixed; inset: 0; z-index: 100; background: #000; overflow: hidden; } #full[hidden] { display: none; }
+  #full canvas { position: absolute; image-rendering: pixelated; }
+  #full .f-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; justify-content: center; padding: 9px 14px; background: rgba(12, 15, 22, 0.86); color: #a9b2c4; font-size: 13px; transition: opacity 0.25s; }
+  #full .f-ctl { display: contents; } #full.idle { cursor: none; } #full.idle .f-bar { opacity: 0; pointer-events: none; }
   #pickbar .depth select { margin-left: 6px; background: #161b27; color: #e6ebf5; border: 1px solid #2a3245; border-radius: 4px; padding: 4px; font: inherit; }
   #pickbar .depth { margin-right: 18px; }
   body { padding-bottom: 64px; }

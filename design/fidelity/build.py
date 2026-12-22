@@ -120,6 +120,7 @@ if a.props3t:
     if a.critters: js.append('window.SP_CRITTERS = true;')
 elif a.titles: js.append('window.SP_MODE = "titles";')
 js.append((d / 'page.js').read_text())
+if a.props3t: js.append((d / 'full.js').read_text())  # fullscreen (owner, 2026-12-22): one layer redrawn at the screen's own pixels
 # the props section (props/*.js, owned by the props work): only with --props (settled, off the owner page since 2026-12-21)
 # The props kit (props/0*-3*.js) is always in, since every version's "In the game, new props" pass uses it; each built
 # layer's own props (props/layers/<layer>.js: materials, 4-5 models, a map per version) come with it; the props section

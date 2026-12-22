@@ -98,9 +98,18 @@ function clerk({ M }, state, scale) {
   H.add(shell(0.55, 0.23, 0.38, 0.05, m.grey)); H.children[0].position.copy(V(0, -0.01, -0.03));
   // (K.box bakes its place into the geometry, so a part the tick moves or scales is built about 0 and then placed)
   const eyes = [-1, 1].map((sx) => { const e = box(-0.05, 0.05, -0.048, 0.048, -0.232, -0.214, m.ink); e.position.set(sx * 0.13, 0.108, 0); H.add(e); return e; });
+  // two wire antennae off the head's top, each bent once and ending in a bead (owner, 2026-12-22: "just two wires")
+  const wires = [-1, 1].map((sx) => {
+    const g = new THREE.Group(); g.position.copy(V(sx * 0.13, 0.205, -0.05)); H.add(g);
+    const seg = (x0, y0, x1, y1) => { const d = Math.hypot(x1 - x0, y1 - y0), w = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.014, 0.014, d + 0.012, 6), m.greyD)); w.position.set((x0 + x1) / 2, (y0 + y1) / 2, 0); w.rotation.z = -Math.atan2(x1 - x0, y1 - y0); g.add(w); };
+    seg(0, -0.03, sx * 0.03, 0.13); seg(sx * 0.03, 0.13, sx * 0.11, 0.23);
+    const bead = sh(new THREE.Mesh(new THREE.SphereGeometry(0.026, 8, 6), m.brass)); bead.position.set(sx * 0.11, 0.235, 0); g.add(bead);
+    return { g, sx };
+  });
   G.scale.setScalar(scale);
   return { obj: G, tick: (t) => {
     const s = state(t), walking = s.mode === 'walk';
+    for (const { g, sx } of wires) { g.rotation.z = walking ? 0.1 * Math.sin(t * 28 + sx) : 0.05 * Math.sin(t * 2.2 + sx * 1.4); g.rotation.x = walking ? 0.16 : 0.05 * Math.sin(t * 1.7 + sx); }
     const leg = walking ? Math.floor(t * 9) % 2 : 0;
     // the sprite's feet step one pixel inward and back, in turn
     feet.forEach((f, i) => { const sx = i === 0 ? -1 : 1, in_ = i === 0 ? leg : 1 - leg; f.position.x = sx * (walking ? 0.27 - 0.06 * in_ : 0.27); f.position.y = walking && in_ ? 0.03 : 0; });
@@ -162,7 +171,7 @@ function register(layer, vid, { scale, clerks, courier: cr, labels }) {
     }
   }
   P3.def(ids.clerk, { layer, name: 'Syscall Clerk', game: 'Syscall Clerk', mount: 'roam', count: 3,
-    how: 'The layer’s own critter: a little upright gatekeeper beetle, cyan shell with a brass key-crest on its front, a grey head with two dark eyes; it patrols the floor at a steady trot, its dark feet stepping in and out, and stops to settle and blink.',
+    how: 'The layer’s own critter: a little upright gatekeeper beetle, cyan shell with a brass key-crest on its front, a grey head with two dark eyes and two thin wire antennae; it patrols the floor at a steady trot, its dark feet stepping in and out, and stops to settle and blink.',
     build: ({ M, k }) => clerk({ M }, clerks[k], scale) });
   P3.def(ids.courier, { layer, name: 'Hooded courier', game: 'Dentry Runner', mount: 'roam', count: 1, rare: 3,
     how: 'The rarer critter: a robed courier in a magenta hood with a pale face window, a wax-sealed scroll under one arm; it sits, then hops to its next spot.',

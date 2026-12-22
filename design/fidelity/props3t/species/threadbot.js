@@ -86,6 +86,8 @@ function build({ mats, state, k, scale = 1 }) {
   const vis = [box(-BW / 2 + 0.08, BW / 2 - 0.08, VY0, VY1, -BD / 2 - 0.02, -BD / 2 - 0.008, lit)];
   for (const sx of [-1, 1]) vis.push(box(sx > 0 ? BW / 2 + 0.008 : -BW / 2 - 0.02, sx > 0 ? BW / 2 + 0.02 : -BW / 2 - 0.008, VY0, VY1, -BD / 2 + 0.065, -BD / 2 + 0.035 + WRAP, lit));
   for (const v of vis) { v.userData.noShadow = true; B.add(v); }
+  // two dark eyes on the visor (owner, 2026-12-22: "give it some eyes"); they blink, and narrow while it yields
+  const eyes = [-1, 1].map((sx) => { const e = box(-0.042, 0.042, -0.066, 0.066, -BD / 2 - 0.032, -BD / 2 - 0.016, black); e.position.set(sx * 0.115, (VY0 + VY1) / 2, 0); e.userData.noShadow = true; B.add(e); return e; });
   // the antenna: a socket on the lid, a thin mast, the blinking tip (two lamps, one shown at a time)
   const A = new THREE.Group(); A.position.copy(V(0, BH, 0.04)); B.add(A);
   A.add(box(-0.04, 0.04, -0.01, 0.03, -0.04, 0.04, dark));
@@ -108,6 +110,8 @@ function build({ mats, state, k, scale = 1 }) {
     }
     B.position.y = LEG - sink + bob; B.rotation.x = lean; A.rotation.x = aLean;
     for (const v of vis) v.material = st.mode === 'perch' && st.tau > 0.25 && st.tau < st.D - 0.2 ? dim : lit;
+    const nap = st.mode === 'perch' && st.tau > 0.25 && st.tau < st.D - 0.2, wink = ((t + k * 1.3) % 3.1 + 3.1) % 3.1 < 0.13;
+    for (const e of eyes) e.scale.y = nap ? 0.3 : wink ? 0.15 : 1;
     const on = (Math.floor(t * 5 + k) % 2 + 2) % 2 === 0;                            // the game's blink: floor(t * 5 + phase) % 2
     tips[0].visible = on; tips[1].visible = !on;
   } };

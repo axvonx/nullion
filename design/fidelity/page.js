@@ -12,8 +12,11 @@ const TITLES = window.SP_MODE === 'titles' || PROPS;
 const CRIT = !!window.SP_CRITTERS, THING = CRIT ? 'critter' : 'prop'; // the critters page (build.py --critters): the props page, listing and marking only critters
 const thingsOf = (layer) => P3.of(layer).filter((d) => !CRIT || d.mount === 'roam');
 window.SP_PROP = {}; window.SP_PROP_DAY = {};
-const PFB_KEY = window.SP_CRITTERS ? 'nullion.fidelity.cfeedback.1' : 'nullion.fidelity.pfeedback.1', PROP_THUMB_T = 1.5;
+const PFB_KEY = window.SP_CRITTERS ? 'nullion.fidelity.cfeedback.2' : 'nullion.fidelity.pfeedback.1', PROP_THUMB_T = 1.5;
 const PFB = JSON.parse((() => { try { return localStorage.getItem(PFB_KEY); } catch { return null; } })() ?? '{}'); // layer -> prop id -> { mark, text }
+// what the owner accepted on 2026-12-22 (feedback/critters-2026-12-22.txt) opens accepted
+const CRIT_ACC = {"internet": ["crit-internet", "crit-internet-drone"], "application": ["crit-songbird", "crit-butterfly"], "bytecode": ["crit-bytecode", "crit-opcodebyte"], "runtime": ["crit-helper"], "libraries": ["crit-bookworm"], "linker": ["crit-linker"], "userspace": ["crit-daemon"], "kernel-entry": ["crit-kernel-entry-alt"], "kernel-vfs": ["crit-kernel-entry@kernel-vfs"], "drivers": ["crit-beetle@drivers"], "vmm": ["crit-vmm"], "ring-1": ["r1-wisp", "r1-beetle", "r1-sentinel"], "ept": ["crit-ept"], "ring-2": ["crit-ghost"], "smram": ["crit-smram"], "ring-3": ["crit-mote"], "microcode": ["crit-uarch@microcode"], "uarch": ["crit-uarch"], "rtl": ["crit-rtl"], "cmos": ["crit-cmos", "crit-cmos-pair"], "litho": ["crit-litho"], "bandgap": ["crit-bandgap"], "landauer": ["crit-demon"]}, CRIT_ACC_LAYERS = ["internet", "application", "bytecode", "runtime", "libraries", "vmm", "ring-1", "ring-3", "microcode", "uarch", "rtl", "cmos"];
+if (CRIT) for (const [l, ids] of Object.entries(CRIT_ACC)) for (const id of ids) { PFB[l] ??= {}; PFB[l][id] ??= { mark: 'accept', text: '' }; }
 const TITLE_KEY = 'nullion.fidelity.titles.1', TITLE_MODE_KEY = 'nullion.fidelity.titlemode', CASE_KEY = 'nullion.fidelity.titlecase';
 // the letter case per layer (round 16): scenes that declare titleCase read window.SP_TITLE_CASE through TK.cased
 const CASE_NAMES = { as: 'As designed', upper: 'UPPERCASE', title: 'Title Case', lower: 'lowercase' };
@@ -86,14 +89,29 @@ const lum3 = (r, g, b) => 0.3 * r + 0.59 * g + 0.11 * b;
 function visPre(canvas, mask, v) {
   if (!mask && !v.mute) return;
   if (!v.mute && !v.lift && !v.pop) return;
-  const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, W, H), d = img.data;
-  for (let i = 0; i < W * H; i++) {
+  const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, W, H);
+  visPreData(img.data, W * H, mask, v); g.putImageData(img, 0, 0);
+}
+function visPreData(d, n, mask, v) {
+  if (!v.mute && !(mask && (v.lift || v.pop))) return;
+  for (let i = 0; i < n; i++) {
     const p = i * 4, r = d[p], gg = d[p + 1], b = d[p + 2], L = lum3(r, gg, b);
     if (!mask?.[i]) { if (v.mute) { d[p] = r + (L - r) * v.mute; d[p + 1] = gg + (L - gg) * v.mute; d[p + 2] = b + (L - b) * v.mute; } continue; }
     const k = 1 + v.pop, m = 1 + v.lift;
     d[p] = Math.min(255, (L + (r - L) * k) * m); d[p + 1] = Math.min(255, (L + (gg - L) * k) * m); d[p + 2] = Math.min(255, (L + (b - L) * k) * m);
   }
-  g.putImageData(img, 0, 0);
+}
+/** Add a W x H x 3 field to a finer frame, blended between its pixels. scale(i): the share a finer pixel takes. */
+function addSmooth(d, w, h, a, scale) {
+  const fn = typeof scale === 'function' ? scale : null, X0 = new Int32Array(w), AX = new Float32Array(w);
+  for (let x = 0; x < w; x++) { const fx = Math.max(0, Math.min(W - 1.001, ((x + 0.5) * W) / w - 0.5)); X0[x] = fx | 0; AX[x] = fx - X0[x]; }
+  for (let y = 0; y < h; y++) {
+    const fy = Math.max(0, Math.min(H - 1.001, ((y + 0.5) * H) / h - 0.5)), y0 = fy | 0, ay = fy - y0;
+    for (let x = 0; x < w; x++) {
+      const j = (y0 * W + X0[x]) * 3, ax = AX[x], p = (y * w + x) * 4, k = fn ? fn(y * w + x) : scale;
+      for (let c = 0; c < 3; c++) { const q = (a[j + c] * (1 - ax) + a[j + 3 + c] * ax) * (1 - ay) + (a[j + W * 3 + c] * (1 - ax) + a[j + W * 3 + 3 + c] * ax) * ay; if (q) d[p + c] = d[p + c] + q * k; }
+    }
+  }
 }
 const BKS = new Map();
 const bkernel = (sigma) => { const q = Math.round(sigma * 10); if (!BKS.has(q)) { const r = Math.ceil(sigma * 3), k = []; let s = 0; for (let i = -r; i <= r; i++) { const x = Math.exp(-(i * i) / (2 * sigma * sigma)); k.push(x); s += x; } BKS.set(q, { r, k: k.map((x) => x / s) }); } return BKS.get(q); };
@@ -121,6 +139,32 @@ function visPost(canvas, mask, v) {
       if (n < 0) continue;
       const col = v.oc === 'dark' ? [10, 12, 18] : v.oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
       for (let c = 0; c < 3; c++) d[i * 4 + c] = d[i * 4 + c] + (col[c] - d[i * 4 + c]) * v.outline;
+    }
+  }
+  g.putImageData(img, 0, 0);
+}
+/** visPost for a finer frame: the glow is the same size in the picture, so it is blurred at the game's size and blended
+ * up; the outline is `width` of the finer pixels. */
+function visPostHi(canvas, mask, v, width) {
+  const w = canvas.width, h = canvas.height, g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, w, h), d = img.data;
+  if (v.bloom > 0) {
+    const BK = bkernel(v.radius), a = new Float32Array(W * H * 3), b = new Float32Array(W * H * 3), n = new Uint16Array(W * H);
+    for (let y = 0; y < h; y++) { const yy = Math.floor((y * H) / h) * W; for (let x = 0; x < w; x++) { const j = yy + Math.floor((x * W) / w), i = y * w + x; n[j]++; if (mask[i]) { const s = mask[i] === 2 ? v.critter : 1; for (let c = 0; c < 3; c++) a[j * 3 + c] += (d[i * 4 + c] / 255) * s; } } }
+    for (let j = 0; j < W * H; j++) for (let c = 0; c < 3; c++) a[j * 3 + c] /= n[j];
+    const pass = (src, dst, dx, dy) => { for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { let r0 = 0, g0 = 0, b0 = 0;
+      for (let k = -BK.r; k <= BK.r; k++) { const xx = x + k * dx, yy = y + k * dy; if (xx < 0 || yy < 0 || xx >= W || yy >= H) continue; const j = (yy * W + xx) * 3, q = BK.k[k + BK.r]; r0 += src[j] * q; g0 += src[j + 1] * q; b0 += src[j + 2] * q; }
+      const i = (y * W + x) * 3; dst[i] = r0; dst[i + 1] = g0; dst[i + 2] = b0; } };
+    pass(a, b, 1, 0); pass(b, a, 0, 1);
+    addSmooth(d, w, h, a, (i) => (mask[i] ? 0.37 : 1) * v.bloom * 255);
+  }
+  if (v.outline > 0 && width > 0) {
+    const src = d.slice();
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const i = y * w + x; if (mask[i]) continue;
+      let n = -1; for (let r = 1; r <= width && n < 0; r++) { if (x + r < w && mask[i + r]) n = i + r; else if (x >= r && mask[i - r]) n = i - r; else if (y + r < h && mask[i + r * w]) n = i + r * w; else if (y >= r && mask[i - r * w]) n = i - r * w; }
+      if (n < 0) continue;
+      const col = v.oc === 'dark' ? [10, 12, 18] : v.oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
+      for (let c = 0; c < 3; c++) d[i * 4 + c] += (col[c] - d[i * 4 + c]) * v.outline;
     }
   }
   g.putImageData(img, 0, 0);
@@ -665,8 +709,39 @@ function layerSection(host, layer, ids) {
   let visible = false;
   new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe(viewer);
   const animating = () => visible && st.t === null && st.stage !== 'today' && STAGE[st.stage].flags.motion;
+  /** The same picture as paint() for the props page, drawn w pixels wide (fullscreen, owner 2026-12-22): the scene is
+   * rendered at that size, then graded, lit up and outlined there. Returns { canvas, fx (a canvas to lay over it, or null) }.
+   * Libraries is engine.js's and has one size, the game's. */
+  function paintHi(t, w, o) {
+    if (st.stage !== 'p3') throw new Error(`${st.id}: fullscreen draws the props page only`);
+    const r = R[st.id], P = r.sc.thumbs[st.shot];
+    if (w <= W || layer === 'libraries') { paint(t); return { canvas: cv, fx: fxv }; }
+    const G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, live = !gradePlain(G);
+    let hi; T3.setScale(w / W);
+    try { r.draw('p3', P, t); hi = T3.lastHi(); } finally { T3.setScale(1); }
+    if (!hi || hi.w !== w) throw new Error(`${st.id}: asked for a ${w}-wide frame, got ${hi?.w}`);
+    const { h } = hi, d = hi.data, md = r.main.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, W, H).data, v = visFor(layer);
+    // what the scene painted over the game-size frame after the render, added to the finer one, smoothed
+    const dl = new Float32Array(W * H * 3); let any = false;
+    for (let i = 0; i < W * H; i++) for (let c = 0; c < 3; c++) { const q = md[i * 4 + c] - hi.lo[i * 4 + c]; if (q) { dl[i * 3 + c] = q; any = true; } }
+    if (any) addSmooth(d, w, h, dl, 1);
+    visPreData(d, w * h, hi.prop, v);
+    const c = (r.hiCv ??= document.createElement('canvas')); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; r.hiPal = null; }
+    const g = c.getContext('2d', { willReadFrequently: true }); g.putImageData(new ImageData(d, w, h), 0, 0);
+    if (live) { // the colours the grade snaps back to: all those drawn so far at this size (a new array only when one is new, so its lookup is kept)
+      const pal = (r.hiPal ??= { set: new Set(), arr: [] }), n0 = pal.set.size; let last = -1;
+      for (let i = 0; i < w * h; i++) { const q = (d[i * 4] << 16) | (d[i * 4 + 1] << 8) | d[i * 4 + 2]; if (q !== last) { pal.set.add(q); last = q; } }
+      if (pal.set.size !== n0) pal.arr = [...pal.set].map((q) => [(q >> 16) & 255, (q >> 8) & 255, q & 255]);
+      const mat = matFor(st.shot, { ramp: r.F.ramp, names: r.names }); let ramp = null;
+      if (mat) { ramp = new Int16Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) ramp[y * w + x] = mat.ramp[Math.floor((y * H) / h) * W + Math.floor((x * W) / w)]; }
+      gradeSize(w, h); try { applyGrade(c, G, { t, mask: null, palette: pal.arr, mat: mat && { ramp, names: mat.names } }); } finally { gradeSize(W, H); }
+    }
+    if (hi.prop) visPostHi(c, hi.prop, v, o.outline);
+    P3FX.post(layer, c, hi.fx);
+    return { canvas: c, fx: null };
+  }
   return {
-    R, st, show, renderGrade, repaint: () => paint(st.t ?? 0),
+    R, st, show, renderGrade, paintHi, repaint: () => paint(st.t ?? 0),
     refreshProps: () => { if (PROPS) { renderProps(); visRender(); } }, // the thumbnails again (visibility changed)
     /** for the checker: the last grade's regions and notes, and the material map the scoped effects used */
     gradeDebug: () => ({ grade: lastGrade, mat: lastMat && { ramp: lastMat.ramp.slice(), names: lastMat.names } }),
@@ -761,7 +836,7 @@ function pickList() {
 }
 // per-layer feedback: { mark: 'accept' | 'changes' | null, text }; in memory (Lavish's sandbox has no storage), mirrored
 // to localStorage when the page has it
-const FEEDBACK_KEY = CRIT ? 'nullion.fidelity.cfeedback-layer.1' : PROPS ? 'nullion.fidelity.pfeedback-layer.1' : TITLES ? 'nullion.fidelity.tfeedback.3' : 'nullion.fidelity.feedback';
+const FEEDBACK_KEY = CRIT ? 'nullion.fidelity.cfeedback-layer.2' : PROPS ? 'nullion.fidelity.pfeedback-layer.1' : TITLES ? 'nullion.fidelity.tfeedback.3' : 'nullion.fidelity.feedback';
 // Feedback from a round the owner already sent, and that was acted on, is dropped at load: each note carries the round
 // it was written in, and ROUND goes up when a round is answered (so old notes stop being queued again).
 const ROUND = 6; // 4: the descent round (version X), 2026-12-21; 5: version Y, X made richer; 6: Z and the T sketches
@@ -769,6 +844,7 @@ const currentRound = (o) => Object.fromEntries(Object.entries(o).filter(([, f]) 
 const FEEDBACK = currentRound(JSON.parse(lsGet(FEEDBACK_KEY) ?? '{}'));
 // an accepted layer starts on "Accept this", so Queue picks sends it accepted unless the owner changes it
 if (!TITLES) for (const [l, c] of Object.entries(SETTLED)) if (c.mark === 'accept' && !FEEDBACK[l]) FEEDBACK[l] = { mark: 'accept', text: '', round: ROUND };
+if (CRIT) for (const l of CRIT_ACC_LAYERS) FEEDBACK[l] ??= { mark: 'accept', text: '', round: ROUND };
 function feedbackOf(layer) { return FEEDBACK[layer] ?? { mark: null, text: '' }; }
 function setFeedback(layer, f) {
   if (![null, 'accept', 'changes'].includes(f.mark) || typeof f.text !== 'string') throw new Error(`feedback for ${layer}: ${JSON.stringify(f)}`);
@@ -808,7 +884,7 @@ function visChanged(layers) {
   clearTimeout(visTimer); visTimer = setTimeout(() => { for (const l of visPend) window.SP_LAYERS[l]?.refreshProps(); visPend.clear(); }, 600);
   renderPickBar();
 }
-const visSig = () => [visPage(), Object.keys(window.SP_LAYERS).map((l) => visOwn(l)), lsGet(FXPICK_KEY)];
+const visSig = () => [window.SP_FULL?.get(), visPage(), Object.keys(window.SP_LAYERS).map((l) => visOwn(l)), lsGet(FXPICK_KEY)];
 // ---- in-world indicators (props3t-fx.js): the options for each trigger, played on the layers; the picks are queued
 /** What a trigger plays on in a layer: the prop or critter shown alone, else from the day's mix the biggest prop (or the
  * first critter) in view; null when the view has none of that kind. */
@@ -847,6 +923,7 @@ function queueProps() {
   const own = Object.keys(window.SP_LAYERS).filter((l) => visOwn(l));
   const fp = fxPicks(); text += `\nIn-world indicators: ` + Object.entries(P3FX.TRIGGERS).map(([k, tr]) => `${tr.name.toLowerCase()}: ${fp[k] ? tr.options[fp[k]].name.toLowerCase() : 'not picked'}`).join('; ');
   text += `\nVisibility, the page: ${visText(visPage())}` + own.map((l) => `\n- ${LAYER_NAMES[l] ?? l}, its own: ${visText(visOwn(l))}`).join('');
+  if (window.SP_FULL) text += `\nFullscreen: ${window.SP_FULL.text()}`;
   for (const l of pl) {
     text += `\n${l.name} (the mix seen on day ${l.day}):`;
     for (const [m, nm] of [['changes', 'Change'], ['accept', 'Accepted'], [null, 'Not marked']]) {
@@ -856,7 +933,7 @@ function queueProps() {
     const f = fl.find((x) => x.layer === l.layer); if (f) text += `\n- The layer${f.mark !== 'note' ? ` (${FB_NAME[f.mark].toLowerCase()})` : ''}${f.text ? ': ' + f.text : ''}`;
   }
   if (!window.lavish?.queuePrompt) { pickBar.querySelector('.queued').textContent = 'Lavish is not connected: open this page in the Lavish session'; return; }
-  window.lavish.queuePrompt(text, { tag: 'props', text, queueKey: 'picks', element: pickBar, data: { indicators: fxPicks(), visibility: { page: visPage(), layers: Object.fromEntries(own.map((l) => [l, visOwn(l)])) }, props: pl, feedback: fl.map((f) => ({ layer: f.layer, mark: f.mark, text: f.text })) } });
+  window.lavish.queuePrompt(text, { tag: 'props', text, queueKey: 'picks', element: pickBar, data: { indicators: fxPicks(), fullscreen: window.SP_FULL?.get() ?? null, visibility: { page: visPage(), layers: Object.fromEntries(own.map((l) => [l, visOwn(l)])) }, props: pl, feedback: fl.map((f) => ({ layer: f.layer, mark: f.mark, text: f.text })) } });
   queuedSig = JSON.stringify([pl, fl, visSig()]); renderPickBar();
 }
 function queueTitles() {
@@ -933,6 +1010,7 @@ function runOne(i) {
   try { timed(j.name, j.fn); } catch (e) { console.error(e); window.SP_ERRORS.push(`job: ${e.message}`); }
 }
 function runJobs() {
+  if (window.SP_FULL_ON) { jobTimer = setTimeout(runJobs, 300); return; } // fullscreen has the machine to itself
   jobTimer = null; const t0 = performance.now();
   while (JOBS.length && performance.now() - t0 < JOB_SLICE) {
     let bi = 0, bp = Infinity; JOBS.forEach((j, i) => { const p = j.prio(); if (p < bp) { bp = p; bi = i; } });
@@ -987,6 +1065,7 @@ window.SP_BUILD_ALL = () => { for (const d of document.querySelectorAll('details
 const lastPaint = {};
 function loop(now) {
   requestAnimationFrame(loop);
+  if (window.SP_FULL_ON) return; // full.js paints the one layer showing
   let pick = null, oldest = Infinity;
   for (const [layer, b] of Object.entries(window.SP_LAYERS)) {
     if (!b.animating()) continue;

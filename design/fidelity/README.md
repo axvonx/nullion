@@ -9,3 +9,7 @@ Ring −1, their visibility and in-world indicators). The owner's picks are `SET
 Not included: the reference images (third-party, mixed licences; each version's `refs.json` keeps title, author,
 licence and source URL), built pages (`index.html`, `out/`, `assets/`) and superseded versions (`archive/`). So
 `build.py` cannot run from here without those images.
+
+Refreshed 2026-12-22 (critters, second pass): `full.js` (the fullscreen prototype: each layer redrawn at a finer pixel
+size), the size-independent critter fixes, and `ideas/` with `critter-ideas.html` (five proposed critters, sketches only;
+the sprites come from `ideas/shoot.mjs`, and its reference pictures are linked on the page, not stored here).

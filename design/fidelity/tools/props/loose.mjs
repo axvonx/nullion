@@ -3,7 +3,7 @@
 // BREAK=1 moves one part away first: the test must then fail. Exit 1 on a loose part, an error, or a layer with no critter.
 import { open } from './cdp.mjs';
 const [page, only] = process.argv.slice(2);
-const DETACHED = { 'crit-jit': [7] }; // parts that are detached in the game's sprite: the JIT ember's trailing spark
+const DETACHED = ['crit-jit', 'crit-demon']; // species with parts apart on purpose (userData.detached): the JIT ember's trailing spark (as in the game's sprite), the Maxwell demon's splash
 const P = await open(page); let fail = 0;
 try {
   await P.ev(`(window.SP_DRAIN(), 1)`);
@@ -29,15 +29,16 @@ try {
         for (let s = 0; s < 24; s++) { const t = s * 1.0417 + 0.13; got.tick?.(t);
           if (${process.env.BREAK ? 1 : 0}) { const ms = G.getObjectsByProperty('isMesh', true); ms[ms.length - 1].position.y += 9; }
           G.updateMatrixWorld(true);
-          const vis = []; (function w(o) { if (!o.visible) return; if (o.isInstancedMesh) out.inst++; else if (o.isMesh) vis.push(o); o.children.forEach(w); })(G);
+          const vis = []; (function w(o) { if (!o.visible) return; if (o.isInstancedMesh) out.inst++; else if (o.isMesh && o.userData.detached) out.apart = 1; else if (o.isMesh) vis.push(o); o.children.forEach(w); })(G);
           const size = new THREE.Box3().setFromObject(G).getSize(new V3()).length(), lim = size * 0.01, X = vis.map((m) => ({ ...tris(m), b: new THREE.Box3().setFromObject(m, true) }));
           out.parts = Math.max(out.parts, vis.length);
           const touch = (a, b) => X[a].b.clone().expandByScalar(lim).intersectsBox(X[b].b) && (cross(X[a], X[b]) || cross(X[b], X[a]) || inside(X[a], X[b]) || inside(X[b], X[a]) || gap(X[a], X[b], lim) <= lim);
+          if (!X.length) continue; // wholly gone at this moment (the demon under the disk)
           let big = 0; X.forEach((x, i) => { if (x.b.getSize(new V3()).length() > X[big].b.getSize(new V3()).length()) big = i; });
           const seen = new Set([big]), todo = [big]; while (todo.length) { const i = todo.pop(); for (let j = 0; j < X.length; j++) if (!seen.has(j) && touch(i, j)) { seen.add(j); todo.push(j); } }
           for (let j = 0; j < X.length; j++) if (!seen.has(j)) { const key = k + '/' + j; if (!out.bad[key]) { let g = Infinity; for (const i of seen) g = Math.min(g, gap(X[i], X[j], 0)); out.bad[key] = { t: +t.toFixed(1), pct: +(100 * g / size).toFixed(1), times: 0 }; } out.bad[key].times++; } } }
       return JSON.stringify(out); })()`));
-    for (const key of Object.keys(r.bad ?? {})) if (DETACHED[id]?.includes(+key.split('/')[1])) delete r.bad[key];
+    if (r.apart && !DETACHED.includes(id)) { console.log(layer, id, 'marks parts as detached but is not on the list'); fail = 1; }
     if (r.err || r.inst || Object.keys(r.bad).length) fail = 1;
     console.log(layer, id, r.err ?? `${r.n} x ${r.parts} parts${r.inst ? ' INSTANCED NOT TESTED' : ''}`, r.bad && Object.keys(r.bad).length ? 'LOOSE ' + JSON.stringify(r.bad).slice(0, 600) : 'ok');
   }
