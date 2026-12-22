@@ -740,6 +740,13 @@
    "redirect": true,
    "to": "Fork (system call)"
   },
+  "INT 0x80": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "System call"
+  },
   "IO scheduling class": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -917,6 +924,20 @@
    "redirect": true,
    "to": "Exec (system call)"
   },
+  "fast userspace mutex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "file control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "fork operation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -947,12 +968,33 @@
    "redirect": false,
    "to": null
   },
+  "klogctl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ntp_adjtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "process fork": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Fork (system call)"
+  },
+  "restartable sequences": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "secure computing": {
    "disambiguation": true,
@@ -983,6 +1025,13 @@
    "to": null
   },
   "sys_write": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "uffd": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],

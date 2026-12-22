@@ -1169,3 +1169,22 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PowerPC 5000 (suggested: heisenbug) — Mostly automotive flash microcontrollers
 - SpursEngine (suggested: heisenbug) — SpursEngine is a Cell-derived stream coprocessor, not a general CPU.
 - Xeon Phi (suggested: leak) — Intel product line or brand, like Pentium; generations are separate answers
+
+## 2026-12-22
+
+- Alpha 21264E (suggested: heisenbug) — Cancelled derivative, never sold as a commercial product
+- Alpha 21364A (suggested: race) — Cancelled EV79 derivative, never shipped
+- Alpha EV3 (suggested: heisenbug) — Pre-production test chip, never sold
+- CP3-F (suggested: heisenbug) — Olympia processor system precursor to F8, not a sold single chip
+- Mostek MK3870 | Mostek 3870 (suggested: heisenbug) — Single-chip F8 microcomputer with on-chip ROM/RAM: a microcontroller.
+- Motorola MC88120 (suggested: heisenbug) — Planned chip, never sold as a commercial product.
+- Motorola MC88300 (suggested: heisenbug) — Under development only, never shipped commercially.
+- NS16016 (suggested: heisenbug) — Announced NS16000 variant, never shipped.
+- NS32732 (suggested: heisenbug) — Semi-mythical successor, apparently never shipped as a product
+- Novix NC6016 (suggested: heisenbug) — Planned chip that never entered production
+- PowerPC 603q (suggested: heisenbug) — Cancelled design, never shipped
+- PowerPC 615 (suggested: heisenbug) — Cancelled, never shipped
+- PowerPC 750VX (suggested: heisenbug) — Rumored, unconfirmed chip, never shown to exist
+- PowerPC 750VXe (suggested: heisenbug) — Planned follow-up chip that was never released or sold.
+- RCA CDP1804 (suggested: heisenbug) — On-chip ROM, RAM and timer make it a microcontroller.
+- Western Digital MCP-1600 (suggested: race) — Multi-chip CPU set; the scope requires a single-chip processor

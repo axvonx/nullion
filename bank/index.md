@@ -184,7 +184,7 @@
 | arcade-system-board | Name an arcade system board | hardware-security-history | draft | 82 | 81 | 5 |
 | arm-core | Name an ARM core | hardware-security-history | approved | 140 | 139 | 2 |
 | arm-instruction | Name an ARM instruction | hardware-security-history | draft | 543 | 542 | 0 |
-| black-computing-pioneer | Name a Black pioneer in computing | hardware-security-history | approved | 67 | 66 | 3 |
+| black-computing-pioneer | Name a Black pioneer in computing | hardware-security-history | approved | 73 | 72 | 4 |
 | block-cipher | Name a block cipher | hardware-security-history | approved | 115 | 114 | 1 |
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | approved | 89 | 88 | 0 |
 | bootloader | Name a bootloader | hardware-security-history | approved | 70 | 69 | 2 |
@@ -221,7 +221,7 @@
 | hardware-flaw | Name a hardware defect or design flaw | hardware-security-history | draft | 11 | 11 | 3 |
 | hispanic-latino-computing-pioneer | Name a Hispanic or Latino computing pioneer | hardware-security-history | approved | 52 | 51 | 4 |
 | historical-cipher | Name a historical cipher | hardware-security-history | approved | 154 | 153 | 74 |
-| home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | approved | 286 | 284 | 5 |
+| home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | approved | 308 | 306 | 11 |
 | hypervisor | Name a hypervisor | hardware-security-history | approved | 96 | 94 | 3 |
 | ibm-computer | Name an IBM computer | hardware-security-history | draft | 253 | 251 | 2 |
 | instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 248 | 246 | 10 |
@@ -232,7 +232,7 @@
 | logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
 | malware-family | Name a famous piece of malware (like WannaCry or Stuxnet) | hardware-security-history | approved | 1219 | 1217 | 8 |
 | memory-technology | Name a computer memory technology | hardware-security-history | approved | 131 | 128 | 10 |
-| microprocessor | Name a microprocessor | hardware-security-history | approved | 608 | 606 | 35 |
+| microprocessor | Name a microprocessor | hardware-security-history | approved | 843 | 841 | 66 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 2342 | 2341 | 174 |
 | personal-computer-1970s | Name a personal computer from the 1970s | hardware-security-history | draft | 68 | 67 | 8 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 72 | 71 | 2 |
@@ -263,11 +263,11 @@
 | architectural-pattern | Name an architectural pattern | languages-tools | approved | 154 | 152 | 0 |
 | basic-keyword | Name a BASIC keyword | languages-tools | draft | 145 | 144 | 0 |
 | benchmarking-tool | Name a benchmarking tool | languages-tools | retired | 178 | 176 | 0 |
-| bug | Name a type of bug | languages-tools | approved | 134 | 110 | 0 |
+| bug | Name a type of bug | languages-tools | approved | 136 | 112 | 1 |
 | bug-tracker | Name a bug tracker | languages-tools | approved | 86 | 85 | 4 |
 | build-tool | Name a build tool | languages-tools | approved | 98 | 97 | 1 |
 | c-stdlib-function | Name a C standard library function | languages-tools | draft | 266 | 265 | 0 |
-| ci-service | Name a continuous integration service | languages-tools | approved | 88 | 87 | 0 |
+| ci-service | Name a continuous integration service | languages-tools | approved | 97 | 96 | 0 |
 | cms | Name a CMS or website builder | languages-tools | approved | 248 | 247 | 5 |
 | code-formatter | Name a code formatter | languages-tools | approved | 232 | 231 | 3 |
 | code-smell | Name a code smell | languages-tools | approved | 126 | 125 | 0 |
@@ -366,7 +366,7 @@
 | linux-network-interface-type | Name a Linux network interface type | os-systems | approved | 68 | 67 | 0 |
 | linux-perf-event | Name a Linux perf event | os-systems | approved | 64 | 63 | 0 |
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | approved | 196 | 194 | 2 |
-| linux-system-call | Name a Linux system call | os-systems | approved | 521 | 519 | 0 |
+| linux-system-call | Name a Linux system call | os-systems | approved | 544 | 542 | 0 |
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 242 | 232 | 14 |
 | lock | Name a type of lock | os-systems | approved | 125 | 19 | 2 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
@@ -374,7 +374,7 @@
 | memory-allocator | Name a memory allocator | os-systems | approved | 60 | 59 | 0 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 65 | 63 | 1 |
 | microsoft-api | Name a Microsoft API or framework | os-systems | draft | 160 | 159 | 1 |
-| monitoring-system | Name a monitoring system | os-systems | approved | 309 | 308 | 28 |
+| monitoring-system | Name a monitoring system | os-systems | approved | 325 | 324 | 27 |
 | network-protocol | Name a network protocol | os-systems | approved | 1299 | 1297 | 51 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 2235 | 2213 | 7 |

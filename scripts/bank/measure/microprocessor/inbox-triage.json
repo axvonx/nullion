@@ -21,6 +21,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "Fairchild 9440 Microflame, a single-chip Nova-compatible CPU"
+  },
+  {
+   "first_why": "Fairchild 9440 Microflame is a real CPU, but a bare number is hard to type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Fairchild 9440 Microflame, a single-chip Nova-compatible CPU"
   }
  ],
  "A100/A110": [
@@ -34,6 +44,44 @@
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
    "why": "Model numbers of the Stealey processor"
+  },
+  {
+   "first_why": "Paired part numbers for Intel Stealey chips; codename unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel Stealey",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Model numbers of the Stealey processor"
+  }
+ ],
+ "AMD Am29005": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Am29005 is a real AMD 29K-family processor."
+  }
+ ],
+ "AMD Am29035": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Am29035 is a real AMD 29K-family processor."
+  }
+ ],
+ "AMD Am29040": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Am29040 is a real AMD 29K-family processor."
   }
  ],
  "AMD Am292xx": [
@@ -58,12 +106,55 @@
    "why": "AMD Am9080 is a named second-source 8080 microprocessor."
   }
  ],
+ "AMD Castle Peak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Castle Peak is a named AMD Threadripper processor codename, like Cezanne."
+  }
+ ],
+ "AMD Cezanne": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cezanne is a named AMD codename; scope cites it as accepted."
+  }
+ ],
+ "AMD Chagall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Chagall is a named AMD Threadripper codename, like Castle Peak."
+  }
+ ],
+ "AMD Colfax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Colfax is a named AMD Threadripper design codename."
+  }
+ ],
  "AMD EPYC 7002 series (Rome)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
    "why": ""
   }
  ],
@@ -74,6 +165,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 7003X series (Milan-X)": [
@@ -82,6 +180,13 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
    "why": ""
   }
  ],
@@ -92,6 +197,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 9004X series (Genoa-X)": [
@@ -101,6 +213,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 9005 series (Turin)": [
@@ -109,6 +228,13 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
    "why": ""
   }
  ],
@@ -123,6 +249,44 @@
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
    "why": "Dense Zen 5c variant of Turin"
+  },
+  {
+   "first_why": "Zen 5c-based Epyc variant; unclear if a separate design or a brand line.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AMD Turin",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Dense Zen 5c variant of Turin"
+  }
+ ],
+ "AMD Fire Range": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Fire Range is a named AMD processor codename."
+  }
+ ],
+ "AMD Granite Ridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Granite Ridge is a named AMD processor codename."
+  }
+ ],
+ "AMD Hawk Point": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Hawk Point is a named AMD processor codename."
   }
  ],
  "AMD Interlagos (Bulldozer)": [
@@ -131,6 +295,13 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
    "why": ""
   }
  ],
@@ -154,6 +325,17 @@
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
    "why": "List heading for the K10 microarchitecture"
+  },
+  {
+   "first_why": "Heading for K10 family; K10 may be an answer, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AMD K10",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "List heading for the K10 microarchitecture"
   }
  ],
  "AMD K6-2P": [
@@ -169,12 +351,64 @@
    "why": "Mobile variant of K6-2"
   }
  ],
+ "AMD Krackan Point": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Krackan Point is a named AMD processor codename."
+  }
+ ],
+ "AMD Matisse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Matisse is a named AMD processor codename."
+  }
+ ],
+ "AMD Mendocino": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Mendocino is a named AMD processor codename."
+  }
+ ],
+ "AMD Piledriver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Piledriver is a named AMD microarchitecture, like Skylake."
+  }
+ ],
+ "AMD Pinnacle Ridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Pinnacle Ridge is a named AMD processor codename."
+  }
+ ],
  "AMD Ryzen 1000 series (Summit Ridge)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
    "why": ""
   }
  ],
@@ -185,6 +419,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
   }
  ],
  "AMD Ryzen 7035 series (Rembrandt-R)": [
@@ -193,6 +434,13 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
    "why": ""
   }
  ],
@@ -203,6 +451,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
   }
  ],
  "AMD Ryzen 9000 series (Granite Ridge)": [
@@ -211,6 +466,13 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
    "why": ""
   }
  ],
@@ -221,6 +483,58 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  }
+ ],
+ "AMD Storm Peak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Storm Peak is a named AMD Threadripper codename."
+  }
+ ],
+ "AMD Strix Halo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Strix Halo is a named AMD processor codename, sibling of Strix Point."
+  }
+ ],
+ "AMD Summit Ridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Summit Ridge is a named AMD processor codename."
+  }
+ ],
+ "AMD Vermeer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Vermeer is a named AMD processor codename."
+  }
+ ],
+ "AMD Whitehaven": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Whitehaven is a named AMD Threadripper codename."
   }
  ],
  "AMD Zacate": [
@@ -230,6 +544,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "AMD APU codename, like accepted Temash."
+  }
+ ],
+ "AMD Zen 3+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Zen 3+ is a named AMD microarchitecture, sibling of Zen."
   }
  ],
  "AMD Élan": [
@@ -242,6 +565,280 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "x86 embedded processor family with full 486-class CPU core"
+  },
+  {
+   "first_why": "Élan is an embedded x86 SoC/microcontroller family; scope boundary unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "x86 embedded processor family with full 486-class CPU core"
+  }
+ ],
+ "ARM Cortex-A57": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cortex-A57 is a named Arm core design, like Cortex-A53."
+  }
+ ],
+ "ARM Cortex-A7 MPCore": [
+  {
+   "of": "ARM Cortex-A7",
+   "outcome": "left: alias of 'ARM Cortex-A7', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cortex-A7 MPCore is the multicore configuration of the Cortex-A7."
+  }
+ ],
+ "ARM Cortex-A73": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cortex-A73 is a named Arm core, like Cortex-A53."
+  }
+ ],
+ "ARM Cortex-A76": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cortex-A76 is a named Arm core, like Cortex-A53."
+  }
+ ],
+ "ARM Cortex-A77": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cortex-A77 is a named Arm core, like Cortex-A53."
+  }
+ ],
+ "ARM Cortex-A8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cortex-A8 is a named Arm core, like Cortex-A53."
+  }
+ ],
+ "ARM Cortex-A9": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cortex-A9 is a named Arm core, like Cortex-A53."
+  }
+ ],
+ "ARM Cortex-A9 MPCore": [
+  {
+   "of": "ARM Cortex-A9",
+   "outcome": "left: alias of 'ARM Cortex-A9', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cortex-A9 MPCore is the multicore configuration of the Cortex-A9."
+  }
+ ],
+ "ARM3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "ARM3 is a real ARM processor chip."
+  }
+ ],
+ "AT&T WE32100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "WE32100 is AT&T's 32-bit microprocessor, a named chip."
+  }
+ ],
+ "Alpha 21066": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Alpha 21066 is a real DEC Alpha chip, like Alpha 21064."
+  }
+ ],
+ "Alpha 21066A": [
+  {
+   "first_why": "Variant of 21066 with its own name; may be a separate chip or alias.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Alpha 21066",
+   "outcome": "left: alias of 'Alpha 21066', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-cost shrink variant of the 21066 family, not a separate design"
+  }
+ ],
+ "Alpha 21068": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Alpha 21068 is a real DEC Alpha chip."
+  }
+ ],
+ "Alpha 21068A": [
+  {
+   "first_why": "Variant of 21068; separate chip or alias uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Alpha 21068",
+   "outcome": "left: alias of 'Alpha 21068', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of 21068/21066A line, same design"
+  }
+ ],
+ "Alpha 21164PC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Alpha 21164PC is a distinct DEC Alpha chip, also known as PCA56."
+  }
+ ],
+ "Alpha 21264A": [
+  {
+   "first_why": "21264A (EV67) is a shrink of 21264; separate or alias unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Alpha 21264",
+   "outcome": "aliased to Alpha 21264",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "EV67 die shrink of the 21264"
+  }
+ ],
+ "Alpha 21264B": [
+  {
+   "first_why": "21264B is a development of 21264; separate or alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Alpha 21264",
+   "outcome": "aliased to Alpha 21264",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Higher-clock development of the 21264"
+  }
+ ],
+ "Alpha 21264C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct 21264 derivative with codename EV68CB; real chip."
+  }
+ ],
+ "Alpha 21264D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real faster 21264 derivative made by IBM."
+  }
+ ],
+ "Alpha 21264E": [
+  {
+   "first_why": "Cancelled derivative, never sold; membership unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cancelled derivative, never sold as a commercial product"
+  }
+ ],
+ "Alpha 21364A": [
+  {
+   "first_why": "Cancelled EV79 derivative; never shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cancelled EV79 derivative, never shipped"
+  }
+ ],
+ "Alpha EV3": [
+  {
+   "first_why": "Test chip codename, prototype only, not sold.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Pre-production test chip, never sold"
+  }
+ ],
+ "Alpha EV4": [
+  {
+   "of": "Alpha 21064",
+   "outcome": "aliased to Alpha 21064",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "EV4 is the codename of the 21064."
+  }
+ ],
+ "Alpha EV45": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "EV45 is the Alpha 21064A, a distinct real chip."
+  }
+ ],
+ "Alpha EV68CB": [
+  {
+   "of": "Alpha 21264C",
+   "outcome": "left: alias of 'Alpha 21264C', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "EV68CB is the codename of the 21264C."
+  }
+ ],
+ "Alpha EV7z": [
+  {
+   "of": "Alpha 21364",
+   "outcome": "aliased to Alpha 21364",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "EV7z is a faster speed variant of the EV7/21364."
   }
  ],
  "Baikal": [
@@ -267,6 +864,29 @@
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
    "why": "Tablet variant of the Bay Trail design"
+  },
+  {
+   "first_why": "Variant of Bay Trail; Bay Trail itself isn't confirmed in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Bay Trail",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Tablet variant of the Bay Trail design"
+  }
+ ],
+ "CP3-F": [
+  {
+   "first_why": "Olympia processor system; unclear if a named single-chip CPU.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Olympia processor system precursor to F8, not a sold single chip"
   }
  ],
  "Cascades": [
@@ -281,6 +901,105 @@
    "why": "Pentium III Xeon core codename"
   }
  ],
+ "Cyrix 486DLC": [
+  {
+   "of": "Cyrix Cx486DLC",
+   "outcome": "left: alias of 'Cyrix Cx486DLC', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Same chip, shortened name."
+  }
+ ],
+ "Cyrix 6x86L": [
+  {
+   "of": "Cyrix 6x86",
+   "outcome": "aliased to Cyrix 6x86",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-power variant of the 6x86."
+  }
+ ],
+ "Cyrix 6x86MX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct Cyrix 6x86MX processor line."
+  }
+ ],
+ "Cyrix Cx486": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Cyrix 486-class CPU family."
+  }
+ ],
+ "Cyrix Cx486DLC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Cyrix chip, 386-pin-compatible 486-class CPU."
+  }
+ ],
+ "Cyrix Cx486SLC/e": [
+  {
+   "of": "Cyrix Cx486SLC",
+   "outcome": "aliased to Cyrix Cx486SLC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Power-managed variant of the Cx486SLC."
+  }
+ ],
+ "Cyrix Cx486SLC2": [
+  {
+   "of": "Cyrix Cx486SLC",
+   "outcome": "aliased to Cyrix Cx486SLC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Clock-doubled variant of the Cx486SLC."
+  }
+ ],
+ "Cyrix Cx486SRx2": [
+  {
+   "first_why": "Variant of a different Cyrix line; unclear sibling.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Cyrix Cx486SLC",
+   "outcome": "aliased to Cyrix Cx486SLC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Clock-doubled upgrade variant of the Cx486SLC line"
+  }
+ ],
+ "Cyrix M1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Cyrix core used in 6x86 chips."
+  }
+ ],
+ "Cyrix MII": [
+  {
+   "of": "Cyrix 6x86MX",
+   "outcome": "left: alias of 'Cyrix 6x86MX', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "MII is a rebrand of the 6x86MX."
+  }
+ ],
  "DEC MCP-1600": [
   {
    "first_why": "MCP-1600 is a multi-chip LSI-11 set, not clearly single-chip.",
@@ -291,6 +1010,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "Named LSI-11 microprocessor chipset; multi-chip sets like IMP-16 are accepted"
+  }
+ ],
+ "Data General mN601": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Data General microNOVA single-chip CPU."
   }
  ],
  "ELVEES Multicore": [
@@ -315,6 +1043,79 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "Axis CPU chip family that runs Linux"
+  },
+  {
+   "first_why": "Embedded SoC series with a CRIS core; microcontroller status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Axis CPU chip family that runs Linux"
+  }
+ ],
+ "Exponential x704": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Exponential PowerPC processor."
+  }
+ ],
+ "Fairchild 3850": [
+  {
+   "of": "Fairchild F8",
+   "outcome": "aliased to Fairchild F8",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "3850 is the F8's CPU chip."
+  }
+ ],
+ "Fairchild 9440": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Fairchild single-chip 9900-style processor."
+  }
+ ],
+ "Ferranti F200-L": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Ferranti CPU, successor to F100-L."
+  }
+ ],
+ "GTE G65SC102": [
+  {
+   "first_why": "Described as a co-processor; role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MOS 6502",
+   "outcome": "aliased to 6502",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "GTE 65SC02-family variant of the 6502"
+  }
+ ],
+ "GTE G65SC12": [
+  {
+   "first_why": "6502 variant by GTE; may be a variant of 6502.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MOS 6502",
+   "outcome": "aliased to 6502",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "GTE CMOS 6502 variant"
   }
  ],
  "Gemini Lake": [
@@ -324,6 +1125,270 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "Named Intel Goldmont Plus SoC codename, like Skylake."
+  }
+ ],
+ "General Instrument 8000": [
+  {
+   "of": "Fairchild F8",
+   "outcome": "aliased to Fairchild F8",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "GI 8000 was the F8 design marketed by GI."
+  }
+ ],
+ "HP PA-7100LC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real HP PA-RISC processor derived from 7100."
+  }
+ ],
+ "HP PA-7150": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real improved PA-7100 chip released 1994."
+  }
+ ],
+ "HR5000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real 64-bit microprocessor named HR5000."
+  }
+ ],
+ "Harris RTX 2001": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Harris Forth processor variant."
+  }
+ ],
+ "Harris RTX 2010": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Harris RTX processor with I/O and FPU."
+  }
+ ],
+ "Harris RTX 4000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real 32-bit Harris RTX processor."
+  }
+ ],
+ "HiSilicon Hi1610": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named HiSilicon Arm server CPU."
+  }
+ ],
+ "HiSilicon Hi1612": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named HiSilicon Arm server CPU."
+  }
+ ],
+ "HiSilicon K3V2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Application-class Arm SoC, like accepted Apple M1."
+  }
+ ],
+ "HiSilicon Kirin 8000": [
+  {
+   "first_why": "Mobile SoC; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named mobile SoC with application-class CPU; scope admits such SoCs"
+  }
+ ],
+ "HiSilicon Kirin 820": [
+  {
+   "first_why": "Mobile SoC; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named mobile SoC with application-class CPU; scope admits such SoCs"
+  }
+ ],
+ "HiSilicon Kirin 9000": [
+  {
+   "first_why": "Mobile SoC; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named 5 nm mobile SoC with application-class CPU"
+  }
+ ],
+ "HiSilicon Kirin 9000S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Huawei phone SoC with application-class CPU, like Apple M1."
+  }
+ ],
+ "HiSilicon Kirin 9010": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Kirin SoC with application-class CPU."
+  }
+ ],
+ "HiSilicon Kirin 9020": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Kirin SoC with application-class CPU."
+  }
+ ],
+ "HiSilicon Kirin 9030": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Kirin SoC, announced November 2025."
+  }
+ ],
+ "HiSilicon Kirin 9050 Pro": [
+  {
+   "first_why": "Announced after my knowledge; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Wikipedia names it as an announced Kirin SoC, 2026"
+  }
+ ],
+ "HiSilicon Kirin 920": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Kirin SoC with Cortex-A15/A7 CPU."
+  }
+ ],
+ "HiSilicon Kirin 960": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Kirin SoC, application-class CPU."
+  }
+ ],
+ "HiSilicon Kirin 980": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Kirin SoC, application-class CPU."
+  }
+ ],
+ "HiSilicon Kirin 985": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Kirin SoC, application-class CPU."
+  }
+ ],
+ "HiSilicon Kirin 990": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Kirin SoC, application-class CPU."
+  }
+ ],
+ "HiSilicon Kunpeng 916": [
+  {
+   "of": "Huawei Kunpeng 916",
+   "outcome": "aliased to Huawei Kunpeng 916",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Same chip under HiSilicon naming."
+  }
+ ],
+ "HiSilicon Kunpeng 920": [
+  {
+   "of": "Huawei Kunpeng 920",
+   "outcome": "aliased to Huawei Kunpeng 920",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Same chip under HiSilicon naming."
+  }
+ ],
+ "HiSilicon Kunpeng 920B": [
+  {
+   "first_why": "Kunpeng 920B naming and details unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct fifth-generation Kunpeng server processor (Hi1630)"
+  }
+ ],
+ "HiSilicon Kunpeng 950": [
+  {
+   "first_why": "Kunpeng 950 claim 'announced in 2019' looks doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real sixth-generation Kunpeng server CPU; date error irrelevant"
   }
  ],
  "Hitachi SuperH SH-1 / SH-2": [
@@ -337,6 +1402,110 @@
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
    "why": "Combined entry; SH-2 is the main named chip"
+  },
+  {
+   "first_why": "Combined two-chip entry; SuperH is embedded RISC, so microcontroller status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hitachi SH-2",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Combined entry; SH-2 is the main named chip"
+  }
+ ],
+ "Honeywell 29KII": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named CPU based on AMD 29050."
+  }
+ ],
+ "Hudson Soft HuC6280A": [
+  {
+   "first_why": "Revision of HuC6280; whether separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hudson Soft HuC6280",
+   "outcome": "aliased to Hudson Soft HuC6280",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Slight revision of the HuC6280"
+  }
+ ],
+ "IBM 386SLC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real IBM x86 CPU, documented on Wikipedia."
+  }
+ ],
+ "IBM 486DLC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real IBM Blue Lightning 486 CPU."
+  }
+ ],
+ "IBM 486SLC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real IBM x86 CPU."
+  }
+ ],
+ "IBM 486SLC2": [
+  {
+   "first_why": "Clock-doubled variant of 486SLC; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "IBM 486SLC",
+   "outcome": "left: alias of 'IBM 486SLC', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Clock-doubled version of IBM 486SLC"
+  }
+ ],
+ "IBM 486SLC3": [
+  {
+   "first_why": "Variant of 486DLC with 16-bit bus; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "IBM 486SLC",
+   "outcome": "left: alias of 'IBM 486SLC', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Clock-tripled version of IBM 486SLC"
+  }
+ ],
+ "IBM A10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real IBM PowerPC AS processor, Cobra."
+  }
+ ],
+ "IBM A25": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real IBM PowerPC AS processor, Muskie."
   }
  ],
  "IBM RAD6000": [
@@ -346,6 +1515,120 @@
    "verdict": "reject",
    "when": "2026-12-18 02:01 UTC",
    "why": "RAD6000 is a radiation-hardened computer, not a single chip."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real radiation-hardened single-chip POWER CPU."
+  }
+ ],
+ "IDT 79RV5000": [
+  {
+   "first_why": "IDT part-number name for R5000; could be alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MIPS R5000",
+   "outcome": "aliased to MIPS R5000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "IDT second-source part name for the R5000"
+  }
+ ],
+ "IDT R3041": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named R3000-family MIPS chip."
+  }
+ ],
+ "IDT R3051": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named R3000-family MIPS chip."
+  }
+ ],
+ "IDT R3052": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named R3000-family MIPS chip."
+  }
+ ],
+ "IDT R3071": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named R3000-family MIPS chip."
+  }
+ ],
+ "IDT R3081": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named R3000-family MIPS chip."
+  }
+ ],
+ "IDT R4600": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named 64-bit MIPS microprocessor, Orion."
+  }
+ ],
+ "IDT R4640": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named R4600-family MIPS chip."
+  }
+ ],
+ "IDT R4650": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named R4600-family MIPS chip."
+  }
+ ],
+ "IDT R4700": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named MIPS chip, Orion derivative."
+  }
+ ],
+ "IDT RV4700": [
+  {
+   "first_why": "Low-voltage variant of R4700; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "R4700",
+   "outcome": "left: alias of 'R4700', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "3.3 V low-voltage variant of the R4700"
   }
  ],
  "IXP1200": [
@@ -360,6 +1643,63 @@
    "why": "Named StrongARM-based network processor chip"
   }
  ],
+ "Intel 486GX": [
+  {
+   "first_why": "486 variant; may be SKU-level",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel 80486",
+   "outcome": "aliased to 80486",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-power i486 variant at SKU level"
+  }
+ ],
+ "Intel 80200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Standalone XScale processor."
+  }
+ ],
+ "Intel 80219": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Standalone XScale processor."
+  }
+ ],
+ "Intel 80302": [
+  {
+   "first_why": "i960 I/O processor with integrated peripherals; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "i960 I/O processor part number"
+  }
+ ],
+ "Intel 80303": [
+  {
+   "first_why": "i960 I/O processor with integrated peripherals; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "i960 I/O processor part number"
+  }
+ ],
  "Intel 80386EX": [
   {
    "of": "Intel 80386",
@@ -368,6 +1708,259 @@
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
    "why": "Embedded variant of the 80386."
+  }
+ ],
+ "Intel 80960CF": [
+  {
+   "first_why": "i960CF part; embedded, may alias an i960 answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Speed/feature variant part of the i960 family"
+  }
+ ],
+ "Intel 80960HA": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Speed-grade variant of the i960 family"
+  }
+ ],
+ "Intel 80960HD": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960HT": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960JA": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960JC": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960JD": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960JF": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960JS": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960JT": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960KA": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960KB": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960MC": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960MX": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960RD": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960RM": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960RN": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960RP": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960RS": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960SA": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960SB": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80960XA": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family"
+  }
+ ],
+ "Intel 80C86": [
+  {
+   "of": "Intel 8086",
+   "outcome": "aliased to 8086",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "CMOS version of the 8086"
+  }
+ ],
+ "Intel 960MC": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family, different naming"
+  }
+ ],
+ "Intel 960MX": [
+  {
+   "of": "Intel i960",
+   "outcome": "aliased to i960",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the i960 family, different naming"
   }
  ],
  "Intel AZ210": [
@@ -394,6 +1987,15 @@
    "why": "Product line brand, not one design"
   }
  ],
+ "Intel Avoton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Atom server processor codename, like Carrizo"
+  }
+ ],
  "Intel Bonnell / Saltwell": [
   {
    "outcome": "rejected",
@@ -403,6 +2005,36 @@
    "why": "Two microarchitectures combined into one string; not a single answer."
   }
  ],
+ "Intel Briarwood": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Atom processor codename"
+  }
+ ],
+ "Intel CE 2110": [
+  {
+   "first_why": "Media SoC on XScale; processor versus SoC unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named XScale-based media SoC chip (Olo River) with application CPU"
+  }
+ ],
+ "Intel Cedarview": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Atom processor codename"
+  }
+ ],
  "Intel Celeron (Tualatin)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -410,6 +2042,374 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  }
+ ],
+ "Intel Centerton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Atom server processor family codename"
+  }
+ ],
+ "Intel Conroe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Intel Core 2 processor codename"
+  }
+ ],
+ "Intel Denverton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Atom server SoC codename with full application-class CPU"
+  }
+ ],
+ "Intel Devil's Canyon": [
+  {
+   "first_why": "Haswell refresh codename; possibly a variant rather than a design",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Haswell",
+   "outcome": "aliased to Haswell",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Codename for unlocked Haswell refresh parts, not separate design"
+  }
+ ],
+ "Intel Diamondville": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Atom processor codename"
+  }
+ ],
+ "Intel IOP303": [
+  {
+   "first_why": "XScale I/O processor part number; role unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct Intel I/O processor chip with its own datasheet"
+  }
+ ],
+ "Intel IOP310": [
+  {
+   "first_why": "XScale I/O processor part number; role unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale-based I/O processor chip"
+  }
+ ],
+ "Intel IOP315": [
+  {
+   "first_why": "XScale I/O processor part number; role unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale-based I/O processor chip"
+  }
+ ],
+ "Intel IOP321": [
+  {
+   "first_why": "XScale I/O processor part number; role unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct single-chip XScale I/O processor"
+  }
+ ],
+ "Intel IOP331": [
+  {
+   "first_why": "XScale I/O processor part number; role unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale I/O processor chip"
+  }
+ ],
+ "Intel IOP332": [
+  {
+   "first_why": "XScale I/O processor part number; role unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale I/O processor chip"
+  }
+ ],
+ "Intel IOP333": [
+  {
+   "first_why": "XScale I/O processor part number; role unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale I/O processor chip"
+  }
+ ],
+ "Intel IOP341": [
+  {
+   "first_why": "XScale-based I/O processor; support chip or processor unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale I/O processor chip"
+  }
+ ],
+ "Intel IOP342": [
+  {
+   "first_why": "XScale-based I/O processor; support chip or processor unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Dual-core XScale I/O processor chip"
+  }
+ ],
+ "Intel IOP348": [
+  {
+   "first_why": "XScale-based I/O processor; support chip or processor unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale I/O processor chip with SAS"
+  }
+ ],
+ "Intel IXC1100": [
+  {
+   "first_why": "XScale network processor; scope fit unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named XScale control-plane processor chip"
+  }
+ ],
+ "Intel IXP2850": [
+  {
+   "first_why": "Network processor, not clearly a general CPU",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Network processor with XScale general-purpose core, named chip"
+  }
+ ],
+ "Intel IXP425": [
+  {
+   "first_why": "XScale network processor SoC; scope fit unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named XScale network processor SoC with application CPU"
+  }
+ ],
+ "Intel Lincroft": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Atom codename, like Skylake"
+  }
+ ],
+ "Intel PXA210": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale application processor chip"
+  }
+ ],
+ "Intel PXA250": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Intel's first-generation XScale application processor"
+  }
+ ],
+ "Intel PXA255": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA250",
+   "outcome": "left: alias of 'Intel PXA250', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Renamed C0 revision of the PXA250"
+  }
+ ],
+ "Intel PXA260": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct stand-alone XScale processor chip"
+  }
+ ],
+ "Intel PXA261": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA260",
+   "outcome": "left: alias of 'Intel PXA260', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PXA260 variant with stacked memory"
+  }
+ ],
+ "Intel PXA262": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA260",
+   "outcome": "left: alias of 'Intel PXA260', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PXA260 variant with stacked memory"
+  }
+ ],
+ "Intel PXA263": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA260",
+   "outcome": "left: alias of 'Intel PXA260', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PXA260 variant with stacked memory"
+  }
+ ],
+ "Intel PXA270": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale application processor chip"
+  }
+ ],
+ "Intel PXA271": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA27x",
+   "outcome": "left: alias of 'Intel PXA27x', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Memory-stacked package variant of the PXA27x XScale processor"
+  }
+ ],
+ "Intel PXA272": [
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA27x",
+   "outcome": "left: alias of 'Intel PXA27x', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Package or memory variant of the PXA27x XScale processor"
+  }
+ ],
+ "Intel PXA800F": [
+  {
+   "first_why": "Baseband SoC with XScale core; scope fit unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct codenamed XScale cellular SoC (Manitoba) with an application-class core"
+  }
+ ],
+ "Intel Parker Ridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Intel Atom codename"
   }
  ],
  "Intel Penryn-3M": [
@@ -445,6 +2445,13 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
   }
  ],
  "Intel Rangeley": [
@@ -456,6 +2463,94 @@
    "why": "Named Intel Atom C2000 SoC codename."
   }
  ],
+ "Intel RapidCAD": [
+  {
+   "first_why": "Repackaged 486DX; variant, not clearly separate chip",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct Intel product with its own article in the x86 microprocessors category"
+  }
+ ],
+ "Intel Silverthorne": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Atom core codename"
+  }
+ ],
+ "Intel Snow Ridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Intel Atom codename"
+  }
+ ],
+ "Intel Stealey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Intel low-power CPU codename"
+  }
+ ],
+ "Intel i486DX4": [
+  {
+   "first_why": "486 variant; may be separate chip or alias of 80486",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel 80486",
+   "outcome": "aliased to 80486",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Clock-tripled variant of the 486"
+  }
+ ],
+ "Intel i860 XP": [
+  {
+   "first_why": "i860 implementation; may be alias of i860",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Second-generation i860 chip (N11), a distinct implementation"
+  }
+ ],
+ "Intel i860 XR": [
+  {
+   "first_why": "i860 implementation; may be alias of i860",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "First i860 implementation (N10), a distinct chip"
+  }
+ ],
+ "Intersil IM6120": [
+  {
+   "first_why": "Upgraded 6100 successor; separate chip or alias unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct upgraded PDP-8-on-a-chip successor to the 6100"
+  }
+ ],
  "Itanium 2 (McKinley)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -463,6 +2558,31 @@
    "verdict": "not asked",
    "when": "2026-12-18 02:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:39 UTC",
+   "why": ""
+  }
+ ],
+ "KL1807VM3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Soviet MicroVAX 78032 clone with own designation"
+  }
+ ],
+ "KR1847VM286": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Soviet 80286 clone with own designation"
   }
  ],
  "Kyoto": [
@@ -473,6 +2593,36 @@
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
    "why": "Same AMD codename without vendor prefix."
+  }
+ ],
+ "LSI Logic CW4003": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named LSI Logic MIPS processor core"
+  }
+ ],
+ "LSI Logic LR3000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named LSI Logic R3000-based processor"
+  }
+ ],
+ "LSI Logic LR33000": [
+  {
+   "first_why": "Embedded control variant; may be microcontroller-like",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct LSI MIPS processor chip with caches, not a microcontroller"
   }
  ],
  "LatticeMico8": [
@@ -510,6 +2660,199 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "MC68340 is a named 68000-family integrated processor, called a microprocessor."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Motorola MC68340 is an integrated 68K-family processor, a named chip."
+  }
+ ],
+ "MCY7880": [
+  {
+   "first_why": "Polish 8080 clone; part number or chip unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel 8080",
+   "outcome": "aliased to 8080",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Polish clone of the 8080, same design"
+  }
+ ],
+ "MHB8080A": [
+  {
+   "first_why": "Czech 8080 clone; part number or chip unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel 8080",
+   "outcome": "aliased to 8080",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Czechoslovak clone of the 8080, same design"
+  }
+ ],
+ "MIPS R2000A": [
+  {
+   "first_why": "Improved R2000 revision; variant or separate chip unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MIPS R2000",
+   "outcome": "aliased to MIPS R2000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Improved revision of the R2000"
+  }
+ ],
+ "MIPS R4300i": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named MIPS chip, used in Nintendo 64"
+  }
+ ],
+ "MIPS R4700": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named QED MIPS processor"
+  }
+ ],
+ "MIPS R5000A": [
+  {
+   "first_why": "Revision of R5000; variant unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MIPS R5000",
+   "outcome": "aliased to MIPS R5000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Revision of the R5000"
+  }
+ ],
+ "MIPS R5900": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named MIPS CPU core of PlayStation 2"
+  }
+ ],
+ "MOS 6501": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real distinct MOS chip, 6800-socket compatible predecessor of the 6502."
+  }
+ ],
+ "MOS 6503": [
+  {
+   "first_why": "Pin-reduced 6502 package variant; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MOS 6502",
+   "outcome": "aliased to 6502",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "28-pin package variant of the 6502 die"
+  }
+ ],
+ "MOS 6504": [
+  {
+   "first_why": "Pin-reduced 6502 package variant; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MOS 6502",
+   "outcome": "aliased to 6502",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "28-pin package variant of the 6502 die"
+  }
+ ],
+ "MOS 6505": [
+  {
+   "first_why": "Pin-reduced 6502 package variant; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MOS 6502",
+   "outcome": "aliased to 6502",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "28-pin package variant of the 6502 die"
+  }
+ ],
+ "MOS 7501": [
+  {
+   "first_why": "6510/8502-family variant; distinct answer is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "MOS 6510",
+   "outcome": "aliased to MOS Technology 6510",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Wikipedia describes it as a 6510 variant"
+  }
+ ],
+ "MOS 8500": [
+  {
+   "first_why": "HMOS 6510 variant; distinct answer is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "MOS 6510",
+   "outcome": "aliased to MOS Technology 6510",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "HMOS version of the 6510"
+  }
+ ],
+ "MOS 8501": [
+  {
+   "first_why": "6510/8502-family variant; distinct answer is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "MOS 6510",
+   "outcome": "aliased to MOS Technology 6510",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Wikipedia describes it as a 6510 variant"
+  }
+ ],
+ "MOS Technology 6501": [
+  {
+   "of": "MOS 6501",
+   "outcome": "left: alias of 'MOS 6501', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Same chip under the full vendor name."
+  }
+ ],
+ "MOS Technology 6503": [
+  {
+   "of": "MOS 6503",
+   "outcome": "left: alias of 'MOS 6503', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Same chip under the full vendor name."
   }
  ],
  "MOS Technology 6505": [
@@ -523,6 +2866,152 @@
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
    "why": "Reduced-pinout package variant of the 6502"
+  }
+ ],
+ "MPC7448": [
+  {
+   "first_why": "PowerPC G4 part number; part numbers are out but it is a distinct chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct PowerPC G4 chip; its MPC number is its model name"
+  }
+ ],
+ "MPC8610": [
+  {
+   "first_why": "SoC part number with integrated graphics; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct e600 host processor chip"
+  }
+ ],
+ "MPC8640": [
+  {
+   "first_why": "e600 part number; borderline under the part-number rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct e600 processor chip"
+  }
+ ],
+ "MPC8640D": [
+  {
+   "first_why": "Dual-core e600 part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MPC8640",
+   "outcome": "left: alias of 'MPC8640', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Dual-core variant of the MPC8640"
+  }
+ ],
+ "MPC8641": [
+  {
+   "first_why": "e600 part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct e600 processor chip"
+  }
+ ],
+ "MPC8641D": [
+  {
+   "first_why": "Dual-core e600 part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MPC8641",
+   "outcome": "left: alias of 'MPC8641', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Dual-core variant of the MPC8641"
+  }
+ ],
+ "Marvell PXA300": [
+  {
+   "first_why": "XScale phone SoC part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale application processor chip (Monahans), not a speed SKU."
+  }
+ ],
+ "Marvell PXA310": [
+  {
+   "first_why": "XScale phone SoC part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale application processor chip in the PXA3xx line."
+  }
+ ],
+ "Marvell PXA320": [
+  {
+   "first_why": "XScale phone SoC part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct XScale application processor chip, shipped in volume."
+  }
+ ],
+ "Marvell PXA930": [
+  {
+   "first_why": "Sheeva-core phone SoC part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Sheeva-based application processor chip (Tavor line)."
+  }
+ ],
+ "Marvell PXA935": [
+  {
+   "first_why": "Sheeva-core phone SoC part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Sheeva-based application processor chip, distinct from PXA930."
+  }
+ ],
+ "Marvell PXA940": [
+  {
+   "first_why": "ARMv7 phone SoC part number; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "ARMv7 single-core application processor chip, released 2010."
   }
  ],
  "Merrifield": [
@@ -543,6 +3032,54 @@
    "why": "Named Intel Atom SoC codename."
   }
  ],
+ "Mostek MK3870": [
+  {
+   "first_why": "F8 variant with on-chip memory, close to a microcontroller.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Single-chip F8 microcomputer with on-chip ROM/RAM: a microcontroller."
+  }
+ ],
+ "Mostek MK3880": [
+  {
+   "of": "Zilog Z80",
+   "outcome": "aliased to Z80",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Mostek second-source Z80."
+  }
+ ],
+ "Motorola 6808": [
+  {
+   "first_why": "Defective-RAM 6802 relabel; barely its own chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola MC6802",
+   "outcome": "left: alias of 'Motorola MC6802', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "A 6802 with its RAM disabled, sold under another number."
+  }
+ ],
+ "Motorola 68SEC000": [
+  {
+   "first_why": "Static-core 68000 variant; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 68000",
+   "outcome": "aliased to 68000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Static-core variant of the 68000."
+  }
+ ],
  "Motorola DragonBall": [
   {
    "first_why": "68000-based chip that Wikipedia calls a microcontroller; the property test is unclear.",
@@ -552,6 +3089,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
+   "why": "68k-based application CPU of Palm PDAs, without on-chip flash"
+  },
+  {
+   "first_why": "68000-based chip that Wikipedia calls a microcontroller; the property test is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
    "why": "68k-based application CPU of Palm PDAs, without on-chip flash"
   }
  ],
@@ -567,6 +3114,307 @@
    "why": "ECL bit-slice family, not a single-chip CPU"
   }
  ],
+ "Motorola MC68012": [
+  {
+   "first_why": "Obscure 68000 variant; separate answer is debatable.",
+   "found_n": 4,
+   "judge": "opus",
+   "of": "Motorola 68010",
+   "outcome": "aliased to Motorola 68010",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "68010 variant with extra address lines, covered in the 68010 article."
+  }
+ ],
+ "Motorola MC6802": [
+  {
+   "first_why": "6800 with on-chip RAM and clock; distinct chip or variant is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct 6800-family chip with on-chip clock and RAM, released 1977."
+  }
+ ],
+ "Motorola MC68EC000": [
+  {
+   "first_why": "Low-cost 68000 variant; separate answer is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Motorola 68000",
+   "outcome": "aliased to 68000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-cost variant of the 68000."
+  }
+ ],
+ "Motorola MC68EC020": [
+  {
+   "first_why": "Low-cost 68020 variant; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 68020",
+   "outcome": "aliased to Motorola 68020",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Reduced-address variant of the 68020."
+  }
+ ],
+ "Motorola MC68EC030": [
+  {
+   "first_why": "Low-cost 68030 variant; separate answer is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Motorola 68030",
+   "outcome": "aliased to Motorola 68030",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the 68030 without an MMU."
+  }
+ ],
+ "Motorola MC68EC060": [
+  {
+   "first_why": "68060 variant without FPU/MMU; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 68060",
+   "outcome": "aliased to Motorola 68060",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the 68060 without FPU and MMU."
+  }
+ ],
+ "Motorola MC68HC000": [
+  {
+   "first_why": "CMOS 68000 variant; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 68000",
+   "outcome": "aliased to 68000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "CMOS version of the 68000."
+  }
+ ],
+ "Motorola MC68HC001": [
+  {
+   "first_why": "CMOS 68008 successor; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 68008",
+   "outcome": "aliased to Motorola 68008",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "CMOS replacement for the 68008."
+  }
+ ],
+ "Motorola MC68LC060": [
+  {
+   "first_why": "68060 variant without FPU; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 68060",
+   "outcome": "aliased to Motorola 68060",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Variant of the 68060 without an FPU."
+  }
+ ],
+ "Motorola MC88100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "First Motorola 88000 CPU, a named commercial microprocessor."
+  }
+ ],
+ "Motorola MC88110": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Motorola 88000 successor CPU, a real named chip."
+  }
+ ],
+ "Motorola MC88110MP": [
+  {
+   "first_why": "Multiprocessor 88110 variant; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 88110",
+   "outcome": "aliased to Motorola 88110",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Multiprocessor variant of the 88110."
+  }
+ ],
+ "Motorola MC88120": [
+  {
+   "first_why": "Planned 88000 chip; unclear whether it shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Planned chip, never sold as a commercial product."
+  }
+ ],
+ "Motorola MC88300": [
+  {
+   "first_why": "Embedded 88000 under development; unclear whether it shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Under development only, never shipped commercially."
+  }
+ ],
+ "NEC V20H": [
+  {
+   "first_why": "V20 improved variant; separate answer is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NEC V20",
+   "outcome": "aliased to NEC V20",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Improved variant of the V20."
+  }
+ ],
+ "NEC V20HL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V20 family chip, low-voltage high-speed variant."
+  }
+ ],
+ "NEC V30HL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V30 family chip, distinct named part."
+  }
+ ],
+ "NEC V30MX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V30 family microprocessor with integrated peripherals."
+  }
+ ],
+ "NEC V30MZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V30 family microprocessor with cache."
+  }
+ ],
+ "NEC V33": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC 80286-class microprocessor."
+  }
+ ],
+ "NEC V33A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V33 variant chip."
+  }
+ ],
+ "NEC V40HL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V40 family chip."
+  }
+ ],
+ "NEC V41": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V30HL-core microprocessor."
+  }
+ ],
+ "NEC V50HL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V50 family chip."
+  }
+ ],
+ "NEC V51": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V30HL-core microprocessor."
+  }
+ ],
+ "NEC V53": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V33-core microprocessor."
+  }
+ ],
+ "NEC V53A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC V53 variant chip."
+  }
+ ],
+ "NEC V80": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC 32-bit V60 series microprocessor."
+  }
+ ],
  "NEC V850": [
   {
    "outcome": "rejected",
@@ -574,6 +3422,330 @@
    "verdict": "reject",
    "when": "2026-12-18 02:01 UTC",
    "why": "V850 is a 32-bit microcontroller family."
+  }
+ ],
+ "NEC VR4200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NEC-marketed R4200 MIPS processor."
+  }
+ ],
+ "NEC VR4300": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NEC VR4300, MIPS chip used in the Nintendo 64."
+  }
+ ],
+ "NEC VR4305": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC MIPS embedded derivative."
+  }
+ ],
+ "NEC VR4310": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NEC MIPS embedded derivative."
+  }
+ ],
+ "NEC VR4400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NEC-marketed R4000 MIPS processor."
+  }
+ ],
+ "NEC VR5000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NEC-marketed R5000 MIPS processor."
+  }
+ ],
+ "NEC μPD780C": [
+  {
+   "first_why": "NEC Z80 second-source; could be alias of Zilog Z80.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z80",
+   "outcome": "aliased to Z80",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NEC second-source Z80 clone."
+  }
+ ],
+ "NG-64": [
+  {
+   "first_why": "Freescale moniker for e5500 core generation; unclear it's a chip name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC e5500",
+   "outcome": "aliased to PowerPC e5500",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Freescale moniker for the e5500 core."
+  }
+ ],
+ "NKK NR4600": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NKK-marketed R4600 MIPS processor."
+  }
+ ],
+ "NKK NR5000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NKK-marketed R5000 MIPS processor."
+  }
+ ],
+ "NS16008": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real National NS16000 family CPU with 8-bit bus."
+  }
+ ],
+ "NS16016": [
+  {
+   "first_why": "Announced NS16000 chip; unclear if it ever shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Announced NS16000 variant, never shipped."
+  }
+ ],
+ "NS16C032": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real low-power CMOS NS16032 variant."
+  }
+ ],
+ "NS32008": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NS32000 family CPU used in products."
+  }
+ ],
+ "NS32016": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NS32000 family CPU, used in Acorn workstation."
+  }
+ ],
+ "NS32132": [
+  {
+   "first_why": "Announced NS32000 successor; unclear if shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NS32000-family multiprocessor-oriented CPU; announced alongside the NS32032, which shipped"
+  }
+ ],
+ "NS32332": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NS32000 family CPU introduced by National."
+  }
+ ],
+ "NS32532": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NS32000 family CPU, 1987."
+  }
+ ],
+ "NS32732": [
+  {
+   "first_why": "Described as semi-mythical, apparently never shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Semi-mythical successor, apparently never shipped as a product"
+  }
+ ],
+ "NS32C016": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real CMOS NS32016 variant."
+  }
+ ],
+ "NS32CG16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NS32000 family chip with BitBLT instructions."
+  }
+ ],
+ "NS32CG160": [
+  {
+   "first_why": "Embedded integrated NS32000 part; may be microcontroller-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named NS32000-family embedded processor chip, not a flash microcontroller"
+  }
+ ],
+ "NS32FV16": [
+  {
+   "first_why": "Embedded video-oriented integrated part; may be microcontroller-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named NS32000-family embedded processor chip, a real product"
+  }
+ ],
+ "NS32FX161": [
+  {
+   "first_why": "Embedded imaging/fax integrated part; may be microcontroller-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named NS32000-family embedded processor chip, a real product"
+  }
+ ],
+ "NS32FX164": [
+  {
+   "first_why": "Embedded imaging/fax integrated part; may be microcontroller-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named NS32000-family embedded processor chip, a real product"
+  }
+ ],
+ "NS32GX32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real NS32532 variant without MMU."
+  }
+ ],
+ "NexGen Nx586": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NexGen Nx586 is a real, commercially sold x86 processor."
+  }
+ ],
+ "NexGen Nx686": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named NexGen design, became AMD K6; named in the sources."
+  }
+ ],
+ "Novix NC4000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Novix NC4000 is a real Forth stack-machine microprocessor."
+  }
+ ],
+ "Novix NC4016": [
+  {
+   "first_why": "NC4000 renamed NC4016; possibly the same chip, so possibly an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Novix NC4000",
+   "outcome": "left: alias of 'Novix NC4000', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Same chip as the NC4000, renamed after release"
+  }
+ ],
+ "Novix NC5016": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "NC5016 was an updated Novix chip that ran at 10 MHz."
+  }
+ ],
+ "Novix NC6016": [
+  {
+   "first_why": "Planned chip that never entered production; not a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Planned chip that never entered production"
   }
  ],
  "OPD Mini Processor": [
@@ -586,6 +3758,81 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "IBM processor listed among early microprocessors"
+  }
+ ],
+ "PMC-Sierra RM5231A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PMC-Sierra RM5231A is a named MIPS microprocessor."
+  }
+ ],
+ "PMC-Sierra RM5261A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PMC-Sierra RM5261A is a named MIPS microprocessor."
+  }
+ ],
+ "POWER2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "IBM POWER2 is a named processor design."
+  }
+ ],
+ "POWER5+": [
+  {
+   "first_why": "POWER5+ is a variant of POWER5; the category may not list it separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "POWER5",
+   "outcome": "aliased to POWER5",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Die-shrink revision of POWER5, covered by its article"
+  }
+ ],
+ "POWER6+": [
+  {
+   "first_why": "POWER6+ is a variant of POWER6; the category may not list it separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "POWER6",
+   "outcome": "aliased to POWER6",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Revision of POWER6, covered by its article"
+  }
+ ],
+ "PWRficient PA6T-1682M": [
+  {
+   "first_why": "Part number of a PWRficient chip; the family name is the likelier answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PWRficient",
+   "outcome": "left: alias of 'PWRficient', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Part number of the PWRficient chip"
+  }
+ ],
+ "Panasonic MN1800A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Panasonic MN1800A is a real 6800-compatible microprocessor."
   }
  ],
  "Panther Lake High Power": [
@@ -623,6 +3870,69 @@
    "why": "Pentium 4 EE is a SKU of a brand ruled out."
   }
  ],
+ "Performance PR3000A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Performance PR3000A is a real MIPS R3000-compatible CPU."
+  }
+ ],
+ "Performance PR3400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Performance PR3400 is a real single-die MIPS CPU."
+  }
+ ],
+ "Philips PR31500": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Philips PR31500 is a named MIPS-based microprocessor."
+  }
+ ],
+ "Philips PR31700": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Philips PR31700 is a named MIPS-based microprocessor."
+  }
+ ],
+ "PowerPC 405": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 405 is a named embedded processor core."
+  }
+ ],
+ "PowerPC 440": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 440 is a named processor core."
+  }
+ ],
+ "PowerPC 450": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 450 is a named processor core, used in Blue Gene/P."
+  }
+ ],
  "PowerPC 5000": [
   {
    "first_why": "Embedded PowerPC series that may be microcontrollers.",
@@ -635,6 +3945,520 @@
    "why": "Mostly automotive flash microcontrollers"
   }
  ],
+ "PowerPC 601v": [
+  {
+   "of": "PowerPC 601",
+   "outcome": "aliased to PowerPC 601",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Lower-voltage variant of the PowerPC 601."
+  }
+ ],
+ "PowerPC 602": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 602 is a distinct named chip."
+  }
+ ],
+ "PowerPC 603e": [
+  {
+   "first_why": "Enhanced 603 variant; may be an alias of the 603.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 603",
+   "outcome": "aliased to PowerPC 603",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Enhanced variant of the 603"
+  }
+ ],
+ "PowerPC 603ev": [
+  {
+   "first_why": "Low-voltage variant of the 603e; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 603",
+   "outcome": "aliased to PowerPC 603",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-voltage 603e variant"
+  }
+ ],
+ "PowerPC 603q": [
+  {
+   "first_why": "Cancelled 603q; not a shipped product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cancelled design, never shipped"
+  }
+ ],
+ "PowerPC 604e": [
+  {
+   "first_why": "Enhanced 604 variant; may be an alias of the 604.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 604",
+   "outcome": "aliased to PowerPC 604",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Enhanced variant of the 604"
+  }
+ ],
+ "PowerPC 604ev": [
+  {
+   "first_why": "Low-voltage variant of the 604e; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 604",
+   "outcome": "aliased to PowerPC 604",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-voltage 604e variant, also called 604r"
+  }
+ ],
+ "PowerPC 615": [
+  {
+   "first_why": "PowerPC 615 was cancelled and never shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cancelled, never shipped"
+  }
+ ],
+ "PowerPC 740": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 740 is a distinct named G3 chip."
+  }
+ ],
+ "PowerPC 740L": [
+  {
+   "first_why": "Lonestar low-power 740 variant; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 740",
+   "outcome": "left: alias of 'PowerPC 740', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-power revision of the 740"
+  }
+ ],
+ "PowerPC 7410": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 7410 'Nitro' is a distinct named G4 chip."
+  }
+ ],
+ "PowerPC 7440": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 7440 is a named G4 chip."
+  }
+ ],
+ "PowerPC 7445": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 7445 is a named G4 chip."
+  }
+ ],
+ "PowerPC 7447": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 7447 'Apollo 7' is a named G4 chip."
+  }
+ ],
+ "PowerPC 7447A": [
+  {
+   "first_why": "Revision of the 7447; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 7447",
+   "outcome": "left: alias of 'PowerPC 7447', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Revision of the 7447"
+  }
+ ],
+ "PowerPC 7447B": [
+  {
+   "first_why": "Frequency revision of the 7447A; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 7447",
+   "outcome": "left: alias of 'PowerPC 7447', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Higher-frequency 7447A revision"
+  }
+ ],
+ "PowerPC 7448": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 7448 'Apollo 8' is a named G4 chip."
+  }
+ ],
+ "PowerPC 745": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 745 is a distinct named G3 chip."
+  }
+ ],
+ "PowerPC 7451": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 7451 'Apollo 6' is a named G4 chip."
+  }
+ ],
+ "PowerPC 7455": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PowerPC 7455 is a named G4 chip."
+  }
+ ],
+ "PowerPC 7457": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named G4 core chip, distinct design."
+  }
+ ],
+ "PowerPC 7457A": [
+  {
+   "first_why": "Revision of 7457; separate answer or alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 7457",
+   "outcome": "left: alias of 'PowerPC 7457', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Revision of the 7457"
+  }
+ ],
+ "PowerPC 750CL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct named IBM chip, evolved 750CXe."
+  }
+ ],
+ "PowerPC 750CX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named chip, codename Sidewinder."
+  }
+ ],
+ "PowerPC 750CXe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named chip, codename Anaconda."
+  }
+ ],
+ "PowerPC 750CXr": [
+  {
+   "first_why": "Cost-reduced 750CXe variant; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 750CX",
+   "outcome": "left: alias of 'PowerPC 750CX', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Cost-reduced 750CXe, itself a 750CX variant"
+  }
+ ],
+ "PowerPC 750FL": [
+  {
+   "first_why": "Low-power 750FX variant; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 750FX",
+   "outcome": "left: alias of 'PowerPC 750FX', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-power version of the 750FX"
+  }
+ ],
+ "PowerPC 750FX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named chip, codename Sahara."
+  }
+ ],
+ "PowerPC 750GL": [
+  {
+   "first_why": "Low-power 750GX variant; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC 750GX",
+   "outcome": "left: alias of 'PowerPC 750GX', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-power version of the 750GX"
+  }
+ ],
+ "PowerPC 750GX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named chip, codename Gobi."
+  }
+ ],
+ "PowerPC 750L": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real IBM chip, codename Lonestar."
+  }
+ ],
+ "PowerPC 750VX": [
+  {
+   "first_why": "Rumored, unconfirmed chip; may not be real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Rumored, unconfirmed chip, never shown to exist"
+  }
+ ],
+ "PowerPC 750VXe": [
+  {
+   "first_why": "Planned follow-up chip, apparently never released.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Planned follow-up chip that was never released or sold."
+  }
+ ],
+ "PowerPC 755": [
+  {
+   "first_why": "Real chip but a 745/755 variant of 750 family.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real shipped PowerPC chip used in iBooks and iMacs."
+  }
+ ],
+ "PowerPC 970FX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Apple G5 90 nm chip, named design."
+  }
+ ],
+ "PowerPC 970GX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named IBM 970 family chip."
+  }
+ ],
+ "PowerPC A2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "IBM A2 core, named processor design."
+  }
+ ],
+ "PowerPC Titan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "AMCC PowerPC Titan, named dual-core chip."
+  }
+ ],
+ "PowerPC e200z0": [
+  {
+   "first_why": "Core mostly used in microcontrollers; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct named core design, like Ibex; it is a core, not an MCU part."
+  }
+ ],
+ "PowerPC e200z1": [
+  {
+   "first_why": "Core mostly used in microcontrollers; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct named e200 core design with its own pipeline."
+  }
+ ],
+ "PowerPC e200z3": [
+  {
+   "first_why": "Core mostly used in microcontrollers; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct named e200 core design with its own pipeline."
+  }
+ ],
+ "PowerPC e200z4": [
+  {
+   "first_why": "Core mostly used in microcontrollers; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct named e200 core design with its own pipeline."
+  }
+ ],
+ "PowerPC e200z6": [
+  {
+   "first_why": "Core mostly used in microcontrollers; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct named e200 core design with its own pipeline."
+  }
+ ],
+ "PowerPC e200z7": [
+  {
+   "first_why": "Core mostly used in microcontrollers; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct named e200 core design with its own pipeline."
+  }
+ ],
+ "PowerPC e300": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Freescale core design, own article."
+  }
+ ],
+ "PowerPC e500": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Freescale core design, own article."
+  }
+ ],
+ "PowerPC e500mc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Freescale core, basis of e5500."
+  }
+ ],
+ "PowerPC e700": [
+  {
+   "first_why": "Rarely used moniker for a core; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC e5500",
+   "outcome": "aliased to PowerPC e5500",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Freescale moniker for the 64-bit core that became the e5500."
+  }
+ ],
  "PowerQUICC": [
   {
    "first_why": "Communications SoC family; Wikipedia calls them microcontrollers.",
@@ -644,6 +4468,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
+   "why": "PowerPC communications processor family with application-class cores"
+  },
+  {
+   "first_why": "Communications SoC family; Wikipedia calls them microcontrollers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
    "why": "PowerPC communications processor family with application-class cores"
   }
  ],
@@ -660,6 +4494,126 @@
    "why": "Cache variant of Prescott"
   }
  ],
+ "QED R4600 Orion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named QED MIPS chip, Orion."
+  }
+ ],
+ "QED R4650": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named QED MIPS chip."
+  }
+ ],
+ "QED R4700 Orion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named QED MIPS chip, Orion."
+  }
+ ],
+ "QED RM5230": [
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "QED RM52xx chip with a 32-bit bus, sold as a microprocessor."
+  }
+ ],
+ "QED RM5231": [
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "QED RM5230",
+   "outcome": "left: alias of 'QED RM5230', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Later variant of the RM5230."
+  }
+ ],
+ "QED RM5260": [
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "QED RM52xx chip with a 64-bit bus, distinct from the RM5230."
+  }
+ ],
+ "QED RM5261": [
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "QED RM5260",
+   "outcome": "left: alias of 'QED RM5260', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Later variant of the RM5260."
+  }
+ ],
+ "QED RM5270": [
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Later RM52xx family chip sold as a microprocessor."
+  }
+ ],
+ "QED RM5271": [
+  {
+   "first_why": "R5000-family model; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "QED RM5270",
+   "outcome": "left: alias of 'QED RM5270', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Later variant of the RM5270."
+  }
+ ],
+ "QED RM7000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named QED MIPS processor family."
+  }
+ ],
+ "QED RM9000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named QED MIPS processor family."
+  }
+ ],
  "QUICC": [
   {
    "first_why": "Communications coprocessor core; unclear if a CPU.",
@@ -670,6 +4624,118 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "MC68360 integrated processor with a CPU32 core and no flash"
+  },
+  {
+   "first_why": "Communications coprocessor core; unclear if a CPU.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "MC68360 integrated processor with a CPU32 core and no flash"
+  }
+ ],
+ "R3400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real Performance Semiconductor MIPS chip."
+  }
+ ],
+ "R3500": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "IDT R3500, a real MIPS R3000-derived microprocessor"
+  }
+ ],
+ "RAD510": [
+  {
+   "first_why": "Described as a system on a chip; SoC test needed",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Rad-hard SoC with an application-class PowerPC CPU."
+  }
+ ],
+ "RAD5510": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "RAD5510 is a single-core RAD5500 radiation-hardened processor"
+  }
+ ],
+ "RAD5515": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "RAD5515 is a single-core RAD5500 radiation-hardened processor"
+  }
+ ],
+ "RAD5545": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "RAD5545 is a quad-core radiation-hardened PowerPC processor"
+  }
+ ],
+ "RAD6000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "IBM RAD6000 is a radiation-hardened RISC microprocessor"
+  }
+ ],
+ "RCA CDP1804": [
+  {
+   "first_why": "CDP1804 has on-chip RAM/timer, close to microcontroller; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "On-chip ROM, RAM and timer make it a microcontroller."
+  }
+ ],
+ "RCA CDP1805": [
+  {
+   "first_why": "CDP1805 has on-chip RAM/timer, close to microcontroller; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "1802 successor CPU without on-chip ROM, sold as a microprocessor."
+  }
+ ],
+ "RCA CDP1806": [
+  {
+   "first_why": "CDP1806 has on-chip RAM/timer, close to microcontroller; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "1802 successor microprocessor with no on-chip memory."
   }
  ],
  "RHPPC": [
@@ -684,6 +4750,19 @@
    "why": "Named radiation-hardened PowerPC 603e processor chip"
   }
  ],
+ "Ricoh 2A07": [
+  {
+   "first_why": "PAL variant of Ricoh 2A03, a 6502 core with audio; variant or distinct",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Ricoh 2A03",
+   "outcome": "aliased to Ricoh 2A03",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "PAL version of the 2A03."
+  }
+ ],
  "Rigel": [
   {
    "first_why": "Bare name; unclear which Rigel processor design.",
@@ -694,6 +4773,53 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "DEC Rigel VAX microprocessor chip"
+  },
+  {
+   "first_why": "Bare name; unclear which Rigel processor design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "DEC Rigel VAX microprocessor chip"
+  }
+ ],
+ "SBP9900": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "SBP9900 is a ruggedized TMS9900 variant, a real named CPU"
+  }
+ ],
+ "SC/MP II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real National SC/MP successor, INS8060."
+  }
+ ],
+ "SE9996": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "SE9996 is a real TMS9995 variant with 16-bit bus"
+  }
+ ],
+ "SGS Z8400": [
+  {
+   "of": "Zilog Z80",
+   "outcome": "aliased to Z80",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "SGS second-source part for the Z80"
   }
  ],
  "SPARClite": [
@@ -703,6 +4829,46 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "Fujitsu SPARClite is a named embedded SPARC processor."
+  }
+ ],
+ "ST5x86": [
+  {
+   "of": "Cyrix 5x86",
+   "outcome": "aliased to Cyrix 5x86",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Licensed rebranding of the Cyrix 5x86"
+  }
+ ],
+ "SW26010P": [
+  {
+   "first_why": "SW26010P is a many-core processor; variant of SW26010",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct successor many-core chip to the SW26010."
+  }
+ ],
+ "SandCraft R5432": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "R5432 is a real MIPS processor designed by SandCraft"
+  }
+ ],
+ "SandCraft SR71000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "SR71000 is a real SandCraft MIPS processor"
   }
  ],
  "Sandy Bridge-EP-8": [
@@ -721,6 +4887,68 @@
    "verdict": "reject",
    "when": "2026-12-18 02:01 UTC",
    "why": "Die configuration variant of Sandy Bridge, like Coffee Lake-R; not a separate answer."
+  }
+ ],
+ "Sharp SM83": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Sharp SM83 is the Game Boy's named CPU core"
+  }
+ ],
+ "SiByte SB-1250": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "SB-1250 is a real SiByte MIPS multicore processor"
+  }
+ ],
+ "Signetics 2650A": [
+  {
+   "first_why": "Revision of Signetics 2650; variant or separate answer",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Signetics 2650",
+   "outcome": "aliased to Signetics 2650",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Yield-improved relayout of the same chip."
+  }
+ ],
+ "Signetics 2650B": [
+  {
+   "first_why": "Revision of Signetics 2650; variant or separate answer",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Signetics 2650",
+   "outcome": "aliased to Signetics 2650",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Revision of the 2650 with two added instructions."
+  }
+ ],
+ "Signetics 68070": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Signetics 68070 is a real 68000-based CPU used in CD-i"
+  }
+ ],
+ "Silverthorne": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Silverthorne is an Intel Atom CPU codename, like Pineview"
   }
  ],
  "Snow Ridge": [
@@ -753,6 +4981,54 @@
    "why": "SpursEngine is a Cell-derived stream coprocessor, not a general CPU."
   }
  ],
+ "StrongARM SA-110": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "StrongARM SA-110 is a real microprocessor"
+  }
+ ],
+ "StrongARM SA-1500": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "StrongARM SA-1500 is a real microprocessor"
+  }
+ ],
+ "T34BM1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "T34BM1 is a Soviet Z80 clone, a real named CPU"
+  }
+ ],
+ "T34VM1": [
+  {
+   "first_why": "T34VM1 is a Soviet U880/Z80 clone; may be alias",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct Soviet Z80-compatible microprocessor product by Angstrem."
+  }
+ ],
+ "TI486SXLC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "TI486SXLC is a real TI 486SLC-type chip"
+  }
+ ],
  "TMS 1000": [
   {
    "outcome": "rejected",
@@ -760,6 +5036,82 @@
    "verdict": "reject",
    "when": "2026-12-18 02:01 UTC",
    "why": "TMS1000 is a microcontroller with on-chip ROM/RAM."
+  }
+ ],
+ "TMS34020": [
+  {
+   "first_why": "TMS34020 is a graphics processor; GPU-like, out-of-scope risk",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "General-purpose 32-bit microprocessor with graphics instructions."
+  }
+ ],
+ "TMS99105": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "TMS99105 is a real TMS9900-family microprocessor"
+  }
+ ],
+ "TMS99110": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "TMS99110 is a real TMS9900-family microprocessor"
+  }
+ ],
+ "TMS99120": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "TMS99120 is a real TMS99000-family microprocessor"
+  }
+ ],
+ "TMS9980": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "TMS9980 is a real 8-bit-bus TMS9900-family microprocessor"
+  }
+ ],
+ "TMS9989": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "TMS9989 is a real military TMS9980 variant"
+  }
+ ],
+ "TMS9995": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "TMS9995 is a real TI microprocessor"
+  }
+ ],
+ "TX486SLC": [
+  {
+   "of": "Cyrix Cx486SLC",
+   "outcome": "aliased to Cyrix Cx486SLC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "TI rebrand of the Cyrix 486SLC"
   }
  ],
  "Texas Instruments TMS1000": [
@@ -807,6 +5159,93 @@
    "why": "Die variant of Tigerton, a stepping- or SKU-level name."
   }
  ],
+ "Toshiba R3900": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Toshiba R3900 is a real MIPS-based processor core"
+  }
+ ],
+ "Toshiba TX4300": [
+  {
+   "of": "R4200",
+   "outcome": "aliased to MIPS R4200",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Toshiba marketing name for the R4300 variant"
+  }
+ ],
+ "Toshiba TX5000": [
+  {
+   "of": "R5000",
+   "outcome": "aliased to MIPS R5000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Toshiba's name for the R5000"
+  }
+ ],
+ "U8000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "U8000 is an East German Z8000 clone, a real named CPU"
+  }
+ ],
+ "U8001": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "East German Z8001 clone, a named single-chip 16-bit CPU."
+  }
+ ],
+ "U8002": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "East German Z8002 clone, a named single-chip 16-bit CPU."
+  }
+ ],
+ "U80601": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "East German 80286 clone with its own designation."
+  }
+ ],
+ "U80701": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "East German MicroVAX 78032 clone with its own designation."
+  }
+ ],
+ "U84C00": [
+  {
+   "first_why": "CMOS Z80 clone designation; may be a variant of U880.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "U880",
+   "outcome": "aliased to U880",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "CMOS version of the East German U880 Z80 clone"
+  }
+ ],
  "Unicore": [
   {
    "first_why": "Unicore is an ISA with processors; may be architecture name.",
@@ -829,6 +5268,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "Intel processor codename on the Intel processors list"
+  },
+  {
+   "first_why": "Disambiguation-only; Intel codename unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Intel processor codename on the Intel processors list"
   }
  ],
  "Vortex86": [
@@ -847,6 +5296,50 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "WDC 65816 is a well-known 16-bit CPU, used in the SNES."
+  },
+  {
+   "first_why": "Two chips combined in one line; 65816 and 65802 are separate processors.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "WDC 65C816",
+   "outcome": "aliased to WDC 65C816",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Combined line; 65816 is the 65C816, and 65802 its pin-compatible variant"
+  }
+ ],
+ "WDC 65C802": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Distinct WDC chip, 65816 variant with 8-bit bus."
+  }
+ ],
+ "WDC 65C832": [
+  {
+   "first_why": "Never released; a real named design but not a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real named WDC 32-bit design with a datasheet; the scope admits unsold designs"
+  }
+ ],
+ "Western Digital MCP-1600": [
+  {
+   "first_why": "Multi-chip set, but scope says single-chip CPU.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Multi-chip CPU set; the scope requires a single-chip processor"
   }
  ],
  "Wolfdale-CL": [
@@ -877,6 +5370,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "RMI XLS multicore MIPS processor family"
+  },
+  {
+   "first_why": "RMI XLS series MIPS multicore; 'series' naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "RMI XLS multicore MIPS processor family"
   }
  ],
  "Xeon Nehalem-EX": [
@@ -889,6 +5392,17 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "alias",
    "when": "2026-12-18 02:01 UTC",
+   "why": "Expandable server variant of Nehalem"
+  },
+  {
+   "first_why": "Nehalem-EX is a real codename but may be a variant of Nehalem.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Nehalem",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
    "why": "Expandable server variant of Nehalem"
   }
  ],
@@ -922,6 +5436,217 @@
    "why": "Zilog Z80182 is an 8-bit microprocessor, a Z80 derivative."
   }
  ],
+ "Zilog Z16C01": [
+  {
+   "first_why": "CMOS Z8000 successor; possibly a variant of Z8000.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z8000",
+   "outcome": "aliased to Z8000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "CMOS version of the Z8000"
+  }
+ ],
+ "Zilog Z16C02": [
+  {
+   "first_why": "CMOS Z8000 successor; possibly a variant of Z8000.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z8000",
+   "outcome": "aliased to Z8000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "CMOS version of the Z8000"
+  }
+ ],
+ "Zilog Z182": [
+  {
+   "first_why": "Mentioned only in passing as a Z80 extension attempt; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Z180-based variant with added peripherals"
+  }
+ ],
+ "Zilog Z320": [
+  {
+   "first_why": "CMOS version of Z80000; possibly a variant of it.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z80000",
+   "outcome": "aliased to Zilog Z80000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "CMOS version of the Z80000"
+  }
+ ],
+ "Zilog Z380": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Real 32-bit Z80-family CPU, named in Zilog docs."
+  }
+ ],
+ "Zilog Z8001": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Z8000 family 16-bit CPU, segmented version."
+  }
+ ],
+ "Zilog Z8002": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named Z8000 family 16-bit CPU, non-segmented version."
+  }
+ ],
+ "Zilog Z8003": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named updated Z8000 family CPU."
+  }
+ ],
+ "Zilog Z8004": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Named updated Z8000 family CPU."
+  }
+ ],
+ "Zilog Z80180": [
+  {
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Original Z180 part number."
+  }
+ ],
+ "Zilog Z80181": [
+  {
+   "first_why": "Z180 variant with peripherals; part number, microcontroller-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Z180 family part with integrated peripherals"
+  }
+ ],
+ "Zilog Z80185": [
+  {
+   "first_why": "Z180 family part number with integrated peripherals.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Z180 family part number variant"
+  }
+ ],
+ "Zilog Z80195": [
+  {
+   "first_why": "Z180 family part number with integrated peripherals.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Z180 family part number variant"
+  }
+ ],
+ "Zilog Z8L180": [
+  {
+   "first_why": "Low-voltage Z180 part number variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-voltage Z180 part number"
+  }
+ ],
+ "Zilog Z8L182": [
+  {
+   "first_why": "Low-voltage Z180 part number variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Low-voltage Z182, a Z180 family variant"
+  }
+ ],
+ "Zilog Z8S180": [
+  {
+   "first_why": "Z180 family part number variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Z180 family part number variant"
+  }
+ ],
+ "Zilog Z8S183": [
+  {
+   "first_why": "Z180 family part number variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Z180 family part number variant"
+  }
+ ],
+ "Zilog Z8S189": [
+  {
+   "first_why": "Z180 family part number variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Zilog Z180",
+   "outcome": "aliased to Z180",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 03:39 UTC",
+   "why": "Z180 family part number variant"
+  }
+ ],
  "μPD707/μPD708": [
   {
    "first_why": "Paired NEC part numbers; unclear if one answer.",
@@ -931,6 +5656,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
+   "why": "Early NEC microprocessor set named by its chips"
+  },
+  {
+   "first_why": "Paired NEC part numbers; unclear if one answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
    "why": "Early NEC microprocessor set named by its chips"
   }
  ],
@@ -943,6 +5678,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (12 more, 6 more flagged); flagged (stayed in the Inbox): ETRAX CRIS (ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.); AMD Élan (Élan is a family of embedded microcontroller-style SoCs (Am386/486-based SC400 etc.), an embedded product line rather than a distinct CPU chip; out as microcontroller/SoC line.); μPD707/μPD708 (Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.); Rigel (Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.); μPD780C/μPD780C-1 (This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.); QUICC (QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.); 9440 (A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.); WDC 65816/65802 (Combined two-chip entry; 65816 and 65802 are separate parts (WDC 65C816 has its own article), so this is a variant/composite of a better answer, and the tier is too deep for a famous SNES chip.); Vermilion Range (Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.); XLS 200 series (Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.); MC68340 (MC68340 is a part number for an integrated 68K-based embedded processor (a microcontroller-class part); part numbers are out and it is an alias of the 68K family.); Motorola DragonBall (Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.); PowerQUICC (Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.)",
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
+   "why": "NEC's Z80-compatible CPU chip, a distinct commercial product"
+  },
+  {
+   "first_why": "NEC Z80 clone, real, but the combined slash name is awkward.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:39 UTC",
    "why": "NEC's Z80-compatible CPU chip, a distinct commercial product"
   }
  ]

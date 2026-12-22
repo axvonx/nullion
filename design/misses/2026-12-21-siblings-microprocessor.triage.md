@@ -1,0 +1,469 @@
+# Missed-guess triage: 2026-12-21-siblings-microprocessor.md (2026-12-21)
+
+## microprocessor · Name a microprocessor
+
+- AMD Am29005 (×1): **to the Inbox** as AMD Am29005 (race): A real single-chip 29000-family RISC microprocessor sold by AMD.
+- AMD Am29035 (×1): **to the Inbox** as AMD Am29035 (race): A real single-chip embedded 29000-family microprocessor sold by AMD.
+- AMD Am29040 (×1): **to the Inbox** as AMD Am29040 (race): A real single-chip 29000-family microprocessor with an on-chip MMU, sold by AMD.
+- AMD Castle Peak (×1): **to the Inbox** as AMD Castle Peak (leak): The codename for AMD's Ryzen Threadripper 3000 series CPUs, which were sold commercially.
+- AMD Cezanne (×1): **to the Inbox** as AMD Cezanne (race): The codename for AMD's Ryzen 5000-series desktop and mobile APUs.
+- AMD Chagall (×1): **to the Inbox** (judge unsure) as AMD Chagall (heisenbug): I do not recognise this as an AMD processor name, so it goes to review.
+- AMD Colfax (×1): **to the Inbox** (judge unsure) as AMD Colfax (heisenbug): I do not recognise this as an AMD processor name, so it goes to review.
+- AMD Fire Range (×1): **to the Inbox** (judge unsure) as AMD Fire Range (heisenbug): I believe this is an AMD mobile codename but am not certain, so it goes to review.
+- AMD Granite Ridge (×1): **to the Inbox** as AMD Granite Ridge (race): The codename for AMD's Ryzen 9000-series desktop CPUs based on Zen 5.
+- AMD Hawk Point (×1): **to the Inbox** as AMD Hawk Point (race): The codename for AMD's Ryzen 8040-series mobile processors.
+- AMD Krackan Point (×1): **to the Inbox** as AMD Krackan Point (race): The codename for AMD's Ryzen AI 300-series mobile processors.
+- AMD Matisse (×1): **to the Inbox** as AMD Matisse (race): The codename for AMD's Ryzen 3000-series desktop CPUs based on Zen 2.
+- AMD Mendocino (×1): **to the Inbox** as AMD Mendocino (race): The codename for AMD's Ryzen 7020-series mobile processors.
+- AMD Piledriver (×1): **to the Inbox** as AMD Piledriver (leak): The name of AMD's Piledriver-core processors, such as the FX-8350 (Vishera), sold commercially.
+- AMD Pinnacle Ridge (×1): **to the Inbox** as AMD Pinnacle Ridge (race): The codename for AMD's Ryzen 2000-series desktop CPUs based on Zen+.
+- AMD Storm Peak (×1): **to the Inbox** as AMD Storm Peak (race): The codename for AMD's Ryzen Threadripper PRO 5000-series CPUs.
+- AMD Strix Halo (×1): **to the Inbox** as AMD Strix Halo (race): The codename for AMD's Ryzen AI Max 300-series processors.
+- AMD Summit Ridge (×1): **to the Inbox** as AMD Summit Ridge (race): The codename for AMD's first-generation Ryzen 1000-series desktop CPUs.
+- AMD Vermeer (×1): **to the Inbox** as AMD Vermeer (race): The codename for AMD's Ryzen 5000-series desktop CPUs based on Zen 3.
+- AMD Whitehaven (×1): **to the Inbox** (judge unsure) as AMD Whitehaven (heisenbug): I do not recognise this as an AMD processor name, so it goes to review.
+- AMD Zen 2 (×1): not an answer: This is a microarchitecture name, not a specific named CPU sold as a product.
+- AMD Zen 3+ (×1): **to the Inbox** (judge unsure) as AMD Zen 3+ (heisenbug): I am not sure whether this names a specific sold processor or only a microarchitecture variant, so it goes to review.
+- ARM Cortex-A15 MPCore (×1): not an answer: This is a licensable core design, not a single-chip CPU sold as a product.
+- ARM Cortex-A510 (×1): not an answer: This is a licensable core design, not a single-chip CPU sold as a product.
+- ARM Cortex-A55 (×1): not an answer: This is a licensable core design, not a single-chip CPU sold as a product.
+- ARM Cortex-A57 (×1): **to the Inbox** as ARM Cortex-A57 (race): Real ARMv8 application core licensed and sold in commercial SoCs such as Samsung Exynos and Huawei Kirin.
+- ARM Cortex-A7 MPCore (×1): **to the Inbox** as ARM Cortex-A7 MPCore (race): Real ARM multicore configuration of the Cortex-A7, sold as licensed CPU IP in commercial chips.
+- ARM Cortex-A73 (×1): **to the Inbox** as ARM Cortex-A73 (race): Real ARMv8 application core licensed for commercial mobile SoCs.
+- ARM Cortex-A76 (×1): **to the Inbox** as ARM Cortex-A76 (race): Real ARMv8.2 application core licensed for commercial mobile SoCs.
+- ARM Cortex-A77 (×1): **to the Inbox** as ARM Cortex-A77 (race): Real ARMv8.2 application core licensed for commercial mobile SoCs.
+- ARM Cortex-A8 (×1): **to the Inbox** as ARM Cortex-A8 (leak): Real ARMv7 application core used in commercial devices such as the iPhone 3GS and TI OMAP3.
+- ARM Cortex-A9 (×1): **to the Inbox** as ARM Cortex-A9 (leak): Real ARMv7 application core widely licensed in commercial SoCs.
+- ARM Cortex-A9 MPCore (×1): **to the Inbox** as ARM Cortex-A9 MPCore (race): Real ARM multicore configuration of the Cortex-A9 sold in commercial chips.
+- ARM3 (×1): **to the Inbox** as ARM3 (race): Real ARM2 successor, a single-chip 32-bit CPU shipped in Acorn machines.
+- AT&T WE32100 (×1): **to the Inbox** as AT&T WE32100 (heisenbug): Real single-chip 32-bit microprocessor sold commercially by AT&T Microelectronics in the early 1980s.
+- Alpha 21066 (×1): **to the Inbox** as Alpha 21066 (race): Real low-cost DEC Alpha microprocessor sold commercially, also known as Mustang.
+- Alpha 21066A (×1): **to the Inbox** as Alpha 21066A (race): Real DEC Alpha microprocessor variant of the 21066, sold commercially.
+- Alpha 21068 (×1): **to the Inbox** as Alpha 21068 (race): Real DEC Alpha microprocessor sold commercially as a low-cost single-chip CPU.
+- Alpha 21068A (×1): **to the Inbox** as Alpha 21068A (race): Real DEC Alpha microprocessor variant of the 21068, sold commercially.
+- Alpha 21164PC (×1): **to the Inbox** as Alpha 21164PC (heisenbug): Real DEC Alpha 21164 variant sold commercially as the PCA56 PC-oriented chip.
+- Alpha 21264A (×1): **to the Inbox** as Alpha 21264A (race): Real Alpha 21264 variant (EV67) sold commercially by DEC and Compaq.
+- Alpha 21264B (×1): **to the Inbox** (judge unsure) as Alpha 21264B (heisenbug): Possibly a real Alpha 21264 variant, but I cannot confirm it was a sold commercial product.
+- Alpha 21264C (×1): **to the Inbox** (judge unsure) as Alpha 21264C (heisenbug): Possibly a real Alpha 21264 variant, but I cannot confirm it was a sold commercial product.
+- Alpha 21264D (×1): **to the Inbox** (judge unsure) as Alpha 21264D (heisenbug): Possibly a real Alpha 21264 variant, but I cannot confirm it was a sold commercial product.
+- Alpha 21264E (×1): **to the Inbox** (judge unsure) as Alpha 21264E (heisenbug): Unclear whether this Alpha 21264 variant exists or was sold commercially.
+- Alpha 21364A (×1): **to the Inbox** as Alpha 21364A (race): Real Alpha 21364 variant (EV79) sold commercially in late Alpha systems.
+- Alpha 21464 (×1): not an answer: The EV8 design was cancelled before shipping, so it was never sold as a commercial product.
+- Alpha EV3 (×1): **to the Inbox** as Alpha EV3 (heisenbug): Real early DEC Alpha-family microprocessor, also cataloged as the 21032.
+- Alpha EV4 (×1): **to the Inbox** as Alpha EV4 (race): Real first-generation DEC Alpha microprocessor, the 21064, sold commercially.
+- Alpha EV45 (×1): **to the Inbox** as Alpha EV45 (race): Real DEC Alpha microprocessor, the 21064A, sold commercially.
+- Alpha EV68CB (×1): **to the Inbox** as Alpha EV68CB (leak): A DEC Alpha 21264-family die variant sold as a commercial CPU.
+- Alpha EV7z (×1): **to the Inbox** as Alpha EV7z (race): A DEC Alpha 21364 (EV7) variant sold as a commercial CPU.
+- CP3-F (×1): **to the Inbox** (judge unsure) as CP3-F (heisenbug): I do not recognise this processor name.
+- Cyrix 486DLC (×1): **to the Inbox** as Cyrix 486DLC (leak): A Cyrix 486-class single-chip CPU sold commercially.
+- Cyrix 6x86L (×1): **to the Inbox** as Cyrix 6x86L (race): A low-power Cyrix 6x86 CPU sold commercially.
+- Cyrix 6x86MX (×1): **to the Inbox** as Cyrix 6x86MX (leak): A Cyrix 6x86 CPU with MMX sold commercially.
+- Cyrix Cx486 (×1): **to the Inbox** as Cyrix Cx486 (leak): A Cyrix 486-class single-chip CPU sold commercially.
+- Cyrix Cx486DLC (×1): **to the Inbox** as Cyrix Cx486DLC (leak): A Cyrix 486DLC-class single-chip CPU sold commercially.
+- Cyrix Cx486SLC/e (×1): **to the Inbox** as Cyrix Cx486SLC/e (race): A low-voltage Cyrix Cx486SLC variant sold commercially.
+- Cyrix Cx486SLC2 (×1): **to the Inbox** as Cyrix Cx486SLC2 (race): A Cyrix 486SLC-family CPU with a doubled internal clock, sold commercially.
+- Cyrix Cx486SRx2 (×1): **to the Inbox** as Cyrix Cx486SRx2 (heisenbug): A Cyrix 486-class CPU with a doubled internal clock, sold commercially.
+- Cyrix M1 (×1): **to the Inbox** as Cyrix M1 (race): The internal codename of the Cyrix 6x86 CPU, sold commercially.
+- Cyrix MII (×1): **to the Inbox** as Cyrix MII (leak): Cyrix's later name for the 6x86MX CPU, sold commercially.
+- Data General mN601 (×1): **to the Inbox** as Data General mN601 (heisenbug): The single-chip microNOVA CPU from Data General.
+- Espresso (×1): not an answer: The Wii U's custom CPU, a console component never sold as a standalone product.
+- Exponential x704 (×1): **to the Inbox** as Exponential x704 (heisenbug): A PowerPC-compatible CPU from Exponential Technology sold commercially.
+- Fairchild 3850 (×1): **to the Inbox** as Fairchild 3850 (race): The Fairchild F8 single-chip CPU, sold commercially.
+- Fairchild 3856 (×1): not an answer: A support chip in the Fairchild F8 family, not a CPU.
+- Fairchild 3857 (×1): not an answer: A support chip in the Fairchild F8 family, not a CPU.
+- Fairchild 3859 (×1): not an answer: A support chip in the Fairchild F8 family, not a CPU.
+- Fairchild 9440 (×1): **to the Inbox** (judge unsure) as Fairchild 9440 (heisenbug): I do not recognise this part as a CPU.
+- Ferranti F200-L (×1): **to the Inbox** (judge unsure) as Ferranti F200-L (heisenbug): I recognise the Ferranti F100-L but not this F200-L.
+- GTE G65SC102 (×1): **to the Inbox** as GTE G65SC102 (heisenbug): A 6502-compatible CMOS CPU sold by GTE.
+- GTE G65SC12 (×1): **to the Inbox** as GTE G65SC12 (heisenbug): A 6502-compatible CMOS CPU sold by GTE.
+- General Instrument 8000 (×1): **to the Inbox** (judge unsure) as General Instrument 8000 (heisenbug): I do not recognise this General Instrument part as a CPU.
+- HP PA-7100LC (×1): **to the Inbox** as HP PA-7100LC (race): Single-chip PA-RISC microprocessor sold by HP in workstations and servers in the mid-1990s.
+- HP PA-7150 (×1): **to the Inbox** as HP PA-7150 (heisenbug): PA-RISC processor sold by HP in its 700-series workstations, successor to the PA-7100.
+- HR5000 (×1): **to the Inbox** (judge unsure) as HR5000 (heisenbug): I do not recognise a CPU by this name, so it goes to a reviewer.
+- Harris RTX 2001 (×1): **to the Inbox** as Harris RTX 2001 (heisenbug): Radiation-hardened Forth stack processor from Harris, a variant of the RTX 2000 line.
+- Harris RTX 2010 (×1): **to the Inbox** as Harris RTX 2010 (heisenbug): Harris radiation-hardened single-chip Forth processor in the RTX 2000 family.
+- Harris RTX 4000 (×1): **to the Inbox** (judge unsure) as Harris RTX 4000 (heisenbug): I cannot confirm a Harris RTX 4000 processor, so it goes to a reviewer.
+- HiSilicon Hi1610 (×1): **to the Inbox** (judge unsure) as HiSilicon Hi1610 (heisenbug): I believe HiSilicon made Hi16xx ARM server chips, but I cannot confirm this model.
+- HiSilicon Hi1612 (×1): **to the Inbox** as HiSilicon Hi1612 (heisenbug): HiSilicon ARMv8 multi-core server SoC used in Huawei servers.
+- HiSilicon K3V2 (×1): **to the Inbox** as HiSilicon K3V2 (race): Huawei quad-core ARM application processor used in Ascend D phones and tablets.
+- HiSilicon Kirin 8000 (×1): **to the Inbox** (judge unsure) as HiSilicon Kirin 8000 (heisenbug): I cannot confirm a Kirin 8000 chip, so it goes to a reviewer.
+- HiSilicon Kirin 820 (×1): **to the Inbox** as HiSilicon Kirin 820 (race): Huawei 7nm 5G mobile SoC used in mid-range phones such as the Nova 7 SE.
+- HiSilicon Kirin 9000 (×1): **to the Inbox** as HiSilicon Kirin 9000 (leak): Huawei 5nm flagship mobile SoC used in the Mate 40 series.
+- HiSilicon Kirin 9000S (×1): **to the Inbox** as HiSilicon Kirin 9000S (race): Huawei 7nm-class flagship SoC used in the Mate 60 Pro.
+- HiSilicon Kirin 9010 (×1): **to the Inbox** as HiSilicon Kirin 9010 (race): Huawei mobile SoC released around 2024 for its mid-to-high-end phones.
+- HiSilicon Kirin 9020 (×1): **to the Inbox** as HiSilicon Kirin 9020 (race): Huawei flagship mobile SoC used in the Mate 70 series.
+- HiSilicon Kirin 9030 (×1): **to the Inbox** as HiSilicon Kirin 9030 (race): Huawei flagship mobile SoC released in 2025 for the Mate 80 series.
+- HiSilicon Kirin 9050 Pro (×1): **to the Inbox** (judge unsure) as HiSilicon Kirin 9050 Pro (heisenbug): I cannot confirm a Kirin 9050 Pro chip, so it goes to a reviewer.
+- HiSilicon Kirin 920 (×1): **to the Inbox** as HiSilicon Kirin 920 (leak): Huawei octa-core mobile SoC used in the Ascend Mate 7.
+- HiSilicon Kirin 960 (×1): **to the Inbox** as HiSilicon Kirin 960 (leak): Huawei 16nm octa-core mobile SoC used in the Mate 9 and P10.
+- HiSilicon Kirin 980 (×1): **to the Inbox** as HiSilicon Kirin 980 (leak): Huawei 7nm flagship mobile SoC used in the Mate 20 series.
+- HiSilicon Kirin 985 (×1): **to the Inbox** as HiSilicon Kirin 985 (race): Huawei 7nm 5G mobile SoC used in mid-range phones such as the Nova 6.
+- HiSilicon Kirin 990 (×1): **to the Inbox** as HiSilicon Kirin 990 (leak): Huawei 7nm flagship 5G mobile SoC used in the Mate 30 series.
+- HiSilicon Kunpeng 916 (×1): **to the Inbox** as HiSilicon Kunpeng 916 (race): Huawei ARMv8 server processor, sold as the Kunpeng 916 in its server line.
+- HiSilicon Kunpeng 920 (×1): **to the Inbox** as HiSilicon Kunpeng 920 (race): Huawei 7nm ARMv8 server processor sold in Kunpeng server products.
+- HiSilicon Kunpeng 920B (×1): **to the Inbox** as HiSilicon Kunpeng 920B (heisenbug): Later revision of Huawei's Kunpeng 920 ARM server processor.
+- HiSilicon Kunpeng 950 (×1): **to the Inbox** (judge unsure) as HiSilicon Kunpeng 950 (race): Kunpeng 920 is a real Huawei server CPU, but I cannot confirm a Kunpeng 950 product.
+- Honeywell 29KII (×1): **to the Inbox** (judge unsure) as Honeywell 29KII (heisenbug): Honeywell sold AMD 29K-family processors, but I cannot confirm a 29KII part.
+- Hudson Soft HuC6280A (×1): **to the Inbox** as Hudson Soft HuC6280A (heisenbug): The HuC6280A was a commercial single-chip CPU in the PC Engine/TurboGrafx-16 consoles.
+- IBM 386SLC (×1): **to the Inbox** as IBM 386SLC (race): IBM sold the 386SLC, a 386-class processor with an on-chip cache.
+- IBM 486DLC (×1): **to the Inbox** as IBM 486DLC (race): IBM sold the 486DLC, a 486-class processor with a small on-chip cache.
+- IBM 486SLC (×1): **to the Inbox** as IBM 486SLC (race): IBM sold the 486SLC, a low-power 486-class processor.
+- IBM 486SLC2 (×1): **to the Inbox** as IBM 486SLC2 (heisenbug): IBM sold the 486SLC2, a Cyrix-designed 486-class processor under its own name.
+- IBM 486SLC3 (×1): **to the Inbox** as IBM 486SLC3 (heisenbug): IBM sold the 486SLC3, a Cyrix-designed 486-class processor.
+- IBM 801 (×1): not an answer: The IBM 801 was a research RISC prototype and was never sold as a commercial product.
+- IBM A10 (×1): **to the Inbox** (judge unsure) as IBM A10 (heisenbug): I do not recognise an IBM A10 processor and cannot confirm it.
+- IBM A25 (×1): **to the Inbox** (judge unsure) as IBM A25 (heisenbug): I do not recognise an IBM A25 processor and cannot confirm it.
+- IBM RAD6000 (×1): **to the Inbox** as IBM RAD6000 (heisenbug): The RAD6000 was a radiation-hardened IBM RS/6000 (POWER1) CPU sold commercially and flown on Mars missions.
+- IDT 79RV5000 (×1): **to the Inbox** (judge unsure) as IDT 79RV5000 (heisenbug): IDT made R5000-family MIPS parts, but I cannot confirm a 79RV5000 product.
+- IDT R3041 (×1): **to the Inbox** as IDT R3041 (heisenbug): IDT sold the 79R3041, a MIPS R3000-compatible single-chip CPU.
+- IDT R3051 (×1): **to the Inbox** as IDT R3051 (heisenbug): IDT sold the 79R3051, a MIPS R3000-compatible single-chip CPU.
+- IDT R3052 (×1): **to the Inbox** as IDT R3052 (heisenbug): IDT sold the 79R3052, a MIPS R3000-compatible single-chip CPU.
+- IDT R3071 (×1): **to the Inbox** as IDT R3071 (heisenbug): IDT sold the 79R3071, a MIPS R3000-compatible single-chip CPU.
+- IDT R3081 (×1): **to the Inbox** as IDT R3081 (heisenbug): IDT sold the 79R3081, a MIPS R3000-compatible CPU with an integrated FPU.
+- IDT R4600 (×1): **to the Inbox** as IDT R4600 (leak): The R4600 (Orion) was a MIPS CPU sold by IDT and used in many workstations and embedded systems.
+- IDT R4640 (×1): **to the Inbox** as IDT R4640 (heisenbug): IDT sold the R4640, a MIPS R4000-family single-chip CPU.
+- IDT R4650 (×1): **to the Inbox** as IDT R4650 (heisenbug): IDT sold the R4650, a MIPS R4000-family embedded CPU.
+- IDT R4700 (×1): **to the Inbox** as IDT R4700 (leak): The R4700 was a MIPS R4000-family CPU sold by IDT and QED.
+- IDT RV4700 (×1): **to the Inbox** as IDT RV4700 (heisenbug): IDT sold the RV4700, a MIPS R4700-family CPU with added features.
+- Intel 80200 (×1): **to the Inbox** as Intel 80200 (heisenbug): The Intel 80200 was a commercial XScale-core processor chip.
+- Intel 80219 (×1): **to the Inbox** as Intel 80219 (heisenbug): The Intel 80219 was a commercial XScale-core processor used in storage controllers.
+- Intel 80302 (×1): **to the Inbox** as Intel 80302 (heisenbug): Intel 80302 is a real i960-core I/O processor sold as a standalone chip.
+- Intel 80303 (×1): **to the Inbox** as Intel 80303 (heisenbug): Intel 80303 is a real i960-based I/O processor sold as a standalone chip.
+- Intel 80960CF (×1): **to the Inbox** as Intel 80960CF (race): Intel 80960CF is a real i960 CF-series processor from Intel's 80960 family.
+- Intel 80960HA (×1): **to the Inbox** as Intel 80960HA (race): Intel 80960HA is a real i960 HA-series processor from Intel's 80960 family.
+- Intel 80960HD (×1): **to the Inbox** as Intel 80960HD (race): Intel 80960HD is a real i960 HD-series processor from Intel's 80960 family.
+- Intel 80960HT (×1): **to the Inbox** as Intel 80960HT (race): Intel 80960HT is a real i960 HT-series processor from Intel's 80960 family.
+- Intel 80960JA (×1): **to the Inbox** as Intel 80960JA (race): Intel 80960JA is a real i960 JA-series processor from Intel's 80960 family.
+- Intel 80960JC (×1): **to the Inbox** as Intel 80960JC (race): Intel 80960JC is a real i960 JC-series processor from Intel's 80960 family.
+- Intel 80960JD (×1): **to the Inbox** as Intel 80960JD (race): Intel 80960JD is a real i960 JD-series processor from Intel's 80960 family.
+- Intel 80960JF (×1): **to the Inbox** as Intel 80960JF (race): Intel 80960JF is a real i960 JF-series processor from Intel's 80960 family.
+- Intel 80960JS (×1): **to the Inbox** as Intel 80960JS (race): Intel 80960JS is a real i960 JS-series processor from Intel's 80960 family.
+- Intel 80960JT (×1): **to the Inbox** as Intel 80960JT (race): Intel 80960JT is a real i960 JT-series processor from Intel's 80960 family.
+- Intel 80960Jx (×1): not an answer: Jx is a wildcard for the J-series family, not a specific named part.
+- Intel 80960KA (×1): **to the Inbox** as Intel 80960KA (race): Intel 80960KA is a real i960 KA-series processor from Intel's 80960 family.
+- Intel 80960KB (×1): **to the Inbox** as Intel 80960KB (race): Intel 80960KB is a real i960 KB-series processor from Intel's 80960 family.
+- Intel 80960MC (×1): **to the Inbox** as Intel 80960MC (race): Intel 80960MC is a real i960 MC-series processor from Intel's 80960 family.
+- Intel 80960MX (×1): **to the Inbox** as Intel 80960MX (race): Intel 80960MX is a real i960 MX-series processor from Intel's 80960 family.
+- Intel 80960RD (×1): **to the Inbox** as Intel 80960RD (race): Intel 80960RD is a real i960 RD-series processor from Intel's 80960 family.
+- Intel 80960RM (×1): **to the Inbox** as Intel 80960RM (race): Intel 80960RM is a real i960 RM-series processor from Intel's 80960 family.
+- Intel 80960RN (×1): **to the Inbox** as Intel 80960RN (race): Intel 80960RN is a real i960 RN-series processor from Intel's 80960 family.
+- Intel 80960RP (×1): **to the Inbox** as Intel 80960RP (race): Intel 80960RP is a real i960 RP-series processor from Intel's 80960 family.
+- Intel 80960RS (×1): **to the Inbox** as Intel 80960RS (race): Intel 80960RS is a real i960 RS-series processor from Intel's 80960 family.
+- Intel 80960SA (×1): **to the Inbox** as Intel 80960SA (race): Intel 80960SA is a real i960 SA-series processor from Intel's 80960 family.
+- Intel 80960SB (×1): **to the Inbox** as Intel 80960SB (race): Intel 80960SB is a real i960 SB-series processor from Intel's 80960 family.
+- Intel 80960XA (×1): **to the Inbox** as Intel 80960XA (race): Intel 80960XA is a real i960 XA-series processor from Intel's 80960 family.
+- Intel 80C86 (×1): **to the Inbox** as Intel 80C86 (race): CMOS variant of the 8086, a single-chip CPU Intel sold commercially.
+- Intel 960MC (×1): **to the Inbox** as Intel 960MC (heisenbug): Single-chip embedded i960 family processor sold by Intel.
+- Intel 960MX (×1): **to the Inbox** as Intel 960MX (heisenbug): Single-chip embedded i960 family processor sold by Intel.
+- Intel Airmont (×1): not an answer: Airmont is a microarchitecture codename, not a single-chip product.
+- Intel Avoton (×1): **to the Inbox** as Intel Avoton (race): Atom C2000 series server SoC sold by Intel.
+- Intel Bonnell (×1): not an answer: Bonnell is the first-generation Atom microarchitecture, not a chip product.
+- Intel Briarwood (×1): **to the Inbox** (judge unsure) as Intel Briarwood (heisenbug): Possibly an Atom processor codename, but I cannot confirm it as a named commercial single-chip CPU.
+- Intel CE 2110 (×1): **to the Inbox** as Intel CE 2110 (heisenbug): Intel Consumer Electronics media processor sold as a single chip.
+- Intel Cedarview (×1): **to the Inbox** as Intel Cedarview (heisenbug): Codename for the Atom D2000/N2000 single-chip processor family.
+- Intel Centerton (×1): **to the Inbox** as Intel Centerton (heisenbug): Codename for the Atom S1200 single-chip microserver SoC.
+- Intel Conroe (×1): **to the Inbox** as Intel Conroe (leak): Codename for the 2006 Core 2 desktop processor die sold by Intel.
+- Intel Crestmont (×1): not an answer: Crestmont is an efficiency-core microarchitecture, not a single-chip product.
+- Intel Denverton (×1): **to the Inbox** as Intel Denverton (race): Atom C3000 server SoC sold by Intel.
+- Intel Devil's Canyon (×1): **to the Inbox** as Intel Devil's Canyon (race): Codename for the Haswell refresh desktop processors such as the i7-4790K.
+- Intel Diamondville (×1): **to the Inbox** as Intel Diamondville (heisenbug): Codename for the first-generation Atom 230/330 single-chip processor.
+- Intel Goldmont (×1): not an answer: Goldmont is a microarchitecture, not a single-chip product.
+- Intel Goldmont Plus (×1): not an answer: Goldmont Plus is a microarchitecture, not a single-chip product.
+- Intel Gracemont (×1): not an answer: Gracemont is an efficiency-core microarchitecture, not a single-chip product.
+- Intel IOP303 (×1): **to the Inbox** as Intel IOP303 (heisenbug): XScale-based I/O processor sold by Intel as a single chip.
+- Intel IOP310 (×1): **to the Inbox** as Intel IOP310 (heisenbug): XScale-based I/O processor sold by Intel as a single chip.
+- Intel IOP315 (×1): **to the Inbox** as Intel IOP315 (heisenbug): XScale-based I/O processor sold by Intel as a single chip.
+- Intel IOP321 (×1): **to the Inbox** as Intel IOP321 (heisenbug): XScale-based I/O processor sold by Intel as a single chip.
+- Intel IOP331 (×1): **to the Inbox** as Intel IOP331 (heisenbug): XScale-based I/O processor sold by Intel as a single chip.
+- Intel IOP332 (×1): **to the Inbox** as Intel IOP332 (heisenbug): XScale-based I/O processor sold by Intel as a single chip.
+- Intel IOP333 (×1): **to the Inbox** as Intel IOP333 (heisenbug): XScale-based I/O processor sold by Intel as a single chip.
+- Intel IOP341 (×1): **to the Inbox** as Intel IOP341 (heisenbug): XScale-based single-chip I/O processor sold by Intel for storage and RAID controllers.
+- Intel IOP342 (×1): **to the Inbox** as Intel IOP342 (heisenbug): XScale-based single-chip Intel I/O processor in the IOP3xx series.
+- Intel IOP348 (×1): **to the Inbox** as Intel IOP348 (heisenbug): XScale-based single-chip Intel I/O processor in the IOP3xx series.
+- Intel IXC1100 (×1): **to the Inbox** as Intel IXC1100 (heisenbug): XScale-based single-chip control plane processor from Intel's IXP/IXC line.
+- Intel IXP2850 (×1): **to the Inbox** as Intel IXP2850 (race): Single-chip Intel IXP2xxx network processor sold commercially.
+- Intel IXP425 (×1): **to the Inbox** as Intel IXP425 (race): XScale-based single-chip Intel IXP4xx network processor.
+- Intel IntelDX4 (×1): **to the Inbox** as Intel i486DX4 (race): Intel's 486DX4 single-chip processor, typed with a garbled name.
+- Intel Lincroft (×1): **to the Inbox** as Intel Lincroft (race): Codename for Intel's single-chip Atom-based system-on-chip for mobile internet devices.
+- Intel PXA210 (×1): **to the Inbox** as Intel PXA210 (heisenbug): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA250 (×1): **to the Inbox** as Intel PXA250 (race): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA255 (×1): **to the Inbox** as Intel PXA255 (race): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA260 (×1): **to the Inbox** as Intel PXA260 (race): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA261 (×1): **to the Inbox** as Intel PXA261 (race): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA262 (×1): **to the Inbox** as Intel PXA262 (race): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA263 (×1): **to the Inbox** as Intel PXA263 (race): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA270 (×1): **to the Inbox** as Intel PXA270 (leak): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA271 (×1): **to the Inbox** as Intel PXA271 (race): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA272 (×1): **to the Inbox** as Intel PXA272 (race): Single-chip XScale-based PXA application processor sold by Intel.
+- Intel PXA800F (×1): **to the Inbox** as Intel PXA800F (heisenbug): Intel cellular-phone processor in the PXA family, a single chip sold commercially.
+- Intel Parker Ridge (×1): **to the Inbox** (judge unsure) as Intel Parker Ridge (heisenbug): Unrecognised name; cannot confirm it as a named single-chip CPU product.
+- Intel RapidCAD (×1): **to the Inbox** (judge unsure) as Intel RapidCAD (heisenbug): Unrecognised name; cannot confirm it as a named single-chip CPU product.
+- Intel Silvermont (×1): not an answer: Silvermont is a microarchitecture family, not a single named commercial CPU product.
+- Intel Silverthorne (×1): **to the Inbox** as Intel Silverthorne (race): Codename for Intel's first Atom processor, a single-chip CPU sold commercially.
+- Intel Snow Ridge (×1): **to the Inbox** as Intel Snow Ridge (race): Codename for Intel's Atom C2000-series single-chip SoC sold commercially.
+- Intel Stealey (×1): **to the Inbox** as Intel Stealey (race): Codename for Intel's Atom Z5xx single-chip processor sold commercially.
+- Intel Tremont (×1): not an answer: Tremont is a CPU microarchitecture name, not a named single-chip product.
+- Intel i386SL (×1): the model's name 'Intel 386SL' is already in the bank: Intel's 386SL was a commercial notebook CPU in the 386 family.
+- Intel i486DX2 (×1): the model's name 'Intel 486DX2' is already in the bank: Intel's 486DX2 was a commercial 486 processor sold at clock-doubled speeds.
+- Intel i486GX (×1): **to the Inbox** (judge unsure) as Intel 486GX (race): I cannot confirm that Intel sold a 486GX as a distinct product.
+- Intel i486SL (×1): the model's name 'Intel 486SL' is already in the bank: Intel's 486SL was a commercial low-power notebook 486 processor.
+- Intel i486SX (×1): the model's name 'Intel 486SX' is already in the bank: Intel's 486SX was a widely sold commercial 486 processor.
+- Intel i860 XP (×1): **to the Inbox** as Intel i860 XP (race): The Intel i860 XP was a commercial RISC microprocessor.
+- Intel i860 XR (×1): **to the Inbox** as Intel i860 XR (race): The Intel i860 XR was a commercial RISC microprocessor.
+- Intersil 6120 (×1): **to the Inbox** as Intersil IM6120 (heisenbug): The Intersil IM6120 was a commercial single-chip PDP-8-compatible CPU.
+- KL1807VM3 (×1): **to the Inbox** (judge unsure) as KL1807VM3 (heisenbug): I cannot verify this Soviet-era part designation.
+- KR1847VM286 (×1): **to the Inbox** as KR1847VM286 (heisenbug): This Soviet-era part is a commercial 80286-compatible microprocessor.
+- LSI Logic CW4003 (×1): **to the Inbox** (judge unsure) as LSI Logic CW4003 (heisenbug): I cannot confirm this LSI Logic part as a named commercial CPU.
+- LSI Logic LR3000 (×1): **to the Inbox** as LSI Logic LR3000 (heisenbug): LSI Logic sold the LR3000, a MIPS R3000-compatible single-chip CPU.
+- LSI Logic LR33000 (×1): **to the Inbox** as LSI Logic LR33000 (heisenbug): LSI Logic sold the LR33000, a single-chip Am29000-family RISC CPU.
+- MCY7880 (×1): **to the Inbox** (judge unsure) as MCY7880 (heisenbug): I cannot confirm this part designation as a named commercial CPU.
+- MHB8080A (×1): **to the Inbox** (judge unsure) as MHB8080A (heisenbug): I think this is an 8080A second-source part, but I cannot verify it.
+- MIPS I6400 (×1): not an answer: The I6400 is a licensed MIPS CPU core sold as IP, not a single-chip product.
+- MIPS M5100 (×1): not an answer: The M5100 is a licensed MIPS CPU core sold as IP, not a single-chip product.
+- MIPS M5150 (×1): not an answer: The M5150 is a licensed MIPS CPU core sold as IP, not a single-chip product.
+- MIPS M6200 (×1): not an answer: The M6200 is a licensed MIPS CPU core sold as IP, not a single-chip product.
+- MIPS M6250 (×1): not an answer: The M6250 is a licensed MIPS CPU core sold as IP, not a single-chip product.
+- MIPS P5600 (×1): not an answer: The P5600 is a licensed MIPS CPU core sold as IP, not a single-chip product.
+- MIPS P6600 (×1): not an answer: The P6600 is a licensed MIPS CPU core sold as IP, not a single-chip product.
+- MIPS R2000A (×1): **to the Inbox** as MIPS R2000A (race): The R2000A was a commercial MIPS single-chip CPU variant of the R2000.
+- MIPS R3051 (×1): the model's name 'IDT R3051' is **in the Inbox only: still rejected in play**: The IDT R3051 was a commercial single-chip R3000-family MIPS CPU.
+- MIPS R4300i (×1): **to the Inbox** as MIPS R4300i (leak): Single-chip NEC/MIPS VR4300-family CPU sold commercially and used in the Nintendo 64.
+- MIPS R4700 (×1): **to the Inbox** as MIPS R4700 (race): Single-chip MIPS R4000-family processor sold commercially by MIPS/Quantum Effect Devices.
+- MIPS R5000A (×1): **to the Inbox** (judge unsure) as MIPS R5000A (race): I recognise the R5000 family but do not know an R5000A part under that exact name.
+- MIPS R5900 (×1): **to the Inbox** as MIPS R5900 (leak): The Emotion Engine processor in the PlayStation 2, a MIPS-based CPU core sold in a commercial product.
+- MIPS R8000 (×1): not an answer: Real MIPS processor, but it was a multi-chip set rather than a single-chip CPU.
+- MOS 6501 (×1): **to the Inbox** as MOS 6501 (race): Single-chip 6502-compatible microprocessor sold commercially by MOS Technology.
+- MOS 6503 (×1): **to the Inbox** as MOS 6503 (race): Single-chip 6502-family microprocessor sold commercially by MOS Technology.
+- MOS 6504 (×1): **to the Inbox** as MOS 6504 (race): Single-chip 6502-family microprocessor sold commercially by MOS Technology.
+- MOS 6505 (×1): **to the Inbox** as MOS 6505 (race): Single-chip 6502-family microprocessor sold commercially by MOS Technology.
+- MOS 7501 (×1): **to the Inbox** as MOS 7501 (race): Single-chip 6502-family microprocessor sold commercially by MOS Technology for Commodore machines.
+- MOS 8500 (×1): **to the Inbox** as MOS 8500 (race): Single-chip 6502-family microprocessor sold commercially by MOS Technology for the Commodore 128.
+- MOS 8501 (×1): **to the Inbox** as MOS 8501 (race): Single-chip 6502-family microprocessor sold commercially by MOS Technology for the Commodore 128.
+- MOS Technology 6501 (×1): **to the Inbox** as MOS Technology 6501 (race): Same commercial single-chip MOS 6501 processor, with the full company name.
+- MOS Technology 6503 (×1): **to the Inbox** as MOS Technology 6503 (race): Same commercial single-chip MOS 6503 processor, with the full company name.
+- MPC7448 (×1): **to the Inbox** as MPC7448 (race): Single-chip Freescale PowerPC G4 (e) processor sold commercially.
+- MPC8610 (×1): **to the Inbox** as MPC8610 (race): Freescale PowerQUICC II Pro single-chip processor sold commercially.
+- MPC8640 (×1): **to the Inbox** as MPC8640 (race): Freescale PowerQUICC III single-chip processor sold commercially.
+- MPC8640D (×1): **to the Inbox** as MPC8640D (race): Dual-core variant of the Freescale MPC8640 processor, sold commercially.
+- MPC8641 (×1): **to the Inbox** as MPC8641 (race): Freescale PowerQUICC III single-chip processor sold commercially.
+- MPC8641D (×1): **to the Inbox** as MPC8641D (race): Dual-core variant of the Freescale MPC8641 processor, sold commercially.
+- Marvell PXA300 (×1): **to the Inbox** as Marvell PXA300 (race): Single-chip XScale-based application processor sold commercially by Marvell.
+- Marvell PXA310 (×1): **to the Inbox** as Marvell PXA310 (race): Single-chip XScale-based application processor sold commercially by Marvell.
+- Marvell PXA320 (×1): **to the Inbox** as Marvell PXA320 (race): Single-chip XScale-based application processor sold commercially by Marvell.
+- Marvell PXA930 (×1): **to the Inbox** as Marvell PXA930 (race): Single-chip XScale-based application processor sold commercially by Marvell.
+- Marvell PXA935 (×1): **to the Inbox** as Marvell PXA935 (race): Single-chip XScale-based application processor sold commercially by Marvell.
+- Marvell PXA940 (×1): **to the Inbox** as Marvell PXA940 (race): A commercial Marvell PXA9xx-series ARM application/cellular processor SoC.
+- Mostek 3870 (×1): **to the Inbox** as Mostek MK3870 (heisenbug): Mostek's single-chip F8-architecture 8-bit microcomputer, sold commercially.
+- Mostek MK3880 (×1): **to the Inbox** as Mostek MK3880 (leak): Mostek's second-source Z80 CPU, sold commercially.
+- Motorola 68012 (×1): **to the Inbox** as Motorola MC68012 (heisenbug): Motorola 68010-family CPU with an extended 31-bit address bus, sold commercially.
+- Motorola 6802 (×1): **to the Inbox** as Motorola MC6802 (race): Motorola 6800-family 8-bit CPU with on-chip clock and 128 bytes of RAM.
+- Motorola 6808 (×1): **to the Inbox** (judge unsure) as Motorola 6808 (heisenbug): Not confident whether a Motorola 6808 CPU was produced as a distinct part.
+- Motorola 68EC000 (×1): **to the Inbox** as Motorola MC68EC000 (race): Reduced-address-bus embedded variant of the 68000, sold commercially.
+- Motorola 68EC020 (×1): **to the Inbox** as Motorola MC68EC020 (race): Embedded variant of the 68020 without the MMU, sold commercially.
+- Motorola 68EC030 (×1): **to the Inbox** as Motorola MC68EC030 (race): Embedded variant of the 68030 without the MMU, sold commercially.
+- Motorola 68EC060 (×1): **to the Inbox** as Motorola MC68EC060 (race): Embedded variant of the 68060 without the MMU and FPU, sold commercially.
+- Motorola 68HC000 (×1): **to the Inbox** as Motorola MC68HC000 (race): HCMOS low-power version of the 68000, sold commercially.
+- Motorola 68HC001 (×1): **to the Inbox** as Motorola MC68HC001 (heisenbug): Low-power 68000-family CPU with an 8-bit data bus, sold commercially.
+- Motorola 68LC060 (×1): **to the Inbox** as Motorola MC68LC060 (heisenbug): Low-cost 68060 variant without FPU, sold commercially.
+- Motorola 68SEC000 (×1): **to the Inbox** (judge unsure) as Motorola 68SEC000 (heisenbug): Not confident this 68000 variant was a distinct commercial part.
+- Motorola MC88100 (×1): **to the Inbox** as Motorola MC88100 (race): Motorola 88000-family RISC CPU, sold commercially.
+- Motorola MC88110 (×1): **to the Inbox** as Motorola MC88110 (race): Superscalar Motorola 88000-family RISC CPU, sold commercially.
+- Motorola MC88110MP (×1): **to the Inbox** as Motorola MC88110MP (heisenbug): Multiprocessor-capable variant of the MC88110, sold commercially.
+- Motorola MC88120 (×1): **to the Inbox** as Motorola MC88120 (heisenbug): Motorola 88000-family superscalar CPU in the 88110 line.
+- Motorola MC88300 (×1): **to the Inbox** (judge unsure) as Motorola MC88300 (heisenbug): Not recognised as a Motorola 88000-family CPU.
+- NEC V20H (×1): **to the Inbox** (judge unsure) as NEC V20H (heisenbug): Not confident a distinct NEC V20H part was produced.
+- NEC V20HL (×1): **to the Inbox** as NEC V20HL (heisenbug): Low-power CMOS 8088/8086-compatible NEC V20 variant, sold commercially.
+- NEC V30HL (×1): **to the Inbox** as NEC V30HL (heisenbug): Low-power CMOS 8086-compatible NEC V30 variant, sold commercially.
+- NEC V30MX (×1): **to the Inbox** as NEC V30MX (heisenbug): NEC V30-family 8086-compatible CPU in the V30 line.
+- NEC V30MZ (×1): **to the Inbox** as NEC V30MZ (heisenbug): Low-power CMOS 8086-compatible NEC V30 variant, sold commercially.
+- NEC V33 (×1): **to the Inbox** as NEC V33 (heisenbug): NEC 16-bit x86-compatible CPU in the V-series, sold commercially.
+- NEC V33A (×1): **to the Inbox** as NEC V33A (heisenbug): NEC's V33 is a real single-chip x86-compatible CPU, and the V33A is a named variant of it.
+- NEC V40HL (×1): **to the Inbox** as NEC V40HL (heisenbug): NEC's V40 series is a real x86-compatible single-chip CPU family, and the V40HL is a named variant.
+- NEC V41 (×1): **to the Inbox** as NEC V41 (heisenbug): NEC's V40-family x86-compatible single-chip CPU sold under the V41 name.
+- NEC V50HL (×1): **to the Inbox** as NEC V50HL (heisenbug): NEC's V50 series is a real x86-compatible single-chip CPU family, and the V50HL is a named variant.
+- NEC V51 (×1): **to the Inbox** as NEC V51 (heisenbug): NEC's V50-family x86-compatible single-chip CPU sold under the V51 name.
+- NEC V53 (×1): **to the Inbox** as NEC V53 (race): NEC's V53 is a real single-chip x86-compatible microprocessor in the V-series.
+- NEC V53A (×1): **to the Inbox** as NEC V53A (heisenbug): The V53A is a named variant of NEC's V53 single-chip x86-compatible CPU.
+- NEC V80 (×1): **to the Inbox** as NEC V80 (race): NEC's V80 is a real single-chip CPU in the V-series, sold as the μPD70616.
+- NEC VR4200 (×1): **to the Inbox** as NEC VR4200 (heisenbug): NEC's VR4200 is a real single-chip MIPS-architecture CPU in the VR series.
+- NEC VR4300 (×1): **to the Inbox** as NEC VR4300 (race): NEC's VR4300 is a real single-chip MIPS CPU, the processor used in the Nintendo 64.
+- NEC VR4305 (×1): **to the Inbox** as NEC VR4305 (heisenbug): The VR4305 is a real named variant in NEC's single-chip MIPS VR4300-series line.
+- NEC VR4310 (×1): **to the Inbox** as NEC VR4310 (heisenbug): The VR4310 is a real named variant in NEC's single-chip MIPS VR4300-series line.
+- NEC VR4400 (×1): **to the Inbox** as NEC VR4400 (race): NEC's VR4400 is a real single-chip 64-bit MIPS CPU in the VR series.
+- NEC VR5000 (×1): **to the Inbox** as NEC VR5000 (race): NEC's VR5000 is a real single-chip 64-bit MIPS CPU in the VR series.
+- NEC μPD780C (×1): **to the Inbox** as NEC μPD780C (heisenbug): The μPD780C is NEC's real single-chip Z80-compatible 8-bit microprocessor.
+- NG-64 (×1): **to the Inbox** (judge unsure) as NG-64 (heisenbug): I do not recognise this as a named commercial single-chip CPU.
+- NKK NR4600 (×1): **to the Inbox** as NKK NR4600 (heisenbug): NKK's NR4600 is a real MIPS R4600-compatible single-chip CPU.
+- NKK NR5000 (×1): **to the Inbox** as NKK NR5000 (heisenbug): NKK's NR5000 is a real MIPS R5000-compatible single-chip CPU.
+- NS16008 (×1): **to the Inbox** as NS16008 (heisenbug): The NS16008 is a real National Semiconductor 16/32-bit single-chip CPU in the NS16000 family.
+- NS16016 (×1): **to the Inbox** as NS16016 (heisenbug): The NS16016 is a real National Semiconductor single-chip CPU in the NS16000 family.
+- NS16C032 (×1): **to the Inbox** (judge unsure) as NS16C032 (heisenbug): I am not sure whether this exact CMOS NS16000-family part name was sold as a product.
+- NS32008 (×1): **to the Inbox** as NS32008 (heisenbug): The NS32008 is a real National Semiconductor single-chip CPU in the NS32000 family.
+- NS32016 (×1): **to the Inbox** as NS32016 (race): The NS32016 is a real National Semiconductor single-chip CPU in the NS32000 family.
+- NS32132 (×1): **to the Inbox** as NS32132 (heisenbug): The NS32132 is a real National Semiconductor single-chip CPU in the NS32000 family.
+- NS32332 (×1): **to the Inbox** as NS32332 (heisenbug): The NS32332 is a real National Semiconductor single-chip CPU in the NS32000 family.
+- NS32532 (×1): **to the Inbox** as NS32532 (heisenbug): National Semiconductor's 32-bit NS32000-family CPU, a real commercial single chip.
+- NS32732 (×1): **to the Inbox** as NS32732 (heisenbug): National Semiconductor NS32000-family 32-bit CPU, a real commercial single chip.
+- NS32C016 (×1): **to the Inbox** as NS32C016 (heisenbug): CMOS variant of the National Semiconductor NS32016 CPU, a real commercial single chip.
+- NS32CG16 (×1): **to the Inbox** as NS32CG16 (heisenbug): Real National Semiconductor NS32000-family CMOS CPU.
+- NS32CG160 (×1): **to the Inbox** as NS32CG160 (heisenbug): Real National Semiconductor NS32000-family CMOS CPU variant.
+- NS32FV16 (×1): **to the Inbox** as NS32FV16 (heisenbug): Real National Semiconductor NS32000-family CPU with a floating-point variant.
+- NS32FX161 (×1): **to the Inbox** as NS32FX161 (heisenbug): Real National Semiconductor NS32000-family CPU with floating point.
+- NS32FX164 (×1): **to the Inbox** as NS32FX164 (heisenbug): Real National Semiconductor NS32000-family CPU with floating point.
+- NS32GX32 (×1): **to the Inbox** as NS32GX32 (heisenbug): Real National Semiconductor NS32000-family 32-bit CPU.
+- National Semiconductor 32016 (×1): the model's name 'NS32016' is **in the Inbox only: still rejected in play**: The National Semiconductor 32016 is the NS32016, a real 32-bit single-chip CPU.
+- National Semiconductor 70-Series (×1): not an answer: A product-family label, not a named single-chip CPU.
+- National Semiconductor SC/MP-II (×1): **to the Inbox** as SC/MP II (heisenbug): National Semiconductor's SC/MP II is a real single-chip 8-bit microprocessor.
+- NexGen Nx586 (×1): **to the Inbox** as NexGen Nx586 (race): Real NexGen x86-compatible single-chip CPU sold in 1994-1995.
+- NexGen Nx686 (×1): **to the Inbox** (judge unsure) as NexGen Nx686 (heisenbug): Known as NexGen's successor to the Nx586, later renamed K6, so its commercial status as a product under this name is unclear.
+- Novix NC4000 (×1): **to the Inbox** as Novix NC4000 (heisenbug): Real Novix Forth-oriented stack processor chip.
+- Novix NC4016 (×1): **to the Inbox** as Novix NC4016 (heisenbug): Real Novix Forth-oriented stack processor chip.
+- Novix NC5016 (×1): **to the Inbox** (judge unsure) as Novix NC5016 (heisenbug): Possibly a Novix Forth chip, but I cannot confirm this part number.
+- Novix NC6016 (×1): **to the Inbox** (judge unsure) as Novix NC6016 (heisenbug): Possibly a Novix Forth chip, but I cannot confirm this part number.
+- PMC-Sierra RM5231A (×1): **to the Inbox** as PMC-Sierra RM5231A (heisenbug): Real PMC-Sierra MIPS-architecture single-chip CPU.
+- PMC-Sierra RM5261A (×1): **to the Inbox** as PMC-Sierra RM5261A (heisenbug): Real PMC-Sierra MIPS-architecture single-chip CPU.
+- POWER2 (×1): **to the Inbox** as POWER2 (race): IBM's POWER2 Super Chip (P2SC) was a real single-chip implementation of the POWER2 architecture.
+- POWER5+ (×1): **to the Inbox** as POWER5+ (race): Real IBM single-package POWER5+ processor.
+- POWER6+ (×1): **to the Inbox** as POWER6+ (race): Real IBM single-package POWER6+ processor.
+- PWRficient PA6T-1682M (×1): **to the Inbox** as PWRficient PA6T-1682M (heisenbug): Real PA Semi PWRficient PA6T-series single-chip Power ISA processor.
+- Panasonic MN1800A (×1): **to the Inbox** (judge unsure) as Panasonic MN1800A (heisenbug): Possibly a Panasonic MN1800-series microprocessor, but I cannot confirm this part.
+- Performance PR3000A (×1): **to the Inbox** as Performance PR3000A (heisenbug): A MIPS R3000-compatible single-chip CPU sold by Performance Semiconductor.
+- Performance PR3400 (×1): **to the Inbox** as Performance PR3400 (heisenbug): A MIPS-compatible single-chip CPU from Performance Semiconductor's PR34xx line.
+- Philips PR31500 (×1): **to the Inbox** (judge unsure) as Philips PR31500 (heisenbug): I cannot confirm this Philips part number as a commercial CPU.
+- Philips PR31700 (×1): **to the Inbox** (judge unsure) as Philips PR31700 (heisenbug): I cannot confirm this Philips part number as a commercial CPU.
+- PowerPC 405 (×1): **to the Inbox** as PowerPC 405 (leak): IBM's embedded PowerPC 405 core, sold in chips such as the 405GP.
+- PowerPC 440 (×1): **to the Inbox** as PowerPC 440 (race): IBM's PowerPC 440 embedded processor, sold in commercial chips such as the 440EP.
+- PowerPC 450 (×1): **to the Inbox** as PowerPC 450 (race): IBM's PowerPC 450 core, used in the Blue Gene/P chip and sold as a processor.
+- PowerPC 601v (×1): **to the Inbox** as PowerPC 601v (heisenbug): A low-voltage variant of the Motorola/IBM PowerPC 601.
+- PowerPC 602 (×1): **to the Inbox** as PowerPC 602 (heisenbug): Motorola's PowerPC 602, a single-chip CPU aimed at set-top and consumer devices.
+- PowerPC 603e (×1): **to the Inbox** as PowerPC 603e (race): An enhanced PowerPC 603 sold by Motorola and IBM.
+- PowerPC 603ev (×1): **to the Inbox** as PowerPC 603ev (heisenbug): A variant of the PowerPC 603e line sold by Motorola.
+- PowerPC 603q (×1): **to the Inbox** as PowerPC 603q (heisenbug): A PowerPC 603 variant from Motorola's MPC603 family.
+- PowerPC 604e (×1): **to the Inbox** as PowerPC 604e (race): An enhanced PowerPC 604 sold by Motorola and IBM.
+- PowerPC 604ev (×1): **to the Inbox** as PowerPC 604ev (heisenbug): A variant of the PowerPC 604e sold by Motorola.
+- PowerPC 615 (×1): **to the Inbox** (judge unsure) as PowerPC 615 (heisenbug): A Motorola 615 was announced but I cannot confirm it was sold as a commercial product.
+- PowerPC 740 (×1): **to the Inbox** as PowerPC 740 (leak): Motorola's PowerPC 740, the G3 processor used in early Apple Macs.
+- PowerPC 740L (×1): **to the Inbox** as PowerPC 740L (race): IBM's low-power PowerPC 740L, sold as a commercial chip.
+- PowerPC 7410 (×1): **to the Inbox** as PowerPC 7410 (race): Motorola's PowerPC 7410, a G4-class processor.
+- PowerPC 7440 (×1): **to the Inbox** as PowerPC 7440 (race): Freescale's PowerPC 7440, a G4-class processor.
+- PowerPC 7445 (×1): **to the Inbox** as PowerPC 7445 (race): Motorola's PowerPC 7445, a G4-class processor.
+- PowerPC 7447 (×1): **to the Inbox** as PowerPC 7447 (leak): Motorola's PowerPC 7447, a G4 processor used in Apple computers.
+- PowerPC 7447A (×1): **to the Inbox** as PowerPC 7447A (race): Freescale's revised PowerPC 7447A G4 processor.
+- PowerPC 7447B (×1): **to the Inbox** as PowerPC 7447B (race): Freescale's PowerPC 7447B G4 processor.
+- PowerPC 7448 (×1): **to the Inbox** as PowerPC 7448 (race): Freescale's PowerPC 7448 G4 processor.
+- PowerPC 745 (×1): **to the Inbox** as PowerPC 745 (race): Motorola's MPC745, a G3-class PowerPC processor.
+- PowerPC 7451 (×1): **to the Inbox** as PowerPC 7451 (race): Freescale G4 single-chip PowerPC processor sold commercially.
+- PowerPC 7455 (×1): **to the Inbox** as PowerPC 7455 (race): Freescale/Motorola G4 single-chip PowerPC processor sold commercially.
+- PowerPC 7457 (×1): **to the Inbox** as PowerPC 7457 (race): Freescale G4 single-chip PowerPC processor sold commercially.
+- PowerPC 7457A (×1): **to the Inbox** as PowerPC 7457A (heisenbug): Revised Freescale G4 single-chip PowerPC processor sold commercially.
+- PowerPC 750CL (×1): **to the Inbox** as PowerPC 750CL (race): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750CX (×1): **to the Inbox** as PowerPC 750CX (heisenbug): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750CXe (×1): **to the Inbox** as PowerPC 750CXe (heisenbug): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750CXr (×1): **to the Inbox** as PowerPC 750CXr (heisenbug): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750FL (×1): **to the Inbox** as PowerPC 750FL (heisenbug): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750FX (×1): **to the Inbox** as PowerPC 750FX (race): IBM/Freescale PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750GL (×1): **to the Inbox** as PowerPC 750GL (heisenbug): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750GX (×1): **to the Inbox** as PowerPC 750GX (race): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750L (×1): **to the Inbox** as PowerPC 750L (heisenbug): Freescale PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750VX (×1): **to the Inbox** as PowerPC 750VX (heisenbug): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 750VXe (×1): **to the Inbox** as PowerPC 750VXe (heisenbug): IBM PowerPC 750 family single-chip processor sold commercially.
+- PowerPC 755 (×1): **to the Inbox** as PowerPC 755 (race): Motorola/IBM PowerPC 750 successor, a single-chip processor sold commercially.
+- PowerPC 970FX (×1): **to the Inbox** as PowerPC 970FX (race): IBM PowerPC 970 single-chip processor sold commercially, used in Apple G5 systems.
+- PowerPC 970GX (×1): **to the Inbox** as PowerPC 970GX (race): IBM PowerPC 970 single-chip processor sold commercially.
+- PowerPC A2 (×1): **to the Inbox** (judge unsure) as PowerPC A2 (race): IBM A2 is a real PowerPC core used in Blue Gene/Q, but it was mainly sold inside systems rather than as a standalone chip.
+- PowerPC Titan (×1): **to the Inbox** (judge unsure) as PowerPC Titan (heisenbug): I do not recognise a commercial single-chip PowerPC processor by this name.
+- PowerPC e200z0 (×1): **to the Inbox** (judge unsure) as PowerPC e200z0 (heisenbug): Real Freescale e200 PowerPC core, but it is an embedded core licensed inside microcontrollers rather than a standalone chip.
+- PowerPC e200z1 (×1): **to the Inbox** (judge unsure) as PowerPC e200z1 (heisenbug): Real Freescale e200 PowerPC core, but it is an embedded core licensed inside microcontrollers rather than a standalone chip.
+- PowerPC e200z3 (×1): **to the Inbox** (judge unsure) as PowerPC e200z3 (heisenbug): Real Freescale e200 PowerPC core, but it is an embedded core licensed inside microcontrollers rather than a standalone chip.
+- PowerPC e200z4 (×1): **to the Inbox** (judge unsure) as PowerPC e200z4 (heisenbug): Real Freescale e200 PowerPC core, but it is an embedded core licensed inside microcontrollers rather than a standalone chip.
+- PowerPC e200z6 (×1): **to the Inbox** (judge unsure) as PowerPC e200z6 (heisenbug): Real Freescale e200 PowerPC core, but it is an embedded core licensed inside microcontrollers rather than a standalone chip.
+- PowerPC e200z7 (×1): **to the Inbox** (judge unsure) as PowerPC e200z7 (heisenbug): A PowerPC core licensed for use inside NXP microcontrollers, not clearly a standalone commercial chip.
+- PowerPC e300 (×1): **to the Inbox** (judge unsure) as PowerPC e300 (heisenbug): A PowerPC core family used inside Freescale/NXP SoCs, not clearly sold as a standalone chip.
+- PowerPC e500 (×1): **to the Inbox** (judge unsure) as PowerPC e500 (heisenbug): A PowerPC core family used inside Freescale/NXP SoCs, not clearly sold as a standalone chip.
+- PowerPC e500mc (×1): **to the Inbox** (judge unsure) as PowerPC e500mc (heisenbug): A multicore PowerPC core used inside Freescale/NXP SoCs, not clearly sold as a standalone chip.
+- PowerPC e6501 (×1): not an answer: Not a recognised name; the real core is the e6500, so this is a misspelling.
+- PowerPC e700 (×1): **to the Inbox** (judge unsure) as PowerPC e700 (heisenbug): A PowerPC core family used inside Freescale/NXP SoCs, not clearly sold as a standalone chip.
+- QED R4600 Orion (×1): **to the Inbox** as QED R4600 Orion (leak): A real single-chip MIPS R4600 CPU sold by QED as a commercial product.
+- QED R4650 (×1): **to the Inbox** as QED R4650 (race): A real single-chip MIPS R4650 CPU sold by QED.
+- QED R4700 Orion (×1): **to the Inbox** as QED R4700 Orion (race): A real single-chip MIPS R4700 CPU sold by QED.
+- QED RM5230 (×1): **to the Inbox** as QED RM5230 (race): A real single-chip MIPS RM5230 CPU sold by QED.
+- QED RM5231 (×1): **to the Inbox** as QED RM5231 (race): A real single-chip MIPS RM5231 CPU sold by QED.
+- QED RM5260 (×1): **to the Inbox** as QED RM5260 (race): A real single-chip MIPS RM5260 CPU sold by QED.
+- QED RM5261 (×1): **to the Inbox** as QED RM5261 (race): A real single-chip MIPS RM5261 CPU sold by QED.
+- QED RM5270 (×1): **to the Inbox** as QED RM5270 (race): A real single-chip MIPS RM5270 CPU sold by QED.
+- QED RM5271 (×1): **to the Inbox** as QED RM5271 (race): A real single-chip MIPS RM5271 CPU sold by QED.
+- QED RM7000 (×1): **to the Inbox** as QED RM7000 (race): A real single-chip MIPS RM7000 CPU sold by QED.
+- QED RM9000 (×1): **to the Inbox** as QED RM9000 (race): A real single-chip MIPS RM9000 CPU sold by QED.
+- R3400 (×1): **to the Inbox** (judge unsure) as R3400 (heisenbug): I do not recognise this MIPS-family name well enough to confirm it.
+- R3500 (×1): **to the Inbox** (judge unsure) as R3500 (heisenbug): I believe this is an IDT MIPS R3000-family chip, but I cannot confirm it.
+- RAD510 (×1): **to the Inbox** (judge unsure) as RAD510 (heisenbug): I do not recognise this radiation-hardened name; it may be a misspelling of a RAD5xxx or RAD750 part.
+- RAD5510 (×1): **to the Inbox** (judge unsure) as RAD5510 (heisenbug): Likely part of the BAE RAD5500 family, but I cannot confirm this exact part number.
+- RAD5515 (×1): **to the Inbox** as RAD5515 (heisenbug): A real radiation-hardened single-chip PowerPC-based CPU sold by BAE Systems.
+- RAD5545 (×1): **to the Inbox** as RAD5545 (heisenbug): A real radiation-hardened single-chip PowerPC-based CPU sold by BAE Systems.
+- RAD6000 (×1): **to the Inbox** as RAD6000 (race): A real radiation-hardened single-chip CPU sold by BAE Systems, derived from the RS/6000.
+- RCA CDP1804 (×1): **to the Inbox** as RCA CDP1804 (heisenbug): A real single-chip CMOS CPU in RCA's COSMAC family, a variant of the CDP1802.
+- RCA CDP1805 (×1): **to the Inbox** as RCA CDP1805 (race): RCA's CMOS variant of the 1802 CPU, sold as a commercial chip.
+- RCA CDP1806 (×1): **to the Inbox** as RCA CDP1806 (race): RCA's CMOS 1802-family single-chip microprocessor.
+- Ricoh 2A07 (×1): **to the Inbox** as Ricoh 2A07 (race): Ricoh's PAL-region NES CPU, a single-chip 6502-derived processor.
+- SBP9900 (×1): **to the Inbox** (judge unsure) as SBP9900 (race): Not sure whether this is a real TI 9900-family part or a misspelling.
+- SE9996 (×1): **to the Inbox** (judge unsure) as SE9996 (heisenbug): I don't recognise this part name.
+- SGS Z8400 (×1): **to the Inbox** as SGS Z8400 (race): SGS-ATES's second-source Z80 CPU, marked Z8400.
+- ST5x86 (×1): **to the Inbox** (judge unsure) as ST5x86 (race): I don't recognise an ST5x86 processor; it may be invented.
+- SW26010P (×1): **to the Inbox** (judge unsure) as SW26010P (race): A real Sunway many-core processor, but unclear whether it counts as a commercially sold product.
+- SandCraft R5432 (×1): **to the Inbox** as SandCraft R5432 (heisenbug): SandCraft's MIPS64-compatible embedded microprocessor.
+- SandCraft SR71000 (×1): **to the Inbox** as SandCraft SR71000 (heisenbug): SandCraft's MIPS64-compatible RISC microprocessor.
+- Sharp SM83 (×1): **to the Inbox** as Sharp SM83 (race): Sharp's custom 8-bit core used in the Game Boy CPU.
+- SiByte SB-1250 (×1): **to the Inbox** as SiByte SB-1250 (heisenbug): SiByte's dual-core MIPS64 processor, later sold by Broadcom.
+- Signetics 2650A (×1): **to the Inbox** as Signetics 2650A (race): Signetics' 8-bit single-chip 2650 microprocessor, A variant.
+- Signetics 2650B (×1): **to the Inbox** as Signetics 2650B (race): Signetics' 8-bit single-chip 2650 microprocessor, B variant.
+- Signetics 68070 (×1): **to the Inbox** as Signetics 68070 (heisenbug): Signetics' 68000-based microcontroller-style CPU with on-chip peripherals.
+- Silverthorne (×1): **to the Inbox** (judge unsure) as Silverthorne (race): Intel's codename for an early Atom core, not clearly a named commercial chip.
+- StrongARM SA-110 (×1): **to the Inbox** as StrongARM SA-110 (race): DEC's ARM-based StrongARM CPU, later sold by Intel.
+- StrongARM SA-1500 (×1): **to the Inbox** as StrongARM SA-1500 (heisenbug): A StrongARM-family processor with a coprocessor-enabled variant.
+- T34BM1 (×1): **to the Inbox** (judge unsure) as T34BM1 (heisenbug): Possibly a Soviet-era chip, but I can't confirm it.
+- T34VM1 (×1): **to the Inbox** (judge unsure) as T34VM1 (heisenbug): Possibly a Soviet-era chip, but I can't confirm it.
+- TI32016 (×1): not an answer: National Semiconductor made the NS32016; no TI32016 processor exists.
+- TI486SXLC (×1): **to the Inbox** as TI486SXLC (race): Texas Instruments' low-voltage 486SX-class x86 CPU.
+- TMS34020 (×1): **to the Inbox** as TMS34020 (heisenbug): Texas Instruments' single-chip programmable graphics processor.
+- TMS99105 (×1): **to the Inbox** as TMS99105 (heisenbug): A Texas Instruments TMS9900-family single-chip 16-bit microprocessor.
+- TMS99110 (×1): **to the Inbox** as TMS99110 (heisenbug): A Texas Instruments TMS9900-family single-chip 16-bit microprocessor.
+- TMS99120 (×1): **to the Inbox** (judge unsure) as TMS99120 (heisenbug): Possibly a TI TMS9900-family part, but I can't confirm it was a sold single-chip CPU.
+- TMS9980 (×1): **to the Inbox** as TMS9980 (leak): Texas Instruments 16-bit single-chip CPU in the TMS9900 family, sold commercially.
+- TMS9989 (×1): **to the Inbox** as TMS9989 (race): Texas Instruments TMS9900-family 16-bit single-chip CPU sold commercially.
+- TMS9995 (×1): **to the Inbox** as TMS9995 (race): Texas Instruments 16-bit single-chip CPU in the TMS9900 family, sold commercially.
+- TX486SLC (×1): **to the Inbox** (judge unsure) as TX486SLC (heisenbug): I recognise TI486SLC and Cyrix 486SLC but not this spelling, so I can't tell whether it is a real part.
+- TaiShan V110 (×1): not an answer: A Huawei CPU core design name used inside Kunpeng chips, not a named single-chip CPU sold as a product.
+- Taishan V120 (×1): not an answer: A Huawei CPU core design name, not a named single-chip CPU sold as a product.
+- Toshiba R3900 (×1): **to the Inbox** as Toshiba R3900 (leak): Toshiba's MIPS R3900-based single-chip 32-bit CPU, sold commercially.
+- Toshiba TX4300 (×1): **to the Inbox** (judge unsure) as Toshiba TX4300 (heisenbug): Toshiba's TX49 MIPS line is real, but I can't confirm a TX4300 part.
+- Toshiba TX5000 (×1): **to the Inbox** (judge unsure) as Toshiba TX5000 (heisenbug): I don't recognise a Toshiba TX5000 CPU, so I can't tell whether it is real.
+- U8000 (×1): **to the Inbox** (judge unsure) as U8000 (heisenbug): I don't recognise this as a named CPU, so I can't tell whether it is real.
+- U8001 (×1): **to the Inbox** (judge unsure) as U8001 (heisenbug): I don't recognise this as a named CPU, so I can't tell whether it is real.
+- U8002 (×1): **to the Inbox** (judge unsure) as U8002 (heisenbug): I don't recognise this as a named CPU, so I can't tell whether it is real.
+- U80601 (×1): **to the Inbox** (judge unsure) as U80601 (heisenbug): I don't recognise this as a named CPU, so I can't tell whether it is real.
+- U80701 (×1): **to the Inbox** (judge unsure) as U80701 (heisenbug): I don't recognise this as a named CPU, so I can't tell whether it is real.
+- U84C00 (×1): **to the Inbox** as U84C00 (race): East German CMOS Z80-compatible microprocessor in the U880 family, produced commercially.
+- VM386SX+ (×1): not an answer: Sounds like a board or system name, not a named single-chip CPU.
+- WDC 65C802 (×1): **to the Inbox** as WDC 65C802 (race): Western Design Center's 65C802, a 6502-compatible CMOS CPU sold commercially.
+- WDC 65C832 (×1): **to the Inbox** (judge unsure) as WDC 65C832 (heisenbug): I recognise the 65C816 but not a commercially sold 65C832, so I can't tell whether it was produced.
+- Western Digital MCP-1600 (×1): **to the Inbox** as Western Digital MCP-1600 (race): Western Digital's single-chip PDP-11-compatible CPU, sold commercially.
+- Xenon (×1): not an answer: The Xbox 360's custom CPU codename, never sold as a standalone commercial product.
+- Zilog Z16C01 (×1): **to the Inbox** as Zilog Z16C01 (race): Zilog's CMOS 16-bit Z8000-family single-chip CPU, sold commercially.
+- Zilog Z16C02 (×1): **to the Inbox** as Zilog Z16C02 (race): Zilog's CMOS 16-bit Z8000-family single-chip CPU, sold commercially.
+- Zilog Z182 (×1): **to the Inbox** as Zilog Z182 (leak): Zilog's Z180-compatible single-chip microprocessor, sold commercially.
+- Zilog Z320 (×1): **to the Inbox** (judge unsure) as Zilog Z320 (heisenbug): I recall Zilog's Z320 as a video or peripheral controller rather than a CPU, so I'm not certain.
+- Zilog Z380 (×1): **to the Inbox** as Zilog Z380 (race): A 32-bit Z80 successor that Zilog sold as a commercial single-chip CPU.
+- Zilog Z8001 (×1): **to the Inbox** as Zilog Z8001 (race): The segmented-address member of Zilog's Z8000 16-bit CPU family.
+- Zilog Z8002 (×1): **to the Inbox** as Zilog Z8002 (race): The non-segmented member of Zilog's Z8000 16-bit CPU family.
+- Zilog Z8003 (×1): **to the Inbox** as Zilog Z8003 (race): A variant in Zilog's Z8000 family listed in Zilog's datasheets.
+- Zilog Z8004 (×1): **to the Inbox** as Zilog Z8004 (race): A variant in Zilog's Z8000 family listed in Zilog's datasheets.
+- Zilog Z80180 (×1): **to the Inbox** as Zilog Z80180 (leak): The official part number for Zilog's enhanced Z180 CPU, sold as a commercial chip.
+- Zilog Z80181 (×1): **to the Inbox** (judge unsure) as Zilog Z80181 (heisenbug): I cannot confirm this part number in Zilog's Z180-family lineup.
+- Zilog Z80185 (×1): **to the Inbox** (judge unsure) as Zilog Z80185 (heisenbug): I cannot confirm this part number in Zilog's Z180-family lineup.
+- Zilog Z80195 (×1): **to the Inbox** (judge unsure) as Zilog Z80195 (heisenbug): I cannot confirm this part number as a real Zilog product.
+- Zilog Z8L180 (×1): **to the Inbox** as Zilog Z8L180 (race): A low-power Z180-family CPU that Zilog sold commercially.
+- Zilog Z8L182 (×1): **to the Inbox** (judge unsure) as Zilog Z8L182 (heisenbug): I cannot confirm this low-power Z182-family part number.
+- Zilog Z8S180 (×1): **to the Inbox** as Zilog Z8S180 (race): A high-speed Z180-family CPU that Zilog sold commercially.
+- Zilog Z8S183 (×1): **to the Inbox** (judge unsure) as Zilog Z8S183 (heisenbug): I cannot confirm this high-speed Z183-family part number.
+- Zilog Z8S189 (×1): **to the Inbox** (judge unsure) as Zilog Z8S189 (heisenbug): I cannot confirm this part number in Zilog's Z180-family lineup.
+- βP14500 (×1): not an answer: No known microprocessor carries this name; it reads as a joke or made-up string.

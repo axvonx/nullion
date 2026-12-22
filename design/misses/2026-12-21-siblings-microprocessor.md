@@ -1,0 +1,468 @@
+# nullion missed guesses (Sibling pass (GitHub #11))
+
+## microprocessor · Name a microprocessor
+- AMD Am29005 · ×1
+- AMD Am29035 · ×1
+- AMD Am29040 · ×1
+- AMD Castle Peak · ×1
+- AMD Cezanne · ×1
+- AMD Chagall · ×1
+- AMD Colfax · ×1
+- AMD Fire Range · ×1
+- AMD Granite Ridge · ×1
+- AMD Hawk Point · ×1
+- AMD Krackan Point · ×1
+- AMD Matisse · ×1
+- AMD Mendocino · ×1
+- AMD Piledriver · ×1
+- AMD Pinnacle Ridge · ×1
+- AMD Storm Peak · ×1
+- AMD Strix Halo · ×1
+- AMD Summit Ridge · ×1
+- AMD Vermeer · ×1
+- AMD Whitehaven · ×1
+- AMD Zen 2 · ×1
+- AMD Zen 3+ · ×1
+- ARM Cortex-A15 MPCore · ×1
+- ARM Cortex-A510 · ×1
+- ARM Cortex-A55 · ×1
+- ARM Cortex-A57 · ×1
+- ARM Cortex-A7 MPCore · ×1
+- ARM Cortex-A73 · ×1
+- ARM Cortex-A76 · ×1
+- ARM Cortex-A77 · ×1
+- ARM Cortex-A8 · ×1
+- ARM Cortex-A9 · ×1
+- ARM Cortex-A9 MPCore · ×1
+- ARM3 · ×1
+- AT&T WE32100 · ×1
+- Alpha 21066 · ×1
+- Alpha 21066A · ×1
+- Alpha 21068 · ×1
+- Alpha 21068A · ×1
+- Alpha 21164PC · ×1
+- Alpha 21264A · ×1
+- Alpha 21264B · ×1
+- Alpha 21264C · ×1
+- Alpha 21264D · ×1
+- Alpha 21264E · ×1
+- Alpha 21364A · ×1
+- Alpha 21464 · ×1
+- Alpha EV3 · ×1
+- Alpha EV4 · ×1
+- Alpha EV45 · ×1
+- Alpha EV68CB · ×1
+- Alpha EV7z · ×1
+- CP3-F · ×1
+- Cyrix 486DLC · ×1
+- Cyrix 6x86L · ×1
+- Cyrix 6x86MX · ×1
+- Cyrix Cx486 · ×1
+- Cyrix Cx486DLC · ×1
+- Cyrix Cx486SLC/e · ×1
+- Cyrix Cx486SLC2 · ×1
+- Cyrix Cx486SRx2 · ×1
+- Cyrix M1 · ×1
+- Cyrix MII · ×1
+- Data General mN601 · ×1
+- Espresso · ×1
+- Exponential x704 · ×1
+- Fairchild 3850 · ×1
+- Fairchild 3856 · ×1
+- Fairchild 3857 · ×1
+- Fairchild 3859 · ×1
+- Fairchild 9440 · ×1
+- Ferranti F200-L · ×1
+- GTE G65SC102 · ×1
+- GTE G65SC12 · ×1
+- General Instrument 8000 · ×1
+- HP PA-7100LC · ×1
+- HP PA-7150 · ×1
+- HR5000 · ×1
+- Harris RTX 2001 · ×1
+- Harris RTX 2010 · ×1
+- Harris RTX 4000 · ×1
+- HiSilicon Hi1610 · ×1
+- HiSilicon Hi1612 · ×1
+- HiSilicon K3V2 · ×1
+- HiSilicon Kirin 8000 · ×1
+- HiSilicon Kirin 820 · ×1
+- HiSilicon Kirin 9000 · ×1
+- HiSilicon Kirin 9000S · ×1
+- HiSilicon Kirin 9010 · ×1
+- HiSilicon Kirin 9020 · ×1
+- HiSilicon Kirin 9030 · ×1
+- HiSilicon Kirin 9050 Pro · ×1
+- HiSilicon Kirin 920 · ×1
+- HiSilicon Kirin 960 · ×1
+- HiSilicon Kirin 980 · ×1
+- HiSilicon Kirin 985 · ×1
+- HiSilicon Kirin 990 · ×1
+- HiSilicon Kunpeng 916 · ×1
+- HiSilicon Kunpeng 920 · ×1
+- HiSilicon Kunpeng 920B · ×1
+- HiSilicon Kunpeng 950 · ×1
+- Honeywell 29KII · ×1
+- Hudson Soft HuC6280A · ×1
+- IBM 386SLC · ×1
+- IBM 486DLC · ×1
+- IBM 486SLC · ×1
+- IBM 486SLC2 · ×1
+- IBM 486SLC3 · ×1
+- IBM 801 · ×1
+- IBM A10 · ×1
+- IBM A25 · ×1
+- IBM RAD6000 · ×1
+- IDT 79RV5000 · ×1
+- IDT R3041 · ×1
+- IDT R3051 · ×1
+- IDT R3052 · ×1
+- IDT R3071 · ×1
+- IDT R3081 · ×1
+- IDT R4600 · ×1
+- IDT R4640 · ×1
+- IDT R4650 · ×1
+- IDT R4700 · ×1
+- IDT RV4700 · ×1
+- Intel 80200 · ×1
+- Intel 80219 · ×1
+- Intel 80302 · ×1
+- Intel 80303 · ×1
+- Intel 80960CF · ×1
+- Intel 80960HA · ×1
+- Intel 80960HD · ×1
+- Intel 80960HT · ×1
+- Intel 80960JA · ×1
+- Intel 80960JC · ×1
+- Intel 80960JD · ×1
+- Intel 80960JF · ×1
+- Intel 80960JS · ×1
+- Intel 80960JT · ×1
+- Intel 80960Jx · ×1
+- Intel 80960KA · ×1
+- Intel 80960KB · ×1
+- Intel 80960MC · ×1
+- Intel 80960MX · ×1
+- Intel 80960RD · ×1
+- Intel 80960RM · ×1
+- Intel 80960RN · ×1
+- Intel 80960RP · ×1
+- Intel 80960RS · ×1
+- Intel 80960SA · ×1
+- Intel 80960SB · ×1
+- Intel 80960XA · ×1
+- Intel 80C86 · ×1
+- Intel 960MC · ×1
+- Intel 960MX · ×1
+- Intel Airmont · ×1
+- Intel Avoton · ×1
+- Intel Bonnell · ×1
+- Intel Briarwood · ×1
+- Intel CE 2110 · ×1
+- Intel Cedarview · ×1
+- Intel Centerton · ×1
+- Intel Conroe · ×1
+- Intel Crestmont · ×1
+- Intel Denverton · ×1
+- Intel Devil's Canyon · ×1
+- Intel Diamondville · ×1
+- Intel Goldmont · ×1
+- Intel Goldmont Plus · ×1
+- Intel Gracemont · ×1
+- Intel IOP303 · ×1
+- Intel IOP310 · ×1
+- Intel IOP315 · ×1
+- Intel IOP321 · ×1
+- Intel IOP331 · ×1
+- Intel IOP332 · ×1
+- Intel IOP333 · ×1
+- Intel IOP341 · ×1
+- Intel IOP342 · ×1
+- Intel IOP348 · ×1
+- Intel IXC1100 · ×1
+- Intel IXP2850 · ×1
+- Intel IXP425 · ×1
+- Intel IntelDX4 · ×1
+- Intel Lincroft · ×1
+- Intel PXA210 · ×1
+- Intel PXA250 · ×1
+- Intel PXA255 · ×1
+- Intel PXA260 · ×1
+- Intel PXA261 · ×1
+- Intel PXA262 · ×1
+- Intel PXA263 · ×1
+- Intel PXA270 · ×1
+- Intel PXA271 · ×1
+- Intel PXA272 · ×1
+- Intel PXA800F · ×1
+- Intel Parker Ridge · ×1
+- Intel RapidCAD · ×1
+- Intel Silvermont · ×1
+- Intel Silverthorne · ×1
+- Intel Snow Ridge · ×1
+- Intel Stealey · ×1
+- Intel Tremont · ×1
+- Intel i386SL · ×1
+- Intel i486DX2 · ×1
+- Intel i486GX · ×1
+- Intel i486SL · ×1
+- Intel i486SX · ×1
+- Intel i860 XP · ×1
+- Intel i860 XR · ×1
+- Intersil 6120 · ×1
+- KL1807VM3 · ×1
+- KR1847VM286 · ×1
+- LSI Logic CW4003 · ×1
+- LSI Logic LR3000 · ×1
+- LSI Logic LR33000 · ×1
+- MCY7880 · ×1
+- MHB8080A · ×1
+- MIPS I6400 · ×1
+- MIPS M5100 · ×1
+- MIPS M5150 · ×1
+- MIPS M6200 · ×1
+- MIPS M6250 · ×1
+- MIPS P5600 · ×1
+- MIPS P6600 · ×1
+- MIPS R2000A · ×1
+- MIPS R3051 · ×1
+- MIPS R4300i · ×1
+- MIPS R4700 · ×1
+- MIPS R5000A · ×1
+- MIPS R5900 · ×1
+- MIPS R8000 · ×1
+- MOS 6501 · ×1
+- MOS 6503 · ×1
+- MOS 6504 · ×1
+- MOS 6505 · ×1
+- MOS 7501 · ×1
+- MOS 8500 · ×1
+- MOS 8501 · ×1
+- MOS Technology 6501 · ×1
+- MOS Technology 6503 · ×1
+- MPC7448 · ×1
+- MPC8610 · ×1
+- MPC8640 · ×1
+- MPC8640D · ×1
+- MPC8641 · ×1
+- MPC8641D · ×1
+- Marvell PXA300 · ×1
+- Marvell PXA310 · ×1
+- Marvell PXA320 · ×1
+- Marvell PXA930 · ×1
+- Marvell PXA935 · ×1
+- Marvell PXA940 · ×1
+- Mostek 3870 · ×1
+- Mostek MK3880 · ×1
+- Motorola 68012 · ×1
+- Motorola 6802 · ×1
+- Motorola 6808 · ×1
+- Motorola 68EC000 · ×1
+- Motorola 68EC020 · ×1
+- Motorola 68EC030 · ×1
+- Motorola 68EC060 · ×1
+- Motorola 68HC000 · ×1
+- Motorola 68HC001 · ×1
+- Motorola 68LC060 · ×1
+- Motorola 68SEC000 · ×1
+- Motorola MC88100 · ×1
+- Motorola MC88110 · ×1
+- Motorola MC88110MP · ×1
+- Motorola MC88120 · ×1
+- Motorola MC88300 · ×1
+- NEC V20H · ×1
+- NEC V20HL · ×1
+- NEC V30HL · ×1
+- NEC V30MX · ×1
+- NEC V30MZ · ×1
+- NEC V33 · ×1
+- NEC V33A · ×1
+- NEC V40HL · ×1
+- NEC V41 · ×1
+- NEC V50HL · ×1
+- NEC V51 · ×1
+- NEC V53 · ×1
+- NEC V53A · ×1
+- NEC V80 · ×1
+- NEC VR4200 · ×1
+- NEC VR4300 · ×1
+- NEC VR4305 · ×1
+- NEC VR4310 · ×1
+- NEC VR4400 · ×1
+- NEC VR5000 · ×1
+- NEC μPD780C · ×1
+- NG-64 · ×1
+- NKK NR4600 · ×1
+- NKK NR5000 · ×1
+- NS16008 · ×1
+- NS16016 · ×1
+- NS16C032 · ×1
+- NS32008 · ×1
+- NS32016 · ×1
+- NS32132 · ×1
+- NS32332 · ×1
+- NS32532 · ×1
+- NS32732 · ×1
+- NS32C016 · ×1
+- NS32CG16 · ×1
+- NS32CG160 · ×1
+- NS32FV16 · ×1
+- NS32FX161 · ×1
+- NS32FX164 · ×1
+- NS32GX32 · ×1
+- National Semiconductor 32016 · ×1
+- National Semiconductor 70-Series · ×1
+- National Semiconductor SC/MP-II · ×1
+- NexGen Nx586 · ×1
+- NexGen Nx686 · ×1
+- Novix NC4000 · ×1
+- Novix NC4016 · ×1
+- Novix NC5016 · ×1
+- Novix NC6016 · ×1
+- PMC-Sierra RM5231A · ×1
+- PMC-Sierra RM5261A · ×1
+- POWER2 · ×1
+- POWER5+ · ×1
+- POWER6+ · ×1
+- PWRficient PA6T-1682M · ×1
+- Panasonic MN1800A · ×1
+- Performance PR3000A · ×1
+- Performance PR3400 · ×1
+- Philips PR31500 · ×1
+- Philips PR31700 · ×1
+- PowerPC 405 · ×1
+- PowerPC 440 · ×1
+- PowerPC 450 · ×1
+- PowerPC 601v · ×1
+- PowerPC 602 · ×1
+- PowerPC 603e · ×1
+- PowerPC 603ev · ×1
+- PowerPC 603q · ×1
+- PowerPC 604e · ×1
+- PowerPC 604ev · ×1
+- PowerPC 615 · ×1
+- PowerPC 740 · ×1
+- PowerPC 740L · ×1
+- PowerPC 7410 · ×1
+- PowerPC 7440 · ×1
+- PowerPC 7445 · ×1
+- PowerPC 7447 · ×1
+- PowerPC 7447A · ×1
+- PowerPC 7447B · ×1
+- PowerPC 7448 · ×1
+- PowerPC 745 · ×1
+- PowerPC 7451 · ×1
+- PowerPC 7455 · ×1
+- PowerPC 7457 · ×1
+- PowerPC 7457A · ×1
+- PowerPC 750CL · ×1
+- PowerPC 750CX · ×1
+- PowerPC 750CXe · ×1
+- PowerPC 750CXr · ×1
+- PowerPC 750FL · ×1
+- PowerPC 750FX · ×1
+- PowerPC 750GL · ×1
+- PowerPC 750GX · ×1
+- PowerPC 750L · ×1
+- PowerPC 750VX · ×1
+- PowerPC 750VXe · ×1
+- PowerPC 755 · ×1
+- PowerPC 970FX · ×1
+- PowerPC 970GX · ×1
+- PowerPC A2 · ×1
+- PowerPC Titan · ×1
+- PowerPC e200z0 · ×1
+- PowerPC e200z1 · ×1
+- PowerPC e200z3 · ×1
+- PowerPC e200z4 · ×1
+- PowerPC e200z6 · ×1
+- PowerPC e200z7 · ×1
+- PowerPC e300 · ×1
+- PowerPC e500 · ×1
+- PowerPC e500mc · ×1
+- PowerPC e6501 · ×1
+- PowerPC e700 · ×1
+- QED R4600 Orion · ×1
+- QED R4650 · ×1
+- QED R4700 Orion · ×1
+- QED RM5230 · ×1
+- QED RM5231 · ×1
+- QED RM5260 · ×1
+- QED RM5261 · ×1
+- QED RM5270 · ×1
+- QED RM5271 · ×1
+- QED RM7000 · ×1
+- QED RM9000 · ×1
+- R3400 · ×1
+- R3500 · ×1
+- RAD510 · ×1
+- RAD5510 · ×1
+- RAD5515 · ×1
+- RAD5545 · ×1
+- RAD6000 · ×1
+- RCA CDP1804 · ×1
+- RCA CDP1805 · ×1
+- RCA CDP1806 · ×1
+- Ricoh 2A07 · ×1
+- SBP9900 · ×1
+- SE9996 · ×1
+- SGS Z8400 · ×1
+- ST5x86 · ×1
+- SW26010P · ×1
+- SandCraft R5432 · ×1
+- SandCraft SR71000 · ×1
+- Sharp SM83 · ×1
+- SiByte SB-1250 · ×1
+- Signetics 2650A · ×1
+- Signetics 2650B · ×1
+- Signetics 68070 · ×1
+- Silverthorne · ×1
+- StrongARM SA-110 · ×1
+- StrongARM SA-1500 · ×1
+- T34BM1 · ×1
+- T34VM1 · ×1
+- TI32016 · ×1
+- TI486SXLC · ×1
+- TMS34020 · ×1
+- TMS99105 · ×1
+- TMS99110 · ×1
+- TMS99120 · ×1
+- TMS9980 · ×1
+- TMS9989 · ×1
+- TMS9995 · ×1
+- TX486SLC · ×1
+- TaiShan V110 · ×1
+- Taishan V120 · ×1
+- Toshiba R3900 · ×1
+- Toshiba TX4300 · ×1
+- Toshiba TX5000 · ×1
+- U8000 · ×1
+- U8001 · ×1
+- U8002 · ×1
+- U80601 · ×1
+- U80701 · ×1
+- U84C00 · ×1
+- VM386SX+ · ×1
+- WDC 65C802 · ×1
+- WDC 65C832 · ×1
+- Western Digital MCP-1600 · ×1
+- Xenon · ×1
+- Zilog Z16C01 · ×1
+- Zilog Z16C02 · ×1
+- Zilog Z182 · ×1
+- Zilog Z320 · ×1
+- Zilog Z380 · ×1
+- Zilog Z8001 · ×1
+- Zilog Z8002 · ×1
+- Zilog Z8003 · ×1
+- Zilog Z8004 · ×1
+- Zilog Z80180 · ×1
+- Zilog Z80181 · ×1
+- Zilog Z80185 · ×1
+- Zilog Z80195 · ×1
+- Zilog Z8L180 · ×1
+- Zilog Z8L182 · ×1
+- Zilog Z8S180 · ×1
+- Zilog Z8S183 · ×1
+- Zilog Z8S189 · ×1
+- βP14500 · ×1

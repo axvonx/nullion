@@ -1685,6 +1685,13 @@
    "redirect": false,
    "to": null
   },
+  "CWE-125": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CWE-400: Uncontrolled Resource Consumption": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2459,6 +2466,13 @@
    "rcats": [],
    "redirect": true,
    "to": "HTTP request smuggling"
+  },
+  "Tabjacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tabnabbing"
   },
   "Taphacking": {
    "disambiguation": false,

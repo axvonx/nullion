@@ -35,6 +35,15 @@
    "why": "One specific historical display bug in one program; an instance, not a kind"
   }
  ],
+ "Stack underflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Year 2100 problem (Listed on Leap year problem page, but it is a specific instance of the leap-year bug (2100 is not a leap year), not a distinct named kind; variant of the leap year problem. Heisenbug tier is also off.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:40 UTC",
+   "why": "Stack underflow is a named, standard class of memory/stack error, akin to stack overflow."
+  }
+ ],
  "Uncontrolled format string": [
   {
    "outcome": "accepted",
@@ -42,6 +51,39 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Uncontrolled format string is a named class of programming defect, recognized in CWE-134."
+  }
+ ],
+ "Y10K problem": [
+  {
+   "first_why": "Named date-representation defect class like Y2K/Y2038, but a hypothetical future problem; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Year 2100 problem (Listed on Leap year problem page, but it is a specific instance of the leap-year bug (2100 is not a leap year), not a distinct named kind; variant of the leap year problem. Heisenbug tier is also off.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:40 UTC",
+   "why": "Named date-representation bug class like Y2K and Y2038; listed among time storage bugs."
+  }
+ ],
+ "Y2K22 bug": [
+  {
+   "first_why": "Y2K22 is a specific date-rollover incident; scope has Y2K as kind, unclear if variants count.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Year 2100 problem (Listed on Leap year problem page, but it is a specific instance of the leap-year bug (2100 is not a leap year), not a distinct named kind; variant of the leap year problem. Heisenbug tier is also off.)",
+   "verdict": "reject",
+   "when": "2026-12-22 03:40 UTC",
+   "why": "Specific January 2022 incident (Microsoft Exchange date overflow), not a defect kind."
+  }
+ ],
+ "Year 2100 problem": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on Leap year problem page, but it is a specific instance of the leap-year bug (2100 is not a leap year), not a distinct named kind; variant of the leap year problem. Heisenbug tier is also off.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Year 2100 problem (Listed on Leap year problem page, but it is a specific instance of the leap-year bug (2100 is not a leap year), not a distinct named kind; variant of the leap year problem. Heisenbug tier is also off.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:40 UTC",
+   "why": "Named leap-year defect class (2100 not a leap year), a date-calculation bug kind."
   }
  ]
 }

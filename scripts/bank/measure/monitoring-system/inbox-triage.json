@@ -35,6 +35,15 @@
    "why": "Real commercial network monitoring and management product."
   }
  ],
+ "Airbrake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Airbrake is a real error-tracking and APM service, like Sentry."
+  }
+ ],
  "Allegro Network Multimeter": [
   {
    "first_why": "Allegro Network Multimeter is a traffic measurement appliance; borderline.",
@@ -100,6 +109,16 @@
    "verdict": "alias",
    "when": "2026-12-18 03:02 UTC",
    "why": "Free edition of Capsa, same product."
+  },
+  {
+   "first_why": "Capsa is a packet analyzer; a network analyzer is not clearly a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Colasoft Capsa: network analyzer with real-time monitoring and alarms; free edition."
   }
  ],
  "Cedexis Radar": [
@@ -138,6 +157,15 @@
    "why": "Checkmate by BlueWave Labs: open-source uptime and server monitor"
   }
  ],
+ "Circonus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Circonus is a real commercial monitoring and analytics platform."
+  }
+ ],
  "Collectl": [
   {
    "outcome": "accepted",
@@ -157,6 +185,15 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Bandwidth shaping and content filtering appliance, not a monitoring system."
+  }
+ ],
+ "Elastic APM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Elastic APM is a real application performance monitoring product."
   }
  ],
  "Engineer's Toolkit": [
@@ -217,6 +254,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Unknown product; may be DDoS detection, which is out of scope"
+  },
+  {
+   "first_why": "Flowtriq is obscure; likely DDoS detection, unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Unknown product; may be DDoS detection, which is out of scope"
   }
  ],
  "GEM Network Monitoring": [
@@ -229,6 +276,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Unknown product with a generic-sounding name"
+  },
+  {
+   "first_why": "GEM Network Monitoring is a generic descriptive name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Unknown product with a generic-sounding name"
   }
  ],
  "GMS Live Expert": [
@@ -240,6 +297,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Cannot identify product or vendor"
+  },
+  {
+   "first_why": "GMS Live Expert is a Gigamon/network analysis tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "Cannot identify product or vendor"
   }
  ],
@@ -255,6 +322,15 @@
    "why": "Network usage monitor with graphs and alerts"
   }
  ],
+ "Glowroot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Glowroot is a real open-source Java APM."
+  }
+ ],
  "Graphical Network Monitor": [
   {
    "first_why": "Descriptive name; unclear which product.",
@@ -265,6 +341,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Generic descriptive name; cannot identify the specific product."
+  },
+  {
+   "first_why": "Descriptive name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Generic descriptive name; cannot identify the specific product."
   }
  ],
  "HPE Network Node Manager i (NNMi)": [
@@ -273,6 +359,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-18 03:02 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 03:43 UTC",
    "why": ""
   }
  ],
@@ -307,6 +400,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Unknown entry on a monitoring list; the bird article is a namesake"
+  },
+  {
+   "first_why": "Listed on awesome-monitoring but unknown; could be a real monitor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Unknown entry on a monitoring list; the bird article is a namesake"
   }
  ],
  "IBM Director": [
@@ -340,6 +443,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Packet capture appliance; unclear if it monitors and alerts"
+  },
+  {
+   "first_why": "IPCopper is a network traffic monitoring product; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Packet capture appliance; unclear if it monitors and alerts"
   }
  ],
  "IR Collaborate": [
@@ -363,6 +476,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "ISDN line tool; cannot confirm monitoring with alerts"
+  },
+  {
+   "first_why": "ISDN line monitor tool; obscure, can't confirm it's a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "ISDN line tool; cannot confirm monitoring with alerts"
   }
  ],
@@ -415,6 +538,15 @@
    "why": "Multi-cluster Kubernetes management console, not a monitoring system."
   }
  ],
+ "Librato": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Librato was a real metrics monitoring service, now part of SolarWinds."
+  }
+ ],
  "Link Quality at a Glance": [
   {
    "first_why": "Link Quality at a Glance descriptive name; unverified.",
@@ -425,6 +557,34 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Unknown tool with a descriptive name; cannot verify."
+  },
+  {
+   "first_why": "Link Quality at a Glance descriptive name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Unknown tool with a descriptive name; cannot verify."
+  }
+ ],
+ "Logz.io": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Logz.io is a real commercial log and observability platform."
+  }
+ ],
+ "Mackerel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Mackerel is a real server monitoring service by Hatena."
   }
  ],
  "Microsoft Network Monitor": [
@@ -449,6 +609,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Cannot identify this product"
+  },
+  {
+   "first_why": "Monitoring Genie is obscure; cannot confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Cannot identify this product"
   }
  ],
  "Moon": [
@@ -460,6 +630,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown entry on a monitoring list; can't confirm it is a system"
+  },
+  {
+   "first_why": "Moon on awesome-monitoring list; likely a real monitor but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "Unknown entry on a monitoring list; can't confirm it is a system"
   }
  ],
@@ -473,6 +653,15 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Company name; its products are N-central and N-sight"
+  }
+ ],
+ "NeDi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "NeDi is a real open-source network discovery and monitoring tool."
   }
  ],
  "NetFlow Auditor": [
@@ -542,6 +731,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Likely a network diagnostic tool; monitoring role unclear."
+  },
+  {
+   "first_why": "Network Performance Advisor is a SolarWinds-style product name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Likely a network diagnostic tool; monitoring role unclear."
   }
  ],
  "Network Performance Daily": [
@@ -553,6 +752,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown; possibly a report rather than a system."
+  },
+  {
+   "first_why": "Network Performance Daily is likely a report tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "Unknown; possibly a report rather than a system."
   }
  ],
@@ -600,6 +809,13 @@
    "verdict": "alias",
    "when": "2026-12-18 03:02 UTC",
    "why": "OSSMon 2 is a version of OSSMon."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "OSSMon is a real open-source network/system monitoring tool; the listed name is OSSMon 2."
   }
  ],
  "Observer": [
@@ -624,6 +840,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Possibly a vendor name rather than a product; cannot verify."
+  },
+  {
+   "first_why": "OpenXtra was a network monitoring product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Possibly a vendor name rather than a product; cannot verify."
   }
  ],
  "Opservo": [
@@ -635,6 +861,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "Opservo listed on awesome-monitoring but I can't verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "Unknown product; cannot verify"
   }
  ],
@@ -686,6 +922,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "PSentry is a server/process monitor I vaguely recall; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Unknown product; cannot verify"
   }
  ],
  "Performance Monitor": [
@@ -698,6 +944,18 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Windows perfmon collects counters, logs them and raises alerts"
+  }
+ ],
+ "Perses": [
+  {
+   "first_why": "Perses is a CNCF dashboard project; counts as a dashboard but is young.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Perses is a real CNCF observability dashboard project; dashboards are in scope."
   }
  ],
  "PingPlotter": [
@@ -721,6 +979,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown network management product; cannot verify."
+  },
+  {
+   "first_why": "Plenet is a network management product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "Unknown network management product; cannot verify."
   }
  ],
@@ -757,6 +1025,15 @@
    "why": "Data-center power monitoring with alerts and dashboards"
   }
  ],
+ "Raygun": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Raygun is a real crash reporting and APM product."
+  }
+ ],
  "ResponseNetworks": [
   {
    "first_why": "ResponseNetworks was a performance monitoring vendor; unverified.",
@@ -767,6 +1044,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Possibly a vendor rather than a named system; unverified."
+  },
+  {
+   "first_why": "ResponseNetworks was a performance monitoring vendor; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Possibly a vendor rather than a named system; unverified."
+  }
+ ],
+ "Rollbar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Rollbar is a real error-tracking service, like Sentry."
   }
  ],
  "SIPNMS": [
@@ -803,6 +1099,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Cannot confirm what the product did"
+  },
+  {
+   "first_why": "ScriptLogic Perspective was a Windows monitoring tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Cannot confirm what the product did"
   }
  ],
  "Seitendiff Watcher": [
@@ -828,6 +1134,29 @@
    "verdict": "alias",
    "when": "2026-12-18 03:02 UTC",
    "why": "Logs component of Sematext Cloud"
+  },
+  {
+   "first_why": "Sematext Logs is a component of Sematext Cloud.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sematext",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Logs component of Sematext Cloud"
+  }
+ ],
+ "Seq": [
+  {
+   "first_why": "Seq is a log server by Datalust, but the name is ambiguous for players.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Datalust Seq: log server with dashboards and alerting; log analysis in scope."
   }
  ],
  "Server Monitor": [
@@ -855,6 +1184,15 @@
    "why": "NetFlow module of SevOne"
   }
  ],
+ "SigNoz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "SigNoz is a real open-source observability platform."
+  }
+ ],
  "Simple Infrastructure Capacity Monitor": [
   {
    "first_why": "Simple Infrastructure Capacity Monitor unverified.",
@@ -865,6 +1203,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Unknown tool with a descriptive name; cannot verify."
+  },
+  {
+   "first_why": "Simple Infrastructure Capacity Monitor unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Unknown tool with a descriptive name; cannot verify."
+  }
+ ],
+ "Stackify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Stackify is a real APM product (Retrace)."
   }
  ],
  "SysUptime": [
@@ -912,6 +1269,18 @@
    "why": "VSS Monitoring is network packet broker hardware, versioned string."
   }
  ],
+ "VictoriaMetrics": [
+  {
+   "first_why": "VictoriaMetrics is a time-series database, but also used as a monitoring solution.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Full monitoring solution with vmagent and vmalert, not just storage."
+  }
+ ],
  "Vigilix": [
   {
    "first_why": "Vigilix is a remote monitoring product, unverified.",
@@ -921,6 +1290,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "Vigilix is a remote monitoring product, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "Unknown product; cannot verify"
   }
  ],
@@ -1006,6 +1385,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Generic name; several unrelated tools share it"
+  },
+  {
+   "first_why": "WebMon generic name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Generic name; several unrelated tools share it"
   }
  ],
  "WebPerform": [
@@ -1018,6 +1407,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
    "why": "Cannot identify the product"
+  },
+  {
+   "first_why": "WebPerform web performance tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Cannot identify the product"
   }
  ],
  "WebSite up or down 2": [
@@ -1029,6 +1428,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Obscure versioned site checker; unclear name"
+  },
+  {
+   "first_why": "Website up or down checker; versioned title, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "Obscure versioned site checker; unclear name"
   }
  ],
@@ -1077,6 +1486,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown entry on a monitoring list; the D-pad article is a namesake"
+  },
+  {
+   "first_why": "Unknown tool on awesome list; Wikipedia D-pad is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 03:43 UTC",
    "why": "Unknown entry on a monitoring list; the D-pad article is a namesake"
   }
  ],

@@ -21,6 +21,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Acorn Archimedes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Acorn_Archimedes",
+   "text": "were the A305, A310 and A440, introduced in 1987",
+   "under": "Acorn Archimedes; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Acorn_Archimedes",
+   "text": "A3000, A410/1, A420/1 and A440/1 in 1989",
+   "under": "Acorn Archimedes; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Actrix": [
   {
    "source": "https://en.wikipedia.org/wiki/Actrix_%28computer%29",
@@ -43,6 +59,33 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Amstrad CPC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Amstrad_CPC",
+   "text": "created and distributed the CPC 472 , a modified version of the CPC 464",
+   "under": "Amstrad CPC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Amstrad CPC 6128": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Amstrad_CPC",
+   "text": "The CPC 6128 features 128 KB RAM and an internal 3-inch floppy disk drive.",
+   "under": "Amstrad CPC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Amstrad CPC 664": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Amstrad_CPC",
+   "text": "The CPC 664 features 64 KB RAM and an internal 3-inch floppy disk drive.",
+   "under": "Amstrad CPC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Apple II": [
@@ -69,12 +112,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Atari 1200XL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+   "text": "The 1200XL was released in early 1983 to supplant the 800",
+   "under": "Atari 8-bit computers; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Atari 130XE": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Atari 260ST": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Atari_ST",
+   "text": "The 260ST was launched in Europe on a limited basis.",
+   "under": "Atari ST; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Atari 600XL": [
@@ -85,6 +146,24 @@
    "when": "2026-12-06"
   }
  ],
+ "Atari 65XE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+   "text": "released the 65XE (called the 800XE in some European markets) and 130XE in 1985",
+   "under": "Atari 8-bit computers; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Atari 800XE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+   "text": "released the 65XE (called the 800XE in some European markets) and 130XE in 1985",
+   "under": "Atari 8-bit computers; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Atari ST": [
   {
    "source": "model memory",
@@ -93,12 +172,90 @@
    "when": "2026-12-06"
   }
  ],
+ "BBC Master": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BBC_Master",
+   "text": "The Master AIV (Advanced Interactive Videodisc) was essentially a Master Turbo model",
+   "under": "BBC Master; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/BBC_Master",
+   "text": "Acorn issued a safety warning for the Master 128 and ET models in 1986",
+   "under": "BBC Master; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/BBC_Master",
+   "text": "This was a Master 128 with 4 MHz 65C102 co-processor card",
+   "under": "BBC Master; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/BBC_Master",
+   "text": "Olivetti Prodest PC 128 S",
+   "under": "BBC Master; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Acorn_Archimedes",
+   "text": "starting with the Master 128 which re-emphasised second processors",
+   "under": "Acorn Archimedes; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/BBC_Master",
+   "text": "The Master 128 remained in production until 1993.",
+   "under": "BBC Master; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BBC Master 512": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Acorn_Archimedes",
+   "text": "with a Master 512 system featuring a Master 128",
+   "under": "Acorn Archimedes; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/BBC_Master",
+   "text": "The competitiveness of the Master 512 was constrained by its compatibility",
+   "under": "BBC Master; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "BBC Master Compact": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BBC_Master",
+   "text": "The Master Compact was also sold as a \"TV system\" bundling",
+   "under": "BBC Master; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "BBC Micro": [
   {
    "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
    "text": "Acorn BBC Model B",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BBC Model B+": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Acorn_Archimedes",
+   "text": "the BBC Model B+ was merely a redesigned BBC Model B",
+   "under": "Acorn Archimedes; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "BK-0010": [
@@ -221,6 +378,15 @@
    "when": "2026-12-06"
   }
  ],
+ "Commodore 116": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Plus/4",
+   "text": "which also includes the Commodore 16 and Commodore 116 models",
+   "under": "Plus/4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Commodore SuperPET": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -265,6 +431,13 @@
    "text": "Personal computer manufactured in Brazil in 1980",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/D8000",
+   "text": "Released in 1980, the Dismac D-8000 was the first personal computer manufactured in Brazil.",
+   "under": "D8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "DAI Personal Computer": [
@@ -331,6 +504,33 @@
    "text": "Microcomputer introduced by the Micro Craft Corporation in 1983",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Dismac D-8001": [
+  {
+   "source": "https://en.wikipedia.org/wiki/D8000",
+   "text": "the D-8001 and D-8002",
+   "under": "D8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Dismac D-8002": [
+  {
+   "source": "https://en.wikipedia.org/wiki/D8000",
+   "text": "the D-8001 and D-8002",
+   "under": "D8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Dragon 64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TRS-80_Color_Computer",
+   "text": "The Dragon 32 and 64 are British cousins of the CoCo",
+   "under": "TRS-80 Color Computer; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Dynacom MX1600": [
@@ -539,14 +739,6 @@
    "text": "Grundy NewBrain",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "HP Integral PC": [
-  {
-   "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
-   "text": "HP Integral PC Review of Integral PC",
-   "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Heath ET-100": [
@@ -851,6 +1043,24 @@
    "when": "2026-12-07"
   }
  ],
+ "Macintosh 512K": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_128K",
+   "text": "Apple released an official 512 KB machine, the Macintosh 512K",
+   "under": "Macintosh 128K; own article: Macintosh 512K",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Macintosh Plus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_128K",
+   "text": "the later Macintosh Plus supported a much broader range of applications",
+   "under": "Macintosh 128K; own article: Macintosh Plus",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Matra Alice": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -1039,12 +1249,46 @@
    "when": "2026-12-07"
   }
  ],
+ "NEC PC-6001": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PC-6000_series",
+   "text": "called the NEC TREK or NEC PC-6001A",
+   "under": "PC-6000 series; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "NEC PC-6001mkII": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
    "text": "NEC PC-6001 MKII",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "NEC PC-6001mkIISR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PC-6000_series",
+   "text": "the PC-6001 MK2 and the PC-6001 MK2 SR",
+   "under": "PC-6000 series; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC PC-6601": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PC-6000_series",
+   "text": "successor = NEC PC-6601 NEC PC-8801",
+   "under": "PC-6000 series; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PC-8800_series",
+   "text": "NEC PC-8001 NEC PC-6001 NEC PC-6601",
+   "under": "PC-8800 series; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "NEC PC-8801": [
@@ -1059,6 +1303,31 @@
    "text": "PC-8800 series",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PC-8800_series",
+   "text": "A cost-reduced version, the PC-8801mkIIFR , shipped 60,000 units",
+   "under": "PC-8800 series; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC PC-8801mkII": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PC-8800_series",
+   "text": "the PC-8801mkII , came with a JIS level 1 kanji",
+   "under": "PC-8800 series; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC PC-8801mkIISR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PC-8800_series",
+   "text": "introduced the PC-8801mkIISR , which had improved graphics",
+   "under": "PC-8800 series; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "NEC PC-9801": [
@@ -1293,6 +1562,20 @@
    "text": "P2000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_P2000",
+   "text": "The P2000C version, introduced in 1982, was portable, and could run CP/M",
+   "under": "Philips P2000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_P2000",
+   "text": "The P2000M version came with an additional 80-column 512 x 256 graphic mode card.",
+   "under": "Philips P2000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Philips P2000T": [
@@ -1401,6 +1684,24 @@
    "text": "Pravetz 8D",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Prológica CP 400 Color": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TRS-80_Color_Computer",
+   "text": "including the Prológica CP 400 Color and CP 400 Color II",
+   "under": "TRS-80 Color Computer; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Prológica CP 400 Color II": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TRS-80_Color_Computer",
+   "text": "including the Prológica CP 400 Color and CP 400 Color II",
+   "under": "TRS-80 Color Computer; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Prológica CP-400": [
@@ -1575,6 +1876,99 @@
    "text": "Sharp MZ",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-3500 series (1982): Runs on two Z80A processors.",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-5500 series (1983): An MS-DOS-based machine running on an Intel 8086 processor.",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-6500 series (1984): A high-speed version of the MZ-5500",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sharp MZ-100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-100: notebook / laptop with Intel 8088 processor",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sharp MZ-1200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-80A (1982)/MZ-1200: An upgraded version of the 80K",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sharp MZ-1500": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-1500 (1984): Available in Japan only.",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sharp MZ-2200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-2200 (1983): The only monitorless, standalone unit in the series.",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sharp MZ-800": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-800 (1983): The first MZ with a 640×200-pixel graphics mode",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sharp MZ-80A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "It was superseded in 1982 by the MZ-80A machine.",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sharp MZ-80B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-80B (1981): 320×200-pixel graphics.",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Sharp MZ-80C": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_MZ",
+   "text": "MZ-80C: Featured an improved keyboard and 48KB of memory.",
+   "under": "Sharp MZ; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Sinclair PC200": [
@@ -1755,6 +2149,13 @@
    "text": "Tandy Colour Computer Model 1",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/TRS-80_Color_Computer",
+   "text": "The Color Computer 2 (1983) was a cost-reduced version with 16K and 64K models",
+   "under": "TRS-80 Color Computer; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "TRS-80 Color Computer 3": [
@@ -1779,6 +2180,50 @@
    "text": "1983 personal computer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tandy 1000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tandy_1000",
+   "text": "The Tandy 1000 HD is essentially a Tandy 1000A with a hard disk option factory installed.",
+   "under": "Tandy 1000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Tandy_1000",
+   "text": "The Tandy 1000 SL and SL/2 feature an Intel 8086 processor running at 8 MHz.",
+   "under": "Tandy 1000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Tandy_1000",
+   "text": "The Tandy 1000 SX uses a 7.16 MHz 8088-2 processor, has 384 KB of memory",
+   "under": "Tandy 1000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Tandy_1000",
+   "text": "The Tandy 1000 TL and TL/2 uses 8 MHz Intel 80286 processors",
+   "under": "Tandy 1000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Tandy_1000",
+   "text": "The Tandy 1000 TX is similar to the 1000 SX with its detached keyboard",
+   "under": "Tandy 1000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Tandy_1000",
+   "text": "A later revision of the original Tandy 1000 model is the Tandy 1000A.",
+   "under": "Tandy 1000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Telmac TMC-600": [
@@ -1937,6 +2382,13 @@
    "text": "Timex Sinclair 2048",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Timex_Sinclair_2068",
+   "text": "sold in Poland after 1986 under the name Unipolbrit Komputer 2086",
+   "under": "Timex Sinclair 2068; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Timex Sinclair TS2068": [

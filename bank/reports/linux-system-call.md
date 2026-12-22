@@ -513,3 +513,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-system-call.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 03:43 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): fchmodat2, futex_requeue, futex_wait, futex_wake, getxattrat, listns, listxattrat, lsm_get_self_attr, lsm_list_modules, lsm_set_self_attr, map_shadow_stack, mseal, process_mrelease, profil, removexattrat, rseq_slice_yield, set_mempolicy_home_node, setxattrat.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-system-call.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

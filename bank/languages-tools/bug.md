@@ -65,6 +65,7 @@ id: bug · domain: languages-tools · status: approved
 - Scunthorpe problem | Sc***horpe problem | S****horpe problem | S....horpe problem | Scunthorpe effect | Sc**thorpe problem (auto)
 - Insecure direct object reference | IDOR | CWE-639 (auto)
 - bit flip | cosmic ray | cosmic ray bit flip (auto)
+- Stack underflow (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -94,8 +95,9 @@ id: bug · domain: languages-tools · status: approved
 - Halloween Problem (auto)
 - Paper cut bug (auto)
 - Poison message (auto)
-- Z-fighting (auto)
+- Z-fighting | z-buffer fighting (auto)
 - Uncontrolled format string (auto)
+- Y10K problem | Year 10,000 problem (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -107,7 +109,7 @@ id: bug · domain: languages-tools · status: approved
 - Improper null termination (auto)
 - Numeric truncation error (auto)
 - Unchecked return value (auto)
-- Tabnabbing (auto)
+- Tabnabbing | Use of Web Link to Untrusted Target with window.opener Access | CWE-1022 (auto)
 - HTTP request splitting | HTTP response splitting | CWE-113 (auto)
 - Write-what-where condition | write-what-where (auto)
 - CSV injection | formula injection | Excel macro injection (auto)
@@ -138,7 +140,7 @@ id: bug · domain: languages-tools · status: approved
 - Higgs-bugson (auto)
 - XXE | XML external entity | XML External Entity, XXE | XXE injection (auto)
 - Lapsed listener problem (auto)
-- Fragile binary interface problem (auto)
+- Fragile binary interface problem | FBI (auto)
 - Sorcerer's Apprentice syndrome | SAS (auto)
 - Japanese calendar era bug (auto)
 - catastrophic cancellation (auto)
@@ -151,3 +153,6 @@ id: bug · domain: languages-tools · status: approved
 ## Bit Flip
 - moth | the moth
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
+
+## Inbox
+- Year 2100 problem (suggested: heisenbug)

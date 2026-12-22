@@ -13,7 +13,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Glances (auto)
 - Datadog | Datadog APM (auto)
 - Sensu | Sensu Go (auto)
-- Graphite (auto)
+- Graphite | Graphite Monitoring tool (auto)
 - Dynatrace | Ruxit (auto)
 - New Relic | New Relic APM (auto)
 - Pingdom | SolarWinds Pingdom (auto)
@@ -50,6 +50,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - PRTG Network Monitor | PRTG Traffic Grapher | PRTG | Paessler Router Traffic Grapher (auto)
 - Performance Monitor | perfmon | Windows Performance Monitor (auto)
 - Server Monitor (auto)
+- Airbrake (auto)
 
 ## Memory leak
 - Scrutiny (auto)
@@ -108,7 +109,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Kentik (auto)
 - openITCOCKPIT (auto)
 - Keynote (auto)
-- PingER (auto)
+- PingER | Ping End-to-End Reporting (auto)
 - Spiceworks (auto)
 - SolarWinds NetFlow Traffic Analyzer | NetFlow Traffic Analyzer (auto)
 - Oh Dear (auto)
@@ -126,6 +127,8 @@ id: monitoring-system · domain: os-systems · status: approved
 - Raritan PowerIQ (auto)
 - NetVizura NetFlow Analyzer (auto)
 - Prometheus Alertmanager | alertmanager github (auto)
+- Circonus (auto)
+- Elastic APM | Elastic Application Performance Monitoring (auto)
 
 ## Race condition
 - Observium (auto)
@@ -177,7 +180,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - SMARTS | InCharge | EMC Smarts (auto)
 - CA Spectrum | Spectrum (auto)
 - StableNet (auto)
-- TIBCO Hawk (auto)
+- TIBCO Hawk | Hawk (auto)
 - The Dude | MikroTik The Dude (auto)
 - Thruk (auto)
 - Total Network Monitor (auto)
@@ -225,6 +228,12 @@ id: monitoring-system · domain: os-systems · status: approved
 - WHSR Host Uptime Monitor (auto)
 - ntopng (auto)
 - vnStat (auto)
+- Glowroot (auto)
+- Librato (auto)
+- Logz.io (auto)
+- Raygun (auto)
+- Rollbar (auto)
+- VictoriaMetrics (auto)
 
 ## Heisenbug
 - Octopussy (auto)
@@ -287,7 +296,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Extromatica Network Monitor (auto)
 - HP Business Service Management | HP BSM (auto)
 - IBM OMEGAMON | OMEGAMON | IBM Tivoli OMEGAMON XE (auto)
-- inspectIT (auto)
+- inspectIT | NovaSpy (auto)
 - JBoss Operations Network | JBoss ON (auto)
 - LPAR2RRD (auto)
 - MainView (auto)
@@ -321,6 +330,13 @@ id: monitoring-system · domain: os-systems · status: approved
 - Hard Disk Sentinel | HDSentinel (auto)
 - IBM Director | IBM Systems Director (auto)
 - SIPNMS (auto)
+- OSSMon | OSSMon 2 (auto)
+- Mackerel (auto)
+- NeDi (auto)
+- Perses (auto)
+- Seq (auto)
+- SigNoz (auto)
+- Stackify (auto)
 
 ## Bit Flip
 - Xymon | Hobbit
@@ -330,7 +346,6 @@ id: monitoring-system · domain: os-systems · status: approved
 - Capsa Free (suggested: heisenbug)
 - Flowtriq (suggested: race)
 - Monitoring Genie (suggested: heisenbug)
-- OSSMon | OSSMon 2 (suggested: heisenbug)
 - Sematext Logs (suggested: heisenbug)
 - GEM Network Monitoring (suggested: heisenbug)
 - GMS Live Expert (suggested: heisenbug)

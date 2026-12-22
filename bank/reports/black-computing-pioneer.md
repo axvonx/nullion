@@ -239,3 +239,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/black-computing-pioneer.md: 2.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 03:41 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 6/7; flagged (stayed in the Inbox): Otis Boykin (Real Black inventor, but known for resistors and pacemaker control units, which is electronics rather than computing. The scope requires notability in computing, though his resistors were used in computers. Borderline; I lean out. The tier would be too deep for something widely listed.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Anne-Marie Imafidon, Frank Greene, Jeanette Scissum, Jesse Eugene Russell, Shawn Alexander Allen, Thomas Mensah.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/black-computing-pioneer.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

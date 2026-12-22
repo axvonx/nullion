@@ -1,0 +1,81 @@
+# nullion missed guesses (Sibling pass (GitHub #11))
+
+## home-computer-1980s · Name a home computer from the 1980s
+- Acorn Archimedes A305 · ×1
+- Acorn Archimedes A310 · ×1
+- Acorn Archimedes A410/1 · ×1
+- Acorn Archimedes A420/1 · ×1
+- Acorn Archimedes A440 · ×1
+- Acorn Archimedes A440/1 · ×1
+- Amstrad CPC 472 · ×1
+- Amstrad CPC 6128 · ×1
+- Amstrad CPC 664 · ×1
+- Atari 1200XL · ×1
+- Atari 260ST · ×1
+- Atari 65XE · ×1
+- Atari 800XE · ×1
+- BBC Master 128 · ×1
+- BBC Master 512 · ×1
+- BBC Master AIV · ×1
+- BBC Master Compact · ×1
+- BBC Master ET · ×1
+- BBC Master Turbo · ×1
+- BBC Model B+ · ×1
+- CBM 3008 · ×1
+- CBM 3016 · ×1
+- CBM 3032 · ×1
+- CBM 4008 · ×1
+- CBM 4016 · ×1
+- CBM 4032 · ×1
+- CBM 8032 · ×1
+- CBM 8096 · ×1
+- CBM 8296 · ×1
+- Commodore 116 · ×1
+- Commodore B128 · ×1
+- Commodore PET 2001 · ×1
+- Compukit 101 · ×1
+- Dismac D-8000 · ×1
+- Dismac D-8001 · ×1
+- Dismac D-8002 · ×1
+- Dragon 64 · ×1
+- Macintosh 512K · ×1
+- Macintosh Plus · ×1
+- NEC PC-6001 MK2 · ×1
+- NEC PC-6001 MK2 SR · ×1
+- NEC PC-6601 · ×1
+- NEC PC-8001 · ×1
+- NEC PC-8801mkII · ×1
+- NEC PC-8801mkIIFR · ×1
+- NEC PC-8801mkIISR · ×1
+- NEC TREK · ×1
+- Olivetti Prodest PC 128 S · ×1
+- Philips P2000C · ×1
+- Philips P2000M · ×1
+- Prológica CP 400 Color · ×1
+- Prológica CP 400 Color II · ×1
+- Sega SF-7000 · ×1
+- Sharp MZ-100 · ×1
+- Sharp MZ-1200 · ×1
+- Sharp MZ-1500 · ×1
+- Sharp MZ-2200 · ×1
+- Sharp MZ-3500 · ×1
+- Sharp MZ-5500 · ×1
+- Sharp MZ-6500 · ×1
+- Sharp MZ-800 · ×1
+- Sharp MZ-80A · ×1
+- Sharp MZ-80B · ×1
+- Sharp MZ-80C · ×1
+- Sharp MZ-80K · ×1
+- SuperPET SP9000 · ×1
+- TRS-80 · ×1
+- TRS-80 Color Computer 2 · ×1
+- Tandy 1000 HD · ×1
+- Tandy 1000 SL · ×1
+- Tandy 1000 SL/2 · ×1
+- Tandy 1000 SX · ×1
+- Tandy 1000 TL · ×1
+- Tandy 1000 TL/2 · ×1
+- Tandy 1000 TX · ×1
+- Tandy 1000A · ×1
+- Tandy TRS-80 Model I · ×1
+- Unipolbrit Komputer 2086 · ×1

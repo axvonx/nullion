@@ -61,6 +61,132 @@
    "when": "2026-12-06"
   }
  ],
+ "fchmodat2": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "fchmodat2",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "fchroot": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "fchroot",
+   "under": "kernel syscall table, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "ftime": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "ftime",
+   "under": "kernel syscall table, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "futex_requeue": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "futex_requeue",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "futex_wait": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "futex_wait",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "futex_wake": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "futex_wake",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "getxattrat": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "getxattrat",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "listns": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "listns",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "listxattrat": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "listxattrat",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "lock": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "lock",
+   "under": "kernel syscall table, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "lsm_get_self_attr": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "lsm_get_self_attr",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "lsm_list_modules": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "lsm_list_modules",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "lsm_set_self_attr": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "lsm_set_self_attr",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "map_shadow_stack": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "map_shadow_stack",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
  "metag_get_tls": [
   {
    "source": "unknown",
@@ -89,6 +215,15 @@
    "when": "2026-12-06"
   }
  ],
+ "mseal": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "mseal",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
  "old_getrlimit": [
   {
    "source": "unknown",
@@ -110,6 +245,42 @@
    "when": "2026-12-06"
   }
  ],
+ "process_mrelease": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "process_mrelease",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "profil": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "profil",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "removexattrat": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "removexattrat",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "rseq_slice_yield": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "rseq_slice_yield",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
  "sched_rr_get_interval_time64": [
   {
    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
@@ -118,11 +289,29 @@
    "when": "2026-12-07"
   }
  ],
+ "set_mempolicy_home_node": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "set_mempolicy_home_node",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
  "set_tls": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "setxattrat": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "setxattrat",
+   "under": "kernel syscall tables syscall_32.tbl and syscall_64.tbl, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
   }
  ],
  "sram_alloc": [
@@ -153,6 +342,24 @@
    "under": "mkerrisk/man-pages/man2 (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ulimit": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "ulimit",
+   "under": "kernel syscall table, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
+  }
+ ],
+ "uprobe": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/arch/x86/entry/syscalls",
+   "text": "uprobe",
+   "under": "kernel syscall table, arch/x86",
+   "via": "syscall tables (GitHub #8)",
+   "when": "2026-12-21"
   }
  ],
  "wait3": [

@@ -63,6 +63,15 @@
    "when": "2026-12-07"
   }
  ],
+ "Stack underflow": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)",
+   "text": "stack underflow",
+   "under": "counterpart of stack overflow",
+   "via": "sibling-pass.py (paired term)",
+   "when": "2026-12-21"
+  }
+ ],
  "Storage violation": [
   {
    "source": "https://en.wikipedia.org/wiki/Storage_violation",
@@ -77,6 +86,24 @@
    "text": "Type of software vulnerability",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Y10K problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Year_2000_problem",
+   "text": "anticipating the Year 10,000 problem by writing all years with five digits",
+   "under": "Year 2000 problem; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Year 2100 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
+   "text": "* Year 2100 problem",
+   "under": "Leap year problem; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Z-fighting": [

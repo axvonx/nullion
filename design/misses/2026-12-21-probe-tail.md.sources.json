@@ -1,0 +1,314 @@
+{
+ "ci-service": {
+  "CruiseControl.NET": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-haiku-5-5"
+   },
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Jenkins X": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-opus-5-5"
+   },
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "LUCI": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-opus-5-5"
+   },
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "KernelCI": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-opus-5-5"
+   }
+  ],
+  "Xcode Server": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-opus-5-5"
+   }
+  ],
+  "Ionic Appflow": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-opus-5-5"
+   }
+  ],
+  "EAS Build": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-opus-5-5"
+   }
+  ],
+  "Hercules CI": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "OneDev": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Evergreen": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ]
+ },
+ "monitoring-system": {
+  "VictoriaMetrics": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Circonus": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Librato": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Mackerel": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "NeDi": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Papertrail": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Logz.io": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Humio": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Seq": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Grafana Tempo": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "SigNoz": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Dapper": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Rollbar": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Elastic APM": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Raygun": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Stackify": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Airbrake": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Glowroot": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Perses": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ]
+ },
+ "black-computing-pioneer": {
+  "Jesse Eugene Russell": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Otis Boykin": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Thomas Mensah": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Frank Greene": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Shawn Alexander Allen": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Jeanette Scissum": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ],
+  "Anne-Marie Imafidon": [
+   {
+    "source": "model memory",
+    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+    "when": "2026-12-21",
+    "under": "claude-sonnet-5-5"
+   }
+  ]
+ }
+}

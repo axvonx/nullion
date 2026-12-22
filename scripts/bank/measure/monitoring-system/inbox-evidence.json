@@ -63,6 +63,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Airbrake": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "AlertFox": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -327,6 +335,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Circonus": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "CiscoWorks": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -412,6 +428,14 @@
    "text": "DotCom-Monitor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Elastic APM": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Entuity": [
@@ -578,6 +602,14 @@
    "text": "Glasswire",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Glowroot": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "GotSiteMonitor": [
@@ -887,6 +919,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Librato": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Link Quality at a Glance": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -937,6 +977,22 @@
    "text": "Logit.io",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Logz.io": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
+ "Mackerel": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "MainView": [
@@ -1063,6 +1119,14 @@
    "text": "NMIS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NeDi": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "NerveCenter": [
@@ -1463,6 +1527,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Perses": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "PingER": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1527,6 +1599,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Raygun": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Reconnoiter": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1541,6 +1621,14 @@
    "text": "ResponseNetworks",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rollbar": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Runscope": [
@@ -1653,6 +1741,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Seq": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Server Monitor": [
   {
    "source": "https://en.wikipedia.org/wiki/Server_Monitor",
@@ -1703,6 +1799,14 @@
    "text": "Seyren",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SigNoz": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "SignalFx": [
@@ -1815,6 +1919,14 @@
    "text": "StableNet",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Stackify": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "StatusCake": [
@@ -1989,6 +2101,14 @@
    "text": "Verax NMS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VictoriaMetrics": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Vigilix": [

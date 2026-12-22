@@ -218,3 +218,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/monitoring-system.md: 20.
 - Left for you in the Inbox: 28 (27 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 03:43 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 9/10; flagged (stayed in the Inbox): Capsa Free (Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (16): OSSMon, Airbrake, Circonus, Elastic APM, Glowroot, Librato, Logz.io, Mackerel, NeDi, Perses, Raygun, Rollbar, Seq, SigNoz, Stackify, VictoriaMetrics.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/monitoring-system.md: 0.
+- Left for you in the Inbox: 27 (26 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

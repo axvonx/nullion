@@ -34,3 +34,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TIM-600 (suggested: heisenbug) — Yugoslav 1987 professional IBM PC compatible for institutions, not marketed for home use.
 - Tekpix (suggested: heisenbug) — Brazilian MP3 player/digital camera brand, not a home computer.
 - Thorn EMI Liberator (suggested: race) — 1985 business laptop word processor, not a home computer.
+
+## 2026-12-22
+
+- HP Integral PC | HP Integral PC Review of Integral PC (suggested: race) — Costly 1985 Unix technical workstation, not marketed for home use.
+- Sega SF-7000 (suggested: race) — Disk expansion unit for the SC-3000, not a computer itself.

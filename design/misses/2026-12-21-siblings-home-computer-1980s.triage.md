@@ -1,0 +1,82 @@
+# Missed-guess triage: 2026-12-21-siblings-home-computer-1980s.md (2026-12-21)
+
+## home-computer-1980s · Name a home computer from the 1980s
+
+- Acorn Archimedes A305 (×1): **to the Inbox** as Acorn Archimedes A305 (heisenbug): Acorn Archimedes model first released in 1987, sold to home and education users.
+- Acorn Archimedes A310 (×1): **to the Inbox** as Acorn Archimedes A310 (heisenbug): Acorn Archimedes model first released in 1987, sold to home and education users.
+- Acorn Archimedes A410/1 (×1): **to the Inbox** as Acorn Archimedes A410/1 (heisenbug): Acorn Archimedes model first released in 1987, sold to home and education users.
+- Acorn Archimedes A420/1 (×1): **to the Inbox** as Acorn Archimedes A420/1 (heisenbug): Acorn Archimedes model first released in 1987, sold to home and education users.
+- Acorn Archimedes A440 (×1): **to the Inbox** as Acorn Archimedes A440 (heisenbug): Acorn Archimedes model first released in 1987, sold to home and education users.
+- Acorn Archimedes A440/1 (×1): **to the Inbox** as Acorn Archimedes A440/1 (heisenbug): Acorn Archimedes model first released in 1987, sold to home and education users.
+- Amstrad CPC 472 (×1): **to the Inbox** (judge unsure) as Amstrad CPC 472 (heisenbug): Not recognised as a named CPC model; cannot confirm it exists.
+- Amstrad CPC 6128 (×1): **to the Inbox** as Amstrad CPC 6128 (race): Home microcomputer released in 1985 by Amstrad.
+- Amstrad CPC 664 (×1): **to the Inbox** as Amstrad CPC 664 (race): Home microcomputer released in 1984 by Amstrad.
+- Atari 1200XL (×1): **to the Inbox** as Atari 1200XL (race): Home 8-bit computer released by Atari in 1983.
+- Atari 260ST (×1): **to the Inbox** as Atari 260ST (heisenbug): Entry Atari ST model with 256 KB RAM, released in 1985.
+- Atari 65XE (×1): **to the Inbox** as Atari 65XE (race): Home 8-bit computer released by Atari in 1985.
+- Atari 800XE (×1): **to the Inbox** as Atari 800XE (race): Home 8-bit computer released by Atari in 1985.
+- BBC Master 128 (×1): **to the Inbox** as BBC Master 128 (race): Home microcomputer released by Acorn in 1986.
+- BBC Master 512 (×1): **to the Inbox** as BBC Master 512 (race): BBC Master with a co-processor card, released by Acorn in 1987.
+- BBC Master AIV (×1): **to the Inbox** as BBC Master AIV (heisenbug): Acorn BBC Master variant for interactive video, released in 1986.
+- BBC Master Compact (×1): **to the Inbox** as BBC Master Compact (race): Compact version of the BBC Master, released by Acorn in 1986.
+- BBC Master ET (×1): **to the Inbox** (judge unsure) as BBC Master ET (heisenbug): Not recognised as a named BBC Master model; cannot confirm it exists.
+- BBC Master Turbo (×1): **to the Inbox** as BBC Master Turbo (heisenbug): Faster BBC Master variant with a 65C02 processor, released by Acorn in 1986.
+- BBC Model B+ (×1): **to the Inbox** as BBC Model B+ (race): Enhanced BBC Micro released by Acorn in 1985 for home and education use.
+- CBM 3008 (×1): not an answer: Commodore PET-series machine marketed for business and education, not home use.
+- CBM 3016 (×1): not an answer: Commodore PET-series machine marketed for business and education, not home use.
+- CBM 3032 (×1): not an answer: Commodore PET-series machine marketed for business and education, not home use.
+- CBM 4008 (×1): not an answer: Commodore 4000-series machine marketed for business and education, not home use.
+- CBM 4016 (×1): not an answer: Commodore 4000-series machine marketed for business and education, not home use.
+- CBM 4032 (×1): not an answer: Business-oriented PET model from 1980, not marketed for home use.
+- CBM 8032 (×1): not an answer: Business-oriented PET model, not marketed for home use.
+- CBM 8096 (×1): not an answer: Business-oriented PET model, not marketed for home use.
+- CBM 8296 (×1): not an answer: Business-oriented PET model, not marketed for home use.
+- Commodore 116 (×1): **to the Inbox** as Commodore 116 (heisenbug): Regional 16K variant of the Commodore 16 home computer, released in 1984.
+- Commodore B128 (×1): not an answer: Business-oriented B-series machine, not marketed for home use.
+- Commodore PET 2001 (×1): not an answer: First released in 1977, outside the 1980-1989 range.
+- Compukit 101 (×1): not an answer: Hobbyist kit computer (UK101) first released in 1979, outside the range.
+- Dismac D-8000 (×1): **to the Inbox** (judge unsure) as Dismac D-8000 (heisenbug): I don't recognise this machine and cannot verify it.
+- Dismac D-8001 (×1): **to the Inbox** (judge unsure) as Dismac D-8001 (heisenbug): I don't recognise this machine and cannot verify it.
+- Dismac D-8002 (×1): **to the Inbox** (judge unsure) as Dismac D-8002 (heisenbug): I don't recognise this machine and cannot verify it.
+- Dragon 64 (×1): **to the Inbox** as Dragon 64 (race): Dragon Data's 1984 home computer, a follow-on to the Dragon 32.
+- Macintosh 512K (×1): **to the Inbox** as Macintosh 512K (npe): Apple's 1984 personal computer, marketed to home and office buyers.
+- Macintosh Plus (×1): **to the Inbox** as Macintosh Plus (npe): Apple's 1986 personal computer, marketed to home and office buyers.
+- NEC PC-6001 MK2 (×1): the model's name 'NEC PC-6001 mkII' is already in the bank: Japanese home computer from NEC, released in 1983.
+- NEC PC-6001 MK2 SR (×1): **to the Inbox** as NEC PC-6001mkIISR (heisenbug): Japanese home computer variant of the PC-6001 line, released in 1985.
+- NEC PC-6601 (×1): **to the Inbox** as NEC PC-6601 (heisenbug): Japanese personal computer from NEC, released in 1985.
+- NEC PC-8001 (×1): not an answer: First released in 1979, outside the 1980-1989 range.
+- NEC PC-8801mkII (×1): **to the Inbox** as NEC PC-8801mkII (heisenbug): Japanese home computer from NEC, released in 1985.
+- NEC PC-8801mkIIFR (×1): **to the Inbox** as NEC PC-8801mkIIFR (heisenbug): Japanese home computer variant of the PC-8801 line, released in 1986.
+- NEC PC-8801mkIISR (×1): **to the Inbox** as NEC PC-8801mkIISR (heisenbug): Japanese home computer variant of the PC-8801 line, released in 1985.
+- NEC TREK (×1): **to the Inbox** (judge unsure) as NEC TREK (heisenbug): I don't recognise this machine and cannot verify it.
+- Olivetti Prodest PC 128 S (×1): **to the Inbox** as Olivetti Prodest PC 128 S (heisenbug): Italian 8-bit personal computer from Olivetti, released in 1985.
+- Philips P2000C (×1): **to the Inbox** as Philips P2000C (heisenbug): Philips home computer variant of the P2000 line, released around 1981.
+- Philips P2000M (×1): **to the Inbox** as Philips P2000M (heisenbug): Philips home computer variant of the P2000 line, released around 1981.
+- Prológica CP 400 Color (×1): **to the Inbox** as Prológica CP 400 Color (heisenbug): A Brazilian Z80 home and education microcomputer from the early 1980s, though this exact variant name is obscure.
+- Prológica CP 400 Color II (×1): **to the Inbox** (judge unsure) as Prológica CP 400 Color II (heisenbug): I cannot confirm that a Color II revision of the CP 400 was released.
+- Sega SF-7000 (×1): **to the Inbox** as Sega SF-7000 (race): Sega's 1985 home computer with a built-in floppy drive, marketed for home use.
+- Sharp MZ-100 (×1): **to the Inbox** as Sharp MZ-100 (heisenbug): A Sharp Japanese home microcomputer from about 1982.
+- Sharp MZ-1200 (×1): **to the Inbox** as Sharp MZ-1200 (heisenbug): A Sharp Japanese home microcomputer from about 1982.
+- Sharp MZ-1500 (×1): **to the Inbox** as Sharp MZ-1500 (heisenbug): A Sharp Japanese home microcomputer from about 1985.
+- Sharp MZ-2200 (×1): **to the Inbox** as Sharp MZ-2200 (heisenbug): A Sharp Japanese microcomputer from the early 1980s, aimed at business and home use.
+- Sharp MZ-3500 (×1): **to the Inbox** as Sharp MZ-3500 (heisenbug): A Sharp Japanese microcomputer from about 1984.
+- Sharp MZ-5500 (×1): **to the Inbox** as Sharp MZ-5500 (heisenbug): A Sharp Japanese microcomputer from the early 1980s.
+- Sharp MZ-6500 (×1): **to the Inbox** as Sharp MZ-6500 (heisenbug): A Sharp Japanese microcomputer from about 1985.
+- Sharp MZ-800 (×1): **to the Inbox** as Sharp MZ-800 (race): A Sharp Japanese home microcomputer from about 1982.
+- Sharp MZ-80A (×1): **to the Inbox** as Sharp MZ-80A (race): A Sharp Japanese home microcomputer from about 1982.
+- Sharp MZ-80B (×1): **to the Inbox** as Sharp MZ-80B (race): A Sharp Japanese home microcomputer from about 1981.
+- Sharp MZ-80C (×1): **to the Inbox** as Sharp MZ-80C (race): A Sharp Japanese home microcomputer from about 1982.
+- Sharp MZ-80K (×1): not an answer: Released in 1978, before the 1980 to 1989 window.
+- SuperPET SP9000 (×1): not an answer: Commodore marketed it for business, scientific and education use, not for home use.
+- TRS-80 (×1): not an answer: The bare name refers to the 1977 Model I, which is outside the 1980 to 1989 window.
+- TRS-80 Color Computer 2 (×1): **to the Inbox** as TRS-80 Color Computer 2 (race): Tandy's home computer released in 1986.
+- Tandy 1000 HD (×1): **to the Inbox** as Tandy 1000 HD (race): A Tandy PC-compatible home and small-business computer from the late 1980s.
+- Tandy 1000 SL (×1): **to the Inbox** as Tandy 1000 SL (race): A Tandy PC-compatible home computer from 1987.
+- Tandy 1000 SL/2 (×1): **to the Inbox** as Tandy 1000 SL/2 (heisenbug): A Tandy PC-compatible home computer from the late 1980s.
+- Tandy 1000 SX (×1): **to the Inbox** as Tandy 1000 SX (race): A Tandy PC-compatible home computer from 1987.
+- Tandy 1000 TL (×1): **to the Inbox** as Tandy 1000 TL (heisenbug): A Tandy PC-compatible home computer from the late 1980s.
+- Tandy 1000 TL/2 (×1): **to the Inbox** as Tandy 1000 TL/2 (heisenbug): A Tandy PC-compatible home computer from the late 1980s.
+- Tandy 1000 TX (×1): **to the Inbox** as Tandy 1000 TX (race): A Tandy PC-compatible home computer from 1987.
+- Tandy 1000A (×1): **to the Inbox** as Tandy 1000A (leak): A Tandy 1000 series home/small-business PC-compatible microcomputer first released in the 1980s.
+- Tandy TRS-80 Model I (×1): not an answer: A real microcomputer, but first released in 1977, outside the 1980-1989 window.
+- Unipolbrit Komputer 2086 (×1): **to the Inbox** (judge unsure) as Unipolbrit Komputer 2086 (heisenbug): I do not recognise this name, so it needs reviewer confirmation of whether it is a real 1980s home computer.

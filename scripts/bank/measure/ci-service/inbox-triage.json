@@ -29,6 +29,34 @@
    "why": "CloudBees is a company; its products (CloudBees CI) are the CI answers, not the vendor."
   }
  ],
+ "CruiseControl.NET": [
+  {
+   "of": "CruiseControl",
+   "outcome": "aliased to CruiseControl",
+   "run": "precision check 9/9",
+   "verdict": "alias",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "CruiseControl.NET is the .NET port of CruiseControl; same family, listed as CruiseControl."
+  }
+ ],
+ "EAS Build": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "Expo Application Services Build is a hosted CI/build service for mobile apps."
+  }
+ ],
+ "Evergreen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "Evergreen is MongoDB's open-source continuous integration system."
+  }
+ ],
  "FinalBuilder": [
   {
    "outcome": "rejected",
@@ -36,6 +64,66 @@
    "verdict": "reject",
    "when": "2026-12-18 02:07 UTC",
    "why": "FinalBuilder is a build automation tool, not a CI server; scope excludes build tools."
+  }
+ ],
+ "Hercules CI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "Hercules CI is a Nix-based hosted CI service."
+  }
+ ],
+ "Ionic Appflow": [
+  {
+   "first_why": "Appflow offered cloud native builds and CI/CD; now discontinued, borderline mobile CI.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "Ionic Appflow was a real hosted mobile CI/CD service; historical counts."
+  }
+ ],
+ "Jenkins X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "Jenkins X is a Kubernetes-native CI/CD system, distinct from Jenkins."
+  }
+ ],
+ "KernelCI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "KernelCI is a distributed test and build system for the Linux kernel."
+  }
+ ],
+ "LUCI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "LUCI is Chromium's CI infrastructure (Layered Universal CI)."
+  }
+ ],
+ "OneDev": [
+  {
+   "first_why": "OneDev is a self-hosted Git server with built-in CI; forge versus CI product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "OneDev is a self-hosted DevOps server with built-in CI; known as OneDev."
   }
  ],
  "SourceHut": [
@@ -48,6 +136,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:07 UTC",
    "why": "Forge platform; its CI counts only as builds.sr.ht."
+  }
+ ],
+ "Xcode Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-22 03:42 UTC",
+   "why": "Xcode Server is Apple's CI service that builds and tests Xcode bots."
   }
  ]
 }

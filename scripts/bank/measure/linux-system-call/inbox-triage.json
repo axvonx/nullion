@@ -1,4 +1,181 @@
 {
+ "fchmodat2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real syscall added in Linux 6.6."
+  }
+ ],
+ "fchroot": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "fchroot is BSD; Linux has no such syscall."
+  }
+ ],
+ "futex_requeue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real futex syscall added in Linux 6.7."
+  }
+ ],
+ "futex_wait": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real futex syscall added in Linux 6.7."
+  }
+ ],
+ "futex_wake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real futex syscall added in Linux 6.7."
+  }
+ ],
+ "getxattrat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real xattr syscall added in Linux 6.13."
+  }
+ ],
+ "listns": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real namespace-listing syscall added by Brauner, recent kernels."
+  }
+ ],
+ "listxattrat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real xattr syscall added in Linux 6.13."
+  }
+ ],
+ "lsm_get_self_attr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real LSM syscall added in Linux 6.8."
+  }
+ ],
+ "lsm_list_modules": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real LSM syscall added in Linux 6.8."
+  }
+ ],
+ "lsm_set_self_attr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real LSM syscall added in Linux 6.8."
+  }
+ ],
+ "map_shadow_stack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real x86 syscall added in Linux 6.6."
+  }
+ ],
+ "mseal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real memory sealing syscall added in Linux 6.10."
+  }
+ ],
+ "process_mrelease": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real syscall added in Linux 5.15."
+  }
+ ],
+ "profil": [
+  {
+   "first_why": "profil is a libc function; some old tables list a stub slot.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Stub slot 98 in x86 syscall_32.tbl; listed stubs are in scope."
+  }
+ ],
+ "removexattrat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real xattr syscall added in Linux 6.13."
+  }
+ ],
+ "rseq_slice_yield": [
+  {
+   "first_why": "Very new rseq slice extension syscall; not confident it is merged.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Listed in torvalds master x86 syscall table; rseq time-slice extension call."
+  }
+ ],
+ "set_mempolicy_home_node": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real NUMA syscall added in Linux 5.17."
+  }
+ ],
+ "setxattrat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 03:43 UTC",
+   "why": "Real xattr syscall added in Linux 6.13."
+  }
+ ],
  "wait3": [
   {
    "first_why": "Has a man2 page, but wait3 is a libc wrapper over wait4, not a table syscall.",

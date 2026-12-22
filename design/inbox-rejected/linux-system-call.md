@@ -8,3 +8,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - seccomp_unotify (suggested: heisenbug) — seccomp_unotify is a man page topic, not a syscall.
 - select_tut (suggested: heisenbug) — select_tut is a tutorial man page, not a syscall.
 - syscalls (suggested: race) — syscalls(2) is an overview man page, not a syscall.
+
+## 2026-12-22
+
+- fchroot (suggested: heisenbug) — fchroot is BSD; Linux has no such syscall.

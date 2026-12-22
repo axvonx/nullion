@@ -13,6 +13,27 @@
    "text": "6505",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6502",
+   "text": "included an additional G65SC102 co-processor",
+   "under": "MOS Technology 6502; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6502",
+   "text": "The G65SC12 by GTE Microcircuits (renamed California Micro Devices) variant",
+   "under": "MOS Technology 6502; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6502",
+   "text": "the 6503, 6504, 6505, and 6507 are 28-pin DIP versions",
+   "under": "MOS Technology 6502; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "65C02": [
@@ -21,6 +42,36 @@
    "text": "65C02",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "68000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68000",
+   "text": "this became known as the 68SEC000.",
+   "under": "Motorola 68000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68000",
+   "text": "The 68EC000 is a low-cost version of the 68000",
+   "under": "Motorola 68000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68010",
+   "text": "A similar change was also applied to the 68EC000.",
+   "under": "Motorola 68010; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68000",
+   "text": "The 68HC000, the first CMOS version of the 68000, was designed by Hitachi",
+   "under": "Motorola 68000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "80386": [
@@ -79,6 +130,45 @@
    "text": "80486SL",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/I486",
+   "text": "i486GX || up to 33 MHz || 3.3 V",
+   "under": "I486; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/I486",
+   "text": "the triple-clock-rate 486DX4-100 with a 100 MHz clock speed",
+   "under": "I486; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "8080": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_8080",
+   "text": "the MCY7880 made by Unitra CEMI in Poland",
+   "under": "Intel 8080; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_8080",
+   "text": "the MHB8080A made by TESLA in Czechoslovakia",
+   "under": "Intel 8080; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "8086": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_8086",
+   "text": "The 80C86, the CMOS version of the 8086, was used in many portable computers",
+   "under": "Intel 8086; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "9440": [
@@ -97,12 +187,39 @@
    "when": "2026-12-07"
   }
  ],
+ "AMD Am29005": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Am29000",
+   "text": "were sold as the Am29005",
+   "under": "AMD Am29000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "AMD Am29030": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
    "text": "AMD 29030",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "AMD Am29035": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Am29000",
+   "text": "the line was extended with the Am29030 and Am29035",
+   "under": "AMD Am29000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Am29040": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Am29000",
+   "text": "ending with the Am29040 in 1995",
+   "under": "AMD Am29000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "AMD Am29050": [
@@ -135,6 +252,33 @@
    "text": "Bulldozer Series CPUs",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "AMD Castle Peak": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Ryzen uses Matisse , while Threadripper uses Castle Peak",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Chagall": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Threadripper 5000 CPUs are codenamed Chagall",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Colfax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "while Threadripper CPUs are based on the Colfax architecture",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "AMD EPYC 7002 series (Rome)": [
@@ -209,6 +353,33 @@
    "when": "2026-12-07"
   }
  ],
+ "AMD Fire Range": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "codenamed \"Fire Range\", were announced on January 6, 2025",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Granite Ridge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "codenamed \"Granite Ridge\", were announced on June 3, 2024",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Hawk Point": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Ryzen 8040HS | Hawk Point | Zen 4 | 4–8",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "AMD Interlagos (Bulldozer)": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -239,6 +410,13 @@
    "text": "K6",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_K6",
+   "text": "is based on the Nx686 microprocessor that NexGen was designing",
+   "under": "AMD K6; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "AMD K6-2": [
@@ -295,6 +473,15 @@
    "when": "2026-12-06"
   }
  ],
+ "AMD Krackan Point": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "The codename \"Krackan Point\" and high-end codename \"Strix Halo\" additions",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "AMD Kyoto": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
@@ -317,6 +504,15 @@
    "text": "Lucienne Ryzen 5000 APU series",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "AMD Mendocino": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Ryzen 7020 Mendocino line of low-end Zen 2 ultra mobile processors",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "AMD Opteron Athens": [
@@ -349,6 +545,24 @@
    "text": "Opteron \"Shanghai\"",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "AMD Piledriver": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "for the first time since AMD's Piledriver",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Pinnacle Ridge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Zen+ based Ryzen CPUs are based on Pinnacle Ridge architecture",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "AMD Pinnacle Ridge (Ryzen 2000 series)": [
@@ -423,6 +637,51 @@
    "when": "2026-12-07"
   }
  ],
+ "AMD Storm Peak": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Ryzen Threadripper PRO 7000 | rowspan=2 | Storm Peak",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Strix Halo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "The codename \"Krackan Point\" and high-end codename \"Strix Halo\" additions",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Summit Ridge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Ryzen CPUs based on Summit Ridge architecture.",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Vermeer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Mainstream Ryzen 5000 CPUs are codenamed Vermeer",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "AMD Whitehaven": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Threadripper based on Whitehaven architecture.",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "AMD Zacate": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
@@ -453,6 +712,78 @@
    "when": "2026-12-06"
   }
  ],
+ "ARM Cortex-A57": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "ARM Cortex-A7 MPCore, ARM Cortex-A15 MPCore, ARM Cortex-A53, ARM Cortex-A57",
+   "under": "HiSilicon; own article: ARM Cortex-A57",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM Cortex-A7 MPCore": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "including the ARM Cortex-A9 MPCore, ARM Cortex-M3, ARM Cortex-A7 MPCore",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM Cortex-A73": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "Cortex-A73 Cortex-A53 big.LITTLE",
+   "under": "HiSilicon; own article: ARM Cortex-A73",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM Cortex-A76": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "Cortex-A76 Cortex-A55 (big.LITTLE)",
+   "under": "HiSilicon; own article: ARM Cortex-A76",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM Cortex-A77": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "4 Arm Cortex-A77 CPU (1x 3.13 GHz and 3x 2.54 GHz)",
+   "under": "HiSilicon; own article: ARM Cortex-A77",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM Cortex-A8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "i.MX51 based on the Cortex-A8 core",
+   "under": "Intel Atom; own article: ARM Cortex-A8",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM Cortex-A9": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "multi-core capable Cortex-A9 core as used in Nvidia's Tegra 2/3",
+   "under": "Intel Atom; own article: ARM Cortex-A9",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "ARM Cortex-A9 MPCore": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "including the ARM Cortex-A9 MPCore, ARM Cortex-M3, ARM Cortex-A7 MPCore",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "ARM2": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -461,12 +792,30 @@
    "when": "2026-12-06"
   }
  ],
+ "ARM3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/I486",
+   "text": "VL86C020, ARM3 core of similar time frame and comparable MIPS performance",
+   "under": "I486; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "AT&T Hobbit": [
   {
    "source": "https://en.wikipedia.org/wiki/AT%26T_Hobbit",
    "text": "1990s microprocessor design",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "AT&T WE32100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+   "text": "Zilog Systems eventually adopted AT&T's 32-bit WE32100 processor",
+   "under": "Zilog Z8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Airmont": [
@@ -543,6 +892,70 @@
    "text": "Alpha 21064A",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21064",
+   "text": "The 21064 is also known by its code name, EV4 .",
+   "under": "Alpha 21064; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Alpha 21066": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21064",
+   "text": "The Alpha 21066 , introduced as the DECchip 21066 , code-named LCA4",
+   "under": "Alpha 21064; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DEC_Alpha",
+   "text": "the 21066-based AXPvme 160. These were introduced on March 1",
+   "under": "DEC Alpha; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Alpha 21066A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21064",
+   "text": "The Alpha 21066A , code-named LCA45 , is a low-cost variant of the Alpha 21064A.",
+   "under": "Alpha 21064; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DEC_Alpha",
+   "text": "are based on the 21066A processor, while the Alpha VME 4/224",
+   "under": "DEC Alpha; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Alpha 21068": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21064",
+   "text": "The Alpha 21068 , introduced as the DECchip 21068 , is a version of the 21066",
+   "under": "Alpha 21064; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DEC_Alpha",
+   "text": "The first generation includes the 21068-based AXPvme 64 and AXPvme 64LC",
+   "under": "DEC Alpha; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Alpha 21068A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21064",
+   "text": "The Alpha 21068A , introduced as the DECchip 21068A , is a variant of the Alpha 21066A",
+   "under": "Alpha 21064; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Alpha 21164": [
@@ -565,6 +978,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Alpha 21164PC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21164",
+   "text": "The Alpha 21164PC , also known as the PCA56 , is a low-cost version",
+   "under": "Alpha 21164; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DEC_Alpha",
+   "text": "implement MVI, in chronological order, are the Alpha 21164PC (PCA56 and PCA57)",
+   "under": "DEC Alpha; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Alpha 21264": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -577,6 +1006,41 @@
    "text": "Alpha 21264",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21264",
+   "text": "The Alpha 21264A , code-named EV67 was a shrink of the Alpha 21264",
+   "under": "Alpha 21264; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DEC_Alpha",
+   "text": "first implemented on the Alpha 21264A (EV67).",
+   "under": "DEC Alpha; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21264",
+   "text": "The Alpha 21264B is a further development for increased clock frequencies.",
+   "under": "Alpha 21264; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21264",
+   "text": "The Alpha 21264C , code-named EV68CB was a derivative of the Alpha 21264.",
+   "under": "Alpha 21264; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21264",
+   "text": "The Alpha 21264D , code-named EV68CD is a faster derivative fabricated by IBM.",
+   "under": "Alpha 21264; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Alpha 21364": [
@@ -585,6 +1049,38 @@
    "text": "Alpha 21364",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21364",
+   "text": "A replacement, the EV7z was announced on the same day.",
+   "under": "Alpha 21364; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DEC_Alpha",
+   "text": "1.3 GHz EV7 variant named the EV7z",
+   "under": "DEC Alpha; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Alpha EV45": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21064",
+   "text": "code-named EV45 , is a further development of the Alpha 21064",
+   "under": "Alpha 21064; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Alpha EV68CB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21364",
+   "text": "The Alpha 21364's core is based on the EV68CB, a derivative of the Alpha 21264.",
+   "under": "Alpha 21364; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Am286": [
@@ -783,6 +1279,13 @@
    "text": "Avoton",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "a 22 nm successor to Centerton , codenamed Avoton",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Banias": [
@@ -927,6 +1430,13 @@
    "text": "Cedarview",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "no 64-bit Windows drivers are available for Intel Atom Cedarview processors",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Cell": [
@@ -957,6 +1467,13 @@
    "text": "Cezanne Ryzen 5000 series",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "The APUs, codenamed Cezanne, forgo PCIe 4.0 support to keep power consumption low.",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Cherry Trail": [
@@ -1033,6 +1550,13 @@
    "text": "Conroe-L",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Q3 2006 launch of 65 nm Conroe",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Cooper Lake": [
@@ -1059,6 +1583,15 @@
    "when": "2026-12-07"
   }
  ],
+ "Cyrix 486DLC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/I486",
+   "text": "the 486SLC and 486DLC, were released in 1992",
+   "under": "I486; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Cyrix 486SLC": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -1073,6 +1606,13 @@
    "text": "1995 line of x86-compatible microprocessors",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_5x86",
+   "text": "SGS-Thomson (STMicroelectronics) ST5x86 and IBM 5x86C were licensed rebrandings",
+   "under": "Cyrix 5x86; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Cyrix 6x86": [
@@ -1081,6 +1621,47 @@
    "text": "Microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_6x86",
+   "text": "The 6x86L was first released in January 1997",
+   "under": "Cyrix 6x86; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cyrix 6x86MX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_6x86",
+   "text": "the new chip line (6x86MX) the day before Computex",
+   "under": "Cyrix 6x86; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cyrix Cx486": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_5x86",
+   "text": "predecessor = Cyrix Cx486",
+   "under": "Cyrix 5x86; own article: Cyrix Cx486",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cyrix Cx486DLC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "Cyrix Cx486DLC - Cyrix's next CPU offering, released in June of 1992.",
+   "under": "Cyrix Cx486SLC; own article: Cyrix Cx486DLC",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/I386",
+   "text": "The Cyrix Cx486SLC and Cyrix Cx486DLC processors were pin-compatible",
+   "under": "I386; own article: Cyrix Cx486DLC",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Cyrix Cx486SLC": [
@@ -1089,6 +1670,52 @@
    "text": "Cyrix x86 microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "Cyrix also released the Cyrix Cx486SLC/e (25, 33 MHz) which offered power management",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "a clock doubled version (25/50 MHz) cx486SLC2, as well as a clip-on upgrade",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "the cx486SRx2 (16/33, 20/40 & 25/50 MHz)",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "Texas Instruments also sold it under its own name as TX486SLC.",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cyrix M1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/I486",
+   "text": "based on the Cyrix M1 core, which was clocked up to 120 MHz",
+   "under": "I486; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Cyrix MII": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_6x86",
+   "text": "The Cyrix MII was released in May 1998",
+   "under": "Cyrix 6x86; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "DEC Alpha": [
@@ -1319,6 +1946,31 @@
    "when": "2026-12-06"
   }
  ],
+ "Fairchild 9440": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "and the Fairchild 9440 and Data General mN601 were both",
+   "under": "TMS9900; own article: Fairchild 9440",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Fairchild F8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fairchild_F8",
+   "text": "the 3850 CPU which contains the arithmetic logic unit and a scratchpad",
+   "under": "Fairchild F8; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Fairchild_F8",
+   "text": "GI put the original design on the market as the General Instrument 8000",
+   "under": "Fairchild F8; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "FeiTeng": [
   {
    "source": "https://en.wikipedia.org/wiki/FeiTeng",
@@ -1333,6 +1985,15 @@
    "text": "16-bit microprocessor family",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ferranti F200-L": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ferranti_F100-L",
+   "text": "The line was updated with the F200-L in 1984.",
+   "under": "Ferranti F100-L; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Foster": [
@@ -1471,6 +2132,24 @@
    "when": "2026-12-07"
   }
  ],
+ "Harris RTX 2001": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
+   "text": "launched the RTX2000 in 1988, along with the RTX2001 which removed the multiplier unit",
+   "under": "Harris RTX 2000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Harris RTX 4000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
+   "text": "A similar 32-bit design, the RTX 4000, was introduced in 1989",
+   "under": "Harris RTX 2000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Harris RTX2000": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -1509,6 +2188,13 @@
    "text": "Haswell-H",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "pre-existing 22 nm Haswell CPU lineup in the form of Devil's Canyon",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Havendale": [
@@ -1525,6 +2211,168 @@
    "text": "Hewlett-Packard Nanoprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "HiSilicon Hi1610": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Hi1610 is HiSilicon's first generation server processor announced in 2015.",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Hi1612": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Hi1612 is HiSilicon's second generation server processor launched in 2016.",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon K3V2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The first well known product of HiSilicon is the K3V2 used in Huawei",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 8000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "HiSilicon Kirin 8000 is a mid-range Kirin 8 series chip not",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 820": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "Kirin 820 supported 5G NSA & SA",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 9000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "Kirin 9000 is HiSilicon's first SoC based on 5 nm+ FinFET",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 9000S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "the first fully domestically fabricated chip, the Kirin 9000S, which Huawei",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 9010": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Kirin 9000S, Kirin 9000S1, and Kirin 9010 of the Kirin 9000 Hi36A0 family",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 9020": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "on a denser node than the Kirin 9020",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 9030": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Kirin 9030 and Kirin 9030 Pro were announced on 25 November 2025",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 9050 Pro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Kirin 9050 Pro was announced on 7 September 2026 with",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 920": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Kirin 920 SoC also contains an image processor that supports",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 960": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "Kirin 960 chipset was rated one of the",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 980": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "Kirin 980 is HiSilicon's first SoC based on 7 nm FinFET technology.",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 985": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "Kirin 985 5G is the second Hisilicon's 5G SoC based on 7 nm",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kirin 990": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "Kirin 990 5G is HiSilicon's first 5G SoC based on N7 nm+ FinFET",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kunpeng 920B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Kunpeng 920B (formerly known as Hi1630V100) is HiSilicon's fifth-generation server processor",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Kunpeng 950": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Kunpeng 950 is HiSilicon's sixth-generation server processor announced in 2019",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Hitachi 6309": [
@@ -1567,12 +2415,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Honeywell 29KII": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Am29000",
+   "text": "The Honeywell 29KII is a CPU based on the AMD 29050",
+   "under": "AMD Am29000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Huawei Kunpeng 916": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Kunpeng 916 (formerly known as Hi1616) is HiSilicon's third generation server processor",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Huawei Kunpeng 920": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiSilicon",
+   "text": "The Kunpeng 920 (formerly known as Hi1620) is HiSilicon's fourth generation server processor",
+   "under": "HiSilicon; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Hudson Soft HuC6280": [
   {
    "source": "https://en.wikipedia.org/wiki/Hudson_Soft_HuC6280",
    "text": "8-bit microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hudson_Soft_HuC6280",
+   "text": "A slightly revised HuC6280A was released and used in the PC Engine CoreGrafx",
+   "under": "Hudson Soft HuC6280; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "HyperSPARC": [
@@ -1581,6 +2463,90 @@
    "text": "HyperSPARC",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IBM 386SLC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_5x86",
+   "text": "Previous IBM x86 processors, IBM 386SLC and IBM 486SLC, were based",
+   "under": "Cyrix 5x86; own article: IBM 386SLC",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "aka Blue Lightning) and IBM 386SLC are often confused with the Cyrix chips",
+   "under": "Cyrix Cx486SLC; own article: IBM 386SLC",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/I386",
+   "text": "IBM 386SLC and 486SLC/DLC were variants of Intel's design",
+   "under": "I386; own article: IBM 386SLC",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM 486DLC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "486SLC3 (16-bit external bus version of IBM 486DLC aka Blue Lightning)",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM 486SLC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_5x86",
+   "text": "Previous IBM x86 processors, IBM 386SLC and IBM 486SLC, were based",
+   "under": "Cyrix 5x86; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "The similarly named IBM 486SLC, 486SLC2, 486SLC3 (16-bit external bus version of IBM 486DLC",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM 486SLC2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "The similarly named IBM 486SLC, 486SLC2, 486SLC3 (16-bit external bus version of IBM 486DLC",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM 486SLC3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "The similarly named IBM 486SLC, 486SLC2, 486SLC3 (16-bit external bus version of IBM 486DLC",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM A10": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "A10 (Cobra), 50–77 MHz, 1995",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IBM A25": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "A25/30 (Muskie), 125–154 MHz, 1996",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "IBM POWER": [
@@ -1707,6 +2673,69 @@
    "when": "2026-12-06"
   }
  ],
+ "IDT R3041": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "Models included the R3041, R3051, R3052, R3071 and R3081.",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IDT R3051": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "Models included the R3041, R3051, R3052, R3071 and R3081.",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IDT R3052": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "Models included the R3041, R3051, R3052, R3071 and R3081.",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IDT R3071": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "Models included the R3041, R3051, R3052, R3071 and R3081.",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IDT R3081": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "Models included the R3041, R3051, R3052, R3071 and R3081.",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IDT R4640": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R4600",
+   "text": "A lower cost version of the R4650, the R4640, was announced on 27 November 1995.",
+   "under": "R4600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "IDT RV4700": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R4600",
+   "text": "The RV4700 has reduced supply voltage of 3.3 V instead of 5.0 V.",
+   "under": "R4600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "IXP1200": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -1745,6 +2774,24 @@
    "text": "A version of the 80186 with an 8-bit external data bus",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Intel 80200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "There are also standalone processors: the 80200 and 80219",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel 80219": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "There are also standalone processors: the 80200 and 80219",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Intel 80376": [
@@ -1787,6 +2834,15 @@
    "when": "2026-12-07"
   }
  ],
+ "Intel Briarwood": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "{{anchor|Briarwood}}Briarwood | S1269 | 1.60 GHz | 11.7 W",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Intel Broadwell": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -1813,6 +2869,15 @@
    "when": "2026-12-07"
   }
  ],
+ "Intel CE 2110": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "the Intel CE 2110 (codenamed Olo River)",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Intel Cannon Lake": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -1837,12 +2902,156 @@
    "when": "2026-12-07"
   }
  ],
+ "Intel Centerton": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "Intel launched the 64-bit Centerton family of Atom CPUs",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Intel Core 2 Merom": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Merom",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Intel Denverton": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "|Denverton | | 16 (14 nm)",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel Diamondville": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "Diamondville would be called the Atom N2xx series",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP303": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP310": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP315": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP321": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP331": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP332": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP333": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP341": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP342": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IOP348": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "IOP303, IOP310, IOP315, IOP321, IOP331, IOP332, IOP333, IOP341, IOP342 and IOP348",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IXC1100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The IXC1100 processor features clock speeds at 266, 400, and 533 MHz",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IXP2850": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "high performance network processors such as the IXP2850, capable of sustaining",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel IXP425": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "Intel XScale IXP425 SoC in ceramic package",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Intel Jasper Forest": [
@@ -1969,6 +3178,114 @@
    "when": "2026-12-07"
   }
  ],
+ "Intel PXA210": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The PXA210 was Intel's entry-level XScale targeted at mobile phone applications.",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA250": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The PXA250 was Intel's first generation of XScale processors.",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA255": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "the revision C0 of the PXA250 was renamed to PXA255.",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA260": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The PXA260 is a stand-alone processor clocked at the same frequency as the PXA25x",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA261": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "16 MB of 16-bit memory in the PXA261",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA262": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "32 MB of 16-bit memory in the PXA262",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA263": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "32 MB of 32-bit memory in the PXA263.",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA270": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The PXA270 is clocked in four different speeds: 312 MHz",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA271": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The PXA271 can be clocked to 13, 104, 208 MHz or 416 MHz",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA272": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The PXA272 can be clocked to 312 MHz, 416 MHz or 520 MHz",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel PXA800F": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "Codenamed Manitoba, Intel PXA800F was a SoC introduced by Intel in 2003",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel Parker Ridge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "|Parker Ridge | |octa (10 nm)",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Intel Pentium (P5, i586)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -2001,6 +3318,15 @@
    "when": "2026-12-07"
   }
  ],
+ "Intel RapidCAD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/I486",
+   "text": "Intel RapidCAD : a specially packaged Intel 486DX",
+   "under": "I486; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Intel Sandy Bridge": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -2025,12 +3351,39 @@
    "when": "2026-12-06"
   }
  ],
+ "Intel i860 XP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i860",
+   "text": "The second-generation i860 XP microprocessor (code named N11 )",
+   "under": "Intel i860; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Intel i860 XR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i860",
+   "text": "The first implementation of the i860 architecture is the i860 XR microprocessor",
+   "under": "Intel i860; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Intel486 SL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Officially named Intel486 SL",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Intersil IM6120": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intersil_6100",
+   "text": "The basic 6100 was later upgraded to the 6120",
+   "under": "Intersil 6100; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Irwindale": [
@@ -2126,6 +3479,15 @@
    "when": "2026-12-07"
   }
  ],
+ "KL1807VM3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MicroVAX_78032",
+   "text": "Another clone of the 78032 was manufactured in the Soviet Union under the designation KL1807VM3",
+   "under": "MicroVAX 78032; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "KOMDIV-32": [
   {
    "source": "https://en.wikipedia.org/wiki/KOMDIV-32",
@@ -2140,6 +3502,15 @@
    "text": "64-bit microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "KR1847VM286": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_80286",
+   "text": "a clone of the 80286 was designated KR1847VM286",
+   "under": "Intel 80286; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "KR580VM80A": [
@@ -2164,6 +3535,24 @@
    "text": "Knight's Corner",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LSI Logic CW4003": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "LSI Logic for their CW4003 RISC processor core and DCAM-101 system-on-a-chip",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "LSI Logic LR33000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "LSI Logic, with their LR33000 for embedded control applications",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Lakefield": [
@@ -2196,6 +3585,13 @@
    "text": "Lincroft",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "{{anchor|Lincroft}}Lincroft | Z6xx | single (45 nm)",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Loongson": [
@@ -2316,6 +3712,13 @@
    "text": "R2000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R2000_microprocessor",
+   "text": "In 1988, an improved version was introduced, the R2000A.",
+   "under": "R2000 microprocessor; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MIPS R3000": [
@@ -2336,6 +3739,20 @@
    "text": "R3000A",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "also with their larger LR3000, with memory management included",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "integrated the Performance Semiconductor PR3000A and PR3010A onto a single die",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MIPS R4200": [
@@ -2344,6 +3761,50 @@
    "text": "R4200",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4200",
+   "text": "who marketed it as the VR4300 and TX4300, respectively",
+   "under": "R4200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4200",
+   "text": "licensed the design to NEC, which fabricated and marketed it as the VR4200",
+   "under": "R4200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MIPS R4300i": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "the basis for the even cheaper R4300i",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4200",
+   "text": "The R4300i is a derivative of the R4200, designed by MIPS for embedded applications",
+   "under": "R4200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "A derivative of this microprocessor, the NEC VR4300, was used in",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4200",
+   "text": "who marketed it as the VR4300 and TX4300, respectively",
+   "under": "R4200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MIPS R4400": [
@@ -2352,6 +3813,13 @@
    "text": "R4400",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4000",
+   "text": "NEC marketed their version as the VR4400.",
+   "under": "R4000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MIPS R4600": [
@@ -2360,6 +3828,50 @@
    "text": "R4600",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4600",
+   "text": "The R4600 , code-named \"Orion\", is a 64-bit microprocessor developed by Quantum Effect Design",
+   "under": "R4600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4600",
+   "text": "NKK announced their version of the R4600, the NR4600, in the middle of 1994.",
+   "under": "R4600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "designed the R4600 Orion , the R4700 Orion , the R4650 and the R5000",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MIPS R4700": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "The R5000 succeeded the QED R4600 and R4700 as their flagship high-end",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4600",
+   "text": "The R4700, also code-named \"Orion\", was a derivative of the R4600 ported",
+   "under": "R4600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "designed the R4600 Orion , the R4700 Orion , the R4650 and the R5000",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MIPS R5000": [
@@ -2368,6 +3880,36 @@
    "text": "R5000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "as the 79RV5000, NEC as VR5000, NKK as the NR5000, and Toshiba as the TX5000",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "succeeded in 1997 by R5000A",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V60",
+   "text": "replacement, in 2013, by the HR5000 64-bit, 25 MHz microprocessor",
+   "under": "NEC V60; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MIPS R5900": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "R5900 used in Sony's PlayStation 2 is a modified version of R5000 CPU",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MIPS R6000": [
@@ -2392,6 +3934,40 @@
    "text": "Microprocessor designed for embedded use",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MOS 6501": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6502",
+   "text": "the 6501 would plug into the same socket as the Motorola 6800",
+   "under": "MOS Technology 6502; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_6800",
+   "text": "design the MOS Technology 6501 microprocessor that was socket compatible",
+   "under": "Motorola 6800; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MOS Technology 6501": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6507",
+   "text": "Motorola 6800 *MOS 6501/6502",
+   "under": "MOS Technology 6507; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MOS Technology 6503": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6508",
+   "text": "omitted on all the 28-pin 650x variants (6503&ndash;6507)",
+   "under": "MOS Technology 6508; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MOS Technology 6507": [
@@ -2424,6 +4000,27 @@
    "text": "8-bit microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6510",
+   "text": "The 7501/8501 variant of the 6510 was introduced in 1984.",
+   "under": "MOS Technology 6510; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_8502",
+   "text": "The 8502 family also includes the MOS 7501, 8500 and 8501.",
+   "under": "MOS Technology 8502; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6510",
+   "text": "In 1985, MOS produced the 8500 , an HMOS version of the 6510.",
+   "under": "MOS Technology 6510; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MOS Technology 8502": [
@@ -2450,6 +4047,51 @@
    "when": "2026-12-06"
   }
  ],
+ "MPC8610": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
+   "text": "Introduced in 2007 the MPC8610 is a host processor with integrated graphics processor",
+   "under": "PowerPC e600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPC8640": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
+   "text": "the MPC8640 and MPC8640D are low power, low cost versions",
+   "under": "PowerPC e600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPC8640D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
+   "text": "the MPC8640 and MPC8640D are low power, low cost versions",
+   "under": "PowerPC e600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPC8641": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
+   "text": "single ( MPC8641 ) or dual ( MPC8641D ) e600 cores",
+   "under": "PowerPC e600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "MPC8641D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
+   "text": "single ( MPC8641 ) or dual ( MPC8641D ) e600 cores",
+   "under": "PowerPC e600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "MPT8080": [
   {
    "source": "https://en.wikipedia.org/wiki/MPT8080",
@@ -2458,12 +4100,73 @@
    "when": "2026-12-07"
   }
  ],
+ "Marvell PXA300": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "PXA300 and PXA310 deliver performance",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Marvell PXA310": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "PXA300 and PXA310 deliver performance",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Marvell PXA320": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "PXA320 is currently shipping in high volume, and is scalable up to 806 MHz.",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Marvell PXA930": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The PXA930 and PXA935 processor series were built using the Sheeva microarchitecture",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Marvell PXA935": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "The PXA930 and PXA935 processor series were built using the Sheeva microarchitecture",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Marvell PXA940": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XScale",
+   "text": "PXA940 is a single ARMv7 core CPU released in 2010",
+   "under": "XScale; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Matisse": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
    "text": "Matisse Ryzen 3000 series",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "Ryzen uses Matisse , while Threadripper uses Castle Peak",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MediaGX": [
@@ -2558,6 +4261,13 @@
    "text": "Microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68000",
+   "text": "Motorola replaced the 68008 with the 68HC001 in 1990.",
+   "under": "Motorola 68000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Motorola 68010": [
@@ -2566,6 +4276,43 @@
    "text": "Microprocessor model",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68000",
+   "text": "was also produced in small quantities as the 68012.",
+   "under": "Motorola 68000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68010",
+   "text": "The Motorola MC68010 and Motorola MC68012 (pronounced \"sixty-eight-oh-ten\"",
+   "under": "Motorola 68010; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68020",
+   "text": "A similar issue happened with the 68012.",
+   "under": "Motorola 68020; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68060",
+   "text": "For example, the Motorola 68010 (and the obscure 68012) is a 68000",
+   "under": "Motorola 68060; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Motorola 68020": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68020",
+   "text": "known as the 68EC020",
+   "under": "Motorola 68020; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Motorola 68030": [
@@ -2574,6 +4321,20 @@
    "text": "Motorola 68030",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68020",
+   "text": "used the more powerful 68EC030; the 9300 models",
+   "under": "Motorola 68020; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68030",
+   "text": "A lower-cost version was also released, the Motorola 68EC030",
+   "under": "Motorola 68030; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Motorola 68060": [
@@ -2582,6 +4343,29 @@
    "text": "68060",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68060",
+   "text": "and the 68EC060 (embedded controller), which removed both the FPU and memory management unit",
+   "under": "Motorola 68060; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68060",
+   "text": "Two derivatives were produced, the 68LC060 (low cost), which lacked the floating-point unit",
+   "under": "Motorola 68060; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Motorola 6808": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_6800",
+   "text": "devices with defective RAM were sold as a MC6808",
+   "under": "Motorola 6800; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Motorola 88100": [
@@ -2590,6 +4374,43 @@
    "text": "Microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_88000",
+   "text": "The first version, the MC88100, arrived on the market in 1988",
+   "under": "Motorola 88000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_88100",
+   "text": "The MC88100 is a microprocessor developed by Motorola that implemented 88000 RISC",
+   "under": "Motorola 88100; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Motorola 88110": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_88000",
+   "text": "resulted in the MC88110MP, including on-chip communications for use in multi-processor systems",
+   "under": "Motorola 88000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_88000",
+   "text": "the company stated in a single-chip form would soon follow, the MC88110.",
+   "under": "Motorola 88000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_88100",
+   "text": "It was succeeded by the MC88110 in the early 1990s.",
+   "under": "Motorola 88100; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Motorola DragonBall": [
@@ -2614,6 +4435,15 @@
    "text": "MC14500B",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Motorola MC6802": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_6800",
+   "text": "The MC6802 microprocessor was released in March 1977.",
+   "under": "Motorola 6800; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Multiclet": [
@@ -2646,6 +4476,22 @@
    "text": "V20",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "resulted in the V20H and V20HL, with improved performance",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC V20HL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "resulted in the V20H and V20HL, with improved performance",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "NEC V25": [
@@ -2656,12 +4502,73 @@
    "when": "2026-12-07"
   }
  ],
+ "NEC V30HL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "Integrates a V30HL core and PC-XT peripherals",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC V30MX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "Lower-power variant of the V30MX.",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC V33": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "The V33 has performance equivalent to Intel 80286.",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V60",
+   "text": "while the main system processor was a 16 MHz NEC V33",
+   "under": "NEC V60; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC V33A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "Integrates some peripherals with a V33A core.",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "NEC V40": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
    "text": "NEC V40",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "NEC V40HL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "NEC V40HL | μPD70208H",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC V41": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "NEC V41 | μPD70270 | Integrates a V30HL core",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "NEC V50": [
@@ -2672,6 +4579,42 @@
    "when": "2026-12-07"
   }
  ],
+ "NEC V50HL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "A high-speed, low-voltage version of the V50.",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC V51": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "NEC V51 | μPD70280 | Integrates a V30HL core",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC V53": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "NEC V53 | μPD70236 | Integrates a V33 core",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC V53A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "NEC V53A | μPD70236A | Integrates some peripherals",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "NEC V70": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -2680,12 +4623,172 @@
    "when": "2026-12-06"
   }
  ],
+ "NEC V80": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "(The later V80, which used the same CISC architecture",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V60",
+   "text": "Launched in 1989, the V80 (μPD70832) is the culmination of the series",
+   "under": "NEC V60; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC VR4305": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R4200",
+   "text": "NEC also developed two other derivatives for the embedded market, the VR4305 and VR4310",
+   "under": "R4200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NEC VR4310": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R4200",
+   "text": "NEC also developed two other derivatives for the embedded market, the VR4305 and VR4310",
+   "under": "R4200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS16008": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "The NS16008 was a cut-down version with an 8-bit external data path",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "NS16032": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "16032",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  }
+ ],
+ "NS16C032": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "The original processor family consisted of the NS16032 CPU and a NS16C032 low-power variant",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32008": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "E-mu Systems Emax – NS32008",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32016": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "the NS32016 capabilities from the Acorn Cambridge Workstation",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32132": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "National Semiconductor also announced two future versions, the NS32032 and NS32132.",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32332": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "National Semi introduced the NS32332, a much-improved version of the 32032.",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32532": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "National Semi introduced the NS32532 in early 1987.",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32C016": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "The key difference between this and the NS32C016 is the integration",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32CG16": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "such as the NS32CG16, NS32CG160, NS32FV16, NS32FX161, NS32FX164 and the NS32AM160/1/3",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32CG160": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "such as the NS32CG16, NS32CG160, NS32FV16, NS32FX161, NS32FX164 and the NS32AM160/1/3",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32FV16": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "such as the NS32CG16, NS32CG160, NS32FV16, NS32FX161, NS32FX164 and the NS32AM160/1/3",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32FX161": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "such as the NS32CG16, NS32CG160, NS32FV16, NS32FX161, NS32FX164 and the NS32AM160/1/3",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32FX164": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "such as the NS32CG16, NS32CG160, NS32FV16, NS32FX161, NS32FX164 and the NS32AM160/1/3",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "NS32GX32": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "The NS32GX32 is the NS32532 without the MMU",
+   "under": "NS32000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "NSC800": [
@@ -2734,6 +4837,22 @@
    "when": "2026-12-07"
   }
  ],
+ "NexGen Nx586": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_K6",
+   "text": "Like the AMD K5, Nx586, and Nx686 before it",
+   "under": "AMD K6; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/P6_(microarchitecture)",
+   "text": "though the NexGen Nx586, introduced in 1994, did so earlier",
+   "under": "P6 (microarchitecture); no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Nocona": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -2756,6 +4875,33 @@
    "text": "Upcoming microprocessor family by Intel",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Novix NC4000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
+   "text": "The NC4000 was released in June 1985, and soon renamed the NC4016",
+   "under": "Harris RTX 2000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Novix NC4016": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
+   "text": "The NC4000 was released in June 1985, and soon renamed the NC4016",
+   "under": "Harris RTX 2000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Novix NC5016": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
+   "text": "An updated version, the NC5016 , ran at 10 MHz",
+   "under": "Harris RTX 2000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "OPD Mini Processor": [
@@ -2816,6 +4962,13 @@
    "text": "PA-7100LC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PA-7100",
+   "text": "The PA-7100LC and PA-7200 microprocessors were also based on the PA-7100.",
+   "under": "PA-7100; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PA-7200": [
@@ -2918,6 +5071,31 @@
    "text": "PA-7100 PA-RISC Version 1.1",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PA-7100",
+   "text": "An improved PA-7100, the PA-7150 was introduced in 1994.",
+   "under": "PA-7100; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PMC-Sierra RM5231A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "the RM5231A and RM5261A, on 4 April 2001",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PMC-Sierra RM5261A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "the RM5231A and RM5261A, on 4 April 2001",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "POWER10": [
@@ -2940,6 +5118,15 @@
    "text": "Power11",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "POWER2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21064",
+   "text": "introduced the multi-chip POWER2",
+   "under": "Alpha 21064; own article: POWER2",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "POWER3": [
@@ -2982,6 +5169,13 @@
    "text": "POWER5",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "POWER5+, 64-bit, dual core, 2 way SMT/core",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "POWER6": [
@@ -2996,6 +5190,13 @@
    "text": "POWER6",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "POWER6+, 64 bit, dual core, 2 way SMT/core",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "POWER7": [
@@ -3032,6 +5233,24 @@
    "text": "POWER8",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PWRficient PA6T-1682M": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "PWRficient PA6T-1682M, a dual-core microprocessor",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Panasonic MN1800A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_6800",
+   "text": "used a Panasonic MN1800A NMOS microprocessor, compatible with the MC6802",
+   "under": "Motorola 6800; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Panther Lake": [
@@ -3214,6 +5433,31 @@
    "text": "16/32-bit processor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_68060",
+   "text": "that was somewhat confusingly named the 68070. It contains a modestly improved 68000 CPU",
+   "under": "Motorola 68060; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Philips PR31500": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "PR31500, PR31700 - Microprocessors from Philips Semiconductors",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Philips PR31700": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "PR31500, PR31700 - Microprocessors from Philips Semiconductors",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PicoBlaze": [
@@ -3240,12 +5484,85 @@
    "when": "2026-12-06"
   }
  ],
+ "PowerPC 405": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "V-Dragon based on PowerPC 405 core.",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_970",
+   "text": "The northbridge contains an integrated PowerPC 405 core to provide system management",
+   "under": "PowerPC 970; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 440": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "dual core PowerPC 440, 700 MHz, 2004",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 450": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "quad core PowerPC 450, 850 MHz, 2007",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 601": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_600",
+   "text": "The PowerPC 601v (v = Lower Voltage), also known as the PowerPC 601+",
+   "under": "PowerPC 600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 602": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "602 consumer products (multiplexed data/address bus)",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_600",
+   "text": "The PowerPC 602 was a stripped-down version of PowerPC 603",
+   "under": "PowerPC 600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "PowerPC 603": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "PowerPC 603",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_600",
+   "text": "The PowerPC 603e (e = Enhanced) was introduced in 1995.",
+   "under": "PowerPC 600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_600",
+   "text": "The PowerPC 603ev (e = Enhanced, v = Lower Voltage) was introduced in 1995",
+   "under": "PowerPC 600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PowerPC 604": [
@@ -3254,6 +5571,20 @@
    "text": "PowerPC 604",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_600",
+   "text": "The PowerPC 604e (e = Enhanced) was introduced in July 1996.",
+   "under": "PowerPC 600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_600",
+   "text": "The PowerPC 604ev (e = Enhanced, v = Lower Voltage), also known as the 604r",
+   "under": "PowerPC 600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PowerPC 620": [
@@ -3264,12 +5595,151 @@
    "when": "2026-12-06"
   }
  ],
+ "PowerPC 740": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "PowerPC 740 and 750, 233–366 MHz",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "The PowerPC 740 and 750 (codename Arthur) were introduced in late 1997",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "PowerPC 7400": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "PowerPC 7400",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PowerPC 740L": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "| PPC740L | Lonestar | IBM",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7410": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "7400/7410 350–550 MHz, uses AltiVec",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "The PowerPC 7410 \"Nitro\" is a low-power version of the 7400",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7440": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "7440/7450 micro-architecture family up to 1.5 GHz",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7445": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "The 7445 is the same chip without the L3 cache interface.",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7447": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "7447/7457 micro-architecture family up to 1.83 GHz",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "The PowerPC 7447 \"Apollo 7\" is slightly improved from the 7450/55",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
+   "text": "The 7448 is an evolution of the PowerPC 7447 and is essentially a faster",
+   "under": "PowerPC e600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7447A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "With the 7447A, which introduced an integrated thermal diode",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7447B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "The 7447B is effectively a 7447A with even higher frequency scaling",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7448": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "7448 micro-architecture family (2.0 GHz) in 90 nm",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "The PowerPC 7448 \"Apollo 8\" is an evolution of the PowerPC 7447B",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
+   "text": "| MPC7448 | 100px | 90 nm SOI | 90 M",
+   "under": "PowerPC e600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 745": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "745/755, 300–466 MHz",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "MPC745 | Conan | Motorola Freescale",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PowerPC 7450": [
@@ -3280,12 +5750,176 @@
    "when": "2026-12-06"
   }
  ],
+ "PowerPC 7451": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "Motorola followed with an interim release, the 7451, codenamed \"Apollo 6\"",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7455": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "The PowerPC 7455 \"Apollo 6\" was introduced in January 2002.",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7457": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "7447/7457 micro-architecture family up to 1.83 GHz",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "The 7457 and 7457A have an additional L3 cache interface",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 7457A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
+   "text": "The 7457 and 7457A have an additional L3 cache interface",
+   "under": "PowerPC G4; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "PowerPC 750": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "PowerPC 750",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "| PPC750L | Lonestar | IBM",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 750CL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "750CL with 256 kB on die L2 cache",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "The 750CL is an evolved 750CXe, with speeds ranging from 400 MHz to 1 GHz",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 750CX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "750CX/CXe with 256 kB on die L2 cache",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "introduced the PowerPC 750CX (code-named Sidewinder) in 2000",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "750CXe (codename Anaconda), introduced in 2001, is a minor revision of 750CX",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 750CXr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "A cost reduced version of 750CXe, called 750CXr, has lower frequencies.",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 750FL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "A low powered version of 750FX is available called 750FL.",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 750FX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "750FX with 512 kB L2 cache announced by IBM",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "The 750FX (code-named Sahara) came in 2002 and increased frequency",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 750GL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "A low-power version of the 750GX is available, called the 750GL.",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 750GX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "750GX with 1 MB L2 cache introduced by IBM",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "750GX (codenamed Gobi), revealed in 2004, was a 7xx processor from IBM.",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 755": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "745/755, 300–466 MHz",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "The 755 was used in some iBook and G3-based iMac models.",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PowerPC 7xx": [
@@ -3310,12 +5944,55 @@
    "when": "2026-12-06"
   }
  ],
+ "PowerPC 970FX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "970FX (2004), manufactured at 90 nm",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_970",
+   "text": "The PowerPC 970FX has a 90 nm manufacturing process and has a maximum power rating",
+   "under": "PowerPC 970; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC 970GX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "970GX (2006), manufactured at 90 nm",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC A2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "18 core PowerPC A2, 1.6 GHz, 2011",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "PowerPC G4": [
   {
    "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
    "text": "Apple-branded microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PowerPC Titan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "PowerPC Titan, 32-bit, dual core, 2 GHz.",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PowerPC e200": [
@@ -3326,12 +6003,100 @@
    "when": "2026-12-07"
   }
  ],
+ "PowerPC e200z0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e200",
+   "text": "The simplest core, e200z0 features an in order, four stage pipeline.",
+   "under": "PowerPC e200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC e200z1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e200",
+   "text": "The e200z1 has a four-stage, single-issue pipeline with a branch prediction unit",
+   "under": "PowerPC e200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC e200z3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e200",
+   "text": "The e200z3 has a four-stage, single-issue pipeline with a branch prediction unit",
+   "under": "PowerPC e200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC e200z4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e200",
+   "text": "The e200z4 has a five-stage, dual-issue pipeline with a branch prediction unit",
+   "under": "PowerPC e200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC e200z6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e200",
+   "text": "The e200z6 has a seven-stage, single-issue pipeline with a branch prediction unit",
+   "under": "PowerPC e200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC e200z7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e200",
+   "text": "The e200z7 has a ten-stage, dual-issue pipeline with a branch prediction unit",
+   "under": "PowerPC e200; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC e300": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_600",
+   "text": "Freescale developed an enhanced version of the G2 core called e300",
+   "under": "PowerPC 600; own article: PowerPC e300",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC e500": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e5500",
+   "text": "PowerPC e500 * PowerPC e700 * PowerPC e6500 * RAD5500",
+   "under": "PowerPC e5500; own article: PowerPC e500",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "PowerPC e500mc": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e5500",
+   "text": "The e5500 is based on the e500mc core",
+   "under": "PowerPC e5500; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "PowerPC e5500": [
   {
    "source": "https://en.wikipedia.org/wiki/PowerPC_e5500",
    "text": "64-bit power microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_e5500",
+   "text": "Freescale have used the e700 and NG-64 monikers",
+   "under": "PowerPC e5500; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PowerPC e600": [
@@ -3388,6 +6153,101 @@
    "when": "2026-12-07"
   }
  ],
+ "QED R4650": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "designed the R4600 Orion , the R4700 Orion , the R4650 and the R5000",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4600",
+   "text": "The R4650 was a derivative of the R4600 announced on 19 October 1994.",
+   "under": "R4600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QED RM5230": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "which initially consisted of two models, the RM5230 and RM5260",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QED RM5231": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "The Qube 2700 used the RM5230 microprocessor, whereas the Qube 2 used the RM5231.",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QED RM5260": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "which initially consisted of two models, the RM5230 and RM5260",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QED RM5261": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "The family consisted of the RM5231, RM5261, and RM5271.",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QED RM5270": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "The RM52xx family was later joined by the RM5270",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QED RM5271": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "The family consisted of the RM5231, RM5261, and RM5271.",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QED RM7000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "QED later designed the RM7000 and RM9000 family of devices",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R5000",
+   "text": "that was pin-compatible with the RM7000 and was offered as a migration path",
+   "under": "R5000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "QED RM9000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "QED later designed the RM7000 and RM9000 family of devices",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "QUICC": [
   {
    "source": "https://en.wikipedia.org/wiki/QUICC",
@@ -3404,12 +6264,46 @@
    "when": "2026-12-07"
   }
  ],
+ "R3400": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "Performance Semiconductor's R3400 and IDT's R3500",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R3000",
+   "text": "PR3400 - Developed by Performance Semiconductor, introduced in May 1991",
+   "under": "R3000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "R3500": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "Performance Semiconductor's R3400 and IDT's R3500",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "R800": [
   {
    "source": "https://en.wikipedia.org/wiki/R800",
    "text": "Central processing unit",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "RAD510": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RAD5500",
+   "text": "The RAD510 system on a chip is marketed as a higher-performance and lower-power modern alternative",
+   "under": "RAD5500; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "RAD5500": [
@@ -3420,12 +6314,73 @@
    "when": "2026-12-07"
   }
  ],
+ "RAD5510": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RAD5500",
+   "text": "The RAD5510 and RAD5515 processors employ a single RAD5500 core",
+   "under": "RAD5500; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RAD5515": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RAD5500",
+   "text": "The RAD5510 and RAD5515 processors employ a single RAD5500 core",
+   "under": "RAD5500; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RAD5545": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RAD5500",
+   "text": "The RAD5545 processor employs four RAD5500 cores",
+   "under": "RAD5500; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RAD6000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RAD750",
+   "text": "The successor of the RAD6000, the RAD750 is for use in high-radiation environments",
+   "under": "RAD750; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "IBM RAD6000 radiation hardened CPU based on RISC Single Chip",
+   "under": "List of PowerPC processors; own article: IBM RAD6000",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "RAD750": [
   {
    "source": "https://en.wikipedia.org/wiki/RAD750",
    "text": "Radiation-hardened computer (2001)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "RCA CDP1805": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RCA_1802",
+   "text": "Successors to the 1802 are the CDP1804, CDP1805, and CDP1806",
+   "under": "RCA 1802; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "RCA CDP1806": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RCA_1802",
+   "text": "Successors to the 1802 are the CDP1804, CDP1805, and CDP1806",
+   "under": "RCA 1802; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "RHPPC": [
@@ -3474,6 +6429,13 @@
    "text": "RTX2010",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
+   "text": "An upgrade with input/output systems, timers and a complete floating-point unit became the RTX2010.",
+   "under": "Harris RTX 2000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Rabbit 2000": [
@@ -3508,6 +6470,15 @@
    "text": "Raptor Lake-U Refresh",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ricoh 2A03": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_6502",
+   "text": "Called 2A03 in NTSC consoles and 2A07 in PAL consoles,",
+   "under": "MOS Technology 6502; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Ricoh 5A22": [
@@ -3564,6 +6535,33 @@
    "text": "S/390 G6",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "SBP9900": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "The SBP9900 was a ruggedized version.",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SC/MP II": [
+  {
+   "source": "https://en.wikipedia.org/wiki/National_Semiconductor_SC/MP",
+   "text": "The SC/MP was followed by the SC/MP-II, also known as the INS8060.",
+   "under": "National Semiconductor SC/MP; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SE9996": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "SE9996 TMX9996 || 16-bit data bus version of the TMS9995",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "SPARC T series": [
@@ -3700,12 +6698,39 @@
    "when": "2026-12-06"
   }
  ],
+ "SW26010P": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sunway_SW26010",
+   "text": "SW26010P includes 6 core groups (CGs), each of which includes one management processing element",
+   "under": "Sunway SW26010; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Saltwell": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Saltwell",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "SandCraft R5432": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "which designed the R5432 for NEC and later produced the SR71000",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SandCraft SR71000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "which designed the R5432 for NEC and later produced the SR71000",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Sandy Bridge": [
@@ -3752,12 +6777,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Sharp SM83": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Game_Boy",
+   "text": "the main processor is a Sharp SM83",
+   "under": "Game Boy; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "SiByte SB-1250": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "SiByte which produced the SB-1250 , one of the first",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Sierra Forest": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Sierra Forest",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Signetics 2650": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Signetics_2650",
+   "text": "The 2650A was a reworked version of the original layout intended to improve yield",
+   "under": "Signetics 2650; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Signetics_2650",
+   "text": "The 2650B was based on the A, added two new instructions",
+   "under": "Signetics 2650; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Signetics 8X300": [
@@ -3774,6 +6833,22 @@
    "text": "Signetics 8X305",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Silverthorne": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Stealey",
+   "text": "including the 45 nm Silverthorne CPU and Poulsbo SCH",
+   "under": "Stealey; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "Silverthorne would be called the Atom Z5xx series",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Skylake": [
@@ -3798,6 +6873,13 @@
    "text": "Snow Ridge",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "|Snow Ridge | | 24 (10 nm)",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Sony Handheld Engine": [
@@ -3822,6 +6904,13 @@
    "text": "Discontinued Intel x86 microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Atom",
+   "text": "low-power processors (code-named Stealey), which were built on a 90 nm process",
+   "under": "Intel Atom; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "StrongARM": [
@@ -3830,6 +6919,24 @@
    "text": "StrongARM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "StrongARM SA-110": [
+  {
+   "source": "https://en.wikipedia.org/wiki/StrongARM",
+   "text": "The SA-110 was the first microprocessor in the StrongARM family.",
+   "under": "StrongARM; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "StrongARM SA-1500": [
+  {
+   "source": "https://en.wikipedia.org/wiki/StrongARM",
+   "text": "The SA-1500 was a derivative of the SA-110 developed by DEC",
+   "under": "StrongARM; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Sun microSPARC I": [
@@ -3878,6 +6985,33 @@
    "when": "2026-12-06"
   }
  ],
+ "T34BM1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z80",
+   "text": "notable ones being the T34BM1, also called",
+   "under": "Zilog Z80; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "T34VM1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/U880",
+   "text": "Microprocessor T34VM1 (Angstrem Zelenograd, 1991)",
+   "under": "U880; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TI486SXLC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
+   "text": "released their own version of the chip, the TI486SXLC which featured 8KB internal cache",
+   "under": "Cyrix Cx486SLC; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "TILE-Gx": [
   {
    "source": "https://en.wikipedia.org/wiki/TILE-Gx",
@@ -3908,6 +7042,69 @@
    "text": "Microprocessor with dedicated graphics instructions",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TMS34020": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS34010",
+   "text": "the successor to the TMS34010, the TMS34020 (1988), provides several enhancements",
+   "under": "TMS34010; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TMS99105": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "The TMS99105 and 110 were sold as catalog parts.",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TMS99110": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "gave a presentation of the TMS99110, then code-named \"Alpha\"",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TMS99120": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "A third member of the TMS99000 family, the TMS99120, was announced",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TMS9980": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "included the TMS9940, TMS9980/81, and TMS9995",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TMS9989": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "TMS9989 || Improved 9980, used in military hardware",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "TMS9995": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "included the TMS9940, TMS9980/81, and TMS9995",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Temash": [
@@ -3956,6 +7153,15 @@
    "text": "Tolapai",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Toshiba R3900": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIPS_architecture_processors",
+   "text": "Toshiba's R3900 was a virtually first system on a chip",
+   "under": "MIPS architecture processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Toshiba TLCS": [
@@ -4030,12 +7236,71 @@
    "when": "2026-12-06"
   }
  ],
+ "U8000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+   "text": "based on the East German U8000 clone of the Z8000",
+   "under": "Zilog Z8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "U8001": [
+  {
+   "source": "https://en.wikipedia.org/wiki/U880",
+   "text": "Karl Marx\" produced the U8001 / U8002",
+   "under": "U880; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "U8002": [
+  {
+   "source": "https://en.wikipedia.org/wiki/U880",
+   "text": "Karl Marx\" produced the U8001 / U8002",
+   "under": "U880; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "U80601": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_80286",
+   "text": "U80601 – Almost identical copy of the 80286 manufactured 1989/1990 in East Germany.",
+   "under": "Intel 80286; own article: U80601",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/U880",
+   "text": "to develop a clone of the Intel 80286, the U80601",
+   "under": "U880; own article: U80601",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "U80701": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MicroVAX_78032",
+   "text": "manufactured 1989/90 in East Germany as the U80701.",
+   "under": "MicroVAX 78032; own article: U80701",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "U880": [
   {
    "source": "https://en.wikipedia.org/wiki/U880",
    "text": "8-bit microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/U880",
+   "text": "a CMOS version of the Z80 was developed with the designation U84C00",
+   "under": "U880; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "UMC Green CPU": [
@@ -4084,6 +7349,15 @@
    "text": "UltraSPARC T2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "V30MZ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V20",
+   "text": "Variant of the V30MZ with an added 4 KByte cache",
+   "under": "NEC V20; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "VAX DC520 Rigel": [
@@ -4174,14 +7448,6 @@
    "when": "2026-12-06"
   }
  ],
- "WDC 65816/65802": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "65816/65802",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
  "WDC 65C02": [
   {
    "source": "https://en.wikipedia.org/wiki/WDC_65C02",
@@ -4190,12 +7456,36 @@
    "when": "2026-12-07"
   }
  ],
+ "WDC 65C802": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WDC_65C816",
+   "text": "The W65C802 or 65802 is completely software-compatible with the 65C816",
+   "under": "WDC 65C816; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "WDC 65C816": [
   {
    "source": "https://en.wikipedia.org/wiki/WDC_65C816",
    "text": "8/16-bit microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
+   "text": "65816/65802",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "WDC 65C832": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WDC_65C816",
+   "text": "WDC 65C832 (never released)",
+   "under": "WDC 65C816; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Western Digital Pascal MicroEngine": [
@@ -4252,6 +7542,20 @@
    "text": "PowerPC microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
+   "text": "Exponential Technology x704, a BiCMOS PowerPC implementation",
+   "under": "List of PowerPC processors; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_600",
+   "text": "in response to Exponential Technology's x704 processor, which was designed to outgun",
+   "under": "PowerPC 600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "XLS 200 series": [
@@ -4284,6 +7588,103 @@
    "text": "Yorkfield",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Z180": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z800",
+   "text": "Hitachi) and Zilog Z182 other attempts were made to extend",
+   "under": "Zilog Z800; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z180",
+   "text": "Z80180 || 6, 8, 10 || 2 | N/S || CPU",
+   "under": "Zilog Z180; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z180",
+   "text": "Z80181 || 10 || 1 | 16 || CPU",
+   "under": "Zilog Z180; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z180",
+   "text": "Z80185/Z80195 || 20, 33 || 4 | 7/24 || SCC, CSIO, UART",
+   "under": "Zilog Z180; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z180",
+   "text": "Z8L180 || 20 || 2 | Clock Serial || CSIO, UART",
+   "under": "Zilog Z180; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z180",
+   "text": "Z8L182 || 20 || 2 | Clock, Serial, 24 || ESCC, CSIO, UART, PIO",
+   "under": "Zilog Z180; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z180",
+   "text": "Z8S180 || 10, 20, 33 || 2 | Clock Serial || UART, DMA",
+   "under": "Zilog Z180; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z180",
+   "text": "Z8S183 || 10, 20, 33 || 2 | Clock Serial || UART, DMA",
+   "under": "Zilog Z180; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z180",
+   "text": "Z8S189 || 10, 20, 33 || 2 | Clock Serial || UART, DMA",
+   "under": "Zilog Z180; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Z80": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z80",
+   "text": "offered it second-source as MK3880.",
+   "under": "Zilog Z80; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z80",
+   "text": "the LH0080 and μPD780C, respectively.",
+   "under": "Zilog Z80; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z80",
+   "text": "was a second source, too, with their Z8400.",
+   "under": "Zilog Z80; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Z8000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+   "text": "in the shape of the Zilog Z16C01/02 CPUs",
+   "under": "Zilog Z8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Z80182": [
@@ -4328,6 +7729,13 @@
    "text": "Zen 3+",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Ryzen",
+   "text": "using the modestly changed Zen 3+ core on a 6 nm process",
+   "under": "Ryzen; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Zen 4": [
@@ -4390,6 +7798,29 @@
    "when": "2026-12-07"
   }
  ],
+ "Zilog Z380": [
+  {
+   "source": "https://en.wikipedia.org/wiki/R800",
+   "text": "similar to the Z800, Z280, Z380 and eZ80 lines of Z80 compatible processors",
+   "under": "R800; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z80",
+   "text": "several successors, including the Z180, Z280, Z380, and eZ80.",
+   "under": "Zilog Z80; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z800",
+   "text": "the 32-bit Z380 (introduced 1994) was a commercial disappointment",
+   "under": "Zilog Z800; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
  "Zilog Z800": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -4410,6 +7841,63 @@
    "text": "Z80000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z80000",
+   "text": "The Z320 was the CMOS version of the Z80000",
+   "under": "Zilog Z80000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Zilog Z8001": [
+  {
+   "source": "https://en.wikipedia.org/wiki/U880",
+   "text": "succeeded by the 16-bit processors Z8001 / Z8002, VEB Mikroelektronik",
+   "under": "U880; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+   "text": "the Z8001 had a 23-bit bus while the Z8002 had a 16-bit bus",
+   "under": "Zilog Z8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Zilog Z8002": [
+  {
+   "source": "https://en.wikipedia.org/wiki/U880",
+   "text": "succeeded by the 16-bit processors Z8001 / Z8002, VEB Mikroelektronik",
+   "under": "U880; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+   "text": "the Z8001 had a 23-bit bus while the Z8002 had a 16-bit bus",
+   "under": "Zilog Z8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Zilog Z8003": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+   "text": "The series was later expanded to include the Z8003 and Z8004 updated versions",
+   "under": "Zilog Z8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Zilog Z8004": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+   "text": "The series was later expanded to include the Z8003 and Z8004 updated versions",
+   "under": "Zilog Z8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "eZ80": [
@@ -4426,6 +7914,160 @@
    "text": "i960CA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80302/3 || 100 MHz || 66 MHz || 1.5x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "Some i960 I/O processors, such as the 80303, include a built-in hardware XOR engine",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960CF || 25,33,40 MHz || 25,33,40 MHz || 1.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960HA || 25,33,40 MHz || 25,33,40 MHz || 1.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960HD || 50,66,80 MHz || 25,33,40 MHz || 2.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960HT || 75 MHz || 25 MHz || 3.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960JA || 16,25,33 MHz || 16,25,33 MHz || 1.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960JC || 50,66 MHz || 25,33 MHz || 2.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960JD || 33,40,50,66 MHz || 16,20,25,33 MHz || 2.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960JF || 25,33 MHz || 25,33 MHz || 1.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960JS || 25,33 MHz || 25,33 MHz || 1.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960JT || 75,100 MHz || 25,33 MHz || 3.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "the 80960KA supported the Core architecture, the 80960KB supported the Numerics architecture,",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "the 80960MC supported the Protected architecture, and the 80960XA supported the Extended architecture",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "The 80960MX is a superscalar implementation of the Extended architecture",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960RD || 66 MHz || 33 MHz || 2.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960RM/N || 100 MHz || 33 MHz || 3.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960RP || 33 MHz || 33 MHz || 1.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960RS || 100 MHz || 33 MHz || 3.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960SA || 10,12,16,20 MHz || 10,12,16,20 MHz || 1.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i960",
+   "text": "|80960SB || 10,16 MHz || 10,16 MHz || 1.0x",
+   "under": "Intel i960; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_iAPX_432",
+   "text": "the high-end 960MC and the tagged-memory 960MX were marketed only",
+   "under": "Intel iAPX 432; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "iAPX 432": [
@@ -4442,6 +8084,13 @@
    "text": "microNOVA mN601 and mN602",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS9900",
+   "text": "and the Fairchild 9440 and Data General mN601 were both",
+   "under": "TMS9900; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "microSPARC": [

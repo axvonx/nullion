@@ -165,7 +165,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Low-temperature polycrystalline silicon | LTPS (auto)
 - Multi-primary color display (auto)
 - NXTPAPER (auto)
-- Perovskite light-emitting diode | PeLED (auto)
+- Perovskite light-emitting diode | PeLED | Perovskite LED (auto)
 - Quattron (auto)
 - RealD 3D | RealD (auto)
 - SmartSlab (auto)

@@ -33,6 +33,8 @@
  "Codefresh": "Codefresh CI platform Kubernetes",
  "Harness": "Harness CI platform",
  "Azure DevOps Server": "Azure DevOps Server self-hosted build pipelines",
+ "Jenkins X": "Jenkins X continuous integration Kubernetes",
+ "Xcode Server": "Apple Xcode Server continuous integration",
  "buddybuild": "buddybuild iOS CI",
  "QuickBuild": "QuickBuild Pramati build server",
  "Zuul": "Zuul CI gating system",
@@ -48,6 +50,8 @@
  "Probo.CI": "Probo CI continuous integration pull request previews",
  "Scrutinizer CI": "Scrutinizer CI continuous integration code analysis",
  "Expo Application Services": "Expo Application Services EAS build",
+ "KernelCI": "KernelCI Linux kernel continuous integration",
+ "LUCI": "LUCI Chromium continuous integration",
  "Apache Continuum": "Apache Continuum continuous integration server",
  "Probo": "Probo CI continuous integration",
  "Vexor": "Vexor CI continuous integration",
@@ -86,5 +90,10 @@
  "dsari": "dsari continuous integration",
  "flow.ci": "flow.ci CI service",
  "CDS": "CDS continuous integration build service",
+ "EAS Build": "Expo Application Services EAS Build",
+ "Evergreen": "MongoDB Evergreen continuous integration",
+ "Hercules CI": "Hercules CI Nix continuous integration",
+ "Ionic Appflow": "Ionic Appflow mobile app CI",
+ "OneDev": "OneDev self-hosted Git continuous integration",
  "Tinderbox": "Tinderbox Mozilla continuous integration"
 }

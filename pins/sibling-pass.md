@@ -1,9 +1,9 @@
 ---
 kind: work
 pinned: 2026-12-14
-reviewed: 2026-12-17
+reviewed: 2026-12-21
 size: session
-wake: when: inbox-triage's Opus second judge has run over the approved bank (its first drain), so the sibling pass's finds reach play instead of piling up in the Inbox
+wake: woke: 2026-12-21 built and run on three categories; the other numbered families are left
 ---
 # Sibling pass: enumerate numbered families and sibling sets (GitHub #11)
 
@@ -37,3 +37,12 @@ the members; the game's matcher (`src/data/align-match.test.ts`) judged them aga
   and combined rows, not models.
 
 So the pass is worth building, and `microprocessor` is where to start it.
+
+**Built and run 2026-12-21** (`scripts/bank/sibling-pass.py`): `microprocessor` 608 to 843 answers, `home-computer-1980s`
+286 to 308, `bug` got stack underflow. Of the 26 rejected chips above, 20 are accepted and 21066A is corrected to 21066. The rest: 21464 (cancelled),
+R8000 (a multi-chip set), 750VX (never shown to exist), with 750GL and 750FL in the Inbox. The Amiga 1500 is from 1990
+and the 2500 is a variant, so both stay out.
+
+**Check after each run:** the judges accept one chip under two names (MC88110 beside 88110; a second source's R4600).
+41 were merged by hand in `microprocessor`. Left: the other numbered families (gpu-microarchitecture, graphics-card,
+system-on-chip, dec-computer, ibm-computer, arm-core and the like).

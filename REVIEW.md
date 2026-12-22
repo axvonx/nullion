@@ -143,6 +143,16 @@ is free, and the rulings above still decide the lines Opus is unsure of.
 
 ## 0. Open decisions from the bank work
 
+**From the source-gap session (2026-12-21):**
+
+- [ ] **`operating-system`: may its card accept distributions and releases?** The card says they are out (Ubuntu, Debian,
+  Windows 11), while the bank accepts all three and hundreds more, and you made Debian an Off-by-one answer on
+  2026-12-17. Recommended: yes, rewrite that Out line. The OS family tree import (about 980 names, #8) waits on it.
+- [ ] **Run every discarded recall-probe name through triage?** About 2,850 names in 180 categories (#3). Tried on three
+  categories: 36 names; of the 20 #3 examples still missing, 19 now play. Recommended: yes.
+- [ ] **Add the first authority source, Microsoft's function reference, to `win32-api-function`?** 115 of 121 names the
+  models gave are missing. Recommended: yes, first of the list in `design/recall/source-gap/README.md`.
+
 - **Aliases for confirmed lines (2026-12-14): add the ones you agree with by hand.** The alias pass over the approved
   categories proposed 66 aliases for confirmed lines; scripts may only propose there. The game's matcher and the
   Sonnet guard (Wikipedia evidence) kept 26: Mac XL → Macintosh XL (apple-macintosh-model); Mozilla Tinderbox →

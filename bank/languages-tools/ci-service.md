@@ -37,10 +37,12 @@ id: ci-service · domain: languages-tools · status: approved
 - GoCD | Go Continuous Delivery (auto)
 - Visual Studio App Center | App Center (auto)
 - Wercker (auto)
-- CruiseControl (auto)
+- CruiseControl | CruiseControl.NET (auto)
 - Codefresh (auto)
 - Harness (auto)
 - Azure DevOps Server (auto)
+- Jenkins X (auto)
+- Xcode Server (auto)
 
 ## Race condition
 - buddybuild (auto)
@@ -52,12 +54,14 @@ id: ci-service · domain: languages-tools · status: approved
 - Abstruse CI (auto)
 - Earthly CI (auto)
 - Kraken CI (auto)
-- Screwdriver (auto)
+- Screwdriver | Screwdriver CD (auto)
 - Vela | Go Vela (auto)
 - Magnum CI (auto)
 - Probo.CI (auto)
 - Scrutinizer CI | Scrutinizer (auto)
 - Expo Application Services | EAS (auto)
+- KernelCI (auto)
+- LUCI (auto)
 
 ## Heisenbug
 - Apache Continuum (auto)
@@ -98,6 +102,11 @@ id: ci-service · domain: languages-tools · status: approved
 - dsari (auto)
 - flow.ci (auto)
 - CDS (auto)
+- EAS Build (auto)
+- Evergreen (auto)
+- Hercules CI (auto)
+- Ionic Appflow | Appflow (auto)
+- OneDev (auto)
 
 ## Bit Flip
 - Tinderbox
