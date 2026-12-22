@@ -141,8 +141,8 @@ def article(name: str) -> str | None:
     return None
 
 
-def check(jobs: int) -> None:
-    runs = [json.loads(f.read_text()) for f in sorted(OUT.glob("claude-*/*.json"))]
+def check(jobs: int, only: list[str], out: pathlib.Path, judged: bool) -> None:
+    runs = [json.loads(f.read_text()) for f in sorted(OUT.glob("claude-*/*.json")) if not only or f.stem in only]
     if not runs:
         raise SystemExit("nothing asked yet")
     named: dict[str, dict[str, dict]] = {}
@@ -195,7 +195,7 @@ def check(jobs: int) -> None:
                 x["why"], x["tier"] = v["why"], v["tier"]
     # The two slow halves wait on different things (web servers, the model), so they run side by side.
     with cf.ThreadPoolExecutor(jobs * 2) as web, cf.ThreadPoolExecutor(jobs) as llms:
-        for f in [web.submit(sources, r) for r in runs] + [llms.submit(judge, c) for c in named]:
+        for f in [web.submit(sources, r) for r in runs] + [llms.submit(judge, c) for c in named if judged]:
             f.result()
     hits: dict[tuple[str, str], list[str]] = {}
     for r in runs:
@@ -213,12 +213,13 @@ def check(jobs: int) -> None:
             x["source"] = sorted(set(hits.get((cid, misses.norm(x["name"])), [])))
             x["article"] = article(x["name"])
             x["cause"] = "inbox" if keys & inbox else rec.cause(keys)
-            x["confirmed"] = x["member"] is True and bool(x["source"] or x["article"])
+            if judged:
+                x["confirmed"] = x["member"] is True and bool(x["source"] or x["article"])
     for v in named.values():
         for x in v.values():
             x["aliases"] = sorted(x["aliases"])
-    (OUT / "checked.json").write_text(json.dumps({"names": named, "runs": runs}, indent=1, ensure_ascii=False) + "\n")
-    print("wrote", OUT / "checked.json")
+    out.write_text(json.dumps({"names": named, "runs": runs}, indent=1, ensure_ascii=False) + "\n")
+    print("wrote", out)
 
 
 def main() -> None:
@@ -227,13 +228,18 @@ def main() -> None:
     ap.add_argument("--run", default="r1")
     ap.add_argument("--only", default="")
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--out", type=pathlib.Path, default=OUT / "checked.json", help="check: where the verdicts go")
+    ap.add_argument("--no-judge", action="store_true", help="check: leave membership to misses.py (a sweep judges there)")
     a = ap.parse_args()
     if a.step == "list":
         print(" ".join(categories()))
     elif a.step == "ask":
         ask(a.run, [c for c in a.only.split(",") if c], a.jobs)
     else:
-        check(a.jobs)
+        only = [c for c in a.only.split(",") if c]
+        if only and a.out == OUT / "checked.json":
+            ap.error("--only needs its own --out: checked.json holds the 30-category comparison")
+        check(a.jobs, only, a.out, not a.no_judge)
 
 
 if __name__ == "__main__":

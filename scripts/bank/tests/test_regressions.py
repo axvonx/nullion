@@ -4558,3 +4558,20 @@ class FindsReachTheJudges(unittest.TestCase):
         got = self.GF.source_gap({"lock": {str(i): v for i, v in enumerate([
             x("a"), x("b", member="unsure"), x("c", member=False), x("d", "accepted:d"), x("e", via="accepted:f")])}})
         self.assertEqual(list(got["lock"]), ["a", "b"])
+
+    def test_a_readme_gives_its_items(self):
+        got = self.GF.text_items("# Tools\n- [Coz](https://x) - causal\n* **Tracy** frame profiler\n| [perf](y) | z |\n"
+                                 "  - name: Vitess\nsee [the docs](q)\n")
+        self.assertEqual(got, ["Coz", "Tracy", "perf", "Vitess"])
+
+    def test_only_a_list_of_the_category_is_taken_whole(self):
+        from unittest import mock
+        def src(ref, hits):
+            return {"kind": "url", "ref": ref, "check": {"hits": hits}}
+        runs = [{"cid": "lock", "gaps": [{"sources": [src("good", ["x", "y"]), src("broad", ["x", "y"]), src("one-hit", ["x"])]}]}]
+        pages = {"good": ["a", "b", "c", "new"], "broad": ["a", "b", "c", *(f"junk{i}" for i in range(100))]}
+        with mock.patch.object(self.GF, "list_items", lambda s: pages[s["ref"]]), \
+                mock.patch.object(self.GF.misses, "playable_keys", lambda text: {"a", "b", "c"}):
+            found, notes = self.GF.lists(runs)
+        self.assertEqual({c: list(v) for c, v in found.items()}, {"lock": ["new"]})
+        self.assertEqual(len(notes), 2)
