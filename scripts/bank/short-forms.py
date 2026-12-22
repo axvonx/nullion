@@ -22,7 +22,7 @@ Approved categories only. Phases:
   3. guard (Sonnet, with evidence): per proposal, what the bare word is on English Wikipedia (an article, a redirect
      to which article, a disambiguation page, or nothing) against the answer's own linked article, whether it is a
      common English word, and the other answers sharing a word with it. Only "yes" survives.
-  4. apply: to (auto) lines through bankedit. Confirmed lines get no edit here: alias-pass.py (docs/answer-bank.md,
+  4. apply: to (auto) lines through bankedit. Confirmed lines get no edit here: alias-pass.py (docs/bank-names.md,
      "Alias pass") gives confirmed lines proposals only, while bankedit allows appending an alias; where they
      disagree this pass takes the narrower rule, and lists confirmed-line proposals in the report for the owner.
   5. verify: the matcher once more, on the bank as written: every applied alias must resolve exactly to its answer,

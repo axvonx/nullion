@@ -18,13 +18,13 @@ LLM stage reads it, a new plan must say which source covers each sub-kind, and t
 object maps each one to plan sources and the plan check fails without it.
 
 Stages (see STAGES below for the code):
-  plan       draft scripts/bank/plans/<id>.json with Gemini when missing (an LLM-drafted plan is flagged for review);
+  plan       draft scripts/bank/plans/<id>.json with pass A's model when missing (an LLM-drafted plan is flagged for review);
              needs the scope spec, and every sub-kind must be covered by a source
   harvest    scripts/harvest.py
-  filter     two independent passes per batch with scripts/bank/prompts/filter.md: A = Gemini, B = Claude Haiku;
+  filter     two independent passes per batch with scripts/bank/prompts/filter.md: A and B both Claude Haiku by default;
              each accounts for every batch line (kept, or dropped with a reason: batch-NN.<a|b>-dropped.json)
   compare    scripts/compare-passes.py
-  escalate   disputes via escalate.md (Gemini); "confidence": "low" goes to the Inbox; drops with reasons in
+  escalate   disputes via escalate.md (pass A's model); "confidence": "low" goes to the Inbox; drops with reasons in
              resolved-dropped.json
   merge      merge-mined.py, samename.py (Jev + a Haiku vet: new look-alikes vs each other and the tiers), score-candidates.py, npm run bank:index
   aliases    alias-pass.py --bare-only --with-search: other names players type, for entries the filter gave none, and
@@ -80,10 +80,8 @@ OBVIOUS_DRAFT = HERE / "obvious-draft"  # drafts' lists: src/data/obvious.test.t
 PROMPTS = HERE / "prompts"
 SCOPES = HERE / "scopes"
 LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
-# Bumped by hand whenever a change alters what the pipeline produces (prompts, stages, gates, sources); every finished
-# stage records it with the git commit (state.json), the report shows it, and `bank:build -- status` lists it, so a
-# category built by an older pipeline can be found and re-sourced. Runs from before versioning read as 0.
-# History: docs/answer-bank.md, "Pipeline versions".
+# Not bumped any more (owner, 2026-12-21): the git commit each finished stage records (state.json) says which pipeline
+# built a category. Runs from before versioning read as 0. History: docs/archive/bank-history.md, "Pipeline versions".
 PIPELINE_VERSION = 1
 
 STAGES = ["plan", "harvest", "filter", "compare", "escalate", "merge", "aliases", "recall", "links", "precision", "search", "report"]
@@ -1797,7 +1795,7 @@ def check_existing_obvious(obv: pathlib.Path, window_path: pathlib.Path, n_answe
 
 
 def stage_recall(run: Run) -> None:
-    """One Haiku call lists, per sub-kind, the answers players would type with a depth, and sources that enumerate
+    """One call (PROBE_ROLE, Sonnet) lists, per sub-kind, the answers players would type with a depth, and sources that enumerate
     the sub-kind (measure/<id>/memory.json). From it, by script: the obvious list (when there is none), the head-recall
     probe (unless an owner probe exists), and the source-gap report."""
     scope = scope_text(run.cid)

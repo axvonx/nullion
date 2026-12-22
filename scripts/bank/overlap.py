@@ -5,7 +5,7 @@ A term may carry several tags (the data model allows it), so overlap is not an e
 answers mostly score in an existing one is a near-duplicate day, and that must be caught before the owner reviews or
 the pipeline spends a harvest on it (2026-12-02: a round of 105 proposals reached the owner unchecked, with
 named-vulnerability 29/49 inside software-failure and the attack banks, query-language 22/29 inside
-domain-specific-language). See docs/answer-bank.md, "Deduplicate before proposing".
+domain-specific-language). See docs/bank-harvest.md, "Deduplicate before proposing".
 
   python3 -I scripts/bank/overlap.py sheet REVIEW-categories.md   proposal stage: each item's example answers
                                                                     (head, tail, Bit Flip) against the live bank;
