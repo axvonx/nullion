@@ -634,6 +634,23 @@ class MissesTriage(unittest.TestCase):
             self.assertTrue(any("planted clique (×1)" in r and "this run" in r for r in report), report)
 
 
+class MissesTiers(unittest.TestCase):
+    def test_the_judge_may_not_suggest_an_owner_tier(self):
+        """2026-12-22: the prompt says never "womm" but the check allowed it; "Breakpoint testing" (womm) reached the Inbox,
+        could not be promoted, and failed all of testing-technique's triage."""
+        import misses as MS  # pyright: ignore[reportMissingImports]
+        self.assertNotIn("womm", MS.TIERS)
+        self.assertNotIn("bitflip", MS.TIERS)
+
+        def reply(tier):
+            return [{"guess": "g", "member": False, "unsure": True, "name": "g", "tier": tier, "why": "t"}]
+        with mock.patch.object(MS.llm, "call", lambda model, ask, validate, log: validate(reply("womm"))):
+            with self.assertRaises(ValueError):
+                MS.judge("Name a thing", "Things.", ["g"], pathlib.Path("log"))
+        with mock.patch.object(MS.llm, "call", lambda model, ask, validate, log: validate(reply("race"))):
+            self.assertEqual(MS.judge("Name a thing", "Things.", ["g"], pathlib.Path("log"))[0]["tier"], "race")
+
+
 class BankEdit(unittest.TestCase):
     """scripts/bank/bankedit.py: the one gate for bank file edits (2026-11-30). Every writer used to hand-roll the
     links/search update; five of them got it wrong once."""

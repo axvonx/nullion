@@ -46,7 +46,8 @@ _dupes = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_dupes)
 norm = _dupes.norm
 
-TIERS = [t for t in BE.TIER_IDS if t != "bitflip"]  # a miss may land anywhere but Bit Flip (one hand-picked answer)
+TIERS = [t for t in BE.TIER_IDS if t not in ("bitflip", "womm")]  # both are the owner's picks: a "womm" line cannot be
+# promoted, and one failed its whole category's triage (testing-technique, 2026-12-22)
 SECTION_RE = re.compile(r"^## (\S+) · (.+)$")
 # A typo correction carries " · scored as <answer>" (src/game/misses.ts): the guess is judged like any miss, since a
 # wrong correction (StreamOS scored as SteamOS) is exactly a missing answer (GitHub #10).
