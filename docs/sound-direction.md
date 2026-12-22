@@ -26,7 +26,8 @@ Drafted by Claude from the owner's decisions; each names the one it comes from.
    only at their separate moments: a gust, a pour, a flare.
 
 **Steady motion is not a moment.** Most accepted scenes move without pausing. A steady thing is silent, or sounds on
-some of its turning points; if a layer needs a clear moment, ask the visuals for one.
+some of its turning points. New scenes, and accepted ones reopened for another reason, get one clear start-and-stop
+moment where it suits the place; accepted layers are not reopened just for this (owner, 2026-12-21).
 
 ## How a layer gets its sound
 
@@ -156,8 +157,9 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 ### Firmware: the vault door (the pilot)
 - **Materials and room:** brushed steel, plate, deposit boxes. A long, hard aisle, caged lamp overhead.
 - **Moves → sounds:** the handwheel turning a third of a turn in about 5 s, resting, then turning back, in a 16 s
-  loop (a low ratchet, then a seated clunk); the lamp swinging on its rod (a rare small creak). In the accepted version the bolts do not move, so a bolt throw
-  has no visible cause until the scene moves them.
+  loop (a low ratchet, then a seated clunk); the lamp swinging on its rod (a rare small creak). The main moment is
+  the 24 bolts sliding a beat behind the wheel and seating: the owner said yes to it (2026-12-21) and the scene is
+  still to add it.
 - **Two directions:** *close steel* (dry, at the door) and *the aisle* (the same parts answered by the boxes).
 - **Sources:** `lab:vault-door` (clank under 3 kHz, rings about 1 s, latch follows); `lab:relay-click` for the small
   parts; round 11's "Bank vault" direction.
