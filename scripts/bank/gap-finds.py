@@ -34,6 +34,7 @@ PT = P.load_module("probe_tail", HERE / "probe-tail.py")
 CHECKED = P.REPO / "design" / "recall" / "source-gap" / "checked.json"
 DA = P.load_module("discover_authorities", HERE / "discover-authorities.py")
 SA = P.load_module("source_audit", HERE / "source-audit.py")
+AF = P.load_module("authority_finds", HERE / "authority-finds.py")
 LIST_HITS, LIST_KNOWN, LIST_SHARE = 2, 3, 0.05
 Finds = dict[str, dict[str, list[dict]]]
 
@@ -117,7 +118,8 @@ def lists(runs: list[dict], jobs: int = 8) -> tuple[Finds, list[str]]:
         for key, (its, err) in zip(todo, ex.map(one, todo), strict=True):
             cid, kind, ref, path = key
             known = misses.playable_keys(P.bank_path(cid).read_text())
-            its = [x for x in dict.fromkeys(its) if misses.norm(x) and len(x) <= 80]
+            its = [AF.bare(x) for x in its if misses.norm(x) and len(x) <= 80]
+            its = list(dict.fromkeys(its))
             have = sum(misses.norm(x) in known for x in its)
             take = have >= LIST_KNOWN and have >= LIST_SHARE * len(its)
             notes.append(f"{'TAKEN' if take else 'left '} {cid} {ref} {path}: " + (err or f"{len(its)} items, {have} in the bank"))

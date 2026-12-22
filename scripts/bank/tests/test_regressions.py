@@ -3294,6 +3294,16 @@ class JudgeSplit(unittest.TestCase):
         self.assertEqual([v["guess"] for v in got], list("abcde"))
         self.assertEqual(calls[0], 5)
 
+    def test_one_name_the_judge_cannot_answer_goes_to_the_reviewer(self):
+        def fake(prompt, accepts, gs, log, scope=""):
+            if "853D 487D" in gs:
+                raise MS.llm.LLMError("haiku failed after 2 attempts: ValueError: need a JSON list of exactly 1 objects")
+            return [{"guess": g} for g in gs]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(MS, "judge", fake):
+            got = MS.judge_split("p", "a", ["a", "853D 487D", "b"], pathlib.Path(d) / "log")
+        self.assertEqual([v["guess"] for v in got], ["a", "853D 487D", "b"])
+        self.assertEqual((got[1]["member"], got[1]["unsure"]), (False, True))
+
     def test_usage_limit_not_split(self):
         def fake(prompt, accepts, gs, log, scope=""):
             raise MS.llm.LLMError("haiku exited 1: You've hit your limit")
