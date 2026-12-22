@@ -16,7 +16,8 @@ design/naming/cull/*.log
 design/naming/replacements/*.log
 design/links/proposed/*.log
 design/triage/out/*.log
-design/misses/*.llm.log
+# at any depth: the run folders (2026-12-06-sf2/ and the like) hold hundreds
+design/misses/**/*.log
 design/recall/*.llm.log
 design/discover/*.json
 bank/drafts/
