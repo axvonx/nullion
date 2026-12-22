@@ -1,7 +1,8 @@
 # Sound: the language, then the engine
 
 The sound language was set on 2026-12-02 (owner). The singularity finale's score is the strongest sound in the game,
-so everything else points toward it. Read this before adding or changing any sound.
+so everything else points toward it. Read this before adding or changing any sound; what each
+layer should sound like, and the sources behind it, is in `docs/sound-direction.md`.
 
 Real recordings (sourcing, licences, prep) and the chip copies derived from them (NES, arpeggio, Game Boy, DPCM)
 are in `docs/sound-derivation.md`.
