@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-lavish-annotate="off">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%%TITLE%%</title>
+<style>%%CSS%%</style>
+</head>
+<body>
+<div id="err" role="alert"></div>
+<header>
+  <h1>%%TITLE%%</h1><output id="length"></output>
+  <span class="gap"></span>
+  <button id="undo" title="Undo (Z)">Undo</button><button id="reset">Reset timings</button>
+  <span id="said" role="status"></span><button id="queue" class="go">Queue for Claude</button>
+</header>
+<section id="stage" aria-label="Preview"></section>
+<aside id="inspector" aria-label="This shot">
+  <div class="row"><button id="prev" aria-label="Previous shot" title="Previous shot (↑)">◀</button><h2 id="name"></h2><button id="next" aria-label="Next shot" title="Next shot (↓)">▶</button></div>
+  <div class="row"><span>Length</span><button id="less" aria-label="Shorter" title="Shorter ([)">−</button><output id="sec"></output><button id="more" aria-label="Longer" title="Longer (])">+</button></div>
+  <p id="words"></p>
+  <div id="picks"></div>
+  <form id="noteform"><label for="note" id="noteat"></label><textarea id="note" rows="2" placeholder="Enter adds it here"></textarea></form>
+  <ul id="notes"></ul>
+</aside>
+<nav id="transport" aria-label="Playback">
+  <button id="play" class="go" title="Space"></button><output id="clock"></output>
+  <label><input type="checkbox" id="loop"> Loop this shot</label>
+  <label><input type="checkbox" id="slow"> Half speed</label>
+  <label><input type="checkbox" id="sound" checked> Scratch sound</label>
+  <span class="gap"></span>
+  <button id="nextpick"></button><span id="shapes" role="group" aria-label="Shapes shown"></span>
+</nav>
+<div id="timeline"><div id="track">
+  <div id="ruler" role="slider" tabindex="0" aria-label="Scrub" aria-valuemin="0" data-lavish-action="true"></div>
+  <div id="clips" data-lavish-action="true"></div>
+  <div id="head"></div>
+</div></div>
+<footer>Drag to scrub, or a shot’s right edge to change its length. Space plays, ← → step a frame, ↑ ↓ change shot, [ ] change length, N adds a note, Z undoes.</footer>
+<script>
+const report = (e) => { document.getElementById('err').textContent = `This page hit an error: ${e?.message ?? e}`; };
+addEventListener('error', (e) => report(e.error ?? e.message)); addEventListener('unhandledrejection', (e) => report(e.reason));
+// A saved state can arrive before the editor is ready for it (editor/store.js picks this up).
+addEventListener('message', (e) => { if (e.source === parent && e.data?.type === 'lavish:restoreReviewState') window.__lavishReplay = e; });
+</script>
+<script type="module">%%JS%%</script>
+</body></html>

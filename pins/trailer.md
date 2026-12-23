@@ -18,3 +18,5 @@ finished.
 Decided: the Void gets one unexplained flash at the very end, nothing more, since crossing from flat to 3D is its reveal
 (`docs/void.md`). Proposed, not decided: one unbroken fall with each cut landing deeper, cut to a track composed first
 (the owner may write it).
+
+Storyboard and time it in the animatic editor (`art/animatic/README.md`), made for the intro and reusable here.
