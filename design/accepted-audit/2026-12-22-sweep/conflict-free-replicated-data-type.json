@@ -1,0 +1,17 @@
+{
+ "since": "dfcdb507",
+ "new": 22,
+ "flags": [
+  {
+   "name": "ORMultiMap",
+   "v": "out",
+   "why": "Akka Distributed Data API class name, not a published CRDT design"
+  },
+  {
+   "name": "PNCounterMap",
+   "v": "out",
+   "why": "Akka Distributed Data API class name, not a published CRDT design"
+  }
+ ],
+ "applied": true
+}

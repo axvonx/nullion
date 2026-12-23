@@ -175,9 +175,7 @@
    "text": "Apostrophe",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ApostropheCMS": [
+  },
   {
    "source": "https://github.com/jamstack/jamstack.org/src/site/headless-cms",
    "text": "apostrophecms",
@@ -1136,9 +1134,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cosmic JS, CosmicJS",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Cosmic JS": [
+  },
   {
    "source": "https://github.com/jamstack/jamstack.org/src/site/headless-cms",
    "text": "cosmicjs",
@@ -2379,14 +2375,6 @@
    "when": "2026-12-22"
   }
  ],
- "IPS Community Suite": [
-  {
-   "source": "https://w3techs.com/technologies/overview/content_management",
-   "text": "IPS Community Suite",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Icordis CMS": [
   {
    "source": "https://w3techs.com/technologies/overview/content_management",
@@ -2443,7 +2431,7 @@
    "when": "2026-12-22"
   }
  ],
- "ImpressPages CMS": [
+ "ImpressPages": [
   {
    "source": "https://w3techs.com/technologies/overview/content_management",
    "text": "ImpressPages CMS",
@@ -2527,6 +2515,14 @@
   {
    "source": "https://w3techs.com/technologies/overview/content_management",
    "text": "Intershop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Invision Community": [
+  {
+   "source": "https://w3techs.com/technologies/overview/content_management",
+   "text": "IPS Community Suite",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2849,14 +2845,6 @@
   {
    "source": "https://w3techs.com/technologies/overview/content_management",
    "text": "Ladipage",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Lauyan TOWeb": [
-  {
-   "source": "https://w3techs.com/technologies/overview/content_management",
-   "text": "Lauyan TOWeb",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5193,6 +5181,14 @@
   {
    "source": "https://w3techs.com/technologies/overview/content_management",
    "text": "SysCom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TOWeb": [
+  {
+   "source": "https://w3techs.com/technologies/overview/content_management",
+   "text": "Lauyan TOWeb",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

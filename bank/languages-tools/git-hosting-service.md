@@ -45,7 +45,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Perforce TeamHub (auto)
 - Freedesktop.org | fd.o (auto)
 - kernel.org (auto)
-- Perforce Helix (auto)
+- Perforce Helix | Perforce (auto)
 - git.kernel.org (auto)
 - Visual Studio Team Services | VSTS | Visual Studio Online (auto)
 - java.net | Project Kenai (auto)
@@ -59,7 +59,6 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - OCI DevOps | Oracle Cloud Infrastructure DevOps (auto)
 - Oracle Visual Builder Studio (auto)
 - tildegit (auto)
-- Perforce (auto)
 - Savane (auto)
 
 ## Race condition

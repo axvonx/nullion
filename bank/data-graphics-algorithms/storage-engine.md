@@ -41,7 +41,6 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Infobright (auto)
 - Prometheus TSDB (auto)
 - MVStore | H2 MVStore (auto)
-- Record Management Services (RMS) | Digital Equipment Corporation Record Management Services (auto)
 
 ## Race condition
 - ForestDB | Couchbase ForestDB (auto)
@@ -79,7 +78,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Persy (auto)
 - Q4M | Queue for MySQL (auto)
 - Raima | Raima Database Manager (auto)
-- Record Management Services (auto)
+- Record Management Services | Record Management Services (RMS) | Digital Equipment Corporation Record Management Services (auto)
 - Redwood (auto)
 - RoseDB (auto)
 - SILT (auto)

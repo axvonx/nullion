@@ -111,6 +111,20 @@
    "when": "2026-12-22"
   }
  ],
+ "Crandall's Mersenne-prime multiplication": [
+  {
+   "source": "wiki:Irrational base discrete weighted transform",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DWT multiplication, IBDWT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "De–Kurur–Saha–Saptharishi algorithm": [
   {
    "source": "model memory",
@@ -173,20 +187,6 @@
    "text": "Method of multiplying small numbers using lookup tables",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Irrational base discrete weighted transform": [
-  {
-   "source": "wiki:Irrational base discrete weighted transform",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called DWT multiplication, IBDWT",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Japanese stick multiplication": [

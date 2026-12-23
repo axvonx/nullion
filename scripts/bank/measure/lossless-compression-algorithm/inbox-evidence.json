@@ -53,14 +53,6 @@
    "when": "2026-12-22"
   }
  ],
- "Apple Animation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "Apple Animation",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ArithYUV": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -193,14 +185,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "CM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "CM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "CRI P256": [
@@ -395,6 +379,14 @@
    "text": "density 0.16.6",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Direct Stream Transfer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "MPEG-4 DST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Elf": [
@@ -612,20 +604,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Grass Valley Lossless Grass Valley Codec Option",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Group varint": [
-  {
-   "source": "github:powturbo/TurboPFor-Integer-Compression README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called GVB, Group Varint Encoding",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1053,20 +1031,18 @@
    "when": "2026-12-22"
   }
  ],
- "MPEG-4 DST": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "MPEG-4 DST",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "MPEG-4 SLS": [
   {
    "source": "https://en.wikipedia.org/wiki/Lossless_compression",
    "text": "MPEG-4 SLS",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Scalable Lossless Coding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MQ-coder": [
@@ -1417,6 +1393,12 @@
    "text": "QuickTime Animation",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Apple Animation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Quip": [
@@ -1517,14 +1499,6 @@
    "when": "2026-12-07"
   }
  ],
- "Scalable Lossless Coding (SLS)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "Scalable Lossless Coding",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Selkie": [
   {
    "source": "model memory",
@@ -1549,7 +1523,7 @@
    "when": "2026-12-07"
   }
  ],
- "Shorten (SHN)": [
+ "Shorten": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "SHN",
@@ -1663,7 +1637,7 @@
    "when": "2026-12-22"
   }
  ],
- "TTA True Audio": [
+ "TTA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "TTA True Audio",
@@ -1773,15 +1747,7 @@
    "when": "2026-12-22"
   }
  ],
- "WebP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "WebP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Windows Media Audio Lossless": [
+ "WMA Lossless": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Windows Media Audio Lossless",
@@ -1917,6 +1883,14 @@
    "when": "2026-12-07"
   }
  ],
+ "context mixing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "fpaq0": [
   {
    "source": "https://www.mattmahoney.net/dc/dce.html",
@@ -2043,7 +2017,7 @@
    "when": "2026-12-22"
   }
  ],
- "unary": [
+ "unary coding": [
   {
    "source": "https://www.mattmahoney.net/dc/dce.html",
    "text": "unary",

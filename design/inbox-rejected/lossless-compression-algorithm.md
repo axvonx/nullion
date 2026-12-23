@@ -192,3 +192,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - mcomp (suggested: heisenbug) — Malcolm Taylor's compressor program combining several methods, not one named algorithm.
 - pack (suggested: race) — Unix pack is a program implementing Huffman coding; programs are out.
 - UHARC (suggested: race) — UHARC is an archiver program; its PPM/LZ methods carry other names.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Group varint — Varint byte encoding; scope excludes varints as non-shrinking encodings
+- WebP — Image format that is mostly lossy; WebP lossless is the algorithm

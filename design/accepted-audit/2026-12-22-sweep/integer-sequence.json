@@ -1,0 +1,49 @@
+{
+ "since": "dfcdb507",
+ "new": 111,
+ "flags": [
+  {
+   "name": "Balanced prime",
+   "v": "same",
+   "why": "Singular form of balanced primes",
+   "of": "Balanced primes"
+  },
+  {
+   "name": "Elliptic pseudoprime",
+   "v": "same",
+   "why": "Singular form of elliptic pseudoprimes",
+   "of": "Elliptic pseudoprimes"
+  },
+  {
+   "name": "Poulet number",
+   "v": "same",
+   "why": "Singular form of Poulet numbers",
+   "of": "Poulet numbers"
+  },
+  {
+   "name": "Prime gap",
+   "v": "same",
+   "why": "Singular form of prime gaps",
+   "of": "prime gaps"
+  },
+  {
+   "name": "Prime omega function",
+   "v": "same",
+   "why": "Same values as the prime omega sequence",
+   "of": "Prime omega sequence"
+  },
+  {
+   "name": "Radical of an integer",
+   "v": "same",
+   "why": "Same sequence as radical of n",
+   "of": "Radical of n"
+  },
+  {
+   "name": "Busy beaver numbers",
+   "v": "same",
+   "why": "Busy beaver numbers are the busy beaver function's values",
+   "of": "Busy beaver function"
+  }
+ ],
+ "applied": true
+}

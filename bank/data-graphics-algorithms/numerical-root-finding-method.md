@@ -16,7 +16,6 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Quasi-Newton methods (auto)
 - Homotopy continuation (auto)
 - DF-SANE (auto)
-- Shamanskii method (auto)
 - Chord method (auto)
 
 ## Race condition
@@ -47,11 +46,11 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - King's method (auto)
 - Potra–Pták method (auto)
 - Lehmer's method (auto)
-- Maehly's method (auto)
+- Maehly's method | Maehly's procedure (auto)
 - Krawczyk method (auto)
 - Hansen–Sengupta method (auto)
 - Bus–Dekker method (auto)
-- Samanskii's method (auto)
+- Samanskii's method | Shamanskii method (auto)
 - false position method | Regula falsi | falsepos | false position | method of false position | method of false assumption | single false position method | method of single false position | method of single false assumption | Rule of false position (auto)
 - Ridders' method | Ridders' algorithm (auto)
 - Muller's method | Muller method | Muller's iteration | Mueller's method (auto)
@@ -100,7 +99,6 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Vincent–Alesina–Galuzzi method (auto)
 - Weerakoon–Fernando method (auto)
 - Whittaker's method (auto)
-- Maehly's procedure (auto)
 
 ## Bit Flip
 - splitting circle method

@@ -546,14 +546,6 @@
    "when": "2026-12-06"
   }
  ],
- "Double-Checked Locking Optimization": [
-  {
-   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
-   "text": "Double-Checked Locking Optimization",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Dummy Object": [
   {
    "source": "model memory",
@@ -1317,14 +1309,6 @@
    "when": "2026-12-22"
   }
  ],
- "Publisher-Subscriber": [
-  {
-   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
-   "text": "Publisher-Subscriber",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Pure Fabrication": [
   {
    "source": "url:https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
@@ -1843,6 +1827,22 @@
   {
    "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
    "text": "Wrapper Facade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "double-checked locking": [
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Double-Checked Locking Optimization",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "publish-subscribe": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Publisher-Subscriber",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

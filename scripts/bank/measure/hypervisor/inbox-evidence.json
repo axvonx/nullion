@@ -221,6 +221,14 @@
    "when": "2026-12-22"
   }
  ],
+ "HAXM": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "Intel HAXM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HOSS": [
   {
    "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
@@ -387,14 +395,6 @@
    "text": "IBM M44/44X",
    "via": "authority-finds.py (hypervisor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Intel HAXM": [
-  {
-   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
-   "text": "Intel HAXM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "KQEMU": [

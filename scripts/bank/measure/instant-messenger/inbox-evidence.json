@@ -487,14 +487,6 @@
    "when": "2026-12-07"
   }
  ],
- "Escribitionist": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
-   "text": "Escribitionist",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Exclu": [
   {
    "source": "https://en.wikipedia.org/wiki/Exclu",
@@ -1550,32 +1542,6 @@
    "when": "2026-12-06"
   }
  ],
- "OSCAR TOC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
-   "text": "OSCAR TOC",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
-   "text": "OSCAR TOC",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "OSCAR TOC",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
-   "text": "OSCAR TOC",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Odigo Messenger": [
   {
    "source": "https://en.wikipedia.org/wiki/Odigo_Messenger",
@@ -1626,6 +1592,12 @@
    "text": "Palringo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "WOLF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PictoChat": [
@@ -1714,14 +1686,6 @@
    "text": "Retroshare",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Reuters Messaging": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
-   "text": "Reuters Messaging",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "RingCentral Glip": [
@@ -2047,6 +2011,30 @@
    "text": "TOC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
+   "text": "OSCAR TOC",
+   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
+   "text": "OSCAR TOC",
+   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
+   "text": "OSCAR TOC",
+   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "OSCAR TOC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TOC protocol": [
@@ -2081,7 +2069,7 @@
    "when": "2026-12-07"
   }
  ],
- "Tango Live": [
+ "Tango": [
   {
    "source": "https://en.wikipedia.org/wiki/Instant_messaging",
    "text": "Tango Live",
@@ -2155,6 +2143,12 @@
    "text": "Professional Instant messaging client",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Reuters Messaging",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TigerConnect": [
@@ -2238,14 +2232,6 @@
    "text": "Instant messaging client",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "WOLF": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
-   "text": "WOLF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "WeeChat": [
@@ -2354,7 +2340,7 @@
    "when": "2026-12-06"
   }
  ],
- "Zephyr Notification Service": [
+ "Zephyr": [
   {
    "source": "https://en.wikipedia.org/wiki/Instant_messaging",
    "text": "Zephyr Notification Service",

@@ -30,3 +30,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Layout assignment (suggested: heisenbug) — XLA's mandatory layout-choosing stage, a codegen mechanism rather than a named optimization
 - Matrix transposition of arrays (suggested: race) — Descriptive phrase, not a typeable transformation name
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Bufferization — MLIR lowering from tensors to buffers, not a code-improving optimization

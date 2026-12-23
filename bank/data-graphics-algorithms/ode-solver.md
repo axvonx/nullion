@@ -14,7 +14,7 @@ id: ode-solver · domain: data-graphics-algorithms · status: approved
 - solve_ivp | scipy.integrate.solve_ivp | scipy solve_ivp (auto)
 - Heun's method | Heun | improved Euler | explicit trapezoidal | modified Euler's method | explicit trapezoid rule | GeometricIntegratorsDiffEq.GIHeun2 (auto)
 - Runge–Kutta–Fehlberg method | RKF45 | Runge-Kutta-Fehlberg | Fehlberg | Fehlberg 6(4)5 (RKF45) | FEHLBERG_6_4_5 | Runge-Kutta-Fehlberg method | Fehlberg method (auto)
-- midpoint method | Explicit midpoint method | GeometricIntegratorsDiffEq.GIMidpoint (auto)
+- midpoint method | Explicit midpoint method | GeometricIntegratorsDiffEq.GIMidpoint | Midpoint | OrdinaryDiffEqLowOrderRK.Midpoint (auto)
 - odeint | scipy.integrate.odeint | scipy odeint (auto)
 - Dormand-Prince | DOPRI5 | DP45 | RK5(4) | DOPRI | rk45dp6 | rk45dp7 | RK45 | SciPyDiffEq.RK45 | Dormand–Prince method | RKDP | RKDP method | DP5 | OrdinaryDiffEqLowOrderRK.DP5 (auto)
 - NDSolve | Mathematica NDSolve (auto)
@@ -33,7 +33,6 @@ id: ode-solver · domain: data-graphics-algorithms · status: approved
 - Verlet integration | Leapfrog integration | Störmer-Verlet | Velocity Verlet | Verlet | leapfrog (auto)
 - predictor–corrector method (auto)
 - Crank–Nicolson method (auto)
-- Midpoint | OrdinaryDiffEqLowOrderRK.Midpoint (auto)
 
 ## Memory leak
 - DifferentialEquations.jl | DiffEq.jl (auto)
@@ -62,7 +61,6 @@ id: ode-solver · domain: data-graphics-algorithms · status: approved
 - diffrax (auto)
 - torchdiffeq (auto)
 - TRBDF2_3_3_2 (auto)
-- Ralston | OrdinaryDiffEqLowOrderRK.Ralston (auto)
 - RKC | OrdinaryDiffEqStabilizedRK.RKC (auto)
 
 ## Race condition
@@ -114,7 +112,7 @@ id: ode-solver · domain: data-graphics-algorithms · status: approved
 - ODEX (auto)
 - Orthogonal collocation (auto)
 - RKSUITE (auto)
-- Ralston's method | GeometricIntegratorsDiffEq.GIRalston2 | GeometricIntegratorsDiffEq.GIRalston3 (auto)
+- Ralston's method | GeometricIntegratorsDiffEq.GIRalston2 | GeometricIntegratorsDiffEq.GIRalston3 | Ralston | OrdinaryDiffEqLowOrderRK.Ralston (auto)
 - TR-BDF2 (auto)
 - Wisdom-Holman (auto)
 - deSolve (auto)

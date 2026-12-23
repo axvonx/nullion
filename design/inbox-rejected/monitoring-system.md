@@ -241,3 +241,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RRDtool (suggested: leak) — Storage and graphing engine, explicitly out of scope.
 - slo-burn-rate-alerts (suggested: heisenbug) — Describes alert rules about SLO burn rate, not a named system.
 - sls-dev-tools (suggested: heisenbug) — Serverless developer tool, not a monitoring system.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- cAdvisor — Container metrics agent/exporter feeding Prometheus, not a monitoring system itself
+- Levitate — Last9's time-series database: a storage engine on its own

@@ -457,7 +457,7 @@ id: compiler · domain: languages-tools · status: approved
 - C4wa (auto)
 - Co (auto)
 - Cobaul (auto)
-- Eclair (auto)
+- Eclair | eclair-lang (auto)
 - Forest (auto)
 - JWebAssembly (auto)
 - Javy (auto)
@@ -473,7 +473,6 @@ id: compiler · domain: languages-tools · status: approved
 - Wonkey (auto)
 - bfwasm (auto)
 - cry-wasm (auto)
-- eclair-lang (auto)
 - eel-wasm (auto)
 - jz (auto)
 

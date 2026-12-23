@@ -352,6 +352,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kerenidis–Prakash algorithm, quantum recommendation algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Krylov quantum diagonalization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QKSD, quantum Krylov",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lin-Tong ground state preparation": [
@@ -384,9 +398,7 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "MNRS quantum walk search": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called MNRS, Magniez–Nayak–Roland–Santha algorithm",
@@ -476,14 +488,6 @@
    "text": "QITE Q. Imaginary-Time Evolution",
    "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Quantum Krylov subspace diagonalization": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called QKSD, quantum Krylov",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Quantum Lanczos": [
@@ -578,14 +582,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Bernstein–Biasse–Mosca algorithm, low-resource quantum factoring algorithm",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Quantum recommendation systems algorithm": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Kerenidis–Prakash algorithm, quantum recommendation algorithm",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

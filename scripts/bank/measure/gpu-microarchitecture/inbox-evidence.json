@@ -503,6 +503,12 @@
    "text": "NV1",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Nvidia NV1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NV2": [
@@ -532,14 +538,6 @@
    "under": "torvalds/linux/drivers/gpu/drm/nouveau/nvkm/engine/gr (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Nvidia NV1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/3dfx",
-   "text": "Nvidia NV1",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Nyuzi": [

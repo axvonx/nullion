@@ -147,7 +147,6 @@ id: profiler · domain: languages-tools · status: approved
 - Strobelight (auto)
 - easy_profiler (auto)
 - gProfiler (auto)
-- Linaro MAP (auto)
 - Vulkan Profiler (auto)
 - malt (auto)
 - micro-profiler (auto)
@@ -159,7 +158,7 @@ id: profiler · domain: languages-tools · status: approved
 
 ## Heisenbug
 - Bootchart (auto)
-- Arm MAP | Allinea MAP (auto)
+- Arm MAP | Allinea MAP | Linaro MAP (auto)
 - llcstat (auto)
 - Blackfire Profiler | Blackfire (auto)
 - klockstat (auto)

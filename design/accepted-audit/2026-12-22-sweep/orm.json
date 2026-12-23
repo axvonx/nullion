@@ -1,0 +1,13 @@
+{
+ "since": "dfcdb507",
+ "new": 37,
+ "flags": [
+  {
+   "name": "Sequel::Model",
+   "v": "same",
+   "why": "Sequel::Model is Sequel's ORM layer; players say Sequel",
+   "of": "Sequel"
+  }
+ ],
+ "applied": true
+}

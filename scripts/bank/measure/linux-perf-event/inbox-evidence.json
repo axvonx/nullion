@@ -23,6 +23,14 @@
    "when": "2026-12-21"
   }
  ],
+ "BUS_ACCESS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called bus_access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CPU_CLK_UNHALTED.REF_TSC": [
   {
    "source": "model memory",
@@ -37,6 +45,82 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CYCLE_ACTIVITY.STALLS_L3_MISS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cycle_activity.stalls_l3_miss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DTLB_LOAD_MISSES.WALK_COMPLETED": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called dtlb_load_misses walk_completed, dtlb_load_misses.walk_completed",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EXC_TAKEN": [
+  {
+   "source": "github:torvalds/linux drivers/perf/arm_pmuv3.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux tools/perf/pmu-events/arch/arm64/common-and-microarch.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called armv8_pmuv3/exc_taken/",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FW_ILLEGAL_INSN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FW_IPI_SENT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FW_MISALIGNED_LOAD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FW_SET_TIMER": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IDQ_UOPS_NOT_DELIVERED.CORE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called idq_uops_not_delivered core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "INST_RETIRED.ANY": [
@@ -71,12 +155,156 @@
    "when": "2026-12-21"
   }
  ],
+ "L1D_PEND_MISS.PENDING": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called l1d_pend_miss.pending",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "L1I_CACHE_REFILL": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "L2D_CACHE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called l2d_cache",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LD_BLOCKS.STORE_FORWARD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ld_blocks store_forward",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LL_CACHE_MISS_RD": [
+  {
+   "source": "github:torvalds/linux drivers/perf/arm_pmuv3.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux tools/perf/pmu-events/arch/arm64/common-and-microarch.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called armv8_pmuv3/ll_cache_miss_rd/, ll_cache_miss_rd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MACHINE_CLEARS.COUNT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called machine_clears.count",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MACHINE_CLEARS.MEMORY_ORDERING": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called machine_clears memory_ordering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MEM_ACCESS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mem_access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OFFCORE_REQUESTS.ALL_DATA_RD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called offcore_requests.all_data_rd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PM_BR_MPRED_CMPL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PM_CMPLU_STALL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PM_INST_CMPL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PM_LD_MISS_L1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PM_RUN_CYC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STALL_BACKEND": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called stall_backend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STALL_FRONTEND": [
+  {
+   "source": "github:torvalds/linux drivers/perf/arm_pmuv3.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux tools/perf/pmu-events/arch/arm64/common-and-microarch.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called armv8_pmuv3/stall_frontend/, stall_frontend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "UOPS_ISSUED.ANY": [
@@ -135,12 +363,36 @@
    "when": "2026-12-21"
   }
  ],
+ "ex_div_busy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ex_div_count": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ex_ret_brn": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ex_ret_brn_tkn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ex_ret_cops": [
@@ -151,12 +403,52 @@
    "when": "2026-12-21"
   }
  ],
+ "ex_ret_near_ret": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ex_ret_ops": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ext4:ext4_da_write_begin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ext4_da_write_begin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ext4:ext4_sync_file_enter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ext4_sync_file_enter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "iTLB-loads": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ic_tag_hit_miss.instruction_cache_miss": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "irq:softirq_entry": [
@@ -181,6 +473,94 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "kvm:kvm_cpuid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kvm_cpuid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm:kvm_entry": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called kvm_entry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm:kvm_exit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called kvm_exit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm:kvm_hypercall": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called kvm_hypercall",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm:kvm_inj_virq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called kvm_inj_virq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm:kvm_mmio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called kvm_mmio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm:kvm_msr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called kvm_msr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm:kvm_page_fault": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called kvm_page_fault",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm:kvm_pio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called kvm_pio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ls_dispatch.ld_dispatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ls_not_halted_cyc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "msr/aperf/": [
@@ -215,6 +595,14 @@
    "when": "2026-12-21"
   }
  ],
+ "net:net_dev_xmit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called net_dev_xmit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "net:netif_receive_skb": [
   {
    "source": "model memory",
@@ -229,6 +617,30 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "nvme:nvme_complete_rq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nvme_complete_rq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nvme:nvme_setup_cmd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nvme_setup_cmd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "oom:mark_victim": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mark_victim",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "power/energy-gpu/": [
@@ -263,6 +675,14 @@
    "when": "2026-12-21"
   }
  ],
+ "raw_syscalls:sys_exit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sys_exit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "sched:sched_process_exec": [
   {
    "source": "model memory",
@@ -295,6 +715,14 @@
    "when": "2026-12-21"
   }
  ],
+ "skb:kfree_skb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kfree_skb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "slots": [
   {
    "source": "model memory",
@@ -309,6 +737,74 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "sw_incr": [
+  {
+   "source": "github:torvalds/linux drivers/perf/arm_pmuv3.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux tools/perf/pmu-events/arch/arm64/common-and-microarch.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called armv8_pmuv3/sw_incr/",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "syscalls:sys_enter_connect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sys_enter_connect",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "syscalls:sys_enter_execve": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sys_enter_execve",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "syscalls:sys_enter_futex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sys_enter_futex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "syscalls:sys_enter_mmap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sys_enter_mmap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "syscalls:sys_enter_write": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sys_enter_write",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "syscalls:sys_exit_openat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sys_exit_openat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "task:task_newtask": [
@@ -327,12 +823,68 @@
    "when": "2026-12-21"
   }
  ],
+ "timer:hrtimer_expire_entry": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hrtimer_expire_entry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "timer:timer_start": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "tma_backend_bound": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called backend bound",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tma_bad_speculation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called bad speculation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tma_core_bound": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tma_frontend_bound": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called frontend bound",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tma_memory_bound": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tma_retiring": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "topdown-br-mispredict": [

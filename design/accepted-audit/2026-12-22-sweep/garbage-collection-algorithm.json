@@ -1,0 +1,31 @@
+{
+ "since": "dfcdb507",
+ "new": 34,
+ "flags": [
+  {
+   "name": "Balanced",
+   "v": "same",
+   "why": "IBM J9 Balanced policy; same collector as Balanced GC",
+   "of": "Balanced GC"
+  },
+  {
+   "name": "Dijkstra's on-the-fly collector",
+   "v": "same",
+   "why": "Possessive spelling of the same Dijkstra on-the-fly collector",
+   "of": "Dijkstra on-the-fly collector"
+  },
+  {
+   "name": "Jonkers's compaction",
+   "v": "same",
+   "why": "Possessive spelling of the same Jonkers compaction algorithm",
+   "of": "Jonkers compaction"
+  },
+  {
+   "name": "Mostly parallel garbage collection",
+   "v": "same",
+   "why": "Same Boehm mostly parallel collection scheme, longer wording",
+   "of": "Mostly parallel collection"
+  }
+ ],
+ "applied": true
+}

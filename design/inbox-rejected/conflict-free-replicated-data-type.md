@@ -84,3 +84,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Maram (suggested: heisenbug) — Maram not a known CRDT; likely made up.
 - Sequence CRDT (suggested: npe) — Generic family name, not a specific named type.
 - VersionVector (suggested: leak) — Version vector is a mechanism, excluded by scope.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- ORMultiMap — Akka Distributed Data API class name, not a published CRDT design
+- PNCounterMap — Akka Distributed Data API class name, not a published CRDT design

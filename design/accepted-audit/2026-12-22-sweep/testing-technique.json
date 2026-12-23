@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 38,
+ "flags": [
+  {
+   "name": "LCSAJ coverage",
+   "v": "same",
+   "why": "LCSAJ coverage is the same criterion as LCSAJ testing",
+   "of": "LCSAJ"
+  },
+  {
+   "name": "T-way testing",
+   "v": "same",
+   "why": "T-way testing is the standard name for combinatorial testing (NIST)",
+   "of": "combinatorial testing"
+  }
+ ],
+ "applied": true
+}

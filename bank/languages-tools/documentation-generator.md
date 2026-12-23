@@ -94,7 +94,6 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Valadoc (auto)
 - appledoc (auto)
 - gi-docgen (auto)
-- API Extractor (auto)
 - Dgeni (auto)
 - DocFlex/Javadoc (auto)
 - Docz (auto)

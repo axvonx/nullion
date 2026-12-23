@@ -32,7 +32,6 @@ id: hardware-description-language · domain: hardware-security-history · status
 - XLS (auto)
 - Spatial | https://github.com/stanford-ppl/spatial (auto)
 - SAFL (auto)
-- Flow to HDL (auto)
 
 ## Heisenbug
 - AHPL | A Hardware Programming Language (auto)

@@ -1,4 +1,28 @@
 {
+ "Adventure Shell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called advsh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Akanga": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cicada": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cicada shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Closh": [
   {
    "source": "https://wiki.archlinux.org/title/Command-line_shell",
@@ -65,6 +89,26 @@
    "text": "GSH",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called generative shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inferno sh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Inferno shell": [
@@ -81,6 +125,20 @@
    "text": "Janet Shell",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MKS Korn Shell": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/KornShell",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MKS ksh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Marcel": [
@@ -173,6 +231,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SHCL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shell Common Lisp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shell++": [
   {
    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
@@ -219,6 +285,14 @@
    "text": "Gradually Upgrading Shell to YSH",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zoidberg": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called zoid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Zrc": [
@@ -277,6 +351,14 @@
    "when": "2026-12-06"
   }
  ],
+ "git-shell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called git shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ibsh": [
   {
    "source": "unknown",
@@ -291,12 +373,48 @@
    "when": "2026-12-06"
   }
  ],
+ "ksh2020": [
+  {
+   "source": "github:ksh93/ksh README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/KornShell",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ksh 2020",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ksh86": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ksh-86",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ksh93": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "lash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BusyBox lash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "mash (Inferno shell)": [
@@ -315,6 +433,28 @@
    "when": "2026-12-21"
   }
  ],
+ "rssh": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Restricted_shell",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called restricted secure shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "scponly": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "sh": [
   {
    "source": "model memory",
@@ -331,12 +471,64 @@
    "when": "2026-12-07"
   }
  ],
+ "smrsh": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Restricted_shell",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sendmail restricted shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sudosh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sudosh2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tksh": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/KornShell",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tk KornShell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "toysh": [
   {
    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
    "text": "toysh",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "wksh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Windowing Korn shell, Windowing KornShell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

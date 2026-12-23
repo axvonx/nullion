@@ -27,14 +27,6 @@
    "when": "2026-12-22"
   }
  ],
- "ANN": [
-  {
-   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
-   "text": "ann",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "APCNet": [
   {
    "source": "https://github.com/open-mmlab/mmsegmentation/configs",
@@ -495,14 +487,6 @@
    "when": "2026-12-22"
   }
  ],
- "DPN": [
-  {
-   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
-   "text": "dpn",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "DPT": [
   {
    "source": "https://github.com/open-mmlab/mmsegmentation/configs",
@@ -691,6 +675,12 @@
    "under": "named by claude-opus-5-6-r1; also called DPN",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "dpn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "E-Branchformer": [
@@ -806,14 +796,6 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "FCN": [
-  {
-   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
-   "text": "fcn",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "FCOS": [
@@ -938,20 +920,18 @@
    "when": "2026-12-22"
   }
  ],
- "Flow-based deep generative models": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
-   "text": "Flow-based Deep Generative Models",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Flow-based generative model": [
   {
    "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
    "text": "Statistical model used in machine learning",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "text": "Flow-based Deep Generative Models",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FocalNet": [
@@ -975,6 +955,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called FCN",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "fcn",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1928,14 +1914,6 @@
    "when": "2026-12-21"
   }
  ],
- "Physics-informed neural networks": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
-   "text": "Physics-informed neural networks",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "PiT": [
   {
    "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
@@ -2547,14 +2525,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tacotron 2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Tacotron 2": [
-  {
-   "source": "github:coqui-ai/TTS TTS/tts/models",
-   "under": "a list naming it",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   },

@@ -1,4 +1,28 @@
 {
+ "SIGABND": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ABND, abend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGAPOLLO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called APOLLO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGBUFIO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BUFIO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SIGCKPT": [
   {
    "source": "model memory",
@@ -13,6 +37,296 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SIGCPULIM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CPULIM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGDCE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DCE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGDEADLK": [
+  {
+   "source": "github:rust-lang/libc src/unix/nto/mod.rs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEADLK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGDIL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DIL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGDUMP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DUMP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGERR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ERR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGGFAULT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GFAULT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGIOERR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IOERR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGK32": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called K32",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGKILLTHR": [
+  {
+   "source": "github:haiku/haiku headers/posix/signal.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KILLTHR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGKMEM": [
+  {
+   "source": "github:Stichting-MINIX-Research-Foundation/minix sys/sys/signal.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KMEM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGKMESS": [
+  {
+   "source": "github:Stichting-MINIX-Research-Foundation/minix sys/sys/signal.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KMESS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGKSIG": [
+  {
+   "source": "github:Stichting-MINIX-Research-Foundation/minix sys/sys/signal.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KSIG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGKSIGSM": [
+  {
+   "source": "github:Stichting-MINIX-Research-Foundation/minix sys/sys/signal.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KSIGSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGMTKILL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MTKILL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGORE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ORE, operand range error",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGPHONE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PHONE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGPHOTON": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PHOTON",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGPTINTR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PTINTR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGPTRESCHED": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PTRESCHED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGRECONFIG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RECONFIG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGRECOVERY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RECOVERY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGSELECT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SELECT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGSHUTDN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SHUTDN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGSNDELAY": [
+  {
+   "source": "github:Stichting-MINIX-Research-Foundation/minix sys/sys/signal.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SNDELAY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGTHCONT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called THCONT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGTHSTOP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called THSTOP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGTRACE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TRACE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGUME": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called UME, uncorrectable memory error",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGWIND": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WIND",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGWINDOW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WINDOW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SIGXRES": [

@@ -35,3 +35,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PowerBook 500 series (suggested: race) — Series name covering several models
 - PowerCD (suggested: heisenbug) — Apple CD-ROM drive, an accessory not a Mac
 - Quadra (suggested: npe) — Series name, ruled out
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Apple Network Server | Network Server — Bare series name covering Network Server 500 and 700

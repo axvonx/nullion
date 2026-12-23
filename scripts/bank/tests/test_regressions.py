@@ -3301,6 +3301,18 @@ class AcceptedAudit(unittest.TestCase):
         got = self.A.settle([same("a", "b"), {"name": "b", "v": "out", "why": "a function"}])
         self.assertEqual([f["v"] for f in got], ["out", "out"])
 
+    def test_an_alias_of_a_confirmed_line_is_only_proposed(self):
+        bank = BE.Bank(pathlib.Path("thing.md"), "# Name a thing\nid: thing · domain: d · status: approved\n\n## Heisenbug\n"
+                       "- Alpha\n- Beta (auto)\n- Alphas (auto)\n- Betas (auto)\n- Junk (auto)\n")
+        fs = [{"name": "Alphas", "v": "same", "of": "Alpha", "why": "plural"},
+              {"name": "Betas", "v": "same", "of": "Beta", "why": "plural"}, {"name": "Junk", "v": "out", "why": "not one"}]
+        rec = [{"source": PV.UNKNOWN, "via": "test", "when": "2026-12-22"}]
+        with mock.patch.object(self.A.PV, "to_inbox", lambda b, n, via: b.to_inbox(n, rec)):
+            gone, proposed = self.A.move(bank, fs)
+        self.assertEqual((gone, proposed), (["- Junk — not one"], ["Alphas -> Alpha"]))
+        self.assertEqual({e.name: e.names for _, e in bank.tiered()}, {"Alpha": ["Alpha"], "Beta": ["Beta", "Betas"]})
+        self.assertEqual([e.name for e in bank.inbox()], ["Alphas"])
+
 
 class JudgeSplit(unittest.TestCase):
     """2026-12-07: one malformed batch failed a 7,241-item category; a bad batch is halved, a usage limit is not."""

@@ -1,0 +1,35 @@
+{
+ "since": "dfcdb507",
+ "new": 143,
+ "flags": [
+  {
+   "name": "PocketStation",
+   "v": "out",
+   "why": "PlayStation memory card peripheral, an accessory"
+  },
+  {
+   "name": "Turbo Touch 360",
+   "v": "out",
+   "why": "Triax Turbo Touch 360 is a controller accessory"
+  },
+  {
+   "name": "Sega Mega Drive Mini 2",
+   "v": "same",
+   "why": "Regional name of the same mini console",
+   "of": "Sega Genesis Mini 2"
+  },
+  {
+   "name": "HyperMegaTech Super Pocket",
+   "v": "same",
+   "why": "Same handheld, with maker prefix",
+   "of": "Super Pocket"
+  },
+  {
+   "name": "Philips Tele-Spiel ES-2201",
+   "v": "same",
+   "why": "Same Philips unit, brand prefix and hyphen",
+   "of": "Tele-Spiel ES 2201"
+  }
+ ],
+ "applied": true
+}

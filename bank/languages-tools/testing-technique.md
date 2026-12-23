@@ -156,7 +156,6 @@ id: testing-technique · domain: languages-tools · status: approved
 - Record and replay testing (auto)
 - Schedule fuzzing (auto)
 - Swarm testing (auto)
-- T-way testing | t-wise testing (auto)
 - Tour-based testing (auto)
 
 ## Heisenbug
@@ -169,7 +168,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - self-testing code (auto)
 - modularity-driven testing (auto)
 - hierarchical integration testing (auto)
-- combinatorial testing | combinatorial interaction testing | CIT (auto)
+- combinatorial testing | combinatorial interaction testing | CIT | T-way testing | t-wise testing (auto)
 - adaptive random testing | ART (auto)
 - ioco testing | input-output conformance testing (auto)
 - orthogonal array testing (auto)
@@ -197,7 +196,6 @@ id: testing-technique · domain: languages-tools · status: approved
 - March test | March algorithm (auto)
 - Search-based software testing | SBST | Search-based testing (auto)
 - Session-based test management | SBTM (auto)
-- LCSAJ coverage (auto)
 - All-defs coverage | all definitions coverage (auto)
 - All-du-paths coverage | all definition-use paths coverage (auto)
 - All-uses coverage (auto)
@@ -215,7 +213,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - Soap opera testing (auto)
 - Stateless model checking | SMC (auto)
 - Tap compare (auto)
-- LCSAJ | Linear Code Sequence and Jump (auto)
+- LCSAJ | Linear Code Sequence and Jump | LCSAJ coverage (auto)
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine

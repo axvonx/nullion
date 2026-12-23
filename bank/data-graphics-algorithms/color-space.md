@@ -107,7 +107,6 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - BT.470 525 | colour.models.RGB_COLOURSPACE_BT470_525 (auto)
 - BT.470 625 | colour.models.RGB_COLOURSPACE_BT470_625 (auto)
 - PAL-M (auto)
-- Cubehelix (auto)
 - Extended sRGB (auto)
 - FOGRA39 (auto)
 - Generic RGB (auto)

@@ -446,14 +446,6 @@
    "when": "2026-12-22"
   }
  ],
- "Binary expression tree": [
-  {
-   "source": "wiki:Category:Trees (data structures)",
-   "text": "Binary expression tree",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Binary heap": [
   {
    "source": "wiki:Category:Trees (data structures)",
@@ -2401,20 +2393,6 @@
    "text": "Locally Petersen Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Log-structured merge tree": [
-  {
-   "source": "wiki:Category:Trees (data structures)",
-   "text": "Log structured merge tree",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Application-specific graphs",
-   "text": "Log structured merge tree",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Lollipop graphs": [
@@ -5426,6 +5404,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "expression tree": [
+  {
+   "source": "wiki:Category:Trees (data structures)",
+   "text": "Binary expression tree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "geometric spanner": [

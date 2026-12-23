@@ -247,22 +247,6 @@
    "when": "2026-12-07"
   }
  ],
- "AMD Radeon HD 4000 series": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
-   "text": "HD 4000",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "AMD Radeon HD 5000 series": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
-   "text": "HD 5000",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "AMD Radeon RX 5000 series": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -12452,12 +12436,26 @@
    "when": "2026-12-21"
   }
  ],
+ "Radeon HD 4000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "HD 4000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Radeon HD 5000": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "Radeon HD 5870 Eyefinity Edition [ c ] [ 55 ]",
    "via": "authority-finds.py (graphics-card.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "HD 5000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Radeon HD 5400 series": [
@@ -14122,7 +14120,7 @@
    "when": "2026-12-06"
   }
  ],
- "Radeon Sky series": [
+ "Radeon Sky": [
   {
    "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
    "text": "Radeon Sky series",

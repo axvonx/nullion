@@ -1,0 +1,65 @@
+{
+ "since": "dfcdb507",
+ "new": 58,
+ "flags": [
+  {
+   "name": "Hapke scattering model",
+   "v": "same",
+   "why": "Hapke's scattering model, the same thing as Hapke",
+   "of": "Hapke"
+  },
+  {
+   "name": "Marschner hair model",
+   "v": "same",
+   "why": "Marschner's hair model, listed under the shorter name too",
+   "of": "Marschner"
+  },
+  {
+   "name": "Microfacet BRDF",
+   "v": "same",
+   "why": "Microfacet BRDF is the microfacet reflectance model",
+   "of": "Microfacet model"
+  },
+  {
+   "name": "Torrance-Sparrow model",
+   "v": "same",
+   "why": "Same model with the word 'model' appended",
+   "of": "Torrance-Sparrow"
+  },
+  {
+   "name": "Ward model",
+   "v": "same",
+   "why": "Ward's reflectance model, same as Ward BRDF",
+   "of": "Ward BRDF"
+  },
+  {
+   "name": "Surfels",
+   "v": "same",
+   "why": "Surfels as a lighting technique means surfel global illumination",
+   "of": "Surfel global illumination"
+  },
+  {
+   "name": "Stippling",
+   "v": "same",
+   "why": "Stippling as shading is stipple shading",
+   "of": "stipple shading"
+  },
+  {
+   "name": "Hardware shadow mapping",
+   "v": "same",
+   "why": "Hardware-accelerated form of shadow mapping, not a separate technique",
+   "of": "shadow mapping"
+  },
+  {
+   "name": "Scanline rendering",
+   "v": "out",
+   "why": "Visible-surface rasterization algorithm, not a shading technique"
+  },
+  {
+   "name": "Volume rendering",
+   "v": "out",
+   "why": "Broad field of rendering volume data, not a shading technique"
+  }
+ ],
+ "applied": true
+}

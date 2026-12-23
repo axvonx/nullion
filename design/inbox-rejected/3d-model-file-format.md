@@ -254,3 +254,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - FLAC3D (suggested: heisenbug) — Names the simulation program; programs are out
 - Nastran (suggested: race) — Names the FE program; programs are out
 - WKT (suggested: heisenbug) — Well-known text is a GIS vector geometry markup, not a 3D model format
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Netgen — Mesh generator program name, not a format name
+- tetgen — Mesh generator program name, not a format name
+- PERMAS — Finite element software name, not a format name
+- pbrt — Renderer program name, not a format name

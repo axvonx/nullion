@@ -28,7 +28,6 @@ id: memory-consistency-model · domain: os-systems · status: approved
 ## Memory leak
 - ARMv7 (auto)
 - OpenMP memory model | OpenMP (auto)
-- .NET memory model (auto)
 
 ## Race condition
 - z/Architecture memory model | s390x memory model (auto)
@@ -71,7 +70,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - PRAM consistency | Pipelined RAM consistency | Pipelined RAM | PRAM | FIFO consistency (auto)
 - OpenCL memory model (auto)
 - DRF-0 | DRF-SC | Data-race-free (auto)
-- C# memory model (auto)
+- C# memory model | .NET memory model (auto)
 - ARMv7 memory model (auto)
 - LLVM memory model (auto)
 - Vulkan memory model (auto)

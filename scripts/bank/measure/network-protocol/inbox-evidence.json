@@ -183,6 +183,14 @@
    "when": "2026-12-07"
   }
  ],
+ "AOS Space Data Link Protocol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ARC": [
   {
    "source": "https://en.wikipedia.org/wiki/Authenticated_Received_Chain",
@@ -269,6 +277,30 @@
    "text": "RFC 2107",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ATT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Attribute Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AVCTP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Audio/Video Control Transport Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AVDTP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Audio/Video Distribution Transport Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Active Users Protocol": [
@@ -435,6 +467,14 @@
    "text": "Communications protocol created in the 1980s",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "BNEP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bluetooth Network Encapsulation Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BOSH": [
@@ -981,6 +1021,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DNS over QUIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DoQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DNS-Based Service Discovery (DNS-SD)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1481,12 +1529,34 @@
    "when": "2026-12-07"
   }
  ],
+ "FT8": [
+  {
+   "source": "wiki:FT8",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FTPS": [
   {
    "source": "https://en.wikipedia.org/wiki/FTPS",
    "text": "Extension to File Transfer Protocol (FTP) that adds security",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "FX.25": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Factory Instrumentation Protocol": [
@@ -1583,6 +1653,14 @@
    "text": "G.9960",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GATT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Generic Attribute Profile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GDOI": [
@@ -1855,6 +1933,14 @@
    "text": "Communications protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "HS/Link": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HSLink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HSPA": [
@@ -2527,6 +2613,20 @@
    "when": "2026-12-07"
   }
  ],
+ "KWP2000": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Vehicle_bus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Keyword Protocol 2000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kermit": [
   {
    "source": "https://en.wikipedia.org/wiki/Kermit_%28protocol%29",
@@ -2613,6 +2713,14 @@
    "text": "Protocol between IDEs and programming language-specific servers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LeechModem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lemonade Profile": [
@@ -2879,6 +2987,20 @@
    "when": "2026-12-07"
   }
  ],
+ "MOST": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Vehicle_bus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Media Oriented Systems Transport",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MPEG Media Transport": [
   {
    "source": "https://en.wikipedia.org/wiki/MPEG_media_transport",
@@ -2957,6 +3079,14 @@
    "text": "RFC 264",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MTP3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Message Transfer Part 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mail Transfer Protocol": [
@@ -3117,6 +3247,20 @@
    "text": "Messaging protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Meter-Bus (M-Bus)": [
+  {
+   "source": "wiki:Meter-Bus",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M-Bus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MiWi": [
@@ -3399,6 +3543,34 @@
    "when": "2026-12-07"
   }
  ],
+ "NET/ROM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NETROM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NETBLT": [
+  {
+   "source": "local:refs/iana-protocol-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bulk Data Transfer Protocol, Network Block Transfer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NFC": [
   {
    "source": "https://en.wikipedia.org/wiki/Near-field_communication",
@@ -3419,6 +3591,20 @@
    "text": "RFC 5661",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "NGAP": [
+  {
+   "source": "github:wireshark/wireshark epan/dissectors/asn1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NG Application Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NIS": [
@@ -3556,6 +3742,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Network Time Security": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Network-based Call Signaling": [
   {
    "source": "https://en.wikipedia.org/wiki/Network-based_Call_Signaling",
@@ -3572,12 +3766,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Noise Protocol Framework": [
+  {
+   "source": "wiki:Category:Cryptographic protocols",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Noise Protocol Framework",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Noise, Noise protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Non-access stratum": [
   {
    "source": "https://en.wikipedia.org/wiki/Non-access_stratum",
    "text": "Non-access stratum",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Nostr": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Nostr",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Notes and Other Stuff Transmitted by Relays",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OAuth": [
@@ -3809,6 +4043,14 @@
    "text": "Communications protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "OpenID Connect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OIDC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenMicroBlogging": [
@@ -4549,6 +4791,20 @@
    "when": "2026-12-07"
   }
  ],
+ "S1AP": [
+  {
+   "source": "github:wireshark/wireshark epan/dissectors/asn1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called S1 Application Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SAE": [
   {
    "source": "https://en.wikipedia.org/wiki/Simultaneous_Authentication_of_Equals",
@@ -4563,6 +4819,14 @@
    "text": "US standard for secure communications",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SCPS-TP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SCRAM": [
@@ -4595,6 +4859,26 @@
    "text": "System for transferring multimedia over IP-based networks",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SEAlink": [
+  {
+   "source": "wiki:Category:BBS file transfer protocols",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:SEAlink",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SECIOP": [
@@ -4801,6 +5085,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SOME/IP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SONET": [
   {
    "source": "https://en.wikipedia.org/wiki/Synchronous_optical_networking",
@@ -4977,6 +5269,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Secure Scuttlebutt": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Secure Scuttlebutt",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SSB, Scuttlebutt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Security Manager Protocol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SMP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sender ID": [
   {
    "source": "https://en.wikipedia.org/wiki/Sender_ID",
@@ -5137,6 +5457,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Simple File Transfer Protocol": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RFC 913 SFTP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Simple Gateway Control Protocol (SGCP)": [
   {
    "source": "https://en.wikipedia.org/wiki/Simple_Gateway_Control_Protocol",
@@ -5190,6 +5524,14 @@
    "text": "RFC 1940",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Space Packet Protocol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SpaceWire": [
@@ -5302,6 +5644,14 @@
    "text": "Terminal Identifier – Address Resolution Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TC Space Data Link Protocol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TCN": [
@@ -5622,6 +5972,26 @@
    "when": "2026-12-07"
   }
  ],
+ "VMTP": [
+  {
+   "source": "local:refs/iana-protocol-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Versatile Message Transaction Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VNET": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_VNET",
@@ -5692,6 +6062,14 @@
    "text": "Wireless Datagram Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "WHIP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WebRTC-HTTP Ingestion Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WISPr": [
@@ -5886,6 +6264,20 @@
    "when": "2026-12-07"
   }
  ],
+ "WebTransport": [
+  {
+   "source": "url:https://datatracker.ietf.org/wg/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Webmention": [
   {
    "source": "https://en.wikipedia.org/wiki/Webmention",
@@ -6033,6 +6425,20 @@
    "text": "X Window System core protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "X2AP": [
+  {
+   "source": "github:wireshark/wireshark epan/dissectors/asn1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called X2 Application Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "XCAP": [

@@ -54,3 +54,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Top Systems (suggested: race) — Top Systems is a company; its product is T-FLEX CAD.
 - United Computing (suggested: heisenbug) — United Computing is a company (Unigraphics originator), not a program.
 - XFLR5 (suggested: leak) — Airfoil and wing analysis tool, primarily simulation, not CAD
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- STEPEngine — STEP file-format toolkit, interchange rather than a CAD program

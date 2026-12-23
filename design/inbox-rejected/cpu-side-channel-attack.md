@@ -186,3 +186,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - __[CVE-2022-21233 (suggested: heisenbug) — CVE identifier only.
 - __[CVE-2023-20583 (suggested: heisenbug) — CVE identifier only.
 - __[CVE-2024-2193 (suggested: heisenbug) — CVE identifier only.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Cascade — Cascade is a RISC-V CPU fuzzer, a testing tool, not an attack

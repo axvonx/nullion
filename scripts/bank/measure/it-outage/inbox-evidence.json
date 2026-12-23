@@ -15,6 +15,22 @@
    "when": "2026-12-22"
   }
  ],
+ "2021 Roblox outage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Roblox 2021",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "2022 Rogers outage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rogers Communications outage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "2024 Internet outage in Africa": [
   {
    "source": "https://en.wikipedia.org/wiki/2024_Internet_outage_in_Africa",
@@ -37,9 +53,7 @@
    "text": "Major disruption of the Internet on April 25, 1997",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "AS7007 incident (1997)": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AS 7007, AS7007",
@@ -119,7 +133,7 @@
    "when": "2026-12-22"
   }
  ],
- "British Airways IT failure (2017)": [
+ "British Airways outage 2017": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called BA outage, British Airways outage",
@@ -135,26 +149,24 @@
    "when": "2026-12-22"
   }
  ],
- "CenturyLink 911 outage (2018)": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called CenturyLink outage",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "CenturyLink Level 3 outage 2020": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "CenturyLink outage (2020)": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called CenturyLink Flowspec outage, Level 3 outage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CenturyLink outage 2018": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CenturyLink outage",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -175,20 +187,20 @@
    "when": "2026-12-22"
   }
  ],
- "Cloudflare outage (November 2025)": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Cloudflare 2025, Cloudflare bot management outage",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Cloudflare outage 2013": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Cloudflare outage 2025": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cloudflare 2025, Cloudflare bot management outage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Code Spaces 2014": [
@@ -375,7 +387,7 @@
    "when": "2026-12-21"
   }
  ],
- "Google Cloud outage (June 2025)": [
+ "Google Cloud outage 2025": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called GCP outage 2025, Google Cloud 2025",
@@ -463,6 +475,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Lizard Squad Christmas DDoS (2014)": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "London Ambulance Service dispatch failure (1992)": [
   {
    "source": "model memory",
@@ -479,7 +499,7 @@
    "when": "2026-12-22"
   }
  ],
- "McAfee DAT 5958 update (2010)": [
+ "McAfee update outage 2010": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called McAfee 2010, McAfee svchost, McAfee update",
@@ -517,9 +537,7 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "NATS outage (2023)": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called NATS outage, UK air traffic control failure",
@@ -565,6 +583,12 @@
    "under": "a simulated player's guess, called a bank gap: The 2008 incident took YouTube down worldwide through a BGP mistake. It fits the 'operator mistakes / BGP typo' sub-kind but is not in the bank.",
    "via": "gap-finds.py vet",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pakistan Telecom YouTube outage, YouTube 2008",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rackspace Exchange outage 2022": [
@@ -587,22 +611,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Robinhood March 2020, Robinhood crash",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Roblox outage (2021)": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Roblox 2021",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Rogers outage (2022)": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Rogers Communications outage",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -693,7 +701,7 @@
    "when": "2026-12-22"
   }
  ],
- "Target Cyber Monday 2015": [
+ "Target Cyber Monday outage 2015": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
@@ -717,7 +725,7 @@
    "when": "2026-12-22"
   }
  ],
- "Ticketmaster Eras Tour presale crash (2022)": [
+ "Ticketmaster presale crash 2022": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Eras Tour presale, Ticketmaster 2022, Ticketmaster outage",
@@ -757,20 +765,18 @@
    "when": "2026-12-07"
   }
  ],
- "Visa Europe outage (2018)": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Visa outage",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Visa outage 2018": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Visa outage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WhatsApp outage 2022": [
@@ -805,28 +811,12 @@
    "when": "2026-12-22"
   }
  ],
- "Xbox Live and PSN Christmas DDoS 2014": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "YouTube": [
   {
    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
    "text": "YouTube youtube",
    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "YouTube Pakistan hijack (2008)": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Pakistan Telecom YouTube outage, YouTube 2008",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "YouTube outage 2018": [

@@ -104,3 +104,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - WLPC (suggested: race) — WLPC is a speech/audio coding term, not video.
 - XEB (suggested: heisenbug) — XEB is an audio/other format listing, not a video codec.
 - libcgss (suggested: heisenbug) — libcgss is a CRI audio library (HCA), not video.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- APNG | AV_CODEC_ID_APNG — Animated image format, not a video codec
+- GIF | AV_CODEC_ID_GIF — Image format, not a video codec
+- Intel Quick Sync Video | QSV | Quick Sync — Hardware encoding engine, not a codec
+- NVENC | NVIDIA Video Encoder — Nvidia hardware encoder, not a codec
+- PNG | AV_CODEC_ID_PNG — Still image format, not a video codec
+- STANAG 4198 | NATO STANAG 4198 — STANAG 4198 is the LPC-10 speech vocoder standard
+- Video Coding Engine | VCE — AMD hardware encoder block, not a codec

@@ -1,4 +1,12 @@
 {
+ "A-STAR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Anchor-based Street and Traffic Aware Routing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ADMR": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
@@ -23,12 +31,122 @@
    "when": "2026-12-07"
   }
  ],
+ "APPN": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Advanced Peer-to-Peer Networking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "APTEEN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Adaptive Periodic TEEN, Adaptive Threshold sensitive Energy Efficient sensor Network protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ARA": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
    "text": "ARA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BGP EVPN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EVPN, Ethernet VPN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BGP-1": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BGP version 1, BGPv1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BGP-2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BGP version 2, BGPv2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BGP-3": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BGP version 3, BGPv3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BGP-SPF": [
+  {
+   "source": "url:https://datatracker.ietf.org/wg/lsvr/documents/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BGP Link-State SPF, LSVR, Link State Vector Routing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BMX6": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BatMan-eXperimental 6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BMX7": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BatMan-eXperimental 7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BUBBLE Rap": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bubble Rap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CAMP": [
@@ -55,12 +173,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Contact Graph Routing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CGR, SABR, Schedule-Aware Bundle Routing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DART (Dynamic Address RouTing)": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
    "text": "DART",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DGP": [
+  {
+   "source": "local:refs/iana-protocol-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/iana-service-names-port-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Dissimilar Gateway Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DSDV (Destination-Sequenced Distance-Vector)": [
@@ -77,6 +229,40 @@
    "when": "2026-12-06"
   }
  ],
+ "ES-IS": [
+  {
+   "source": "github:wireshark/wireshark epan/dissectors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called End System to Intermediate System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Epidemic routing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Epidemic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FSPF": [
   {
    "source": "https://en.wikipedia.org/wiki/Fabric_Shortest_Path_First",
@@ -85,12 +271,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Firepath": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GEDIR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Geographic Distance Routing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GGP": [
   {
    "source": "https://en.wikipedia.org/wiki/Gateway-to-Gateway_Protocol",
    "text": "Gateway-to-Gateway Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GPCR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Greedy Perimeter Coordinator Routing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GSR (Global State Routing)": [
@@ -117,12 +327,28 @@
    "when": "2026-12-07"
   }
  ],
+ "GyTAR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Greedy Traffic Aware Routing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HARP (Hybrid Ad-hoc Routing Protocol)": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
    "text": "HARP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HEED": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hybrid Energy-Efficient Distributed clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HELLO": [
@@ -173,6 +399,14 @@
    "when": "2026-12-07"
   }
  ],
+ "LOADng": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lightweight On-demand Ad hoc Distance-vector Routing Protocol - Next Generation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MCEDAR": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
@@ -189,6 +423,20 @@
    "when": "2026-12-07"
   }
  ],
+ "MaxProp": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Max Prop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MeshCore": [
   {
    "source": "https://en.wikipedia.org/wiki/MeshCore",
@@ -197,12 +445,50 @@
    "when": "2026-12-07"
   }
  ],
+ "MintRoute": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mint Route",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Netsukuku": [
   {
    "source": "https://en.wikipedia.org/wiki/Netsukuku",
    "text": "Netsukuku",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "OSPF-MDR": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OSPF MANET Designated Routers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Open/R": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Open R, OpenR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenFabric": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IS-IS OpenFabric, Open Fabric, fabricd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PARO": [
@@ -235,6 +521,46 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PRoPHET": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Probabilistic Routing Protocol using History of Encounters and Transitivity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAPID": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:RAPID",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Resource Allocation Protocol for Intentional DTN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RDMAR": [
@@ -276,6 +602,34 @@
    "when": "2026-12-06"
   }
  ],
+ "SDRP": [
+  {
+   "source": "local:refs/iana-protocol-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Source Demand Routing Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPEED": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SPEED protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SPIN": [
   {
    "source": "model memory",
@@ -292,12 +646,48 @@
    "when": "2026-12-07"
   }
  ],
+ "Spray and Focus": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spray and Wait": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Binary Spray and Wait, Spray-and-Wait",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TEEN": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "TTDD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Two-Tier Data Dissemination",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Terminode Routing": [
@@ -308,12 +698,76 @@
    "when": "2026-12-07"
   }
  ],
+ "VBF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vector-Based Forwarding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VINES RTP": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "VINES SRTP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sequenced Routing Update Protocol, VINES Sequenced RTP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yggdrasil": [
+  {
+   "source": "wiki:Category:Mesh networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Yggdrasil Network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "batman-adv": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called B.A.T.M.A.N. Advanced, BATMAN V",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cjdns": [
+  {
+   "source": "github:openwrt/routing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Mesh networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Cjdns",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Caleb James DeLisle's Network Suite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

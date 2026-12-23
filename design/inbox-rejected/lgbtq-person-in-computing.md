@@ -72,3 +72,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - David Gaider (suggested: race) — Game writer, not computing work.
 - Em Essex (suggested: race) — Musician with a fictional persona, not notable in computing.
 - Lena Raine (suggested: race) — Game composer, not computing work.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Aubrey Edwards — Notable as a wrestling referee, not for computing work

@@ -41,3 +41,33 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MinHash (suggested: race) — MinHash is excluded: an estimation technique, not a measure
 - _phonetic_distance (suggested: race) — Generic wrapper over phonetic codes, not a named measure
 - _phonetic_edit_distance (suggested: race) — Descriptive wrapper name, not a distinct named measure
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- _bisim — Code module identifier, not the measure's own name
+- _cao — Code module identifier, not the measure's own name
+- _clark | Coefficient of divergence — Code module identifier, not the measure's own name
+- _clement — Code module identifier, not the measure's own name
+- _cohen_kappa | Cohen's kappa — Code module identifier, not the measure's own name
+- _cole — Code module identifier, not the measure's own name
+- _cormode_lz — Code module identifier, not the measure's own name
+- _lig3 — Code module identifier, not the measure's own name
+- _maarel — Code module identifier, not the measure's own name
+- _marking — Code module identifier, not the measure's own name
+- _marking_metric — Code module identifier, not the measure's own name
+- _masi | MASI distance | Measuring Agreement on Set-valued Items — Code module identifier, not the measure's own name
+- _mcewen_michael — Code module identifier, not the measure's own name
+- _millar — Code module identifier, not the measure's own name
+- _ms_contingency — Code module identifier, not the measure's own name
+- _pearson_chi_squared — Code module identifier, not the measure's own name
+- _positional_q_gram_overlap — Code module identifier, not the measure's own name
+- _quantitative_jaccard — Code module identifier, not the measure's own name
+- _rees_levenshtein — Code module identifier, not the measure's own name
+- _relaxed_hamming — Code module identifier, not the measure's own name
+- _roberts — Code module identifier, not the measure's own name
+- _steffensen — Code module identifier, not the measure's own name
+- _tarantula — Code module identifier, not the measure's own name
+- _tetrachoric | tetrachoric correlation — Code module identifier, not the measure's own name
+- _tichy — Code module identifier, not the measure's own name
+- _unigram_subtuple — Code module identifier, not the measure's own name
+- _upholt — Code module identifier, not the measure's own name

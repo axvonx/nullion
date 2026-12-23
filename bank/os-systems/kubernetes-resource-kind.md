@@ -93,3 +93,28 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 ## Bit Flip
 - ComponentStatus | component-status-v1
   note: ComponentStatus (kubectl get cs) has been deprecated since v1.19 because its health checks assumed the scheduler and controller-manager were reachable on localhost insecure ports. Many healthy clusters therefore reported them as Unhealthy.
+
+## Inbox
+- AuditSink (suggested: leak)
+- ClusterCIDR (suggested: race)
+- ExternalAdmissionHookConfiguration (suggested: heisenbug)
+- ExternalMetricValue (suggested: heisenbug)
+- InitializerConfiguration (suggested: heisenbug)
+- MetricValue (suggested: heisenbug)
+- NodeMetrics (suggested: leak)
+- PetSet (suggested: heisenbug)
+- PodAttachOptions (suggested: heisenbug)
+- PodExecOptions (suggested: heisenbug)
+- PodMetrics (suggested: leak)
+- PodPortForwardOptions (suggested: heisenbug)
+- PodPreset (suggested: race)
+- PodScheduling (suggested: race)
+- PodSchedulingContext (suggested: race)
+- PodSecurityPolicy (suggested: leak)
+- ResourceClaimParameters (suggested: race)
+- ResourceClass (suggested: race)
+- ResourceClassParameters (suggested: race)
+- Scale (suggested: leak)
+- ScheduledJob (suggested: leak)
+- ThirdPartyResource (suggested: race)
+- TokenRequest (suggested: leak)

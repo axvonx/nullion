@@ -117,3 +117,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - System Manager (suggested: heisenbug) — System Manager is a generic term, not a chip.
 - VIA APC (suggested: race) — VIA APC is a board/device, not a chip.
 - Zilog Z80000 (suggested: heisenbug) — Z80000 is a standalone 32-bit CPU, not a system on chip
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- ELM327 — OBD interpreter product: firmware on a PIC, not its own SoC

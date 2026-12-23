@@ -105,6 +105,18 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FreeRTOS heap_2": [
@@ -113,6 +125,18 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FreeRTOS heap_4": [
@@ -385,6 +409,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Zephyr sys_heap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Zig GeneralPurposeAllocator": [
@@ -467,34 +497,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called good fit",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "heap_1": [
-  {
-   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "heap_2": [
-  {
-   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_2",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -717,14 +719,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called musl oldmalloc",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "sys_heap": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Zephyr sys_heap",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

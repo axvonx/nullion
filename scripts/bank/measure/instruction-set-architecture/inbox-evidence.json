@@ -568,9 +568,7 @@
    "text": "cop400",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "COPS": [
+  },
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "cops1",
@@ -715,14 +713,6 @@
    "text": "DSP56800",
    "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Data General Nova": [
-  {
-   "source": "wiki:Category:Minicomputers",
-   "text": "Data General Nova",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "E0C6200": [
@@ -1599,9 +1589,7 @@
    "under": "named by claude-opus-5-6-r1; also called Interdata 7/32 and 8/32, Interdata 8/32",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Interdata 7/32 and 8/32": [
+  },
   {
    "source": "wiki:Category:Minicomputers",
    "text": "Interdata 7/32 and 8/32",
@@ -2206,6 +2194,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Nova": [
+  {
+   "source": "wiki:Category:Minicomputers",
+   "text": "Data General Nova",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Novix NC4016": [
   {
    "source": "model memory",
@@ -2678,9 +2674,7 @@
    "under": "named by claude-opus-5-6-r1; also called ST62, STMicroelectronics ST6",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "ST62xx": [
+  },
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "st62xx",

@@ -399,7 +399,7 @@
    "when": "2026-12-21"
   }
  ],
- "Setwise Boyer-Moore-Horspool": [
+ "Set Horspool": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SBMH, Set-wise Boyer-Moore-Horspool",
@@ -523,9 +523,7 @@
    "under": "named by claude-opus-5-6-r1; also called Vishkin, Vishkin's parallel string matching",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Vishkin's dueling algorithm": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called deterministic sampling, witness dueling",

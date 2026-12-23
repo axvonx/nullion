@@ -7,19 +7,17 @@
    "when": "2026-12-06"
   }
  ],
- "Acer AH101": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Acer Windows Mixed Reality Headset": [
   {
    "source": "https://vrarwiki.com/wiki/VR_HMDs",
    "text": "Acer Windows Mixed Reality Headset",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "AjnaLens AjnaXR": [
@@ -82,9 +80,7 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Atheer AiR Glasses": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Atheer",
@@ -110,6 +106,18 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called Striker II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BAE Striker, Striker II, Striker helmet",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -152,6 +160,12 @@
    "text": "Cyberface 1",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cyberface, Cyberface 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cyberface 2": [
@@ -528,28 +542,12 @@
    "when": "2026-12-22"
   }
  ],
- "Kaiser ProView": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Kaiser Electro-Optics ProView, ProView, ProView XL50",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "LEEP": [
   {
    "source": "https://xvrwiki.org/wiki/List_of_VR_headsets",
    "text": "LEEP",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "LEEP Cyberface": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Cyberface, Cyberface 2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "LG 360 VR": [
@@ -875,6 +873,12 @@
    "text": "ProView 30",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kaiser Electro-Optics ProView, ProView, ProView XL50",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ProView 50 XL": [
@@ -1096,20 +1100,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r2; also called Meta Starburst",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Striker": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called BAE Striker, Striker II, Striker helmet",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1339,9 +1329,7 @@
    "text": "Virtuality 1000CS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Virtuality Visette": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r2; also called Visette",

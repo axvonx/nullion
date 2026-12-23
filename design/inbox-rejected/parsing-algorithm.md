@@ -84,3 +84,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TAG parsing (suggested: race) — Parsing for a grammar formalism; generic name, not one algorithm.
 - coarse-to-fine parsing (suggested: race) — Pruning strategy family, not one named parsing algorithm.
 - link (suggested: heisenbug) — Scraped link text, not an algorithm.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Chu-Liu/Edmonds algorithm — Graph spanning-arborescence algorithm, not a parsing algorithm itself
+- Floyd-Evans productions — Production language notation for writing parsers, not an algorithm
+- Parser combinators — Programming technique or library style, not one named algorithm

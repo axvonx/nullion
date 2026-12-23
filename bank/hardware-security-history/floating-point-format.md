@@ -23,7 +23,6 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - Python decimal (auto)
 - BBC BASIC floating point (auto)
 - Locomotive BASIC 40-bit float (auto)
-- Microsoft Binary Floating-Point (MSFP) | MSFP (auto)
 
 ## Race condition
 - binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 | Quadruple precision | Quadruple | IEEE 754-2008 binary128 | fp128 | float128 | f128 | 128-bit floating point number | 128-bit floating point | 128-bit floating point format | 128-bit binary floating point format | Quad-precision floating-point (auto)
@@ -33,7 +32,6 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - Binary Integer Decimal | BID (auto)
 - Minifloat | Floating point Reduced precision Minifloat | Float8 | 8-bit floating point (auto)
 - E8M0 (auto)
-- binary80 (auto)
 - AMD Am9511 floating point | Am9511 (auto)
 - Atari BCD floating point (auto)
 - HP Saturn BCD float | Saturn BCD float (auto)
@@ -151,3 +149,5 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - Commodore BASIC 40-bit float (suggested: leak)
 - Commodore BASIC floating point (suggested: leak)
 - TMS320C4x 40-bit extended (suggested: heisenbug)
+- binary80 (suggested: race)
+- Microsoft Binary Floating-Point (MSFP) | MSFP (suggested: leak)

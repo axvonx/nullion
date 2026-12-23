@@ -30,7 +30,6 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - DFC (auto)
 - EPSM (auto)
 - Generic SIMD (auto)
-- Setwise Boyer-Moore-Horspool (auto)
 - Tarhio-Ukkonen (auto)
 - Ukkonen cut-off (auto)
 
@@ -49,7 +48,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Backward Oracle Matching (auto)
 - Chang-Lawler (auto)
 - Berry-Ravindran (auto)
-- Set Horspool (auto)
+- Set Horspool | Setwise Boyer-Moore-Horspool (auto)
 - Set Backward Oracle Matching | SBOM (auto)
 - Forward DAWG Matching (auto)
 - SBNDM | Simplified Backward Nondeterministic DAWG Matching (auto)
@@ -122,8 +121,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - SSEF (auto)
 - TVSBS (auto)
 - Two-Way Nondeterministic DAWG Matching (auto)
-- Vishkin's algorithm (auto)
-- Vishkin's dueling algorithm (auto)
+- Vishkin's algorithm | Vishkin's dueling algorithm (auto)
 - Weak Factor Recognition (auto)
 
 ## Bit Flip

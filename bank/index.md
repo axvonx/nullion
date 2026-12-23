@@ -326,73 +326,73 @@
 | terminal-emulator | Name a terminal emulator | languages-tools | approved | 171 | 169 | 10 |
 | test-framework | Name a test framework | languages-tools | approved | 460 | 458 | 3 |
 | testing-technique | Name a software testing technique | languages-tools | approved | 203 | 201 | 15 |
-| text-editor | Name a text editor | languages-tools | approved | 222 | 220 | 10 |
-| version-control-system | Name a version control system | languages-tools | approved | 79 | 77 | 1 |
+| text-editor | Name a text editor | languages-tools | approved | 222 | 220 | 65 |
+| version-control-system | Name a version control system | languages-tools | approved | 79 | 77 | 34 |
 | vim-command | Name a Vim command | languages-tools | draft | 687 | 686 | 4 |
 | vim-plugin | Name a Vim plugin | languages-tools | retired | 0 | 0 | 7 |
 | web-api | Name a Web API | languages-tools | draft | 183 | 182 | 2 |
-| web-framework | Name a web framework | languages-tools | approved | 257 | 256 | 4 |
-| web-server | Name a web server | languages-tools | approved | 140 | 139 | 3 |
+| web-framework | Name a web framework | languages-tools | approved | 257 | 256 | 41 |
+| web-server | Name a web server | languages-tools | approved | 140 | 139 | 30 |
 | android-permission | Name an Android permission | os-systems | draft | 0 | 0 | 0 |
 | aws-service | Name an AWS service | os-systems | draft | 237 | 236 | 8 |
 | backup-tool | Name a backup tool | os-systems | draft | 199 | 198 | 3 |
 | bgp-path-attribute | Name a BGP path attribute | os-systems | retired | 0 | 0 | 7 |
-| cache-replacement-policy | Name a cache replacement policy | os-systems | approved | 75 | 74 | 2 |
+| cache-replacement-policy | Name a cache replacement policy | os-systems | approved | 75 | 74 | 49 |
 | cdn | Name a content delivery network | os-systems | draft | 0 | 0 | 0 |
 | cpu-scheduling-algorithm | Name a CPU scheduling algorithm | os-systems | retired | 0 | 0 | 7 |
 | dhcp-option | Name a DHCP option | os-systems | retired | 0 | 0 | 7 |
 | dns-record-type | Name a DNS record type | os-systems | approved | 92 | 90 | 0 |
 | eap-method | Name an EAP method | os-systems | retired | 0 | 0 | 7 |
-| elf-section | Name an ELF section | os-systems | approved | 152 | 150 | 1 |
+| elf-section | Name an ELF section | os-systems | approved | 152 | 150 | 72 |
 | email-standard | Name an email standard or anti-spam scheme | os-systems | draft | 102 | 101 | 4 |
 | environment-variable | Name an environment variable | os-systems | draft | 172 | 171 | 5 |
 | erasure-code | Name an erasure code | os-systems | retired | 0 | 0 | 7 |
 | etc-file | Name a file in /etc | os-systems | draft | 142 | 141 | 4 |
 | executable-format | Name an executable file format | os-systems | draft | 52 | 51 | 4 |
-| filesystem | Name a filesystem | os-systems | approved | 208 | 206 | 9 |
+| filesystem | Name a filesystem | os-systems | approved | 208 | 206 | 51 |
 | http-header | Name an HTTP header | os-systems | draft | 196 | 195 | 0 |
-| http-status-code | Name an HTTP status code | os-systems | approved | 63 | 61 | 0 |
+| http-status-code | Name an HTTP status code | os-systems | approved | 63 | 61 | 1 |
 | identity-provider | Name an identity or single sign-on product | os-systems | draft | 0 | 0 | 0 |
-| ieee-802-standard | Name an IEEE 802 standard | os-systems | approved | 365 | 364 | 22 |
+| ieee-802-standard | Name an IEEE 802 standard | os-systems | approved | 365 | 364 | 57 |
 | job-scheduler | Name a job scheduler or workload manager | os-systems | draft | 66 | 65 | 5 |
-| kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 77 | 76 | 0 |
-| linux-boot-parameter | Name a Linux kernel boot parameter | os-systems | approved | 185 | 184 | 0 |
+| kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 77 | 76 | 23 |
+| linux-boot-parameter | Name a Linux kernel boot parameter | os-systems | approved | 185 | 184 | 77 |
 | linux-capability | Name a Linux capability | os-systems | approved | 41 | 40 | 0 |
-| linux-device-node | Name a Linux device node | os-systems | approved | 135 | 133 | 0 |
-| linux-errno | Name a Linux errno value | os-systems | approved | 152 | 150 | 0 |
+| linux-device-node | Name a Linux device node | os-systems | approved | 135 | 133 | 68 |
+| linux-errno | Name a Linux errno value | os-systems | approved | 152 | 150 | 2 |
 | linux-ioctl-request | Name a Linux ioctl request | os-systems | retired | 0 | 0 | 7 |
-| linux-kernel-config-option | Name a Linux kernel config option | os-systems | approved | 251 | 249 | 86 |
-| linux-kernel-thread | Name a Linux kernel thread | os-systems | approved | 78 | 77 | 0 |
-| linux-network-interface-type | Name a Linux network interface type | os-systems | approved | 68 | 67 | 0 |
-| linux-perf-event | Name a Linux perf event | os-systems | approved | 110 | 109 | 0 |
+| linux-kernel-config-option | Name a Linux kernel config option | os-systems | approved | 251 | 249 | 149 |
+| linux-kernel-thread | Name a Linux kernel thread | os-systems | approved | 78 | 77 | 45 |
+| linux-network-interface-type | Name a Linux network interface type | os-systems | approved | 68 | 67 | 29 |
+| linux-perf-event | Name a Linux perf event | os-systems | approved | 110 | 109 | 63 |
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | approved | 318 | 316 | 3 |
 | linux-system-call | Name a Linux system call | os-systems | approved | 666 | 664 | 0 |
-| linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 258 | 248 | 13 |
-| lock | Name a type of lock | os-systems | approved | 125 | 19 | 2 |
+| linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 258 | 248 | 49 |
+| lock | Name a type of lock | os-systems | approved | 125 | 19 | 63 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
 | macos-command | Name a macOS command | os-systems | draft | 0 | 0 | 0 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 130 | 129 | 4 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 96 | 94 | 4 |
 | microsoft-api | Name a Microsoft API or framework | os-systems | draft | 160 | 159 | 1 |
 | monitoring-system | Name a monitoring system | os-systems | approved | 443 | 442 | 121 |
-| network-protocol | Name a network protocol | os-systems | approved | 1303 | 1301 | 46 |
+| network-protocol | Name a network protocol | os-systems | approved | 1303 | 1301 | 81 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 3118 | 3096 | 32 |
-| routing-protocol | Name a routing protocol | os-systems | approved | 108 | 106 | 5 |
-| scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 158 | 156 | 2 |
+| routing-protocol | Name a routing protocol | os-systems | approved | 108 | 106 | 43 |
+| scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 158 | 156 | 79 |
 | self-hosted-app | Name a self-hosted app | os-systems | draft | 296 | 295 | 3 |
-| socket-address-family | Name a socket address family | os-systems | approved | 69 | 68 | 0 |
+| socket-address-family | Name a socket address family | os-systems | approved | 69 | 68 | 34 |
 | sysinternals-tool | Name a Sysinternals tool | os-systems | draft | 85 | 84 | 0 |
-| systemd-directive | Name a systemd unit directive | os-systems | approved | 506 | 505 | 1 |
-| tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 70 | 69 | 6 |
+| systemd-directive | Name a systemd unit directive | os-systems | approved | 506 | 505 | 15 |
+| tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 70 | 69 | 51 |
 | tls-extension | Name a TLS extension | os-systems | retired | 0 | 0 | 7 |
-| unix-command | Name a Unix command | os-systems | approved | 556 | 554 | 1 |
-| unix-daemon | Name a Unix daemon | os-systems | approved | 1192 | 1191 | 1 |
-| unix-shell | Name a Unix shell | os-systems | approved | 79 | 78 | 4 |
-| unix-signal | Name a Unix signal | os-systems | approved | 59 | 57 | 0 |
+| unix-command | Name a Unix command | os-systems | approved | 556 | 554 | 68 |
+| unix-daemon | Name a Unix daemon | os-systems | approved | 1192 | 1191 | 41 |
+| unix-shell | Name a Unix shell | os-systems | approved | 79 | 78 | 22 |
+| unix-signal | Name a Unix signal | os-systems | approved | 59 | 57 | 34 |
 | well-known-ip-address | Name a well-known IP address | os-systems | draft | 100 | 99 | 5 |
 | well-known-port | Name a well-known port number | os-systems | draft | 703 | 701 | 23 |
-| window-manager | Name a window manager | os-systems | approved | 146 | 144 | 7 |
+| window-manager | Name a window manager | os-systems | approved | 146 | 144 | 19 |
 | windows-bug-check | Name a Windows stop code (BSOD) | os-systems | draft | 420 | 418 | 1 |
 | windows-command | Name a Windows command | os-systems | draft | 297 | 295 | 1 |
 | windows-kernel-object-type | Name a Windows kernel object type | os-systems | retired | 0 | 0 | 7 |

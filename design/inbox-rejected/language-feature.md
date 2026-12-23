@@ -148,3 +148,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - struct Default Field Values Faulty Default Field Values (suggested: race) — Garbled merge of two section headings, not a single name
 - Synchronized / atomic (suggested: race) — Combined heading naming two constructs, not one answer
 - var and val | var val (suggested: leak) — Combined entry of two keywords; Zig has no val
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Curiously Recurring Template Pattern — Design pattern or idiom, not a language feature
+- Locally-scoped global variables — Documentation heading describing a usage pattern, not a feature name
+- Ranges library — Standard library component, not a language feature
+- String literals and Unicode code point literals — Section heading combining two things
+- Struct Naming — Documentation heading about naming, not a feature
+- Hook — Framework or programming technique, not a language construct
+- Zero-overhead principle — Design principle of C++, not a language construct or capability

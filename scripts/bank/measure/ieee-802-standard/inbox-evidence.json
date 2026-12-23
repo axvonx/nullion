@@ -250,6 +250,14 @@
    "when": "2026-12-06"
   }
  ],
+ "802.15.4ab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.15.4ab",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "802.15.4c": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
@@ -320,6 +328,14 @@
    "when": "2026-12-06"
   }
  ],
+ "802.15.4w": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.15.4w",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "802.15.4z": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
@@ -332,6 +348,20 @@
    "text": "4z",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "802.16t": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.16t",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "802.18": [
@@ -517,6 +547,26 @@
    "when": "2026-12-06"
   }
  ],
+ "802.1CBcv": [
+  {
+   "source": "url:https://1.ieee802.org/tsn/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.1CBcv",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "802.1D": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
@@ -557,6 +607,32 @@
    "text": "802.1DG-2025",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "802.1DP": [
+  {
+   "source": "url:https://1.ieee802.org/tsn/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.1DP, TSN aerospace profile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "802.1DP [ edit ]": [
@@ -935,6 +1011,14 @@
    "text": "802.1w-2001",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "802.22a": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.22a",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "802.23": [
@@ -1989,6 +2073,20 @@
    "when": "2026-12-06"
   }
  ],
+ "IEEE 802.11bq": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.11",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.11bq, Integrated Millimeter Wave",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IEEE 802.11c": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
@@ -2252,6 +2350,34 @@
    "when": "2026-12-06"
   }
  ],
+ "IEEE 802.15.10": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.15",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.15.10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.15.13": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.15",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 802.15.13",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IEEE 802.15.2": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802",
@@ -2266,6 +2392,34 @@
    "text": "IEEE 802.15.3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEEE 802.15.3c": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.15",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 802.15.3c",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.15.3d": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.15",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.15.3d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.15.5": [
@@ -2306,6 +2460,28 @@
    "when": "2026-12-06"
   }
  ],
+ "IEEE 802.15.8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.15.8, Peer Aware Communications",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.15.9": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.15",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 802.15.9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IEEE 802.16.1": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802",
@@ -2322,12 +2498,122 @@
    "when": "2026-12-06"
   }
  ],
+ "IEEE 802.16a": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IEEE 802.16a",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.16d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 802.16-2004, IEEE 802.16d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.16h": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.ieee802.org/16/published.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 802.16h",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.16j": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.ieee802.org/16/published.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 802.16j",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.16n": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.ieee802.org/16/published.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.16n",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.16p": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.ieee802.org/16/published.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.16p",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IEEE 802.17": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802",
    "text": "IEEE 802.17",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEEE 802.17b": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.17b",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.18": [
@@ -2372,6 +2658,22 @@
    "under": "Wikipedia Category:IEEE standards (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEEE 802.19.1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.19.1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.19.3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.19.3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.1ABcu-2021": [
@@ -2452,6 +2754,32 @@
    "text": "802.1AS [ edit ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEEE 802.1ASdm": [
+  {
+   "source": "url:https://1.ieee802.org/tsn/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.1ASdm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.1ASdm-2024": [
@@ -2958,6 +3286,26 @@
    "when": "2026-12-06"
   }
  ],
+ "IEEE 802.1Qcc": [
+  {
+   "source": "url:https://1.ieee802.org/tsn/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IEEE 802.1Qcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IEEE 802.1Qcc-2018": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
@@ -2972,6 +3320,66 @@
    "text": "802.1Qcd-2015",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEEE 802.1Qcz": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Congestion Isolation, IEEE 802.1Qcz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.1Qdd": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.1Qdd, Resource Allocation Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.1Qdj": [
+  {
+   "source": "url:https://1.ieee802.org/tsn/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.1Qdj",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.1aj-2009": [
@@ -3042,6 +3450,58 @@
    "text": "media-independent handover",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "IEEE 802.21.1": [
+  {
+   "source": "url:https://www.ieee802.org/21/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.21.1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.21a": [
+  {
+   "source": "url:https://www.ieee802.org/21/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.21a",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.22.1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 802.22.1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.22.2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.22.2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEEE 802.22b": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 802.22b",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.23": [
@@ -3212,6 +3672,20 @@
    "when": "2026-12-06"
   }
  ],
+ "IEEE 802.3da": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.3",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.3da",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IEEE 802.3db": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802",
@@ -3224,6 +3698,20 @@
    "text": "db",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "IEEE 802.3dd": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.3",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.3dd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.3de": [
@@ -3246,6 +3734,20 @@
    "text": "802.3df",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEEE 802.3dg": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.3",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.3dg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.3dj": [

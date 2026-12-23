@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 53,
+ "flags": [
+  {
+   "name": "Carlin-Chib product space method",
+   "v": "same",
+   "why": "Same Carlin-Chib product space method, longer form",
+   "of": "Carlin-Chib method"
+  },
+  {
+   "name": "Split-merge MCMC",
+   "v": "same",
+   "why": "Same split-merge sampler under another name",
+   "of": "Split-merge sampler"
+  }
+ ],
+ "applied": true
+}

@@ -411,14 +411,6 @@
    "when": "2026-12-21"
   }
  ],
- "Repeated squaring assumption": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called sequential squaring, time-lock puzzle assumption",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Restricted syndrome decoding": [
   {
    "source": "model memory",
@@ -455,6 +447,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called RSW assumption, repeated squaring assumption, time-lock puzzle assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sequential squaring, time-lock puzzle assumption",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -499,14 +497,6 @@
    "when": "2026-12-22"
   }
  ],
- "Supersingular Decision Diffie-Hellman": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called SSDDH",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Supersingular computational Diffie-Hellman": [
   {
    "source": "model memory",
@@ -519,6 +509,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called SSDDH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SSDDH",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

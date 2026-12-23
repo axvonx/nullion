@@ -1,0 +1,18 @@
+{
+ "since": "dfcdb507",
+ "new": 163,
+ "flags": [
+  {
+   "name": "Binary expression tree",
+   "v": "same",
+   "why": "Expression trees are binary expression trees under another name",
+   "of": "expression tree"
+  },
+  {
+   "name": "Log-structured merge tree",
+   "v": "out",
+   "why": "Storage engine design of sorted runs, not a tree graph"
+  }
+ ],
+ "applied": true
+}

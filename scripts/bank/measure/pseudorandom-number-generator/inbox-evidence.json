@@ -63,6 +63,14 @@
    "when": "2026-12-22"
   }
  ],
+ "ARS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
+   "text": "Advanced Randomization System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ARS-5": [
   {
    "source": "model memory",
@@ -82,14 +90,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AWC",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Advanced Randomization System": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
-   "text": "Advanced Randomization System",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -591,14 +591,6 @@
    "when": "2026-12-22"
   }
  ],
- "Jenkins small PRNG": [
-  {
-   "source": "https://github.com/lemire/testingRNG/source",
-   "text": "jenkinssmall",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Jenkins small fast generator": [
   {
    "source": "https://github.com/alvoskov/SmokeRand/generators",
@@ -609,6 +601,12 @@
   {
    "source": "https://github.com/alvoskov/SmokeRand/generators",
    "text": "ranval64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "jenkinssmall",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -975,14 +973,6 @@
    "when": "2026-12-22"
   }
  ],
- "MS_DRBG": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Micali-Schnorr DRBG",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "MTGP": [
   {
    "source": "model memory",
@@ -1159,6 +1149,14 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called VSL_BRNG_MT2203",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Micali-Schnorr generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Micali-Schnorr DRBG",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1782,9 +1780,7 @@
    "under": "named by claude-opus-5-5-r1; also called SUPER-DUPER",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "SuperDuper73": [
+  },
   {
    "source": "https://github.com/alvoskov/SmokeRand/generators",
    "text": "superduper73",

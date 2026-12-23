@@ -189,6 +189,12 @@
    "text": "fsr",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EASU, FSR 1, FSR1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FXAA": [
@@ -227,14 +233,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Fattal, Fattal02",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "FidelityFX Super Resolution 1": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called EASU, FSR 1, FSR1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

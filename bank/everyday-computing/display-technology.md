@@ -17,14 +17,14 @@ id: display-technology · domain: everyday-computing · status: approved
 - E Ink | Electronic paper | e-paper | Digital paper | Electronic ink | E Ink Carta | E Ink Gallery | E Ink Kaleido | E Ink Pearl | E Ink Spectra | E Ink Triton | Electric paper | Ink (auto)
 - segment display | Seven-segment display | 7-segment display (auto)
 - LED video wall | LED wall | LED video display (auto)
-- QLED | Quantum dot LED | Neo QLED (auto)
+- QLED | Quantum dot LED | Neo QLED | QD-LCD | quantum dot LCDs (auto)
 - plasma display | PDP | plasma | plasma panel | plasma display panel | Plasma screen | Plasma display screen | PDP display | Plasma panel display (auto)
 - in-plane switching | IPS | IPS LCD | AFFS | PLS | TFT IPS | In-Plane-Switching Liquid Crystal | IPS panel | IPS display | Ips monitor | PLS panel | IPS screen (auto)
 - TFT LCD | Active-matrix liquid-crystal display | thin-film transistor LCD | TFT | thin-film-transistor liquid-crystal display | AMLCD | TFT panel | TFT display | TFT screen | LCD TFT | TFT liquid-crystal display (auto)
 - quantum dot display | QD display (auto)
 - dot-matrix display | Dot matrix (auto)
 - neon segment display (auto)
-- Mini-LED (auto)
+- Mini-LED | Mini-LED backlit LCD | LCD displays with mini LED backlighting (auto)
 - LCD projection | LCD front-projection (auto)
 - Quantum dot (auto)
 - 7-segment (auto)
@@ -35,7 +35,7 @@ id: display-technology · domain: everyday-computing · status: approved
 ## Memory leak
 - Autostereoscopic display | Autostereoscopy | glasses-free 3D | glassesless 3D (auto)
 - Laser projection | Laser | laser projector (auto)
-- QD-LED | Quantum dot light-emitting diode (auto)
+- QD-LED | Quantum dot light-emitting diode | Quantum-dot LED (QD-LED) | Quantum-dot-based LEDs (auto)
 - Holographic screen (auto)
 - Laser TV | Laser color television | Laser television | Laser video display (auto)
 - Sixteen-segment display | 16-segment display (auto)
@@ -57,8 +57,6 @@ id: display-technology · domain: everyday-computing · status: approved
 - Persistence of vision display | POV display (auto)
 - Triluminos (auto)
 - Eight-segment display | 8-segment display (auto)
-- Mini-LED backlit LCD | LCD displays with mini LED backlighting (auto)
-- QD-LCD | quantum dot LCDs (auto)
 
 ## Race condition
 - split-flap display | Solari board | split-flap | flap display | Solari departure board | Flapper board | Flap display board | Flip Display | Pragotron | Split-flap sign (auto)
@@ -85,7 +83,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Autostereoscopic (auto)
 - Lenticular display | lenticular (auto)
 - Retinal projection | Retinal scanning display (auto)
-- Computer-generated holography | CGH (auto)
+- Computer-generated holography | CGH | Computer-generated holographic display | Holographic display Computer-generated (auto)
 - LCD rear-projection | LCD self-contained rear-projection (auto)
 - Spatial light modulator | SLM (auto)
 - Vane display (auto)
@@ -116,9 +114,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - QNED (auto)
 - SiPix (auto)
 - Tandem OLED (auto)
-- Computer-generated holographic display | Holographic display Computer-generated (auto)
 - Plasmonic display | Plasmonic (auto)
-- Quantum-dot LED (QD-LED) | Quantum-dot-based LEDs (auto)
 
 ## Heisenbug
 - electrowetting | EWD (auto)
@@ -178,7 +174,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Light-emitting electrochemical cell | LEC | LEEC (auto)
 - Magic lantern | lanterna magica (auto)
 - Organic light-emitting transistor | OLET (auto)
-- Thick-film dielectric electroluminescent | Thick-film dielectric electroluminescent technology (auto)
+- Thick-film dielectric electroluminescent | Thick-film dielectric electroluminescent technology | TDEL (auto)
 - Film-type patterned retarder (FPR) | Film-type patterned retarder | FPR | Film patterned retarder | Film Pattern Retarder (auto)
 - MicroTiles (auto)
 - Bistable LCD (auto)
@@ -210,7 +206,6 @@ id: display-technology · domain: everyday-computing · status: approved
 - Trivision (auto)
 - Additron tube (auto)
 - Geer tube (auto)
-- TDEL (auto)
 
 ## Bit Flip
 - Charactron

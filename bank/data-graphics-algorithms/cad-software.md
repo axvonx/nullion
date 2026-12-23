@@ -106,7 +106,7 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 - Renga | Renga Architecture (auto)
 - SOLIDS++ | SOLIDS++ [ 11 ] is developed by IntegrityWare (auto)
 - KTechLab (auto)
-- Flux.ai (auto)
+- Flux.ai | Flux (auto)
 - KOMPAS-3D | KOMPAS (auto)
 - Silvaco (auto)
 - Xpedition | Mentor Xpedition (auto)
@@ -159,7 +159,6 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 - OSLO (auto)
 - PRONTO (auto)
 - Teigha Platform | Teigha (auto)
-- Flux (auto)
 
 ## Heisenbug
 - Archimedes (auto)
@@ -328,7 +327,6 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 - Astree/Foucault2 (auto)
 - CR-2000 (auto)
 - Delta Design (auto)
-- STEPEngine (auto)
 - SolidFace (auto)
 - SteamCAD (auto)
 

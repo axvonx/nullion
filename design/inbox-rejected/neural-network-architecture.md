@@ -52,3 +52,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - gemma4_vit (suggested: race) — Specific model component from a trained model release, not an architecture family.
 - PointRend (suggested: race) — Segmentation head module added to other networks, a block part.
 - Qwen3-ViT (suggested: heisenbug) — Vision encoder of the Qwen3 model, part of a trained model.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- ANN — Generic term for neural networks overall, not a named architecture
+- Physics-informed neural networks | PINN — Training approach using a PDE-residual loss, not an architecture

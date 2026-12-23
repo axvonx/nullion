@@ -28,7 +28,6 @@ id: wiki · domain: everyday-computing · status: approved
 - GitBook (auto)
 - Encyclopedia Dramatica | ED or æ | Encyclopædia Dramatica | Encyclopaedia Dramatica | OhInternet | Edramatica (auto)
 - Uncyclopedia | Uncyc | Uncyclopaedia | Uncyclo | Uncy | Uncyclopedia, the content free encyclopedia | The content free encyclopedia (auto)
-- VimWiki (auto)
 
 ## Memory leak
 - Wikivoyage | English Wikivoyage | Wikioyage (auto)
@@ -217,7 +216,7 @@ id: wiki · domain: everyday-computing · status: approved
 - Otter Wiki (auto)
 - MojoMojo (auto)
 - WikidPad (auto)
-- Athens Research (auto)
+- Athens Research | Athens (auto)
 - Referata (auto)
 - WikiTide (auto)
 - WikiFoundry (auto)
@@ -269,7 +268,6 @@ id: wiki · domain: everyday-computing · status: approved
 - Wikmd (auto)
 - AmuseWiki (auto)
 - Archivy (auto)
-- Athens (auto)
 - IWE (auto)
 - LeafWiki (auto)
 - WiKiss (auto)

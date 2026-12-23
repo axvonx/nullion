@@ -30,3 +30,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - JSON (suggested: npe) — JSON is a data serialization format, explicitly out of scope.
 - RDF (suggested: race) — Data model framework, not a markup language
 - XPS (suggested: race) — Page description format; scope excludes page description languages
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Curl — Curl is a programming language for web apps, not a markup language

@@ -495,7 +495,7 @@
    "when": "2026-12-07"
   }
  ],
- "D-Bus wire format": [
+ "D-Bus": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called D-Bus marshalling, D-Bus marshalling format",
@@ -1824,9 +1824,7 @@
    "text": "OpenStep",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "OpenStep property list": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called ASCII plist, NeXTSTEP plist",

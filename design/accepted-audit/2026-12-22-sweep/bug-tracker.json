@@ -1,0 +1,24 @@
+{
+ "since": "dfcdb507",
+ "new": 34,
+ "flags": [
+  {
+   "name": "App::SD",
+   "v": "same",
+   "why": "App::SD is the CPAN distribution name of SD",
+   "of": "SD"
+  },
+  {
+   "name": "Simple Defects",
+   "v": "same",
+   "why": "SD stands for Simple Defects",
+   "of": "SD"
+  },
+  {
+   "name": "Prophet",
+   "v": "out",
+   "why": "Prophet is SD's replicated database framework, not a tracker itself"
+  }
+ ],
+ "applied": true
+}

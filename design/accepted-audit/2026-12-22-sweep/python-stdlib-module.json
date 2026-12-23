@@ -1,0 +1,37 @@
+{
+ "since": "dfcdb507",
+ "new": 98,
+ "flags": [
+  {
+   "name": "compression.bz2",
+   "v": "same",
+   "why": "3.14 compression.bz2 re-exports the bz2 module under a new name",
+   "of": "bz2"
+  },
+  {
+   "name": "compression.gzip",
+   "v": "same",
+   "why": "3.14 compression.gzip re-exports the gzip module under a new name",
+   "of": "gzip"
+  },
+  {
+   "name": "compression.lzma",
+   "v": "same",
+   "why": "3.14 compression.lzma re-exports the lzma module under a new name",
+   "of": "lzma"
+  },
+  {
+   "name": "compression.zlib",
+   "v": "same",
+   "why": "3.14 compression.zlib re-exports the zlib module under a new name",
+   "of": "zlib"
+  },
+  {
+   "name": "Tix",
+   "v": "same",
+   "why": "Python 2 Tix was renamed to tkinter.tix in Python 3",
+   "of": "tkinter.tix"
+  }
+ ],
+ "applied": true
+}

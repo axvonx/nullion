@@ -973,7 +973,7 @@
    "when": "2026-12-22"
   }
  ],
- "Baskervald ADF": [
+ "Baskervald": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Baskervald ADF",
@@ -1178,7 +1178,7 @@
    "when": "2026-12-22"
   }
  ],
- "Berenis ADF": [
+ "Berenis": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Berenis ADF [OTF or TTF available]",
@@ -1402,6 +1402,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Bonum Math": [
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "T e X Gyre Math Bonum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Book Antiqua": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_Microsoft_Windows",
@@ -1476,9 +1484,7 @@
    "text": "Bradley Hand Bold 14.0d0e1",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Bradley Hand ITC": [
+  },
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Bradley Hand ITC",
@@ -2731,9 +2737,7 @@
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Edwardian Script ITC": [
+  },
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Edwardian Script ITC",
@@ -2877,7 +2881,7 @@
    "when": "2026-12-22"
   }
  ],
- "Eras ITC": [
+ "Eras": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Eras ITC",
@@ -3415,9 +3419,7 @@
    "text": "French Script",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "French Script MT": [
+  },
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "French Script MT",
@@ -4379,14 +4381,6 @@
    "when": "2026-12-22"
   }
  ],
- "IPAex": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "IPAex",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ITC Beesknees": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -5095,9 +5089,7 @@
    "text": "Kurier",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Kurier [OTF or TTF available]": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Kurier [OTF or TTF available]",
@@ -8309,7 +8301,7 @@
    "when": "2026-12-22"
   }
  ],
- "Romande ADF": [
+ "Romande": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Romande ADF",
@@ -9615,7 +9607,7 @@
    "when": "2026-12-06"
   }
  ],
- "Source Serif Pro": [
+ "Source Serif 4": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Source Serif Pro Regular [OTF or TTF available]",
@@ -9911,14 +9903,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Tapir",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "TeX Gyre Bonum Math": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "T e X Gyre Math Bonum",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -10229,7 +10213,7 @@
    "when": "2026-12-22"
   }
  ],
- "Transport MT": [
+ "Transport": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Transport MT",

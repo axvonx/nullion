@@ -30,3 +30,8 @@ Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was u
 - Shader (suggested: npe) — Shader is a program type, out of scope per shading languages and shader programs.
 - Soft shadows (suggested: leak) — Generic effect; named methods like PCSS are the techniques
 - Specular reflection | specular reflections (suggested: npe) — Physical phenomenon, not a named technique
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Scanline rendering | Scanline — Visible-surface rasterization algorithm, not a shading technique
+- Volume rendering | Volumetric rendering — Broad field of rendering volume data, not a shading technique

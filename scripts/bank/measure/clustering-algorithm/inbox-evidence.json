@@ -851,20 +851,6 @@
    "when": "2026-12-07"
   }
  ],
- "ISA": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Iterative Signature Algorithm",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ISODATA": [
   {
    "source": "model memory",
@@ -914,6 +900,18 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called ISA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Iterative Signature Algorithm",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

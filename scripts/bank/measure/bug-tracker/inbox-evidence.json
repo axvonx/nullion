@@ -7,14 +7,6 @@
    "when": "2026-12-06"
   }
  ],
- "App::SD": [
-  {
-   "source": "https://dist-bugs.branchable.com/software/",
-   "text": "App::SD",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Artemis": [
   {
    "source": "model memory",
@@ -545,14 +537,6 @@
    "when": "2026-12-22"
   }
  ],
- "Prophet": [
-  {
-   "source": "https://dist-bugs.branchable.com/software/",
-   "text": "Prophet",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "PyDitz": [
   {
    "source": "https://dist-bugs.branchable.com/software/",
@@ -587,6 +571,18 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "App::SD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "Simple Defects",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sifter": [
@@ -594,14 +590,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SifterApp",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Simple Defects": [
-  {
-   "source": "https://dist-bugs.branchable.com/software/",
-   "text": "Simple Defects",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

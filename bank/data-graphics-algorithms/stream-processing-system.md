@@ -83,13 +83,12 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Microsoft StreamInsight | StreamInsight (auto)
 - Monix (auto)
 - Oracle Event Processing | OEP (auto)
-- SAP Event Stream Processor (auto)
 - Spring Cloud Data Flow | SCDF (auto)
 - TIBCO BusinessEvents | TIBCO BE (auto)
 - Timeplus (auto)
 - Timeplus Proton (auto)
 - Ververica Platform (auto)
-- SAP ESP (auto)
+- SAP ESP | SAP Event Stream Processor (auto)
 
 ## Heisenbug
 - Lossy Count Algorithm | Lossy Counting (auto)

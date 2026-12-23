@@ -85,7 +85,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - RNS multiplication | residue number system multiplication (auto)
 - Toom-2.5 | Toom-Cook-2.5 (auto)
 - Number-theoretic transform multiplication | NTT multiplication (auto)
-- Crandall's Mersenne-prime multiplication (auto)
+- Crandall's Mersenne-prime multiplication | Irrational base discrete weighted transform | IBDWT (auto)
 - Interleaved modular multiplication (auto)
 - Canonical signed digit multiplication | CSD multiplication (auto)
 - Modified Baugh–Wooley (auto)
@@ -108,7 +108,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Digit-serial multiplier (auto)
 - Finely Integrated Operand Scanning | FIOS (auto)
 - Finely Integrated Product Scanning | FIPS (auto)
-- Irrational base discrete weighted transform | IBDWT (auto)
 - Overturned-stairs tree (auto)
 
 ## Bit Flip

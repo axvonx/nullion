@@ -1,0 +1,186 @@
+{
+ "since": "dfcdb507",
+ "new": 445,
+ "flags": [
+  {
+   "name": "Defer statement",
+   "v": "same",
+   "why": "Same Zig/Go defer keyword, stated as a statement",
+   "of": "defer"
+  },
+  {
+   "name": "Definite clause grammars",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "Definite clause grammar"
+  },
+  {
+   "name": "Designated initializers",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "Designated initializer"
+  },
+  {
+   "name": "Doc comments",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "Doc comment"
+  },
+  {
+   "name": "Error set merging",
+   "v": "same",
+   "why": "Same Zig feature, gerund form",
+   "of": "Error set merge"
+  },
+  {
+   "name": "Exception handlers",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "Exception handler"
+  },
+  {
+   "name": "Atomics",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "atomic"
+  },
+  {
+   "name": "bool",
+   "v": "same",
+   "why": "Abbreviated name of the Boolean type",
+   "of": "Boolean"
+  },
+  {
+   "name": "Enumerations",
+   "v": "same",
+   "why": "Expansion of enum",
+   "of": "enum"
+  },
+  {
+   "name": "Evaluation order",
+   "v": "same",
+   "why": "Same concept, reordered wording",
+   "of": "Order of evaluation"
+  },
+  {
+   "name": "Curiously Recurring Template Pattern",
+   "v": "out",
+   "why": "Design pattern or idiom, not a language feature"
+  },
+  {
+   "name": "Flow control",
+   "v": "same",
+   "why": "Reversed wording of control flow",
+   "of": "Control flow"
+  },
+  {
+   "name": "Generalized algebraic data types",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "generalized algebraic data type"
+  },
+  {
+   "name": "If statement",
+   "v": "same",
+   "why": "The if keyword is the if statement",
+   "of": "if"
+  },
+  {
+   "name": "Integer type",
+   "v": "same",
+   "why": "Integer is the integer type",
+   "of": "Integer"
+  },
+  {
+   "name": "Linear types",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "linear type"
+  },
+  {
+   "name": "Locally-scoped global variables",
+   "v": "out",
+   "why": "Documentation heading describing a usage pattern, not a feature name"
+  },
+  {
+   "name": "Nil-coalescing operator",
+   "v": "same",
+   "why": "Swift's name for the null coalescing operator",
+   "of": "Null coalescing operator"
+  },
+  {
+   "name": "Optional type",
+   "v": "same",
+   "why": "Alternative name for the option type",
+   "of": "Option type"
+  },
+  {
+   "name": "Order of evaluation",
+   "v": "same",
+   "why": "Reworded form of evaluation order",
+   "of": "Evaluation order"
+  },
+  {
+   "name": "Promise",
+   "v": "same",
+   "why": "Singular component of futures and promises",
+   "of": "Futures and promises"
+  },
+  {
+   "name": "Ranges library",
+   "v": "out",
+   "why": "Standard library component, not a language feature"
+  },
+  {
+   "name": "Shadowing",
+   "v": "same",
+   "why": "Short form of variable shadowing",
+   "of": "Variable shadowing"
+  },
+  {
+   "name": "Slices",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "slice"
+  },
+  {
+   "name": "String literals and Unicode code point literals",
+   "v": "out",
+   "why": "Section heading combining two things"
+  },
+  {
+   "name": "Struct Naming",
+   "v": "out",
+   "why": "Documentation heading about naming, not a feature"
+  },
+  {
+   "name": "Thread-local variables",
+   "v": "same",
+   "why": "Same concept as thread-local storage",
+   "of": "Thread-local storage"
+  },
+  {
+   "name": "Hook",
+   "v": "out",
+   "why": "Framework or programming technique, not a language construct"
+  },
+  {
+   "name": "Try block",
+   "v": "same",
+   "why": "Try block is the try construct itself",
+   "of": "Try"
+  },
+  {
+   "name": "Type alias declaration",
+   "v": "same",
+   "why": "A type alias declaration is how a type alias is written",
+   "of": "Type alias"
+  },
+  {
+   "name": "Zero-overhead principle",
+   "v": "out",
+   "why": "Design principle of C++, not a language construct or capability"
+  }
+ ],
+ "applied": true
+}

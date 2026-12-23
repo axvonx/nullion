@@ -79,6 +79,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Analog": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AnalogJS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache Axis": [
   {
    "source": "https://en.wikipedia.org/wiki/Apache_Axis",
@@ -215,6 +223,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Beego": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bistro Framework": [
   {
    "source": "https://en.wikipedia.org/wiki/Bistro_Framework",
@@ -253,12 +275,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Buffalo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called gobuffalo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CSLA .NET": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
    "text": "Component-based Scalable Logical Architecture",
    "via": "authority-finds.py (web-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Camping": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Canigó": [
@@ -275,6 +319,34 @@
    "text": "Catalyst",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Caveman2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Caveman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chi": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/Go",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called go-chi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ColdBox": [
@@ -301,12 +373,40 @@
    "when": "2026-12-06"
   }
  ],
+ "CppCMS": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/C++",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Crypton": [
   {
    "source": "https://en.wikipedia.org/wiki/Crypton_%28framework%29",
    "text": "Cryptographic web framework",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cuba": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CubicWeb": [
@@ -363,12 +463,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Elysia": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/TypeScript",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ElysiaJS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ext JS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
    "text": "ExtJS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FastEndpoints": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/CSharp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:quozd/awesome-dotnet README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fast Endpoints",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fat-Free Framework": [
@@ -395,6 +529,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Fresh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FuelPHP": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
@@ -411,6 +553,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Fusebox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Geddy": [
   {
    "source": "https://github.com/jonathanong/node-frameworks",
@@ -419,12 +569,86 @@
    "when": "2026-12-06"
   }
  ],
+ "Giraffe": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/FSharp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:quozd/awesome-dotnet README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gorilla": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Gorilla toolkit, gorilla/mux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grape": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/Ruby",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Gyroscope": [
   {
    "source": "https://en.wikipedia.org/wiki/Gyroscope_%28software%29",
    "text": "Open-source web framework",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hanami": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/Ruby",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lotus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hono": [
@@ -457,6 +681,14 @@
    "text": "Web framework implementing JSF with Ajax",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Iris": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "JBoss Seam": [
@@ -507,6 +739,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Jester": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nim Jester",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kitura": [
   {
    "source": "https://en.wikipedia.org/wiki/Kitura",
@@ -531,6 +771,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Lapis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lift": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
@@ -553,6 +801,22 @@
    "text": "LoopBack",
    "via": "authority-finds.py (web-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Lumen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Luminus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MODX": [
@@ -611,6 +875,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Nancy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NancyFx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Neos Flow": [
   {
    "source": "https://en.wikipedia.org/wiki/Neos_Flow",
@@ -642,12 +914,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Nitrogen": [
+  {
+   "source": "github:h4cc/awesome-elixir README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nitrogen Web Framework",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nodal": [
   {
    "source": "https://en.wikipedia.org/wiki/Nodal_%28software%29",
    "text": "Nodal (software)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Oak": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/TypeScript",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Oak (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deno Oak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ocsigen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Eliom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Opa": [
@@ -816,6 +1130,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Qwik": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Qwik City": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QwikCity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RESTHeart": [
   {
    "source": "https://en.wikipedia.org/wiki/RESTHeart",
@@ -830,6 +1160,14 @@
    "text": "Rack",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RedwoodJS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Redwood",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Repoze": [
@@ -848,6 +1186,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Revel": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Rocket": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
@@ -856,12 +1208,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Roda": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Scalatra": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
    "text": "Scalatra",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Scotty": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Seasar": [
@@ -880,6 +1254,20 @@
    "when": "2026-12-07"
   }
  ],
+ "ServiceStack": [
+  {
+   "source": "github:quozd/awesome-dotnet README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Service Stack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shiny": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Python_(programming_language)_web_frameworks",
@@ -888,12 +1276,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Slim": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/PHP",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Slim Framework",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Snap Framework": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
    "text": "Snap",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SolidJS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Solid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SolidStart": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Solid Start",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Spring Web Flow": [
@@ -918,6 +1336,26 @@
    "text": "StrongLoop",
    "via": "authority-finds.py (web-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Suave": [
+  {
+   "source": "github:TechEmpower/FrameworkBenchmarks frameworks/FSharp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:quozd/awesome-dotnet README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Suave.io",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ToscaWidgets": [
@@ -990,6 +1428,14 @@
    "text": "WebSphere sMash",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "WebWork": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenSymphony WebWork",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Windows Communication Foundation": [

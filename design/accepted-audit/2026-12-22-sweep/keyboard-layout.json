@@ -1,0 +1,31 @@
+{
+ "since": "dfcdb507",
+ "new": 159,
+ "flags": [
+  {
+   "name": "Danish QWERTY",
+   "v": "same",
+   "why": "Danish layout is QWERTY-based; same layout under another name",
+   "of": "Danish"
+  },
+  {
+   "name": "Latin American QWERTY",
+   "v": "same",
+   "why": "Same Latin American layout under another name",
+   "of": "Latin American Spanish"
+  },
+  {
+   "name": "Norwegian QWERTY",
+   "v": "same",
+   "why": "Same Norwegian layout under another name",
+   "of": "Norwegian keyboard layout"
+  },
+  {
+   "name": "Swedish QWERTY",
+   "v": "same",
+   "why": "Swedish layout is QWERTY-based; same layout",
+   "of": "Swedish"
+  }
+ ],
+ "applied": true
+}

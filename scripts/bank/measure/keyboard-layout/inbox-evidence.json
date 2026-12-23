@@ -763,9 +763,7 @@
    "text": "Danish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Danish QWERTY": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "danish_qwerty",
@@ -1641,20 +1639,18 @@
    "when": "2026-12-06"
   }
  ],
- "Latin American QWERTY": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "latam_qwerty",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Latin American Spanish": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
    "text": "Latin American Spanish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "latam_qwerty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lisu": [
@@ -2072,14 +2068,6 @@
    "when": "2026-12-22"
   }
  ],
- "Norwegian QWERTY": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "norwegian_qwerty",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Norwegian keyboard layout": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -2092,6 +2080,12 @@
    "text": "Norwegian",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "norwegian_qwerty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Norwegian with Sami": [
@@ -2948,6 +2942,12 @@
    "text": "Swedish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "swedish_qwerty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Swedish Colemak": [
@@ -2962,14 +2962,6 @@
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "swedish_dvorak",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Swedish QWERTY": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "swedish_qwerty",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

@@ -29,7 +29,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 ## Memory leak
 - Simple precedence parser | Precedence Simple | Wirth-Weber precedence parser (auto)
 - Eisner's algorithm | Eisner parsing (auto)
-- Parser combinators (auto)
 
 ## Race condition
 - Marpa | Marpa parser | Marpa algorithm (auto)
@@ -48,7 +47,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - head-corner parsing (auto)
 - probabilistic CYK | probabilistic CKY (auto)
 - A* parsing (auto)
-- Chu-Liu/Edmonds algorithm (auto)
 - Covington's algorithm (auto)
 - SRNGLR | Scannerless right-nulled generalized LR (auto)
 - arc-eager parsing (auto)
@@ -92,7 +90,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - recursive ascent-descent parsing | recursive ascent-descent (auto)
 - weak precedence parsing (auto)
 - Bounded right context parsing | BRC parsing (auto)
-- Floyd-Evans productions (auto)
 - Lane tracing (auto)
 - NQLALR | Not quite LALR (auto)
 - Parsing with zippers (auto)

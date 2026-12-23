@@ -188,7 +188,6 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - net.netfilter.nf_conntrack_checksum (auto)
 - net.netfilter.nf_conntrack_count (auto)
 - net.netfilter.nf_conntrack_events (auto)
-- net.netfilter.nf_conntrack_helper (auto)
 - net.netfilter.nf_conntrack_log_invalid (auto)
 - net.netfilter.nf_conntrack_tcp_be_liberal (auto)
 - net.netfilter.nf_conntrack_tcp_loose (auto)

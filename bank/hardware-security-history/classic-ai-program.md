@@ -182,7 +182,7 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Boss (auto)
 - CARMEN (auto)
 - CHORAL (auto)
-- Chaff (auto)
+- Chaff | zChaff (auto)
 - DLV (auto)
 - Emily Howell (auto)
 - Eurotra (auto)
@@ -212,7 +212,6 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Yices (auto)
 - Zen (auto)
 - clasp (auto)
-- zChaff (auto)
 - POLITICS (auto)
 
 ## Heisenbug

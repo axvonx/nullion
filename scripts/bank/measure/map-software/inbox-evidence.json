@@ -275,14 +275,6 @@
    "when": "2026-12-22"
   }
  ],
- "Caliper": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
-   "text": "Caliper",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Canada Geographic Information System": [
   {
    "source": "https://en.wikipedia.org/wiki/Canada_Geographic_Information_System",
@@ -997,26 +989,6 @@
    "when": "2026-12-07"
   }
  ],
- "HOT Tasking Manager": [
-  {
-   "source": "github:osmlab/awesome-openstreetmap README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called OSM Tasking Manager, Tasking Manager",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
-   "text": "HOT Tasking Manager",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Healthsites.io": [
   {
    "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
@@ -1163,7 +1135,7 @@
    "when": "2026-12-06"
   }
  ],
- "MapLibre GL JS": [
+ "MapLibre GL": [
   {
    "source": "https://cran.r-project.org/web/views/Spatial.html",
    "text": "MapLibre GL JS",
@@ -1748,14 +1720,6 @@
    "when": "2026-12-22"
   }
  ],
- "OpenGeofiction": [
-  {
-   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
-   "text": "OpenGeofiction",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "OpenLevelUp!": [
   {
    "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
@@ -1972,7 +1936,7 @@
    "when": "2026-12-22"
   }
  ],
- "Potlatch 3": [
+ "Potlatch": [
   {
    "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
    "text": "Potlatch 3",
@@ -2165,20 +2129,6 @@
    "when": "2026-12-22"
   }
  ],
- "SCEE": [
-  {
-   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
-   "text": "SCEE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://wiki.openstreetmap.org/wiki/Editors",
-   "text": "SCEE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "SIMDIS": [
   {
    "source": "batch-01.txt line 390",
@@ -2365,6 +2315,18 @@
    "text": "StreetComplete EE",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "SCEE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "SCEE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Streetdirectory.com": [
@@ -2427,6 +2389,24 @@
   {
    "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
    "text": "Tasking Managers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:osmlab/awesome-openstreetmap README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OSM Tasking Manager, Tasking Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "HOT Tasking Manager",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2845,14 +2825,6 @@
    "when": "2026-12-22"
   }
  ],
- "geodata": [
-  {
-   "source": "https://cran.r-project.org/web/views/Spatial.html",
-   "text": "geodata",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "geogrid": [
   {
    "source": "https://cran.r-project.org/web/views/Spatial.html",
@@ -3165,14 +3137,6 @@
    "when": "2026-12-22"
   }
  ],
- "maps": [
-  {
-   "source": "https://cran.r-project.org/web/views/Spatial.html",
-   "text": "maps",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "mapsf": [
   {
    "source": "https://cran.r-project.org/web/views/Spatial.html",
@@ -3291,14 +3255,6 @@
   {
    "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
    "text": "openclimbing.org",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "opening_hours.js": [
-  {
-   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
-   "text": "opening_hours evaluation tool",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3435,14 +3391,6 @@
   {
    "source": "https://cran.r-project.org/web/views/Spatial.html",
    "text": "ramps",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "raster": [
-  {
-   "source": "https://cran.r-project.org/web/views/Spatial.html",
-   "text": "Raster",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

@@ -20,7 +20,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - GeForce GTX 16 | GeForce GTX 16 series | GTX 16 series | GeForce GTX 1650 | GeForce GTX 1630 | GeForce GTX 1650 Super | GeForce GTX 1660 Ti | GeForce GTX 1660 Super | GeForce GTX 1660 | GTX 1660 | Nvidia GeForce 16 series | Nvidia GeForce GTX 16 series | GeForce 16 | Nvidia GeForce 16 | Nvidia GeForce GTX 16 | GTX 16 | Nvidia GTX 16 | Nvidia GTX 16 series | Nvidia Geforce 16xx | Geforce 16xx | Nvidia 16 series | Nvidia 16 | GTX 1650 Super | Nvidia GeForce GTX 1650 Super | Nvidia GTX 1650 Super | Nvidia GTX 1650 | Nvidia 1650 Super | Nvidia 1650 | GeForce 16 series | GeForce GTX 1650 Max-Q | GTX 1650 Max-Q | GeForce GTX 1660 Ti Max-Q | GTX 1660 Ti Max-Q (auto)
 - GeForce RTX 20 | GeForce RTX 20 series | RTX 20 series | GeForce RTX 2060 | GeForce RTX 2060 Super | GeForce RTX 2080 Ti | GeForce RTX 2080 | GeForce RTX 2070 | GeForce RTX 2070 Super | GeForce RTX 2080 Super | RTX 2080 | 2080 | RTX 2060 | RTX 2080 Ti | GeForce RTX 2060 Max-Q | GeForce RTX 2070 Max-Q | GeForce RTX 2080 Max-Q | GeForce RTX 2070 Super Max-Q | RTX 2070 Super Max-Q | GeForce RTX 2080 Super Max-Q | RTX 2080 Super Max-Q (auto)
 - Radeon 500 | Radeon 500 series | Radeon RX 580 | RX 580 | Polaris RX 580 | AMD Radeon 500 Series | RX 500 | Radeon RX 500 series (auto)
-- Radeon HD 5000 | Radeon HD 5000 series | Radeon HD 5870 | Mobility Radeon HD 5870 | HD 5870 | ATI HD 5870 | Radeon HD 5870 Eyefinity Edition | Radeon HD 5870 Eyefinity Edition [ c ] [ 55 ] | Evergreen | Radeon 5870 | Radeon 5800 series | Ati radeon hd 5000 | ATI Radeon HD 5000 Series (auto)
+- Radeon HD 5000 | Radeon HD 5000 series | Radeon HD 5870 | Mobility Radeon HD 5870 | HD 5870 | ATI HD 5870 | Radeon HD 5870 Eyefinity Edition | Radeon HD 5870 Eyefinity Edition [ c ] [ 55 ] | Evergreen | Radeon 5870 | Radeon 5800 series | Ati radeon hd 5000 | ATI Radeon HD 5000 Series | AMD Radeon HD 5000 series | HD 5000 (auto)
 - Radeon RX 5000 | Radeon RX 5000 series | RX 5000 series | Radeon RX 5000M series | Navi | AMD Navi | Navi series | AMD Navi series | AMD Radeon 5000 line | Navi line | AMD Navi line | RX 5000 (auto)
 - Radeon RX 6000 | Radeon RX 6000 series | RX 6000 series | Radeon RX 6000M series (auto)
 - Radeon RX 7000 | Radeon RX 7000 series | RX 7000 series | Radeon RX 7000M series (auto)
@@ -261,7 +261,6 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - DEC TGA (auto)
 - NV2A (auto)
 - S3 Savage4 (auto)
-- AMD Radeon HD 5000 series | HD 5000 (auto)
 
 ## Race condition
 - NV1 | Nvidia NV1 | STG-2000 | Diamond Edge 3D (auto)
@@ -783,7 +782,6 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - AMD Instinct MI100 | MI100 (auto)
 - AMD Instinct MI210 | MI210 (auto)
 - AMD Instinct MI250 (auto)
-- AMD Radeon HD 4000 series | HD 4000 (auto)
 - Radeon Instinct MI60 | MI60 (auto)
 
 ## Heisenbug
@@ -821,7 +819,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - XGPU | Xbox XGPU | NVIDIA XGPU (auto)
 - Rage Mobility | Rage LT | Rage LT Pro | Rage Mobility 128 (auto)
 - Radeon Xpress | Radeon Xpress 200 | Radeon Xpress 1100 | Radeon Xpress X1200 (auto)
-- Radeon Sky | Radeon Sky 500 | Radeon Sky 700 | Radeon Sky 900 (auto)
+- Radeon Sky | Radeon Sky 500 | Radeon Sky 700 | Radeon Sky 900 | Radeon Sky series (auto)
 - FirePro D-Series | FirePro D300 | FirePro D500 | FirePro D700 (auto)
 - FireStream | AMD FireStream (auto)
 - Intel i752 | i752 (auto)
@@ -848,7 +846,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - GMA X3000 | Intel GMA X3000 (auto)
 - GeForce FX | GeForce FX series | GeForce 5 | GeForce 5 series | GeForce FX 5200 | GeForce FX 5800 | GeForce FX 5900 | GeForce FX 5950 Ultra | GeForce FX 5900 Ultra (auto)
 - Radeon 9000 | Radeon 9000 series | Radeon 9700 Pro | Radeon 9000 Pro | Radeon 9700 (auto)
-- Radeon HD 4000 | Radeon HD 4000 series | Radeon HD 4870 | Radeon HD 4850 | Radeon HD 4890 | Radeon HD 4870 X2 (auto)
+- Radeon HD 4000 | Radeon HD 4000 series | Radeon HD 4870 | Radeon HD 4850 | Radeon HD 4890 | Radeon HD 4870 X2 | AMD Radeon HD 4000 series | HD 4000 (auto)
 - Monochrome Display Adapter | MDA | IBM Monochrome Display Adapter | IBM MDA | Monochrome Display and Printer Adapter | MDPA | Monochrome Display Adaptor | Video mode 7 | IBM MDPA (auto)
 - Radeon 9800 Pro | Radeon 9800 | Radeon 9800 XT (auto)
 - Matrox Millennium | Millennium | Matrox Millennium II | Matrox Millennium G550 (auto)
@@ -1559,7 +1557,6 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - ramfb | RAM framebuffer (auto)
 - AMD Instinct MI300A (auto)
 - Radeon Vega Frontier Edition | Frontier (auto)
-- Radeon Sky series (auto)
 
 ## Bit Flip
 - PC Weasel 2000

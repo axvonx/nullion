@@ -54,7 +54,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Reload+Refresh (auto)
 - SpectreRewind (auto)
 - AfterImage (auto)
-- BlindSide (auto)
+- BlindSide | Speculative Probing | Speculative Probing: Hacking Blind in the Spectre Era (auto)
 - Cache Games (auto)
 - CopyCat (auto)
 - EntryBleed (auto)
@@ -146,8 +146,6 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Take A Way (auto)
 - TruSpy (auto)
 - Xlate (auto)
-- Cascade (auto)
-- Speculative Probing | Speculative Probing: Hacking Blind in the Spectre Era (auto)
 - ÆPIC Leak (auto)
 
 ## Bit Flip

@@ -59,3 +59,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - siplab (suggested: heisenbug) — Plant competition modelling, not mainly geographic software
 - spatgraphs (suggested: heisenbug) — Generic point-pattern graphs, not geographic software
 - tidycensus (suggested: race) — Census data API client; mapping is a minor feature
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Caliper — Company (maker of Maptitude, TransCAD), not a program
+- geodata — Generic category word; ambiguous as a typed answer
+- maps — Generic category word; ambiguous as a typed answer
+- OpenGeofiction — Fictional-world mapping project; scope excludes fictional maps
+- opening_hours.js | opening_hours evaluation tool — Opening-hours string parser; not geographic in purpose
+- raster — Generic data-format word; ambiguous as a typed answer

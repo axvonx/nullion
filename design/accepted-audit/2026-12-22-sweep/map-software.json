@@ -1,0 +1,61 @@
+{
+ "since": "dfcdb507",
+ "new": 243,
+ "flags": [
+  {
+   "name": "Caliper",
+   "v": "out",
+   "why": "Company (maker of Maptitude, TransCAD), not a program"
+  },
+  {
+   "name": "geodata",
+   "v": "out",
+   "why": "Generic category word; ambiguous as a typed answer"
+  },
+  {
+   "name": "HOT Tasking Manager",
+   "v": "same",
+   "why": "Same HOT Tasking Manager project",
+   "of": "Tasking Manager"
+  },
+  {
+   "name": "MapLibre GL JS",
+   "v": "same",
+   "why": "MapLibre GL is the JS library",
+   "of": "MapLibre GL"
+  },
+  {
+   "name": "maps",
+   "v": "out",
+   "why": "Generic category word; ambiguous as a typed answer"
+  },
+  {
+   "name": "OpenGeofiction",
+   "v": "out",
+   "why": "Fictional-world mapping project; scope excludes fictional maps"
+  },
+  {
+   "name": "opening_hours.js",
+   "v": "out",
+   "why": "Opening-hours string parser; not geographic in purpose"
+  },
+  {
+   "name": "Potlatch 3",
+   "v": "same",
+   "why": "Versioned form of Potlatch",
+   "of": "Potlatch"
+  },
+  {
+   "name": "raster",
+   "v": "out",
+   "why": "Generic data-format word; ambiguous as a typed answer"
+  },
+  {
+   "name": "SCEE",
+   "v": "same",
+   "why": "SCEE is the abbreviation of StreetComplete Expert Edition",
+   "of": "StreetComplete EE"
+  }
+ ],
+ "applied": true
+}

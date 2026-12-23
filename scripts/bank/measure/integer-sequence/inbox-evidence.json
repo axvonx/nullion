@@ -68,14 +68,6 @@
    "when": "2026-12-22"
   }
  ],
- "Balanced prime": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
-   "text": "Balanced prime",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Balanced primes": [
   {
    "source": "url:https://en.wikipedia.org/wiki/List_of_prime_numbers",
@@ -87,6 +79,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called balanced prime sequence",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Balanced prime",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -203,9 +201,7 @@
    "under": "named by claude-opus-5-5-r1; also called Radó's sigma function, busy beaver numbers",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Busy beaver numbers": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called busy beaver function, busy beaver sequence",
@@ -546,19 +542,17 @@
    "when": "2026-12-06"
   }
  ],
- "Elliptic pseudoprime": [
-  {
-   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
-   "text": "Elliptic Pseudoprime",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Elliptic pseudoprimes": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called elliptic pseudoprime",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "Elliptic Pseudoprime",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1469,18 +1463,16 @@
    "when": "2026-12-22"
   }
  ],
- "Poulet number": [
-  {
-   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
-   "text": "Poulet Number",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Poulet numbers": [
   {
    "source": "https://mathworld.wolfram.com/Pseudoprime.html",
    "text": "A001567",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "Poulet Number",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1517,33 +1509,17 @@
    "when": "2026-12-22"
   }
  ],
- "Prime gap": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
-   "text": "Prime gap",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Arithmetic functions",
-   "text": "Prime gap",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Prime omega function": [
-  {
-   "source": "wiki:Category:Arithmetic functions",
-   "text": "Prime omega function",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Prime omega sequence": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called number of prime factors of n, prime omega function",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Prime omega function",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1682,7 +1658,13 @@
    "when": "2026-12-22"
   }
  ],
- "Radical of an integer": [
+ "Radical of n": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
+   "text": "A007947",
+   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
   {
    "source": "wiki:Category:Arithmetic functions",
    "text": "Radical of an integer",
@@ -1694,14 +1676,6 @@
    "text": "Radical of an integer",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Radical of n": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
-   "text": "A007947",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Ramanujan primes": [
@@ -2377,6 +2351,18 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
    "text": "prime gaps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Prime gap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Prime gap",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

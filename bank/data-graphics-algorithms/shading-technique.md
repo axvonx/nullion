@@ -21,10 +21,9 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - lightmapping | lightmap | baked lighting | Precomputed lighting (auto)
 - volumetric lighting | volumetric light scattering | God rays | Volumetric light (auto)
 - color bleeding | colour bleeding (auto)
-- Microfacet model | microfacets (auto)
+- Microfacet model | microfacets | Microfacet BRDF | microfacet (auto)
 - Cube mapping (auto)
 - Ray-traced shadows (auto)
-- Stippling (auto)
 - Ray casting (auto)
 - Anisotropic shading | anisotropic (auto)
 
@@ -44,12 +43,10 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Scalable ambient obscurance | SAO (auto)
 - Screen-space subsurface scattering (auto)
 - Signed distance field global illumination | SDFGI (auto)
-- Surfel global illumination (auto)
+- Surfel global illumination | Surfels (auto)
 - Voxel ambient occlusion (auto)
-- Hardware shadow mapping | Hardware Shadow Mapping [ link removed ] (auto)
 - Logarithmic Perspective Shadow Maps | LPSM "Logarithmic" http://gamma.cs.unc.edu/LOGSM/ (auto)
 - Lumen (auto)
-- Volume rendering | Volumetric rendering (auto)
 
 ## Race condition
 - subsurface scattering | sss
@@ -60,7 +57,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - hatching | cross-hatching | tonal art maps | Cross-hatch (auto)
 - halftone shading | halftoning | Ben-Day shading (auto)
 - path tracing | Path ray tracing (auto)
-- stipple shading (auto)
+- stipple shading | Stippling (auto)
 - Phong reflection model | Phong lighting model | Phong illumination | Phong lighting | Phong reflectance | Phong Illumination Model (auto)
 - shadow volume | Stencil shadow volume | Stencil shadow volumes | Stencil shadows | Stencil shadowing (auto)
 - global illumination (auto)
@@ -74,9 +71,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Variance shadow maps | VSM (auto)
 - Percentage-closer soft shadows | PCSS (auto)
 - Christensen-Burley (auto)
-- Marschner hair model | Marschner model (auto)
-- Torrance-Sparrow model (auto)
-- Ward model (auto)
 - Decoupled shading (auto)
 - Dipole approximation (auto)
 - Distance field ambient occlusion | DFAO (auto)
@@ -90,9 +84,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Forward shadow mapping (auto)
 - Lightcuts (auto)
 - Point-based global illumination | PBGI (auto)
-- Scanline rendering | Scanline (auto)
-- Microfacet BRDF | microfacet (auto)
-- Surfels (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -101,8 +92,8 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Ashikhmin-Shirley | Ashikhmin-Shirley BRDF | Ashikhmin-Shirley shading (auto)
 - Lafortune | Lafortune BRDF | Lafortune reflectance model (auto)
 - He-Torrance-Sillion-Greenberg | HTSG BRDF | He BRDF | HTSG (auto)
-- Hapke | Hapke BRDF | Hapke reflectance model | Hapke model (auto)
-- Marschner | Marschner hair shading | Marschner BCSDF (auto)
+- Hapke | Hapke BRDF | Hapke reflectance model | Hapke model | Hapke scattering model (auto)
+- Marschner | Marschner hair shading | Marschner BCSDF | Marschner hair model | Marschner model (auto)
 - Strauss shading | Strauss reflectance model | Strauss model (auto)
 - Banks shading | Banks anisotropic shading (auto)
 - Charlie sheen | Charlie BRDF (auto)
@@ -131,9 +122,9 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - procedural shading (auto)
 - hemisphere lighting | hemispherical lighting (auto)
 - Half-Lambert | half-Lambert shading (auto)
-- Ward BRDF | Ward reflectance model | Ward shading | Ward anisotropic shading (auto)
+- Ward BRDF | Ward reflectance model | Ward shading | Ward anisotropic shading | Ward model (auto)
 - Beckmann | Beckmann distribution | Beckmann microfacet (auto)
-- Torrance-Sparrow | Torrance-Sparrow BRDF (auto)
+- Torrance-Sparrow | Torrance-Sparrow BRDF | Torrance-Sparrow model (auto)
 - Kajiya-Kay | Kajiya-Kay hair shading | Kajiya-Kay model (auto)
 - Burley diffuse | Disney diffuse (auto)
 - wrap lighting | wrap shading | wrapped diffuse (auto)
@@ -183,7 +174,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Texture-space diffusion (auto)
 - Vertex connection and merging | VCM (auto)
 - Deep Adaptive Shadow Maps | DASM "Deep Adaptive" (auto)
-- Hapke scattering model (auto)
 - Trapezoid shadow maps | TSM "Trapezoid" http://www.comp.nus.edu.sg/~tants/tsm.html (auto)
 
 ## Bit Flip
@@ -201,3 +191,4 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Oren–Nayar model (suggested: race)
 - Phong reflectance model (suggested: off-by-one)
 - Spherical harmonics (suggested: leak)
+- Hardware shadow mapping | Hardware Shadow Mapping [ link removed ] (suggested: leak)

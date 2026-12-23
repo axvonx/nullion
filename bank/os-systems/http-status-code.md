@@ -79,3 +79,6 @@ id: http-status-code · domain: os-systems · status: approved
 ## Bit Flip
 - 402 Payment Required | 402 | Payment Required
   note: 402 Payment Required was 'reserved for future use' for web payments in HTTP/1.1 (RFC 2068, 1997), and it is still marked reserved in RFC 9110 (2022), never given standard semantics.
+
+## Inbox
+- 104 Upload Resumption Supported (suggested: heisenbug)

@@ -37,6 +37,12 @@
    "text": "Almond.CSS",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "almond",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Atomic CSS": [
@@ -339,6 +345,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "cirrus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Clarity": [
@@ -381,6 +393,12 @@
    "text": "Concise CSS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "concise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cutestrap": [
@@ -665,14 +683,6 @@
    "when": "2026-12-22"
   }
  ],
- "MercuryCSS": [
-  {
-   "source": "https://github.com/dbohdan/classless-css/README.md",
-   "text": "MercuryCSS",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Mi.css": [
   {
    "source": "https://github.com/dbohdan/classless-css",
@@ -903,20 +913,18 @@
    "when": "2026-12-06"
   }
  ],
- "Stylize": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "stylize",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Stylize.css": [
   {
    "source": "https://github.com/dbohdan/classless-css",
    "text": "Stylize.css",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "stylize",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "System.css": [
@@ -1154,22 +1162,6 @@
    "when": "2026-12-22"
   }
  ],
- "almond": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "almond",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "attri": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "attri",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "attri-bright-light-green": [
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
@@ -1216,6 +1208,12 @@
    "text": "attriCSS",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "awsm.css": [
@@ -1330,20 +1328,18 @@
    "when": "2026-12-22"
   }
  ],
- "bullframe": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "bullframe",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "bullframe.css": [
   {
    "source": "https://github.com/dbohdan/classless-css",
    "text": "bullframe.css",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "bullframe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "caiuss": [
@@ -1378,14 +1374,6 @@
    "when": "2026-12-22"
   }
  ],
- "cirrus": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "cirrus",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "cleanrmd": [
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
@@ -1414,14 +1402,6 @@
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "comet",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "concise": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "concise",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1616,6 +1596,12 @@
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "mercury",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "MercuryCSS",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

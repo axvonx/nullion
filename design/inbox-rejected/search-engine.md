@@ -35,3 +35,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - DuckDuckGo and Bing (suggested: off-by-one) — Two engines in one phrase.
 - Finc (suggested: race) — Library consortium, not a search engine
 - Flandrica (suggested: race) — Search inside one digital heritage library site
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Thunderstone — Thunderstone sells enterprise site-search software (Texis, Webinator), not a public engine

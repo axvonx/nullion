@@ -189,3 +189,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Wabun Code (suggested: race) — Wabun code is Japanese Morse, an encoding, not secret writing
 - Zodiac Killer cipher (suggested: leak) — Zodiac Killer ciphers are individual messages, not a cipher system
 - VIPER (suggested: heisenbug) — VIPER is a modern NSA device, not historical cipher
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Night writing — Barbier's tactile reading system, not secret writing
+- Nyctography Lewis Carroll — Carroll's script for writing in the dark, not secret writing
+- Trevanion Cipher — A single null-cipher letter, an individual message

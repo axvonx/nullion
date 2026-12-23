@@ -69,6 +69,20 @@
    "when": "2026-12-22"
   }
  ],
+ "Arm MAP": [
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "Linaro MAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "Linaro MAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Arm Streamline": [
   {
    "source": "model memory",
@@ -453,20 +467,6 @@
    "text": "LTTng",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Linaro MAP": [
-  {
-   "source": "https://www.vi-hps.org/tools/",
-   "text": "Linaro MAP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://www.vi-hps.org/tools/tools.html",
-   "text": "Linaro MAP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Linaro Performance Reports": [

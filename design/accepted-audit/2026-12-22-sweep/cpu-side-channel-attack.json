@@ -1,0 +1,18 @@
+{
+ "since": "dfcdb507",
+ "new": 36,
+ "flags": [
+  {
+   "name": "Cascade",
+   "v": "out",
+   "why": "Cascade is a RISC-V CPU fuzzer, a testing tool, not an attack"
+  },
+  {
+   "name": "Speculative Probing",
+   "v": "same",
+   "why": "Speculative Probing is the BlindSide paper's title for the same attack",
+   "of": "BlindSide"
+  }
+ ],
+ "applied": true
+}

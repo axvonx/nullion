@@ -96,3 +96,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Tahoe (suggested: heisenbug) — Tahoe was not a Windows OS release codename.
 - Thunder (suggested: heisenbug) — Thunder was Visual Basic 1.0 codename, not Windows.
 - Wolverine (suggested: heisenbug) — TCP/IP stack for Windows for Workgroups, a component.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Windows PE | Preinstallation Environment — Preinstallation deployment environment: a component or tool, not a Windows release

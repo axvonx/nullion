@@ -129,9 +129,7 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Carlin-Chib product space method": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called product space method",
@@ -1013,20 +1011,18 @@
    "when": "2026-12-21"
   }
  ],
- "Split-merge MCMC": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Jain-Neal split-merge",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Split-merge sampler": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Jain-Neal split-merge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sticky Zig-Zag sampler": [

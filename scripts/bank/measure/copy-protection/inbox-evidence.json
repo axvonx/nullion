@@ -149,9 +149,7 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Arxan Anti-Tamper": [
+  },
   {
    "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
    "text": "Arxan Anti-Tamper",
@@ -428,6 +426,12 @@
    "text": "Cucko",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using EA Cucko DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DIVX": [
@@ -559,14 +563,6 @@
   {
    "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
    "text": "DocLoc",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "EA Cucko": [
-  {
-   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
-   "text": "games using EA Cucko DRM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -790,6 +786,12 @@
   {
    "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
    "text": "InterLok",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using PACE InterLok DRM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1043,14 +1045,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/FlexNet_Publisher",
    "text": "PACE Anti-Piracy",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "PACE InterLok": [
-  {
-   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
-   "text": "games using PACE InterLok DRM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

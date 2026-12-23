@@ -1831,14 +1831,6 @@
    "when": "2026-12-21"
   }
  ],
- "Midpoint": [
-  {
-   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
-   "text": "OrdinaryDiffEqLowOrderRK.Midpoint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "NDBLSRK124": [
   {
    "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
@@ -2627,14 +2619,6 @@
    "when": "2026-12-22"
   }
  ],
- "Ralston": [
-  {
-   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
-   "text": "OrdinaryDiffEqLowOrderRK.Ralston",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Ralston's method": [
   {
    "source": "model memory",
@@ -2651,6 +2635,12 @@
   {
    "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
    "text": "GeometricIntegratorsDiffEq.GIRalston3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Ralston",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3653,6 +3643,12 @@
   {
    "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
    "text": "GeometricIntegratorsDiffEq.GIMidpoint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Midpoint",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

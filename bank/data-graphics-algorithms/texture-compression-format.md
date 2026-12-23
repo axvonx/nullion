@@ -62,7 +62,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - CMPR | Wii CMPR (auto)
 - Morton-ordered block schemes (auto)
 - AFRC (auto)
-- XUASTC (auto)
+- XUASTC | XUASTC LDR (auto)
 - Xbox 360 DXT3A (auto)
 - CTX1 (auto)
 - DXT3A (auto)
@@ -71,7 +71,6 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - Neural Texture Block Compression (auto)
 - TREC (auto)
 - Tex4x4 (auto)
-- XUASTC LDR (auto)
 
 ## Bit Flip
 - FXT1

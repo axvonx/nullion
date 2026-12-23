@@ -346,3 +346,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - VnTeX (suggested: heisenbug) — Vietnamese language-support bundle
 - Vn T e X -nonfree (suggested: race) — Vn T e X -nonfree is a package bundle listing, not a typeface name.
 - XCharter-Math (suggested: heisenbug) — XCharter-Math is a math-support variant package, not a separate family.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- IPAex — Collection name covering IPAex Gothic and IPAex Mincho, not one family

@@ -97,50 +97,6 @@
    "when": "2026-12-06"
   }
  ],
- "APNG": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_APNG",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_APNG",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "APNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
-   "text": "APNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
-   "text": "APNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
-   "text": "APNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/AV1",
-   "text": "APNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ARRIRAW": [
   {
    "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
@@ -463,14 +419,6 @@
    "text": "AV_CODEC_ID_MMVIDEO",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Apple Animation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "Apple Animation",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Apple Graphics": [
@@ -995,7 +943,13 @@
    "when": "2026-12-07"
   }
  ],
- "Enhanced Compression Model": [
+ "Enhanced Compression Model (ECM)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "H.267 / Enhanced Compression Model",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
   {
    "source": "url:https://en.wikipedia.org/wiki/AV1",
    "under": "a list naming it",
@@ -1007,14 +961,6 @@
    "under": "named by claude-opus-5-6-r1; also called ECM",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Enhanced Compression Model (ECM)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "H.267 / Enhanced Compression Model",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "FFVHuff": [
@@ -1081,50 +1027,6 @@
    "text": "AV_CODEC_ID_GDV",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "GIF": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_GIF",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_GIF",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "GIF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
-   "text": "GIF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
-   "text": "GIF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
-   "text": "GIF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/AV1",
-   "text": "GIF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Game Boy Advance Video": [
@@ -1333,9 +1235,7 @@
    "text": "HEVC-SCC",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "HEVC (H.265)": [
+  },
   {
    "source": "wiki:Category:Video codecs",
    "text": "High Efficiency Video Coding",
@@ -1411,14 +1311,6 @@
    "when": "2026-12-07"
   }
  ],
- "IVC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AV1",
-   "text": "IVC",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "IgCodec": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -1451,14 +1343,6 @@
    "when": "2026-12-06"
   }
  ],
- "Intel Quick Sync Video": [
-  {
-   "source": "wiki:Category:Video codecs",
-   "text": "Intel Quick Sync Video",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Intel RLE": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -1473,6 +1357,12 @@
    "text": "Internet Video Coding",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "IVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JPEG 2000": [
@@ -2053,26 +1943,6 @@
    "when": "2026-12-06"
   }
  ],
- "NVENC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "NVENC",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Video codecs",
-   "text": "NVENC",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/AV1",
-   "text": "NVENC",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "NeRV": [
   {
    "source": "model memory",
@@ -2201,50 +2071,6 @@
    "when": "2026-12-07"
   }
  ],
- "PNG": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_PNG",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_PNG",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "PNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
-   "text": "PNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
-   "text": "PNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
-   "text": "PNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/AV1",
-   "text": "PNG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Pegasus PICVideo M-JPEG": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -2351,6 +2177,12 @@
    "text": "QuickTime Animation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Apple Animation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "QuickTime Graphics": [
@@ -2741,14 +2573,6 @@
    "text": "AV_CODEC_ID_SRGC",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "STANAG 4198": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "NATO STANAG 4198",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "STANAG-4591": [
@@ -3404,14 +3228,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called uvg 266",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Video Coding Engine": [
-  {
-   "source": "wiki:Category:Video codecs",
-   "text": "Video Coding Engine",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

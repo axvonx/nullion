@@ -395,32 +395,6 @@
    "when": "2026-12-22"
   }
  ],
- "Datalog": [
-  {
-   "source": "wiki:Category:Logic programming",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Datalog",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called deductive database programming",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Logic programming",
-   "text": "Datalog",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Distributed computing": [
   {
    "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
@@ -475,20 +449,18 @@
    "when": "2026-12-22"
   }
  ],
- "Grammar-oriented": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
-   "text": "Grammar-oriented",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Grammar-oriented programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Grammar-oriented_programming",
    "text": "Language-oriented programming paradigm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Grammar-oriented",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Higher-order programming": [
@@ -704,14 +676,6 @@
    "when": "2026-12-22"
   }
  ],
- "Nondeterministic": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
-   "text": "Nondeterministic",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Object-based programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
@@ -742,14 +706,6 @@
   {
    "source": "wiki:Category:Models of computation",
    "text": "FOSD origami",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "P system": [
-  {
-   "source": "wiki:Category:Models of computation",
-   "text": "P system",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -948,28 +904,6 @@
    "when": "2026-12-22"
   }
  ],
- "Quantum computing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
-   "text": "Quantum computing",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "wiki:Category:Models of computation",
-   "text": "Quantum computing",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Reflective": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
-   "text": "Reflective",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Relational model": [
   {
    "source": "wiki:Category:Models of computation",
@@ -1085,14 +1019,6 @@
    "when": "2026-12-06"
   }
  ],
- "Set-theoretic": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
-   "text": "Set-theoretic",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Shared memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
@@ -1179,14 +1105,6 @@
    "when": "2026-12-22"
   }
  ],
- "Unstructured": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
-   "text": "Non-structured",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Unstructured programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_paradigms",
@@ -1200,6 +1118,12 @@
    "under": "Wikipedia Category:Programming paradigms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Non-structured",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Visual programming": [
@@ -1264,6 +1188,52 @@
   {
    "source": "wiki:Category:Logic programming",
    "text": "Tabled logic programming",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "membrane computing": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "P system",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nondeterministic programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Nondeterministic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quantum programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
+   "text": "Quantum computing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Quantum computing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "reflective programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Reflective",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "set theoretic programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Set-theoretic",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

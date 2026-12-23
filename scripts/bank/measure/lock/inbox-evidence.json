@@ -1,10 +1,116 @@
 {
+ "AHMCS lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called adaptive HMCS lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BRAVO lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BRAVO, biased locking for reader-writer locks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Batch oplock": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/fileio/types-of-opportunistic-locks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called batch opportunistic lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Black-white bakery algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Mutual_exclusion",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called black-white bakery lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bulk update lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BU lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Burns-Lamport algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Burns-Lamport lock, one-bit algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Byte-range lock": [
+  {
+   "source": "github:torvalds/linux fs/locks.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called byte range lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "C-BO-MCS lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called C-BO-MCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chubby": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chubby lock service",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chubby lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chubby, Google Chubby",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Code locking": [
   {
    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
    "text": "Code Locking",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Consul lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Data Locking": [
@@ -15,6 +121,82 @@
    "when": "2026-12-07"
   }
  ],
+ "DistributedMutex": [
+  {
+   "source": "github:facebook/folly folly/synchronization",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called folly::DistributedMutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fenced lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FencedLock, fencing token lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "File lease": [
+  {
+   "source": "github:torvalds/linux fs/locks.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lease, lease lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Filter oplock": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/fileio/types-of-opportunistic-locks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called filter opportunistic lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Folio lock": [
+  {
+   "source": "github:torvalds/linux Documentation/filesystems/locking.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux Documentation/mm/process_addrs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux mm/rmap.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called folio_lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Funnel": [
   {
    "source": "https://en.wikipedia.org/wiki/Funnel_%28concurrent_computing%29",
@@ -23,12 +205,258 @@
    "when": "2026-12-07"
   }
  ],
+ "HCLH lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hierarchical CLH lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Index locking": [
   {
    "source": "https://en.wikipedia.org/wiki/Index_locking",
    "text": "Index locking",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Inode lock": [
+  {
+   "source": "github:torvalds/linux Documentation/mm/process_addrs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux mm/rmap.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called i_mutex, i_rwsem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "K42 lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called K42 MCS lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kernel mutex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KMUTEX, mutant",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kernel semaphore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KSEMAPHORE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kessels' algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kessels lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lamport's fast mutex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lamport fast lock, Lamport's fast mutual exclusion algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lamport's fast mutual exclusion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lamport fast mutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lockref": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCS-TP lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MCS-TP, time-published MCS lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Metadata lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MDL, MySQL metadata lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MicroLock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called folly MicroLock, folly::MicroLock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mutexee": [
+  {
+   "source": "github:multicore-locks/litl src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mutexee lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSSpinLock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OS spin lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Open file description lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OFD lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Opportunistic lock": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/fileio/types-of-opportunistic-locks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called oplock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Page table lock": [
+  {
+   "source": "github:torvalds/linux Documentation/filesystems/locking.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux Documentation/mm/process_addrs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux mm/rmap.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PTL, split page table lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RH lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RLock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called threading.RLock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RTNL lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rtnl, rtnl_lock, rtnl_mutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RWMutex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sync.RWMutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Redisson lock": [
+  {
+   "source": "github:redisson/redisson redisson/src/main/java/org/redisson",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RLock, RedissonLock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ReentrantReadWriteLock": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/concurrent/locks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called reentrant read-write lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Remote Core Locking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RCL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ricart–Agrawala algorithm": [
@@ -45,6 +473,22 @@
    "text": "Setting the Mutex's Robust Attribute",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "SRCU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sleepable RCU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ShedLock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sleeping lock": [
@@ -71,12 +515,60 @@
    "when": "2026-12-07"
   }
  ],
+ "Yang-Anderson lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yang-Anderson algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZooKeeper lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called InterProcessMutex, ZooKeeper distributed lock, ZooKeeper lock recipe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "etcd lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called concurrency.Mutex, etcd distributed lock, etcd mutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "futex": [
   {
    "source": "https://docs.kernel.org/locking/index.html",
    "text": "Lightweight PI-futexes",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "hlist_bl lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called bit-locked list",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "lck_mtx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called lck_mtx_t",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "lck_rw": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called lck_rw_t",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "local lock": [
@@ -87,12 +579,50 @@
    "when": "2026-12-06"
   }
  ],
+ "mmap_lock": [
+  {
+   "source": "github:torvalds/linux Documentation/filesystems/locking.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux Documentation/mm/process_addrs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux mm/rmap.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mmap lock, mmap_sem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "mtx_pool": [
   {
    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
    "text": "mtx_pool",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "github:freebsd/freebsd-src share/man/man9/locking.9",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mutex pool, pool mutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "mutex": [
@@ -101,6 +631,28 @@
    "text": "Generic Mutex Subsystem",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "os_unfair_lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called unfair lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "per-VMA lock": [
+  {
+   "source": "github:torvalds/linux Documentation/mm/process_addrs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VMA lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "percpu rwsem": [
@@ -119,12 +671,110 @@
    "when": "2026-12-06"
   }
  ],
+ "reader-writer spinlock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EX_SPIN_LOCK, ExAcquireSpinLockShared",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rename_lock": [
+  {
+   "source": "github:torvalds/linux Documentation/filesystems/locking.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rename lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "runqueue lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rq lock, rq->lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "schema stability lock": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sch-S, Sch-S lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "spinlock": [
   {
    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
    "text": "raw_spinlock_t",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "std::timed_mutex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called timed mutex, timed_mutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tasklist_lock": [
+  {
+   "source": "github:torvalds/linux mm/rmap.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tasklist lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "timed mutex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called std::timed_mutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tournament lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Peterson tournament, Peterson tournament lock, tournament tree lock, tree lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "turnstile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called turnstile lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "zone lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zone->lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

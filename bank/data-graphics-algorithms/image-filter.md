@@ -68,7 +68,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - Spline36 (auto)
 - Deblocking filter | Deblocking (auto)
 - cleanEdge (auto)
-- FSR (auto)
+- FSR | FidelityFX Super Resolution 1 | FSR 1 (auto)
 
 ## Race condition
 - Laplacian of Gaussian (auto)
@@ -102,7 +102,6 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - Crystallize (auto)
 - Durand bilateral tone mapping (auto)
 - Fattal tone mapping (auto)
-- FidelityFX Super Resolution 1 | FSR 1 (auto)
 - Frost filter (auto)
 - Kuan filter (auto)
 - L0 smoothing (auto)

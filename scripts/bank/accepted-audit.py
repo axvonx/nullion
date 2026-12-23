@@ -9,7 +9,8 @@ Zig's @ceil out as a function while @sin, in another group, went in.
 One Opus call per CHUNK new answers (tiered now, not at --since), beside the category's scope and every other answer
 (or, past FULL answers, the ones that share a word), names only the wrong ones:
   out   not an answer under the scope -> design/inbox-rejected/<id>.md with the reason, off the tiers
-  same  another form of one other answer -> merged into it as an alias
+  same  another form of one other answer -> merged into it as an alias; when that answer is a confirmed line, the name
+        goes to the Inbox and the alias to design/aliases/inbox-triage-proposals.md (scripts propose, the owner applies)
 Judging writes design/accepted-audit/<name>/<id>.json, to read before --apply. Only (auto) lines that are still as they
 were judged move; the owner's picks and confirmed lines never do. An unparseable or invalid reply fails the category.
 """
@@ -28,11 +29,13 @@ sys.path.insert(0, str(HERE))
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 import llm  # noqa: E402
 import pipeline as P  # noqa: E402  # pyright: ignore[reportMissingImports]
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 CHUNK = 200
 FULL = 1200
 OUT = REPO / "design" / "accepted-audit"
 REJECTED = REPO / "design" / "inbox-rejected"
+PROPOSALS = REPO / "design" / "aliases" / "inbox-triage-proposals.md"
 
 
 def tiered_at(path: pathlib.Path, commit: str) -> set[str]:
@@ -141,31 +144,43 @@ def settle(fs: list[dict]) -> list[dict]:
     return out
 
 
+def move(bank: BE.Bank, fs: list[dict]) -> tuple[list[str], list[str]]:
+    """Apply settled flags to a bank. Returns the lines for the rejected file and the aliases to propose."""
+    gone, proposed = [], []
+    for f in fs:
+        if f["v"] == "same" and bank.find(f["of"], "tiers")[1].auto:
+            bank.merge(f["of"], f["name"])
+        elif f["v"] == "same":
+            PV.to_inbox(bank, f["name"], "accepted-audit.py (the same as a confirmed line)")
+            proposed.append(f"{f['name']} -> {f['of']}")
+    for f in fs:
+        if f["v"] == "out":
+            gone.append(f"{bank.remove(f['name']).line('Inbox')} — {f['why']}")
+    return gone, proposed
+
+
 def apply(cid: str, out: pathlib.Path) -> str:
     d = json.loads((out / f"{cid}.json").read_text())
     if d.get("applied"):
         return f"{cid}: already applied"
     fs = settle(d["flags"])
     gone: list[str] = []
-
-    def change(bank):
-        for f in fs:
-            if f["v"] == "same":
-                bank.merge(f["of"], f["name"])
-        for f in fs:
-            if f["v"] == "out":
-                gone.append(f"{bank.remove(f['name']).line('Inbox')} — {f['why']}")
+    proposed: list[str] = []
 
     if fs:
-        BE.edit(cid, change, index=False)
+        (gone, proposed), _ = BE.edit(cid, lambda bank: move(bank, fs), index=False)
     if gone:
         REJECTED.mkdir(parents=True, exist_ok=True)
         rf = REJECTED / f"{cid}.md"
         head = rf.read_text() if rf.exists() else f"# Rejected from the {cid} Inbox\n"
         rf.write_text(head.rstrip("\n") + f"\n\n## {datetime.now(timezone.utc):%Y-%m-%d}, taken out of play by accepted-audit.py\n\n"
                       + "\n".join(gone) + "\n")
+    if proposed:
+        now = f"{datetime.now(timezone.utc):%Y-%m-%d}"
+        PROPOSALS.write_text(PROPOSALS.read_text().rstrip("\n") + f"\n\n## {cid} ({now}, accepted-audit)\n\n"
+                             + "\n".join(f"- {x}" for x in proposed) + "\n")
     (out / f"{cid}.json").write_text(json.dumps({**d, "applied": True}, ensure_ascii=False, indent=1) + "\n")
-    return f"{cid}: {len(gone)} out, {len(fs) - len(gone)} merged"
+    return f"{cid}: {len(gone)} out, {len(fs) - len(gone) - len(proposed)} merged, {len(proposed)} proposed for confirmed lines"
 
 
 def main() -> None:

@@ -7,6 +7,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ARINC 653 scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ARINC653, Xen ARINC653, arinc653",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Affinity scheduling": [
   {
    "source": "model memory",
@@ -21,6 +29,40 @@
    "text": "Aging",
    "via": "authority-finds.py (scheduling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "BMQ": [
+  {
+   "source": "url:https://wiki.archlinux.org/title/Kernel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BMQ scheduler, BitMap Queue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BORE": [
+  {
+   "source": "github:firelzrd/bore-scheduler README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.archlinux.org/title/Kernel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BORE scheduler, Burst-Oriented Response Enhancer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Best-fit bin packing": [
@@ -39,12 +81,100 @@
    "when": "2026-12-06"
   }
  ],
+ "Blind Equal Throughput": [
+  {
+   "source": "url:https://www.nsnam.org/docs/models/html/lte-design.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BET, BET scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CacULE": [
+  {
+   "source": "github:firelzrd/bore-scheduler README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.archlinux.org/title/Kernel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CacULE scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CapacityScheduler": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Cello": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cello disk scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clustered EDF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called C-EDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clutch scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clutch, XNU clutch, clutch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Conservative backfilling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called conservative backfill",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Continuous batching": [
+  {
+   "source": "github:xlite-dev/Awesome-LLM-Inference README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Orca, in-flight batching, iteration-level scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Core-stateless fair queueing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CSFQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Credit2": [
@@ -62,6 +192,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Deferrable server": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called deferrable server algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Drift plus penalty": [
   {
    "source": "batch-00.txt line 201",
@@ -69,6 +207,90 @@
    "under": "Wikipedia Category:Scheduling algorithms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DualQ scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sched_dualq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EASY backfilling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EASY backfill, aggressive backfilling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EDF-VD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FIOPS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FIOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FIOS flash I/O scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Factoring": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FAC, factoring self-scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fair Share Scheduler (Solaris)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastServe": [
+  {
+   "source": "github:xlite-dev/Awesome-LLM-Inference README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called skip-join MLFQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Firmament": [
+  {
+   "source": "url:https://www.cl.cam.ac.uk/research/srg/netos/camsas/blog/2016-03-09-scheduler-architectures.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Firmament scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fixed-priority preemptive": [
@@ -79,12 +301,56 @@
    "when": "2026-12-06"
   }
  ],
+ "FlashFQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Flash FQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ForkJoinPool": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Frame-based fair queueing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FFQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gandiva": [
+  {
+   "source": "github:S-Lab-System-Group/Awesome-DL-Scheduling-Papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gandiva scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gavel": [
+  {
+   "source": "github:S-Lab-System-Group/Awesome-DL-Scheduling-Papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gavel scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Generic Cell Rate Algorithm": [
@@ -95,6 +361,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Group Ratio Round Robin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GRRR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Guaranteed scheduling": [
   {
    "source": "model memory",
@@ -103,12 +377,72 @@
    "when": "2026-12-21"
   }
  ],
+ "Guided self-scheduling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GSS, OpenMP guided, guided scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hadoop Fair Scheduler": [
+  {
+   "source": "url:https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/FairScheduler.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FairScheduler, YARN Fair Scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Help-first scheduling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called help-first scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hilbert curve scheduling": [
   {
    "source": "https://en.wikipedia.org/wiki/Hilbert_curve_scheduling",
    "text": "Job scheduling method in computing",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hyper-V classic scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called classic scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interactive class": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LLREF": [
+  {
+   "source": "github:MaximeCheramy/simso simso/schedulers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called largest local remaining execution first",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Leaky bucket": [
@@ -136,12 +470,138 @@
    "when": "2026-12-07"
   }
  ],
+ "Maple": [
+  {
+   "source": "wiki:Maple (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called maple I/O scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Max-weight scheduling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MaxWeight, backpressure scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Null scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Xen null scheduler, sched_null",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Omega": [
+  {
+   "source": "url:https://www.cl.cam.ac.uk/research/srg/netos/camsas/blog/2016-03-09-scheduler-architectures.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google Omega, Omega scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PARDA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PARDA scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PD2": [
+  {
+   "source": "github:MaximeCheramy/simso simso/schedulers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PD^2, PD²",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDS": [
+  {
+   "source": "url:https://wiki.archlinux.org/title/Kernel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PDS-mq, Priority and Deadline based Skiplist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parallel depth-first scheduling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PDF scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parallel iterative matching": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PIM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Partitioned EDF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called P-EDF, PSN-EDF, partitioned earliest deadline first",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pollux": [
+  {
+   "source": "github:S-Lab-System-Group/Awesome-DL-Scheduling-Papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pollux scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Processor sharing": [
   {
    "source": "https://en.wikipedia.org/wiki/Processor_sharing",
    "text": "Form of resource sharing for tasks in computing",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Project C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Quincy": [
@@ -152,12 +612,140 @@
    "when": "2026-12-21"
   }
  ],
+ "ROW": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Anticipatory_scheduling",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/torvalds/linux/tree/v4.20/block",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Read Over Write",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RTDS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Real-Time Deferrable Server, Xen RTDS, real-time deferrable server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RUN": [
+  {
+   "source": "github:MaximeCheramy/simso simso/schedulers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:kernel/linux/Documentation/scheduler/sched-deadline.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Reduction to Uniprocessor, reduction to uniprocessor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Relaxed co-scheduling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called relaxed coscheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCAN-EDF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SCAN EDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SCHED_BATCH": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SEDF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called simple EDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Simple I/O",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SP-PIFO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called strict-priority PIFO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sarathi-Serve": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sarathi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shortest positioning time first": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SATF, SPTF, shortest access time first",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Solaris fair share scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FSS, FSS scheduling class",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Solaris fixed-priority class": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FX, FX scheduling class",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Solaris time-sharing class": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TS, TS scheduling class",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sparrow": [
@@ -168,6 +756,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Sporadic server": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SCHED_SPORADIC, sporadic server scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Staircase Deadline scheduler": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Brain_Fuck_Scheduler",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SD scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Staircase scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called staircase",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Start-time fair queueing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SFQ (start-time)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Surplus Fair Scheduling": [
   {
    "source": "model memory",
@@ -176,12 +802,56 @@
    "when": "2026-12-21"
   }
  ],
+ "TT scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TT, Task Type scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Themis": [
+  {
+   "source": "github:S-Lab-System-Group/Awesome-DL-Scheduling-Papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Themis scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Time-driven priority": [
   {
    "source": "https://en.wikipedia.org/wiki/Time-driven_priority",
    "text": "Scheduling technique in computing",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Time-sharing class": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tiresias": [
+  {
+   "source": "github:S-Lab-System-Group/Awesome-DL-Scheduling-Papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tiresias scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tokio scheduler": [
@@ -201,12 +871,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Total bandwidth server": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TBS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Transposition-driven scheduling": [
   {
    "source": "https://en.wikipedia.org/wiki/Transposition-driven_scheduling",
    "text": "Transposition-driven scheduling",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Trapezoid self-scheduling": [
+  {
+   "source": "github:llvm/llvm-project openmp/runtime/src/kmp_dispatch.cpp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TSS, trapezoidal self-scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Two-level scheduling": [
@@ -231,6 +923,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Virtual Token Counter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VTC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Windows NT thread scheduler": [
   {
    "source": "model memory",
@@ -245,6 +945,102 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Work-first": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called work-first scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xen null scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called null scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "YFQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yet another Fair Queueing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zen I/O scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called zen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dmClock": [
+  {
+   "source": "github:ceph/dmclock README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.ceph.com/en/latest/rados/configuration/mclock-config-ref/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called distributed mClock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "iSLIP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iSLIP algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mClock": [
+  {
+   "source": "github:ceph/dmclock README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.ceph.com/en/latest/rados/configuration/mclock-config-ref/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mClock scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "pFabric": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pFabric scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "scx_nest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nest, Nest scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "scx_rustland": [

@@ -1,0 +1,13 @@
+{
+ "since": "dfcdb507",
+ "new": 25,
+ "flags": [
+  {
+   "name": "Sleep in atomic context",
+   "v": "same",
+   "why": "Same kernel bug class, verb form differs",
+   "of": "Sleeping in atomic context"
+  }
+ ],
+ "applied": true
+}

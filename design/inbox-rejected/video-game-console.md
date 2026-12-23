@@ -187,3 +187,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - X68000 Z 2 (suggested: heisenbug) — X68000 is a home computer; the Z 2 is a computer remake.
 - XU Mini M (suggested: heisenbug) — Generic Linux emulation handheld; emulator devices are out.
 - XU10 (suggested: heisenbug) — Generic Linux emulation handheld; emulator devices are out.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- PocketStation — PlayStation memory card peripheral, an accessory
+- Turbo Touch 360 — Triax Turbo Touch 360 is a controller accessory

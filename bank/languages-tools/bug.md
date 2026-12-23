@@ -133,7 +133,6 @@ id: bug · domain: languages-tools · status: approved
 - Dirty read (auto)
 - Leap second bug (auto)
 - Lock inversion (auto)
-- Sleep in atomic context (auto)
 - Soft error (auto)
 - Stale closure (auto)
 - Static initialization order fiasco | SIOF (auto)
@@ -194,7 +193,7 @@ id: bug · domain: languages-tools · status: approved
 - Year 2100 problem (auto)
 - Lock convoy (auto)
 - Memory ordering bug (auto)
-- Sleeping in atomic context (auto)
+- Sleeping in atomic context | Sleep in atomic context (auto)
 - Stack clash (auto)
 - Missing memory barrier | missing memory fence (auto)
 

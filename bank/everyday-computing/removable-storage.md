@@ -51,7 +51,6 @@ id: removable-storage · domain: everyday-computing · status: approved
 - SyQuest EZFlyer | EZFlyer (auto)
 - VHD | Video High Density (auto)
 - High-Definition Versatile Multilayer Disc | HD VMD (auto)
-- Removable disk pack | Removable disk packs (auto)
 
 ## Race condition
 - Mini CD | 8cm CD | pocket CDs | pocket CD | 3" CD | Business card CD | Mini compact disc (auto)
@@ -65,7 +64,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - VideoNow (auto)
 - DIVX | DIVX disc | Digital Video Express (auto)
 - BD-XL (auto)
-- Disk pack (auto)
+- Disk pack | Removable disk pack | Removable disk packs (auto)
 - MIL-CD (auto)
 - UDO (auto)
 - VMD (auto)
@@ -92,7 +91,6 @@ id: removable-storage · domain: everyday-computing · status: approved
 - GIGAMO (auto)
 - 2-inch floppy disk | 2-inch floppy (auto)
 - Compact Floppy (auto)
-- Famicom Disk System disk card (auto)
 - GameCube game disc (auto)
 - LD-ROM (auto)
 - Mini Blu-ray Disc (auto)
@@ -169,7 +167,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - High Fidelity Pure Audio (auto)
 - PMCD (auto)
 - SD Blu-ray (auto)
-- Famicom Disk System disk (auto)
+- Famicom Disk System disk | Famicom Disk System disk card (auto)
 - RL01/RL02 (auto)
 - Thor-CD | Tandy THOR (auto)
 - Holographic Versatile Card | HVC (auto)

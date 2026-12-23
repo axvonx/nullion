@@ -1644,7 +1644,7 @@
    "when": "2026-12-07"
   }
  ],
- "DEC Multinational Character Set": [
+ "DEC MCS": [
   {
    "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
    "text": "Multinational",
@@ -1770,20 +1770,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
    "text": "GEM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Greek (ISO 8859-7)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
-   "text": "Greek",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
-   "text": "Greek",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2276,6 +2262,12 @@
    "text": "IBM Transcode",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SBT, Transcode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IBM code page 29": [
@@ -2428,7 +2420,7 @@
    "when": "2026-12-07"
   }
  ],
- "INIS 7-bit": [
+ "INIS": [
   {
    "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
    "text": "INIS 7-bit",
@@ -2576,6 +2568,18 @@
    "text": "813",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Greek",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
+   "text": "Greek",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ISO 8859-7 (Greek)": [
@@ -3011,14 +3015,6 @@
    "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
    "text": "Six-bit BCD",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Six-bit Transcode": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called SBT, Transcode",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

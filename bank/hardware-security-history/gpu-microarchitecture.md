@@ -70,7 +70,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Hollywood | Nintendo Hollywood (auto)
 - R700 | Radeon R700 (auto)
 - Arctic Islands (auto)
-- NV1 (auto)
+- NV1 | Nvidia NV1 (auto)
 - Radeon R400 | Radeon R400 series (auto)
 - ATI Rage 128 | Rage 128 (auto)
 - Riva 128 | NV3 | NVIDIA Riva 128 (auto)
@@ -106,7 +106,6 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - VideoCore VI | VideoCore 6 (auto)
 - Vortex | Vortex GPGPU (auto)
 - Vérité | Rendition Vérité (auto)
-- Nvidia NV1 (auto)
 
 ## Heisenbug
 - Evergreen | R800 (auto)

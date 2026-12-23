@@ -172,7 +172,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - WinComm (auto)
 - Kaku (auto)
 - AlphaCom (auto)
-- CBterm (auto)
+- CBterm | CBterm/C64 (auto)
 - DomTerm (auto)
 - Kuake (auto)
 - SwiftTerm (auto)
@@ -181,7 +181,6 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - NComm (auto)
 - QWS3270 (auto)
 - aixterm (auto)
-- CBterm/C64 (auto)
 - Commo (auto)
 - NCSA Telnet (auto)
 

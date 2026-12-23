@@ -24,8 +24,6 @@
  "G-Map": "grow-only map CRDT",
  "LWW-Map": "last writer wins map CRDT",
  "Merkle-CRDT": "Merkle-CRDT Merkle DAG replicated data type",
- "ORMultiMap": "Akka ORMultiMap observed-remove multimap CRDT",
- "PNCounterMap": "PN-Counter map CRDT",
  "Recursive resets map": "recursive resets map CRDT",
  "Remove-wins map": "remove wins map CRDT",
  "Flag": "flag CRDT boolean replicated data type",

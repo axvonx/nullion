@@ -29,14 +29,6 @@
    "when": "2026-12-22"
   }
  ],
- "ALE": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "ale",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "AST Metrics": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
@@ -651,6 +643,12 @@
    "text": "Codesake Dawn",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "dawnscanner",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Codety": [
@@ -803,14 +801,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "Datree",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Dawn Scanner": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "dawnscanner",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1138,14 +1128,6 @@
    "source": "https://github.com/smartbugs/smartbugs/README.md",
    "text": "Ethainter",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Ethlint": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Solium",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1512,14 +1494,6 @@
    "text": "haxe-checkstyle",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Herbie": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "herbie",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Hound CI": [
@@ -3136,9 +3110,7 @@
    "text": "Securify",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Securify2": [
+  },
   {
    "source": "https://github.com/smartbugs/smartbugs/README.md",
    "text": "Securify2",
@@ -3291,6 +3263,12 @@
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "solium",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Solium",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -4023,20 +4001,6 @@
    "text": "Weeder",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "WhiteHat Sentinel": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "WhiteHat Application Security Platform",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "WhiteHat Application Security Platform",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Why3": [

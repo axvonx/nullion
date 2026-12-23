@@ -175,7 +175,6 @@
  "net.netfilter.nf_conntrack_checksum": "Linux nf_conntrack_checksum connection tracking sysctl",
  "net.netfilter.nf_conntrack_count": "Linux nf_conntrack_count connection tracking sysctl",
  "net.netfilter.nf_conntrack_events": "Linux nf_conntrack_events connection tracking sysctl",
- "net.netfilter.nf_conntrack_helper": "Linux nf_conntrack_helper connection tracking sysctl",
  "net.netfilter.nf_conntrack_log_invalid": "Linux nf_conntrack_log_invalid connection tracking sysctl",
  "net.netfilter.nf_conntrack_tcp_be_liberal": "Linux nf_conntrack_tcp_be_liberal sysctl",
  "net.netfilter.nf_conntrack_tcp_loose": "Linux nf_conntrack_tcp_loose sysctl",

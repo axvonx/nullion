@@ -36,8 +36,6 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - G-Map (auto)
 - LWW-Map | Last-Writer-Wins Map (auto)
 - Merkle-CRDT (auto)
-- ORMultiMap (auto)
-- PNCounterMap (auto)
 - Recursive resets map (auto)
 - Remove-wins map (auto)
 - Flag (auto)

@@ -79,14 +79,6 @@
    "when": "2026-12-21"
   }
  ],
- "Bufferization": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called one-shot bufferization",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Call-pattern specialization": [
   {
    "source": "model memory",
@@ -433,14 +425,6 @@
    "when": "2026-12-07"
   }
  ],
- "Machine outlining": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called machine outliner",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Macro-fusion scheduling": [
   {
    "source": "model memory",
@@ -712,6 +696,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called function outlining, machine outliner, outlining",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called machine outliner",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

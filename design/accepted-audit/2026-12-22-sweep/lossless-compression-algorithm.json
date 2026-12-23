@@ -1,0 +1,65 @@
+{
+ "since": "dfcdb507",
+ "new": 118,
+ "flags": [
+  {
+   "name": "Apple Animation",
+   "v": "same",
+   "why": "Apple Animation is the QuickTime Animation codec",
+   "of": "QuickTime Animation"
+  },
+  {
+   "name": "CM",
+   "v": "same",
+   "why": "CM is the abbreviation of context mixing",
+   "of": "context mixing"
+  },
+  {
+   "name": "Group varint",
+   "v": "out",
+   "why": "Varint byte encoding; scope excludes varints as non-shrinking encodings"
+  },
+  {
+   "name": "MPEG-4 DST",
+   "v": "same",
+   "why": "MPEG-4 DST is Direct Stream Transfer",
+   "of": "Direct Stream Transfer"
+  },
+  {
+   "name": "Scalable Lossless Coding (SLS)",
+   "v": "same",
+   "why": "Scalable Lossless Coding is MPEG-4 SLS",
+   "of": "MPEG-4 SLS"
+  },
+  {
+   "name": "Shorten (SHN)",
+   "v": "same",
+   "why": "Same codec with its file extension added",
+   "of": "Shorten"
+  },
+  {
+   "name": "TTA True Audio",
+   "v": "same",
+   "why": "TTA is True Audio",
+   "of": "TTA"
+  },
+  {
+   "name": "unary",
+   "v": "same",
+   "why": "Same code, without the word coding",
+   "of": "unary coding"
+  },
+  {
+   "name": "WebP",
+   "v": "out",
+   "why": "Image format that is mostly lossy; WebP lossless is the algorithm"
+  },
+  {
+   "name": "Windows Media Audio Lossless",
+   "v": "same",
+   "why": "WMA Lossless is its abbreviated form",
+   "of": "WMA Lossless"
+  }
+ ],
+ "applied": true
+}

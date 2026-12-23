@@ -253,6 +253,12 @@
    "text": "ARW",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Sony Raw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AVCI": [
@@ -434,6 +440,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called ATK raster, Andrew raster",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CMU Andrew Toolkit image",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -799,9 +811,7 @@
    "under": "named by claude-opus-5-6-r1; also called Bio-Rad PIC, Biorad",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Bio-Rad confocal image (PIC)": [
+  },
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "BioRad confocal image",
@@ -944,9 +954,7 @@
    "text": "CEOS",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "CEOS SAR": [
+  },
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "SAR_CEOS",
@@ -993,14 +1001,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "CMP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CMU Andrew Toolkit image": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "CMU Andrew Toolkit image",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1090,6 +1090,12 @@
    "under": "Wikipedia Category:Computer file formats (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Corel Photo-Paint image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CR2": [
@@ -1104,6 +1110,12 @@
    "text": "CR2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Canon Raw v2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CR3": [
@@ -1129,6 +1141,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Canon CR3, Canon Raw 3",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Canon Raw v3",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1190,22 +1208,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Calamus Vector Graphic",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Canon CR2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
-   "text": "Canon Raw v2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Canon CR3": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
-   "text": "Canon Raw v3",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1302,14 +1304,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "CompuServe RLE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Corel Photo-Paint image": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "Corel Photo-Paint image",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1414,6 +1408,12 @@
    "text": "DEEP— IFF -style format used by TVPaint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IFF-DEEP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DEGAS": [
@@ -1885,6 +1885,12 @@
    "text": "image/vnd.fujixerox.edmics-mmr",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Xerox EDMICS-MMR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EDMICS RLC": [
@@ -1893,6 +1899,12 @@
    "text": "image/vnd.fujixerox.edmics-rlc",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Xerox EDMICS-RLC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EHdr (ESRI .hdr Labelled)": [
@@ -1943,9 +1955,7 @@
    "text": "ENVI",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ENVI .hdr Labelled Raster": [
+  },
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "ENVI -- ENVI .hdr Labelled Raster",
@@ -1957,14 +1967,6 @@
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "FAST",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "EPOC MBM": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "EPOC MBM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2027,9 +2029,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ERDAS IMG, HFA, IMG (ERDAS)",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "ERDAS Imagine IMG": [
+  },
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "ERDAS Imagine IMG",
@@ -2043,9 +2043,7 @@
    "text": "LAN",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ERDAS LAN/GIS": [
+  },
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "ERDAS LAN/GIS",
@@ -2311,6 +2309,18 @@
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "FaceSaver",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://netpbm.sourceforge.net/doc/directory.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FS, FaceSaver",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -3034,14 +3044,6 @@
    "text": "ief",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IFF DEEP": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "IFF-DEEP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "ILWIS Raster Map": [
@@ -4059,6 +4061,12 @@
    "text": "MAG",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MAKIchan Graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MAKI": [
@@ -4075,20 +4083,18 @@
    "when": "2026-12-22"
   }
  ],
- "MAKIchan Graphics": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "MAKIchan Graphics",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "MBM": [
   {
    "source": "https://en.wikipedia.org/wiki/MBM_%28file_format%29",
    "text": "MBM (file format)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "EPOC MBM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MCS": [
@@ -4229,6 +4235,12 @@
    "text": "MPO",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Multi-Picture Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MRC": [
@@ -4464,14 +4476,6 @@
    "when": "2026-12-22"
   }
  ],
- "Multi-Picture Format": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "Multi-Picture Format",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "NAPLPS": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -4669,14 +4673,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Raw_image_format",
    "text": ".nef .nrw",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Nintendo Wii TPL": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "Nintendo Wii TPL",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4977,6 +4973,12 @@
    "text": "PDN",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Paint.NET image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PDS": [
@@ -5027,6 +5029,12 @@
    "text": "PEF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Pentax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PEP": [
@@ -5292,6 +5300,12 @@
    "text": "PSP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PaintShop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PTG": [
@@ -5364,34 +5378,10 @@
    "when": "2026-12-22"
   }
  ],
- "Paint.NET (PDN)": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "Paint.NET image",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "PaintPro": [
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "PaintPro",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "PaintShop Pro (PSP)": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "PaintShop",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "PaintTool SAI (SAI)": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "PaintTool SAI",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5473,22 +5463,6 @@
    "when": "2026-12-22"
   }
  ],
- "Panasonic RW2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
-   "text": "Panasonic",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Panasonic RW2 (RAW)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
-   "text": ".raw .rw2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "PaperPort (MAX)": [
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
@@ -5509,14 +5483,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Pegasus PIC2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Pentax PEF": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
-   "text": "Pentax",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5725,9 +5691,7 @@
    "under": "named by claude-opus-5-6-r1; also called QRT ray tracer output",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "QRT Ray Tracer bitmap": [
+  },
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "QRT Ray Tracer bitmap",
@@ -5747,14 +5711,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "QTL",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Quake 2 texture (WAL)": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "Quake 2 Texture",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5965,6 +5921,18 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Panasonic RW2, Panasonic raw",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Panasonic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".raw .rw2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Radiance HDR": [
@@ -6029,6 +5997,12 @@
    "text": "SAI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PaintTool SAI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SAMAR Hires Interlace": [
@@ -6060,6 +6034,18 @@
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "SCR",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SCR, Spectrum screen, ZX Spectrum screen",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -6273,14 +6259,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Somera Graphic Format",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Sony ARW": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
-   "text": "Sony Raw",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6715,6 +6693,12 @@
    "under": "named by claude-opus-5-6-r1; also called GameCube TPL, Texture Palette Library",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nintendo Wii TPL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TUNDRA": [
@@ -6911,20 +6895,6 @@
    "when": "2026-12-22"
   }
  ],
- "Usenix FaceSaver": [
-  {
-   "source": "url:https://netpbm.sourceforge.net/doc/directory.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called FS, FaceSaver",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Utah RLE": [
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
@@ -7056,6 +7026,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Quake 2 texture, Quake II WAL, WAL texture",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Quake 2 Texture",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -7314,22 +7290,6 @@
    "when": "2026-12-22"
   }
  ],
- "Xerox EDMICS-MMR": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "Xerox EDMICS-MMR",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Xerox EDMICS-RLC": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "Xerox EDMICS-RLC",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Xfig": [
   {
    "source": "model memory",
@@ -7391,20 +7351,6 @@
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "ZX-Paintbrush",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "ZX Spectrum SCR": [
-  {
-   "source": "url:https://recoil.sourceforge.net/formats.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SCR, Spectrum screen, ZX Spectrum screen",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

@@ -1,0 +1,66 @@
+{
+ "since": "dfcdb507",
+ "new": 56,
+ "flags": [
+  {
+   "name": "APNG",
+   "v": "out",
+   "why": "Animated image format, not a video codec"
+  },
+  {
+   "name": "Apple Animation",
+   "v": "same",
+   "why": "Apple Animation is the QuickTime Animation codec",
+   "of": "QuickTime Animation"
+  },
+  {
+   "name": "Enhanced Compression Model",
+   "v": "same",
+   "why": "Same model, without its abbreviation",
+   "of": "Enhanced Compression Model (ECM)"
+  },
+  {
+   "name": "GIF",
+   "v": "out",
+   "why": "Image format, not a video codec"
+  },
+  {
+   "name": "HEVC (H.265)",
+   "v": "same",
+   "why": "HEVC with its H.265 alias",
+   "of": "HEVC"
+  },
+  {
+   "name": "Intel Quick Sync Video",
+   "v": "out",
+   "why": "Hardware encoding engine, not a codec"
+  },
+  {
+   "name": "IVC",
+   "v": "same",
+   "why": "IVC abbreviates Internet Video Coding",
+   "of": "Internet Video Coding"
+  },
+  {
+   "name": "NVENC",
+   "v": "out",
+   "why": "Nvidia hardware encoder, not a codec"
+  },
+  {
+   "name": "PNG",
+   "v": "out",
+   "why": "Still image format, not a video codec"
+  },
+  {
+   "name": "STANAG 4198",
+   "v": "out",
+   "why": "STANAG 4198 is the LPC-10 speech vocoder standard"
+  },
+  {
+   "name": "Video Coding Engine",
+   "v": "out",
+   "why": "AMD hardware encoder block, not a codec"
+  }
+ ],
+ "applied": true
+}

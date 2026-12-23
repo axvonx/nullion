@@ -133,7 +133,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - Subterranean 2.0 (auto)
 - TurboSHAKE (auto)
 - Twister (auto)
-- Zémor–Tillich hash (auto)
+- Zémor–Tillich hash | Zémor-Tillich hash function | The Zémor-Tillich hash function (auto)
 - bash-hash (auto)
 - Abacus | Abacus [ 4 ] [ 55 ] (auto)
 - Blender | Blender [ 30 ] [ 31 ] [ 32 ] (auto)
@@ -154,7 +154,6 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - StreamHash [ 4 ] [ 62 ] (auto)
 - TIB3 [ 27 ] (auto)
 - Tangle [ 4 ] [ 63 ] (auto)
-- Zémor-Tillich hash function | The Zémor-Tillich hash function (auto)
 
 ## Bit Flip
 - RadioGatun

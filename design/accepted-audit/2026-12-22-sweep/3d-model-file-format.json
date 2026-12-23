@@ -1,0 +1,33 @@
+{
+ "since": "dfcdb507",
+ "new": 87,
+ "flags": [
+  {
+   "name": "Exodus II",
+   "v": "same",
+   "why": "Exodus II is the Exodus mesh format under its versioned name",
+   "of": "Exodus"
+  },
+  {
+   "name": "Netgen",
+   "v": "out",
+   "why": "Mesh generator program name, not a format name"
+  },
+  {
+   "name": "tetgen",
+   "v": "out",
+   "why": "Mesh generator program name, not a format name"
+  },
+  {
+   "name": "PERMAS",
+   "v": "out",
+   "why": "Finite element software name, not a format name"
+  },
+  {
+   "name": "pbrt",
+   "v": "out",
+   "why": "Renderer program name, not a format name"
+  }
+ ],
+ "applied": true
+}

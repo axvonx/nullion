@@ -42,7 +42,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - ShiversSort (auto)
 - Glidesort (auto)
 - Radix exchange sort (auto)
-- Tree selection sort (auto)
 - Zig-zag sort (auto)
 
 ## Heisenbug
@@ -54,7 +53,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - Batcher odd–even mergesort | Batcher's odd–even mergesort | Odd-even merge sort | Batcher's odd-even merge (auto)
 - Burstsort (auto)
 - merge-insertion sort | Ford–Johnson algorithm | merge insertion | Ford–Johnson sort | Merge-insert sort (auto)
-- tournament sort (auto)
+- tournament sort | Tree selection sort (auto)
 - oscillating merge sort | oscillating sort (auto)
 - samplesort | TeraSort (auto)
 - Proxmap sort (auto)

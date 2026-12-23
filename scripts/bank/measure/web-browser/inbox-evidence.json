@@ -1124,6 +1124,12 @@
    "text": "Cheetah Browser",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "LieBaoFast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cheshire": [
@@ -1146,6 +1152,12 @@
   {
    "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
    "text": "ChromePlus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "CoolNovo",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1262,14 +1274,6 @@
   {
    "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
    "text": "CoolBrowser",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CoolNovo": [
-  {
-   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
-   "text": "CoolNovo",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1639,7 +1643,7 @@
    "when": "2026-12-06"
   }
  ],
- "DuckDuckGo Privacy Browser": [
+ "DuckDuckGo Browser": [
   {
    "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
    "text": "DuckDuckGo Privacy Browser",
@@ -1868,6 +1872,12 @@
    "text": "Firefox Lite",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Firefox Rocket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Firefox Reality": [
@@ -1886,14 +1896,6 @@
   {
    "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
    "text": "Firefox Reality",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Firefox Rocket": [
-  {
-   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
-   "text": "Firefox Rocket",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2970,14 +2972,6 @@
    "when": "2026-12-06"
   }
  ],
- "LiebaoFast": [
-  {
-   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
-   "text": "LieBaoFast",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Light": [
   {
    "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
@@ -3234,9 +3228,7 @@
    "text": "Meridian",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Meridian Browser": [
+  },
   {
    "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
    "text": "Meridian Browser",
@@ -3250,14 +3242,6 @@
    "text": "Web browser for Meta Quest devices",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Mi Browser": [
-  {
-   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
-   "text": "Mi Browser",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "MicroB": [
@@ -4332,7 +4316,7 @@
    "when": "2026-12-22"
   }
  ],
- "QtWeb Internet Browser": [
+ "QtWeb": [
   {
    "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
    "text": "QtWeb Internet Browser",
@@ -5334,9 +5318,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Thorium Browser",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Thorium Browser": [
+  },
   {
    "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
    "text": "Thorium Browser",
@@ -5876,6 +5858,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Mi Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Xiino": [

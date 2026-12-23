@@ -95,7 +95,6 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Sentinel RMS | SafeNet Sentinel RMS (auto)
 - eLicenser | Steinberg eLicenser (auto)
 - ActiveMARK (auto)
-- Arxan Anti-Tamper (auto)
 - CopyLok (auto)
 - CrypKey (auto)
 - DVDCrypt (auto)
@@ -108,7 +107,6 @@ id: copy-protection · domain: everyday-computing · status: approved
 - SoftLock (auto)
 - Ubisoft Orbit (auto)
 - Uniloc SoftAnchor | SoftAnchor (auto)
-- PACE InterLok | games using PACE InterLok DRM (auto)
 
 ## Heisenbug
 - CD-Cops | Webcops | CDDVDCops (auto)
@@ -182,7 +180,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Liquid Audio (auto)
 - Mobipocket DRM (auto)
 - Microsoft Reader DRM | MS Reader DRM (auto)
-- Arxan (auto)
+- Arxan | Arxan Anti-Tamper (auto)
 - Armadillo | Silicon Realms Armadillo (auto)
 - Key Management Service | KMS (auto)
 - Rockey | Feitian Rockey (auto)
@@ -241,7 +239,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Channelware (auto)
 - ChosenBytesCodeLock (auto)
 - CopyX (auto)
-- Cucko (auto)
+- Cucko | EA Cucko | games using EA Cucko DRM (auto)
 - DVDMoviePROTECT (auto)
 - DigiGuard (auto)
 - DiscAudit (auto)
@@ -252,7 +250,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Gefest (auto)
 - HexalockAutoLock (auto)
 - Intenium (auto)
-- InterLok (auto)
+- InterLok | PACE InterLok | games using PACE InterLok DRM (auto)
 - KeyLock (auto)
 - Macrovision.CDilla | CDilla (auto)
 - Macrovision.SafeCast | SafeCast (auto)
@@ -267,7 +265,6 @@ id: copy-protection · domain: everyday-computing · status: approved
 - WMDS (auto)
 - WTMCDProtect (auto)
 - ActControl | games using ActControl DRM (auto)
-- EA Cucko | games using EA Cucko DRM (auto)
 - GameShield IronWrap | games using GameShield IronWrap DRM (auto)
 
 ## Bit Flip

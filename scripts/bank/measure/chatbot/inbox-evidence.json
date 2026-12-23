@@ -21,6 +21,12 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Salesforce Einstein Copilot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Aider": [
@@ -493,9 +499,7 @@
    "text": "Duer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DuerOS": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Baidu DuerOS, Xiaodu",
@@ -517,14 +521,6 @@
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Einstein Copilot": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Salesforce Einstein Copilot",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Elbot": [
@@ -1441,14 +1437,6 @@
    "when": "2026-12-22"
   }
  ],
- "SparkDesk": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Xinghuo, iFlytek Spark",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Speaktoit Assistant": [
   {
    "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
@@ -1634,6 +1622,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SparkDesk, Xinghuo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Xinghuo, iFlytek Spark",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

@@ -96,7 +96,6 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Retrieval-augmented generation | RAG (auto)
 - Unikernel (auto)
 - Data fabric (auto)
-- Reflection (auto)
 - Service mesh (auto)
 
 ## Race condition
@@ -155,7 +154,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - space-based architecture | Space-based (auto)
 - LCHH architecture | Loader–Content–Handler–Handler | LCHH (auto)
 - presentation-abstraction-control | PAC (auto)
-- reflection architecture | Reflective architecture (auto)
+- reflection architecture | Reflective architecture | Reflection (auto)
 - batch sequential | Batch sequential architecture (auto)
 - forwarder-receiver (auto)
 - implicit invocation (auto)

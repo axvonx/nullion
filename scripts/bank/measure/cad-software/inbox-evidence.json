@@ -782,20 +782,18 @@
    "when": "2026-12-06"
   }
  ],
- "Flux": [
-  {
-   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
-   "text": "flux",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Flux.ai": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
    "text": "Flux.ai",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "flux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fornjot": [
@@ -1634,14 +1632,6 @@
    "text": "Structural engineering software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "STEPEngine": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
-   "text": "STEPEngine",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "STRIM": [

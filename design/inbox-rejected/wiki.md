@@ -42,3 +42,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Znote (suggested: heisenbug) — Markdown code notebook app, no wiki model.
 - hecat (suggested: heisenbug) — Tool that generates awesome-lists, not a wiki.
 - samarbeid (suggested: heisenbug) — Collaborative workflow and process tool, not a wiki.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- VimWiki — Vim plugin; the scope excludes plugins

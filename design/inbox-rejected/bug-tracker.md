@@ -35,3 +35,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Trello (suggested: leak) — Trello is a kanban board, explicitly out of scope.
 - Wrike (suggested: race) — Wrike is a generic project/task management tool, not a bug tracker.
 - git-ssb-web / git-ssb / ssb-issues (suggested: heisenbug) — Combined slash-separated entry of several tools, not a single answer.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Prophet — Prophet is SD's replicated database framework, not a tracker itself

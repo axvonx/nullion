@@ -125,3 +125,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Weak Büchi automaton (suggested: heisenbug) — Automaton type, not a paradigm.
 - Well-formed Petri net (suggested: heisenbug) — Petri net subclass, not a paradigm.
 - algebraic (suggested: race) — Vague adjective, not a paradigm name.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Datalog — A language by name; its paradigm is logic programming

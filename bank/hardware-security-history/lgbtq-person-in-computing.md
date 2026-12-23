@@ -41,7 +41,6 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Robert Yang (auto)
 - Vivienne Ming (auto)
 - danah boyd (auto)
-- Aubrey Edwards (auto)
 - Christopher Strachey (auto)
 - Emilia Schatz (auto)
 - Emma Kinema (auto)

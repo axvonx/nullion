@@ -1,0 +1,25 @@
+{
+ "since": "dfcdb507",
+ "new": 52,
+ "flags": [
+  {
+   "name": "Pause-based desync attacks",
+   "v": "same",
+   "why": "Plural form of the same attack",
+   "of": "Pause-based desync"
+  },
+  {
+   "name": "Drag-and-drop jacking",
+   "v": "same",
+   "why": "Another name for drag-and-drop clickjacking",
+   "of": "Drag-and-drop clickjacking"
+  },
+  {
+   "name": "HTTP/2 request tunnelling",
+   "v": "same",
+   "why": "Request tunnelling is essentially an HTTP/2 technique; same attack",
+   "of": "HTTP request tunnelling"
+  }
+ ],
+ "applied": true
+}

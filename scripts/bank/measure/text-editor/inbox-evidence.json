@@ -14,6 +14,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Acode": [
+  {
+   "source": "github:offa/android-foss README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://f-droid.org/en/categories/text-editor/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Acode editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AcroEdit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acro Edit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Annotate": [
+  {
+   "source": "url:https://aminet.net/text/edit",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Annotate Amiga",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Atari Assembler Editor": [
   {
    "source": "https://en.wikipedia.org/wiki/Atari_Assembler_Editor",
@@ -22,12 +64,96 @@
    "when": "2026-12-07"
   }
  ],
+ "Aurora": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Aurora (protocol)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Aurora Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlacksEditor": [
+  {
+   "source": "url:https://aminet.net/text/edit",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BED, Blacks Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Boxer": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Boxer Text Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CANDE": [
   {
    "source": "https://en.wikipedia.org/wiki/CANDE",
    "text": "Command line shell and text editor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Chime": [
+  {
+   "source": "github:jaywcjlove/awesome-mac README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:serhii-londar/open-source-mac-os-apps README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chime editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chocolat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DroidEdit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Droid Edit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "E (PC DOS)": [
@@ -44,6 +170,14 @@
    "under": "refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EDGAR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EDGAR editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EDT (Univac)": [
@@ -78,12 +212,88 @@
    "when": "2026-12-07"
   }
  ],
+ "Espresso": [
+  {
+   "source": "github:jaywcjlove/awesome-mac README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Espresso editor, MacRabbit Espresso",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Everest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Everest editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flow Control": [
+  {
+   "source": "github:rothgar/awesome-tuis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called flow, flow editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fraise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fraise editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Gummi": [
   {
    "source": "https://en.wikipedia.org/wiki/Gummi_%28software%29",
    "text": "LaTeX editor for Linux",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hidemaru Editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hidemaru Editor, 秀丸, 秀丸エディタ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISPF editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ISPF, ISPF Edit, ISPF/PDF, SPF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jota Text Editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Jota, Jota+",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jota+": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jota, Jota Plus, Jota Text Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "JotterPad": [
@@ -101,12 +311,76 @@
    "when": "2026-12-06"
   }
  ],
+ "K2Editor": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KED": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Keypad Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ki": [
+  {
+   "source": "github:rothgar/awesome-tuis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ki Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kile": [
   {
    "source": "https://en.wikipedia.org/wiki/Kile",
    "text": "TeX/LaTeX editor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Koder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Koder for Haiku",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kodex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kodex editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lem": [
@@ -140,12 +414,74 @@
    "when": "2026-12-06"
   }
  ],
+ "MIFES": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MIFES editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Macromedia HomeSite": [
   {
    "source": "https://en.wikipedia.org/wiki/Macromedia_HomeSite",
    "text": "HTML editor owned by Adobe Systems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Markor": [
+  {
+   "source": "url:https://f-droid.org/en/categories/text-editor/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mery": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mery editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Norton Editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Notepad2": [
@@ -156,12 +492,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Notepad3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pepper": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pepper editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PimNote": [
   {
    "source": "https://sourceforge.net/software/text-editors/",
    "text": "PimNote",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "QuickEdit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Quick Edit, QuickEdit Text Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RPED": [
@@ -180,6 +546,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Runestone": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Runestone Text Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SKEdit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sk Edit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SPMOL-II": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_text_editors",
@@ -188,12 +570,70 @@
    "when": "2026-12-07"
   }
  ],
+ "Sodium": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Redox Sodium",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Squircle CE": [
+  {
+   "source": "github:offa/android-foss README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://f-droid.org/en/categories/text-editor/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Squircle, Squircle IDE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StrongED": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called !StrongED, Strong ED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StyledEdit": [
+  {
+   "source": "github:haiku/haiku src/apps",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Haiku StyledEdit, Styled Edit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sysedit": [
   {
    "source": "https://en.wikipedia.org/wiki/Sysedit",
    "text": "Sysedit",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TVEDIT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TV-Edit, TVEdit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TeXShop": [
@@ -220,12 +660,86 @@
    "when": "2026-12-07"
   }
  ],
+ "Tempus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tempus Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TeraPad": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tera Pad",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Texmaker": [
   {
    "source": "https://en.wikipedia.org/wiki/Texmaker",
    "text": "Cross-platform LaTeX editor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Textastic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Textastic Code Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tincta": [
+  {
+   "source": "github:serhii-londar/open-source-mac-os-apps README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tincta Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tinypad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KolibriOS Tinypad",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Turbo Editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Turbo Text Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TurboText": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Turbo Text",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VSCodium": [
@@ -236,12 +750,64 @@
    "when": "2026-12-06"
   }
  ],
+ "WZ Editor": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WZ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Write!": [
   {
    "source": "https://en.wikipedia.org/wiki/Write%21",
    "text": "Text editor for Windows, macOS and Linux",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Wylbur": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WYLBUR, Wylbur editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called !Zap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zee": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zee editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bim": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ToaruOS bim",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "emeraldian": [
@@ -252,6 +818,14 @@
    "when": "2026-12-07"
   }
  ],
+ "hecto": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "iA Writer": [
   {
    "source": "https://en.wikipedia.org/wiki/IA_Writer",
@@ -260,12 +834,82 @@
    "when": "2026-12-07"
   }
  ],
+ "iota": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mi": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mimikaki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "qedx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multics qedx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ttt-editor": [
   {
    "source": "https://terminaltrove.com/categories/text-editors",
    "text": "ttt-editor",
    "via": "authority-finds.py (text-editor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "xi-editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called xi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xyzzy": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/テキストエディタ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Xyzzy (computing)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called xyzzy editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

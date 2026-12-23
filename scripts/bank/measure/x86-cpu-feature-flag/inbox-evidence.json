@@ -807,6 +807,14 @@
    "when": "2026-12-07"
   }
  ],
+ "PadLock": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "VIA/Zhaoxin PadLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Processor Serial Number": [
   {
    "source": "https://en.wikipedia.org/wiki/CPUID",
@@ -1066,14 +1074,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "VIA/Zhaoxin PadLock": [
-  {
-   "source": "https://en.wikipedia.org/wiki/CPUID",
-   "text": "VIA/Zhaoxin PadLock",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "VIRT_SSBD": [
@@ -1874,6 +1874,12 @@
    "text": "shadow stack",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CET shadow stack, SHSTK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "shadow_vmcs": [
@@ -1940,14 +1946,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called unrestricted guest",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "user_shstk": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called CET shadow stack, SHSTK",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

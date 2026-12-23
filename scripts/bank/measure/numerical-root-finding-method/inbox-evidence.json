@@ -333,7 +333,7 @@
    "when": "2026-12-22"
   }
  ],
- "Maehly's procedure": [
+ "Maehly's method": [
   {
    "source": "https://mathworld.wolfram.com/topics/Root-Finding.html",
    "text": "Maehly's Procedure",
@@ -469,6 +469,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Samanskii's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Shamanskii's method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Schubert's method": [
   {
    "source": "model memory",
@@ -479,14 +487,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called sparse Broyden method",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Shamanskii method": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Shamanskii's method",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

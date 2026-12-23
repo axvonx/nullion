@@ -1,4 +1,32 @@
 {
+ "53c7xx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 53c7xx=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BusLogic": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:BusLogic",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BusLogic=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "acpi_backlight": [
   {
    "source": "model memory",
@@ -15,11 +43,265 @@
    "when": "2026-12-21"
   }
  ],
+ "ad1848": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ad1848=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "adlib": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called adlib=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "aha152x": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called aha152x=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "aha1542": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called aha1542=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "aic79xx": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called aic79xx=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "aic7xxx": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called aic7xxx=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.aspm": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.audio": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.cik_support": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cik_support",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "amdgpu.dc": [
   {
    "source": "model memory",
    "under": "a simulated player's guess, called a bank gap: amdgpu.dc is a module parameter listed in the kernel's own amdgpu docs, which the scope's 'module.param when kernel docs list them' rule covers. The bank has no amdgpu.* entries, and the Accepts line (admin-guide list only) is narrower than the scope.",
    "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.dcdebugmask": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.dpm": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.gpu_recovery": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gpu_recovery",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.ppfeaturemask": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ppfeaturemask",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.runpm": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.sg_display": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "amdgpu.si_support": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called si_support",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ataflop": [
+  {
+   "source": "github:torvalds/linux Documentation/arch/m68k/kernel-options.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ataflop=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "atamouse": [
+  {
+   "source": "github:torvalds/linux Documentation/arch/m68k/kernel-options.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called atamouse=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "atascsi": [
+  {
+   "source": "github:torvalds/linux Documentation/arch/m68k/kernel-options.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called atascsi=",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -31,6 +313,20 @@
    "when": "2026-12-21"
   }
  ],
+ "aztcd": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aztcd=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "blkdevparts": [
   {
    "source": "model memory",
@@ -39,12 +335,40 @@
    "when": "2026-12-21"
   }
  ],
+ "cdu31a": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cdu31a=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "checkreqprot": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "cm206": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cm206=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "cma": [
@@ -63,12 +387,112 @@
    "when": "2026-12-21"
   }
  ],
+ "disable_timer_pin_1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "dm-mod.create": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "dm-mod.waitfor": [
+  {
+   "source": "local:src/linux-admin-guide/Documentation/admin-guide/device-mapper/dm-init.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dm_mod.waitfor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dmasound": [
+  {
+   "source": "github:torvalds/linux Documentation/arch/m68k/kernel-options.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dmasound=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fd_def_df0": [
+  {
+   "source": "github:torvalds/linux Documentation/arch/m68k/kernel-options.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fd_def_df0=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gbpages": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gscd": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gscd=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gus": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gus=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gvp11": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gvp11=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "i8042.nopnp": [
@@ -111,12 +535,124 @@
    "when": "2026-12-21"
   }
  ],
+ "ips": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ips=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "irqaffinity": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "isp16": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called isp16=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kasan.fault": [
+  {
+   "source": "github:torvalds/linux Documentation/dev-tools/kasan.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kasan.mode": [
+  {
+   "source": "github:torvalds/linux Documentation/dev-tools/kasan.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kasan.stacktrace": [
+  {
+   "source": "github:torvalds/linux Documentation/dev-tools/kasan.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kasan.vmalloc": [
+  {
+   "source": "github:torvalds/linux Documentation/dev-tools/kasan.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kfence.deferrable": [
+  {
+   "source": "github:torvalds/linux Documentation/dev-tools/kfence.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "load_ramdisk": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v4.14/Documentation/admin-guide/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called load_ramdisk=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "log_buf_len": [
@@ -135,12 +671,56 @@
    "when": "2026-12-21"
   }
  ],
+ "mcd": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called mcd=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mcdx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "md": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "md_mod.start_dirty_degraded": [
+  {
+   "source": "local:src/linux-admin-guide/Documentation/admin-guide/md.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called md-mod.start_dirty_degraded",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "md_mod.start_ro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called md-mod.start_ro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "memhp_default_state": [
@@ -159,6 +739,20 @@
    "when": "2026-12-21"
   }
  ],
+ "mpu401": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mpu401=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "mtdparts": [
   {
    "source": "model memory",
@@ -167,12 +761,52 @@
    "when": "2026-12-21"
   }
  ],
+ "no387": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "no_console_suspend": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "noapictimer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nofxsr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nogbpages": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nohpet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "noinitrd": [
@@ -191,6 +825,64 @@
    "when": "2026-12-21"
   }
  ],
+ "nomce": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nompx": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v4.14/Documentation/admin-guide/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nordrand": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v4.14/Documentation/admin-guide/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nosmep": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v4.14/Documentation/admin-guide/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "noxsaveopt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "nr_cpus": [
   {
    "source": "model memory",
@@ -207,12 +899,62 @@
    "when": "2026-12-21"
   }
  ],
+ "opl3": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called opl3=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "opl3sa2": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called opl3sa2=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "optcd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called optcd=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "page_owner": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "pas2": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pas2=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "printk.devkmsg": [
@@ -223,12 +965,142 @@
    "when": "2026-12-21"
   }
  ],
+ "prompt_ramdisk": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v4.14/Documentation/admin-guide/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called prompt_ramdisk=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "pstore_blk.blkdev": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "raid": [
+  {
+   "source": "local:src/linux-admin-guide/Documentation/admin-guide/device-mapper/dm-init.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:src/linux-admin-guide/Documentation/admin-guide/md.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called raid=noautodetect",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ramoops.ecc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ramoops.mem_address": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ramoops.mem_size": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ramoops.record_size": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "resume_offset": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "sb": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sb=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sbpcd": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sbpcd=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sim710": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sim710=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sjcd": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sjcd=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "skew_tick": [
@@ -239,12 +1111,62 @@
    "when": "2026-12-21"
   }
  ],
+ "sonycd535": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sonycd535=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "spec_rstack_overflow": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "sscape": [
+  {
+   "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sscape=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "stram_pool": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stram_pool=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "switches": [
+  {
+   "source": "github:torvalds/linux Documentation/arch/m68k/kernel-options.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called switches=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ubi.mtd": [
@@ -255,12 +1177,48 @@
    "when": "2026-12-21"
   }
  ],
+ "wd33c93": [
+  {
+   "source": "github:torvalds/linux Documentation/scsi/scsi-parameters.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called wd33c93=",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "zswap.compressor": [
+  {
+   "source": "local:src/linux-admin-guide/Documentation/admin-guide/mm/zswap.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "zswap.enabled": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "zswap.max_pool_percent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

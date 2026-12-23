@@ -2433,14 +2433,6 @@
    "when": "2026-12-06"
   }
  ],
- "HyperMegaTech Super Pocket": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Super Pocket",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "IQ301 Computer Game": [
   {
    "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
@@ -3490,14 +3482,6 @@
    "when": "2026-12-06"
   }
  ],
- "Philips Tele-Spiel ES-2201": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Tele-Spiel",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Pistol TV Game-1160": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -3562,14 +3546,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Famiclone",
    "text": "PocketFami",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "PocketStation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Evercade",
-   "text": "PocketStation",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3963,9 +3939,7 @@
    "text": "Sega Genesis Mini 2",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Sega Mega Drive Mini 2": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
    "text": "Sega Mega Drive Mini 2",
@@ -4139,6 +4113,12 @@
    "source": "https://en.wikipedia.org/wiki/Evercade",
    "text": "Super Pocket",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Super Pocket",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -5062,6 +5042,12 @@
    "text": "Tele-Spiel ES 2201",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Tele-Spiel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tele-Spiel ES 2203 Las Vegas": [
@@ -5476,20 +5462,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Famiclone",
    "text": "Turbo Game",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Turbo Touch 360": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
-   "text": "Turbo Touch 360",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Famiclone",
-   "text": "Turbo Touch 360",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

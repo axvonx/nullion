@@ -261,7 +261,13 @@
    "when": "2026-12-22"
   }
  ],
- "Fibonacci numbers": [
+ "Fibonacci sequence": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_programming",
+   "text": "Fibonacci sequence",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Dynamic_programming",
    "text": "fib",
@@ -273,14 +279,6 @@
    "text": "Fibonacci numbers",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Fibonacci sequence": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Dynamic_programming",
-   "text": "Fibonacci sequence",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Friends Pairing Problem": [
@@ -461,20 +459,18 @@
    "when": "2026-12-22"
   }
  ],
- "Longest path in a DAG": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called DAG longest path, critical path",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Longest path problem in a DAG": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DAG longest path, critical path",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Max A's using Special Keyboard": [
@@ -501,19 +497,17 @@
    "when": "2026-12-06"
   }
  ],
- "Maximum Sum Rectangle": [
-  {
-   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
-   "text": "Maximum sum rectangle",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Maximum Sum Rectangle in a 2D Matrix": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Maximum sum rectangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Maximum independent set on a tree": [
@@ -561,9 +555,7 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Minimum Insertions to Make a Palindrome": [
+  },
   {
    "source": "https://www.geeksforgeeks.org/dynamic-programming/",
    "text": "Minimum insertions for palindrome",
@@ -885,14 +877,6 @@
    "when": "2026-12-22"
   }
  ],
- "Wildcard Pattern Matching": [
-  {
-   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
-   "text": "Wildcard Pattern Matching",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Zuker algorithm": [
   {
    "source": "model memory",
@@ -939,6 +923,14 @@
    "text": "Mathematical optimization problem",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "wildcard matching": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Wildcard Pattern Matching",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

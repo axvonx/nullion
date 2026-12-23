@@ -109,7 +109,6 @@ lead: windows, windows nt
 - Windows Embedded NavReady | NavReady (auto)
 - Windows Server, version 1709 | Windows Server 1709 (auto)
 - Pocket PC (auto)
-- Windows PE | Preinstallation Environment (auto)
 - Windows 10 IoT (auto)
 - Crossbow (auto)
 - Merlin (auto)

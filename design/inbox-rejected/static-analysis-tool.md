@@ -133,3 +133,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - tslint-clean-code (suggested: heisenbug) — TSLint rule set, not a standalone tool
 - tslint-microsoft-contrib (suggested: heisenbug) — TSLint rule set, not a standalone tool
 - Zydis (suggested: heisenbug) — Zydis is an x86 disassembler library, not an analyser of bugs.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- ALE | Asynchronous Lint Engine — Vim plugin that runs other linters; an editor integration, not an analyser
+- Herbie — Floating-point expression rewriter using input sampling, not a static bug finder
+- WhiteHat Sentinel | WhiteHat Application Security Platform — WhiteHat Sentinel is mainly dynamic web scanning; the static product is Sentinel Source

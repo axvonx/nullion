@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 33,
+ "flags": [
+  {
+   "name": "D-Bus wire format",
+   "v": "same",
+   "why": "D-Bus as a serialization format is its wire format",
+   "of": "D-Bus"
+  },
+  {
+   "name": "OpenStep property list",
+   "v": "same",
+   "why": "OpenStep as a format means the OpenStep property list format",
+   "of": "OpenStep"
+  }
+ ],
+ "applied": true
+}

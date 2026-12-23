@@ -18,7 +18,6 @@
  "DFC": "DFC Direct Filter Classification string matching",
  "EPSM": "EPSM Exact Packed String Matching algorithm",
  "Generic SIMD": "Generic SIMD string matching algorithm",
- "Setwise Boyer-Moore-Horspool": "Setwise Boyer-Moore-Horspool string matching algorithm",
  "Tarhio-Ukkonen": "Tarhio-Ukkonen string matching algorithm",
  "Ukkonen cut-off": "Ukkonen cut-off string matching algorithm",
  "Apostolico-Giancarlo": "Apostolico-Giancarlo string matching algorithm",
@@ -109,7 +108,6 @@
  "TVSBS": "TVSBS string matching algorithm",
  "Two-Way Nondeterministic DAWG Matching": "Two-Way Nondeterministic DAWG Matching string matching",
  "Vishkin's algorithm": "Vishkin string matching algorithm",
- "Vishkin's dueling algorithm": "Vishkin dueling algorithm string matching",
  "Weak Factor Recognition": "Weak Factor Recognition string matching",
  "Weiner's algorithm": "Weiner suffix tree construction algorithm"
 }

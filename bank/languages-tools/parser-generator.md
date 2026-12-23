@@ -101,7 +101,6 @@ id: parser-generator · domain: languages-tools · status: approved
 - tsPEG (auto)
 - Epsilon Grammar Studio (auto)
 - MyParser (auto)
-- Syntax Improving Device (auto)
 
 ## Heisenbug
 - JetPAG | Jet Parser Auto-Generator (auto)
@@ -191,7 +190,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - Ox (auto)
 - PRECC (auto)
 - ProGrammar (auto)
-- SID (auto)
+- SID | Syntax Improving Device (auto)
 - Styx (auto)
 - XPL Analyzer (auto)
 - langcc (auto)

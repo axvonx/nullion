@@ -187,20 +187,6 @@
    "when": "2026-12-22"
   }
  ],
- "Logs": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called ocaml logs",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://pkg.go.dev/search?q=logging",
-   "text": "logs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "MinLog": [
   {
    "source": "model memory",
@@ -245,6 +231,18 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ocaml logs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://pkg.go.dev/search?q=logging",
+   "text": "logs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Pantheios": [

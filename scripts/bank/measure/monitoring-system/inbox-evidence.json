@@ -1805,20 +1805,20 @@
    "when": "2026-12-22"
   }
  ],
- "Levitate": [
-  {
-   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
-   "text": "Levitate",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Librato": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Lightstep": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "servicenow - Cloud Observability",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Link Quality at a Glance": [
@@ -1850,6 +1850,12 @@
    "source": "https://github.com/adriannovegil/awesome-observability/README.md",
    "text": "logdna",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called LogDNA",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -2029,14 +2035,6 @@
    "text": "Metrica Network Performance Reporting",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Mezmo": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r2; also called LogDNA",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Micromegas": [
@@ -2717,7 +2715,7 @@
    "when": "2026-12-22"
   }
  ],
- "Opsview Core": [
+ "Opsview": [
   {
    "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
    "text": "Opsview core",
@@ -3267,14 +3265,6 @@
    "text": "ServersCheck",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ServiceNow Cloud Observability": [
-  {
-   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
-   "text": "servicenow - Cloud Observability",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "SevOne": [
@@ -4009,14 +3999,6 @@
   {
    "source": "https://github.com/adriannovegil/awesome-observability/README.md",
    "text": "burn0",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "cAdvisor": [
-  {
-   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
-   "text": "cAdvisor",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

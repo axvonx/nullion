@@ -115,3 +115,16 @@ Scripts propose, the owner applies (2026-12-14). Each line is an Inbox line a ju
 ## bug-tracker (2026-12-23)
 
 - TicGit-ng -> TicGit
+
+## computational-geometry-algorithm (2026-12-23, accepted-audit)
+
+- Chazelle's linear-time polygon triangulation -> Chazelle's triangulation
+
+## floating-point-format (2026-12-23, accepted-audit)
+
+- binary80 -> x87 extended
+- Microsoft Binary Floating-Point (MSFP) -> Microsoft Binary Format
+
+## shading-technique (2026-12-23, accepted-audit)
+
+- Hardware shadow mapping -> shadow mapping

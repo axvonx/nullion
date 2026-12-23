@@ -79,14 +79,6 @@
    "when": "2026-12-06"
   }
  ],
- "Chu-Liu/Edmonds algorithm": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Chu-Liu-Edmonds, Edmonds' algorithm, MST parsing, maximum spanning tree parsing",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Covington's algorithm": [
   {
    "source": "model memory",
@@ -107,14 +99,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Eisner algorithm, Eisner parsing",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Floyd-Evans productions": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Floyd productions, Floyd-Evans production language, production language parsing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -352,26 +336,6 @@
    "source": "https://en.wikipedia.org/wiki/Parser_combinator",
    "text": "Combinator",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Parser combinators": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Parser_combinator",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://matt.might.net/articles/parsing-with-derivatives/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called combinator parsing, parser combinator",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

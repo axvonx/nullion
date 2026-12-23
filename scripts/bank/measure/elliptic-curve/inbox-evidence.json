@@ -245,6 +245,24 @@
    "text": "0x00,0x24",
    "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "github:J08nY/std-curves gost/curves.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc4357",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CryptoPro-B, GostR3410-2001-CryptoPro-B",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GC256D": [
@@ -253,6 +271,24 @@
    "text": "0x00,0x25",
    "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "github:J08nY/std-curves gost/curves.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc4357",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CryptoPro-C, GostR3410-2001-CryptoPro-C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GC512A": [
@@ -261,6 +297,12 @@
    "text": "0x00,0x26",
    "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gost_512A, tc26-512-A, tc26-gost-3410-12-512-paramSetA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GC512B": [
@@ -269,6 +311,12 @@
    "text": "0x00,0x27",
    "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called tc26-512-B",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GC512C": [
@@ -277,6 +325,18 @@
    "text": "0x00,0x28",
    "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "github:J08nY/std-curves gost/curves.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tc26-gost-3410-12-512-paramSetC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GLS254": [
@@ -467,6 +527,26 @@
    "when": "2026-12-22"
   }
  ],
+ "P-224": [
+  {
+   "source": "github:J08nY/std-curves wtls/curves.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:openssl/openssl crypto/ec/ec_curve.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WTLS curve 12, wtls12",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SM2": [
   {
    "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
@@ -647,82 +727,12 @@
    "when": "2026-12-21"
   }
  ],
- "id-GostR3410-2001-CryptoPro-B-ParamSet": [
-  {
-   "source": "github:J08nY/std-curves gost/curves.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://www.rfc-editor.org/rfc/rfc4357",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CryptoPro-B, GostR3410-2001-CryptoPro-B",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "id-GostR3410-2001-CryptoPro-C-ParamSet": [
-  {
-   "source": "github:J08nY/std-curves gost/curves.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://www.rfc-editor.org/rfc/rfc4357",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CryptoPro-C, GostR3410-2001-CryptoPro-C",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "id-tc26-gost-3410-2012-256-paramSetA": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "id-tc26-gost-3410-2012-512-paramSetA": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gost_512A, tc26-512-A, tc26-gost-3410-12-512-paramSetA",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "id-tc26-gost-3410-2012-512-paramSetB": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called tc26-512-B",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "id-tc26-gost-3410-2012-512-paramSetC": [
-  {
-   "source": "github:J08nY/std-curves gost/curves.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called tc26-gost-3410-12-512-paramSetC",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "jq255e": [
@@ -823,6 +833,24 @@
    "text": "0x00,0x11",
    "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "github:J08nY/std-curves wtls/curves.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:openssl/openssl crypto/ec/ec_curve.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WTLS curve 7, wtls7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "secq256k1": [
@@ -857,46 +885,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WTLS curve 1, wtls1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "wap-wsg-idm-ecid-wtls12": [
-  {
-   "source": "github:J08nY/std-curves wtls/curves.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:openssl/openssl crypto/ec/ec_curve.c",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WTLS curve 12, wtls12",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "wap-wsg-idm-ecid-wtls7": [
-  {
-   "source": "github:J08nY/std-curves wtls/curves.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:openssl/openssl crypto/ec/ec_curve.c",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called WTLS curve 7, wtls7",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

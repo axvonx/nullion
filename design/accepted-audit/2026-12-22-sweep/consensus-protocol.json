@@ -1,0 +1,25 @@
+{
+ "since": "dfcdb507",
+ "new": 33,
+ "flags": [
+  {
+   "name": "EIG",
+   "v": "same",
+   "why": "Abbreviation of Exponential Information Gathering",
+   "of": "Exponential Information Gathering"
+  },
+  {
+   "name": "Rabin's randomized Byzantine agreement",
+   "v": "same",
+   "why": "Same Rabin 1983 randomized agreement protocol, alternate wording",
+   "of": "Rabin's randomized consensus"
+  },
+  {
+   "name": "Narwhal and Tusk",
+   "v": "same",
+   "why": "Narwhal is the mempool; Tusk is the consensus protocol",
+   "of": "Tusk"
+  }
+ ],
+ "applied": true
+}

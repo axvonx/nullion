@@ -1,0 +1,37 @@
+{
+ "since": "dfcdb507",
+ "new": 71,
+ "flags": [
+  {
+   "name": "Fibonacci numbers",
+   "v": "same",
+   "why": "Fibonacci numbers and Fibonacci sequence name the same problem",
+   "of": "Fibonacci sequence"
+  },
+  {
+   "name": "Longest path in a DAG",
+   "v": "same",
+   "why": "Same problem, minor wording difference",
+   "of": "Longest path problem in a DAG"
+  },
+  {
+   "name": "Maximum Sum Rectangle",
+   "v": "same",
+   "why": "Same problem; shorter form of the full name",
+   "of": "Maximum Sum Rectangle in a 2D Matrix"
+  },
+  {
+   "name": "Minimum Insertions to Make a Palindrome",
+   "v": "same",
+   "why": "Same problem; 'make' versus 'form' wording",
+   "of": "Minimum Insertions to Form a Palindrome"
+  },
+  {
+   "name": "Wildcard Pattern Matching",
+   "v": "same",
+   "why": "Same problem; 'pattern' added to the name",
+   "of": "wildcard matching"
+  }
+ ],
+ "applied": true
+}

@@ -721,7 +721,7 @@ id: operating-system · domain: os-systems · status: approved
 - Felix OS (auto)
 - HaLVM (auto)
 - L4Re | L4 Runtime Environment (auto)
-- LING (auto)
+- LING | ErlangOnXen | erlangonxen.org (auto)
 - Sculpt OS (auto)
 - ZeppOS | Amazfit OS (auto)
 - OP-TEE | Open Portable Trusted Execution Environment (auto)
@@ -3130,7 +3130,6 @@ id: operating-system · domain: os-systems · status: approved
 - unox-os (auto)
 - willOS (auto)
 - HermitCore (auto)
-- ErlangOnXen | erlangonxen.org (auto)
 - RSX-11S (auto)
 
 ## Bit Flip

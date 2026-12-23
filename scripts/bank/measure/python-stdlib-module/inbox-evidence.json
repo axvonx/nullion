@@ -161,20 +161,6 @@
    "when": "2026-12-22"
   }
  ],
- "Tix": [
-  {
-   "source": "https://docs.python.org/2.7/py-modindex.html",
-   "text": "Tix",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://peps.python.org/pep-3108/",
-   "text": "Tix",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "aepack": [
   {
    "source": "https://docs.python.org/2.7/py-modindex.html",
@@ -265,6 +251,26 @@
    "when": "2026-12-22"
   }
  ],
+ "bz2": [
+  {
+   "source": "github:python/cpython Doc/library/compression.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.python.org/3/whatsnew/3.14.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "cStringIO": [
   {
    "source": "url:https://docs.python.org/2.7/library/index.html",
@@ -352,86 +358,6 @@
    "source": "https://docs.python.org/2.7/py-modindex.html",
    "text": "compiler.visitor",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "compression.bz2": [
-  {
-   "source": "github:python/cpython Doc/library/compression.rst",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://docs.python.org/3/whatsnew/3.14.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "compression.gzip": [
-  {
-   "source": "github:python/cpython Doc/library/compression.rst",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://docs.python.org/3/whatsnew/3.14.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "compression.lzma": [
-  {
-   "source": "github:python/cpython Doc/library/compression.rst",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://docs.python.org/3/whatsnew/3.14.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "compression.zlib": [
-  {
-   "source": "github:python/cpython Doc/library/compression.rst",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://docs.python.org/3/whatsnew/3.14.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1654,6 +1580,26 @@
    "when": "2026-12-22"
   }
  ],
+ "gzip": [
+  {
+   "source": "github:python/cpython Doc/library/compression.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.python.org/3/whatsnew/3.14.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "hotshot": [
   {
    "source": "https://docs.python.org/2.7/py-modindex.html",
@@ -1733,6 +1679,26 @@
    "source": "https://docs.python.org/3.8/py-modindex.html",
    "text": "lib2to3",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lzma": [
+  {
+   "source": "github:python/cpython Doc/library/compression.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.python.org/3/whatsnew/3.14.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -2074,6 +2040,18 @@
    "text": "tkinter.tix",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://docs.python.org/2.7/py-modindex.html",
+   "text": "Tix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://peps.python.org/pep-3108/",
+   "text": "Tix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "urllib.response": [
@@ -2142,6 +2120,26 @@
    "source": "https://docs.python.org/3/whatsnew/3.14.html",
    "text": "xml.sax.expatreader",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zlib": [
+  {
+   "source": "github:python/cpython Doc/library/compression.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.python.org/3/whatsnew/3.14.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ]

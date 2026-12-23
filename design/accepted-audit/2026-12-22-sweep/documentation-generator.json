@@ -1,0 +1,12 @@
+{
+ "since": "dfcdb507",
+ "new": 26,
+ "flags": [
+  {
+   "name": "API Extractor",
+   "v": "out",
+   "why": "API analysis and .d.ts rollup tool; API Documenter renders the docs"
+  }
+ ],
+ "applied": true
+}

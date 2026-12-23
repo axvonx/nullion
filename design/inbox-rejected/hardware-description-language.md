@@ -46,3 +46,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PyCoRAM (suggested: heisenbug) — Python CoRAM memory-architecture framework, not a hardware language
 - http://darkroom-lang.org (suggested: heisenbug) — A URL, not a name; Darkroom is an image-processing language anyway.
 - BSDL | Boundary scan description language (suggested: race) — Describes boundary-scan test features, not hardware for simulation or synthesis
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Flow to HDL — Describes a Flow-to-VHDL/Verilog converter tool, not a language name

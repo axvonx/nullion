@@ -108,3 +108,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Talker (suggested: heisenbug) — Generic type of chat server, not a named messenger.
 - Text messaging (suggested: npe) — Text messaging is the generic SMS standard concept, out of scope.
 - SMS | Text messaging SMS (suggested: npe) — SMS as a standard is explicitly out of scope.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Escribitionist — A term for an online diarist, not a messenger

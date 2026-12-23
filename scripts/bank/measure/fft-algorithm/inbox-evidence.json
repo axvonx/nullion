@@ -237,7 +237,7 @@
    "when": "2026-12-22"
   }
  ],
- "Kolba-Parks algorithm": [
+ "Kolba-Parks FFT": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Kolba-Parks prime factor FFT",
@@ -363,9 +363,7 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Radix-2^3 FFT": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called radix-2 cubed, radix-23, radix-2³",
@@ -427,7 +425,7 @@
    "when": "2026-12-21"
   }
  ],
- "Singleton's FFT": [
+ "Singleton FFT": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Singleton mixed-radix FFT, Singleton's algorithm",

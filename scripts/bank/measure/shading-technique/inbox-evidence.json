@@ -249,7 +249,7 @@
    "when": "2026-12-06"
   }
  ],
- "Hapke scattering model": [
+ "Hapke": [
   {
    "source": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
    "text": "Hapke scattering model",
@@ -262,6 +262,11 @@
    "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
    "text": "Hardware Shadow Mapping [ link removed ]",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "unknown",
+   "via": "accepted-audit.py (the same as a confirmed line)",
    "when": "2026-12-22"
   }
  ],
@@ -379,7 +384,7 @@
    "when": "2026-12-22"
   }
  ],
- "Marschner hair model": [
+ "Marschner": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Marschner model",
@@ -387,7 +392,13 @@
    "when": "2026-12-22"
   }
  ],
- "Microfacet BRDF": [
+ "Microfacet model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
+   "text": "microfacets",
+   "via": "authority-finds.py (shading-technique.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Global_illumination",
    "text": "microfacet",
@@ -399,14 +410,6 @@
    "text": "microfacet",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Microfacet model": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
-   "text": "microfacets",
-   "via": "authority-finds.py (shading-technique.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Moment shadow mapping": [
@@ -639,20 +642,6 @@
    "when": "2026-12-22"
   }
  ],
- "Scanline rendering": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Global_illumination",
-   "text": "Scanline",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
-   "text": "Scanline",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Schlick's approximation": [
   {
    "source": "https://en.wikipedia.org/wiki/Schlick%27s_approximation",
@@ -715,14 +704,6 @@
    "when": "2026-12-22"
   }
  ],
- "Stippling": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called stipple rendering",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Stochastic progressive photon mapping": [
   {
    "source": "model memory",
@@ -737,9 +718,7 @@
    "under": "named by claude-opus-5-6-r1; also called GIBS, global illumination based on surfels, surfel GI",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Surfels": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Global_illumination",
    "text": "surfels",
@@ -761,7 +740,7 @@
    "when": "2026-12-22"
   }
  ],
- "Torrance-Sparrow model": [
+ "Torrance-Sparrow": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
    "under": "a list naming it",
@@ -819,20 +798,6 @@
    "when": "2026-12-22"
   }
  ],
- "Volume rendering": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Global_illumination",
-   "text": "Volume rendering",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
-   "text": "Volume rendering",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Voxel ambient occlusion": [
   {
    "source": "model memory",
@@ -841,21 +806,7 @@
    "when": "2026-12-22"
   }
  ],
- "Ward anisotropic model": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
-   "text": "Ward anisotropic",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://handwiki.org/wiki/List_of_common_shading_algorithms",
-   "text": "Ward anisotropic",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Ward model": [
+ "Ward BRDF": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
    "under": "a list naming it",
@@ -875,10 +826,32 @@
    "when": "2026-12-22"
   }
  ],
+ "Ward anisotropic model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
+   "text": "Ward anisotropic",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://handwiki.org/wiki/List_of_common_shading_algorithms",
+   "text": "Ward anisotropic",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "X-Toon": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called X-Toon shading, extended toon shading",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "stipple shading": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called stipple rendering",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

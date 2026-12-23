@@ -131,7 +131,6 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - Source MDL (auto)
 - VRscene (auto)
 - ZTL (auto)
-- pbrt (auto)
 - 3DV | 3DV file (auto)
 - ASF (auto)
 - DGK (auto)
@@ -233,7 +232,6 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - BMD (auto)
 - BVA (auto)
 - COPC (auto)
-- Exodus II (auto)
 - Gmsh MSH (auto)
 - I3S | Indexed 3D Scene Layer (auto)
 - KVX (auto)
@@ -273,13 +271,10 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - X_B (auto)
 - ZBMX (auto)
 - AVS UCD (auto)
-- Exodus (auto)
+- Exodus | Exodus II (auto)
 - H5M (auto)
 - HMF (auto)
 - MDPA (auto)
-- Netgen (auto)
-- PERMAS (auto)
-- tetgen (auto)
 
 ## Bit Flip
 - NDO | Nendo

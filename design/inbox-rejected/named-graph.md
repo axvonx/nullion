@@ -42,3 +42,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Pairing heap (suggested: leak) — Heap data structure, not a graph kind.
 - Rope (suggested: leak) — String data structure, not a graph kind by name.
 - T theory (suggested: heisenbug) — Theory of trees in mathematics, not a graph kind.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Log-structured merge tree | LSM tree — Storage engine design of sorted runs, not a tree graph

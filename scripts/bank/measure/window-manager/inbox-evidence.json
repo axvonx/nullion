@@ -67,6 +67,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Deepin KWin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dde-kwin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EXWM": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers",
@@ -121,6 +129,22 @@
    "when": "2026-12-06"
   }
  ],
+ "HashTWM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hildon Desktop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IonWL": [
   {
    "source": "https://wiki.archlinux.org/title/Wayland",
@@ -149,6 +173,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Lipstick": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MIWM": [
   {
    "source": "https://xteddy.org/xwinman/others.html",
@@ -163,6 +195,14 @@
    "text": "Maewm:",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mahogany": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MangoWM": [
@@ -209,6 +249,14 @@
    "text": "PWM:",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Penrose": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pinnacle": [
@@ -309,6 +357,20 @@
    "text": "https://udeproject.sourceforge.net/",
    "via": "authority-finds.py (window-manager.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Vivarium": [
+  {
+   "source": "github:rcalixte/awesome-wayland README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WMFS": [
@@ -442,12 +504,28 @@
    "when": "2026-12-06"
   }
  ],
+ "catwm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "cwc": [
   {
    "source": "https://wiki.archlinux.org/title/Wayland",
    "text": "cwc",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "deepin-wm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "dk": [
@@ -464,6 +542,14 @@
    "text": "dkwm",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "dminiwm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "dwl": [
@@ -530,6 +616,14 @@
    "text": "hikari",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "howm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "https://github.com/codic12/worm": [
@@ -672,6 +766,14 @@
    "text": "sxwm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ukwm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UKUI window manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "w9wm": [

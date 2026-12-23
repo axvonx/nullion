@@ -941,6 +941,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://vjudge.net/",
+   "text": "Yosupo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LibreOJ": [
@@ -1478,6 +1484,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://vjudge.net/",
+   "text": "UniversalOJ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "URI Online Judge": [
@@ -1509,14 +1521,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "UniversalOJ": [
-  {
-   "source": "https://vjudge.net/",
-   "text": "UniversalOJ",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "VK Cup": [
@@ -1592,14 +1596,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Yandex Contest",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Yosupo": [
-  {
-   "source": "https://vjudge.net/",
-   "text": "Yosupo",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

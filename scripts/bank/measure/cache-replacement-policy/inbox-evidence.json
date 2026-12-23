@@ -7,12 +7,100 @@
    "when": "2026-12-07"
   }
  ],
+ "AD-LRU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Adaptive Double LRU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ada-KV": [
+  {
+   "source": "github:NVIDIA/kvpress README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AdaKV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Aging": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Aging algorithm, Page aging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BPLRU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Block Padding LRU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CART": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CAR with Temporal filtering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CCF-LRU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cold-Clean-First LRU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CFDC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clean-First Dirty-Clustered",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CFLRU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clean-First LRU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CLIMB": [
+  {
+   "source": "github:icarus-sim/icarus icarus/models/cache/policies.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Transpose, Transposition rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Clock2Q+": [
@@ -23,12 +111,52 @@
    "when": "2026-12-06"
   }
  ],
+ "DBMIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DBMIN algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DULO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dual Locality",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EAF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Evicted-Address Filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EVA": [
   {
    "source": "model memory",
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Enhanced second chance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Enhanced clock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FAB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Flash-Aware Buffer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FIFO-Merge": [
@@ -39,6 +167,22 @@
    "when": "2026-12-06"
   }
  ],
+ "FRD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Filtering-based buffer cache",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flush When Full": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FWF, Flush-When-Full",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GLCache": [
   {
    "source": "https://github.com/1a1a11a/libCacheSim",
@@ -47,12 +191,70 @@
    "when": "2026-12-06"
   }
  ],
+ "H2O": [
+  {
+   "source": "github:HuangOwen/Awesome-LLM-Compression README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:H2O (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Heavy Hitter Oracle, Heavy-Hitter Oracle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HALP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Heuristic Aided Learned Preference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hyperbolic caching": [
   {
    "source": "https://github.com/1a1a11a/libCacheSim",
    "text": "Hyperbolic hyperbolic",
    "via": "authority-finds.py (cache-replacement-policy.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "In-cache LFU": [
+  {
+   "source": "github:icarus-sim/icarus icarus/models/cache/policies.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called In-Cache-LFU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LB-CLOCK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Large Block CLOCK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LFO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Learning From OPT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LFU with dynamic aging": [
@@ -79,6 +281,38 @@
    "when": "2026-12-21"
   }
  ],
+ "LRU-Threshold": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LRU Threshold",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LRU-WSR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LRU Write Sequence Reordering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LRV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Least Relative Value, Lowest Relative Value",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LUV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Least Unified Value",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Leeway": [
   {
    "source": "model memory",
@@ -87,12 +321,120 @@
    "when": "2026-12-21"
   }
  ],
+ "Log2-SIZE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lowest Latency First": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lowest-Latency-First",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Marking algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Marking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NFU": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Not Frequently Used",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PBM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Predictive Buffer Management, Predictive Buffer Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Page Fault Frequency": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PFF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parrot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Parrot cache replacement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perfect LFU": [
+  {
+   "source": "github:icarus-sim/icarus icarus/models/cache/policies.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Perfect-LFU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pitkow/Recker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pitkow-Recker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PyramidKV": [
+  {
+   "source": "github:HuangOwen/Awesome-LLM-Compression README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:NVIDIA/kvpress README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pyramid KV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QD-LP": [
@@ -101,6 +443,30 @@
    "text": "QD-LP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RLR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Reinforcement Learned Replacement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Randomized marking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RMARK, Randomized marking algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Raven": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Raven cache",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Round-robin": [
@@ -117,6 +483,110 @@
    "text": "S4-FIFO",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "S4LRU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Quadruply-segmented LRU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SARC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sequential Prefetching in Adaptive Replacement Cache",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SEQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SEQ page replacement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scissorhands": [
+  {
+   "source": "github:HuangOwen/Awesome-LLM-Compression README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Scissorhands KV cache",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SnapKV": [
+  {
+   "source": "github:HuangOwen/Awesome-LLM-Compression README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:NVIDIA/kvpress README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Snap KV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TOVA": [
+  {
+   "source": "github:NVIDIA/kvpress README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Token Omission Via Attention",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UBM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Unified Buffer Management",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ULC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Unified Level-aware Caching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VMIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Variable MIN, Variable-space MIN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WOW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wise Ordering for Writes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WSClock": [
@@ -139,6 +609,20 @@
    "text": "working set",
    "via": "authority-finds.py (cache-replacement-policy.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "q-LRU": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called qLRU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

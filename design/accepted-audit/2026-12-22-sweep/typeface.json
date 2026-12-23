@@ -1,0 +1,78 @@
+{
+ "since": "dfcdb507",
+ "new": 539,
+ "flags": [
+  {
+   "name": "Baskervald ADF",
+   "v": "same",
+   "why": "ADF suffix names the same Baskervald family",
+   "of": "Baskervald"
+  },
+  {
+   "name": "Berenis ADF",
+   "v": "same",
+   "why": "ADF suffix names the same Berenis family",
+   "of": "Berenis"
+  },
+  {
+   "name": "Bradley Hand ITC",
+   "v": "same",
+   "why": "ITC suffix names the same Bradley Hand face",
+   "of": "Bradley Hand"
+  },
+  {
+   "name": "Edwardian Script ITC",
+   "v": "same",
+   "why": "ITC suffix names the same Edwardian Script face",
+   "of": "Edwardian Script"
+  },
+  {
+   "name": "Eras ITC",
+   "v": "same",
+   "why": "ITC suffix names the same Eras family",
+   "of": "Eras"
+  },
+  {
+   "name": "French Script MT",
+   "v": "same",
+   "why": "MT suffix names the same French Script face",
+   "of": "French Script"
+  },
+  {
+   "name": "Kurier [OTF or TTF available]",
+   "v": "same",
+   "why": "Same family; bracketed format note is not part of the name",
+   "of": "Kurier"
+  },
+  {
+   "name": "IPAex",
+   "v": "out",
+   "why": "Collection name covering IPAex Gothic and IPAex Mincho, not one family"
+  },
+  {
+   "name": "Romande ADF",
+   "v": "same",
+   "why": "Romande ADF is the same family as Romande, with its foundry suffix",
+   "of": "Romande"
+  },
+  {
+   "name": "Source Serif Pro",
+   "v": "same",
+   "why": "Older version name of the same Adobe family",
+   "of": "Source Serif 4"
+  },
+  {
+   "name": "TeX Gyre Bonum Math",
+   "v": "same",
+   "why": "Same TeX Gyre math font, with its collection prefix",
+   "of": "Bonum Math"
+  },
+  {
+   "name": "Transport MT",
+   "v": "same",
+   "why": "Monotype's digital release of the Transport typeface",
+   "of": "Transport"
+  }
+ ],
+ "applied": true
+}

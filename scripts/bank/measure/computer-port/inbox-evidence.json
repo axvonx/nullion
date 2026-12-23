@@ -47,7 +47,7 @@
    "when": "2026-12-22"
   }
  ],
- "12VHPWR connector": [
+ "12VHPWR": [
   {
    "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
    "text": "12VHPWR / 12V-2x6 connector",
@@ -127,14 +127,6 @@
    "when": "2026-12-06"
   }
  ],
- "8-pin EPS12V connector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
-   "text": "Processor Power Connector / 8-pin EPS12V connector",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ARM 20-pin JTAG": [
   {
    "source": "model memory",
@@ -151,18 +143,18 @@
    "when": "2026-12-22"
   }
  ],
- "ATX auxiliary power connector": [
+ "ATX 24-pin": [
   {
    "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
-   "text": "ATX Aux Power",
+   "text": "ATX Main Power Connector",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
- "ATX main power connector": [
+ "ATX auxiliary power connector": [
   {
    "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
-   "text": "ATX Main Power Connector",
+   "text": "ATX Aux Power",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -173,6 +165,12 @@
    "text": "ATX12V",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 4-pin CPU power, P4 connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ATX12V / EPS12V power connector": [
@@ -180,14 +178,6 @@
    "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
    "text": "ATX12V power connector / 4-pin EPS12V connector",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "ATX12V 4-pin": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called 4-pin CPU power, P4 connector",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -587,6 +577,12 @@
    "text": "EPS12V",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "Processor Power Connector / 8-pin EPS12V connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ESCON connector": [
@@ -676,6 +672,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Fast Port, Sony Ericsson FastPort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fast Port",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1367,6 +1369,12 @@
    "under": "named by claude-opus-5-6-r1; also called 15-pin SATA power, SATA power",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ATX",
+   "text": "Serial ATA power cable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SCA-80": [
@@ -1493,14 +1501,6 @@
    "when": "2026-12-22"
   }
  ],
- "Serial ATA power connector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ATX",
-   "text": "Serial ATA power cable",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Shugart floppy connector": [
   {
    "source": "model memory",
@@ -1535,14 +1535,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Apple Smart Connector, iPad Smart Connector",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Sony Ericsson Fast Port": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Fast Port",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

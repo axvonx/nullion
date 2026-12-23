@@ -1034,14 +1034,6 @@
    "when": "2026-12-07"
   }
  ],
- "MPM algorithm": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Malhotra, Pramodh-Kumar and Maheshwari algorithm, Malhotra-Pramodh Kumar-Maheshwari",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "MPM algorithm (Malhotra–Pramodh Kumar–Maheshwari)": [
   {
    "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
@@ -1056,6 +1048,12 @@
    "text": "Malhotra-Kumar-Maheshwari blocking flow",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Malhotra, Pramodh-Kumar and Maheshwari algorithm, Malhotra-Pramodh Kumar-Maheshwari",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Markov Cluster Algorithm": [
@@ -1304,7 +1302,7 @@
    "when": "2026-12-21"
   }
  ],
- "Tarjan's offline LCA algorithm": [
+ "Tarjan's off-line lowest common ancestors algorithm": [
   {
    "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
    "text": "lca_tarjan",

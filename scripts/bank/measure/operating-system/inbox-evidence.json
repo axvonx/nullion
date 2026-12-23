@@ -2414,14 +2414,6 @@
    "when": "2026-12-22"
   }
  ],
- "ErlangOnXen": [
-  {
-   "source": "http://unikernel.org/projects/",
-   "text": "erlangonxen.org",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Esix Unix": [
   {
    "source": "https://eylenburg.github.io/os_familytree.htm",
@@ -3849,6 +3841,12 @@
   {
    "source": "https://github.com/cetic/unikernels/README.md",
    "text": "LING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://unikernel.org/projects/",
+   "text": "erlangonxen.org",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

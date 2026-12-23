@@ -115,7 +115,6 @@
  "Browser-powered request smuggling": "browser-powered desync client-side request smuggling",
  "Client-side cache poisoning": "client-side cache poisoning web attack",
  "HTTP/2 request splitting": "HTTP/2 request splitting attack",
- "HTTP/2 request tunnelling": "HTTP/2 request tunnelling attack",
  "TE.TE": "TE.TE request smuggling Transfer-Encoding obfuscation",
  "XSLT injection": "XSLT injection web attack",
  "dangling markup injection": "dangling markup injection web attack",
@@ -194,13 +193,11 @@
  "Cross-site flashing": "cross-site flashing attack Flash",
  "Cross-zone scripting": "cross-zone scripting attack Internet Explorer",
  "Double-clickjacking": "double-clickjacking attack",
- "Drag-and-drop jacking": "drag-and-drop jacking attack",
  "Relative Path Overwrite": "relative path overwrite RPO attack",
  "Scroll-to-text fragment leak": "scroll-to-text fragment leak attack",
  "Blind request tunnelling": "blind request tunnelling attack HTTP",
  "CL.0 request smuggling": "CL.0 request smuggling HTTP desync",
  "Client-side pause-based desync": "client-side pause-based desync attack",
- "Pause-based desync attacks": "pause-based desync attacks HTTP",
  "Pause-based CL.0 desync": "pause-based CL.0 desync attack",
  "JSON hijacking": "JSON hijacking web attack"
 }

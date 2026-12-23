@@ -1,0 +1,12 @@
+{
+ "since": "dfcdb507",
+ "new": 19,
+ "flags": [
+  {
+   "name": "Flow to HDL",
+   "v": "out",
+   "why": "Describes a Flow-to-VHDL/Verilog converter tool, not a language name"
+  }
+ ],
+ "applied": true
+}

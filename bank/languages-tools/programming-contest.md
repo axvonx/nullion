@@ -120,7 +120,6 @@ id: programming-contest · domain: languages-tools · status: approved
 - OpenJudge (auto)
 - SGU | Saratov State University Online Judge (auto)
 - UVALive (auto)
-- Yosupo (auto)
 
 ## Heisenbug
 - Obfuscated Perl Contest | OPC | Perl Obfuscation Contest (auto)
@@ -150,7 +149,7 @@ id: programming-contest · domain: languages-tools · status: approved
 - Deadline24 (auto)
 - EGOI | European Girls' Olympiad in Informatics (auto)
 - ACM-ICPC Live Archive (auto)
-- Library Checker (auto)
+- Library Checker | Yosupo (auto)
 - CheckiO (auto)
 - code.golf (auto)
 - Petrozavodsk Winter Camp (auto)
@@ -159,7 +158,7 @@ id: programming-contest · domain: languages-tools · status: approved
 - TCS CodeVita | CodeVita (auto)
 - CodeTON (auto)
 - Toph (auto)
-- UOJ | Universal Online Judge (auto)
+- UOJ | Universal Online Judge | UniversalOJ (auto)
 - CS Academy (auto)
 - Caribbean Online Judge (auto)
 - SIGMOD Programming Contest | SIGMOD Contest (auto)
@@ -210,7 +209,6 @@ id: programming-contest · domain: languages-tools · status: approved
 - Kilonova (auto)
 - Szkopuł | Szkopul (auto)
 - TLX (auto)
-- UniversalOJ (auto)
 - VNOJ (auto)
 - Z-Trening (auto)
 
