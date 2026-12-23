@@ -110,3 +110,20 @@ nav{{position:sticky;top:0;z-index:2;background:#0c0f16;border-bottom:1px solid 
 </main></body></html>'''
 (F / 'critter-rundown.html').write_text(PAGE); print({k: len(v) for k, v in W.items()}, ab); print(len(C), nA, nB, dict(cnt), [G[c['id']][1] + str(len(c['L'])) for c in rep])
 for h in HAB: print(h, sum(len(c['L']) for c in C if G[c['id']][2] == h))
+
+# critter-rundown-phone.html: the same page for a phone-sized PDF (ideas/lib/topdf.mjs): still pictures, and the wide habitat table as one block per habitat
+ps = lambda q: 'ideas/peak/' + q.replace('/', '_')[:-5] + '.png'
+src = sorted(set(re.findall(r'src="ideas/([^"]+\.webp)"', PAGE)))
+if __name__ == '__main__':
+    with mp.get_context('fork').Pool(6) as po: po.map(peak, src, 4)
+def hab(h):
+    rows = ''.join(f'<div class="hb"><b>{n}</b><div class="g">' + ''.join(f'<figure><img src="{e(ps(p))}" alt=""><figcaption><b>{e(G[c["id"]][1])}</b><span>{e(NAME[l["layer"]])}</span></figcaption></figure>' for c in C if G[c['id']][2] == h for l, p in zip(c['L'], c['p']) if BAND[l['layer']] == n) + '</div></div>' for n, *_ in CUT if any(G[c['id']][2] == h and BAND[l['layer']] == n for c in C for l in c['L']))
+    return f'<h3>{h}</h3>{rows}'
+PH = PAGE.replace(MAP, ''.join(map(hab, HAB))).replace('Down the side, where the real animal lives. Across the top, how deep it is in nullion, from the internet to the inside of the chip.', 'Grouped by where the real animal lives, then by how deep it is in nullion, from your programs down to the inside of the chip.')
+PH = re.sub(r'src="ideas/([^"]+\.webp)"', lambda m: f'src="{ps(m[1])}"', PH).replace(' loading="lazy"', '')
+PH = re.sub(r'<nav.*?</nav>', '', PH, flags=re.S)
+toc = ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in (('map', 'Where they live'), ('notice', 'What stands out'), ('animals', 'Animals'), ('things', 'Not animals'), ('repeat', 'Animals that change with depth'), ('leads', 'Your two ideas'), ('changes', 'How they changed')))
+PH = PH.replace('Nothing here is in the game yet.</p></section>', f'Nothing here is in the game yet. These are still pictures; the critters move on the page itself.</p><ul>{toc}</ul></section>', 1); assert toc in PH
+PH = PH.replace('</style>', """@page{size:390px 844px;margin:18px 0 14px;background:#0c0f16}html{background:#0c0f16;-webkit-print-color-adjust:exact}main{padding:0 16px}h2{margin-top:26px}#animals h2,#things h2,#repeat h2,#changes h2{margin-top:0}p{break-inside:avoid}.row>p{break-after:avoid}.row{margin-top:16px}h1{font-size:25px}.g{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 10px}figure,article,li,.row>p{break-inside:avoid}h2,h3,h4,.hb>b{break-after:avoid}h3+p,h2+p{break-after:avoid}.hb{margin:8px 0 14px}.hb>b{display:block;font-size:13.5px;color:#a9b2c4;font-weight:600;margin-bottom:5px}.cmp{display:block}article{margin-bottom:22px}.v{grid-template-columns:repeat(3,minmax(0,1fr))}#animals,#things,#repeat,#changes{break-before:page}
+</style>""", 1)
+(F / 'critter-rundown-phone.html').write_text(PH)
